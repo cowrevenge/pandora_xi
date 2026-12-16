@@ -47,12 +47,12 @@ uint32_t eax;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))) + (8));
     ecx = (XI_GLOBAL(uint32_t, 0x10663888u));
-    XI_GLOBAL(uint32_t, 0x10663178u) = (uint16_t)(2u);
+    XI_GLOBAL(uint16_t, 0x10663178u) = (uint16_t)(2u);
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t3 = (YmSePlayScreenShot(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    XI_GLOBAL(uint32_t, 0x106218eau) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106218eau) = (uint8_t)(1u);
 ;
     return (t3 & 0xffffff00u) | 1u;
 L_101d0af4: ;

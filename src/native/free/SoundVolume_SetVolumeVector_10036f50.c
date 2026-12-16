@@ -20,7 +20,7 @@ uint32_t edx;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) == 0u)
     {
         edx = in_edx;
         goto L_10036f96;
@@ -37,7 +37,7 @@ uint32_t edx;
     }
     edx = t3;
     t4 = (XI_GLOBAL(uint32_t, 0x1046393cu));
-    XI_GLOBAL(uint32_t, 0x10463909u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
     if (t4 == 0u) goto L_10036f96;
     *out_edx = edx;

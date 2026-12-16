@@ -36,7 +36,7 @@ uint32_t eax;
     }
 E_101415c0:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(in_edi));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-128), (uint8_t)((XI_GLOBAL(uint32_t, 0x103d3c84u))));
+    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-128), (uint8_t)((XI_GLOBAL(uint8_t, 0x103d3c84u))));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-127));
     eax = 0u;
     ecx = 0x1fu;

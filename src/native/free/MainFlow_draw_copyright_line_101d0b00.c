@@ -66,7 +66,7 @@ double d10;
                 edx = t2;
                 if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))) + (8)) == 0u)
                 {
-                    if ((XI_GLOBAL(uint32_t, 0x10663178u)) != 0u)
+                    if ((XI_GLOBAL(uint16_t, 0x10663178u)) != 0u)
                     {
                         *out_eax = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
                         *out_edx = edx;
@@ -100,8 +100,8 @@ L_101d0bbb: ;
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(0x80808080u));
                         *out_eax = loc_8;
                         *out_edx = t11;
-                        t12 = (XI_GLOBAL(uint32_t, 0x106218bau));
-                        t13 = (XI_GLOBAL(uint32_t, 0x106218b6u));
+                        t12 = (XI_GLOBAL(uint16_t, 0x106218bau));
+                        t13 = (XI_GLOBAL(uint16_t, 0x106218b6u));
                         t14 = (XI_GLOBAL(uint32_t, 0x106218b8u));
                         t15 = (XI_GLOBAL(uint32_t, 0x106218b4u));
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-36)));

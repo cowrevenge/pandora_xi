@@ -7,6 +7,8 @@
 #include "EquipSetMenu_OnKeyDown_step_return_true_a_101a71e0.h"
 #include "EquipSetMenu_return_true_101a8a90.h"
 #include "EquipSetMenu_save_user_data_101a88d0.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
+#include "menu_mcresmn_fn_101a7170_101a7170.h"
 
 void EquipSetMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -116,7 +118,7 @@ L_101a6f04: ;
 E_101a6f04:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(1u);
+    t18 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 1u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t19 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t19;
@@ -208,7 +210,7 @@ L_101a6f73: ;
 E_101a6f73:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a7170u)(1u);
+    t9 = (uint32_t)(uintptr_t)((menu_mcresmn_fn_101a7170(0u, (struct menu_mcresmn *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, eax, (uint32_t)(uintptr_t)(self), machine_edx, in_esi, eax, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t10 = machine_edx;
     eax = t9;
     edx = t10;

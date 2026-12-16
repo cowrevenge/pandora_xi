@@ -61,7 +61,7 @@ double d11;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
     t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
     t4 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
     {

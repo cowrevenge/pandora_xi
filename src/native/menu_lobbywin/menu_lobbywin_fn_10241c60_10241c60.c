@@ -119,7 +119,7 @@ double d11;
     t9 = in_ecx;
     t10 = machine_edx;
     d11 = xi_fpop(pnx_st, pnx_top);
-    t12 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
+    t12 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t12));
     d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - d11) * (double)(int32_t)t12) * (double)(XI_GLOBAL(uint32_t, 0x1033cb68u)));
     xi_fpush(pnx_st, pnx_top, d13);

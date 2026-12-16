@@ -38,7 +38,7 @@ L_1007c751: ;
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-120), (uint32_t)(0x1047d230u));
-    XI_GLOBAL(uint32_t, 0x1047d23fu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d23fu) = (uint8_t)(0u);
 ;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-108)));

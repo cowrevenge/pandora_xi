@@ -12,12 +12,12 @@ uint32_t player_actor_get_ground_flags(uint32_t in_eax, uint32_t in_edx)
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u)
+    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
     {
-        eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+        eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
         goto L_101cc4e4;
     }
-    eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+    eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)eax * 4u)) == 0u)
     {
         eax = (uint32_t)(int16_t)eax;

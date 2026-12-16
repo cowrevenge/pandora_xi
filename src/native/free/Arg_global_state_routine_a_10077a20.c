@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10077a20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Arg_global_state_routine_a_10077a20.h"
+#include "CTkInputCtrl_fn_10159830_10159830.h"
 #include "FsMacroContainer_stopMacro_101a1cb0.h"
 #include "fn_10312031_10312031.h"
 
@@ -33,7 +34,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-548), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-552), (uint32_t)(in_edi));
     if (arg2 == 0u) goto L_10077aa5;
-    if ((XI_GLOBAL(uint32_t, 0x1047d495u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d495u)) == 0u)
     {
         t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
         xi_st32(pnx_sp0 + (-556), (uint32_t)(t1));
@@ -60,7 +61,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-572), xi_ld32(pnx_sp0 + (-548)));
     t2 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544))), loc_234, 0x103551e8u, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t3 = machine_edx;
-    t4 = (t2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d494u));
+    t4 = (t2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d494u));
     xi_st32(pnx_sp0 + (-556), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-560), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544))));
     *out_edx = t3;
@@ -81,21 +82,21 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (552), xi_ld32(pnx_sp0 + (-552)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10159830u)(arg2, arg1);
+    t7 = (CTkInputCtrl_fn_10159830(XI_CAST(struct CTkInputCtrl *, ecx), arg2, arg1, ecx, edx), 0u);
     t8 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-548));
     *out_edi = xi_ld32(pnx_sp0 + (-552));
     *out_edx = t8;
     return;
 L_10077aa5: ;
-    if ((XI_GLOBAL(uint32_t, 0x1047d496u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d496u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d496u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d496u));
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d496u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d496u));
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (552), xi_ld32(pnx_sp0 + (-552)));

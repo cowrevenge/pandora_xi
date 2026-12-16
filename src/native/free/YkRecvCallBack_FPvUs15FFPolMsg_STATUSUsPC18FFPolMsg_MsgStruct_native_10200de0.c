@@ -98,7 +98,7 @@ unsigned af;
 E_10200de0:
     xi_st32(pnx_sp0 + (-440), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-444), (uint32_t)(in_esi));
-    XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(0u);
 ;
     if (arg3 != 0u) goto L_10200fe0;
 E_10200dfb:

@@ -32,8 +32,8 @@ uint32_t eax;
     default: break;
     }
 E_101ffa20:
-    if ((XI_GLOBAL(uint32_t, 0x10663ac8u)) == 0u) goto L_101ffa39;
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663ac8u));
+    if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) == 0u) goto L_101ffa39;
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663ac8u));
 E_101ffa29:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, edi, 0u, esi, 0u, 0u, 0u, 0u, 0u, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
@@ -60,7 +60,7 @@ E_101ffa39:
     if (t6 == 0u)
     {
 E_101ffaa3:
-        XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
 ;
     }
 E_101ffaaa:

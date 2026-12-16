@@ -7,6 +7,9 @@
 #include "CTkMyRoom_OnDrawCalc_get_global_helper_101cc1b0.h"
 #include "CastBarMenu_open_1012c1d0.h"
 #include "SeekIdByString_1007a1c0.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
+#include "gcItemUseSet_100eb660.h"
+#include "send_0x037_item_use_100eb5e0.h"
 
 uint32_t UseItemIndex(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -135,9 +138,9 @@ E_1007ad87:
 E_1007ad8f:
     if ((int32_t)ecx >= 81) goto L_1007adae;
 E_1007ad94:
-    if ((XI_GLOBAL(uint32_t, 0x1047d498u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d498u)) == 0u)
     {
-        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
         goto L_1007ada1;
     }
 E_1007ad9e:
@@ -162,7 +165,7 @@ E_101f027f:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
 
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(arg1);
+    t4 = gcItemMaxSpaceGet(XI_CAST(uint32_t *, arg1), arg1, &pnx_callee_ecx);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -401,7 +404,7 @@ E_101f040c:
     *out_eax = t34;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t35 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eb660u)(t34, edx, ecx);
+    t35 = gcItemUseSet(XI_CAST(unsigned char *, t34), edx, ecx, ecx, ecx, &pnx_callee_eax, &pnx_callee_ecx);
     eax = t35;
 E_101f0418:
     if ((uint8_t)eax == 0u) goto L_101f0447;
@@ -417,7 +420,7 @@ E_101f0429:
     *out_eax = t36;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t37 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eb5e0u)(t36, edx, ecx, arg1);
+    t37 = send_0x037_item_use(XI_CAST(unsigned char *, t36), edx, ecx, arg1, ecx, ecx, &pnx_callee_eax, &pnx_callee_ecx);
     eax = t37;
 E_101f0436:
     if ((uint8_t)eax == 0u) goto L_101f0447;

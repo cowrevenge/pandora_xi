@@ -186,7 +186,7 @@ E_1027d7a8:
     return 0;
 L_1027d7b2: ;
 E_1027d7b2:
-    if ((XI_GLOBAL(uint32_t, 0x109f826au)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109f826au)) != 0u)
     {
 E_1027d7bb:
         if (arg3 > 1u)

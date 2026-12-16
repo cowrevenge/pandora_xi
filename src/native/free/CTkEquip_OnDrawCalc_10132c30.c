@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10132c30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_OnDrawCalc_10132c30.h"
+#include "CTkEquip_CTkEquip_is_item_menu_open_10131b40.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
 #include "gcEquipLookNext_100e52c0.h"
+#include "gcEquipLookStart_100e5290.h"
 
 void CTkEquip_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -72,7 +75,7 @@ uint32_t eax;
             }
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-            t1 = ((uint32_t (*)(void))(uintptr_t)0x10131b40u)();
+    t1 = (uint32_t)(uintptr_t)(CTkEquip_CTkEquip_is_item_menu_open((struct CTkEquip *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, &pnx_callee_eax));
             t2 = machine_edx;
             if ((uint8_t)t1 == 0u)
             {
@@ -95,7 +98,7 @@ L_10132c63: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-            t3 = ((uint32_t (*)(void))(uintptr_t)0x100e5290u)();
+            t3 = gcEquipLookStart(edx, &pnx_callee_eax);
             t4 = in_ecx;
             t5 = machine_edx;
             eax = t3;
@@ -127,26 +130,26 @@ L_10132c85: ;
             ecx = t10;
             edx = t11;
 L_10132ca8: ;
-            t12 = (XI_GLOBAL(uint32_t, 0x10485668u));
+            t12 = (XI_GLOBAL(uint16_t, 0x10485668u));
             t13 = xi_ld32(pnx_sp0 + (-16));
             xi_st16(self + (166), (uint16_t)((uint16_t)t12));
-            t14 = (XI_GLOBAL(uint32_t, 0x1048566au));
+            t14 = (XI_GLOBAL(uint16_t, 0x1048566au));
             xi_st16(self + (198), (uint16_t)((uint16_t)t14));
-            t15 = (XI_GLOBAL(uint32_t, 0x1048566cu));
+            t15 = (XI_GLOBAL(uint16_t, 0x1048566cu));
             xi_st16(self + (230), (uint16_t)((uint16_t)t15));
-            t16 = (XI_GLOBAL(uint32_t, 0x1048566eu));
+            t16 = (XI_GLOBAL(uint16_t, 0x1048566eu));
             xi_st16(self + (262), (uint16_t)((uint16_t)t16));
-            t17 = (XI_GLOBAL(uint32_t, 0x10485670u));
+            t17 = (XI_GLOBAL(uint16_t, 0x10485670u));
             xi_st16(self + (294), (uint16_t)((uint16_t)t17));
-            t18 = (XI_GLOBAL(uint32_t, 0x10485672u));
+            t18 = (XI_GLOBAL(uint16_t, 0x10485672u));
             xi_st16(self + (326), (uint16_t)((uint16_t)t18));
-            t19 = (XI_GLOBAL(uint32_t, 0x10485674u));
+            t19 = (XI_GLOBAL(uint16_t, 0x10485674u));
             xi_st16(self + (358), (uint16_t)((uint16_t)t19));
-            t20 = (XI_GLOBAL(uint32_t, 0x10485676u));
+            t20 = (XI_GLOBAL(uint16_t, 0x10485676u));
             xi_st16(self + (390), (uint16_t)((uint16_t)t20));
-            t21 = (XI_GLOBAL(uint32_t, 0x10485664u));
+            t21 = (XI_GLOBAL(uint16_t, 0x10485664u));
             xi_st16(self + (422), (uint16_t)((uint16_t)t21));
-            xi_st16(XI_PTRP(unsigned char *, self) + (454), (uint16_t)((XI_GLOBAL(uint32_t, 0x10485666u))));
+            xi_st16(XI_PTRP(unsigned char *, self) + (454), (uint16_t)((XI_GLOBAL(uint16_t, 0x10485666u))));
             if ((uint8_t)arg1 == 0u)
             {
                 eax = ((((eax | t15 | t18) & 0xffff0000u) | t21) & 0xffffff00u) | (uint8_t)arg1;
@@ -174,7 +177,7 @@ L_10132ca8: ;
                     edx = t23;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                    t24 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
+                    t24 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), eax, machine_edx, &pnx_callee_eax), 0u);
                     t25 = machine_edx;
                     if ((uint8_t)t24 == 0u)
                     {

@@ -5,10 +5,13 @@
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "XiEvent_XiEvent_close_map_window_100b2a60.h"
+#include "XiEvent_close_query_menu_100ae3a0.h"
+#include "XiEvent_query_get_choice_1014e0a0.h"
 
 void XiEvent_CodeQUERYWAIT(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -62,17 +65,17 @@ uint32_t eax;
     default: break;
     }
 E_100b2940:
-    if ((XI_GLOBAL(uint32_t, 0x1047d3ecu)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d3ecu)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d3ecu));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d3ecu));
         goto L_100b2a22;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d3ecu));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d3ecu));
 E_100b2952:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1014e0a0u)();
+    t1 = (XiEvent_query_get_choice((XI_GLOBAL(uint32_t, 0x1047d3e8u)), eax, 0u, edx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     if (t1 == 0u)
     {
@@ -118,7 +121,7 @@ E_100b299d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100ae3a0u)();
+    t9 = (XiEvent_close_query_menu(0u, eax, 0u, machine_edx, eax, machine_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     t12 = (XiEvent_XiEvent_close_map_window(t9, machine_edx), 0u);
@@ -128,11 +131,11 @@ E_100b299d:
     t15 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t13, 1u, t12, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t16 = machine_edx;
     (CTkItemInfo_fn_1013bf40(t14), 0u);
-    XI_GLOBAL(uint32_t, 0x104804c2u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x104804c2u) = (uint8_t)(1u);
 ;
-    XI_GLOBAL(uint32_t, 0x104808f0u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x104808f0u) = (uint8_t)(1u);
 ;
-    XI_GLOBAL(uint32_t, 0x10487034u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10487034u) = (uint8_t)(1u);
 ;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_ebx = in_ebx;
@@ -148,7 +151,7 @@ E_100b29e9:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x100ae3a0u)();
+    t18 = (XiEvent_close_query_menu(0u, t17, 0u, machine_edx, t17, machine_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     *out_edx = t20;

@@ -280,7 +280,7 @@ L_100af65a: ;
 E_100af65a:
     if ((xi_ld32(self + (8)) & 0xff000000u) != 0u) goto L_100af6df;
 E_100af663:
-    if (ecx != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au))) goto L_100af6df;
+    if (ecx != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au))) goto L_100af6df;
 L_100af66e: ;
 E_100af66e:
     *out_esi = in_esi;
@@ -293,11 +293,11 @@ L_100af687: ;
 E_100af687:
     if ((xi_ld32(self + (8)) & 0xff000000u) != 0u) goto L_100af6a6;
 E_100af690:
-    if (ecx != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au))) goto L_100af6a6;
+    if (ecx != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au))) goto L_100af6a6;
 L_100af69b: ;
 E_100af69b:
     *out_esi = in_esi;
-return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10485641u)));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint8_t, 0x10485641u)));
 L_100af6a6: ;
 E_100af6a6:
     *out_esi = in_esi;
@@ -314,9 +314,9 @@ L_100af6c6: ;
 E_100af6c6:
     if ((int32_t)eax >= 32767) goto L_100af6df;
 E_100af6cd:
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u)) != 0u)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u));
+        ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u));
         goto L_100af6e5;
     }
 L_100af6df: ;

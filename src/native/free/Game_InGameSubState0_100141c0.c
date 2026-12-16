@@ -24,7 +24,7 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x103d3cb8u));
         ecx = (XI_GLOBAL(uint32_t, 0x1045666cu));
-        XI_GLOBAL(uint32_t, 0x104568f8u) = (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (8)) + 1u));
+        XI_GLOBAL(uint16_t, 0x104568f8u) = (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (8)) + 1u));
 ;
     }
     *out_edx = in_edx;

@@ -23,7 +23,7 @@ uint32_t eax;
     default: break;
     }
 E_102308e0:
-    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 4u) != 0u) goto L_102308ec;
+    if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 4u) != 0u) goto L_102308ec;
 E_102308e9:
     return in_eax & 0xffffff00u;
 L_102308ec: ;

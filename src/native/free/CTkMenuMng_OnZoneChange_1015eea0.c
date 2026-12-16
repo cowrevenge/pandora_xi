@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x103722d8u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103722d8u)) != 0u)
     {
         edx = in_edx;
         esi = 0x103722f8u;

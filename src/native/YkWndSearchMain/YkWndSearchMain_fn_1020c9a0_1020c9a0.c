@@ -3,8 +3,11 @@
 #include "YkWndSearchMain_fn_1020c9a0_1020c9a0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWndMessage_Knock_101ffc20.h"
+#include "YkWndMessage_Send_P14FFWCaReplyInfoc_101ffa20.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
 #include "YkWndSearchList_YkWndSearchList_open_name_search_1020c390.h"
+#include "YkWndSearchList_YkWndSearchList_wraps_AddMsg_1020c410.h"
 #include "fn_10312031_10312031.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 #include "operator_delete_10311bf0.h"
@@ -237,7 +240,7 @@ E_1020ca65:
                 xi_st32(pnx_sp0 + (-272), (uint32_t)(eax + 4u));
                 *out_edx = t54;
                 xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-260)));
-                t56 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ffc20u)(eax + 4u, t55, t54);
+                t56 = (YkWndMessage_Knock(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), eax + 4u, t55, t54, in_df, eax + 4u, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10663ab8u)), edi, machine_edx, esi, eax + 4u, ebx, edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t57 = machine_edx;
                 eax = t56;
                 edx = t57;
@@ -384,7 +387,7 @@ E_1020cab3:
             xi_st32(pnx_sp0 + (-268), (uint32_t)(eax + 4u));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-260)));
-            t36 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101ffa20u)(eax + 4u, 0u);
+            t36 = (YkWndMessage_Send_P14FFWCaReplyInfoc(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), eax + 4u, 0u, in_df, eax + 4u, ebx, (XI_GLOBAL(uint32_t, 0x10663ab8u)), edi, esi, eax + 4u, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
             t37 = machine_edx;
             eax = t36;
             edx = t37;
@@ -626,7 +629,7 @@ E_1020cb84:
 E_1020cb8e:
             xi_st32(pnx_sp0 + (-264), (uint32_t)(eax + 8u));
             xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-260)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1020c410u)(eax + 8u);
+            YkWndSearchList_YkWndSearchList_wraps_AddMsg(eax + 8u, machine_eax, edx, edx, &pnx_callee_eax);
             t5 = machine_edx;
             edx = t5;
 E_1020cb97:
@@ -642,7 +645,7 @@ E_1020cba2:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-260)));
-            t9 = YkWndSearchList_YkWndSearchList_open_name_search(0u, XI_CAST(struct YkWndSearchList *, (XI_GLOBAL(uint32_t, 0x10664494u))), eax, (XI_GLOBAL(uint32_t, 0x10664494u)), edi, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            t9 = YkWndSearchList_YkWndSearchList_open_name_search(0u, XI_CAST(struct YkWndSearchList *, (XI_GLOBAL(uint32_t, 0x10664494u))), in_df, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), edi, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t10 = machine_edx;
             eax = t9;
             edx = t10;

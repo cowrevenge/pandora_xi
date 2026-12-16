@@ -3,6 +3,8 @@
 #include "CXiSkeletonActor_GetTableEntryByModelKind_100cfb40.h"
 #include "Skel_GetTableAfterBones_10035250.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
 uint32_t CXiSkeletonActor_GetTableEntryByModelKind(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -73,7 +75,7 @@ L_100cfb6a: ;
     t4 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t5 = machine_edx;
     *out_edx = t5;
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t4);
+    t6 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, eax, t4));
     t7 = machine_edx;
     if ((uint8_t)t6 != 0u)
     {
@@ -86,7 +88,7 @@ L_100cfb6a: ;
     t8 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t9 = machine_edx;
     *out_edx = t9;
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t8);
+    t10 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t8, eax, (uint32_t)(uintptr_t)(self), t8));
     t11 = machine_edx;
     if ((uint8_t)t10 == 0u)
     {

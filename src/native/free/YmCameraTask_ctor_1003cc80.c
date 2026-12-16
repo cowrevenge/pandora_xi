@@ -354,7 +354,7 @@ E_1003cf58:
                 ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0))) + (76))))((XI_GLOBAL(uint32_t, 0x1047cf7cu)), t54, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
                 t55 = xi_ld32(self + (196));
                 xi_st32(XI_PTR(unsigned char *, esi * 0x10u + t55 + 0x20u), (uint32_t)(0u));
-                if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u)
+                if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u)
                 {
                     esi = esi * 0x10u + 0x20u;
 E_1003cfc3:

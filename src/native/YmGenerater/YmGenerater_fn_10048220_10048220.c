@@ -2,10 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmGenerater_fn_10048220_10048220.h"
 #include "SqsSePlay_10072290.h"
+#include "YmGenerater_fn_10049570_10049570.h"
 
-void YmGenerater_fn_10048220(uint32_t pnx_entry, struct YmGenerater *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmGenerater_fn_10048220(uint32_t pnx_entry, struct YmGenerater *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[384];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 344;
@@ -571,7 +576,7 @@ E_10048220:
     xi_st32(pnx_sp0 + (-300), (uint32_t)(in_edi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-316), xi_ld32(pnx_sp0 + (-300)));
-    ((uint32_t (*)(void))(uintptr_t)0x10049570u)();
+    YmGenerater_fn_10049570(0u, XI_PTRP(struct YmGenerater *, self), eax, in_ebp, (uint32_t)(uintptr_t)(self), in_edi, edx, esi, in_ebp, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t1 = machine_edx;
     edx = t1;
 E_1004822f:

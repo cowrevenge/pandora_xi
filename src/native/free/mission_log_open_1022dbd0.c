@@ -50,7 +50,7 @@ L_1022dc32: ;
     xi_st32(self + (112), (uint32_t)(9u));
     return;
 L_1022dc3d: ;
-    t3 = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1047fe8eu));
+    t3 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1047fe8eu));
     xi_st32(self + (112), (uint32_t)(t3));
     return;
 }

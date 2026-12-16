@@ -318,19 +318,19 @@ E_10066160:
     xi_st32(pnx_sp0 + (-2200), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-2204), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-2140), (uint32_t)(uintptr_t)(self));
-    if ((XI_GLOBAL(uint32_t, 0x1047bf40u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047bf40u)) & 1u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bf40u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bf40u));
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bf40u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bf40u));
 E_10066178:
         xi_st32(pnx_sp0 + (-2208), (uint32_t)(0x10066790u));
         XI_GLOBAL(uint32_t, 0x1047bf38u) = (uint32_t)(0u);
 ;
-        XI_GLOBAL(uint32_t, 0x1047bf40u) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x1047bf40u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         *out_eax = eax;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(eax | 1u);

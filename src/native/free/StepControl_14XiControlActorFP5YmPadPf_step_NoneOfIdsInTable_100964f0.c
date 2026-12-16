@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100964f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable_100964f0.h"
+#include "Acter_NoneOfIdsInTable_10096270.h"
+#include "Acter_NoneOfIdsInTable_shared_step_1021e670.h"
 #include "CTkDelivery_CTkDelivery_IsOpenDelivery_1012f1a0.h"
 #include "CTkPost_CTkPost_IsOpenPost_1014cff0.h"
 #include "StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable_inner_step_1008b3a0.h"
@@ -42,7 +44,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = menu_fulllog_fn_101cc4f0();
     t2 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u)
+    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
     {
         eax = t1;
         goto L_10096601;
@@ -69,26 +71,26 @@ uint32_t eax;
         goto L_10096601;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (300)) >> 5u;
-    if ((XI_GLOBAL(uint32_t, 0x10482f18u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10482f18u)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f18u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f18u));
         goto L_10096601;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f18u));
-    if ((XI_GLOBAL(uint32_t, 0x10487e49u)) != 0u)
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f18u));
+    if ((XI_GLOBAL(uint8_t, 0x10487e49u)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e49u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e49u));
         goto L_10096601;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e49u));
-    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) != 0u)
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e49u));
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
         goto L_10096601;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10096270u)();
+    t6 = (Acter_NoneOfIdsInTable(eax, ecx, edx, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     if ((uint8_t)t6 == 0u)
@@ -99,14 +101,14 @@ uint32_t eax;
     eax = t6;
     ecx = t7;
     edx = t8;
-    if ((XI_GLOBAL(uint32_t, 0x10482f43u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10482f43u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f43u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f43u));
         goto L_10096601;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0xeu);
+    t9 = Acter_NoneOfIdsInTable_shared_step(0xeu);
     t10 = in_ecx;
     t11 = machine_edx;
     if ((uint8_t)t9 != 0u)
@@ -118,7 +120,7 @@ uint32_t eax;
     edx = t11;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x279u);
+    t12 = Acter_NoneOfIdsInTable_shared_step(0x279u);
     t13 = machine_edx;
     if ((uint8_t)t12 != 0u)
     {

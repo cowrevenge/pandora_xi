@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
 ;
-    XI_GLOBAL(uint32_t, 0x1048a2e4u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1048a2e4u) = (uint8_t)(0u);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(arg1));
     *out_edx = in_edx;

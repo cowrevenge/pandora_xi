@@ -5,9 +5,9 @@
 uint32_t FDtXiGetGmNoticeFile()
 {
 if ((XI_GLOBAL(uint32_t, 0x104e1710u)) == 0u) goto L_1011524c;
-    if ((XI_GLOBAL(uint32_t, 0x104e1716u)) != 0u) goto L_1011524c;
+    if ((XI_GLOBAL(uint16_t, 0x104e1716u)) != 0u) goto L_1011524c;
     if ((XI_GLOBAL(uint32_t, 0x104e1718u)) != 0u) goto L_1011524c;
-    if ((XI_GLOBAL(uint32_t, 0x104e1720u)) == 0u) goto L_1011524c;
+    if ((XI_GLOBAL(uint16_t, 0x104e1720u)) == 0u) goto L_1011524c;
     return 0x1036c168u;
 L_1011524c: ;
     return 0u;

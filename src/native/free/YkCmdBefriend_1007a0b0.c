@@ -26,9 +26,9 @@ uint32_t cf;
     uint32_t t3;
     uint32_t t4;
     if (arg2 != 0u) goto L_1007a0d8;
-    if ((XI_GLOBAL(uint32_t, 0x1047d4c0u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d4c0u)) != 0u)
     {
-        eax = (arg2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d4c0u));
+        eax = (arg2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d4c0u));
         edx = in_edx;
         goto L_1007a148;
     }
@@ -102,7 +102,7 @@ L_1007a12d: ;
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
                     t3 = (YkWndMessage_Send_P14FFWCaReplyInfoc(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), edi, 1u, in_df, eax, ebx, (XI_GLOBAL(uint32_t, 0x10663ab8u)), edi, esi, eax, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
                     t4 = machine_edx;
-                    XI_GLOBAL(uint32_t, 0x1047d4c0u) = (uint8_t)(1u);
+                    XI_GLOBAL(uint8_t, 0x1047d4c0u) = (uint8_t)(1u);
 ;
                     eax = t3;
                     edx = t4;

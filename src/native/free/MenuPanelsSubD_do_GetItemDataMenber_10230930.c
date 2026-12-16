@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230930.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_do_GetItemDataMenber_10230930.h"
+#include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 
-uint32_t MenuPanelsSubD_do_GetItemDataMenber(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t MenuPanelsSubD_do_GetItemDataMenber(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -26,18 +34,18 @@ uint32_t eax;
     default: break;
     }
 E_10230930:
-    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 2u) == 0u)
+    if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 2u) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104807ecu));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104807ecu));
         goto L_1023099a;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104807ecu));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104807ecu));
 E_1023093b:
     if ((uint16_t)arg1 < 0xe000u) goto L_1023099a;
 E_10230946:
     *out_eax = (uint16_t)arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1015b9e0u)((uint16_t)arg1);
+    t1 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), (uint16_t)arg1, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10621808u)), edi, in_edx, in_esi, eax, in_ebp, edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t1 == 0u)
     {
         eax = t1;

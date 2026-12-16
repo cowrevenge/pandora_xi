@@ -213,7 +213,7 @@ E_10144830:
         edx = t6;
         ebx = t4;
 E_10144852:
-        if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+        if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
         {
             ebp = in_ebp;
             edi = in_edi;
@@ -290,15 +290,15 @@ E_10144881:
 E_101448b1:
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(in_ebp));
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(in_edi));
-                if ((XI_GLOBAL(uint32_t, 0x10485640u)) == 0u)
+                if ((XI_GLOBAL(uint8_t, 0x10485640u)) == 0u)
                 {
-                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
                     loc_30 = in_ebp;
                     loc_34 = in_edi;
                 }
                 else
                 {
-                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
 E_101448bc:
                     *out_ecx = ecx;
                     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-52)));
@@ -323,13 +323,13 @@ E_101448d0:
                     edi = 0x80808080u;
 L_101448d5: ;
 E_101448d5:
-                    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-56), (uint32_t)((XI_GLOBAL(uint32_t, 0x10485641u))));
+                    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-56), (uint32_t)((XI_GLOBAL(uint8_t, 0x10485641u))));
                     xi_st32(pnx_sp0 + (-60), (uint32_t)(0x59u));
                     xi_st32(pnx_sp0 + (-64), (uint32_t)(0xau));
                     *out_eax = eax;
                     *out_ecx = ecx;
-                    *out_edx = (XI_GLOBAL(uint32_t, 0x10485641u));
-                    t21 = (XI_GLOBAL(uint32_t, 0x10485641u));
+                    *out_edx = (XI_GLOBAL(uint8_t, 0x10485641u));
+                    t21 = (XI_GLOBAL(uint8_t, 0x10485641u));
                     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
                     t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x59u);
                     t23 = in_ecx;
@@ -633,8 +633,8 @@ E_10144b72:
                     goto L_10144ab6;
                 }
 E_10144b7f:
-                t92 = (XI_GLOBAL(uint32_t, 0x10482f9cu));
-                t93 = (XI_GLOBAL(uint32_t, 0x10482fa2u));
+                t92 = (XI_GLOBAL(uint8_t, 0x10482f9cu));
+                t93 = (XI_GLOBAL(uint16_t, 0x10482fa2u));
                 t94 = xi_ld32(pnx_sp0 + (-52));
                 xi_st16(pnx_sp0 + (-36), (uint16_t)((uint16_t)t93));
                 if ((int32_t)(t92 & 3u) < 0)

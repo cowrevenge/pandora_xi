@@ -17,7 +17,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x10389ec0u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10389ec0u)) == 0u)
     {
         edx = in_edx;
         goto L_10258a00;

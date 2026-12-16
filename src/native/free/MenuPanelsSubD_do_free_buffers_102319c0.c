@@ -42,7 +42,7 @@ uint32_t eax;
         goto L_10231a7c;
     }
 L_102319d5: ;
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         eax = in_eax;
         goto L_10231a7c;

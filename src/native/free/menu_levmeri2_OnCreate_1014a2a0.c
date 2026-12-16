@@ -1,15 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a2a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_levmeri2_OnCreate_1014a2a0.h"
+#include "CTkPersonaMain_menu_bluehelp_101ec220.h"
 #include "menu_levmeri2_OnCreate_inner_step_1014a280.h"
 #include "menu_levmeri2_OnCreate_step_Init_101611a0.h"
+#include "menu_menu_levmeri_1014a650.h"
 #include "player_can_use_item_gate_10097d50.h"
 #include "player_in_mog_house_or_nomad_101cc070.h"
+#include "send_0x0C0_job_points_req_100e4fa0.h"
 
 void menu_levmeri2_OnCreate(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,14 +66,14 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t4 = ((uint32_t (*)(void))(uintptr_t)0x100e4fa0u)();
+            t4 = (send_0x0C0_job_points_req(eax, ecx, edx, &pnx_callee_eax), 0u);
             t5 = machine_edx;
             eax = t4;
             edx = t5;
         }
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ec220u)(0xfffffc19u, 0xfffffc19u, 0u, 0u);
+        t6 = (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0xfffffc19u, 0xfffffc19u, 0u, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_edx), 0u);
         t7 = machine_edx;
         t8 = (XI_GLOBAL(uint32_t, 0x10578428u));
         t9 = (menu_levmeri2_OnCreate_step_Init(XI_CAST(unsigned char *, t8), eax, t8, t7, t7, &pnx_callee_eax, &pnx_callee_edx), 0u);
@@ -108,11 +112,11 @@ L_1014a2fe: ;
         xi_st8(self + (84), (uint8_t)(0u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1014a650u)(0u);
+        (menu_menu_levmeri((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t17 = machine_edx;
         t18 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(XI_PTR(unsigned char *, t18) + (185872), (uint32_t)(0x1014a330u));
-        XI_GLOBAL(uint32_t, 0x1057844cu) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x1057844cu) = (uint8_t)(0u);
 ;
         eax = t18;
         edx = t17;

@@ -149,7 +149,7 @@ E_10205a21:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = party_menu_open_name_search(eax, 0u, 0u, edx, 0u);
+    t4 = party_menu_open_name_search(eax, 0u, 0u, 0u, 0u, edx, 0u);
     t5 = machine_edx;
     *out_edx = t5;
     return;

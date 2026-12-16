@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b5a90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeLoadExtraZone_100b5a90.h"
+#include "XiAtelBuff_fn_10092900_10092900.h"
+#include "XiEvent_XiEvent_reload_zone_globals_100b5c30.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiZone_ResetState_1018b620.h"
 
@@ -52,7 +54,7 @@ E_100b5a9d:
 E_100b5aa9:
     XI_GLOBAL(uint32_t, 0x10489910u) = (uint32_t)(0x12cu);
 ;
-    XI_GLOBAL(uint32_t, 0x104898f9u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x104898f9u) = (uint8_t)(1u);
 ;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_ebx = in_ebx;
@@ -71,14 +73,14 @@ E_100b5ae2:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x100b5c30u)();
+        t2 = (XiEvent_XiEvent_reload_zone_globals(eax, ecx, edx), 0u);
         t3 = machine_edx;
         *out_edx = t3;
     t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         t5 = in_ecx;
         t6 = machine_edx;
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1018b3a0u)(t4);
-        XI_GLOBAL(uint32_t, 0x104898f9u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104898f9u) = (uint8_t)(1u);
 ;
     }
     else
@@ -111,7 +113,7 @@ E_100b5b21:
 E_100b5b27:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t7 = ((uint32_t (*)(void))(uintptr_t)0x10092900u)();
+        t7 = (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, ecx), edx, esi, edx, &pnx_callee_edx), 0u);
         t8 = machine_edx;
         eax = t7;
         edx = t8;
@@ -128,7 +130,7 @@ E_100b5b37:
 ;
     XI_GLOBAL(uint32_t, 0x10489910u) = (uint32_t)(t9 + 1u);
 ;
-    XI_GLOBAL(uint32_t, 0x104898f9u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x104898f9u) = (uint8_t)(1u);
 ;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_ebx = in_ebx;

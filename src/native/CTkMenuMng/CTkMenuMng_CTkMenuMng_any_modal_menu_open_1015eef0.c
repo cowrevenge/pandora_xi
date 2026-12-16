@@ -10,7 +10,7 @@ void CTkMenuMng_CTkMenuMng_any_modal_menu_open(uint32_t *out_eax)
 uint32_t eax;
     uint32_t esi;
     uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x103722d8u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103722d8u)) != 0u)
     {
         esi = 0x103722f8u;
 L_1015eeff: ;

@@ -144,7 +144,7 @@ E_10232090:
     {
 E_102320b0:
         xi_st32(pnx_sp0 + (-420), (uint32_t)(in_edi));
-        t1 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+        t1 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
         xi_st8(pnx_sp0 + (-256), (uint8_t)((uint8_t)t1));
         edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-255));
         eax = 0u;
@@ -238,7 +238,7 @@ E_10232162:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (420), xi_ld32(pnx_sp0 + (-420)));
-        t11 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg1, eax, in_ecx, edi, esi, eax, edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
+        t11 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg1, eax, ebp, ebx, in_ecx, edi, machine_edx, esi, eax, edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
         t12 = in_ecx;
         t13 = machine_edx;
         if ((uint8_t)t11 != 0u)

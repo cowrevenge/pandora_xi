@@ -6,7 +6,7 @@ uint32_t YmMusicServer_IsReading()
 {
 const uint32_t v = (XI_GLOBAL(uint32_t, 0x10463944u));
 
-    XI_GLOBAL(uint32_t, 0x10463909u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
 
     if (v == 0u)

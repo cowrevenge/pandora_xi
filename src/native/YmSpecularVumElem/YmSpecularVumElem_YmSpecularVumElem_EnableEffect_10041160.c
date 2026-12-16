@@ -109,12 +109,12 @@ E_100411b0:
         eax = (eax & 0xffffff00u) | (self->field_0x198);
         loc_8 = t2;
 E_100411c8:
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x1047bc0eu))));
+        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint8_t, 0x1047bc0eu))));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebx));
         t3 = (uint8_t)xi_ld32(pnx_sp0 + (-6));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t3));
         *out_edx = t3;
-        d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x1047bc0eu)) * (double)(int32_t)t3) * (double)(XI_GLOBAL(uint32_t, 0x1032a778u)));
+        d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint8_t, 0x1047bc0eu)) * (double)(int32_t)t3) * (double)(XI_GLOBAL(uint32_t, 0x1032a778u)));
         xi_fpush(pnx_st, pnx_top, d4);
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
         t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

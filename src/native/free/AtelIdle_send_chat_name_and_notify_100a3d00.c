@@ -84,7 +84,7 @@ uint32_t eax;
     }
 E_100a3d00:
     eax = 0x10485bb4u;
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u)));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u)));
 L_100a3d11: ;
 E_100a3d11:
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) == 0u) goto L_100a3d1e;

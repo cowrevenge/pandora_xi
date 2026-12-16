@@ -2,11 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NpcChoiceListMenu_OnKeyDown_1014e410.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
+#include "NpcChoiceListMenu_get_selected_choice_1014e1d0.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "menu_query_fn_1014e0f0_1014e0f0.h"
 
 void NpcChoiceListMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -84,7 +87,7 @@ L_1014e444: ;
     *out_edx = edx;
     t26 = xi_ld16(self + (50));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t27 = ((uint32_t (*)(void))(uintptr_t)0x1014e1d0u)();
+    t27 = (uint32_t)(uintptr_t)((NpcChoiceListMenu_get_selected_choice((uint32_t)(uintptr_t)(self), eax, edi, edx, &pnx_callee_eax), 0u));
     t28 = in_ecx;
     t29 = machine_edx;
     eax = t27;
@@ -105,7 +108,7 @@ L_1014e4fe: ;
     *out_edx = edx;
     return;
 L_1014e45e: ;
-    if ((XI_GLOBAL(uint32_t, 0x10485a70u)) != 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10485a70u)) != 1u)
     {
         *out_eax = (uint32_t)(int16_t)arg1 - 1u;
         *out_edx = edx;
@@ -133,7 +136,7 @@ L_1014e45e: ;
     goto L_1014e4f2;
 L_1014e47e: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1014e0f0u)(edi + 1u, 0u);
+    t17 = (uint32_t)(uintptr_t)(menu_query_fn_1014e0f0((struct menu_query *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi + 1u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u));
     t18 = in_ecx;
     t19 = machine_edx;
     eax = t17;
@@ -142,7 +145,7 @@ L_1014e47e: ;
     goto L_1014e4f2;
 L_1014e48d: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1014e0f0u)(edi - 1u, 0u);
+    t14 = (uint32_t)(uintptr_t)(menu_query_fn_1014e0f0((struct menu_query *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi - 1u, 0u, 0u, 0u, 0u, edi - 1u, 0u, 0u, 0u, 0u, 0u));
     t15 = in_ecx;
     t16 = machine_edx;
     eax = t14;
@@ -151,7 +154,7 @@ L_1014e48d: ;
     goto L_1014e4f2;
 L_1014e49c: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1014e0f0u)(edi + 3u, 1u);
+    t11 = (uint32_t)(uintptr_t)(menu_query_fn_1014e0f0((struct menu_query *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi + 3u, 1u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u));
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;
@@ -160,7 +163,7 @@ L_1014e49c: ;
     goto L_1014e4f2;
 L_1014e4ab: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1014e0f0u)(edi - 3u, 1u);
+    t8 = (uint32_t)(uintptr_t)(menu_query_fn_1014e0f0((struct menu_query *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi - 3u, 1u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u));
     t9 = in_ecx;
     t10 = machine_edx;
     eax = t8;
@@ -170,7 +173,7 @@ L_1014e4ab: ;
 L_1014e4ba: ;
     t4 = ((edx & 0xffff0000u) | (uint16_t)((uint16_t)arg2 + xi_ld16(self + (50)))) - 1u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1014e0f0u)(t4, 1u);
+    t5 = (uint32_t)(uintptr_t)(menu_query_fn_1014e0f0((struct menu_query *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, 1u, 0u, 0u, 0u, t4, 0u, 0u, 0u, 0u, 0u));
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;

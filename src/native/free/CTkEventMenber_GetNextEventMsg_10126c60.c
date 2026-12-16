@@ -178,7 +178,7 @@ E_10126c60:
     xi_st32(pnx_sp0 + (-564), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-568), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-572), (uint32_t)(in_edi));
-    XI_GLOBAL(uint32_t, 0x104e1d50u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x104e1d50u) = (uint8_t)(0u);
 ;
     xi_st32(pnx_sp0 + (-556), (uint32_t)(uintptr_t)(self));
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) != 0u)

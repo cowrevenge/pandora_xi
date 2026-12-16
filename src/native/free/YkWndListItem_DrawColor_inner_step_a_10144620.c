@@ -25,14 +25,14 @@ uint32_t t1;
     t1 = ((uint32_t (*)(void))(uintptr_t)0x10141c40u)();
     t2 = in_ecx;
     t3 = machine_edx;
-    t4 = (t1 & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485641u));
+    t4 = (t1 & 0xffff0000u) | (XI_GLOBAL(uint8_t, 0x10485641u));
     *out_ecx = t2;
     *out_edx = t3;
     t5 = YkWndListItem_DrawColor_inner_step_a_shared_step_a(t4, t1);
     t6 = in_ecx;
     t7 = machine_edx;
     t8 = (YkWndListItem_DrawColor_inner_step_a_shared_step(0u, 0u, 0u, &pnx_callee_eax), 0u);
-    t9 = (uint16_t)t5 + (XI_GLOBAL(uint32_t, 0x105782aeu)) - t8;
+    t9 = (uint16_t)t5 + (XI_GLOBAL(uint16_t, 0x105782aeu)) - t8;
     return t9;
     return 0u;
 }

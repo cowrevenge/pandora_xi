@@ -108,10 +108,10 @@ uint32_t eax;
         t12 = (XI_GLOBAL(uint32_t, 0x10578184u));
         xi_st8(pnx_sp0 + (-9), (uint8_t)((uint8_t)t10));
         t13 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t12), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi);
-        if ((uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x106218eeu)) == 0u)
+        if ((uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x106218eeu)) == 0u)
         {
             eax = t13;
-            ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x106218eeu));
+            ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x106218eeu));
             edx = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
             ebx = (in_ebx & 0xffffff00u) | (uint8_t)t2;
             ebp = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6));
@@ -119,7 +119,7 @@ uint32_t eax;
             goto L_101a4f66;
         }
         eax = t13;
-        ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x106218eeu));
+        ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x106218eeu));
         edx = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
         ebx = (in_ebx & 0xffffff00u) | (uint8_t)t2;
         ebp = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6));

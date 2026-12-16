@@ -453,7 +453,7 @@ E_1002b753:
     eax = t11;
     edx = t12;
 E_1002b765:
-    if ((XI_GLOBAL(uint32_t, 0x10457460u)) != 0u) goto L_1002b776;
+    if ((XI_GLOBAL(uint8_t, 0x10457460u)) != 0u) goto L_1002b776;
 E_1002b76d:
     if (xi_ld8(self + (184)) == 1u) goto L_1002b7e3;
 L_1002b776: ;
@@ -632,7 +632,7 @@ E_1002b94e:
         eax = t45;
         edx = t46;
 E_1002b955:
-        if ((XI_GLOBAL(uint32_t, 0x104570fcu)) != 0u)
+        if ((XI_GLOBAL(uint8_t, 0x104570fcu)) != 0u)
         {
 E_1002b961:
             *out_eax = eax;
@@ -724,7 +724,7 @@ E_1002ba0e:
             edx = t65;
         }
 E_1002ba17:
-        if ((XI_GLOBAL(uint32_t, 0x104572b0u)) != 0u)
+        if ((XI_GLOBAL(uint8_t, 0x104572b0u)) != 0u)
         {
 E_1002ba23:
             xi_st32(pnx_sp0 + (-144), (uint32_t)(0x10457468u));
@@ -827,7 +827,7 @@ E_1002bb0c:
             edx = t82;
         }
 E_1002bb15:
-        if ((XI_GLOBAL(uint32_t, 0x10457460u)) == 0u)
+        if ((XI_GLOBAL(uint8_t, 0x10457460u)) == 0u)
         {
 E_1002bb1d:
             if (xi_ld8(self + (184)) == 1u)

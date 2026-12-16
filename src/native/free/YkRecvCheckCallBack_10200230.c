@@ -16,7 +16,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(0u);
 ;
     if (arg3 != 0u)
     {

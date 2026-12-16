@@ -14,15 +14,15 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     t1 = NetCellFont_MapCode1BTo54(arg1);
     t2 = in_ecx;
-    if ((XI_GLOBAL(uint32_t, 0x1036e6e8u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1036e6e8u)) == 0u)
     {
         eax = t1;
-        ecx = (t2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036e6e8u));
+        ecx = (t2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036e6e8u));
         edx = 0u;
         goto L_1012a289;
     }
     eax = t1;
-    ecx = (t2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036e6e8u));
+    ecx = (t2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036e6e8u));
     edx = 0u;
 L_1012a279: ;
     if ((uint8_t)ecx == (uint8_t)eax) goto L_1012a289;

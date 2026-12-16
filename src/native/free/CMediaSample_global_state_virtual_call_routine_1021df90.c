@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021df90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMediaSample_global_state_virtual_call_routine_1021df90.h"
+#include "CBaseVideoRenderer_dtor_1025fe30.h"
 
 void CMediaSample_global_state_virtual_call_routine(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -44,10 +45,10 @@ L_1021dfc8: ;
         esi = esi + 4u;
         goto L_1021dfc8;
     }
-    XI_GLOBAL(uint32_t, 0x10666e80u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10666e80u) = (uint8_t)(0u);
 ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025fe30u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
+    CBaseVideoRenderer_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx); return;
     return;
 }

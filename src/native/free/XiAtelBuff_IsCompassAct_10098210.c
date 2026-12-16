@@ -64,8 +64,8 @@ L_10098292: ;
         goto L_100982b5;
     }
     ebx = esi >> 7u;
-    if ((XI_GLOBAL(uint32_t, 0x104807f5u)) == 0u) goto L_100982b5;
-    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104807f5u));
+    if ((XI_GLOBAL(uint8_t, 0x104807f5u)) == 0u) goto L_100982b5;
+    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104807f5u));
     if ((esi & 0x20000u) == 0u) goto L_100982d1;
     return eax & 0xffffff00u;
 L_100982b5: ;
@@ -82,7 +82,7 @@ L_100982d1: ;
     if ((uint8_t)eax == 2u) goto L_100982d9;
     if ((uint8_t)eax != 7u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_100982e9;
     }
 L_100982d9: ;

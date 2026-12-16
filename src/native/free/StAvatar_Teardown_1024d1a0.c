@@ -8,6 +8,7 @@
 #include "StAvatar_SetPending_1024d5e0.h"
 #include "StAvatar_SetStopped_102506e0.h"
 #include "StAvatar_SetTableValues_1024d4c0.h"
+#include "YmMusicLoadTask_ctor_10037960.h"
 
 uint32_t StAvatar_Teardown(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -221,7 +222,7 @@ E_1024d250:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
-    t22 = ((uint32_t (*)(void))(uintptr_t)0x10037960u)();
+    t22 = (YmMusicLoadTask_ctor(0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t23 = in_ecx;
     t24 = in_edx;
     eax = t22;

@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204770.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartySolo1_fn_10204770_10204770.h"
+#include "AllianceList2Menu_do_GetButtonLocate_10204793.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
 void YkWndPartySolo1_fn_10204770(uint32_t pnx_entry, struct YkWndPartySolo1 *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -22,12 +26,12 @@ uint32_t eax;
     default: break;
     }
 E_10204770:
-    if ((XI_GLOBAL(uint32_t, 0x106643a2u)) != 0xfu)
+    if ((XI_GLOBAL(uint8_t, 0x106643a2u)) != 0xfu)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643a2u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643a2u));
         goto L_10010204793;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643a2u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643a2u));
 E_1020477f:
     *out_eax = eax;
     *out_edx = in_edx;
@@ -46,5 +50,5 @@ E_10010204793:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     *out_edi = (uint32_t)(uintptr_t)(self);
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10204793u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    AllianceList2Menu_do_GetButtonLocate(0u, 0u, eax, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, 0u, eax, 0u, 0u, in_edx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 }

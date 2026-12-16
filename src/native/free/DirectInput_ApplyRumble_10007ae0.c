@@ -116,12 +116,12 @@ E_10007cd0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
-    if ((XI_GLOBAL(uint32_t, 0x10455c39u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10455c39u)) == 0u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_10007e0f;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10455c39u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c39u));
 E_10007ce4:
     XI_GLOBAL(uint32_t, 0x10455c2cu) = (uint32_t)(0u);
 ;

@@ -56,7 +56,7 @@ L_102300ee: ;
     t4 = machine_edx;
     t5 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103869d0u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x103869d0u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = xi_ld32(self + (48));
-    (KaListBox_KaListBox_do_free_buffers_wrapper(XI_CAST(struct KaListBox *, (XI_GLOBAL(uint32_t, 0x10668ed0u))), t6), 0u);
+    (KaListBox_KaListBox_do_free_buffers_wrapper(XI_CAST(struct KaListBox *, (XI_GLOBAL(uint32_t, 0x10668ed0u))), t6, eax, 0u, 0u, 0u, edx, 0u), 0u);
     return;
 L_10230122: ;
     if ((uint16_t)arg1 != 6u) goto L_10230149;

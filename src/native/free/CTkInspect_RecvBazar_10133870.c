@@ -32,7 +32,7 @@ uint32_t eax;
     eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t1 * 4u));
     edx = t2;
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (296));
-    XI_GLOBAL(uint32_t, 0x105781c0u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x105781c0u) = (uint8_t)(1u);
 ;
     if (t3 >> 9u & 1u)
     {
@@ -41,10 +41,10 @@ uint32_t eax;
     }
     eax = t3 >> 9u;
 L_10133894: ;
-    XI_GLOBAL(uint32_t, 0x105781c0u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x105781c0u) = (uint8_t)(0u);
 ;
 L_1013389b: ;
-    XI_GLOBAL(uint32_t, 0x105781c1u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x105781c1u) = (uint8_t)(1u);
 ;
     if ((xi_ld8(XI_PTR(unsigned char *, arg3) + (127)) & 2u) != 0u)
     {

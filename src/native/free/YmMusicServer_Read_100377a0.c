@@ -3,6 +3,8 @@
 #include "YmMusicServer_Read_100377a0.h"
 #include "CMoTask_Constructor_10074740.h"
 #include "FsShortcutConfigMenu_OnInitialUpdatePrimitive_shared_step_102455a0.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "glow_tasks_walk_100749b0.h"
 
 uint32_t YmMusicServer_Read(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -34,7 +36,7 @@ uint32_t eax;
     if (arg8 == 0u)
     {
         eax = arg8;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = 5u;
         ebx = in_ebx & 0xffffff00u;
     }
@@ -43,7 +45,7 @@ uint32_t eax;
         if (arg8 == 1u)
         {
             eax = arg8 - 1u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = arg9;
             ebx = (in_ebx & 0xffffff00u) | 1u;
         }
@@ -52,7 +54,7 @@ uint32_t eax;
             if (arg8 != 2u)
             {
                 eax = arg8 - 2u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = 0u;
                 ebx = in_ebx & 0xffffff00u;
             }
@@ -117,9 +119,9 @@ L_100377f4: ;
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x5cu, 4u);
         t8 = in_edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+        t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, &pnx_callee_edx), 0u);
         t10 = in_edx;
-        XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t7 == 0u)
         {
@@ -165,7 +167,7 @@ L_100377f4: ;
             xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));
             *out_eax = arg6;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(5u);
+            t13 = (glow_tasks_walk(esi, 5u, eax, esi, edi, edx, esi), 0u);
             eax = t13;
         }
     }

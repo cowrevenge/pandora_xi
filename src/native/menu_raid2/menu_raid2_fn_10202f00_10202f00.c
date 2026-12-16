@@ -107,23 +107,23 @@ E_10202f57:
             t4 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, 1u, t3, &pnx_callee_edx), 0u);
             t5 = in_ecx;
             t6 = machine_edx;
-            if ((XI_GLOBAL(uint32_t, 0x106643f0u)) == 0u)
+            if ((XI_GLOBAL(uint8_t, 0x106643f0u)) == 0u)
             {
-                eax = (t4 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643f0u));
+                eax = (t4 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643f0u));
                 ecx = t5;
                 edx = t6;
 E_10202f85:
-                if ((XI_GLOBAL(uint32_t, 0x106643f1u)) == 0u)
+                if ((XI_GLOBAL(uint8_t, 0x106643f1u)) == 0u)
                 {
-                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643f1u));
+                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643f1u));
                 }
                 else
                 {
-                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643f1u));
+                    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643f1u));
 E_10202f8e:
-                    if ((XI_GLOBAL(uint32_t, 0x106643f2u)) == 0u)
+                    if ((XI_GLOBAL(uint8_t, 0x106643f2u)) == 0u)
                     {
-                        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643f2u));
+                        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643f2u));
                     }
                     else
                     {

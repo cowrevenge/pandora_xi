@@ -4,6 +4,6 @@
 
 void event_set_entity_render_flag(uint32_t param)
 {
-XI_GLOBAL(uint32_t, 0x10487ef5u) = (uint8_t)((uint8_t)param);
+XI_GLOBAL(uint8_t, 0x10487ef5u) = (uint8_t)((uint8_t)param);
 ;
 }

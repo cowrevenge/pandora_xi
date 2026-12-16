@@ -82,7 +82,7 @@ E_103230c2:
 
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))))(0x103230e0u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
 E_103230cf:
-    t8 = (XI_GLOBAL(uint32_t, 0x109b2a34u));
+    t8 = (XI_GLOBAL(uint8_t, 0x109b2a34u));
     if ((t8 & 4u) == 0u)
     {
 E_103230d8:

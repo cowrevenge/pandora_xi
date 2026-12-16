@@ -6,6 +6,7 @@
 #include "KaMenuAbility_set_list_count_and_cursor_102256f0.h"
 #include "Scene_GetTableValue_1025b580.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
+#include "YkCommon_Init_101c8260.h"
 #include "file_buffer_alloc_and_read_101c8290.h"
 #include "file_read_whole_now_101c8380.h"
 #include "operator_delete_10311bf0.h"
@@ -119,7 +120,7 @@ E_10225998:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t9 = ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
+            t9 = (YkCommon_Init(eax, eax, 0u, 0u, eax, 0u, edx, 0u, &pnx_callee_eax), 0u);
             t10 = machine_edx;
             eax = t9;
             edx = t10;
@@ -160,7 +161,7 @@ E_102259a6:
         eax = (t20 & 0xffffff00u) | (uint8_t)arg1;
         edx = t22;
 E_102259f1:
-        XI_GLOBAL(uint32_t, 0x1066716eu) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x1066716eu) = (uint8_t)(0u);
 ;
         XI_GLOBAL(uint32_t, 0x10666eacu) = (uint32_t)(0u);
 ;
@@ -176,7 +177,7 @@ E_10225a12:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t23 = (KaMenuAbility_category_is_loaded(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t24 = xi_ld16(XI_PTR(unsigned char *, 0x10666eacu + (XI_GLOBAL(uint32_t, 0x1066716eu)) * 2u));
+    t24 = xi_ld16(XI_PTR(unsigned char *, 0x10666eacu + (XI_GLOBAL(uint8_t, 0x1066716eu)) * 2u));
     (KaMenuAbility_set_list_count_and_cursor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t24, (uint8_t)t23, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_esi = in_esi;
     return;

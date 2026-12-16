@@ -5,7 +5,7 @@
 uint32_t EventLock(uint32_t param, uint32_t in_eax)
 {
 const uint8_t al = (uint8_t)param;
-    XI_GLOBAL(uint32_t, 0x104e1c3eu) = (uint8_t)(al);
+    XI_GLOBAL(uint8_t, 0x104e1c3eu) = (uint8_t)(al);
 ;
     return ((in_eax & 0xFFFFFF00u) | al);
     return 0u;

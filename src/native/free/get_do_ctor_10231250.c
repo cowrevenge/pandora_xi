@@ -1,12 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10231250.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "get_do_ctor_10231250.h"
+#include "KaBuffEntry_ctor_10233250.h"
 #include "KaBuffEntry_do_GetTableEntry_10233280.h"
 #include "KaBuffEntry_dtor_10233240.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_102308e0.h"
 #include "MenuPanelsSubD_do_GetItemDataMenber_10230930.h"
 
-void get_do_ctor(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void get_do_ctor(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -46,7 +47,7 @@ uint32_t eax;
     *out_eax = arg4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-28)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10233250u)(arg2, arg4);
+    t1 = (KaBuffEntry_ctor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), arg2, arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), edx, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint16_t)arg3 >= 0xf200u)
@@ -82,7 +83,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t7 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg3, eax, in_ecx, in_edi, esi, eax, in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
+    t7 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg3, eax, in_ebp, in_ebx, in_ecx, in_edi, machine_edx, esi, eax, in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
     t8 = machine_edx;
     if ((uint8_t)t7 == 0u)
     {

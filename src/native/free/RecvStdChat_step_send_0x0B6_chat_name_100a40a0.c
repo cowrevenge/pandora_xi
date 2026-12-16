@@ -42,8 +42,8 @@ uint32_t eax;
     default: break;
     }
 E_100a40a0:
-    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) == 0u) goto L_100a40c8;
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) == 0u) goto L_100a40c8;
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
 E_100a40a9:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);

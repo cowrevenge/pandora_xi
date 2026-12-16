@@ -74,7 +74,7 @@ double d13;
     CTkMenuMng_fn_101602c0(XI_CAST(struct CTkMenuMng *, 0x10621838u), 1u, &pnx_callee_st, &pnx_callee_top, 0u);
     t12 = in_ecx;
     d13 = xi_fpop(pnx_st, pnx_top);
-    t14 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
+    t14 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t14));
     t15 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t15));

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10206350.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyJoin_OnDrawCalc_10206350.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 
 void YkWndPartyJoin_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -75,9 +76,9 @@ E_1020636b:
             eax = (eax & 0xffffff00u) | xi_ld8(self + (36));
 E_10206372:
             xi_st32(pnx_sp0 + (-140), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
-            if ((XI_GLOBAL(uint32_t, 0x106643a7u)) == 0u)
+            if ((XI_GLOBAL(uint8_t, 0x106643a7u)) == 0u)
             {
-                eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643a7u));
+                eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643a7u));
 E_10206390:
                 xi_st32(pnx_sp0 + (-144), (uint32_t)(1u));
                 xi_st32(pnx_sp0 + (-148), (uint32_t)(0xau));
@@ -95,7 +96,7 @@ E_10206390:
             }
             else
             {
-                eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643a7u));
+                eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643a7u));
 E_1020637c:
                 xi_st32(pnx_sp0 + (-144), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-148), (uint32_t)(0xau));
@@ -121,7 +122,7 @@ E_102063a2:
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
             xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-136)));
-            t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), 1u);
+            t7 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
             t8 = in_edx;
             xi_st8(self + (36), (uint8_t)(1u));
             eax = t7;

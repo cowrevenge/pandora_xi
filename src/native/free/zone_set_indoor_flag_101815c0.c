@@ -5,7 +5,7 @@
 uint32_t zone_set_indoor_flag(uint32_t eax_in, uint32_t param)
 {
 const uint8_t al = (uint8_t)param;
-    XI_GLOBAL(uint32_t, 0x1065CA30u) = (uint8_t)(al);
+    XI_GLOBAL(uint8_t, 0x1065CA30u) = (uint8_t)(al);
 ;
 
     return (eax_in & 0xFFFFFF00u) | (uint32_t)al;

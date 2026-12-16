@@ -4,6 +4,6 @@
 
 void cmdf_COM_STATUSOFF(uint32_t param)
 {
-XI_GLOBAL(uint32_t, 0x1047d3fcu) = (uint16_t)((uint16_t)param);
+XI_GLOBAL(uint16_t, 0x1047d3fcu) = (uint16_t)((uint16_t)param);
 ;
 }

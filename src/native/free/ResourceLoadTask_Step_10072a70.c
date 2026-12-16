@@ -4,9 +4,12 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "MeshResourceMng_ResolveTree_10073430.h"
+#include "TextInputFiles_FileMngFindFileNumKind1_101c4a10.h"
 #include "XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step_101c4ad0.h"
 #include "XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step_a_101c4bc0.h"
+#include "XiFileManager_readFile_101c46d0.h"
 #include "XiFileStat_ctor_101be260.h"
+#include "YmResourceFile_fn_10074180_10074180.h"
 #include "YmResourceFile_fn_10074280_10074280.h"
 
 void ResourceLoadTask_Step(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -148,7 +151,7 @@ L_10072c16: ;
 E_10072c16:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10074180u)(loc_10);
+    t40 = (YmResourceFile_fn_10074180(0u, XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), loc_10, eax, (XI_GLOBAL(uint32_t, 0x1047d128u)), edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = t40;
     loc_4 = xi_ld32(pnx_sp0 + (-4));
     loc_8 = xi_ld32(pnx_sp0 + (-8));
@@ -183,7 +186,7 @@ E_10072a9c:
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c4a10u)(t1, 0u, 0u);
+    t3 = (TextInputFiles_FileMngFindFileNumKind1(eax, t2, edx), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if ((uint8_t)t3 != 0u)
@@ -344,7 +347,7 @@ E_10072b72:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c46d0u)(t22, eax, edi, 0u);
+    t23 = (XiFileManager_readFile(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
     t24 = machine_edx;
     if ((int32_t)t23 < 0)
     {
@@ -369,7 +372,7 @@ E_10072b9b:
         xi_st32(pnx_sp0 + (-16), (uint32_t)(eax));
         *out_edx = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10074180u)(eax);
+        (YmResourceFile_fn_10074180(0u, XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), eax, eax, (XI_GLOBAL(uint32_t, 0x1047d128u)), edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t27 = machine_edx;
         edx = t27;
     }

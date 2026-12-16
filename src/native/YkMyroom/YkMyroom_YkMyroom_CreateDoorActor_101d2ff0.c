@@ -4,6 +4,8 @@
 #include "XiDoorActor_SetDoor_100acba0.h"
 #include "XiDoorActor_XiDoorActor_get_door_position_100ad010.h"
 #include "XiDoorActor_ctor_100ac8e0.h"
+#include "YkMyroom_YkMyroom_ReleaseObject38_101d30b0.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 #include "fn_10026e90_10026e90.h"
 
 void YkMyroom_YkMyroom_CreateDoorActor(uint32_t pnx_entry, struct YkMyroom *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -56,9 +58,9 @@ E_101d2ff0:
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x894u, 4u);
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
     t4 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
     {
@@ -98,7 +100,7 @@ E_101d3027:
     edx = t8;
 E_101d3051:
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(void))(uintptr_t)0x101d30b0u)();
+    (YkMyroom_YkMyroom_ReleaseObject38((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     return;

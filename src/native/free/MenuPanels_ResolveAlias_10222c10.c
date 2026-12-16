@@ -12,17 +12,17 @@ uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
 
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         eax = arg1;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
         if ((XI_GLOBAL(uint32_t, 0x1066714cu)) == 0u)
         {
             eax = arg1;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {

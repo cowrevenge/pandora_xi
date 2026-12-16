@@ -81,7 +81,7 @@ L_10083108: ;
     }
     eax = t4;
     edx = t5;
-    if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u) goto L_1008315e;
+    if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u) goto L_1008315e;
     return eax & 0xffffff00u;
 L_1008315e: ;
     t6 = xi_ld32(self + (120));

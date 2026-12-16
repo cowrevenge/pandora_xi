@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e2e90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cmbhwin_fn_101e2e90_101e2e90.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_101e27d0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
@@ -74,7 +75,7 @@ uint32_t eax;
         t5 = machine_edx;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t4, 2u);
+        t6 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
         t7 = machine_edx;
         eax = t6;
         edx = t7;
@@ -175,7 +176,7 @@ L_101e2f3d: ;
             }
             t26 = (XI_GLOBAL(uint32_t, 0x106634acu));
             t27 = (XI_GLOBAL(uint32_t, 0x106634dcu));
-            t28 = (XI_GLOBAL(uint32_t, 0x106634dau));
+            t28 = (XI_GLOBAL(uint8_t, 0x106634dau));
             xi_st8(XI_PTR(unsigned char *, t26) + (20), (uint8_t)((uint8_t)t28));
             xi_st16(XI_PTR(unsigned char *, t26) + (32), (uint16_t)((uint16_t)t27));
             self->field_0x10 = (uint8_t)(0u);

@@ -3,15 +3,23 @@
 #include "EquipSetMenuSubA_OnKeyDown_101a8190.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "EquipSetMenuSubA_OnKeyDown_inner_step_101a8a40.h"
+#include "EquipSetMenuSubA_OnKeyDown_shared_step_101a8a60.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_Open_10134d90.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_get_set_entry_101a70a0.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_101a7440.h"
 #include "EquipSetMenuSubA_do_player_can_use_item_gate_101a7df0.h"
+#include "EquipSetMenuSubA_do_player_can_use_item_gate_a_101a7af0.h"
+#include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void EquipSetMenuSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void EquipSetMenuSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -136,7 +144,7 @@ L_101a81d0: ;
     t55 = xi_ld32(self + (20));
     t56 = xi_ld8(XI_PTR(unsigned char *, t53) + (32));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t57 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a8a60u)(t54);
+    t57 = EquipSetMenuSubA_OnKeyDown_shared_step(XI_CAST(unsigned char *, t55), t54, edx, edx, &pnx_callee_edx);
     t58 = in_ecx;
     t59 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
@@ -213,7 +221,7 @@ L_101a824f: ;
 L_101a828a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-8)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10210e30u)(loc_24, loc_20, loc_1c, 0u, 0u, 1u, 0u);
+    t36 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), loc_24, loc_20, loc_1c, 0u, 0u, 1u, 0u, 0u, cf, 0u, 0u, 0u, 0u, edx, 0u, of, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     t37 = machine_edx;
     eax = t36;
     edx = t37;
@@ -258,7 +266,7 @@ L_101a8327: ;
     t10 = ((((uint32_t)(int16_t)arg2 - 1u & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627ccu))) + (36))) * 0x14u & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627ccu))) + (32)) + (uint16_t)((((uint32_t)(int16_t)arg2 - 1u & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627ccu))) + (36))) * 0x14u));
     *out_edx = t10;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101a7af0u)(t10, 1u);
+    EquipSetMenuSubA_do_player_can_use_item_gate_a(0u, t10, 1u, in_df, eax, in_ebp, in_ebx, in_ecx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t11 = machine_edx;
     t12 = xi_ld32(self + (8));
     *out_edx = t11;
@@ -270,7 +278,7 @@ L_101a835c: ;
     t5 = ((((uint32_t)(int16_t)arg2 - 1u & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627ccu))) + (36))) * 0x14u & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627ccu))) + (32)) + (uint16_t)((((uint32_t)(int16_t)arg2 - 1u & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627ccu))) + (36))) * 0x14u));
     *out_edx = t5;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101a7df0u)(t5, 1u);
+    EquipSetMenuSubA_do_player_can_use_item_gate(0u, t5, 1u, in_af, cf, in_df, eax, in_ebp, in_ebx, in_ecx, in_edi, edx, in_esi, of, in_pf, in_sf, in_zf, eax, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = machine_edx;
     t7 = xi_ld32(self + (8));
     *out_edx = t6;

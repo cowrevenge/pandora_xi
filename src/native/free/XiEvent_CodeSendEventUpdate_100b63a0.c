@@ -30,7 +30,7 @@ uint32_t eax;
     if (eax == 1u)
     {
         eax = eax - 1u;
-        if ((XI_GLOBAL(uint32_t, 0x104855a8u)) == 0u)
+        if ((XI_GLOBAL(uint8_t, 0x104855a8u)) == 0u)
         {
             xi_st16(self + (598), (uint16_t)((uint16_t)(ecx + 2u)));
         }
@@ -43,7 +43,7 @@ L_100b63e2: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = SendPendingTag(ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t3 == 0u) goto L_100b63d8;
-    XI_GLOBAL(uint32_t, 0x104855a8u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x104855a8u) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));
     return;

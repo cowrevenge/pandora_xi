@@ -7,12 +7,12 @@ uint32_t CTkMenuWind_find_shortcut_key(uint32_t arg1, uint32_t in_eax)
 uint32_t eax;
     uint32_t ecx;
 
-    if ((XI_GLOBAL(uint32_t, 0x1036ff98u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1036ff98u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036ff98u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036ff98u));
         goto L_101403bf;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036ff98u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036ff98u));
     ecx = 0u;
 L_101403af: ;
     if ((uint8_t)eax == (uint8_t)arg1) goto L_101403c2;

@@ -252,8 +252,8 @@ E_1011ea4f:
 E_1011ea9c:
     t21 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
     t22 = (XI_GLOBAL(uint32_t, 0x106218b4u));
-    t23 = (XI_GLOBAL(uint32_t, 0x106218bau));
-    t24 = (XI_GLOBAL(uint32_t, 0x106218b6u));
+    t23 = (XI_GLOBAL(uint16_t, 0x106218bau));
+    t24 = (XI_GLOBAL(uint16_t, 0x106218b6u));
     arg_0x4 = (uint32_t)(t21);
     t25 = (uint32_t)(int16_t)(t23 - t24);
     d26 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));

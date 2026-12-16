@@ -93,7 +93,7 @@ E_10134581:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t11 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t10, 0u, (XI_GLOBAL(uint32_t, 0x10664508u)), edi, edx, 0u, 0u), 0u);
     t12 = in_edx;
-    XI_GLOBAL(uint32_t, 0x105781c1u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x105781c1u) = (uint8_t)(0u);
 ;
     *out_esi = in_esi;
     *out_edi = in_edi;

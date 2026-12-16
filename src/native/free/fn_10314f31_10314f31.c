@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10314f31.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_10314f31_10314f31.h"
+#include "free_loctotime_t_10319c9b_10319c9b.h"
 
-void fn_10314f31(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void fn_10314f31(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[308];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 268;
@@ -77,19 +84,19 @@ E_10314f44:
     ecx = t4;
     edx = t5;
 E_10314f4e:
-    if (xi_ld16(pnx_sp0 + (-26)) != (XI_GLOBAL(uint32_t, 0x109b26bau))) goto L_10314f96;
+    if (xi_ld16(pnx_sp0 + (-26)) != (XI_GLOBAL(uint16_t, 0x109b26bau))) goto L_10314f96;
     eax = (eax & 0xffff0000u) | xi_ld16(pnx_sp0 + (-26));
 E_10314f5b:
-    if (xi_ld16(pnx_sp0 + (-28)) != (XI_GLOBAL(uint32_t, 0x109b26b8u))) goto L_10314f96;
+    if (xi_ld16(pnx_sp0 + (-28)) != (XI_GLOBAL(uint16_t, 0x109b26b8u))) goto L_10314f96;
     eax = (eax & 0xffff0000u) | xi_ld16(pnx_sp0 + (-28));
 E_10314f68:
-    if (xi_ld16(pnx_sp0 + (-30)) != (XI_GLOBAL(uint32_t, 0x109b26b6u))) goto L_10314f96;
+    if (xi_ld16(pnx_sp0 + (-30)) != (XI_GLOBAL(uint16_t, 0x109b26b6u))) goto L_10314f96;
     eax = (eax & 0xffff0000u) | xi_ld16(pnx_sp0 + (-30));
 E_10314f75:
-    if (xi_ld16(pnx_sp0 + (-34)) != (XI_GLOBAL(uint32_t, 0x109b26b2u))) goto L_10314f96;
+    if (xi_ld16(pnx_sp0 + (-34)) != (XI_GLOBAL(uint16_t, 0x109b26b2u))) goto L_10314f96;
     eax = (eax & 0xffff0000u) | xi_ld16(pnx_sp0 + (-34));
 E_10314f82:
-    if (xi_ld16(pnx_sp0 + (-36)) != (XI_GLOBAL(uint32_t, 0x109b26b0u))) goto L_10314f96;
+    if (xi_ld16(pnx_sp0 + (-36)) != (XI_GLOBAL(uint16_t, 0x109b26b0u))) goto L_10314f96;
 E_10314f8f:
     eax = (XI_GLOBAL(uint32_t, 0x109b26a8u));
 L_10314fdb: ;
@@ -108,7 +115,7 @@ E_10314fdb:
     t14 = xi_ld16(pnx_sp0 + (-20));
     xi_st32(pnx_sp0 + (-236), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-208)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10319c9bu)(t14, t13, t12, t11, t10, t9, eax);
+    t15 = free_loctotime_t_10319c9b(0u, XI_CAST(unsigned char *, ecx), t14, t13, t12, t11, t10, t9, eax, in_ebp, in_ebx, ecx, edi, edx, esi, in_ebx, edi, edx, esi, t14, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t15;
 E_10314fff:
     if (arg1 != 0u)

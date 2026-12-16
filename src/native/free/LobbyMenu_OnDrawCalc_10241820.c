@@ -3,6 +3,7 @@
 #include "LobbyMenu_OnDrawCalc_10241820.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
 
 void LobbyMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -33,14 +34,14 @@ uint32_t eax;
     uint32_t t9;
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
-    if ((XI_GLOBAL(uint32_t, 0x10669090u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10669090u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10669090u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669090u));
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10669090u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669090u));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0xffffffffu));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(4u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0x9bu));
@@ -80,7 +81,7 @@ L_1024188d: ;
         {
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t6 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
+            t6 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), eax, machine_edx, &pnx_callee_eax), 0u);
             t7 = machine_edx;
             if ((uint8_t)t6 == 0u)
             {

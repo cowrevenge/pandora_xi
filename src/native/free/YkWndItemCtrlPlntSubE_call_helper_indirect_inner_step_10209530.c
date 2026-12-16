@@ -12,7 +12,8 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    ecx = (uint32_t)(uintptr_t)(self);
+
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = arg1 + 0xcu;
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u);
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu);

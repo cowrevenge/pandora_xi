@@ -3,6 +3,7 @@
 #include "XiSkeletonActor_XiSkeletonActor_Create_100d4330.h"
 #include "CXiSkeletonActor_LoadSkeletonSync_100d2f60.h"
 #include "XiSkeletonActor_fn_100d7020_100d7020.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 
 uint32_t XiSkeletonActor_XiSkeletonActor_Create(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -106,9 +107,9 @@ E_100d4369:
     t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x48u, 4u);
     t7 = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, &pnx_callee_edx), 0u);
     t9 = in_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t6 == 0u)
     {

@@ -9,7 +9,7 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
 
-    if ((XI_GLOBAL(uint32_t, 0x103821f5u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103821f5u)) == 0u)
     {
         eax = 0u;
     }

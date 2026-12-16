@@ -4,6 +4,7 @@
 #include "CPtoLCID_103154e6.h"
 #include "free_lock_1031d016_1031d016.h"
 #include "free_unlock_1031d077_1031d077.h"
+#include "getSystemCP_1031549c.h"
 #include "setSBCS_10315519.h"
 #include "setSBUpLow_10315542.h"
 
@@ -107,7 +108,7 @@ E_103152ef:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t4));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031549cu)(t4);
+    t5 = getSystemCP(XI_CAST(unsigned char *, t4), t4, edx);
     t6 = machine_edx;
     t7 = (XI_GLOBAL(uint32_t, 0x109f9440u));
     arg_0x4 = (uint32_t)(t5);

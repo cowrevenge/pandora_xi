@@ -8,6 +8,7 @@
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_10105930.h"
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_step__isctype_10105de0.h"
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_step__isctype_a_10105bd0.h"
+#include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_step__isctype_b_10105ab0.h"
 #include "free_isctype_10315180_10315180.h"
 
 uint32_t FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -285,7 +286,7 @@ L_1010586c: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg5));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10105ab0u)(arg4, arg5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+    t2 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_step__isctype_b(XI_CAST(unsigned char *, arg2 & 0x1fu), arg4, arg5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), arg4, ebp, ebx, arg2 & 0x1fu, 0u, in_edx, esi, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     if ((int32_t)t2 >= 0)
     {
         ecx = t2;

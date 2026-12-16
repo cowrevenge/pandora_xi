@@ -9,13 +9,13 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
-    if ((XI_GLOBAL(uint32_t, 0x1036f118u)) == 0xffu)
+    if ((XI_GLOBAL(uint8_t, 0x1036f118u)) == 0xffu)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036f118u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036f118u));
         edx = in_edx;
         goto L_1012a32e;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036f118u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036f118u));
     ecx = 0x1036f118u;
     edx = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
     ebx = in_ebx;

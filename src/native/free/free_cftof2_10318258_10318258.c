@@ -80,7 +80,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t4 = (free_shift_103183e3(XI_CAST(unsigned char *, in_ecx), edi, 1u, eax, in_ecx, machine_edx, esi, machine_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t5 = machine_edx;
-        t6 = (XI_GLOBAL(uint32_t, 0x103d0240u));
+        t6 = (XI_GLOBAL(uint8_t, 0x103d0240u));
         xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t6));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (4)) < 0)
         {

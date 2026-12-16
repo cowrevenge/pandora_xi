@@ -126,7 +126,7 @@ L_10317db0: ;
     eax = 0u;
     goto L_10317e1d;
 L_10317db4: ;
-    XI_GLOBAL(uint32_t, 0x109b2728u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x109b2724u)));
+    XI_GLOBAL(uint32_t, 0x109b2728u) = (uint32_t)((XI_GLOBAL(uint16_t, 0x109b2724u)));
 ;
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140))));
     xi_st32(pnx_sp0 + (-160), (uint32_t)(0x103d06a8u));

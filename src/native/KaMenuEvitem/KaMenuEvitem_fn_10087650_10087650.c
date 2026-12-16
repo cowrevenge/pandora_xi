@@ -4,7 +4,7 @@
 
 uint32_t KaMenuEvitem_fn_10087650(uint32_t in_eax)
 {
-uint16_t val = (XI_GLOBAL(uint32_t, 0x104802BAu));
+uint16_t val = (XI_GLOBAL(uint16_t, 0x104802BAu));
     uint32_t setne_result = (val != 0) ? 1u : 0u;
     return (in_eax & 0xFFFFFF00u) | setne_result;
     return 0u;

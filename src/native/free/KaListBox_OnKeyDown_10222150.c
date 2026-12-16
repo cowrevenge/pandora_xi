@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_OnKeyDown_10222150.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
+#include "KaListBox_KaListBox_SetCursorIndex_10221e10.h"
 #include "KaListBox_OnKeyDown_get_member_helper_10221da0.h"
 #include "KaListBox_SetCursor_10221b90.h"
 #include "KaListBox_get_visible_count_10221d60.h"
@@ -185,7 +186,7 @@ L_102223c1: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10221e10u)(loc_14);
+    t22 = (uint32_t)(uintptr_t)((KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_14, &pnx_callee_edx), 0u));
     t23 = in_ecx;
     t24 = machine_edx;
     eax = t22;
@@ -228,7 +229,7 @@ L_1022223e: ;
         *out_eax = t18;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10221e10u)(t18);
+    t19 = (uint32_t)(uintptr_t)((KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t18, &pnx_callee_edx), 0u));
         t20 = in_ecx;
         t21 = machine_edx;
         if ((int32_t)(edi - ebp) >= 0)
@@ -266,7 +267,7 @@ L_1022226a: ;
             *out_edx = t15;
             t16 = xi_ld32(self + (56));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10221e10u)(t15);
+            (KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)(self), t15, &pnx_callee_edx), 0u);
             t17 = machine_edx;
             if ((int32_t)(ebp + edi) < (int32_t)(xi_ld32(self + (64)) - 1u))
             {

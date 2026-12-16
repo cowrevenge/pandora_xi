@@ -2,7 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_SetStatusMotion_1008c6c0.h"
 #include "CXiActor_IsInModelSlotTable_10085490.h"
+#include "CalcMove_fn_10095680_10095680.h"
+#include "CalcMove_fn_100956a0_100956a0.h"
 #include "XiAtelBuff_MotionSetChg_1008a1a0.h"
+#include "XiAtelBuff_XiAtelBuff_call_helper_for_SetStatusMotion_1009ab30.h"
+#include "XiAtelBuff_XiAtelBuff_set_status_timer_10097a80.h"
+#include "XiDoorActor_CloseDoor_100ad270.h"
+#include "XiDoorActor_OpenDoor_100ad1e0.h"
+#include "XiSkeletonActor_HideWeapon_100d60e0.h"
 #include "XiSkeletonActor_IsIdleMotion_100d65b0.h"
 #include "XiSkeletonActor_XiSkeletonActor_ShowWeapon_wrapper_100d5ef0.h"
 
@@ -355,7 +362,7 @@ E_1008c832:
     *out_eax = arg1 - 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t34 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095680u)(arg1);
+    t34 = (uint32_t)(uintptr_t)(CalcMove_fn_10095680((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1));
     t35 = machine_edx;
     if ((uint8_t)t34 != 0u)
     {
@@ -369,7 +376,7 @@ E_1008c83e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(arg1);
+    t36 = (uint32_t)(uintptr_t)(CalcMove_fn_100956a0((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1));
     t37 = machine_edx;
     if ((uint8_t)t36 == 0u)
     {
@@ -396,10 +403,10 @@ E_1008c85a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t40 = ((uint32_t (*)(void))(uintptr_t)0x1009ab30u)();
+    t40 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_call_helper_for_SetStatusMotion((uint32_t)(uintptr_t)(self), eax, edx), 0u));
     t41 = machine_edx;
     *out_edx = t41;
-    t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(arg1);
+    t42 = (uint32_t)(uintptr_t)(CalcMove_fn_100956a0((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1));
     t43 = machine_edx;
     if ((uint8_t)t42 == 0u)
     {
@@ -416,7 +423,7 @@ E_1008c86d:
         t44 = (XiSkeletonActor_XiSkeletonActor_ShowWeapon_wrapper(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t45 = machine_edx;
         *out_edx = t45;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100d60e0u)(2u, 0u);
+        (XiSkeletonActor_HideWeapon(XI_CAST(unsigned char *, xi_ld32(self + (160))), 2u, 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t46 = machine_edx;
         xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (178)) & 0xbfu));
         edx = t46;
@@ -436,11 +443,11 @@ E_1008c8d2:
     if ((int8_t)xi_ld8(self + (288)) >= 0) goto L_1008c8f7;
     eax = (eax & 0xffffff00u) | xi_ld8(self + (288));
 E_1008c8dc:
-    if ((XI_GLOBAL(uint32_t, 0x104807f5u)) == 0u) goto L_1008c8f7;
+    if ((XI_GLOBAL(uint8_t, 0x104807f5u)) == 0u) goto L_1008c8f7;
 E_1008c8e5:
     *out_eax = 0u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t69 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10097a80u)(0u);
+    t69 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_set_status_timer((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, 0u, &pnx_callee_eax), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -450,7 +457,7 @@ E_1008c8f7:
     t70 = xi_ld32(self + (388)) * 0x3cu;
     *out_eax = t70;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t71 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10097a80u)(t70);
+    t71 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_set_status_timer((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t70, edi, 0u, &pnx_callee_eax), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -464,7 +471,7 @@ E_1008c924:
 E_1008c930:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t68 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ad1e0u)(1u);
+    t68 = (XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, ecx), 1u, eax, edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -478,7 +485,7 @@ E_1008c94d:
 E_1008c959:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t67 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ad1e0u)(0u);
+    t67 = (XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, ecx), 0u, eax, edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -492,7 +499,7 @@ E_1008c976:
 E_1008c982:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t66 = ((uint32_t (*)(void))(uintptr_t)0x100ad270u)();
+    t66 = (XiDoorActor_CloseDoor(0u, XI_CAST(unsigned char *, ecx), eax, edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -668,7 +675,7 @@ E_1008cb6b:
 E_1008cb70:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t72 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095680u)(eax);
+    t72 = (uint32_t)(uintptr_t)(CalcMove_fn_10095680((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
     if ((uint8_t)t72 != 0u)
     {
         eax = t72;
@@ -679,7 +686,7 @@ E_1008cb7c:
     t73 = xi_ld32(self + (368));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t74 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(t73);
+    t74 = (uint32_t)(uintptr_t)(CalcMove_fn_100956a0((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t73));
     if ((uint8_t)t74 != 0u)
     {
         eax = t74;

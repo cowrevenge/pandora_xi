@@ -68,17 +68,17 @@ E_10202d80:
 ;
     XI_GLOBAL(uint32_t, 0x106643ecu) = (uint32_t)(arg3);
 ;
-    XI_GLOBAL(uint32_t, 0x103852b0u) = (uint8_t)((uint8_t)arg7);
+    XI_GLOBAL(uint8_t, 0x103852b0u) = (uint8_t)((uint8_t)arg7);
 ;
-    XI_GLOBAL(uint32_t, 0x106643f0u) = (uint8_t)((uint8_t)arg4);
+    XI_GLOBAL(uint8_t, 0x106643f0u) = (uint8_t)((uint8_t)arg4);
 ;
-    XI_GLOBAL(uint32_t, 0x106643f1u) = (uint8_t)((uint8_t)arg5);
+    XI_GLOBAL(uint8_t, 0x106643f1u) = (uint8_t)((uint8_t)arg5);
 ;
     XI_GLOBAL(uint32_t, 0x106643e4u) = (uint32_t)(arg1);
 ;
     XI_GLOBAL(uint32_t, 0x106643fcu) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x106643f2u) = (uint8_t)((uint8_t)arg6);
+    XI_GLOBAL(uint8_t, 0x106643f2u) = (uint8_t)((uint8_t)arg6);
 ;
     XI_GLOBAL(uint32_t, 0x106643e0u) = (uint32_t)(0u);
 ;
@@ -86,12 +86,12 @@ E_10202d80:
 E_10202ddc:
     if ((uint32_t)(int8_t)arg7 == 3u) goto L_10202de7;
 E_10202ddf:
-    XI_GLOBAL(uint32_t, 0x106643f4u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x106643f4u) = (uint8_t)(0u);
 ;
     eax = (uint32_t)(int8_t)arg7 - 3u;
 L_10202dfe: ;
 E_10202dfe:
-    XI_GLOBAL(uint32_t, 0x106643f3u) = (uint8_t)(6u);
+    XI_GLOBAL(uint8_t, 0x106643f3u) = (uint8_t)(6u);
 ;
 L_10202e05: ;
 E_10202e05:
@@ -156,13 +156,13 @@ E_10202e23:
                 eax = t5;
                 edx = t7;
 E_10202e3b:
-                if ((int32_t)eax < (int8_t)(XI_GLOBAL(uint32_t, 0x106643f3u))) goto L_10202e71;
-                ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x106643f3u));
+                if ((int32_t)eax < (int8_t)(XI_GLOBAL(uint8_t, 0x106643f3u))) goto L_10202e71;
+                ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x106643f3u));
 L_10202e46: ;
 E_10202e46:
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
                 t8 = (menu_raid2_fn_101cc550(eax, in_ecx, in_edx), 0u);
-                if ((int8_t)(XI_GLOBAL(uint32_t, 0x106643f4u)) >= 0) goto L_10202e6b;
+                if ((int8_t)(XI_GLOBAL(uint8_t, 0x106643f4u)) >= 0) goto L_10202e6b;
                 eax = t8;
 E_10202e53:
                 if (eax == 0u) goto L_10202e6b;
@@ -215,15 +215,15 @@ E_10202edb:
     return;
 L_10202de7: ;
 E_10202de7:
-    XI_GLOBAL(uint32_t, 0x106643f4u) = (uint8_t)(0xffu);
+    XI_GLOBAL(uint8_t, 0x106643f4u) = (uint8_t)(0xffu);
 ;
-    XI_GLOBAL(uint32_t, 0x106643f3u) = (uint8_t)(0x12u);
+    XI_GLOBAL(uint8_t, 0x106643f3u) = (uint8_t)(0x12u);
 ;
     eax = (uint32_t)(int8_t)arg7 - 3u;
     goto L_10202e05;
 L_10202df7: ;
 E_10202df7:
-    XI_GLOBAL(uint32_t, 0x106643f4u) = (uint8_t)(0xffu);
+    XI_GLOBAL(uint8_t, 0x106643f4u) = (uint8_t)(0xffu);
 ;
     eax = (uint32_t)(int8_t)arg7 - 2u;
     goto L_10202dfe;

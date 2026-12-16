@@ -27,9 +27,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x1057825cu)) != 0u)
+    if ((XI_GLOBAL(uint16_t, 0x1057825cu)) != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x1057825cu)));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825cu)));
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -41,13 +41,13 @@ uint32_t eax;
             eax = t1;
             ecx = t2;
             edx = t3;
-            t4 = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10578260u));
-            t5 = (edx & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x1057825eu));
+            t4 = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10578260u));
+            t5 = (edx & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825eu));
             *out_edx = t5;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, 0u, eax, edi, 0u);
             t7 = machine_edx;
-            if ((XI_GLOBAL(uint32_t, 0x1057825cu)) & 1u)
+            if ((XI_GLOBAL(uint8_t, 0x1057825cu)) & 1u)
             {
                 edx = t7;
                 *out_edx = edx;
@@ -62,21 +62,21 @@ uint32_t eax;
                     edx = t10;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
                     (YmScheduler_LoadAndExecute(0x113bdu, 0x72617473u, eax, eax, 0u, edx, &pnx_callee_eax), 0u);
-                    XI_GLOBAL(uint32_t, 0x105782abu) = (uint8_t)(1u);
+                    XI_GLOBAL(uint8_t, 0x105782abu) = (uint8_t)(1u);
 ;
                 }
             }
         }
-        XI_GLOBAL(uint32_t, 0x1057825cu) = (uint16_t)(0u);
+        XI_GLOBAL(uint16_t, 0x1057825cu) = (uint16_t)(0u);
 ;
         edi = 0x10578262u;
         eax = 0u;
         ecx = 6u;
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     }
-    XI_GLOBAL(uint32_t, 0x105782a8u) = (uint16_t)(0x1eu);
+    XI_GLOBAL(uint16_t, 0x105782a8u) = (uint16_t)(0x1eu);
 ;
-    XI_GLOBAL(uint32_t, 0x105782aau) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x105782aau) = (uint8_t)(0u);
 ;
     return;
 }

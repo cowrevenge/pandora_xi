@@ -402,9 +402,9 @@ E_101e7bdf:
     t24 = machine_edx;
     xi_st8(self + (20), (uint8_t)(xi_ld8(self + (20)) | 5u));
     xi_st8(self + (162), (uint8_t)(1u));
-    t25 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
-    t26 = (XI_GLOBAL(uint32_t, 0x106218bau));
-    t27 = (XI_GLOBAL(uint32_t, 0x106218b6u));
+    t25 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
+    t26 = (XI_GLOBAL(uint16_t, 0x106218bau));
+    t27 = (XI_GLOBAL(uint16_t, 0x106218b6u));
     t28 = (XI_GLOBAL(uint32_t, 0x106218b4u));
     arg_0x4 = (uint32_t)(t25);
     t29 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - t28);

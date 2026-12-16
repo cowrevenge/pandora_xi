@@ -6,15 +6,23 @@
 #include "FDtBrowser_Step_1010a2d0.h"
 #include "FDtHistIter_IsDone_1010f510.h"
 #include "FDtHistIter_dtor_1010f340.h"
+#include "FaqWndMainW_FaqWndMainW_drawFinalPage_10219b80.h"
 #include "FaqWndMainW_GetCurrentNode_1010f350.h"
+#include "FaqWndMainW_drawLastPage_102194a0.h"
+#include "FaqWndMainW_drawNormalPage_102185d0.h"
+#include "FaqWndMainW_drawQuestionPage_10218ac0.h"
+#include "FaqWndMainW_onFileViewDraw_1021ad50.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-void FaqWndMainW_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FaqWndMainW_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[164];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 124;
@@ -236,7 +244,7 @@ E_10219ff1:
             xi_st32(self + (672), (uint32_t)(0u));
             xi_st32(self + (676), (uint32_t)(0u));
             xi_st32(self + (24), (uint32_t)(0u));
-            t18 = (XI_GLOBAL(uint32_t, 0x1066469cu));
+            t18 = (XI_GLOBAL(uint16_t, 0x1066469cu));
             xi_st8(self + (32), (uint8_t)(0u));
             xi_st16(self + (28), (uint16_t)((uint16_t)t18));
             eax = 1u;
@@ -322,7 +330,7 @@ E_1021a086:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102185d0u)(ebp);
+    t27 = (uint32_t)(uintptr_t)((FaqWndMainW_drawNormalPage(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t28 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-40));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
@@ -562,7 +570,7 @@ E_1021a1dc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t56 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10218ac0u)(ebp);
+    t56 = (uint32_t)(uintptr_t)((FaqWndMainW_drawQuestionPage(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebp, in_ebx, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t57 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-40));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
@@ -591,7 +599,7 @@ E_1021a1f9:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t58 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10219b80u)(ebp);
+    t58 = (uint32_t)(uintptr_t)((FaqWndMainW_FaqWndMainW_drawFinalPage(0u, (struct FaqWndMainW *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebp, in_ebx, edx, in_esi, ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t59 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-40));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
@@ -606,7 +614,7 @@ E_1021a209:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t60 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102194a0u)(ebp);
+    t60 = (uint32_t)(uintptr_t)((FaqWndMainW_drawLastPage(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_ebx, edi, edx, in_esi, ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t61 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-40));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
@@ -629,7 +637,7 @@ E_1021a222:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-        t62 = ((uint32_t (*)(void))(uintptr_t)0x1021ad50u)();
+    t62 = (uint32_t)(uintptr_t)((FaqWndMainW_onFileViewDraw(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
         t63 = machine_edx;
         eax = t62;
         edx = t63;

@@ -4,6 +4,6 @@
 
 uint32_t CTkEquip_CanEquipment_get_global_helper()
 {
-return (uint32_t)(XI_GLOBAL(uint32_t, 0x10485686u));
+return (uint32_t)(XI_GLOBAL(uint8_t, 0x10485686u));
     return 0u;
 }

@@ -4,6 +4,6 @@
 
 void FsShortcutConfigMenuSubA_setup_cursor_and_help_set_global_helper(uint32_t param)
 {
-XI_GLOBAL(uint32_t, 0x1036cf5cu) = (uint8_t)((uint8_t)(param & 0xFFu));
+XI_GLOBAL(uint8_t, 0x1036cf5cu) = (uint8_t)((uint8_t)(param & 0xFFu));
 ;
 }

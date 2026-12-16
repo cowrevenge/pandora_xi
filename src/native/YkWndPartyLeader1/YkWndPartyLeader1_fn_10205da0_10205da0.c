@@ -6,6 +6,7 @@
 #include "YkWndPartyLeader1_fn_10204d50_10204d50.h"
 #include "YkWndPartyMember_OnOK_10205280.h"
 #include "YkWndParty_OpenConfirmYesno_10204ee0.h"
+#include "call_gcGroupLeaveSet_stub_10204f90.h"
 #include "party_menu_open_name_search_10204ed0.h"
 
 void YkWndPartyLeader1_fn_10205da0(struct YkWndPartyLeader1 *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
@@ -63,7 +64,7 @@ L_10205dc3: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10204f90u)();
+    t5 = (call_gcGroupLeaveSet_stub(0u, eax, edx), 0u);
     t6 = machine_edx;
     *out_edx = t6;
     return;
@@ -84,7 +85,7 @@ L_10205dee: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = party_menu_open_name_search(eax, 0u, 0u, edx, 0u);
+    t2 = party_menu_open_name_search(eax, 0u, 0u, 0u, 0u, edx, 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

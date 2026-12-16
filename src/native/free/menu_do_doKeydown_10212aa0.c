@@ -9,12 +9,17 @@
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "YmSePlayBeep_10037c50.h"
 #include "game_do_ResetLoadMes_10216500.h"
+#include "menu_do_doKeydown_inner_step_1021bb60.h"
 #include "menu_do_doKeydown_inner_step_a_102146a0.h"
 #include "menu_do_doKeydown_inner_step_b_10214660.h"
+#include "menu_do_doKeydown_inner_step_c_10214610.h"
 #include "menu_do_doKeydown_inner_step_d_102145c0.h"
+#include "menu_do_doKeydown_inner_step_e_10214570.h"
 #include "menu_do_doKeydown_inner_step_f_10214530.h"
 
 void menu_do_doKeydown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
@@ -278,7 +283,7 @@ E_10212ada:
 L_10212ae9: ;
 E_10212ae9:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(1u);
+    (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 1u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
 E_10212af6:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -286,7 +291,7 @@ E_10212af6:
 L_10212afb: ;
 E_10212afb:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(7u);
+    (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 7u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
 E_10212b08:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -294,7 +299,7 @@ E_10212b08:
 L_10212b0d: ;
 E_10212b0d:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(6u);
+    (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 6u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
 E_10212b1a:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -302,7 +307,7 @@ E_10212b1a:
 L_10212b1f: ;
 E_10212b1f:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(8u);
+    (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 8u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
 E_10212b2c:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -410,7 +415,7 @@ E_10212bba:
     edx = t55;
 E_10212bbf:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+    (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
 E_10212bca:
     t56 = xi_ld32(self + (264));
     xi_st32(self + (268), (uint32_t)(t56));
@@ -511,7 +516,7 @@ E_10212c40:
     }
 E_10212c4a:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1021bb60u)();
+    menu_do_doKeydown_inner_step(eax, 0u, 0u, ecx, 0u, edx, 0u, 0u);
 E_10212c4f:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -757,7 +762,7 @@ E_10212ea0:
     xi_st8(self + (316), (uint8_t)(0u));
     t15 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10214570u)(t15, 0u);
+    (menu_do_doKeydown_inner_step_e((uint32_t)(uintptr_t)(self), t15, 0u, eax, edx), 0u);
 E_10212eb2:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -848,7 +853,7 @@ E_10212f95:
     xi_st8(self + (332), (uint8_t)(0u));
     t13 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10214610u)(t13, 0u);
+    (menu_do_doKeydown_inner_step_c((uint32_t)(uintptr_t)(self), t13, 0u, eax, edx), 0u);
 E_10212fa7:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

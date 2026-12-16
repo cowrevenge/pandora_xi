@@ -299,7 +299,7 @@ E_100a1c66:
     xi_st32(pnx_sp0 + (1572), xi_ld32(pnx_sp0 + (-1572)));
     t16 = (RecvWeather(t15, &pnx_callee_eax), 0u);
     t17 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x10482f40u) = (uint16_t)((uint16_t)t16);
+    XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)t16);
 ;
     t18 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     xi_st32(pnx_sp0 + (-1580), (uint32_t)(t18));
@@ -309,7 +309,7 @@ E_100a1c66:
     t19 = (RecvWeather(t18, &pnx_callee_eax), 0u);
     t20 = in_ecx;
     t21 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x104855aau) = (uint16_t)((uint16_t)t19);
+    XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)((uint16_t)t19);
 ;
     t22 = (t21 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (8));
     xi_st32(pnx_sp0 + (-1584), (uint32_t)(t22));
@@ -342,7 +342,7 @@ E_100a1cac:
     *out_eax = t26;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1580), xi_ld32(pnx_sp0 + (-1572)));
-    t27 = Acter_CheckIdAgainstBlockBits(ecx, t26, edx, ecx, &pnx_callee_edx);
+    t27 = Acter_CheckIdAgainstBlockBits(ecx, t26, ecx, &pnx_callee_edx);
     t28 = machine_edx;
     if ((uint8_t)t27 != 0u)
     {

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "save_data_slot_read_zip_10244140.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "TextInputFiles_FileMngReadText_101c4800.h"
 #include "XiFileManager_XiFileManager_forward_to_TextInputFiles_GetFileSize24_101c4ba0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -76,7 +77,7 @@ E_10244175:
     *out_edx = arg1 + 0x118u;
     t6 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c4800u)(arg1 + 0x18u, arg1 + 0x118u, t5, t4);
+    t7 = (TextInputFiles_FileMngReadText(t6, arg1 + 0x18u, 0u, t6, 0u, edx, 0u, 0u, arg1 + 0x18u, arg1 + 0x118u), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     if ((int32_t)t7 <= 0)
@@ -89,7 +90,7 @@ E_10244175:
     ecx = t8;
     edx = t9;
 E_10244194:
-    t10 = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10669091u));
+    t10 = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669091u));
     *out_ecx = t10;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));

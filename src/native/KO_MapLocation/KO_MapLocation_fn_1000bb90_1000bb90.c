@@ -40,10 +40,10 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (!((XI_GLOBAL(uint32_t, 0x10456560u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10456560u)) & 1u))
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10456560u));
-        XI_GLOBAL(uint32_t, 0x10456560u) = (uint8_t)((uint8_t)(eax | 1u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456560u));
+        XI_GLOBAL(uint8_t, 0x10456560u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         XI_GLOBAL(uint32_t, 0x10456678u) = (float)(double)(int32_t)t1;

@@ -5,12 +5,14 @@
 #include "CMoDX_SetWorldMatrix_1006a480.h"
 #include "CMoVuElem_Draw_10043f40.h"
 #include "DynVB_Create_10043e50.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "Mem_AllocObject_10028640.h"
 #include "TextureHolder_BindWarped_10075700.h"
 #include "YmElem_ForEachInstance_10063c80.h"
 #include "YmElem_GetRefMatrix_100440f0.h"
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
 #include "YmMmdElem_fn_1003e9a0_1003e9a0.h"
+#include "YmVuAnmElem_wraps_ReturnZero_a_10044070.h"
 
 void YmVuAnmElem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -149,7 +151,7 @@ E_1003f160:
     t8 = (uint32_t)(uintptr_t)((DynVB_Create((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), t7, 0x152u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), edx, esi, edx, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi), 0u));
             t9 = machine_edx;
             *out_edx = t9;
-            t10 = ((uint32_t (*)(void))(uintptr_t)0x10044070u)();
+            t10 = (YmVuAnmElem_wraps_ReturnZero_a(ecx, eax, ecx, edx), 0u);
             t11 = machine_edx;
             *out_edx = t11;
     t12 = (uint32_t)(uintptr_t)(YmElem_GetRefMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), esi, esi, &pnx_callee_ecx, &pnx_callee_esi));

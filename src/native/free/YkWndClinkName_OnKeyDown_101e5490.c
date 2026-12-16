@@ -403,13 +403,13 @@ E_101e561d:
                 edx = t61;
 E_101e5634:
                 t62 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                XI_GLOBAL(uint32_t, 0x10663514u) = (uint8_t)((uint8_t)ebx);
+                XI_GLOBAL(uint8_t, 0x10663514u) = (uint8_t)((uint8_t)ebx);
 ;
                 XI_GLOBAL(uint32_t, 0x10663518u) = (uint32_t)(t62);
 ;
-                XI_GLOBAL(uint32_t, 0x1066351cu) = (uint8_t)(1u);
+                XI_GLOBAL(uint8_t, 0x1066351cu) = (uint8_t)(1u);
 ;
-                XI_GLOBAL(uint32_t, 0x1066351du) = (uint8_t)(0x3cu);
+                XI_GLOBAL(uint8_t, 0x1066351du) = (uint8_t)(0x3cu);
 ;
             }
 E_101e564f:

@@ -111,7 +111,7 @@ double d14;
     }
     XI_GLOBAL(uint32_t, 0x10463940u) = (uint32_t)(arg1);
 ;
-    XI_GLOBAL(uint32_t, 0x10463909u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
     return;
 }

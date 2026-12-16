@@ -79,7 +79,7 @@ E_1002d937:
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
         (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t13), t14, &pnx_callee_edx), 0u);
         t15 = in_edx;
-        XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t13 != 0u)
         {

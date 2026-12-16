@@ -4,7 +4,7 @@
 
 uint32_t CTkChat_OnDrawPrimitive_shared_step_inner_step(uint32_t eax_in)
 {
-if (((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u) == 0u)
+if (((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u) == 0u)
     {
         return eax_in & 0xFFFFFF00u;
     }

@@ -40,7 +40,7 @@ unsigned af;
         ecx = ~ecx - 1u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         fn_100ed590(0x10662e40u, 0x10u, arg1, 0x10662e40u);
-        XI_GLOBAL(uint32_t, 0x10662e4fu) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x10662e4fu) = (uint8_t)(0u);
 ;
     }
     return 0x10662e40u;

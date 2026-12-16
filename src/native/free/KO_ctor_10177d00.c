@@ -5,6 +5,7 @@
 #include "CTsZoneMap_SetLayerOrder_10177fa0.h"
 #include "EffectOffscreen_Init_10054fc0.h"
 #include "KO_ctor_inner_step_10167800.h"
+#include "KO_ctor_step_CallForEachElement_10167440.h"
 #include "KO_fn_101784e0_101784e0.h"
 #include "KO_wraps_ClearListFields_1016fc40.h"
 #include "KO_wraps_ResetDbgBoxList_101718e0.h"
@@ -13,6 +14,7 @@
 uint32_t KO_ctor(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -71,7 +73,7 @@ L_10177d16: ;
     *out_edx = t8;
     t9 = (uint32_t)(uintptr_t)((MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x343e8u), &pnx_callee_eax), 0u));
     t10 = machine_edx;
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10167440u)();
+    t11 = (uint32_t)(uintptr_t)(KO_ctor_step_CallForEachElement((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), 0u, eax, ebp, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), t10, eax, t10, &pnx_callee_eax, &pnx_callee_ecx));
     t12 = machine_edx;
     *out_edx = t12;
     (EffectOffscreen_Init((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x3959cu)), 0u);
@@ -142,7 +144,7 @@ L_10177d16: ;
     xi_st32(self + (234568), (uint32_t)(0u));
     xi_st32(self + (234528), (uint32_t)(0u));
     xi_st32(self + (213988), (uint32_t)(0u));
-    XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)(1u);
 ;
     xi_st32(self + (348), (uint32_t)(0u));
     xi_st32(self + (234652), (uint32_t)(0u));

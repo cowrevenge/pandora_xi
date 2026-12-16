@@ -27,7 +27,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     chat_text_count_display_chars(t1, t1, 0u, 0u, arg10, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-36)));
-    RecvStdChat_do_vsprintf(arg1, arg2, arg3, arg4, arg5, 0x103601ecu, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    RecvStdChat_do_vsprintf(arg1, arg2, arg3, arg4, arg5, 0x103601ecu, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     return;
 L_100da25a: ;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-12)));

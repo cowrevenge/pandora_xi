@@ -170,7 +170,7 @@ E_100a110a:
 E_100a111f:
     if (ecx == 0u) goto L_100a119f;
 E_100a1123:
-    XI_GLOBAL(uint32_t, 0x104804ccu) = (uint16_t)((uint16_t)edx);
+    XI_GLOBAL(uint16_t, 0x104804ccu) = (uint16_t)((uint16_t)edx);
 ;
     loc_250 = xi_ld32(pnx_sp0 + (-592));
     loc_254 = xi_ld32(pnx_sp0 + (-596));
@@ -206,7 +206,7 @@ E_100a114e:
     return eax & 0xffffff00u;
 L_100a112c: ;
 E_100a112c:
-    XI_GLOBAL(uint32_t, 0x104804ccu) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x104804ccu) = (uint16_t)(0u);
 ;
     eax = arg3 + 0x10u;
     loc_250 = in_ebx;
@@ -217,10 +217,10 @@ E_100a112c:
 L_100a115b: ;
 E_100a115b:
     t14 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
-    XI_GLOBAL(uint32_t, 0x10482f40u) = (uint16_t)((uint16_t)t14);
+    XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)t14);
 ;
     t15 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
-    XI_GLOBAL(uint32_t, 0x104855aau) = (uint16_t)((uint16_t)t15);
+    XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)((uint16_t)t15);
 ;
     if (xi_ld8(XI_PTR(unsigned char *, arg3) + (12)) >= 8u)
     {
@@ -240,13 +240,13 @@ E_100a1177:
         ecx = (ecx & 0xffffff00u) | t16;
     }
 E_100a118c:
-    if ((((XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u))) & 0x40u) == 0u)
+    if ((((XI_GLOBAL(uint8_t, 0x104808fcu)) | (XI_GLOBAL(uint8_t, 0x1047fb40u))) & 0x40u) == 0u)
     {
-        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
-        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
+        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047fb40u));
+        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104808fcu)) | (XI_GLOBAL(uint8_t, 0x1047fb40u));
         goto L_100a11ac;
     }
-    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
+    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104808fcu)) | (XI_GLOBAL(uint8_t, 0x1047fb40u));
 L_100a119f: ;
 E_100a119f:
     *out_ebx = xi_ld32(pnx_sp0 + (-592));

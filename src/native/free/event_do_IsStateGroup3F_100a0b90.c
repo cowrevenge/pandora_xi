@@ -162,7 +162,7 @@ E_100a0c39:
                 ecx = t9;
                 edx = (t7 & 0xffff0000u) | (uint16_t)arg2;
 E_100a0c61:
-                if ((XI_GLOBAL(uint32_t, 0x104807f5u)) != 0u)
+                if ((XI_GLOBAL(uint8_t, 0x104807f5u)) != 0u)
                 {
                     loc_4 = xi_ld32(pnx_sp0 + (-4));
                     loc_8 = xi_ld32(pnx_sp0 + (-8));
@@ -207,7 +207,7 @@ E_100a0c9a:
                                 t11 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u));
                                 xi_st16(XI_PTR(unsigned char *, t11) + (448), (uint16_t)((uint16_t)edi));
                                 xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))) + (444), (uint8_t)(0xcu));
-                                xi_st16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))) + (446), (uint16_t)((XI_GLOBAL(uint32_t, 0x10485f7au))));
+                                xi_st16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))) + (446), (uint16_t)((XI_GLOBAL(uint16_t, 0x10485f7au))));
                                 loc_4 = xi_ld32(pnx_sp0 + (-4));
                                 loc_8 = xi_ld32(pnx_sp0 + (-8));
                                 loc_c = xi_ld32(pnx_sp0 + (-12));

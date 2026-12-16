@@ -11,6 +11,7 @@
 #include "CTkMenuMng_fn_10161720_10161720.h"
 #include "CTkPersonaProf_OnDrawPrimitive_touch_globals_helper_10087b20.h"
 #include "CTkSubWindow_do_strstr_101c9fa0.h"
+#include "DrawAbilityList_do_GetCell_10223b10.h"
 #include "DrawAbilityList_do_config_flag_get_10220d40.h"
 #include "MenuPanels_GetRowFirstCell_1022bf00.h"
 #include "MenuPanels_do_known_abilities_bits_get_10223360.h"
@@ -25,6 +26,7 @@
 #include "YkWndGuildBuyCtrl_DispFilter_shared_step_b_102092b0.h"
 #include "YkWndListItem_DrawColor_compute_helper_10144670.h"
 #include "YkWndListItem_DrawColor_inner_step_101d8a80.h"
+#include "YkWndListItem_DrawColor_inner_step_a_10144620.h"
 #include "YkWndListItem_DrawColor_shared_step_a_10142070.h"
 #include "YkWndListItem_DrawColor_step_Draw_101caa10.h"
 #include "YkWndListItem_do_Draw_101ca6c0.h"
@@ -1245,7 +1247,7 @@ E_101f50cb:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
 
-    YkWndListItem_do_Draw(edx, arg4 + 2u, ebx, eax, 0xffffffffu, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+    YkWndListItem_do_Draw(edx, arg4 + 2u, ebx, eax, 0xffffffffu, ebp, ebx, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
 E_101f50d6:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -1277,7 +1279,7 @@ E_101f50e6:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
 
-    YkWndListItem_do_Draw(t230, arg4 + 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-72)), t229, 0xffffffffu, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+    YkWndListItem_do_Draw(t230, arg4 + 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-72)), t229, 0xffffffffu, ebp, ebx, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
 E_101f5169:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -2614,7 +2616,7 @@ E_101f5ba4:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-360)));
 
-    t102 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223b10u)(xi_ld32(pnx_sp0 + (-364)));
+    t102 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-364))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-364))), esi);
     eax = t102;
 E_101f5bab:
 L_101f5d0f: ;

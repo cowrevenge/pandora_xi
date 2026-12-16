@@ -84,7 +84,7 @@ uint32_t eax;
 E_102008f0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     t1 = (XI_GLOBAL(uint32_t, 0x10663abcu));
-    XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(0u);
 ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (8)) != 0u)

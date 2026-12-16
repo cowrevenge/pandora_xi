@@ -20,14 +20,14 @@ uint32_t eax;
     t2 = in_ecx;
     self->field_0x14 = (uint32_t)(t1);
 ;
-    if ((XI_GLOBAL(uint32_t, 0x10381fc8u)) == 5u)
+    if ((XI_GLOBAL(uint8_t, 0x10381fc8u)) == 5u)
     {
         eax = t1;
         edx = 0u;
         goto L_101ebc02;
     }
     eax = t1;
-    ecx = (t2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10381fc8u));
+    ecx = (t2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10381fc8u));
     edx = 0u;
 L_101ebbe8: ;
     if ((uint32_t)(int8_t)ecx == eax)

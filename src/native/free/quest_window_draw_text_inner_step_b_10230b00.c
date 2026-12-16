@@ -15,13 +15,13 @@ uint32_t cf;
     uint32_t sf;
     uint32_t zf;
 
-    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 4u) != 0u) goto L_10230b0e;
+    if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 4u) != 0u) goto L_10230b0e;
     return 0u;
 L_10230b0e: ;
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     esi = 0u;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_10230b14: ;
     ecx = 0u;
     edx = xi_ld8(XI_PTR(unsigned char *, 0x104805e0u + esi));

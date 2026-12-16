@@ -157,7 +157,7 @@ E_10141d9c:
     t15 = in_ecx;
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t14));
-    t17 = (t14 & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485641u));
+    t17 = (t14 & 0xffff0000u) | (XI_GLOBAL(uint8_t, 0x10485641u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t17));
     *out_eax = t17;
     t18 = YkWndListItem_DrawColor_inner_step_a_shared_step_a(t17, t14);
@@ -232,12 +232,12 @@ E_10141d88:
     goto L_10141d8e;
 L_10141de2: ;
 E_10141de2:
-    XI_GLOBAL(uint32_t, 0x1057825cu) = (uint8_t)((XI_GLOBAL(uint32_t, 0x1057825cu)) | 4u);
+    XI_GLOBAL(uint8_t, 0x1057825cu) = (uint8_t)((XI_GLOBAL(uint8_t, 0x1057825cu)) | 4u);
 ;
     t19 = xi_ld32(pnx_sp0 + (-32));
     t20 = xi_ld32(pnx_sp0 + (-36));
     t21 = xi_ld32(pnx_sp0 + (-40));
-    XI_GLOBAL(uint32_t, 0x105782aau) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x105782aau) = (uint8_t)(1u);
 ;
     *out_ebx = xi_ld32(pnx_sp0 + (-28));
     *out_esi = t20;

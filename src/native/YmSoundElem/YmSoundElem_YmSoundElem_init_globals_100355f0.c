@@ -5,11 +5,13 @@
 #include "YmSoundElem_init_globals_inner_step_10246870.h"
 #include "YmSoundElem_init_globals_inner_step_a_102463a0.h"
 #include "YmSoundElem_init_globals_inner_step_b_10245f70.h"
+#include "YmSoundElem_init_globals_inner_step_c_10245c80.h"
 #include "fn_10312090_10312090.h"
 #include "fn_10313560_10313560.h"
 
 uint32_t YmSoundElem_YmSoundElem_init_globals(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -98,7 +100,7 @@ E_100355f0:
     eax = 0u;
     ecx = 8u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    XI_GLOBAL(uint32_t, 0x104638f4u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x104638f4u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x103516e4u) = (uint32_t)(0x3f266666u);
 ;
@@ -110,7 +112,7 @@ E_100355f0:
 ;
     XI_GLOBAL(uint32_t, 0x103516f4u) = (uint32_t)(0xau);
 ;
-    XI_GLOBAL(uint32_t, 0x104638f5u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x104638f5u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x104638f8u) = (uint32_t)(0u);
 ;
@@ -120,9 +122,9 @@ E_100355f0:
 ;
     XI_GLOBAL(uint32_t, 0x10463904u) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x10463908u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10463908u) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x10463909u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x1046390cu) = (uint32_t)(0u);
 ;
@@ -154,7 +156,7 @@ E_100355f0:
 ;
     XI_GLOBAL(uint32_t, 0x10463930u) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x10463924u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10463924u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x103517f4u) = (uint32_t)(0x3f800000u);
 ;
@@ -210,7 +212,7 @@ E_1003576e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10245c80u)();
+    t3 = YmSoundElem_init_globals_inner_step_c(XI_CAST(unsigned char *, eax), eax, 0u, eax, edx, esi, edx, &pnx_callee_eax);
     t4 = in_ecx;
     t5 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1046393cu) = (uint32_t)(t3);
@@ -258,7 +260,7 @@ E_10035796:
             ecx = t7;
             edx = t8;
 E_100357ac:
-            XI_GLOBAL(uint32_t, 0x104638f5u) = (uint8_t)(1u);
+            XI_GLOBAL(uint8_t, 0x104638f5u) = (uint8_t)(1u);
 ;
         }
     }

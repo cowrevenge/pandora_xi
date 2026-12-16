@@ -9,9 +9,9 @@ void YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(s
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
-    if (((XI_GLOBAL(uint32_t, 0x1047bcb8u)) & 2u) != 0u) goto L_1005713e;
-    ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bcb8u));
-    XI_GLOBAL(uint32_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 2u));
+    if (((XI_GLOBAL(uint8_t, 0x1047bcb8u)) & 2u) != 0u) goto L_1005713e;
+    ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bcb8u));
+    XI_GLOBAL(uint8_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 2u));
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     script_value_free_owned_string(0x1047befcu, (in_eax & 0xffffff00u) | 2u, in_edx); return;

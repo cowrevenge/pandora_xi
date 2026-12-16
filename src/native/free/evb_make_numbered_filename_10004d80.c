@@ -17,7 +17,7 @@ void evb_make_numbered_filename(uint32_t param_1, uint32_t in_eax, uint32_t in_e
     int iVar1;
     iVar1 = (XI_GLOBAL(uint32_t, 0x10455b08u)) * 0x104 + 0x103d3cc0;
       fn_10312031(0u, XI_CAST(unsigned char *, iVar1), 0x1034f8d4, 0x1034f8d4, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-      (evb_build_record_dir_path(in_ecx, iVar1), 0u);
+      (evb_build_record_dir_path(iVar1), 0u);
       XI_GLOBAL(uint32_t, 0x10455b08u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10455b08u)) + 1);
 ;
       if (0x3ff < (XI_GLOBAL(uint32_t, 0x10455b08u))) {

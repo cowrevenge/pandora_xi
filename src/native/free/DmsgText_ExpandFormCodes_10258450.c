@@ -1,10 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10258450.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_ExpandFormCodes_10258450.h"
+#include "DmsgText_GetFormString_10258060.h"
+#include "DmsgText_IsTypeOne_10258000.h"
+#include "DmsgText_IsTypeRange_10258010.h"
+#include "DmsgText_PickFormString_10258170.h"
+#include "TextInputFiles_AppendN_1018d580.h"
 #include "TextInputFiles_Append_1018d440.h"
+#include "char_is_double_byte_lead_1011da80.h"
 
-void DmsgText_ExpandFormCodes(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void DmsgText_ExpandFormCodes(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -98,7 +111,7 @@ E_10258471:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10258000u)(arg4 + edi);
+    t1 = (DmsgText_IsTypeOne(XI_CAST(uint32_t *, arg4 + edi), &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -158,7 +171,7 @@ E_102584de:
     *out_eax = arg3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258170u)(ebp, arg3, ecx, edx, esi);
+    t8 = DmsgText_PickFormString(ebp, arg3, ecx, edx, esi, &pnx_callee_edx);
     t9 = machine_edx;
     *out_edx = t9;
     (TextInputFiles_Append(t8, arg1, edx), 0u);
@@ -224,7 +237,7 @@ E_10258501:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10258010u)(loc_18);
+    t12 = DmsgText_IsTypeRange(XI_CAST(uint32_t *, loc_18), eax, edx, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     if (t12 == 0u)
@@ -268,7 +281,7 @@ E_10258559:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258060u)(arg3, ecx, eax);
+    t16 = (DmsgText_GetFormString(arg3, ecx, eax, &pnx_callee_eax), 0u);
     t17 = machine_edx;
     *out_edx = t17;
     (TextInputFiles_Append(t16, arg1, edx), 0u);
@@ -326,10 +339,10 @@ E_10258583:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(esi);
+    t20 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t21 = machine_edx;
     *out_edx = t21;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018d580u)(esi, t20);
+    TextInputFiles_AppendN(0u, XI_CAST(unsigned char *, arg1), esi, t20, in_af, in_cf, in_df, eax, ebp, in_ebx, arg1, edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t22 = in_ecx;
     t23 = machine_edx;
     eax = loc_4 + t20;

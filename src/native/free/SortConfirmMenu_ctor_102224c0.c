@@ -3,11 +3,14 @@
 #include "SortConfirmMenu_ctor_102224c0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
+#include "KaMenuEvitem_ctor_10229430.h"
 #include "MenuPanels_ReadChunkDirectory_1022ec50.h"
 #include "NetCellFont_ClearWords_10126320.h"
 #include "Scene_GetTableValue_1025b580.h"
+#include "SortConfirmMenu_create_ability_lists_10222960.h"
 #include "YmResourceFile_ReferenceLoad_100731b0.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "YmResource_fn_10071050_10071050.h"
 
 void SortConfirmMenu_ctor(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -150,7 +153,7 @@ E_10222515:
             t21 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t22 = machine_edx;
             *out_edx = t22;
-            t23 = ((uint32_t (*)(void))(uintptr_t)0x10071050u)();
+            t23 = (YmResource_fn_10071050(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, edx, esi), 0u);
             t24 = in_ecx;
             t25 = machine_edx;
             xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));

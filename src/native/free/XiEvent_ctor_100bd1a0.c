@@ -322,7 +322,7 @@ E_100bd423:
     }
 L_100bd48e: ;
 E_100bd48e:
-    if (edi == (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+    if (edi == (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
     {
 E_100bd499:
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))) + (160))) + (2008), (uint32_t)(0x20202020u));

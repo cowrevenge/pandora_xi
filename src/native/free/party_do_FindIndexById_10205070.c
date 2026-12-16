@@ -33,10 +33,10 @@ unsigned cf;
     cf = cow_qhi(q6) + (cow_qhi(q6) >> 0x1fu) < cow_qhi(q6);
     of = ((cow_qhi(q6) ^ cow_qhi(q6) + (cow_qhi(q6) >> 0x1fu)) & (cow_qhi(q6) >> 0x1fu ^ cow_qhi(q6) + (cow_qhi(q6) >> 0x1fu))) >> 0x1fu;
     { /* imul dl */ { int32_t p = (int32_t)(int8_t)eax * (int32_t)(int8_t)(uint8_t)edx; eax = (eax & 0xFFFF0000u) | ((uint32_t)p & 0xFFFFu); cf = of = p != (int32_t)(int8_t)p; } }
-    XI_GLOBAL(uint32_t, 0x106643f6u) = (uint8_t)((uint8_t)eax);
+    XI_GLOBAL(uint8_t, 0x106643f6u) = (uint8_t)((uint8_t)eax);
 ;
-    XI_GLOBAL(uint32_t, 0x106643f5u) = (uint8_t)((uint8_t)((uint8_t)eax + (uint8_t)edx));
+    XI_GLOBAL(uint8_t, 0x106643f5u) = (uint8_t)((uint8_t)((uint8_t)eax + (uint8_t)edx));
 ;
     *out_edx = edx;
-    return;
+    (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax + (uint8_t)edx); return;
 }

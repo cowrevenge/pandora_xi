@@ -20,7 +20,7 @@ void XiEvent_CodeSetEventModeLocal(unsigned char *self, uint32_t esi, uint32_t s
     *out_eax = (eax & 0xFFFF00FFu) | ((uint32_t)ax << 8);
 
     /* 100b618d: mov word ptr [0x104808fc], ax */
-    XI_GLOBAL(uint32_t, 0x104808fcu) = (uint16_t)(ax);
+    XI_GLOBAL(uint16_t, 0x104808fcu) = (uint16_t)(ax);
 ;
 
     /* 100b6193: add word ptr [esi + 0x256], 3 */

@@ -113,9 +113,9 @@ L_101d859e: ;
     eax = t6;
     edx = t7;
 L_101d8607: ;
-    if ((XI_GLOBAL(uint32_t, 0x1066344eu)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1066344eu)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1066344eu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1066344eu));
         goto L_101d8626;
     }
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x6eu));

@@ -259,7 +259,7 @@ double d100;
     default: break;
     }
 E_10242cd0:
-    XI_GLOBAL(uint32_t, 0x10669090u) = (uint8_t)((uint8_t)arg1);
+    XI_GLOBAL(uint8_t, 0x10669090u) = (uint8_t)((uint8_t)arg1);
 ;
     xi_st32(pnx_sp0 + (-332), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-336), (uint32_t)(in_ebp));
@@ -273,7 +273,7 @@ E_10242cd0:
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018b3a0u)(0x2e8u);
     t2 = in_ecx;
     t3 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10669090u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10669090u)) == 0u)
     {
         ecx = t2;
         edx = t3;
@@ -297,7 +297,7 @@ E_10242d14:
     }
     else
     {
-        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10669090u));
+        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669090u));
         edx = t3;
 E_10242cfb:
         xi_st32(pnx_sp0 + (-348), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-312))));
@@ -587,7 +587,7 @@ E_1024316e:
         xi_st32(pnx_sp0 + (348), xi_ld32(pnx_sp0 + (-344)));
         t78 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t76), t77, &pnx_callee_edx), 0u);
         t79 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t76 == 0u)
         {

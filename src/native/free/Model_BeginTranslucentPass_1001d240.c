@@ -41,9 +41,9 @@ uint32_t eax;
         goto L_1001d264;
     }
     edx = xi_ld32(self + (8));
-    if ((XI_GLOBAL(uint32_t, 0x10456d48u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10456d48u)) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10456d48u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456d48u));
         goto L_1001d268;
     }
     if (((XI_GLOBAL(uint32_t, 0x10456d4cu)) & 0xff000000u) != 0x80000000u)

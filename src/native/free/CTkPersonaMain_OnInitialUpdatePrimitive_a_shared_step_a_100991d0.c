@@ -4,7 +4,7 @@
 
 uint32_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a()
 {
-const uint32_t test = (XI_GLOBAL(uint32_t, 0x10485824u)) & 2u;
+const uint32_t test = (XI_GLOBAL(uint8_t, 0x10485824u)) & 2u;
     const uint32_t mask = (test != 0u) ? 0xFFFFFFFFu : 0u;
 
     return mask & (uint32_t)0x10485826u;

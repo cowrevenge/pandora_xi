@@ -136,7 +136,7 @@ E_103167a7:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t5 = free_CRT_INIT_10316696(0u, XI_CAST(unsigned char *, ecx), arg1, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t5 = free_CRT_INIT_10316696(0u, XI_CAST(unsigned char *, ecx), arg1, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;
@@ -165,7 +165,7 @@ E_103167cb:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t11 = free_CRT_INIT_10316696(0u, XI_CAST(unsigned char *, ecx), arg1, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t11 = free_CRT_INIT_10316696(0u, XI_CAST(unsigned char *, ecx), arg1, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;
@@ -181,7 +181,7 @@ E_103167dc:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t14 = free_CRT_INIT_10316696(0u, XI_CAST(unsigned char *, ecx), arg1, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t14 = free_CRT_INIT_10316696(0u, XI_CAST(unsigned char *, ecx), arg1, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = machine_edx;
     eax = t14;

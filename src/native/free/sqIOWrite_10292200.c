@@ -3,6 +3,7 @@
 #include "sqIOWrite_10292200.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqimImage_in_file_sqimImage_a_shared_step_102924e0.h"
+#include "fn_103122d6_103122d6.h"
 #include "sqMemFree_10276110.h"
 #include "sq_debug_printf_102858b0.h"
 
@@ -103,16 +104,16 @@ E_10292273:
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     ecx = arg2 * (uint32_t)(uintptr_t)(arg3) & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
-    if ((XI_GLOBAL(uint32_t, 0x109a2828u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109a2828u)) == 0u)
     {
         eax = arg2 * (uint32_t)(uintptr_t)(arg3);
-        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109a2828u));
+        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109a2828u));
         edx = arg2 * (uint32_t)(uintptr_t)(arg3);
         ebx = t7;
     }
     else
     {
-        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109a2828u));
+        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109a2828u));
         ebx = t7;
 E_102922a8:
         *out_ecx = ecx;
@@ -125,9 +126,9 @@ E_102922a8:
         edx = t10;
     }
 E_102922b2:
-    if ((XI_GLOBAL(uint32_t, 0x109f8268u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109f8268u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109f8268u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109f8268u));
     }
     else
     {
@@ -141,7 +142,7 @@ E_102922ca:
     *out_eax = eax;
     *out_ecx = arg4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103122d6u)(ebx, arg2, (uint32_t)(uintptr_t)(arg3), arg4, in_ebx, in_edi);
+    t12 = (fn_103122d6(ebx, arg2, (uint32_t)(uintptr_t)(arg3), arg4, in_eax, ebx, in_ecx, edi, arg2, esi, &pnx_callee_eax), 0u);
     t13 = in_ecx;
     t14 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-32)));

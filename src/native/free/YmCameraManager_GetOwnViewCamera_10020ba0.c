@@ -257,16 +257,16 @@ double d121;
     }
 E_10020ba0:
     xi_st32(pnx_sp0 + (-176), (uint32_t)(in_esi));
-    if ((XI_GLOBAL(uint32_t, 0x10351220u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10351220u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10351220u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10351220u));
         ebx = in_ebx;
         ebp = in_ebp;
         edi = in_edi;
         loc_b0 = in_esi;
         goto L_100210a6;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10351220u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10351220u));
 E_10020bb4:
     if (arg1 == 0u)
     {

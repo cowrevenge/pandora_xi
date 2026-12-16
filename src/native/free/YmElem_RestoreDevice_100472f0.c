@@ -75,7 +75,7 @@ L_10047328: ;
     t4 = (CMoDX_SetViewMatrix(t3, t2, eax, t3, edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x1047bbc4u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047bbc4u)) & 1u)
     {
         eax = (t4 & 0xffffff00u) | 1u;
         edx = t6;
@@ -83,9 +83,9 @@ L_10047328: ;
     else
     {
         eax = (t4 & 0xffffff00u) | 1u;
-        ecx = (t5 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bbc4u));
+        ecx = (t5 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bbc4u));
         edx = t6;
-        XI_GLOBAL(uint32_t, 0x1047bbc4u) = (uint8_t)((uint8_t)(ecx | eax));
+        XI_GLOBAL(uint8_t, 0x1047bbc4u) = (uint8_t)((uint8_t)(ecx | eax));
 ;
         *out_eax = eax;
         *out_edx = (edx & 0xffffff00u) | (uint8_t)(ecx | eax);

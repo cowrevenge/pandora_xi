@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10224b70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CheckUse_ii_10224b70.h"
+#include "Acter_NoneOfIdsInTable_shared_step_1021e670.h"
 #include "CheckUse_i_shared_step_10101d00.h"
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "MenuPanels_ComputeCount_10225120.h"
@@ -285,7 +286,7 @@ E_10224c16:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x19au);
+    t22 = Acter_NoneOfIdsInTable_shared_step(0x19au);
     t23 = in_ecx;
     t24 = machine_edx;
     if ((uint8_t)t22 == 0u)
@@ -304,7 +305,7 @@ L_10224c2d: ;
 E_10224c2d:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x19bu);
+    t25 = Acter_NoneOfIdsInTable_shared_step(0x19bu);
     t26 = in_ecx;
     if ((uint8_t)t25 == 0u)
     {
@@ -354,13 +355,13 @@ E_10224c7b:
     return 4u;
 L_10224c85: ;
 E_10224c85:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         eax = 1u;
         goto L_10224ec8;
     }
 E_10224c98:
-    if ((XI_GLOBAL(uint32_t, 0x10485641u)) >= xi_ld8(XI_PTR(unsigned char *, esi) + (15))) goto L_10224ebc;
+    if ((XI_GLOBAL(uint8_t, 0x10485641u)) >= xi_ld8(XI_PTR(unsigned char *, esi) + (15))) goto L_10224ebc;
 E_10224ca9:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -404,7 +405,7 @@ L_10224cf1: ;
 E_10224cf1:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x178u);
+    t42 = Acter_NoneOfIdsInTable_shared_step(0x178u);
     if ((uint8_t)t42 != 0u) goto L_10224ebc;
 E_10224d06:
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, esi) + (12)) <= (int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (40))) goto L_10224ebc;
@@ -444,7 +445,7 @@ E_10224d50:
     t35 = in_ecx;
     t36 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
-    t37 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x2fu);
+    t37 = Acter_NoneOfIdsInTable_shared_step(0x2fu);
     if ((uint8_t)t37 != 0u) goto L_10224ebc;
     esi = t34;
 E_10224d77:
@@ -457,7 +458,7 @@ E_10224d88:
     return 5u;
 L_10224d92: ;
 E_10224d92:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         eax = 1u;
         goto L_10224ec8;
@@ -476,10 +477,10 @@ E_10224dbc:
     return 3u;
 L_10224dc6: ;
 E_10224dc6:
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) != 9u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) != 9u)
     {
 E_10224de7:
-        if ((XI_GLOBAL(uint32_t, 0x10485642u)) != 9u)
+        if ((XI_GLOBAL(uint8_t, 0x10485642u)) != 9u)
         {
             eax = 0u;
             ecx = 0u;
@@ -488,7 +489,7 @@ E_10224de7:
         else
         {
 E_10224df4:
-            eax = ((-((XI_GLOBAL(uint32_t, 0x10485643u)) < 0x19u) & 0xffffff00u) | (-((XI_GLOBAL(uint32_t, 0x10485643u)) < 0x19u) & 0xfdu)) + 3u;
+            eax = ((-((XI_GLOBAL(uint8_t, 0x10485643u)) < 0x19u) & 0xffffff00u) | (-((XI_GLOBAL(uint8_t, 0x10485643u)) < 0x19u) & 0xfdu)) + 3u;
             ecx = 0x5au;
             edx = arg2;
         }
@@ -496,7 +497,7 @@ E_10224df4:
     else
     {
 E_10224dcf:
-        eax = ((-((XI_GLOBAL(uint32_t, 0x10485641u)) < 0x19u) & 0xffffff00u) | (-((XI_GLOBAL(uint32_t, 0x10485641u)) < 0x19u) & 0xfdu)) + 3u;
+        eax = ((-((XI_GLOBAL(uint8_t, 0x10485641u)) < 0x19u) & 0xffffff00u) | (-((XI_GLOBAL(uint8_t, 0x10485641u)) < 0x19u) & 0xfdu)) + 3u;
         ecx = 0x5au;
         edx = arg2;
     }
@@ -514,10 +515,10 @@ E_10224eb2:
     return 2u;
 L_10224e0c: ;
 E_10224e0c:
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) != 0x14u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) != 0x14u)
     {
 E_10224e3d:
-        if ((XI_GLOBAL(uint32_t, 0x10485642u)) != 0x14u)
+        if ((XI_GLOBAL(uint8_t, 0x10485642u)) != 0x14u)
         {
             eax = 0u;
             ecx = 0u;
@@ -526,7 +527,7 @@ E_10224e3d:
         else
         {
 E_10224e45:
-            q30 = (int64_t)cow_muls(0x66666667u, (XI_GLOBAL(uint32_t, 0x10485643u)) - 0xau);
+            q30 = (int64_t)cow_muls(0x66666667u, (XI_GLOBAL(uint8_t, 0x10485643u)) - 0xau);
             t31 = (uint32_t)((int32_t)cow_qhi(q30) >> 3u);
             eax = t31 + (t31 >> 0x1fu) + 1u;
             ecx = 0xf0u;
@@ -536,7 +537,7 @@ E_10224e45:
     else
     {
 E_10224e18:
-        q28 = (int64_t)cow_muls(0x66666667u, (XI_GLOBAL(uint32_t, 0x10485641u)) - 0xau);
+        q28 = (int64_t)cow_muls(0x66666667u, (XI_GLOBAL(uint8_t, 0x10485641u)) - 0xau);
         t29 = (uint32_t)((int32_t)cow_qhi(q28) >> 3u);
         eax = t29 + (t29 >> 0x1fu) + 1u;
         ecx = 0xf0u;
@@ -545,14 +546,14 @@ E_10224e18:
     goto L_10224e9b;
 L_10224e6a: ;
 E_10224e6a:
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) != 0x11u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) != 0x11u)
     {
-        ebx = (in_ebx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+        ebx = (in_ebx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
         goto L_10224e7e;
     }
-    ebx = (in_ebx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+    ebx = (in_ebx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
 E_10224e76:
-    ebx = (ebx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485641u));
+    ebx = (ebx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485641u));
 L_10224e8c: ;
 E_10224e8c:
     eax = ((-((uint8_t)ebx < 0x28u) & 0xffffff00u) | (-((uint8_t)ebx < 0x28u) & 0xfeu)) + 2u;
@@ -561,7 +562,7 @@ E_10224e8c:
     goto L_10224e9b;
 L_10224e7e: ;
 E_10224e7e:
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) != 0x11u)
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) != 0x11u)
     {
         eax = 0u;
         ecx = 0u;
@@ -569,7 +570,7 @@ E_10224e7e:
         goto L_10224e9b;
     }
 E_10224e86:
-    ebx = (ebx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485643u));
+    ebx = (ebx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485643u));
     goto L_10224e8c;
 L_10224ebc: ;
 E_10224ebc:

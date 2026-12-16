@@ -109,9 +109,9 @@ E_100e880b:
     t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
     t7 = arg_0x4;
     xi_st32(XI_PTR(unsigned char *, t7) + (265756), (uint32_t)(t6));
-    if ((XI_GLOBAL(uint32_t, 0x10361e38u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10361e38u)) == 0u)
     {
-        eax = (t6 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10361e38u));
+        eax = (t6 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10361e38u));
         goto L_100e8876;
     }
     ecx = t7;

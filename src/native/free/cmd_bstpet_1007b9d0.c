@@ -1,13 +1,26 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007b9d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_bstpet_1007b9d0.h"
+#include "MenuPanels_FindByTypeIndex_10223040.h"
+#include "MenuPanels_FindRecordIdByText_10222e20.h"
 #include "MenuPanels_SetTargetValuesFor_102233e0.h"
+#include "SeekIdByString_1007a1c0.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
+#include "cmd_bstpet_step_make_ability_index_102230d0.h"
 #include "fn_103128b2_103128b2.h"
+#include "send_0x01A_action_wrapper_100780a0.h"
 
-uint32_t cmd_bstpet(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmd_bstpet(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -70,7 +83,7 @@ unsigned af;
 E_1007b9d0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x7fu, 0u);
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x7fu, 0u, in_eax, 0u, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u)
@@ -97,7 +110,7 @@ E_1007b9f5:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102230d0u)(0x12u);
+    t4 = cmd_bstpet_step_make_ability_index(0u, 0x12u, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, esi, in_ebp, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t5 = machine_edx;
     if ((int32_t)t4 <= 0)
     {
@@ -146,7 +159,7 @@ E_1007ba30:
     *out_eax = t9;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10223040u)(t9, 0x12u);
+    t10 = MenuPanels_FindByTypeIndex(XI_CAST(unsigned char *, ecx), t9, 0x12u, edx, edx, &pnx_callee_edx);
     t11 = machine_edx;
     eax = t10;
     edx = t11;
@@ -158,7 +171,7 @@ E_1007ba5f:
     t15 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (8));
     t16 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007a1c0u)(t15, 0u, 0u, 0u);
+    t17 = SeekIdByString(0u, XI_CAST(unsigned char *, t15), t15, 0u, 0u, 0u, af, cf, in_df, t16, in_ebp, in_ebx, t15, edi, edx, esi, in_fswx, of, pf, sf, zf, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t18 = in_ecx;
     t19 = machine_edx;
     if (t17 == 0u)
@@ -173,12 +186,12 @@ E_1007ba5f:
 E_1007ba7c:
     if ((int32_t)esi >= 1792) goto L_1007bac5;
 E_1007ba84:
-    if ((XI_GLOBAL(uint32_t, 0x1047d498u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d498u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
         goto L_1007ba9d;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
 E_1007ba8d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
@@ -193,7 +206,7 @@ E_1007ba3f:
     t12 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10222e20u)(t12, 1u, 1u, 1u, 0x12u);
+    t13 = MenuPanels_FindRecordIdByText(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))), t12, 1u, 1u, 1u, 0x12u, machine_eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x103551e0u)), edi, t12, esi, in_ebp, in_ebx, edi, t12, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t14 = machine_edx;
     eax = t13;
     edx = t14;
@@ -207,7 +220,7 @@ E_1007ba9d:
     t22 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
     *out_edx = t22;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100780a0u)(xi_ld32(XI_PTR(unsigned char *, edi) + (0)), t22, 9u, esi - 0x200u, 0u);
+    (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, edi) + (0)), t22, 9u, esi - 0x200u, 0u, ecx, edx), 0u);
     t23 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;

@@ -141,14 +141,14 @@ uint32_t eax;
     default: break;
     }
 E_10140090:
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u)
+    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
     {
-        eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+        eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
         edi = 0u;
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+        eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
 E_101400a1:
         edi = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)eax * 4u));
         eax = (uint32_t)(int16_t)eax;

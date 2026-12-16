@@ -48,7 +48,7 @@ uint32_t eax;
     default: break;
     }
 E_101ffab0:
-    XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(0u);
 ;
     if (arg3 == 0u) goto L_101ffb28;
 E_101ffac5:

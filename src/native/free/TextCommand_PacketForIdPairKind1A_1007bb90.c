@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007bb90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextCommand_PacketForIdPairKind1A_1007bb90.h"
+#include "MenuPanels_FindEntryByCallback64_10227000.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
+#include "gcZoneCharID_100fc510.h"
+#include "send_0x01A_action_wrapper_100780a0.h"
 
-uint32_t TextCommand_PacketForIdPairKind1A(unsigned char *self, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextCommand_PacketForIdPairKind1A(unsigned char *self, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +36,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100fc510u)();
+    t1 = gcZoneCharID(&pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -40,7 +50,7 @@ uint32_t eax;
     esi = t1;
     if ((int32_t)(XI_GLOBAL(uint32_t, 0x1047d490u)) < 2) goto L_1007bbf9;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x7fu, 0u);
+    t4 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x7fu, 0u, eax, 0u, in_ecx, edx, edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = machine_edx;
     if ((uint8_t)t4 != 0u)
     {
@@ -54,7 +64,7 @@ L_1007bbbb: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
     t7 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10227000u)(t6);
+    t8 = MenuPanels_FindEntryByCallback64(0u, XI_CAST(unsigned char *, t6), t6, t7, in_ebx, t6, in_edi, edx, esi, t7, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t9 = in_ecx;
     t10 = machine_edx;
     if ((int32_t)t8 < 0)
@@ -66,13 +76,13 @@ L_1007bbbb: ;
     ecx = t9;
     edx = t10;
     if ((int32_t)eax >= 64) goto L_1007bbf9;
-    if ((XI_GLOBAL(uint32_t, 0x1047d498u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d498u)) == 0u)
     {
-        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
         t11 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         *out_edx = t11;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100780a0u)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t11, 0x1au, eax, 0u);
+        (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t11, 0x1au, eax, 0u, ecx, edx), 0u);
         t12 = machine_edx;
         edx = t12;
     }

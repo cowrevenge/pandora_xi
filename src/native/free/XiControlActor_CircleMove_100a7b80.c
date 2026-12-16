@@ -346,13 +346,13 @@ E_100a7c08:
 E_100a7c14:
     d28 = xi_fr(pnx_fcw, x0 + (double)xi_ldf32(pnx_sp0 + (-116)));
     xi_stf32(pnx_sp0 + (-116), (float)((float)(double)(float)d28));
-    if ((XI_GLOBAL(uint32_t, 0x10487f81u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f81u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
         loc_74_f = (double)(float)d28;
         goto L_100a7dd5;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
     loc_74_f = (double)(float)d28;
 E_100a7c29:
     if ((double)(XI_GLOBAL(uint32_t, 0x10487f64u)) != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))

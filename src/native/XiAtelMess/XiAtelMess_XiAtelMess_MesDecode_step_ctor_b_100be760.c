@@ -19,9 +19,11 @@
 #include "XiAtelMess_MesDecode_step_ctor_b_inner_step_101552e0.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_AssignCStr_1025a470.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_AssignCStr_a_1025a140.h"
+#include "XiAtelMess_MesDecode_step_ctor_b_step_AssignCStr_b_1025a0e0.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_GetInstance_100be700.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber_100be6a0.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_b_102273f0.h"
+#include "XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_g_10227390.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null_1025a400.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null_a_10259f50.h"
 #include "XiAtelMess_MesDecode_step_ctor_b_step_text_is_vowel_1025a380.h"
@@ -991,7 +993,7 @@ E_100be9a6:
     t224 = xi_ld32(XI_PTR(unsigned char *, (self->field_0x4) + (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-268)) * 4u + 0xc50u));
     xi_st32(pnx_sp0 + (-300), (uint32_t)(t224));
     xi_st32(pnx_sp0 + (292), xi_ld32(pnx_sp0 + (-296)));
-    t225 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10227390u)(t224);
+    t225 = (XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_g(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671b4u))), t224, (XI_GLOBAL(uint32_t, 0x106671b4u)), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t226 = machine_edx;
     eax = t225;
     edx = t226;
@@ -2050,7 +2052,7 @@ E_100bf07d:
 E_100bf082:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (292), xi_ld32(pnx_sp0 + (-292)));
-    ((uint32_t (*)(void))(uintptr_t)0x1025a0e0u)();
+    (XiAtelMess_MesDecode_step_ctor_b_step_AssignCStr_b(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x708u), eax, (uint32_t)(uintptr_t)(self + 0x708u), edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t52 = in_ecx;
     t53 = machine_edx;
     ecx = t52;

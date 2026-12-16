@@ -16,7 +16,7 @@ double d1;
     uint32_t esi;
     uint32_t t2;
     uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) != 0u)
     {
         if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0u)
         {

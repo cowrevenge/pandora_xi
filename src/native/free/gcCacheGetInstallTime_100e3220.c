@@ -114,7 +114,7 @@ L_100e32a5: ;
 E_100e32a5:
         XI_GLOBAL(uint32_t, 0x104b176cu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x104ae8b0u)));
 ;
-        XI_GLOBAL(uint32_t, 0x104b1770u) = (uint8_t)((uint8_t)(((ecx & 0xffffff00u) | (uint8_t)(((int32_t)esi < 0) - 1u)) & esi));
+        XI_GLOBAL(uint8_t, 0x104b1770u) = (uint8_t)((uint8_t)(((ecx & 0xffffff00u) | (uint8_t)(((int32_t)esi < 0) - 1u)) & esi));
 ;
     }
 E_100e32bf:

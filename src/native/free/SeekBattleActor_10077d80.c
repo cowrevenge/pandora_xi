@@ -24,12 +24,12 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(in_edi));
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u)
+    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
     {
         edx = in_edx;
         goto L_10077e0a;
     }
-    eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+    eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)eax * 4u)) == 0u)
     {
         edx = in_edx;

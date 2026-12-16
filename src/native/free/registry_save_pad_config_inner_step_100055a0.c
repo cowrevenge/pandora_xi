@@ -41,7 +41,7 @@ unsigned af;
 ;
         if ((uint8_t)arg5 == 0u)
         {
-            XI_GLOBAL(uint32_t, 0x10455c40u) = (uint8_t)(1u);
+            XI_GLOBAL(uint8_t, 0x10455c40u) = (uint8_t)(1u);
 ;
         }
     }

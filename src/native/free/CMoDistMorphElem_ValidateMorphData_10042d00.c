@@ -6,6 +6,8 @@
 #include "CMoDistMorphElem_do_Insert_1006ae30.h"
 #include "CMoVuElem_Draw_10043f40.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "fn_103134c6_103134c6.h"
 #include "forward_to_CDx_PushRenderTarget_stub_1006a060.h"
@@ -256,7 +258,7 @@ E_10042e30:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(4u);
+    t24 = (DynVB_Reserve(XI_CAST(unsigned char *, 4u), 4u, ecx, &pnx_callee_ecx), 0u);
     t25 = in_edx;
     eax = t24;
     edx = t25;
@@ -407,15 +409,15 @@ E_10042fba:
     eax = t70;
     edx = t71;
 E_10042fd1:
-    if ((XI_GLOBAL(uint32_t, 0x1047bb41u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047bb41u)) & 1u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb41u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb41u));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb41u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb41u));
 E_10042fdf:
-        XI_GLOBAL(uint32_t, 0x1047bb41u) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x1047bb41u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         *out_eax = eax;
         *out_edx = (edx & 0xffffff00u) | (uint8_t)(eax | 1u);

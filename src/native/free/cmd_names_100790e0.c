@@ -40,7 +40,7 @@ uint32_t eax;
         goto L_10079102;
     }
     edx = t5;
-    XI_GLOBAL(uint32_t, 0x1047d694u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d694u) = (uint8_t)(0u);
 ;
 L_100790fd: ;
 L_10079101: ;
@@ -48,11 +48,11 @@ L_10079101: ;
     return arg3;
 L_10079102: ;
     if (eax != 2u) goto L_10079110;
-    XI_GLOBAL(uint32_t, 0x1047d694u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d694u) = (uint8_t)(1u);
 ;
 L_10079124: ;
     t7 = (XI_GLOBAL(uint32_t, 0x1047d490u));
-    XI_GLOBAL(uint32_t, 0x1047d695u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d695u) = (uint8_t)(0u);
 ;
     if ((int32_t)t7 < 3)
     {
@@ -72,13 +72,13 @@ L_10079146: ;
         goto L_10079101;
     }
     edx = t11;
-    XI_GLOBAL(uint32_t, 0x1047d695u) = (uint8_t)(4u);
+    XI_GLOBAL(uint8_t, 0x1047d695u) = (uint8_t)(4u);
 ;
     *out_edx = edx;
     return arg3;
 L_10079110: ;
-    t6 = (XI_GLOBAL(uint32_t, 0x1047d694u));
-    XI_GLOBAL(uint32_t, 0x1047d694u) = (uint8_t)(t6 == 0u);
+    t6 = (XI_GLOBAL(uint8_t, 0x1047d694u));
+    XI_GLOBAL(uint8_t, 0x1047d694u) = (uint8_t)(t6 == 0u);
 ;
     if (t6 == 0u != 1u)
     {

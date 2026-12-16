@@ -102,7 +102,7 @@ E_100b5cd2:
 E_100b5cfa:
             t11 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (324));
             xi_st32(pnx_sp0 + (-8), (uint32_t)(t11));
-            if (eax != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+            if (eax != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
             {
                 eax = xi_ld32(self + (608));
                 edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (328));

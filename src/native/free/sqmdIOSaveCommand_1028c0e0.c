@@ -188,7 +188,7 @@ E_1028c189:
     }
 L_1028c198: ;
 E_1028c198:
-    XI_GLOBAL(uint32_t, 0x109a2794u) = (uint8_t)(0xffu);
+    XI_GLOBAL(uint8_t, 0x109a2794u) = (uint8_t)(0xffu);
 ;
     *out_eax = eax;
     *out_ecx = ecx;

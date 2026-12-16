@@ -575,7 +575,7 @@ E_100cd80a:
                 if (eax == 1u)
                 {
 E_100cd813:
-                    if (((XI_GLOBAL(uint32_t, 0x1048a38cu)) & 2u) == 0u)
+                    if (((XI_GLOBAL(uint8_t, 0x1048a38cu)) & 2u) == 0u)
                     {
 E_100cd820:
                         if (arg9 == 0u)

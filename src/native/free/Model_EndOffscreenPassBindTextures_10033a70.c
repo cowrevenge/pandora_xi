@@ -84,7 +84,7 @@ uint32_t eax;
     default: break;
     }
 E_10033a70:
-    if ((XI_GLOBAL(uint32_t, 0x1045b77au)) != 1u)
+    if ((XI_GLOBAL(uint16_t, 0x1045b77au)) != 1u)
     {
         eax = in_eax;
         goto L_10033c4d;

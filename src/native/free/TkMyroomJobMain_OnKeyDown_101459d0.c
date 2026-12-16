@@ -60,8 +60,8 @@ uint32_t eax;
         goto L_10145a8d;
     }
     ecx = (XI_GLOBAL(uint32_t, 0x106631d4u));
-    t1 = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
-    t2 = (XI_GLOBAL(uint32_t, 0x10485642u));
+    t1 = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
+    t2 = (XI_GLOBAL(uint8_t, 0x10485642u));
     arg_0x8 = (uint32_t)(t1);
     t3 = (in_edx & 0xffffff00u) | t2;
     arg_0x4 = (uint32_t)(t3);

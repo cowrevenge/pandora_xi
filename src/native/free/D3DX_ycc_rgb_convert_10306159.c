@@ -86,7 +86,7 @@ E_10306159:
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (416))) + (8));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (92));
     t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (416))) + (12));
-    t4 = (XI_GLOBAL(uint32_t, 0x103ce448u));
+    t4 = (XI_GLOBAL(uint8_t, 0x103ce448u));
     t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (416))) + (16));
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (416))) + (20));
     if ((uint8_t)t4 == 0u)

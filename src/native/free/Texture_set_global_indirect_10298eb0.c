@@ -4,6 +4,6 @@
 
 void Texture_set_global_indirect(uint32_t param)
 {
-XI_GLOBAL(uint32_t, 0x103BBDE0u) = (uint8_t)((uint8_t)(param & 0xFFu));
+XI_GLOBAL(uint8_t, 0x103BBDE0u) = (uint8_t)((uint8_t)(param & 0xFFu));
 ;
 }

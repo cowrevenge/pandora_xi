@@ -17,7 +17,7 @@ uint32_t eax;
         edx = in_edx;
 L_102924c0: ;
         t1 = xi_ld8(XI_PTR(unsigned char *, arg1 + ecx));
-        t2 = (XI_GLOBAL(uint32_t, 0x103bb0c8u));
+        t2 = (XI_GLOBAL(uint8_t, 0x103bb0c8u));
         xi_st8(XI_PTR(unsigned char *, arg1 + ecx), (uint8_t)((uint8_t)((t1 ^ t2) >> 4u ^ (t1 ^ t2) << 4u)));
         if (ecx + 1u < arg2)
         {

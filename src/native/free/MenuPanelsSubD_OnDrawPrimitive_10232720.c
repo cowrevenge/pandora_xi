@@ -12,6 +12,7 @@
 #include "TargetMenu_SetText_10150ce0.h"
 #include "menu_abisortw_fn_10221f50_10221f50.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
+#include "mojishadow_10129f00.h"
 
 void MenuPanelsSubD_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -262,7 +263,7 @@ E_102317f0:
     *out_eax = t30;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t31 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t30, t29, eax);
+    t31 = (mojishadow(t30, t29, eax, 0u, 0u, ecx, edx), 0u);
     t32 = machine_edx;
     eax = t31;
     edx = t32;
@@ -288,7 +289,7 @@ E_1023181c:
     *out_eax = eax;
     *out_edx = t35;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t35, t34, eax);
+    t36 = (mojishadow(t35, t34, eax, 0u, 0u, ecx, edx), 0u);
     t37 = machine_edx;
     eax = t36;
     edx = t37;
@@ -300,15 +301,15 @@ E_10231835:
 L_10231930: ;
 E_10231930:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_edi));
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485824u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485824u));
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_4 = in_edi;
         goto L_10231958;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485824u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485824u));
 E_1023193c:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     *out_eax = eax;

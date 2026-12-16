@@ -79,7 +79,7 @@ L_1022dcca: ;
         edi = edi + 1u;
         goto L_1022dc7c;
     }
-    t5 = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1047fe8eu));
+    t5 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1047fe8eu));
     xi_st32(XI_PTR(unsigned char *, edx) + (112), (uint32_t)(t5));
     return;
 L_1022dcc1: ;

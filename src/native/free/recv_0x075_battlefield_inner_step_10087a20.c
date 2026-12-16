@@ -6,12 +6,12 @@ void recv_0x075_battlefield_inner_step(uint32_t arg1)
 {
 uint32_t t1;
 
-    t1 = (XI_GLOBAL(uint32_t, 0x10480824u));
-    XI_GLOBAL(uint32_t, 0x10480824u) = (uint8_t)((uint8_t)(t1 | 8u));
+    t1 = (XI_GLOBAL(uint8_t, 0x10480824u));
+    XI_GLOBAL(uint8_t, 0x10480824u) = (uint8_t)((uint8_t)(t1 | 8u));
 ;
-    XI_GLOBAL(uint32_t, 0x10480826u) = (uint8_t)((uint8_t)arg1);
+    XI_GLOBAL(uint8_t, 0x10480826u) = (uint8_t)((uint8_t)arg1);
 ;
-    XI_GLOBAL(uint32_t, 0x104808a8u) = (uint8_t)((XI_GLOBAL(uint32_t, 0x104808a8u)) | 2u);
+    XI_GLOBAL(uint8_t, 0x104808a8u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x104808a8u)) | 2u);
 ;
     return;
 }

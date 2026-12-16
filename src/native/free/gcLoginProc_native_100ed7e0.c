@@ -20,7 +20,13 @@
 #include "ntTcpDLLSetExCodeClient_10116440.h"
 #include "ntTcpDLLSetPasswd_101164d0.h"
 #include "ntTcpDLLStatus_10115d50.h"
+#include "pol_viewer_api_slot_30c_103100a7.h"
+#include "pol_viewer_api_slot_310_103100b2.h"
 #include "pol_viewer_api_slot_cc8_wrapper_100eded0.h"
+#include "pol_viewer_api_slot_ea0_10310f4e.h"
+#include "sqGetHostByNameCheck_103101af.h"
+#include "sqGetHostByName_103101a4.h"
+#include "sqPlayOnlineGetPolproRandomValue_10311082.h"
 
 uint32_t gcLoginProc_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -494,8 +500,8 @@ E_100ed95d:
     xi_st32(XI_PTR(unsigned char *, t109) + (79568), (uint32_t)(t110));
     t111 = (XI_GLOBAL(uint32_t, 0x104ca640u));
     xi_st32(XI_PTR(unsigned char *, t109) + (79572), (uint32_t)(t111));
-    xi_st16(XI_PTR(unsigned char *, t109) + (79576), (uint16_t)((XI_GLOBAL(uint32_t, 0x104ca644u))));
-    t112 = (XI_GLOBAL(uint32_t, 0x104ca646u));
+    xi_st16(XI_PTR(unsigned char *, t109) + (79576), (uint16_t)((XI_GLOBAL(uint16_t, 0x104ca644u))));
+    t112 = (XI_GLOBAL(uint8_t, 0x104ca646u));
     xi_st8(XI_PTR(unsigned char *, t109) + (79578), (uint8_t)((uint8_t)t112));
     t113 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st8(XI_PTR(unsigned char *, t113) + (79579), (uint8_t)(0u));

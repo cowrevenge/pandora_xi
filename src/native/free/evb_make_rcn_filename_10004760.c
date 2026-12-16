@@ -75,7 +75,7 @@ L_10004784: ;
         t5 = machine_edx;
         xi_st32(pnx_sp0 + (-288), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))));
         xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-284)));
-        t6 = (evb_build_record_dir_path((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))), 0u);
+        t6 = (evb_build_record_dir_path((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))), 0u);
         t7 = in_ecx;
         xi_st32(pnx_sp0 + (-292), (uint32_t)(0x1034f7fcu));
         xi_st32(pnx_sp0 + (-296), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))));

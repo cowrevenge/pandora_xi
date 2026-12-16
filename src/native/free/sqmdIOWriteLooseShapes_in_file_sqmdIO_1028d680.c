@@ -61,7 +61,7 @@ E_1028d680:
     t1 = (SqMem_AllocZeroed(0x100u, 1u, 0x103b98f8u, 0x183u, eax, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
-    t4 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+    t4 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
     xi_st8(XI_PTR(unsigned char *, t1) + (0), (uint8_t)((uint8_t)t4));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(4u));
     eax = (t1 & 0xffffff00u) | t4;

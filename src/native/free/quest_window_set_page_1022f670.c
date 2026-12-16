@@ -4,6 +4,7 @@
 #include "CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot_101188e0.h"
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "KaListBox_DisableDrawCursor_10221cd0.h"
+#include "KaListBox_fn_10233910_10233910.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "menu_button_rect_get_10117020.h"
 #include "menu_button_rect_set_10117070.h"
@@ -56,9 +57,9 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
-    if ((XI_GLOBAL(uint32_t, 0x1047fe8fu)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047fe8fu)) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047fe8fu));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047fe8fu));
         goto L_1022f6a1;
     }
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
@@ -156,7 +157,7 @@ L_1022f6a1: ;
     t30 = (menu_button_rect_set(XI_CAST(unsigned char *, t29), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_edx), 0u);
     t31 = machine_edx;
     *out_edx = t31;
-    t32 = ((uint32_t (*)(void))(uintptr_t)0x10233910u)();
+    t32 = (uint32_t)(uintptr_t)((KaListBox_fn_10233910((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t33 = in_ecx;
     t34 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));

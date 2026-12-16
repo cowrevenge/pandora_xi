@@ -9,12 +9,12 @@ void XiEvent_CodeEnableGameTimer(unsigned char *self, uint32_t in_eax, uint32_t 
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
-    if ((XI_GLOBAL(uint32_t, 0x104886dau)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104886dau)) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104886dau));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104886dau));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         (EnableGameTimer_10XiDateTimeFv_native(), 0u);
-        XI_GLOBAL(uint32_t, 0x1065cb20u) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x1065cb20u) = (uint8_t)(0u);
 ;
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 1u)));

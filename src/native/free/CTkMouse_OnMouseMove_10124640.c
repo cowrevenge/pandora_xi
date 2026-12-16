@@ -126,14 +126,14 @@ L_1012468c: ;
     {
         xi_st32(self + (8), (uint32_t)(0u));
     }
-    if ((int32_t)xi_ld32(self + (4)) > (int16_t)(XI_GLOBAL(uint32_t, 0x106218b8u)))
+    if ((int32_t)xi_ld32(self + (4)) > (int16_t)(XI_GLOBAL(uint16_t, 0x106218b8u)))
     {
-        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218b8u));
+        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b8u));
         xi_st32(self + (4), (uint32_t)(eax - 1u));
     }
-    if ((int32_t)xi_ld32(self + (8)) > (int16_t)(XI_GLOBAL(uint32_t, 0x106218bau)))
+    if ((int32_t)xi_ld32(self + (8)) > (int16_t)(XI_GLOBAL(uint16_t, 0x106218bau)))
     {
-        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218bau));
+        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218bau));
         xi_st32(self + (8), (uint32_t)(eax - 1u));
     }
     return;

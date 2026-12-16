@@ -55,7 +55,7 @@ uint32_t eax;
     {
         t3 = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
         xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)((uint8_t)t3));
-        xi_st8(XI_PTR(unsigned char *, eax) + (1), (uint8_t)((XI_GLOBAL(uint32_t, 0x103d0240u))));
+        xi_st8(XI_PTR(unsigned char *, eax) + (1), (uint8_t)((XI_GLOBAL(uint8_t, 0x103d0240u))));
         eax = eax + 1u;
         edx = (edx & 0xffffff00u) | t3;
     }

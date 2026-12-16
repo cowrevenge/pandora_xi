@@ -74,7 +74,7 @@ uint32_t eax;
 E_1026dd0a:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    XI_GLOBAL(uint32_t, 0x103a0864u) = (uint8_t)(2u);
+    XI_GLOBAL(uint8_t, 0x103a0864u) = (uint8_t)(2u);
 ;
     XI_GLOBAL(uint32_t, 0x1099aeb0u) = (uint32_t)(0u);
 ;

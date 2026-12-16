@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126a00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEventCtrl_RemoveAllData_10126a00.h"
+#include "CTkMenuMng_fn_10126580_10126580.h"
 #include "CTkMsgWinData_RemoveEventFlg_10129290.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
@@ -92,7 +93,7 @@ L_10126a31: ;
         t8 = machine_edx;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
         *out_edx = t8;
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10126580u)(eax);
+    t9 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126580((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_edx), 0u));
         t10 = machine_edx;
         if (t7 == 0u)
         {
@@ -138,7 +139,7 @@ L_10126a31: ;
     xi_st32(self + (44), (uint32_t)(0u));
     xi_st8(self + (52), (uint8_t)(1u));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t16) + (0))) + (76))))(t16);
-    XI_GLOBAL(uint32_t, 0x10488208u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10488208u) = (uint8_t)(0u);
 ;
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-12));

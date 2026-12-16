@@ -8,6 +8,7 @@
 #include "KaListBox_SetCursor_10221b90.h"
 #include "KaListBox_SetListCnt_10221a80.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
+#include "KaMenuMagicSel_merge_spell_lists_1022c030.h"
 
 void KaMenuMagicSel_Create(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -118,7 +119,7 @@ E_1022c3a0:
 E_1022c3c4:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-56)));
-        ((uint32_t (*)(void))(uintptr_t)0x1022c030u)();
+        (KaMenuMagicSel_merge_spell_lists((XI_GLOBAL(uint32_t, 0x10667a7cu)), eax, ebp, (XI_GLOBAL(uint32_t, 0x10667a7cu)), edi, edx, esi, 0u, 0u, 0u, 0u), 0u);
         t1 = machine_edx;
         t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a7cu))) + (2176));
         *out_eax = (XI_GLOBAL(uint32_t, 0x10667a7cu));
@@ -175,7 +176,7 @@ L_1022c482: ;
 E_1022c482:
             if ((uint8_t)arg2 != 0u) goto L_1022c542;
 E_1022c48e:
-            if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u)) goto L_1022c579;
+            if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)) goto L_1022c579;
 E_1022c49b:
             t5 = ebx + esi * 0x64u;
             *out_eax = esi * 5u;
@@ -193,12 +194,12 @@ E_1022c4b9:
 E_1022c4c1:
             if ((int32_t)esi >= 736) goto L_1022c525;
 E_1022c4c9:
-            if ((XI_GLOBAL(uint32_t, 0x10485640u)) != 0x10u)
+            if ((XI_GLOBAL(uint8_t, 0x10485640u)) != 0x10u)
             {
-                eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+                eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
                 goto L_1022c4dc;
             }
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
 E_1022c4d2:
             loc_18 = 0u;
 L_1022c4ed: ;
@@ -334,7 +335,7 @@ E_1022c439:
     goto L_1022c43d;
 L_1022c4dc: ;
 E_1022c4dc:
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) != 0x10u) goto L_1022c52a;
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) != 0x10u) goto L_1022c52a;
 E_1022c4e5:
     loc_18 = 1u;
     goto L_1022c4ed;
@@ -343,7 +344,7 @@ E_1022c51d:
     ebp = loc_8;
 L_1022c525: ;
 E_1022c525:
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
 L_1022c52a: ;
 E_1022c52a:
     if ((uint8_t)eax == 0x14u) goto L_1022c534;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10143950.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mp_fn_10143950_10143950.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "menu_mp_OnDrawCalc_inner_step_101420a0.h"
@@ -76,7 +77,7 @@ E_1014395b:
         t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2beu);
         t2 = machine_edx;
         *out_edx = t2;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t1, 1u);
+        (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
         t3 = machine_edx;
         t4 = ((self->field_0x8) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (self->field_0x8)) + (76));
         *out_eax = t4;
@@ -143,34 +144,34 @@ E_101439c7:
         edx = t21;
     }
 E_101439cc:
-    t22 = (XI_GLOBAL(uint32_t, 0x10485668u));
+    t22 = (XI_GLOBAL(uint16_t, 0x10485668u));
     self->field_0x46 = (uint16_t)((uint16_t)t22);
 ;
-    t23 = (XI_GLOBAL(uint32_t, 0x1048566au));
+    t23 = (XI_GLOBAL(uint16_t, 0x1048566au));
     self->field_0x66 = (uint16_t)((uint16_t)t23);
 ;
-    t24 = (XI_GLOBAL(uint32_t, 0x1048566cu));
+    t24 = (XI_GLOBAL(uint16_t, 0x1048566cu));
     self->field_0x86 = (uint16_t)((uint16_t)t24);
 ;
-    t25 = (XI_GLOBAL(uint32_t, 0x1048566eu));
+    t25 = (XI_GLOBAL(uint16_t, 0x1048566eu));
     self->field_0xa6 = (uint16_t)((uint16_t)t25);
 ;
-    t26 = (XI_GLOBAL(uint32_t, 0x10485670u));
+    t26 = (XI_GLOBAL(uint16_t, 0x10485670u));
     self->field_0xc6 = (uint16_t)((uint16_t)t26);
 ;
-    t27 = (XI_GLOBAL(uint32_t, 0x10485672u));
+    t27 = (XI_GLOBAL(uint16_t, 0x10485672u));
     self->field_0xe6 = (uint16_t)((uint16_t)t27);
 ;
-    t28 = (XI_GLOBAL(uint32_t, 0x10485674u));
+    t28 = (XI_GLOBAL(uint16_t, 0x10485674u));
     self->field_0x106 = (uint16_t)((uint16_t)t28);
 ;
-    t29 = (XI_GLOBAL(uint32_t, 0x10485676u));
+    t29 = (XI_GLOBAL(uint16_t, 0x10485676u));
     self->field_0x126 = (uint16_t)((uint16_t)t29);
 ;
-    t30 = (XI_GLOBAL(uint32_t, 0x10485664u));
+    t30 = (XI_GLOBAL(uint16_t, 0x10485664u));
     self->field_0x146 = (uint16_t)((uint16_t)t30);
 ;
-    self->field_0x166 = (uint16_t)((XI_GLOBAL(uint32_t, 0x10485666u)));
+    self->field_0x166 = (uint16_t)((XI_GLOBAL(uint16_t, 0x10485666u)));
 ;
     *out_esi = in_esi;
     *out_edx = ((edx | t23 | t26) & 0xffff0000u) | t29;

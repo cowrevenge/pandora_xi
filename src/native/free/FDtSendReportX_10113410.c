@@ -3,6 +3,7 @@
 #include "FDtSendReportX_10113410.h"
 #include "BuildReportAttrLine_10113a70.h"
 #include "FDtHistAttrIter_IsDone_1010f600.h"
+#include "FDtHistAttrIter_Next_1010f7a0.h"
 #include "FDtHistAttrIter_dtor_1010f680.h"
 #include "FDtSendReportX_reset_member_helper_1010f5f0.h"
 #include "FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor_101139c0.h"
@@ -11,6 +12,11 @@
 void FDtSendReportX(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[644];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 604;
@@ -206,17 +212,17 @@ E_10113428:
         ebp = eax;
 E_1011343d:
         xi_st32(pnx_sp0 + (-532), (uint32_t)(0u));
-        t4 = (XI_GLOBAL(uint32_t, 0x104e1b64u));
-        XI_GLOBAL(uint32_t, 0x104e1b64u) = (uint8_t)((uint8_t)(t4 + 1u));
+        t4 = (XI_GLOBAL(uint8_t, 0x104e1b64u));
+        XI_GLOBAL(uint8_t, 0x104e1b64u) = (uint8_t)((uint8_t)(t4 + 1u));
 ;
         if ((uint8_t)(t4 + 1u) == 0u)
         {
 E_10113453:
-            XI_GLOBAL(uint32_t, 0x104e1b64u) = (uint8_t)(1u);
+            XI_GLOBAL(uint8_t, 0x104e1b64u) = (uint8_t)(1u);
 ;
         }
 E_1011345a:
-        xi_st16(XI_PTRP(unsigned char *, pnx_sp0) + (-532), (uint16_t)((uint32_t)(XI_GLOBAL(uint32_t, 0x104e1b64u)) << 8u ^ (arg2 & 0xfu)));
+        xi_st16(XI_PTRP(unsigned char *, pnx_sp0) + (-532), (uint16_t)((uint32_t)(XI_GLOBAL(uint8_t, 0x104e1b64u)) << 8u ^ (arg2 & 0xfu)));
         xi_st32(pnx_sp0 + (-552), (uint32_t)(ebp + 8u));
         xi_st32(pnx_sp0 + (-556), (uint32_t)(ebp));
         *out_eax = ebp + 8u;
@@ -253,7 +259,7 @@ E_101134c4:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (548), xi_ld32(pnx_sp0 + (-548)));
-                t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101139c0u)(arg1, ebp, ebx);
+                t10 = FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor(0u, arg1, ebp, ebx, ebx, ecx, edx, ebx, ebx, &pnx_callee_ebx);
                 t11 = machine_edx;
                 eax = t10;
                 edx = t11;
@@ -435,7 +441,7 @@ E_1011366b:
                 *out_ecx = ecx;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-480));
                 xi_st32(pnx_sp0 + (548), xi_ld32(pnx_sp0 + (-548)));
-                t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10113a70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-480)), 0xf4u);
+                t33 = BuildReportAttrLine(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-480)), 0xf4u, ebp, ebx, ecx, edi, edx, esi, ebp, ebx, edi, edx, esi, 0xf4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t34 = in_ecx;
                 t35 = machine_edx;
                 eax = t33;
@@ -611,7 +617,7 @@ E_101137a8:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (560), xi_ld32(pnx_sp0 + (-548)));
-                t47 = ((uint32_t (*)(void))(uintptr_t)0x1010f7a0u)();
+                t47 = FDtHistAttrIter_Next(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516))), eax, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), edi, edx, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t48 = machine_edx;
                 eax = t47;
                 edx = t48;

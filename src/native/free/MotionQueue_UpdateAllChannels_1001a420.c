@@ -99,15 +99,15 @@ E_1001a420:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
-    if ((XI_GLOBAL(uint32_t, 0x10456d28u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10456d28u)) & 1u)
     {
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10456d28u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456d28u));
 E_1001a436:
-        XI_GLOBAL(uint32_t, 0x10456d28u) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x10456d28u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         *out_eax = eax;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(eax | 1u);

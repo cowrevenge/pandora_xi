@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "font_usgaiji_shape_find_1011cec0.h"
 #include "ShapeMng_FindShape_10120450.h"
+#include "Sjis_ToJisIndex_1011c940.h"
 
-uint32_t font_usgaiji_shape_find(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t font_usgaiji_shape_find(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -34,7 +35,7 @@ L_1011ceec: ;
     *out_eax = arg1;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c940u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    t1 = Sjis_ToJisIndex(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), eax, in_ecx, edx, &pnx_callee_edx);
     t2 = in_edx;
     if ((uint32_t)(int16_t)t1 < 0x2115u)
     {

@@ -5,9 +5,12 @@
 #include "CMoDistMorphElem_do_Insert_1006ae30.h"
 #include "CMoVuElem_Draw_10043f40.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "TexRef_EnsureRenderTarget_100755a0.h"
 #include "fn_103134c6_103134c6.h"
+#include "forward_to_CDx_PushRenderTarget_stub_1006a060.h"
 
 void TextureHolder_BindTinted(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -144,20 +147,20 @@ E_10075a27:
     *out_eax = eax;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1006a060u)(ecx, t2, edx);
+    t3 = (forward_to_CDx_PushRenderTarget_stub(eax, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), edx), 0u);
     t4 = in_edx;
     eax = t3;
     edx = t4;
 E_10075a38:
-    if ((XI_GLOBAL(uint32_t, 0x1047d154u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d154u)) & 1u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d154u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d154u));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d154u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d154u));
 E_10075a41:
-        XI_GLOBAL(uint32_t, 0x1047d154u) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x1047d154u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         *out_eax = eax;
         *out_edx = (edx & 0xffffff00u) | (uint8_t)(eax | 1u);
@@ -196,7 +199,7 @@ E_10075a8e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(4u);
+    t14 = (DynVB_Reserve(XI_CAST(unsigned char *, 4u), 4u, ecx, &pnx_callee_ecx), 0u);
     t15 = in_edx;
     eax = t14;
     edx = t15;

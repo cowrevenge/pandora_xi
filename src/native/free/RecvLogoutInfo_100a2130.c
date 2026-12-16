@@ -22,8 +22,8 @@ uint32_t eax;
     default: break;
     }
 E_100a2130:
-    if ((XI_GLOBAL(uint32_t, 0x10487ef4u)) != 0u) goto L_100a213c;
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487ef4u));
+    if ((XI_GLOBAL(uint8_t, 0x10487ef4u)) != 0u) goto L_100a213c;
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487ef4u));
 E_100a2139:
     return eax & 0xffffff00u;
 L_100a213c: ;
@@ -47,7 +47,7 @@ E_100a2145:
         edx = t3;
     }
 E_100a2152:
-    XI_GLOBAL(uint32_t, 0x10487ef4u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10487ef4u) = (uint8_t)(0u);
 ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;

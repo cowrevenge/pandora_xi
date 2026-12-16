@@ -169,13 +169,13 @@ E_100c8946:
         goto L_100c8a2c;
     }
 E_100c894e:
-    if ((XI_GLOBAL(uint32_t, 0x10487f81u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f81u)) != 0u)
     {
         loc_c = in_esi;
         loc_8 = 0u;
         goto L_100c8a2c;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
 E_100c895b:
     *out_eax = eax;
     *out_edx = edx;

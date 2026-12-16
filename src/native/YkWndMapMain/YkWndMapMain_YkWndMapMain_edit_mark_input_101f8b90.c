@@ -163,9 +163,9 @@ double d14;
             edx = t29;
         }
     }
-    t30 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
-    t31 = (XI_GLOBAL(uint32_t, 0x106218bau));
-    t32 = (XI_GLOBAL(uint32_t, 0x106218b6u));
+    t30 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
+    t31 = (XI_GLOBAL(uint16_t, 0x106218bau));
+    t32 = (XI_GLOBAL(uint16_t, 0x106218b6u));
     arg_0x4 = (uint32_t)(t30);
     d33 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d33);

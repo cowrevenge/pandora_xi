@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_101491a0.h"
 #include "Acter_TestFlagBit_10097e80.h"
+#include "CTkMenuResource_do_RecvEquipList_10160fb0.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step_10160f30.h"
 #include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step_10160f00.h"
@@ -12,6 +13,7 @@
 void CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -140,9 +142,9 @@ E_101491b6:
 E_101491e3:
     t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) == 0u)
     {
-        ecx = (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+        ecx = (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
         eax = t7;
         edx = t6;
         loc_8 = t6;
@@ -151,11 +153,11 @@ E_10149212:
     }
     else
     {
-        ecx = (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+        ecx = (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
         edx = t6;
-        pf = PARITY((XI_GLOBAL(uint32_t, 0x10485640u)));
-        zf = (XI_GLOBAL(uint32_t, 0x10485640u)) == 0u;
-        sf = (int8_t)(XI_GLOBAL(uint32_t, 0x10485640u)) < 0;
+        pf = PARITY((XI_GLOBAL(uint8_t, 0x10485640u)));
+        zf = (XI_GLOBAL(uint8_t, 0x10485640u)) == 0u;
+        sf = (int8_t)(XI_GLOBAL(uint8_t, 0x10485640u)) < 0;
         loc_8 = t6;
 E_10149205:
         t8 = 1u << (ecx & 0x1fu);
@@ -294,7 +296,7 @@ E_10149337:
             *out_edx = edx;
             t25 = (XI_GLOBAL(uint32_t, 0x106218fcu));
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-            t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10160fb0u)(ebx);
+            t26 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, ebx), ebx, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
             t27 = in_ecx;
             t28 = machine_edx;
             if (t26 == 0u)
@@ -328,7 +330,7 @@ E_1014935e:
 E_1014936e:
                 if (arg1 != 0x1au) goto L_10149397;
 E_10149375:
-                if ((XI_GLOBAL(uint32_t, 0x10485641u)) < 0x60u)
+                if ((XI_GLOBAL(uint8_t, 0x10485641u)) < 0x60u)
                 {
                     ebx = 0x80404040u;
                     loc_18 = 0x80404040u;

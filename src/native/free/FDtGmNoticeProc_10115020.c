@@ -101,11 +101,11 @@ E_10115040:
     if ((XI_GLOBAL(uint32_t, 0x104e1710u)) == 0u) goto L_10115166;
     eax = (XI_GLOBAL(uint32_t, 0x104e1710u));
 E_10115052:
-    if ((XI_GLOBAL(uint32_t, 0x104e1716u)) != 0u) goto L_10115166;
+    if ((XI_GLOBAL(uint16_t, 0x104e1716u)) != 0u) goto L_10115166;
 E_1011505f:
     if ((XI_GLOBAL(uint32_t, 0x104e1718u)) != 0u) goto L_10115074;
 E_10115067:
-    if ((XI_GLOBAL(uint32_t, 0x104e1720u)) != 0u) goto L_10115166;
+    if ((XI_GLOBAL(uint16_t, 0x104e1720u)) != 0u) goto L_10115166;
 L_10115074: ;
 E_10115074:
     if ((XI_GLOBAL(uint32_t, 0x10662dccu)) == 0u) goto L_10115166;
@@ -125,11 +125,11 @@ E_10115095:
         eax = (XI_GLOBAL(uint32_t, 0x104e1710u));
         ecx = (XI_GLOBAL(uint32_t, 0x104e1718u));
 E_101150a4:
-        XI_GLOBAL(uint32_t, 0x104e171cu) = (uint16_t)(0u);
+        XI_GLOBAL(uint16_t, 0x104e171cu) = (uint16_t)(0u);
 ;
-        XI_GLOBAL(uint32_t, 0x104e171eu) = (uint16_t)(0u);
+        XI_GLOBAL(uint16_t, 0x104e171eu) = (uint16_t)(0u);
 ;
-        XI_GLOBAL(uint32_t, 0x104e1720u) = (uint16_t)(0u);
+        XI_GLOBAL(uint16_t, 0x104e1720u) = (uint16_t)(0u);
 ;
         XI_GLOBAL(uint32_t, 0x104e1718u) = (uint32_t)(eax);
 ;
@@ -206,9 +206,9 @@ E_1011510e:
     }
     esi = t9;
 E_10115158:
-    XI_GLOBAL(uint32_t, 0x104e171cu) = (uint16_t)((uint16_t)((XI_GLOBAL(uint32_t, 0x104e171cu)) + 1u));
+    XI_GLOBAL(uint16_t, 0x104e171cu) = (uint16_t)((uint16_t)((XI_GLOBAL(uint16_t, 0x104e171cu)) + 1u));
 ;
-    XI_GLOBAL(uint32_t, 0x104e1720u) = (uint16_t)((uint16_t)esi);
+    XI_GLOBAL(uint16_t, 0x104e1720u) = (uint16_t)((uint16_t)esi);
 ;
 L_10115166: ;
 E_10115166:
@@ -253,9 +253,9 @@ E_101151a3:
         goto L_101151c9;
     }
 E_101151b7:
-    XI_GLOBAL(uint32_t, 0x104e1720u) = (uint16_t)((uint16_t)((uint16_t)esi + (XI_GLOBAL(uint32_t, 0x104e1720u))));
+    XI_GLOBAL(uint16_t, 0x104e1720u) = (uint16_t)((uint16_t)((uint16_t)esi + (XI_GLOBAL(uint16_t, 0x104e1720u))));
 ;
-    XI_GLOBAL(uint32_t, 0x104e171cu) = (uint16_t)((uint16_t)((XI_GLOBAL(uint32_t, 0x104e171cu)) + 1u));
+    XI_GLOBAL(uint16_t, 0x104e171cu) = (uint16_t)((uint16_t)((XI_GLOBAL(uint16_t, 0x104e171cu)) + 1u));
 ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

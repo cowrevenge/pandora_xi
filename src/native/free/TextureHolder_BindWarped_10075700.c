@@ -5,6 +5,8 @@
 #include "CMoDistMorphElem_do_Insert_1006ae30.h"
 #include "CMoVuElem_Draw_10043f40.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "TexRef_EnsureRenderTarget_100755a0.h"
 #include "fn_103134c6_103134c6.h"
@@ -167,15 +169,15 @@ E_10075784:
     eax = t8;
     edx = t9;
 E_1007579b:
-    if ((XI_GLOBAL(uint32_t, 0x1047d1fcu)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d1fcu)) & 1u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d1fcu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d1fcu));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d1fcu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d1fcu));
 E_100757a4:
-        XI_GLOBAL(uint32_t, 0x1047d1fcu) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x1047d1fcu) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         *out_eax = eax;
         *out_edx = (edx & 0xffffff00u) | (uint8_t)(eax | 1u);
@@ -208,7 +210,7 @@ E_100757da:
     *out_edx = t16;
     t19 = (XI_GLOBAL(uint32_t, 0x1047d150u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(t16);
+    t20 = (DynVB_Reserve(XI_CAST(unsigned char *, t16), t16, ecx, &pnx_callee_ecx), 0u);
     t21 = in_edx;
     eax = t20;
     edx = t21;

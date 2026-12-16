@@ -20,18 +20,18 @@ uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         edx = in_edx;
         goto L_102076f7;
     }
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) == 0x12u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) == 0x12u)
     {
-        edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+        edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
         goto L_102076f1;
     }
-    edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) != 0x12u) goto L_102076f7;
+    edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) != 0x12u) goto L_102076f7;
     xi_st8(self + (28), (uint8_t)(1u));
 L_10207691: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

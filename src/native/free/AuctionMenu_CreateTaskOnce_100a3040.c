@@ -4,10 +4,14 @@
 #include "AuctionMenu_GetSceneStateCode_100a30e0.h"
 #include "AuctionMenu_InitRecord_100a2fd0.h"
 #include "AuctionMenu_do_Constructor_100a2790.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "YmTask_fn_100a28e0_100a28e0.h"
 
 uint32_t AuctionMenu_CreateTaskOnce(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -62,9 +66,9 @@ E_100a3051:
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xf0u, 4u);
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, &pnx_callee_edx), 0u);
     t10 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t7 == 0u)
     {
@@ -93,7 +97,7 @@ E_100a30a8:
     xi_st32(XI_PTR(unsigned char *, t13) + (84), (uint32_t)(0x100a3130u));
     *out_eax = t13;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100a28e0u)();
+    t14 = (YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, edx, edx, &pnx_callee_ebx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return (t14 & 0xffffff00u) | 1u;

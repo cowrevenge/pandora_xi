@@ -89,9 +89,9 @@ E_100a1897:
         ecx = t2;
         edx = t3;
 E_100a18a7:
-        XI_GLOBAL(uint32_t, 0x10482f40u) = (uint16_t)((uint16_t)eax);
+        XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)eax);
 ;
-        XI_GLOBAL(uint32_t, 0x104855aau) = (uint16_t)((uint16_t)eax);
+        XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)((uint16_t)eax);
 ;
         XI_GLOBAL(uint32_t, 0x10487020u) = (uint32_t)(0u);
 ;
@@ -126,7 +126,7 @@ E_100a18f1:
             xi_st32(pnx_sp0 + (-132), (uint32_t)(arg1));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-            t7 = Acter_CheckIdAgainstBlockBits(ecx, arg1, edx, ecx, &pnx_callee_edx);
+            t7 = Acter_CheckIdAgainstBlockBits(ecx, arg1, ecx, &pnx_callee_edx);
             if ((uint8_t)t7 != 0u)
             {
                 eax = t7;

@@ -2,12 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_FindRecordIdByText_10222e20.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "DrawAbilityList_do_GetCell_10223b10.h"
+#include "FsWordCategory_do_GetCell_10223a90.h"
+#include "KaMenuAbilitySel_make_ability_index_10223c90.h"
+#include "XiAtelMess_fn_10223930_10223930.h"
 #include "send_0x01C_command_data_req_100fc9c0.h"
 
 uint32_t MenuPanels_FindRecordIdByText(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -181,7 +187,7 @@ L_10222e93: ;
 E_10222e93:
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
 
-                t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223930u)(ebx);
+                t2 = (XiAtelMess_fn_10223930(eax, ecx, edx, &pnx_callee_eax), 0u);
                 t3 = machine_edx;
                 eax = t2;
                 edx = t3;
@@ -193,7 +199,7 @@ E_10222e99:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-                t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223a90u)(loc_20);
+                t4 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, loc_20), loc_20, esi);
                 t5 = in_ecx;
                 t6 = machine_edx;
                 eax = t4;
@@ -202,7 +208,7 @@ E_10222e99:
 E_10222ea0:
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-                t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10223930u)(ebx, eax);
+                t7 = (XiAtelMess_fn_10223930(eax, ecx, edx, &pnx_callee_eax), 0u);
                 t8 = machine_edx;
                 eax = t7;
                 edx = t8;
@@ -213,7 +219,7 @@ E_10222ea7:
                 *out_ecx = eax;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
 
-                t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223b10u)(loc_24);
+                t9 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, loc_24), loc_24, esi);
                 t10 = in_ecx;
                 eax = t9;
                 ecx = t10;
@@ -270,7 +276,7 @@ L_10222f0d: ;
 E_10222f0d:
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
 
-                t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223930u)(ebx);
+                t13 = (XiAtelMess_fn_10223930(eax, ecx, edx, &pnx_callee_eax), 0u);
                 t14 = machine_edx;
                 eax = t13;
                 edx = t14;
@@ -282,7 +288,7 @@ E_10222f13:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-                t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223a90u)(loc_20);
+                t15 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, loc_20), loc_20, esi);
                 t16 = in_ecx;
                 t17 = machine_edx;
                 eax = t15;
@@ -291,7 +297,7 @@ E_10222f13:
 E_10222f1a:
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-                t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10223930u)(ebx, eax);
+                t18 = (XiAtelMess_fn_10223930(eax, ecx, edx, &pnx_callee_eax), 0u);
                 t19 = machine_edx;
                 eax = t18;
                 edx = t19;
@@ -302,7 +308,7 @@ E_10222f21:
                 *out_ecx = eax;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
 
-                t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223b10u)(loc_24);
+                t20 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, loc_24), loc_24, esi);
                 t21 = in_ecx;
                 eax = t20;
                 ecx = t21;
@@ -384,7 +390,7 @@ E_10222fb1:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
 
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10223c90u)();
+    t25 = KaMenuAbilitySel_make_ability_index(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))), eax, (XI_GLOBAL(uint32_t, 0x10667150u)), edx, esi, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t26 = machine_edx;
     eax = t25;
     edx = t26;
@@ -431,7 +437,7 @@ E_10222ffc:
     if (ebx != 0u) goto L_10223026;
 L_10223000: ;
 E_10223000:
-    t27 = (XI_GLOBAL(uint32_t, 0x10485f7au));
+    t27 = (XI_GLOBAL(uint16_t, 0x10485f7au));
     if ((uint16_t)t27 != 0u)
     {
 E_1022300a:
@@ -449,7 +455,7 @@ E_1022300f:
         if (eax != 0u)
         {
 E_10223013:
-            t31 = (eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+            t31 = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
             send_0x01C_command_data_req(XI_CAST(unsigned char *, t31), 1u, 0u, ecx, &pnx_callee_eax, &pnx_callee_ecx);

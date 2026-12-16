@@ -683,7 +683,7 @@ E_101b8a02:
         *out_ecx = t13;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (376), xi_ld32(pnx_sp0 + (-392)));
-        t14 = font_usgaiji_shape_find(t13, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+        t14 = font_usgaiji_shape_find(t13, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
         t15 = in_ecx;
         t16 = in_edx;
         eax = t14;

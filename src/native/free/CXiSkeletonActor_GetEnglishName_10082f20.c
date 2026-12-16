@@ -2,9 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_GetEnglishName_10082f20.h"
 #include "CXiActor_IsInModelSlotTable_10085490.h"
+#include "XiAtelBuff_GetGameStatusName_10097840.h"
 
-uint32_t CXiSkeletonActor_GetEnglishName(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CXiSkeletonActor_GetEnglishName(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,7 +24,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    XI_GLOBAL(uint32_t, 0x1047d580u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d580u) = (uint8_t)(0u);
 ;
     if (xi_ld32(self + (112)) == 0u) goto L_10082f58;
     *out_edx = in_edx;
@@ -33,7 +40,7 @@ uint32_t eax;
         edx = t2;
         t3 = xi_ld32(self + (112));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10097840u)();
+        t4 = XiAtelBuff_GetGameStatusName(0u, XI_CAST(unsigned char *, t3), eax, in_ebp, in_ebx, t3, in_edi, edx, in_esi, in_ebp, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t5 = in_ecx;
         eax = t4;
         ecx = t5;

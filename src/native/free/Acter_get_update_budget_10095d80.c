@@ -6,7 +6,7 @@ uint32_t Acter_get_update_budget()
 {
 uint32_t eax;
 
-    if ((XI_GLOBAL(uint32_t, 0x10482f44u)) == 0u) goto L_10095d8f;
+    if ((XI_GLOBAL(uint8_t, 0x10482f44u)) == 0u) goto L_10095d8f;
     return 0x82u;
 L_10095d8f: ;
     if ((int32_t)(XI_GLOBAL(uint32_t, 0x1035af30u)) >= 1)

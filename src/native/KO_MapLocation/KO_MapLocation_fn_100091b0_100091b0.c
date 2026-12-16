@@ -574,14 +574,14 @@ E_100094e2:
         if ((uint8_t)ebx == 0u)
         {
 E_100094fb:
-            t38 = (XI_GLOBAL(uint32_t, 0x1034f8e0u));
+            t38 = (XI_GLOBAL(uint16_t, 0x1034f8e0u));
             xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t38));
             ecx = (ecx & 0xffff0000u) | t38;
         }
         else
         {
 E_100094ef:
-            xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((XI_GLOBAL(uint32_t, 0x1034ffb8u))));
+            xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((XI_GLOBAL(uint16_t, 0x1034ffb8u))));
         }
     }
 E_10009506:

@@ -193,7 +193,7 @@ E_101789be:
             if (arg2 != 0u)
             {
 E_101789dc:
-                XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint8_t)(1u);
+                XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)(1u);
 ;
                 eax = arg2;
             }
@@ -208,7 +208,7 @@ E_101789c6:
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
                 t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc680u)(1u, t11);
                 t13 = machine_edx;
-                XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint8_t)((uint8_t)t12);
+                XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)((uint8_t)t12);
 ;
                 eax = t12;
                 edx = t13;

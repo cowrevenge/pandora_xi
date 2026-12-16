@@ -3,15 +3,23 @@
 #include "XiControlActor_UpdateCamera_100a5e10.h"
 #include "Camera_SetPosition_1001e760.h"
 #include "XiControlActor_UpdateView_100a5ef0.h"
+#include "YmCameraManager_Follow_1001ee60.h"
+#include "YmCameraManager_SetEye_P7XiActor_10021110.h"
 #include "camera_manager_get_current_camera_10015250.h"
 #include "control_stick_vector_set_1025e0b0.h"
 #include "vec3_add_10026fa0.h"
 
-void XiControlActor_UpdateCamera(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiControlActor_UpdateCamera(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -77,12 +85,12 @@ E_100a5e24:
         goto L_100a5eb8;
     }
 E_100a5e30:
-    if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
         goto L_100a5e52;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
 E_100a5e39:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     *out_eax = eax;
@@ -92,7 +100,7 @@ E_100a5e39:
     t2 = machine_edx;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10021110u)(arg1);
+    t3 = (YmCameraManager_SetEye_P7XiActor(XI_CAST(unsigned char *, t1), arg1, t1, 0u, 0u, t1, 0u, machine_edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t4 = machine_edx;
     (XiControlActor_UpdateView(XI_CAST(unsigned char *, arg1), arg1, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     *out_esi = in_esi;
@@ -175,7 +183,7 @@ E_100a5ea4:
     t25 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001ee60u)(arg1);
+    t27 = (YmCameraManager_Follow(0u, XI_CAST(unsigned char *, t25), arg1, t25, in_ebp, in_ebx, t25, in_edi, t26, in_esi, in_fswx, t25, in_ebp, in_ebx, in_edi, t26, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t28 = machine_edx;
     (XiControlActor_UpdateView(XI_CAST(unsigned char *, arg1), arg1, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     loc_1c = xi_ld32(pnx_sp0 + (-28));

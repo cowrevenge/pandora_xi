@@ -6,6 +6,7 @@
 #include "XiAtelMess_XiAtelMess_copy_text_escaped_100c2d00.h"
 #include "XiAtelMess_XiAtelMess_format_braced_inner_step_100bda70.h"
 #include "XiAtelMess_XiAtelMess_format_braced_inner_step_a_100bda50.h"
+#include "XiAtelMess_expand_entry_text_101c8450.h"
 #include "XiAtelMess_format_braced_shared_step_100a36f0.h"
 #include "fn_10312031_10312031.h"
 
@@ -13,7 +14,9 @@ uint32_t XiAtelMess_format_braced(uint32_t pnx_entry, unsigned char *self, uint3
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[284];
@@ -402,7 +405,7 @@ E_100be012:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(edx);
+    t21 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, ecx), edx, eax, in_ebp, ebx, ecx, edi, edx, in_esi, ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t22 = in_ecx;
     t23 = machine_edx;
     eax = t21;
@@ -420,7 +423,7 @@ E_100bdebc:
     t17 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4)) + (uint16_t)xi_ld32(pnx_sp0 + (-176)) * 4u + 0xc64u));
     xi_st32(pnx_sp0 + (-192), (uint32_t)(t17));
     *out_eax = t17;
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(t17);
+    t18 = (uint32_t)(uintptr_t)(XiAtelMess_expand_entry_text(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x788u), t17, eax, in_ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x788u), edi, edx, in_esi, ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t19 = in_ecx;
     if (t18 != 0u)
     {
@@ -445,7 +448,7 @@ E_100bdf00:
     xi_st32(pnx_sp0 + (-192), (uint32_t)(t12));
     *out_eax = xi_ld32(self + (4));
     t13 = xi_ld32(self + (4));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(t12);
+    t14 = (uint32_t)(uintptr_t)(XiAtelMess_expand_entry_text(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x858u), t12, eax, in_ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x858u), edi, edx, in_esi, ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t15 = in_ecx;
     if (t14 != 0u)
     {

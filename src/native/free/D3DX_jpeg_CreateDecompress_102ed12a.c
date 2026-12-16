@@ -3,10 +3,12 @@
 #include "D3DX_jpeg_CreateDecompress_102ed12a.h"
 #include "D3DX_jinit_input_controller_102f5e83.h"
 #include "D3DX_jinit_marker_reader_102eefa4.h"
+#include "D3DX_jinit_memory_mgr_102f6839.h"
 
 void D3DX_jpeg_CreateDecompress(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -56,7 +58,7 @@ uint32_t eax;
     xi_st8(XI_PTR(unsigned char *, arg1) + (12), (uint8_t)(1u));
     *out_edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102f6839u)(arg1);
+    (D3DX_jinit_memory_mgr(XI_CAST(unsigned char *, arg1), arg1, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t5 = in_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0u));
@@ -88,7 +90,7 @@ L_102ed1b4: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t9 = (D3DX_jinit_input_controller(XI_CAST(unsigned char *, t7), arg1, t8, t8, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t10 = in_edx;
-    if ((XI_GLOBAL(uint32_t, 0x103ce448u)) != 2u)
+    if ((XI_GLOBAL(uint8_t, 0x103ce448u)) != 2u)
     {
         edx = t10;
     }
@@ -101,7 +103,7 @@ L_102ed1b4: ;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
         t11 = ((uint32_t (*)(void))(uintptr_t)0x102f5979u)();
         t12 = in_edx;
-        XI_GLOBAL(uint32_t, 0x103ce448u) = (uint8_t)((uint8_t)t11);
+        XI_GLOBAL(uint8_t, 0x103ce448u) = (uint8_t)((uint8_t)t11);
 ;
         edx = t12;
     }

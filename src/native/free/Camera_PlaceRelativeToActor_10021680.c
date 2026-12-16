@@ -127,9 +127,9 @@ E_10021680:
     xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-100)));
     t1 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_eax), 0u);
     t2 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10487f80u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f80u)) != 0u)
     {
-        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
         edx = t2;
 E_100217cf:
         *out_eax = eax;
@@ -213,7 +213,7 @@ E_100217cf:
     }
     else
     {
-        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
         edx = t2;
 E_1002169e:
         if ((double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))

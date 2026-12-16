@@ -9,6 +9,7 @@
 #include "CXiSchStatus_GetCaster_1018c940.h"
 #include "CXiSchStatus_Unpack_1018ca40.h"
 #include "CXiSchStatus_ctor_1018c610.h"
+#include "CXiSchStatus_fn_1018ca20_1018ca20.h"
 #include "RecvBattleCalc2_noop_helper_10222e00.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_SetCastMagicID_10085450.h"
@@ -217,7 +218,7 @@ E_1009e44a:
     t11 = CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, edi), eax, edi, edx, edx, &pnx_callee_edx);
     t12 = machine_edx;
     *out_edx = t12;
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
+    t13 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, edi), edx, esi, &pnx_callee_edx);
     t14 = machine_edx;
     if (t11 == 0u)
     {
@@ -272,12 +273,12 @@ E_1009e4b8:
     if (xi_ld32(XI_PTR(unsigned char *, ebp) + (120)) != xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (112))) + (120))) goto L_1009e511;
     eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (112));
 E_1009e4c3:
-    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) != 0u)
     {
-        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
         goto L_1009e51b;
     }
-    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
 E_1009e4cd:
     if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u) goto L_1009e568;
     ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
@@ -318,12 +319,12 @@ E_1009e4f7:
     }
 L_1009e511: ;
 E_1009e511:
-    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) == 0u)
     {
-        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
         goto L_1009e568;
     }
-    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
 L_1009e51b: ;
 E_1009e51b:
     if ((((XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u))) >> 8u & 4u) == 0u)

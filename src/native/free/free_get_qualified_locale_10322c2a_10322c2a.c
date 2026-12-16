@@ -175,9 +175,9 @@ L_10322ce7: ;
     edx = t28;
     if (arg2 != 0u)
     {
-        t29 = (XI_GLOBAL(uint32_t, 0x109b2a1cu));
+        t29 = (XI_GLOBAL(uint16_t, 0x109b2a1cu));
         xi_st16(XI_PTR(unsigned char *, arg2) + (0), (uint16_t)((uint16_t)t29));
-        t30 = (XI_GLOBAL(uint32_t, 0x109b2a38u));
+        t30 = (XI_GLOBAL(uint16_t, 0x109b2a38u));
         xi_st16(XI_PTR(unsigned char *, arg2) + (2), (uint16_t)((uint16_t)t30));
         xi_st16(XI_PTR(unsigned char *, arg2) + (4), (uint16_t)((uint16_t)edi));
         ecx = ((ecx | t29) & 0xffff0000u) | t30;

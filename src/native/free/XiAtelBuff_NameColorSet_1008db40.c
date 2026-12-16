@@ -603,7 +603,7 @@ E_1008de95:
     d34 = xi_fpop(pnx_st, pnx_top);
     if (!(d34 < (double)(XI_GLOBAL(uint32_t, 0x1032d6bcu)))) goto L_1008e0c2;
 E_1008deb6:
-    XI_GLOBAL(uint32_t, 0x10480aecu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10480aecu) = (uint8_t)(1u);
 ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

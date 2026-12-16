@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022a110.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuEvitem_global_state_routine_c_1022a110.h"
+#include "KaBuffEntry_ctor_10233250.h"
 #include "KaBuffEntry_do_GetTableEntry_10233280.h"
 #include "KaBuffEntry_dtor_10233240.h"
 #include "draw_string_right_101c9b50.h"
@@ -49,7 +50,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg2));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-68)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10233250u)(arg2, arg4);
+    (KaBuffEntry_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-44)), arg2, arg4, (uint32_t)(uintptr_t)(pnx_sp0 + (-44)), edx, &pnx_callee_eax), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     t3 = xi_ld16(XI_PTR(unsigned char *, 0x103865e4u + arg3 * 8u));
@@ -95,7 +96,7 @@ uint32_t eax;
             else
             {
                 eax = arg3 * 8u + xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-                t8 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+                t8 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
                 xi_st32(pnx_sp0 + (-23), (uint32_t)(0u));
                 t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
                 xi_st32(pnx_sp0 + (-19), (uint32_t)(0u));

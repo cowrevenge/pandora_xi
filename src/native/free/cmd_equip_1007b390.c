@@ -13,7 +13,7 @@
 #include "gcConfSysMesFilterLevelGet_100e48d0.h"
 #include "item_find_in_bags_by_name_b_101f0060.h"
 
-uint32_t cmd_equip(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmd_equip(uint32_t pnx_entry, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -257,7 +257,7 @@ E_1007b46b:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t21));
     *out_edx = t20;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t22 = equip_find_item_by_name(0u, t21, t20, eax, t21, ebx, in_ecx, in_edi, machine_edx, esi, t21, ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t22 = equip_find_item_by_name(0u, t21, t20, eax, in_cf, t21, ebx, in_ecx, in_edi, machine_edx, esi, in_zf, t21, ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t23 = machine_edx;
     if ((uint8_t)t22 != 0u)
     {
@@ -360,7 +360,7 @@ E_1007b4a9:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t29));
     *out_edx = t29;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t30 = equip_find_item_by_name(0u, t29, t28, 0xffffffffu, eax, ebx, in_ecx, in_edi, machine_edx, esi, eax, ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t30 = equip_find_item_by_name(0u, t29, t28, 0xffffffffu, in_cf, eax, ebx, in_ecx, in_edi, machine_edx, esi, in_zf, eax, ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t31 = machine_edx;
     if ((uint8_t)t30 != 0u)
     {

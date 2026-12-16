@@ -3,6 +3,7 @@
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiAtelBuff_CheckId_1008b380.h"
 #include "XiAtelMess_fn_100e8df0_100e8df0.h"
+#include "XiEvent_find_group_member_index_100ae9e0.h"
 #include "gcZoneActIndex_100fc2e0.h"
 #include "gcZoneCharID_100fc510.h"
 
@@ -124,7 +125,7 @@ E_100afb3b:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9e0u)(1u);
+    t13 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(1u, eax, (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_eax), 0u));
     t14 = machine_edx;
     eax = t13;
     edx = t14;
@@ -139,7 +140,7 @@ E_100afb44:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9e0u)(2u);
+    t11 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(2u, eax, (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_eax), 0u));
     t12 = machine_edx;
     eax = t11;
     edx = t12;
@@ -149,7 +150,7 @@ E_100afb4d:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9e0u)(3u);
+    t9 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(3u, eax, (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_eax), 0u));
     t10 = machine_edx;
     eax = t9;
     edx = t10;
@@ -159,7 +160,7 @@ E_100afb56:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9e0u)(4u);
+    t7 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(4u, eax, (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_eax), 0u));
     t8 = machine_edx;
     eax = t7;
     edx = t8;
@@ -169,7 +170,7 @@ E_100afb5f:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9e0u)(5u);
+    t5 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(5u, eax, (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_eax), 0u));
     t6 = machine_edx;
     eax = t5;
     edx = t6;

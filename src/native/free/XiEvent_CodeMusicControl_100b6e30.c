@@ -3,6 +3,7 @@
 #include "XiEvent_CodeMusicControl_100b6e30.h"
 #include "XiEvent_CodeMusicControl_shared_step_10246710.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 #include "YmMusicServer_PlayNow_100378b0.h"
 #include "YmMusicServer_Volume_10037a30.h"
 
@@ -105,7 +106,7 @@ E_100b6e76:
     t17 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         xi_st16(XI_PTR(unsigned char *, 0x10485fe4u + edi * 2u), (uint16_t)((uint16_t)t17));
         xi_st16(XI_PTR(unsigned char *, 0x1048558cu + edi * 2u), (uint16_t)(0x7fu));
-        XI_GLOBAL(uint32_t, 0x10482f1cu) = (uint16_t)(0xffffu);
+        XI_GLOBAL(uint16_t, 0x10482f1cu) = (uint16_t)(0xffffu);
 ;
     }
 E_100b6e9a:
@@ -133,7 +134,7 @@ E_100b6ed4:
             xi_st16(XI_PTR(unsigned char *, ecx) + (0), (uint16_t)(0xffu));
         }
 E_100b6ed9:
-        XI_GLOBAL(uint32_t, 0x10482f1cu) = (uint16_t)(0xffffu);
+        XI_GLOBAL(uint16_t, 0x10482f1cu) = (uint16_t)(0xffffu);
 ;
     }
 E_100b6ee2:
@@ -179,7 +180,7 @@ E_100b6f20:
     }
 E_100b6f28:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, loc_c);
+    (XiEvent_setwork(2u, loc_c, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
     *out_esi = in_esi;
     *out_edi = in_edi;

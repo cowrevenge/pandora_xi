@@ -4,12 +4,19 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FFWCaClrQueryName_101076e0.h"
 #include "FFWCaSetQueryName_10107690.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
+#include "YkWndSearchMenuName_DisableEdit_1020e290.h"
 #include "YkWndSearchMenuName_start_text_input_1020e220.h"
 
-void YkWndSearchMenuName_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndSearchMenuName_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -96,7 +103,7 @@ E_1020e3d0:
     if ((uint16_t)arg2 != 1u) goto L_1020e4b7;
 E_1020e3dc:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020e290u)(1u);
+    t25 = (uint32_t)(uintptr_t)((YkWndSearchMenuName_DisableEdit((uint32_t)(uintptr_t)(self), 1u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t26 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -135,7 +142,7 @@ E_1020e40e:
     t14 = machine_edx;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, eax + 0x5cu, 1u, 0u, 0u, 0u);
+    t15 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, eax + 0x5cu, 1u, 0u, 0u, 0u, in_df, t13, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), in_edi, machine_edx, in_esi, t13, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t16 = machine_edx;
     *out_edx = t16;
     t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385af0u, edx, 0u, &pnx_callee_edx), 0u);
@@ -158,7 +165,7 @@ E_1020e45e:
 E_1020e465:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(1u);
+    t21 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 1u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t22 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -184,7 +191,7 @@ E_1020e481:
     eax = xi_ld32(self + (20));
 E_1020e48c:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020e290u)(1u);
+    t6 = (uint32_t)(uintptr_t)((YkWndSearchMenuName_DisableEdit((uint32_t)(uintptr_t)(self), 1u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t7 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -194,7 +201,7 @@ L_1020e499: ;
 E_1020e499:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(4u);
+    t4 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 4u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t5 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -204,7 +211,7 @@ L_1020e4aa: ;
 E_1020e4aa:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(5u);
+    t2 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 5u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

@@ -29,14 +29,14 @@ double d1;
     uint32_t t5;
     uint32_t t6;
     double x0;
-    if ((XI_GLOBAL(uint32_t, 0x10487f81u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f81u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
         d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
         if (d1 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_100a6118;
         eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);

@@ -1,14 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10203a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyList_RecvGroupSolicitReq_10203a50.h"
+#include "ChatLog_AddMessage_10127c00.h"
 #include "YkWndPartyList_RecvGroupSolicitReq_shared_step_101cc590.h"
 #include "config_get_value_10193850.h"
 #include "party_solicit_play_sound_10038070.h"
 
-uint32_t YkWndPartyList_RecvGroupSolicitReq(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndPartyList_RecvGroupSolicitReq(uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[276];
@@ -126,14 +132,14 @@ L_10203a69: ;
         xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
         xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-164)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), 0u, 1u, 0u);
+        t12 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), 0u, 1u, 0u, in_af, in_cf, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t13 = machine_edx;
         eax = t12;
         edx = t13;
     }
-    XI_GLOBAL(uint32_t, 0x106643a7u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x106643a7u) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x106643a6u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106643a6u) = (uint8_t)(1u);
 ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
@@ -166,7 +172,7 @@ L_10203b32: ;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
         t17 = (XI_GLOBAL(uint32_t, 0x10578158u));
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-164)));
-        t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), 0u, 1u, 0u);
+        t18 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t17), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), 0u, 1u, 0u, in_af, in_cf, in_df, eax, in_ebp, in_ebx, t17, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t19 = in_ecx;
         t20 = machine_edx;
         eax = t18;
@@ -174,7 +180,7 @@ L_10203b32: ;
         edx = t20;
     }
     xi_st32(pnx_sp0 + (-168), (uint32_t)(0xc7u));
-    XI_GLOBAL(uint32_t, 0x106643a7u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106643a7u) = (uint8_t)(1u);
 ;
     *out_ecx = ecx;
     *out_edx = edx;
@@ -190,7 +196,7 @@ L_10203b32: ;
     eax = t24;
     edx = t25;
 L_10203ba0: ;
-    XI_GLOBAL(uint32_t, 0x106643a6u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106643a6u) = (uint8_t)(1u);
 ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;

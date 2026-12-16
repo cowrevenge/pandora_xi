@@ -1163,7 +1163,7 @@ E_10117c12:
         edx = t94;
         loc_38 = t94;
 E_10117c54:
-        t101 = (eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x1036c190u));
+        t101 = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1036c190u));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t101));
         t102 = (ecx & 0xffff0000u) | (uint16_t)(xi_ld16(self + (184)) + xi_ld16(self + (60)));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(t102));
@@ -1184,7 +1184,7 @@ E_10117c54:
         edx = t94;
         loc_38 = t94;
 E_10117c1e:
-        t95 = (xi_ld32(XI_PTR(unsigned char *, esi) + (48)) & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x1036c190u));
+        t95 = (xi_ld32(XI_PTR(unsigned char *, esi) + (48)) & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1036c190u));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t95));
         t96 = (edx & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (28)) + (uint16_t)(xi_ld16(self + (184)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (48))) + (0))) + (16))));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(t96));

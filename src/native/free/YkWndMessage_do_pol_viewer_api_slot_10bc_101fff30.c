@@ -51,8 +51,8 @@ E_101fff30:
     eax = t1;
     edx = t2;
 E_101fff47:
-    if ((XI_GLOBAL(uint32_t, 0x10663ac8u)) == 0u) goto L_101fff6a;
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663ac8u));
+    if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) == 0u) goto L_101fff6a;
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663ac8u));
 E_101fff53:
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x7au));
     *out_eax = eax;
@@ -117,7 +117,7 @@ E_101fffcf:
             edx = t8;
         }
 E_101fffd9:
-        XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
 ;
     }
 E_101fffe0:

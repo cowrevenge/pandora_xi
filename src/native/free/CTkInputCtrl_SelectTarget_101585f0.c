@@ -232,10 +232,10 @@ L_1015874a: ;
     eax = eax - 1u;
     if (eax == 0x15u)
     {
-        eax = (eax - 0x15u & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f18u));
+        eax = (eax - 0x15u & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f18u));
         goto L_10158772;
     }
-    eax = (eax - 0x15u & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f18u));
+    eax = (eax - 0x15u & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f18u));
     if ((uint8_t)eax != 1u) goto L_10158767;
     if (edi != 0x11u) goto L_101587a6;
 L_10158767: ;

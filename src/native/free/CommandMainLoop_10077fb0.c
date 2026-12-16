@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CommandMainLoop_10077fb0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
+#include "cmd_use_item_by_name_show_message_10077ed0.h"
 #include "gcZoneActIndex_100fc2e0.h"
 #include "gcZonePosSet_100fc0f0.h"
 #include "gzZonePintPrintFlgSet_100fc140.h"
@@ -10,7 +11,9 @@ void CommandMainLoop(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -91,17 +94,17 @@ uint32_t eax;
     eax = t7;
     ecx = t8;
     edx = t9;
-    if ((XI_GLOBAL(uint32_t, 0x1047d4a7u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d4a7u)) == 0u)
     {
-        t10 = (eax & 0xffffff00u) | ((XI_GLOBAL(uint32_t, 0x1047d4a6u)) ^ 1u);
-        XI_GLOBAL(uint32_t, 0x1047d4a6u) = (uint8_t)((uint8_t)t10);
+        t10 = (eax & 0xffffff00u) | ((XI_GLOBAL(uint8_t, 0x1047d4a6u)) ^ 1u);
+        XI_GLOBAL(uint8_t, 0x1047d4a6u) = (uint8_t)((uint8_t)t10);
 ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         gzZonePintPrintFlgSet(ecx, t10);
         t11 = in_ecx;
         t12 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x1047d4a7u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x1047d4a7u) = (uint8_t)(1u);
 ;
         ecx = t11;
         edx = t12;
@@ -177,10 +180,10 @@ L_1007800b: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_ebx = in_ebx;
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10077ed0u)(eax, ecx, edx); return;
+    cmd_use_item_by_name_show_message(0u, 0u, eax, 0u, 0u, ecx, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_10078005: ;
-    XI_GLOBAL(uint32_t, 0x1047d4a7u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d4a7u) = (uint8_t)(0u);
 ;
     goto L_1007800b;
 }

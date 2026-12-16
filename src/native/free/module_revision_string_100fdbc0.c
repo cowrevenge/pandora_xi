@@ -12,12 +12,12 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    if ((XI_GLOBAL(uint32_t, 0x103624d8u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103624d8u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103624d8u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103624d8u));
         goto L_100fdbd9;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103624d8u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103624d8u));
     ecx = 0x103624d8u;
 L_100fdbce: ;
     if ((uint8_t)eax == 0x3au)

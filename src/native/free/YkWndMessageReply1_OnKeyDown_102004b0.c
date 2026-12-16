@@ -3,6 +3,8 @@
 #include "YkWndMessageReply1_OnKeyDown_102004b0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndMessageReply1_OnKeyDown_shared_step_100f7590.h"
+#include "YkWndMessageReply_OpenYesno_102001a0.h"
+#include "YkWndMessage_Send_Uli_101ffbc0.h"
 
 void YkWndMessageReply1_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -62,7 +64,7 @@ uint32_t eax;
     }
     eax = t5;
     edx = t6;
-    XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
 ;
     *out_eax = eax;
     *out_edx = edx;
@@ -75,7 +77,7 @@ L_10200508: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 2u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x102001a0u)();
+    t9 = (uint32_t)(uintptr_t)((YkWndMessageReply_OpenYesno((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, edx, &pnx_callee_edx), 0u));
     t10 = machine_edx;
     *out_edx = t10;
     return;
@@ -94,7 +96,7 @@ L_10200510: ;
         t14 = xi_ld32(self + (24));
         *out_edx = t13;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ffbc0u)(t14, t13, t12, t11);
+        t15 = (YkWndMessage_Send_Uli(XI_CAST(unsigned char *, eax), t14, t13, t12, t11, 0u, 0u, machine_edx, 0u, 0u), 0u);
         t16 = machine_edx;
         eax = t15;
         edx = t16;

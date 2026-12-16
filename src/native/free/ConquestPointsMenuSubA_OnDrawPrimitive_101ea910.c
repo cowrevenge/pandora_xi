@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ea910.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConquestPointsMenuSubA_OnDrawPrimitive_101ea910.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "ConquestPointsMenuSubA_OnDrawPrimitive_get_global_helper_101e6c90.h"
 #include "draw_string_right_101c9b50.h"
 #include "fn_10312031_10312031.h"
@@ -43,9 +44,9 @@ uint32_t t1;
     xi_st16(pnx_sp0 + (-20), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-18), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-24)));
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t4), (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), 0u, machine_edx, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t5 = in_ecx;
-    t6 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+    t6 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
     xi_st32(pnx_sp0 + (-15), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-11), (uint32_t)(0u));

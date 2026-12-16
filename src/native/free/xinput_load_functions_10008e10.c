@@ -31,12 +31,12 @@ uint32_t eax;
     default: break;
     }
 E_10008e10:
-    if ((XI_GLOBAL(uint32_t, 0x10455c38u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10455c38u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10455c38u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c38u));
         goto L_10008e6c;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10455c38u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c38u));
 E_10008e19:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xca0u);

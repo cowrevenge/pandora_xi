@@ -11,7 +11,7 @@ uint32_t RecvGmCommand(uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_ecx,
     uint32_t pnx_callee_esi = 0u;
 uint32_t eax = gcGmPrintSend(0x10361ff4u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
-    if ((XI_GLOBAL(uint32_t, 0x10361e38u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10361e38u)) == 0u)
     {
         return (eax & 0xFFFFFF00u) | 1u;
     }

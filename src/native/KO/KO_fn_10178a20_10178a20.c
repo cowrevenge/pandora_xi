@@ -92,7 +92,7 @@ E_10178a63:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc680u)(1u, 0u);
-    XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint8_t)((uint8_t)t4);
+    XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)((uint8_t)t4);
 ;
     *out_esi = in_esi;
     *out_edi = in_edi;

@@ -396,16 +396,16 @@ E_101404de:
     return;
 L_101404ec: ;
 E_101404ec:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u)) goto L_10140509;
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)) goto L_10140509;
 E_101404f5:
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) == 0x12u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) == 0x12u)
     {
         eax = (eax & 0xffffff00u) | 0x12u;
         goto L_1014051d;
     }
     eax = (eax & 0xffffff00u) | 0x12u;
 E_10140501:
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) == (uint8_t)eax) goto L_1014051d;
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) == (uint8_t)eax) goto L_1014051d;
 L_10140509: ;
 E_10140509:
     *out_ecx = (XI_GLOBAL(uint32_t, 0x105781a8u));

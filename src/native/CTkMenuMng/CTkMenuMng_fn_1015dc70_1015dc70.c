@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x103722d8u)) == 0u) goto L_1015dca6;
+    if ((XI_GLOBAL(uint8_t, 0x103722d8u)) == 0u) goto L_1015dca6;
     eax = 0x103722d8u;
     ecx = (uint32_t)(uintptr_t)(self);
     edx = in_edx;

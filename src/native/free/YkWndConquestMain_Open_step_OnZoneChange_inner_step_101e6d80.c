@@ -38,9 +38,9 @@ L_101e6dc2: ;
     eax = eax + 1u;
     return 0xffffffffu;
 L_101e6ddd: ;
-    return (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, 0x1037f610u + eax * 4u));
+return (uint32_t)(uintptr_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, 0x1037f610u + eax * 4u)));
 L_101e6deb: ;
-    return (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax * 0x20u + esi + 0x1cu))) + (0));
+return (uint32_t)(uintptr_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax * 0x20u + esi + 0x1cu))) + (0)));
 L_101e6dfb: ;
     if ((int16_t)xi_ld16(self + (358)) >= (int16_t)xi_ld16(self + (360)))
     {
@@ -63,6 +63,6 @@ L_101e6e20: ;
 L_101e6e32: ;
     return 0xffffffffu;
 L_101e6e3b: ;
-    return (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax * 0x20u + esi + 0x1cu))) + (0));
+return (uint32_t)(uintptr_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax * 0x20u + esi + 0x1cu))) + (0)));
     return eax;
 }

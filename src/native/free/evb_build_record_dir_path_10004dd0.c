@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "evb_build_record_dir_path_10004dd0.h"
 
-void evb_build_record_dir_path(uint32_t sp0, uint32_t param)
+void evb_build_record_dir_path(uint32_t param)
 {
     unsigned char pnx_frame[332];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +39,7 @@ const unsigned char *buf = pnx_sp0 - (260);
     }
 
     uint32_t edx = (XI_GLOBAL(uint32_t, 0x1034f8e4u));
-    uint8_t al = (XI_GLOBAL(uint32_t, 0x1034f8e8u));
+    uint8_t al = (XI_GLOBAL(uint8_t, 0x1034f8e8u));
 
     --edi;                         /* edi points at the terminator */
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(edx));                /* write 4 bytes at the terminator */
@@ -57,7 +57,7 @@ const unsigned char *buf = pnx_sp0 - (260);
             break;
     }
 
-    uint16_t cx = (XI_GLOBAL(uint32_t, 0x1034f8e0u));
+    uint16_t cx = (XI_GLOBAL(uint16_t, 0x1034f8e0u));
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)(cx));            /* write 2 bytes at the new terminator */
 
     /* repne scasb al=0 over param: length including terminator. */

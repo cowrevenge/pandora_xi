@@ -26,7 +26,7 @@ uint32_t eax;
         goto L_1011881f;
     }
     eax = (eax & 0xffffff00u) | t1;
-    t2 = (XI_GLOBAL(uint32_t, 0x1036c190u));
+    t2 = (XI_GLOBAL(uint16_t, 0x1036c190u));
     xi_st16(self + (100), (uint16_t)((uint16_t)t2));
     *out_edx = 0u;
     return;

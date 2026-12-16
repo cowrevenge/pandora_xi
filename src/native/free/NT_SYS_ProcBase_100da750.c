@@ -14,11 +14,13 @@
 #include "gcLoginChrDeleteProc_100ef020.h"
 #include "gcLoginChrListProc_100edfb0.h"
 #include "gcLoginChrSelectProc_100ee160.h"
+#include "gcLoginDataloadProc_100ef4c0.h"
 #include "gcLoginGetIsLogout_100ef8b0.h"
 #include "gcLoginGetIsZoneChange_100ef870.h"
 #include "gcLoginMoveGMChrProc_100eede0.h"
 #include "gcLoginRenameChrProc_100eeb70.h"
 #include "gcMainClearActivityCounter_100f05f0.h"
+#include "ntGameProc2_10103920.h"
 
 uint32_t NT_SYS_ProcBase(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -896,7 +898,7 @@ E_100dab3b:
     t41 = machine_edx;
     *out_ebx = 0x65u;
     *out_edx = t41;
-    t42 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ef4c0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 7u, t38));
+    t42 = (gcLoginDataloadProc(XI_CAST(uint32_t *, t40), eax, t40, edx, &pnx_callee_eax), 0u);
     t43 = machine_edx;
     if (t42 != 0xffffffffu)
     {

@@ -318,7 +318,7 @@ L_100a3a39: ;
     ecx = (XI_GLOBAL(uint32_t, 0x10578450u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = CTkPost_RequestEnterPostMode(XI_CAST(unsigned char *, ecx), 0u, ecx, 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t11 = CTkPost_RequestEnterPostMode(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, 0u, ecx, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     t12 = machine_edx;
     *out_edx = t12;
     return (t11 & 0xffffff00u) | 1u;

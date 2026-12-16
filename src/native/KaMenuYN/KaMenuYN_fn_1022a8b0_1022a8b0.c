@@ -3,17 +3,22 @@
 #include "KaMenuYN_fn_1022a8b0_1022a8b0.h"
 #include "CTkMenuCtrlData_GetButtonScale_10118980.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
+#include "KaListBox_do_GetInstance_1022a710.h"
 #include "KaListBox_get_entry_wrapper_1022a6f0.h"
 #include "OnKeyDown_OnCreate_return_constant_helper_102295c0.h"
 #include "TargetMenu_IndexOf_101544f0.h"
 #include "currency_window_OnDrawPrimitive_step_OnDrawPrimitive_1022a860.h"
 #include "currency_window_OnDrawPrimitive_step_OnDrawPrimitive_a_1022a810.h"
 #include "currency_window_get_page_10221db0.h"
+#include "menu_abisortw_fn_10221f50_10221f50.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
 
 void KaMenuYN_fn_1022a8b0(uint32_t pnx_entry, struct KaMenuYN *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -105,7 +110,7 @@ E_1022a8b0:
 E_1022a8c0:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-28)));
-    t1 = (currency_window_OnDrawPrimitive_step_OnDrawPrimitive_a(0u, XI_PTRP(unsigned char *, self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t1 = (currency_window_OnDrawPrimitive_step_OnDrawPrimitive_a(0u, XI_PTRP(unsigned char *, self), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t2 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -119,7 +124,7 @@ E_1022a8ca:
 E_1022a8ce:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t3 = (currency_window_OnDrawPrimitive_step_OnDrawPrimitive(0u, XI_PTRP(unsigned char *, self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t3 = (currency_window_OnDrawPrimitive_step_OnDrawPrimitive(0u, XI_PTRP(unsigned char *, self), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t4 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -289,7 +294,7 @@ L_1022a9dd: ;
 E_1022a9dd:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x10221f50u)();
+    t29 = (menu_abisortw_fn_10221f50(0u, XI_PTRP(struct menu_abisortw *, self), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebp, ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t30 = machine_edx;
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-28));
@@ -335,7 +340,7 @@ E_1022a9fe:
     t10 = TargetMenu_IndexOf(XI_CAST(unsigned char *, t8), xi_ld32(pnx_sp0 + (-32)), &pnx_callee_edx);
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1022a710u)(t10);
+    t12 = (KaListBox_do_GetInstance(XI_PTRP(unsigned char *, self), t10, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, t11, 0u, t11, t10, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-28));

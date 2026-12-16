@@ -10,6 +10,6 @@ const uint32_t v = (XI_GLOBAL(uint32_t, 0x104859E4u));
         return v & 0xFFFFFF00u;
     }
 
-    return ((XI_GLOBAL(uint32_t, 0x10482F43u)) != 0u) ? 1u : 0u;
+    return ((XI_GLOBAL(uint8_t, 0x10482F43u)) != 0u) ? 1u : 0u;
     return 0u;
 }

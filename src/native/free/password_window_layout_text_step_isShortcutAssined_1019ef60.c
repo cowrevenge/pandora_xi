@@ -220,7 +220,7 @@ E_1019f039:
         xi_st32(pnx_sp0 + (-76), (uint32_t)(edx));
         xi_st32(pnx_sp0 + (-68), (uint32_t)(edx));
         ecx = 0u;
-        esi = (esi & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10353e0cu));
+        esi = (esi & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10353e0cu));
         loc_44 = edx;
         loc_4c = edx;
 L_1019f048: ;

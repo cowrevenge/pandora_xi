@@ -212,8 +212,8 @@ E_1022d472:
     if (edi == 0u) goto L_1022d4c8;
 L_1022d476: ;
 E_1022d476:
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u)) == 0u) goto L_1022d496;
-    eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u));
+    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u)) == 0u) goto L_1022d496;
+    eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u));
 E_1022d488:
     t11 = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
     xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(t11));

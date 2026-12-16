@@ -87,7 +87,7 @@ uint32_t eax;
             }
         }
     }
-    if ((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)
     {
         xi_st8(self + (31), (uint8_t)(1u));
     }

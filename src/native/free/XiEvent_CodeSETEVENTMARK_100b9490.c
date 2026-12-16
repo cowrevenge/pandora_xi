@@ -100,7 +100,7 @@ L_100b9505: ;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(0xffffffffu));
-    if ((XI_GLOBAL(uint32_t, 0x104896e6u)) != 0u) goto L_100b9595;
+    if ((XI_GLOBAL(uint16_t, 0x104896e6u)) != 0u) goto L_100b9595;
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(int16_t)edi));
     xi_st32(pnx_sp0 + (-104), (uint32_t)(4u));
     *out_eax = eax;

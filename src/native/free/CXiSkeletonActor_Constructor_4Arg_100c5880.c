@@ -13,6 +13,7 @@
 #include "XiSkeletonActor_XiSkeletonActor_Create_100d4330.h"
 #include "fn_10026e90_10026e90.h"
 #include "glow_tasks_walk_100749b0.h"
+#include "send_0x00C_gameok_10093db0.h"
 
 uint32_t CXiSkeletonActor_Constructor_4Arg(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {

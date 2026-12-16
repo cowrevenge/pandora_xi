@@ -7,7 +7,7 @@ uint32_t MenuPanelsSubD_OnDrawPrimitive_step_roe_get_timed_record_id_shared_step
 uint32_t eax;
     uint32_t ecx;
 
-    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 2u) != 0u) goto L_10230adc;
+    if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 2u) != 0u) goto L_10230adc;
     return 0u;
 L_10230adc: ;
     eax = 0u;

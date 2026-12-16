@@ -328,7 +328,7 @@ E_102a6ffd:
     xi_st32(pnx_sp0 + (-112), (uint32_t)(esi));
     XI_GLOBAL(uint32_t, 0x109a286cu) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x109aa89cu) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x109aa89cu) = (uint16_t)(0u);
 ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-62));
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-84)));

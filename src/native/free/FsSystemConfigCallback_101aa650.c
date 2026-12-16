@@ -14,9 +14,13 @@
 #include "Gfx_SetGammaB_10002cd0.h"
 #include "Gfx_SetGammaG_10002c80.h"
 #include "Gfx_SetGammaR_10002c30.h"
+#include "YmSoundElem_SetBaseVolume_10035e80.h"
 
 uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -186,7 +190,7 @@ E_101aa698:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t51 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035e80u)(loc_10);
+    t51 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, loc_10), ecx, edx, edx, loc_10, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t52 = in_ecx;
     t53 = machine_edx;
     eax = t51;

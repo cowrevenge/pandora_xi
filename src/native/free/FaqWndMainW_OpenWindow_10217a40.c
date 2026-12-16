@@ -181,9 +181,9 @@ E_10217b60:
         goto L_10217b1c;
     }
 E_10217b68:
-    XI_GLOBAL(uint32_t, 0x10664550u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10664550u) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x1066469bu) = (uint8_t)(0xffu);
+    XI_GLOBAL(uint8_t, 0x1066469bu) = (uint8_t)(0xffu);
 ;
     *out_eax = eax;
     *out_edx = edx;

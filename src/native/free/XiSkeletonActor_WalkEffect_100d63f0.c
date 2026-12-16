@@ -3,7 +3,7 @@
 #include "XiSkeletonActor_WalkEffect_100d63f0.h"
 #include "CMoGeneratorClone_CreateInstance_100536c0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
-#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
+#include "Idle_11YmGeneraterFP6YmElem_native_100496f0.h"
 #include "YmGenerater_create_elem_task_100531d0.h"
 #include "YmResource_AddRef_10071e90.h"
 
@@ -153,7 +153,7 @@ E_100d6490:
         t11 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (208), (uint32_t)(0x461c4000u));
         xi_st32(XI_PTR(unsigned char *, esi) + (200), (uint32_t)(0u));
-        Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, esi), 0u, t10, in_ebp, in_ebx, esi, edi, machine_edx, esi, in_fswx, t10, in_ebp, in_ebx, edi, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, esi), 0u, t10, in_ebp, in_ebx, esi, edi, machine_edx, esi, in_fswx, t10, in_ebp, in_ebx, edi, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         xi_st32(XI_PTR(unsigned char *, esi) + (200), (uint32_t)(0x461c4400u));
     }
 E_100d64c9:

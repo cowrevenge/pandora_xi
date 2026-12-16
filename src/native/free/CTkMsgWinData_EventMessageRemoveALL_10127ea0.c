@@ -42,7 +42,7 @@ E_10127eab:
     (CTkEventCtrl_RemoveAllData(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2154u))), eax, 0u, 0u, (XI_GLOBAL(uint32_t, 0x104e2154u)), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_10127eb6:
     t3 = (XI_GLOBAL(uint32_t, 0x104e2150u));
-    XI_GLOBAL(uint32_t, 0x10488208u) = (uint8_t)(2u);
+    XI_GLOBAL(uint8_t, 0x10488208u) = (uint8_t)(2u);
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (48))) + (0))) + (76))))(xi_ld32(XI_PTR(unsigned char *, t3) + (48)));

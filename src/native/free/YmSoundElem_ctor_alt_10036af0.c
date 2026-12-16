@@ -89,7 +89,7 @@ double d3;
                         edx = t6;
                         if (eax != 0x80fu) goto L_10036b55;
 L_10036b4e: ;
-                        XI_GLOBAL(uint32_t, 0x104638f4u) = (uint8_t)(0u);
+                        XI_GLOBAL(uint8_t, 0x104638f4u) = (uint8_t)(0u);
 ;
                     }
                 }

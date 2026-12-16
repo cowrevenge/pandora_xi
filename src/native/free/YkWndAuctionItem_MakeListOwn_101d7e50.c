@@ -384,6 +384,7 @@ E_101d80b2:
     *out_edi = edi;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+
     t31 = (uint32_t)(uintptr_t)((YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t30, t29, 1u, (uint32_t)(uintptr_t)(self), t30, t30, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t32 = in_ecx;
     t33 = machine_edx;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndMapMain_draw_marks_inner_step_a(uint32_t *sp0, uint32_t arg_0x4);
+uint32_t YkWndMapMain_draw_marks_inner_step_a(uint32_t arg_0x4);

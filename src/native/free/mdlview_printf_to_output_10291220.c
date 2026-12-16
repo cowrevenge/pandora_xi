@@ -41,7 +41,7 @@ E_1029122c:
 L_1029123f: ;
 E_1029123f:
     eax = arg2;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_10291249: ;
 E_10291249:
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
@@ -67,7 +67,7 @@ E_10291253:
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
-    t2 = (XI_GLOBAL(uint32_t, 0x10387ec4u));
+    t2 = (XI_GLOBAL(uint16_t, 0x10387ec4u));
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t2));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031201eu)(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), in_edi, xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)));

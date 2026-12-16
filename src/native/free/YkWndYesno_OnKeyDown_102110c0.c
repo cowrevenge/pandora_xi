@@ -1,14 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102110c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndYesno_OnKeyDown_102110c0.h"
+#include "CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect_10118e90.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMenuPrimitive_fn_1012cac0_1012cac0.h"
 #include "YkWndYesno_OnDecide_10211370.h"
+#include "YkWndYesno_close_102112b0.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "menu_holdtime_fn_10211340_10211340.h"
 
-void YkWndYesno_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndYesno_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -198,7 +201,7 @@ E_10211140:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x10211340u)();
+    t28 = (menu_holdtime_fn_10211340(eax, ecx, edx), 0u);
     t29 = machine_edx;
     eax = t28;
     edx = t29;
@@ -225,7 +228,7 @@ E_10211167:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t30 = ((uint32_t (*)(void))(uintptr_t)0x10211340u)();
+    t30 = (menu_holdtime_fn_10211340(eax, ecx, edx), 0u);
     t31 = machine_edx;
     eax = t30;
     edx = t31;
@@ -319,7 +322,7 @@ E_102111ee:
 E_102111f9:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118e90u)(2u);
+        t20 = (CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect(0u, XI_CAST(struct CTkMenuCtrlData *, xi_ld32(self + (8))), 2u, in_af, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, machine_edx, in_esi, in_of, in_pf, in_sf, in_zf, eax, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t21 = machine_edx;
         eax = t20;
         edx = t21;
@@ -383,7 +386,7 @@ E_1021123c:
     *out_eax = eax;
     *out_edx = t34;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t35 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102112b0u)(t34);
+    t35 = (uint32_t)(uintptr_t)((YkWndYesno_close((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t34, edx, t34, &pnx_callee_edx), 0u));
     t36 = machine_edx;
     eax = t35;
     edx = t36;

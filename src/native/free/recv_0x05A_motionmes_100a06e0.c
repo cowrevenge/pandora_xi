@@ -2,12 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x05A_motionmes_100a06e0.h"
 #include "KaMenuBuff_fn_10193890_10193890.h"
+#include "NetCellFont_GetBlock2CFD8_100e47a0.h"
 #include "SearthPcNameIndex_100a1770.h"
 #include "XiAtelBuff_CheckReadMotion_shared_step_10095820.h"
 #include "XiAtelBuff_fn_10095790_10095790.h"
 #include "XiEvent_CreateAndAddIfListNotEmpty_100ad660.h"
 #include "battle_message_dispatch_by_kind_100964a0.h"
 #include "battle_message_find_pc_name_index_100a1a00.h"
+#include "chat_log_write_line_wrapper_100767f0.h"
 #include "event_do_IsStateGroup3F_100a0b90.h"
 #include "recv_0x05A_motionmes_inner_step_100a0b30.h"
 #include "recv_0x05A_motionmes_shared_step_100a0b10.h"
@@ -321,10 +323,10 @@ E_100a07a5:
     edi = 0u;
 L_100a07c8: ;
 E_100a07c8:
-    XI_GLOBAL(uint32_t, 0x10482f40u) = (uint16_t)((uint16_t)ebp);
+    XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)ebp);
 ;
     t14 = xi_ld16(XI_PTR(unsigned char *, esi) + (14));
-    XI_GLOBAL(uint32_t, 0x104855aau) = (uint16_t)((uint16_t)t14);
+    XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)((uint16_t)t14);
 ;
     t15 = edi + ((edx & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (16)) * 2u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t15));
@@ -352,7 +354,7 @@ E_100a07f6:
     return eax & 0xffffff00u;
 L_100a07ac: ;
 E_100a07ac:
-    t13 = (XI_GLOBAL(uint32_t, 0x10485f7au));
+    t13 = (XI_GLOBAL(uint16_t, 0x10485f7au));
     xi_st8(pnx_sp0 + (-36), (uint8_t)((uint8_t)(((eax & 0xffffff00u) | ecx != (uint32_t)(int16_t)t13) * 8u + 7u)));
     eax = ((eax & 0xffffff00u) | ecx != (uint32_t)(int16_t)t13) * 8u + 7u;
     edx = (uint32_t)(int16_t)t13;
@@ -764,7 +766,7 @@ E_100a0ab4:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
-    t63 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100767f0u)(0x79u);
+    t63 = (chat_log_write_line_wrapper(XI_CAST(unsigned char *, 0x79u), 0x79u, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t64 = machine_edx;
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-44));

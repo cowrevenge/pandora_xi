@@ -4,7 +4,7 @@
 
 uint32_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step()
 {
-const uint32_t bit = (XI_GLOBAL(uint32_t, 0x10485824u)) & 4u;
+const uint32_t bit = (XI_GLOBAL(uint8_t, 0x10485824u)) & 4u;
     if (bit == 0u)
     {
         return 0u;

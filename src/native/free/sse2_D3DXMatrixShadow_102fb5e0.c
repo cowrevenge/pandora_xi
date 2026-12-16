@@ -39,24 +39,24 @@ unsigned af;
     { /* comiss xmm0, xmm4 */ { const float x = pnx_xmm[0].f[0], y = pnx_xmm[4].f[0]; if (x != x || y != y) { zf = pf = cf = 1; } else { zf = x == y; pf = 0; cf = x < y; } of = sf = af = 0; } }
     if (zf != 1u)
     {
-        if (!((XI_GLOBAL(uint32_t, 0x109f82d0u)) & 1u))
+        if (!((XI_GLOBAL(uint8_t, 0x109f82d0u)) & 1u))
         {
-            eax = (arg3 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109f82d0u));
+            eax = (arg3 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109f82d0u));
             { /* movss xmm4, dword ptr [0x109fa220] */ uint32_t A = 0x109fa220u; pnx_xmm[4] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
-            XI_GLOBAL(uint32_t, 0x109f82d0u) = (uint8_t)((uint8_t)(eax | 1u));
+            XI_GLOBAL(uint8_t, 0x109f82d0u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
             { /* movaps xmmword ptr [0x109f82b0], xmm4 */ uint32_t A = 0x109f82b0u; pnx_st128(A, pnx_xmm[4]); }
             eax = (eax & 0xffffff00u) | (uint8_t)(eax | 1u);
         }
         else
         {
-            eax = (arg3 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109f82d0u));
+            eax = (arg3 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109f82d0u));
             { /* movaps xmm4, xmmword ptr [0x109f82b0] */ uint32_t A = 0x109f82b0u; pnx_xmm[4] = pnx_ld128(A); }
         }
         if ((eax & 2u) == 0u)
         {
             { /* movss xmm3, dword ptr [0x109fa224] */ uint32_t A = 0x109fa224u; pnx_xmm[3] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
-            XI_GLOBAL(uint32_t, 0x109f82d0u) = (uint8_t)((uint8_t)(eax | 2u));
+            XI_GLOBAL(uint8_t, 0x109f82d0u) = (uint8_t)((uint8_t)(eax | 2u));
 ;
             { /* movaps xmmword ptr [0x109f82c0], xmm3 */ uint32_t A = 0x109f82c0u; pnx_st128(A, pnx_xmm[3]); }
         }

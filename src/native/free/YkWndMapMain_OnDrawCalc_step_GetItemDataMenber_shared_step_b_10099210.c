@@ -4,7 +4,7 @@
 
 uint32_t YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b()
 {
-const uint32_t flag_byte = (XI_GLOBAL(uint32_t, 0x10485824u));
+const uint32_t flag_byte = (XI_GLOBAL(uint8_t, 0x10485824u));
 
     if ((flag_byte & 0x08u) != 0u)
     {

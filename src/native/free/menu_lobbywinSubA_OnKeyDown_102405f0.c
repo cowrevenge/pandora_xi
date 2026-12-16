@@ -1,15 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102405f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_lobbywinSubA_OnKeyDown_102405f0.h"
+#include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "CTkMouse_RequestJumpWindow_10124b70.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "LobbyMenuProc_shared_step_1023ffd0.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void menu_lobbywinSubA_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void menu_lobbywinSubA_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
@@ -123,7 +128,7 @@ E_10240645:
     return;
 L_1024064e: ;
 E_1024064e:
-    if (!((XI_GLOBAL(uint32_t, 0x10456a4cu)) & 1u)) goto L_10240664;
+    if (!((XI_GLOBAL(uint8_t, 0x10456a4cu)) & 1u)) goto L_10240664;
 E_10240656:
     if (eax != 2u) goto L_10240664;
 E_1024065b:
@@ -162,7 +167,7 @@ E_10240676:
     t6 = (t3 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (8))) + (76));
     *out_eax = t4;
     *out_edx = t6;
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118170u)(t6);
+    t7 = (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, xi_ld32(XI_PTR(unsigned char *, t2) + (8))), t6, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (8))), in_edi, edx, in_esi, in_edi, edx, in_esi, t6, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t8 = in_edx;
     *out_edx = t8;
     t9 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));

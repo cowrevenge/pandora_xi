@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    XI_GLOBAL(uint32_t, 0x1047d4f8u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d4f8u) = (uint8_t)(0u);
 ;
     if ((self->atel_work) == 0u) goto L_10082f98;
     *out_edx = in_edx;

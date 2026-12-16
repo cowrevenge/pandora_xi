@@ -169,7 +169,7 @@ double d45;
 E_10085e40:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(in_edi));
-    if ((XI_GLOBAL(uint32_t, 0x1047d690u)) != 0u) goto L_10086058;
+    if ((XI_GLOBAL(uint8_t, 0x1047d690u)) != 0u) goto L_10086058;
 E_10085e52:
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-28), (uint32_t)((XI_GLOBAL(uint32_t, 0x103582b0u))));
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-32), (uint32_t)((XI_GLOBAL(uint32_t, 0x103582acu))));
@@ -199,7 +199,7 @@ E_10085e52:
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-40)));
     t10 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t8), t9, &pnx_callee_edx), 0u);
     t11 = in_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t8 == 0u)
     {
@@ -270,13 +270,13 @@ E_10085eda:
     edx = t23;
 L_10085f55: ;
 E_10085f55:
-    if ((XI_GLOBAL(uint32_t, 0x10358188u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10358188u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10358188u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10358188u));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10358188u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10358188u));
 E_10085f5e:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
         *out_eax = eax;
@@ -476,7 +476,7 @@ E_10086058:
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-40)));
     t61 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t59), t60, &pnx_callee_edx), 0u);
     t62 = in_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t59 == 0u)
     {
@@ -513,13 +513,13 @@ E_100860da:
     t66 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     t67 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t66) + (656))))(esi, arg1);
     t68 = in_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10358188u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10358188u)) == 0u)
     {
-        eax = (t67 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10358188u));
+        eax = (t67 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10358188u));
     }
     else
     {
-        eax = (t67 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10358188u));
+        eax = (t67 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10358188u));
         edx = t68;
 E_100860fa:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));

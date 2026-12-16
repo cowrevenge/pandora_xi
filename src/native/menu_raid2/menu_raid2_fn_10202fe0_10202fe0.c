@@ -181,7 +181,7 @@ E_102030ad:
     if (eax != 0u) goto L_102030cf;
 L_102030b1: ;
 E_102030b1:
-    if ((XI_GLOBAL(uint32_t, 0x103852b0u)) != 1u) goto L_102030e0;
+    if ((XI_GLOBAL(uint8_t, 0x103852b0u)) != 1u) goto L_102030e0;
 E_102030ba:
     if (eax != 0u) goto L_102030cf;
 E_102030be:

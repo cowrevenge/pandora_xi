@@ -5,11 +5,11 @@
 uint32_t XiEvent_CodeRankingBoard_inner_step_a()
 {
 uint32_t al = 0u;
-    uint32_t cl = (XI_GLOBAL(uint32_t, 0x10480AAAu));
+    uint32_t cl = (XI_GLOBAL(uint8_t, 0x10480AAAu));
 
     if (cl == 2u)
     {
-        al = (XI_GLOBAL(uint32_t, 0x10480AABu));
+        al = (XI_GLOBAL(uint8_t, 0x10480AABu));
 
         if (al == 0u || al >= 8u)
         {

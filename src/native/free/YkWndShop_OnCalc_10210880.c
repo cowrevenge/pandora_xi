@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210880.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShop_OnCalc_10210880.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
@@ -14,6 +16,8 @@ void YkWndShop_OnCalc(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint3
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -74,7 +78,7 @@ uint32_t eax;
         t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (20))))((uint32_t)(uintptr_t)(xi_ld32(self + (84))), 2u);
         t5 = machine_edx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t4));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t4, 2u);
+        (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
     }
     t6 = xi_ld32(self + (80));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t6));
@@ -123,7 +127,7 @@ L_10210919: ;
     xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edi, machine_edx, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8)) - (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-12)) != (XI_GLOBAL(uint32_t, 0x10385b88u)) + xi_ld32(pnx_sp0 + (-20)))
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10385b88u));
@@ -145,7 +149,7 @@ L_1021095c: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(1u));
     t15 = xi_ld32(pnx_sp0 + (-6));
-    XI_GLOBAL(uint32_t, 0x10385b84u) = (uint16_t)((uint16_t)(xi_ld32(pnx_sp0 + (-16)) + ((xi_ld32(self + (84)) & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint32_t, 0x10385b82u)) - (uint16_t)((-((uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (84))) + (13)) - 1u) != 0u) & 8u) - 8u)))));
+    XI_GLOBAL(uint16_t, 0x10385b84u) = (uint16_t)((uint16_t)(xi_ld32(pnx_sp0 + (-16)) + ((xi_ld32(self + (84)) & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint16_t, 0x10385b82u)) - (uint16_t)((-((uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (84))) + (13)) - 1u) != 0u) & 8u) - 8u)))));
 ;
     t16 = t15 - xi_ld32(pnx_sp0 + (-10));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t16));

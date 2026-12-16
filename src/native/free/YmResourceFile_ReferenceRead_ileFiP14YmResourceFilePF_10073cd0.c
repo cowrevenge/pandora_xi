@@ -4,6 +4,9 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "ResourceLoadTask_Start_10072c30.h"
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
+#include "YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object_10074a00.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "YmTask_fn_10074f30_10074f30.h"
 
 void YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -54,7 +57,7 @@ uint32_t eax;
     *out_edx = edx;
     t3 = (XI_GLOBAL(uint32_t, 0x1047d140u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10074f30u)(arg4, 0x4d727400u);
+    t4 = YmTask_fn_10074f30(XI_CAST(struct YmTask *, t3), arg4, 0x4d727400u, edx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = in_edx;
     if (t4 != 0u)
@@ -76,9 +79,9 @@ uint32_t eax;
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x49u, 4u);
         t8 = in_edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+        t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, &pnx_callee_edx), 0u);
         t10 = in_edx;
-        XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t7 == 0u)
         {
@@ -103,7 +106,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t13 = ((uint32_t (*)(void))(uintptr_t)0x10074a00u)();
+        t13 = (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(esi, eax, edx), 0u);
         t14 = in_edx;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg4));
         xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));

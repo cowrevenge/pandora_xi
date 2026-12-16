@@ -53,7 +53,7 @@ L_10141755: ;
     (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t5, 1u, t4, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return;
 L_1014177a: ;
-    if ((XI_GLOBAL(uint32_t, 0x10487f81u)) == 0u) goto L_10141794;
+    if ((XI_GLOBAL(uint8_t, 0x10487f81u)) == 0u) goto L_10141794;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;

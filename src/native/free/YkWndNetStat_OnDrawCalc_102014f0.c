@@ -138,19 +138,19 @@ L_10201528: ;
         eax = xi_ld32(self + (28));
         goto L_10201542;
     }
-    eax = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10385272u));
-    edi = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10385272u)) * 3u;
+    eax = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10385272u));
+    edi = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10385272u)) * 3u;
     goto L_10201549;
 L_10201542: ;
-    edi = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10385272u));
+    edi = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10385272u));
     goto L_10201549;
 L_10201552: ;
-    if ((int32_t)ecx <= (int16_t)(XI_GLOBAL(uint32_t, 0x10385270u)))
+    if ((int32_t)ecx <= (int16_t)(XI_GLOBAL(uint16_t, 0x10385270u)))
     {
-        edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10385270u));
+        edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10385270u));
         goto L_10201566;
     }
-    edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10385270u));
+    edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10385270u));
     loc_c = 1u;
     goto L_1020155f;
 L_102015a8: ;

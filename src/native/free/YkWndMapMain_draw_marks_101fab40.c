@@ -91,7 +91,7 @@ uint32_t eax;
         xi_stf32(pnx_sp0 + (-60), (float)((float)(double)(float)(double)(int32_t)t4));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
-        t7 = YkWndMapMain_draw_marks_inner_step_a(XI_CAST(uint32_t *, in_ecx), arg1);
+        t7 = YkWndMapMain_draw_marks_inner_step_a(arg1);
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t7));
         xi_stf32(pnx_sp0 + (-64), (float)((float)(double)(float)(double)(int32_t)t7));
         xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));

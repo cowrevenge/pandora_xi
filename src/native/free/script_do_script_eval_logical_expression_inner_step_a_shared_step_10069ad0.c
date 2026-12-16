@@ -26,7 +26,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
 ;
-    XI_GLOBAL(uint32_t, 0x1047bf84u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047bf84u) = (uint8_t)(0u);
 ;
     if (xi_ld32(self + (4)) > 4u)
     {

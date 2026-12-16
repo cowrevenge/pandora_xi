@@ -59,7 +59,7 @@ uint32_t eax;
     uint32_t t9;
     if (arg1 != 0u)
     {
-        edi = (XI_GLOBAL(uint32_t, 0x109b2a0cu));
+        edi = (XI_GLOBAL(uint16_t, 0x109b2a0cu));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325a60u)(1u, edi, 0x15u, arg1 + 0xcu);
         t2 = in_ecx;

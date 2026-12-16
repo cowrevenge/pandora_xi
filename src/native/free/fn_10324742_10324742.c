@@ -38,7 +38,7 @@ E_10324970:
     return (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1032472fu)(3u, (uint32_t)(uintptr_t)(self), in_edx));
 L_10324753: ;
 E_10324753:
-    if ((uint8_t)in_ebx != (XI_GLOBAL(uint32_t, 0x103d0240u))) goto L_10324762;
+    if ((uint8_t)in_ebx != (XI_GLOBAL(uint8_t, 0x103d0240u))) goto L_10324762;
 E_1032475b:
 E_103249a8:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

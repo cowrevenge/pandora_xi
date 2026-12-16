@@ -60,7 +60,7 @@ uint32_t eax;
     eax = t1;
     ecx = t2;
     edx = t3;
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
@@ -73,8 +73,8 @@ uint32_t eax;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
     t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (239));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)((XI_GLOBAL(uint32_t, 0x10485640u))));
-    t5 = (XI_GLOBAL(uint32_t, 0x10485640u));
+    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)((XI_GLOBAL(uint8_t, 0x10485640u))));
+    t5 = (XI_GLOBAL(uint8_t, 0x10485640u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t6 = player_get_sub_job_level(&pnx_callee_eax);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5336)) == 0u)

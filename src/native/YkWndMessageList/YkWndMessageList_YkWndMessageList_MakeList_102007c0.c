@@ -89,15 +89,15 @@ uint32_t eax;
 E_102007c0:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
-    if ((XI_GLOBAL(uint32_t, 0x10663ac8u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663ac8u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663ac8u));
         edi = in_edi;
         loc_c = in_ebx;
         loc_10 = in_esi;
         goto L_102008e4;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663ac8u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663ac8u));
 E_102007d4:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
     *out_eax = eax;
@@ -274,7 +274,7 @@ E_102008d0:
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t32 = (gcPMsgResetReceivedMessageCounter(), 0u);
     t33 = xi_ld32(pnx_sp0 + (-16));
-    XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
 ;
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = t33;

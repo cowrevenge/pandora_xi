@@ -192,7 +192,7 @@ E_10087f6b:
     loc_78_f = (double)(float)d7;
     loc_74_f = (double)(float)d6;
 E_10087fa7:
-    if ((XI_GLOBAL(uint32_t, 0x104807f5u)) == 0u) goto L_1008801c;
+    if ((XI_GLOBAL(uint8_t, 0x104807f5u)) == 0u) goto L_1008801c;
 E_10087fb0:
     t8 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608))) + (320));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(t8));

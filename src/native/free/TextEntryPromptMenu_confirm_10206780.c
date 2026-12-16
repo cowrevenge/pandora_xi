@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextEntryPromptMenu_confirm_10206780.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
 #include "YkWndPasswd_Clear_10206420.h"
+#include "YkWndPasswd_OnDestroyPrimitive_102064f0.h"
 
 void TextEntryPromptMenu_confirm(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -69,7 +72,7 @@ E_10206790:
 L_1020679f: ;
 E_1020679f:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102064f0u)(1u);
+    (YkWndPasswd_OnDestroyPrimitive(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, (uint32_t)(uintptr_t)(self), in_edx, in_esi, (uint32_t)(int16_t)arg1 - 3u, in_edx, in_esi, 1u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t8 = machine_edx;
     edx = t8;
 E_102067a8:
@@ -112,7 +115,7 @@ L_102067d7: ;
 E_102067d7:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(1u);
+    t6 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 1u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t7 = machine_edx;
     eax = t6;
     edx = t7;
@@ -124,7 +127,7 @@ L_102067e8: ;
 E_102067e8:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(4u);
+    t4 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 4u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -136,7 +139,7 @@ L_102067f9: ;
 E_102067f9:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(5u);
+    t2 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 5u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

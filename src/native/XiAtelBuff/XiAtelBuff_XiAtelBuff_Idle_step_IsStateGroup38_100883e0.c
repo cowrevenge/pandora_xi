@@ -399,7 +399,7 @@ E_1008842f:
         edx = t5;
     }
 E_10088447:
-    XI_GLOBAL(uint32_t, 0x10487e49u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10487e49u) = (uint8_t)(0u);
 ;
     if (((self->field_0x120) >> 8u & 4u) == 0u) goto L_10088466;
     eax = (self->field_0x120);
@@ -465,12 +465,12 @@ E_100884b1:
     ecx = t138;
     edx = t139;
 E_100884b8:
-    if ((XI_GLOBAL(uint32_t, 0x104808fbu)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104808fbu)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104808fbu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104808fbu));
         goto L_100884dc;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104808fbu));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104808fbu));
 E_100884c4:
     if ((int32_t)(uintptr_t)(self->field_0x1dc) <= 0) goto L_1008850b;
 E_100884cc:
@@ -516,7 +516,7 @@ E_100884e1:
     if ((uint8_t)eax != 0u)
     {
 E_100884e5:
-        XI_GLOBAL(uint32_t, 0x104808fbu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104808fbu) = (uint8_t)(1u);
 ;
     }
 E_100884ec:
@@ -587,7 +587,7 @@ E_10088545:
 E_1008854a:
     if ((uint8_t)eax != 0u) goto L_1008855a;
 E_1008854e:
-    if ((XI_GLOBAL(uint32_t, 0x104808fbu)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104808fbu)) == 0u)
     {
         loc_4 = (uint32_t)(uintptr_t)(self);
         goto L_10088acf;

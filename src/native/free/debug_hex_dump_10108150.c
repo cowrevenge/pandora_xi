@@ -4,6 +4,7 @@
 #include "NetCellFont_GetNextBlock_10108870.h"
 #include "fn_10312031_10312031.h"
 #include "fn_10312eed_10312eed.h"
+#include "isprint_1031486f.h"
 #include "operator_delete_10311bf0.h"
 
 void debug_hex_dump(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -98,7 +99,7 @@ uint32_t eax;
 E_10108150:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
-    if ((XI_GLOBAL(uint32_t, 0x104e0afcu)) == 0u)
+    if ((XI_GLOBAL(uint16_t, 0x104e0afcu)) == 0u)
     {
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
@@ -204,7 +205,7 @@ E_1010821d:
                     xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-112)));
-                    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031486fu)(edi);
+                    t10 = isprint(XI_CAST(unsigned char *, ecx), edi);
                     t11 = in_ecx;
                     eax = t10;
                     ecx = t11;
@@ -364,7 +365,7 @@ E_101082b4:
         xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-68), (uint32_t)(loc_44 + 1u));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(ebx + 0x14u));
-        if ((uint16_t)(loc_44 + 1u) < (XI_GLOBAL(uint32_t, 0x104e0afcu)))
+        if ((uint16_t)(loc_44 + 1u) < (XI_GLOBAL(uint16_t, 0x104e0afcu)))
         {
             loc_44 = loc_44 + 1u;
             loc_40 = ebx + 0x14u;
@@ -381,7 +382,7 @@ E_101082d6:
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-88)));
     operator_delete((XI_GLOBAL(uint32_t, 0x104e0b00u)), in_eax);
 E_101082e1:
-    XI_GLOBAL(uint32_t, 0x104e0afcu) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x104e0afcu) = (uint16_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x104e0b00u) = (uint32_t)(0u);
 ;

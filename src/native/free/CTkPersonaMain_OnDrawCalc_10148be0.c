@@ -200,7 +200,7 @@ L_10148ca7: ;
             else
             {
                 eax = (eax & 0xffffff00u) | xi_ld8(self + (22));
-                if ((XI_GLOBAL(uint32_t, 0x10485641u)) >= 0x63u)
+                if ((XI_GLOBAL(uint8_t, 0x10485641u)) >= 0x63u)
                 {
                     *out_eax = eax;
                     *out_edx = edx;

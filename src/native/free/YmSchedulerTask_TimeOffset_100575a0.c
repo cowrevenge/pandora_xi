@@ -7,7 +7,7 @@
 #include "CMoSchedularTask_Interpret_10057fb0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 #include "Generator_StopGenerators_10053a00.h"
-#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
+#include "Idle_11YmGeneraterFP6YmElem_native_100496f0.h"
 #include "Scheduler_Kill_10056ef0.h"
 #include "SqsSePlay_10072290.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
@@ -571,7 +571,7 @@ E_100577f3:
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
 
-                Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0))), 0u, eax, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0))), edi, machine_edx, in_esi, in_fswx, eax, ebp, ebx, edi, machine_edx, in_esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0))), 0u, eax, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0))), edi, machine_edx, in_esi, in_fswx, eax, ebp, ebx, edi, machine_edx, in_esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_10057800: ;
             }
         }

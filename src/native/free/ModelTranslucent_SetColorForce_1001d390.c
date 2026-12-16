@@ -6,6 +6,6 @@ void ModelTranslucent_SetColorForce(uint32_t value, uint32_t byteValue)
 {
 XI_GLOBAL(uint32_t, 0x10456d4cu) = (uint32_t)(value);
 ;
-    XI_GLOBAL(uint32_t, 0x10456d48u) = (uint8_t)((uint8_t)byteValue);
+    XI_GLOBAL(uint8_t, 0x10456d48u) = (uint8_t)((uint8_t)byteValue);
 ;
 }

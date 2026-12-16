@@ -247,7 +247,7 @@ E_101f857a:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t38 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
-        t39 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t38) + (0)) + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10382174u)) * 4u));
+        t39 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t38) + (0)) + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10382174u)) * 4u));
         t40 = xi_ld32(XI_PTR(unsigned char *, t38) + (0));
         xi_st32(self + (356), (uint32_t)(t39));
         xi_st32(self + (136), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x164u));

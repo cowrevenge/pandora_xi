@@ -9,6 +9,6 @@ if ((int32_t)(arg1 & 0xfu) >= 4) goto L_1020c127;
     if ((int32_t)(arg1 & 0xfu) > 2) goto L_1020c127;
     return xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (arg1 & 0xfu) * 4u + xi_ld8(XI_PTR(unsigned char *, 0x10385a07u + ((uint32_t)((int32_t)arg1 >> 4u) & 0xfu))) * 4u + 0x8fcu));
 L_1020c127: ;
-    return (self->field_0x900);
+return (uint32_t)(uintptr_t)((self->field_0x900));
     return 0u;
 }

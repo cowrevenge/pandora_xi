@@ -75,7 +75,7 @@ uint32_t eax;
         edx = t7;
         ebp = t5;
         edi = t3;
-        XI_GLOBAL(uint32_t, 0x104886dau) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104886dau) = (uint8_t)(1u);
 ;
         *out_ecx = ecx;
         *out_edx = edx;
@@ -116,7 +116,7 @@ uint32_t eax;
     if (ebp != 0xffu)
     {
         xi_st32(pnx_sp0 + (-24), (uint32_t)(ebp));
-        XI_GLOBAL(uint32_t, 0x104886dbu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104886dbu) = (uint8_t)(1u);
 ;
         *out_esi = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));

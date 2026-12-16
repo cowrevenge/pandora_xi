@@ -42,15 +42,15 @@ double d6;
     uint32_t t4;
     uint32_t t5;
     uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x105782d4u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x105782d4u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x105782d4u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x105782d4u));
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x105782d4u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x105782d4u));
         *out_eax = eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
@@ -69,7 +69,7 @@ double d6;
             eax = t1;
             ecx = t2;
             edx = t3;
-            XI_GLOBAL(uint32_t, 0x105782d4u) = (uint8_t)(0u);
+            XI_GLOBAL(uint8_t, 0x105782d4u) = (uint8_t)(0u);
 ;
         }
     }

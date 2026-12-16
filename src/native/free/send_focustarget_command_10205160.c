@@ -38,14 +38,14 @@ uint32_t eax;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x106643a8u));
         xi_st32(pnx_sp0 + (-68), (uint32_t)(in_esi));
-        if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+        if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
         {
             eax = arg1;
-            edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
+            edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
         }
         else
         {
-            edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
+            edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
             xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-72), (uint32_t)(1u));
             t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));

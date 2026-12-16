@@ -1,20 +1,24 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e2060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcStepRecvReply_100e2060.h"
+#include "FFWCaDecodeReplyBlock_V100_101061b0.h"
 #include "FFWCaDecodeReplyUserMessageInfo_10106eb0.h"
+#include "FFWCa_format_linkshell_tags_10107370.h"
 #include "fn_10312031_10312031.h"
 #include "gcCacheIsBusy_100e1b50.h"
 #include "gcStepRecvReply_inner_step_10106de0.h"
 #include "gcStepRecvReply_inner_step_a_10106cd0.h"
 #include "gcStepRecvReply_inner_step_b_100d9320.h"
+#include "net_packet_decrypt_100e2860.h"
 #include "ntCacheCheckStatus_100d92a0.h"
 #include "ntCacheGetPacket_100d8aa0.h"
 #include "ntCacheReleasePacket_100d8ae0.h"
 
-uint32_t gcStepRecvReply(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcStepRecvReply(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -359,7 +363,7 @@ E_100e20ac:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (660), xi_ld32(pnx_sp0 + (-668)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e2860u)(arg3, ebx);
+    t9 = net_packet_decrypt(0u, arg3, ebx, in_af, in_cf, in_df, eax, ebx, ecx, edi, edx, in_esi, in_of, in_pf, in_sf, zf, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t10 = in_ecx;
     t11 = machine_edx;
     eax = t9;
@@ -601,7 +605,7 @@ E_100e227b:
     *out_ebx = ebx;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (676), xi_ld32(pnx_sp0 + (-668)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101061b0u)(ebp, arg2 + 0x20u, 1u);
+    (FFWCaDecodeReplyBlock_V100(ebp, arg2 + 0x20u, 1u, eax, ecx, edx), 0u);
     t40 = in_ecx;
     ecx = t40;
 E_100e2287:
@@ -737,7 +741,7 @@ E_100e2383:
     *out_ebx = ebx;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-484));
     xi_st32(pnx_sp0 + (668), xi_ld32(pnx_sp0 + (-668)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101061b0u)(ebp, (uint32_t)(uintptr_t)(pnx_sp0 + (-484)), 0u);
+    (FFWCaDecodeReplyBlock_V100(ebp, (uint32_t)(uintptr_t)(pnx_sp0 + (-484)), 0u, eax, ecx, edx), 0u);
     t44 = in_ecx;
     ecx = t44;
 E_100e2393:
@@ -749,7 +753,7 @@ E_100e2393:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(arg2 + 0x20u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-484));
     xi_st32(pnx_sp0 + (668), xi_ld32(pnx_sp0 + (-648)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10107370u)(arg2 + 0x20u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-484)), xi_ld32(pnx_sp0 + (-680)), (uint32_t)(uintptr_t)(pnx_sp0 + (-484)), 0u, xi_ld32(pnx_sp0 + (-668)), xi_ld32(pnx_sp0 + (-664)), xi_ld32(pnx_sp0 + (-660)), xi_ld32(pnx_sp0 + (-656)), xi_ld32(pnx_sp0 + (-652)));
+    FFWCa_format_linkshell_tags(XI_CAST(unsigned char *, ecx), arg2 + 0x20u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-484)), ebp, ecx, edi, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     t45 = machine_edx;
     edx = t45;
 E_100e23ba:
@@ -804,7 +808,7 @@ E_100e2454:
                 *out_eax = eax;
                 *out_edx = t57;
                 xi_st32(pnx_sp0 + (700), xi_ld32(pnx_sp0 + (-664)));
-                t58 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10106eb0u)(ebp, t57, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-616)), xi_ld32(pnx_sp0 + (-668)));
+                t58 = FFWCaDecodeReplyUserMessageInfo(ebp, t57, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-616)), xi_ld32(pnx_sp0 + (-668)), eax, ecx, edi, 0u, ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t59 = machine_edx;
                 eax = t58;
                 edx = t59;
@@ -854,7 +858,7 @@ E_100e240d:
                     *out_eax = eax;
                     *out_ecx = t51;
                     xi_st32(pnx_sp0 + (704), xi_ld32(pnx_sp0 + (-664)));
-                    t52 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10106eb0u)(ebp, t51, xi_ld32(pnx_sp0 + (-672)), xi_ld32(pnx_sp0 + (-668)));
+                    t52 = FFWCaDecodeReplyUserMessageInfo(ebp, t51, xi_ld32(pnx_sp0 + (-672)), xi_ld32(pnx_sp0 + (-668)), eax, ecx, edi, 0u, ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                     t53 = in_ecx;
                     eax = t52;
                     ecx = t53;

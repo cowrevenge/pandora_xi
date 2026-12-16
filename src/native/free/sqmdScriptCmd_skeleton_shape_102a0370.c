@@ -5,10 +5,14 @@
 #include "SqmdModel_ItemKindName_1027a1e0.h"
 #include "SqmdModel_LookupKind2_10279d70.h"
 #include "SqmdModel_in_file_sqmdModel_b_102795c0.h"
+#include "SqmdModel_in_file_sqmdModel_c_10279910.h"
 #include "SqmdModel_in_file_sqmdModel_d_1027a310.h"
+#include "sqParserIsDelimiter_102afbc0.h"
 #include "sqScript_TokenEquals_1028a170.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdModelFindShapeByName_10279d50.h"
+#include "sqmdModel_ptr_list_append_102799e0.h"
+#include "sqmdParseInt_102afcb0.h"
 #include "sqmdParseShapeTag_do_mdlview_printf_to_output_1028a280.h"
 #include "sqmdParseShapeTag_return_constant_helper_102afdf0.h"
 #include "sqsdAniso_BakeOntoShape_10299630.h"
@@ -22,6 +26,8 @@ uint32_t sqmdScriptCmd_skeleton_shape(uint32_t pnx_entry, unsigned char *self, u
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[692];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 652;
@@ -306,7 +312,7 @@ E_102a0370:
     xi_st8(pnx_sp0 + (-546), (uint8_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-536));
     xi_st32(pnx_sp0 + (-624), xi_ld32(pnx_sp0 + (-560)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-536)));
+    t1 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-536)), in_eax, &pnx_callee_eax);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u)
@@ -394,7 +400,7 @@ E_102a0429:
     *out_ebx = arg1;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540));
     xi_st32(pnx_sp0 + (576), xi_ld32(pnx_sp0 + (-560)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540)));
+    t18 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540)), in_eax, &pnx_callee_eax);
     t19 = in_ecx;
     t20 = machine_edx;
     if ((uint8_t)t18 != 0u)
@@ -497,7 +503,7 @@ E_102a049f:
     *out_ebx = arg1;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-532));
     xi_st32(pnx_sp0 + (564), xi_ld32(pnx_sp0 + (-560)));
-    t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-532)));
+    t33 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-532)), in_eax, &pnx_callee_eax);
     t34 = in_ecx;
     t35 = machine_edx;
     if ((uint8_t)t33 != 0u)
@@ -580,7 +586,7 @@ E_102a0534:
     *out_ebx = arg1;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528));
     xi_st32(pnx_sp0 + (564), xi_ld32(pnx_sp0 + (-560)));
-    t53 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)));
+    t53 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)), in_eax, &pnx_callee_eax);
     t54 = in_ecx;
     t55 = machine_edx;
     if ((uint8_t)t53 != 0u)
@@ -623,7 +629,7 @@ E_102a0576:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (572), xi_ld32(pnx_sp0 + (-560)));
-    t61 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afcb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-524)));
+    t61 = sqmdParseInt((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-524)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-524)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-524)), &pnx_callee_st, &pnx_callee_top, 0u);
     t62 = in_ecx;
     t63 = machine_edx;
     if ((uint8_t)t61 != 0u)
@@ -666,7 +672,7 @@ E_102a05b8:
     *out_ebx = arg1;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (572), xi_ld32(pnx_sp0 + (-560)));
-    t69 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544)));
+    t69 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544)), in_eax, &pnx_callee_eax);
     t70 = in_ecx;
     t71 = machine_edx;
     if ((uint8_t)t69 == 0u)
@@ -705,7 +711,7 @@ E_102a073e:
     *out_ebx = arg1;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544));
     xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-560)));
-    t119 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544)));
+    t119 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544)), in_eax, &pnx_callee_eax);
     t120 = in_ecx;
     t121 = machine_edx;
     if ((uint8_t)t119 != 0u)
@@ -815,9 +821,9 @@ E_102a07a2:
     esi = t142;
     edi = t148 + 0x24u;
 E_102a07e1:
-    if ((XI_GLOBAL(uint32_t, 0x109a2796u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109a2796u)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109a2796u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109a2796u));
         goto L_102a085e;
     }
 E_102a07ea:
@@ -1128,7 +1134,7 @@ E_102a085e:
     xi_st32(pnx_sp0 + (-584), (uint32_t)(arg1));
     *out_edx = t163;
     xi_st32(pnx_sp0 + (568), xi_ld32(pnx_sp0 + (-568)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102799e0u)(arg1, t163, 3u, t162);
+    (sqmdModel_ptr_list_append(XI_CAST(unsigned char *, ecx), arg1, t163, 3u, t162, eax, ebp, 0u, ecx, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t164 = in_ecx;
     t165 = machine_edx;
     xi_st32(pnx_sp0 + (-588), (uint32_t)(t162));
@@ -1139,7 +1145,7 @@ E_102a085e:
     *out_eax = t166;
     *out_edx = t165;
     xi_st32(pnx_sp0 + (568), xi_ld32(pnx_sp0 + (-584)));
-    t167 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279910u)(arg1, t166, 3u, t162);
+    t167 = (SqmdModel_in_file_sqmdModel_c(XI_CAST(unsigned char *, t164), arg1, t166, 3u, t162, eax, ebp, 0u, t164, edx, esi, edx, &pnx_callee_edx), 0u);
     t168 = machine_edx;
     xi_st32(pnx_sp0 + (-604), (uint32_t)(0u));
     t169 = xi_ld32(pnx_sp0 + (-520));

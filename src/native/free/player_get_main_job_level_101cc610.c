@@ -4,6 +4,6 @@
 
 uint32_t player_get_main_job_level()
 {
-return (XI_GLOBAL(uint32_t, 0x10485699u));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint8_t, 0x10485699u)));
     return 0u;
 }

@@ -4,6 +4,8 @@
 #include "CMoVuElem_Draw_10043f40.h"
 #include "Color_SetFromU32SwapRB_1003e280.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "StateBlock_ApplyTSS_1006af90.h"
 #include "fn_103134c6_103134c6.h"
@@ -91,7 +93,7 @@ double d11;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t2));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-104), xi_ld32(pnx_sp0 + (-80)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(t1);
+        (DynVB_Reserve(XI_CAST(unsigned char *, t1), t1, ecx, &pnx_callee_ecx), 0u);
         t3 = machine_edx;
         t4 = DynVB_Lock(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bba0u))), eax, ebx, (XI_GLOBAL(uint32_t, 0x1047bba0u)), edi, edx, esi, ebx, edi, esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
         if ((int8_t)xi_ld8(self + (437)) <= 0)
@@ -246,16 +248,16 @@ L_10056756: ;
         xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
         t24 = ((uint32_t (*)(void))(uintptr_t)0x100441a0u)();
         t25 = machine_edx;
-        if ((XI_GLOBAL(uint32_t, 0x1047bca8u)) & 1u)
+        if ((XI_GLOBAL(uint8_t, 0x1047bca8u)) & 1u)
         {
-            eax = (t24 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bca8u));
+            eax = (t24 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bca8u));
             edx = t25;
         }
         else
         {
-            eax = (t24 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bca8u));
+            eax = (t24 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bca8u));
             edx = t25;
-            XI_GLOBAL(uint32_t, 0x1047bca8u) = (uint8_t)((uint8_t)(eax | 1u));
+            XI_GLOBAL(uint8_t, 0x1047bca8u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
             *out_edx = (edx & 0xffffff00u) | (uint8_t)(eax | 1u);
             xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));

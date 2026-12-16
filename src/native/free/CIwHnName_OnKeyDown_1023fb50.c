@@ -3,6 +3,7 @@
 #include "CIwHnName_OnKeyDown_1023fb50.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
 void CIwHnName_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -71,7 +72,7 @@ E_1023fb73:
         ecx = (XI_GLOBAL(uint32_t, 0x10662da0u));
 E_1023fb6c:
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+        (TextInputFiles_CloseTextInput(ecx, (uint32_t)(int16_t)arg2, ecx, in_edx, &pnx_callee_eax), 0u);
         t1 = machine_edx;
         edx = t1;
     }
@@ -133,7 +134,7 @@ E_1023fbb4:
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t7 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         t8 = machine_edx;
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+        t9 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), t7, (XI_GLOBAL(uint32_t, 0x10662da0u)), t8, &pnx_callee_eax), 0u);
         t10 = machine_edx;
         eax = t9;
         edx = t10;

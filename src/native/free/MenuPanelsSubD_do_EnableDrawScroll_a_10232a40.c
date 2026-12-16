@@ -6,7 +6,7 @@
 #include "MenuPanelsSubD_do_GetItemDataMenber_10230930.h"
 #include "MenuPanelsSubD_test_global_indirect_10232760.h"
 
-void MenuPanelsSubD_do_EnableDrawScroll_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void MenuPanelsSubD_do_EnableDrawScroll_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -56,7 +56,7 @@ uint32_t eax;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg1 - 0x2000u, arg1 - 0x2000u, in_ecx, in_edi, in_esi, arg1 - 0x2000u, in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
+            t4 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg1 - 0x2000u, arg1 - 0x2000u, in_ebp, in_ebx, in_ecx, in_edi, machine_edx, in_esi, arg1 - 0x2000u, in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
             t5 = in_ecx;
             t6 = machine_edx;
             if ((uint8_t)t4 != 0u)

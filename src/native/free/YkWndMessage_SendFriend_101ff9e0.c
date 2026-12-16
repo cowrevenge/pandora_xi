@@ -14,7 +14,7 @@ void YkWndMessage_SendFriend(unsigned char *self, uint32_t in_ebx, uint32_t in_e
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-if ((XI_GLOBAL(uint32_t, 0x10663ac8u)) == 0u) goto L_101ff9f7;
+if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) == 0u) goto L_101ff9f7;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return;

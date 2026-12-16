@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fb920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneCreate_100fb920.h"
+#include "call_XiInfoRead_stub_10253640.h"
 #include "call_XiInfoRead_stub_a_102536c0.h"
 #include "enQueSet_100ddd20.h"
 #include "fn_10312090_10312090.h"
@@ -92,14 +93,14 @@ L_100fb9aa: ;
     }
     ecx = (ecx & 0xffffff00u) | t8;
     xi_st32(XI_PTR(unsigned char *, esi) + (80), (uint32_t)(arg7));
-    t9 = (XI_GLOBAL(uint32_t, 0x104df920u));
+    t9 = (XI_GLOBAL(uint16_t, 0x104df920u));
     xi_st16(XI_PTR(unsigned char *, esi) + (6), (uint16_t)((uint16_t)t9));
     t10 = (XI_GLOBAL(uint32_t, 0x104df924u));
     xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(t10));
     *out_eax = arg7;
     *out_ecx = (ecx & 0xffff0000u) | t9;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10253640u)();
+    t11 = (call_XiInfoRead_stub(in_eax, in_ecx, t10), 0u);
     t12 = in_ecx;
     t13 = in_edx;
     if (t11 != 0u)

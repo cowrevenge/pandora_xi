@@ -41,13 +41,13 @@ uint32_t cf;
     default: break;
     }
 E_1015e950:
-    if ((XI_GLOBAL(uint32_t, 0x103722d8u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103722d8u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103722d8u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103722d8u));
         goto L_1015ea1a;
     }
 E_1015e965:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = in_ebx;
     ebp = 0u;
     esi = 0x103722d8u;

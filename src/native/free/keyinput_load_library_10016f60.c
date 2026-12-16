@@ -67,9 +67,9 @@ E_10016f7d:
     t3 = (XI_GLOBAL(uint32_t, 0x1035073cu));
     t4 = (XI_GLOBAL(uint32_t, 0x10350740u));
     xi_st32(XI_PTR(unsigned char *, edi) + (-1), (uint32_t)(t2));
-    t5 = (XI_GLOBAL(uint32_t, 0x10350744u));
+    t5 = (XI_GLOBAL(uint16_t, 0x10350744u));
     xi_st32(XI_PTR(unsigned char *, edi) + (3), (uint32_t)(t3));
-    t6 = (XI_GLOBAL(uint32_t, 0x10350746u));
+    t6 = (XI_GLOBAL(uint8_t, 0x10350746u));
     xi_st32(XI_PTR(unsigned char *, edi) + (7), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))));
     xi_st16(XI_PTR(unsigned char *, edi) + (11), (uint16_t)((uint16_t)t5));

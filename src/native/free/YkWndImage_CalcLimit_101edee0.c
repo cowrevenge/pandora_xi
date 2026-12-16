@@ -89,7 +89,7 @@ L_101edf90: ;
     d11 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (188)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t10 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / d9)) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));
     d12 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / d9);
     xi_stf32(self + (36), (float)((float)d11));
-    t13 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
+    t13 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
     d14 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (192)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t13 * d12) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));
     xi_stf32(self + (40), (float)((float)d14));
     return;

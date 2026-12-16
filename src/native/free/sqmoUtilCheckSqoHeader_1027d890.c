@@ -66,7 +66,7 @@ L_1027d8dd: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
-    XI_GLOBAL(uint32_t, 0x109f826au) = (uint8_t)((uint8_t)((arg1 != 2u) - 1u));
+    XI_GLOBAL(uint8_t, 0x109f826au) = (uint8_t)((uint8_t)((arg1 != 2u) - 1u));
 ;
     *out_edx = (uint8_t)((arg1 != 2u) - 1u);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));

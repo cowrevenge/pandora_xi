@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st32(self + (0), (uint32_t)(0x1032a340u));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0u;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u);
@@ -65,7 +65,7 @@ L_1001d181: ;
         goto L_1001d181;
     }
     xi_st8(self + (4), (uint8_t)(0u));
-    XI_GLOBAL(uint32_t, 0x10456d48u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10456d48u) = (uint8_t)(0u);
 ;
     *out_edx = edx;
     return (uint32_t)(uintptr_t)(self);

@@ -24,9 +24,9 @@ uint32_t ecx;
     {
         xi_st16(XI_PTR(unsigned char *, arg1) + (2), (uint16_t)(0x10u));
     }
-    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) >= (int32_t)((uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u))) - 0x10u))
+    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) >= (int32_t)((uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u))) - 0x10u))
     {
-        ecx = (ecx & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
+        ecx = (ecx & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
         xi_st16(XI_PTR(unsigned char *, arg1) + (6), (uint16_t)((uint16_t)(ecx - 0x10u)));
     }
     return;

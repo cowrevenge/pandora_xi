@@ -6,7 +6,7 @@ uint32_t YkWindows_GetEntryFieldB(unsigned char *self, uint32_t index)
 {
 (void)self;
 
-    if ((XI_GLOBAL(uint32_t, 0x106637A8u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x106637A8u)) == 0u)
     {
         return 0u;
     }

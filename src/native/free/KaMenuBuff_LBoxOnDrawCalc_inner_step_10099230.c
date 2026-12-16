@@ -4,6 +4,6 @@
 
 uint32_t KaMenuBuff_LBoxOnDrawCalc_inner_step()
 {
-return ((XI_GLOBAL(uint32_t, 0x10485824u)) & 0x10u) ? 0x10485904u : 0u;
+return ((XI_GLOBAL(uint8_t, 0x10485824u)) & 0x10u) ? 0x10485904u : 0u;
     return 0u;
 }

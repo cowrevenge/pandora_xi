@@ -335,7 +335,7 @@ E_10088c3f:
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (36));
 E_10088c47:
-        XI_GLOBAL(uint32_t, 0x10485ff2u) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, 0x1035b564u + ecx * 2u)));
+        XI_GLOBAL(uint16_t, 0x10485ff2u) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, 0x1035b564u + ecx * 2u)));
 ;
     }
 E_10088c56:

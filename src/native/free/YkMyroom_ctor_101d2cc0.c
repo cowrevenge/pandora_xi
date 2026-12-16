@@ -8,12 +8,17 @@
 #include "Mem_AllocDefault_1002c890.h"
 #include "NetCellFont_ClearWords_10126320.h"
 #include "XiAtelBuff_SetName_1008a140.h"
+#include "YkMyroom_YkMyroom_CreateDoorActor_101d2ff0.h"
+#include "YkMyroom_YkMyroom_LoadMyroomFile_101d3120.h"
 #include "YkMyroom_ctor_step_ClearWords_101d6be0.h"
+#include "YkMyroom_wraps_InitBase_101d6740.h"
 
-uint32_t YkMyroom_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkMyroom_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -144,7 +149,7 @@ E_101d2d21:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x101d3120u)();
+    t9 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_LoadMyroomFile((struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t10 = in_ecx;
     t11 = machine_edx;
     eax = t9;
@@ -186,7 +191,7 @@ E_101d2d44:
     xi_st8(self + (2020), (uint8_t)(0u));
     xi_st32(self + (2028), (uint32_t)(0u));
     xi_st32(self + (2024), (uint32_t)(0u));
-    XI_GLOBAL(uint32_t, 0x106631d0u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x106631d0u) = (uint8_t)(0u);
 ;
     xi_st8(self + (34), (uint8_t)(0u));
     xi_st16(self + (38), (uint16_t)((uint16_t)arg1));
@@ -237,7 +242,7 @@ E_101d2dd5:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x101d2ff0u)();
+    t19 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_CreateDoorActor(0u, (struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t20 = machine_edx;
     eax = t19;
     edx = t20;
@@ -324,7 +329,7 @@ E_101d2e82:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t32 = ((uint32_t (*)(void))(uintptr_t)0x101d6740u)();
+            t32 = (YkMyroom_wraps_InitBase(eax, eax, edx, &pnx_callee_eax), 0u);
             t33 = in_ecx;
             t34 = machine_edx;
             eax = t32;

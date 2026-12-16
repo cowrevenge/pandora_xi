@@ -7,9 +7,9 @@ uint32_t SqimImage_global_state_small(uint32_t param_1, uint32_t param_2, uint32
 *out_eax = (in_eax & 0xFFFFFF00u) | (uint8_t)param_1;
     *out_ecx = (in_ecx & 0xFFFFFF00u) | (uint8_t)param_2;
 
-    XI_GLOBAL(uint32_t, 0x109a282du) = (uint8_t)((uint8_t)param_1);
+    XI_GLOBAL(uint8_t, 0x109a282du) = (uint8_t)((uint8_t)param_1);
 ;
-    XI_GLOBAL(uint32_t, 0x109a282cu) = (uint8_t)((uint8_t)param_2);
+    XI_GLOBAL(uint8_t, 0x109a282cu) = (uint8_t)((uint8_t)param_2);
 ;
 
     return in_eax;

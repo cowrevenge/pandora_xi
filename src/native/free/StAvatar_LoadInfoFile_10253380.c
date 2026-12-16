@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_LoadInfoFile_10253380.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "TextInputFiles_FileMngSubmitPath3F4Kind1_101c47b0.h"
 #include "TextInputFiles_FileMngSubmitPath3F4Kind6_101c49f0.h"
 #include "XiFileManager_getSysFileStat_101c4bf0.h"
 #include "XiFileStat_ctor_101be260.h"
@@ -160,7 +161,7 @@ E_1025341b:
     *out_eax = eax;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c47b0u)(t12, eax, t11, 0u);
+    t13 = (TextInputFiles_FileMngSubmitPath3F4Kind1(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
     t14 = machine_edx;
     if ((int32_t)t13 < 0)
     {

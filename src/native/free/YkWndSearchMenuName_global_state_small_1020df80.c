@@ -8,15 +8,15 @@ uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
 
-    if (!((XI_GLOBAL(uint32_t, 0x1048569au)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x1048569au)) & 1u))
     {
         ecx = 0u;
         edx = 0u;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x10485699u));
-        edx = (XI_GLOBAL(uint32_t, 0x10485699u));
+        ecx = (XI_GLOBAL(uint8_t, 0x10485699u));
+        edx = (XI_GLOBAL(uint8_t, 0x10485699u));
     }
     t1 = (XI_GLOBAL(uint32_t, 0x106644d4u));
     xi_st16(XI_PTR(unsigned char *, t1) + (24), (uint16_t)((uint16_t)ecx));

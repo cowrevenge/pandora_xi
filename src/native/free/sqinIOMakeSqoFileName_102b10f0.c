@@ -5,6 +5,7 @@
 #include "fn_10312031_10312031.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
+#include "sqinIOSaveInfluenceFile_102b2340.h"
 
 void sqinIOMakeSqoFileName(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -195,7 +196,7 @@ E_102b11bd:
         ecx = ecx + 1u;
         edx = edx + 1u;
 E_102b11c7:
-        t16 = (XI_GLOBAL(uint32_t, 0x10353e04u));
+        t16 = (XI_GLOBAL(uint16_t, 0x10353e04u));
         edi = ebx;
         eax = 0u;
         ecx = 0xffffffffu;
@@ -222,7 +223,7 @@ E_102b1173:
         sf = 0u;
         of = 0u;
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-        xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((XI_GLOBAL(uint32_t, 0x10353e04u))));
+        xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((XI_GLOBAL(uint16_t, 0x10353e04u))));
     }
 E_102b11db:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(ebx));
@@ -268,12 +269,12 @@ E_102b11db:
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t22 = (XI_GLOBAL(uint32_t, 0x103bf9b4u));
     xi_st32(XI_PTR(unsigned char *, edi) + (-1), (uint32_t)(t22));
-    t23 = (XI_GLOBAL(uint32_t, 0x103bf9b8u));
+    t23 = (XI_GLOBAL(uint8_t, 0x103bf9b8u));
     xi_st8(XI_PTR(unsigned char *, edi) + (3), (uint8_t)((uint8_t)t23));
     *out_eax = t22;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b2340u)(xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)));
+    t24 = (sqinIOSaveInfluenceFile(XI_CAST(unsigned char *, (ecx & 0xffffff00u) | t23), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), af, cf, 0u, eax, ebx, (ecx & 0xffffff00u) | t23, edi, edx, esi, of, pf, sf, zf, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t25 = in_ecx;
     t26 = in_edx;
     eax = t24;

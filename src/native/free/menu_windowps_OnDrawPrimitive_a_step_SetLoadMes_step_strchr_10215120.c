@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10215120.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr_10215120.h"
+#include "CTkHelp_SetHelpString_wrapper_shared_step_10216a50.h"
 #include "fn_10312090_10312090.h"
 #include "fn_10315210_10315210.h"
 #include "game_forward_indirect_t_step_sys_get_frame_delta_clamped_102164c0.h"
@@ -292,7 +293,7 @@ E_102152cd:
     *out_eax = t20;
     *out_ecx = (XI_GLOBAL(uint32_t, 0x10664530u));
     t23 = (XI_GLOBAL(uint32_t, 0x10664530u));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10216a50u)(4u);
+    t24 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, 4u), 4u, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t25 = in_ecx;
     eax = t24;
     ecx = t25;

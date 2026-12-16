@@ -224,9 +224,9 @@ E_10209721:
     xi_st32(pnx_sp0 + (-264), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-268), (uint32_t)(0x1033b2ecu));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu));
-    ebx = (in_ebx & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint32_t, 0x10385588u)) + xi_ld16(self + (22)));
+    ebx = (in_ebx & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint16_t, 0x10385588u)) + xi_ld16(self + (22)));
     ebp = 0u;
-    edi = (in_edi & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint32_t, 0x10385584u)) + xi_ld16(self + (20)));
+    edi = (in_edi & 0xffff0000u) | (uint16_t)((XI_GLOBAL(uint16_t, 0x10385584u)) + xi_ld16(self + (20)));
     loc_104 = 0x10385584u;
     loc_108 = 0u;
     loc_10c = 0x1033b2ecu;

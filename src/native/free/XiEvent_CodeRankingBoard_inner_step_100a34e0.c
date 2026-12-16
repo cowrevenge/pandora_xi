@@ -4,12 +4,12 @@
 
 uint32_t XiEvent_CodeRankingBoard_inner_step()
 {
-if ((XI_GLOBAL(uint32_t, 0x10480AA8u)) == 0u)
+if ((XI_GLOBAL(uint8_t, 0x10480AA8u)) == 0u)
     {
         return 0u;
     }
 
-    if ((XI_GLOBAL(uint32_t, 0x10480AA9u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10480AA9u)) == 0u)
     {
         return 0u;
     }

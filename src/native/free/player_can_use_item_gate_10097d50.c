@@ -15,6 +15,6 @@ uint32_t eax;
     if (xi_ld16(XI_PTR(unsigned char *, eax) + (265654)) == 0u) goto L_10097d66;
     return (eax & 0xffffff00u) | 1u;
 L_10097d66: ;
-    return (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u)) == 0x17u;
+    return (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u)) == 0x17u;
     return eax;
 }

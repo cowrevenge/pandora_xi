@@ -111,7 +111,7 @@ double d38;
     VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg2), t11 + 0x50u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     return;
 L_100212cc: ;
-    if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u) goto L_100212ed;
+    if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u) goto L_100212ed;
     xi_st32(pnx_sp0 + (-104), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-112), (uint32_t)(esi));

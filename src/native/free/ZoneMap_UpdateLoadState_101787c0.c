@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101787c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMap_UpdateLoadState_101787c0.h"
+#include "KO_fn_10178ac0_10178ac0.h"
 #include "VCalibrate2_es_anmo_shared_step_a_1017a630.h"
 #include "XiActor_fn_100852d0_100852d0.h"
 #include "XiZone_FindSubArea_101889c0.h"
@@ -79,7 +80,7 @@ L_101787df: ;
         edx = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (56)) * 0x78u + 0x60u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10178ac0u)(eax);
+        (KO_fn_10178ac0((struct KO *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     }
     t1 = xi_ld32(self + (72));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
@@ -157,7 +158,7 @@ L_10178852: ;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc680u)(1u, t14);
     t16 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint8_t)((uint8_t)t15);
+    XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)((uint8_t)t15);
 ;
     t17 = xi_ld32(self + (72));
     xi_st32(self + (380), (uint32_t)(t17));

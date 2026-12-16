@@ -6,6 +6,7 @@
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_set_work_wrapper_100af7e0.h"
+#include "XiEvent_setwork_100af310.h"
 
 void XiEvent_CodeMultiB7(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -92,7 +93,7 @@ L_100aff0b: ;
                 t26 = in_edx;
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(t25));
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(6u));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(6u, t25);
+                (XiEvent_setwork(6u, t25, eax, edi, edx, 0u), 0u);
             }
         }
     }
@@ -168,7 +169,7 @@ L_100b0000: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, 0u);
+    (XiEvent_setwork(2u, 0u, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
@@ -178,7 +179,7 @@ L_100b0039: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t18));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, t18);
+    (XiEvent_setwork(2u, t18, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
@@ -208,7 +209,7 @@ L_100b0055: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint16_t)eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, (uint16_t)eax);
+    (XiEvent_setwork(2u, (uint16_t)eax, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));

@@ -4,7 +4,7 @@
 
 uint32_t get_do_get_job_level_wrapper_b_inner_step_a_inner_step(uint32_t arg1, uint32_t arg2, uint32_t in_eax)
 {
-if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 4u) != 0u) goto L_10230a3c;
+if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 4u) != 0u) goto L_10230a3c;
     return in_eax & 0xffffff00u;
 L_10230a3c: ;
     return xi_ld8(XI_PTR(unsigned char *, 0x104804d8u + (uint8_t)arg1)) == (uint8_t)arg2;

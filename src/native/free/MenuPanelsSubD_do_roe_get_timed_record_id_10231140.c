@@ -9,7 +9,7 @@
 #include "roe_get_timed_record_id_100990c0.h"
 #include "roe_touch_globals_indirect_100990d0.h"
 
-void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax)
+void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -34,7 +34,7 @@ void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_
           *out_eax = (uint32_t)((-(uint32_t)(iVar4 != iVar2) & 0x400000) + 0x80404040); return;
         }
       }
-      cVar1 = MenuPanelsSubD_do_GetItemDataMenber(0u, 0u, param_1, in_ecx, in_edi, in_esi, in_eax, in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
+      cVar1 = MenuPanelsSubD_do_GetItemDataMenber(0u, 0u, param_1, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_eax, in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
       if (cVar1 != '\0') {
         *out_eax = (uint32_t)(-0x7f6f6fc0); return;
       }

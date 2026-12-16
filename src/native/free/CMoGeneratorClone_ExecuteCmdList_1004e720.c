@@ -3,7 +3,7 @@
 #include "CMoGeneratorClone_ExecuteCmdList_1004e720.h"
 #include "CMoSpline_ReleaseRef_10063b20.h"
 #include "Generator_ClearSubobjectOrSetFlag_10053890.h"
-#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
+#include "Idle_11YmGeneraterFP6YmElem_native_100496f0.h"
 #include "Scheduler_Execute_10056c70.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
@@ -292,7 +292,7 @@ E_1004e84c:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-            t20 = Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, edi), t19, eax, ebp, ebx, edi, edi, in_edx, esi, in_fswx, eax, ebp, ebx, edi, in_edx, esi, t19, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            t20 = Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, edi), t19, eax, ebp, ebx, edi, edi, in_edx, esi, in_fswx, eax, ebp, ebx, edi, in_edx, esi, t19, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t21 = in_edx;
             eax = t20;
             edx = t21;

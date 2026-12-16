@@ -78,7 +78,7 @@ L_10004be3: ;
     t3 = in_ecx;
     xi_st32(pnx_sp0 + (-576), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-520))));
     xi_st32(pnx_sp0 + (552), xi_ld32(pnx_sp0 + (-572)));
-    (evb_build_record_dir_path(t3, (uint32_t)(uintptr_t)(pnx_sp0 + (-520))), 0u);
+    (evb_build_record_dir_path((uint32_t)(uintptr_t)(pnx_sp0 + (-520))), 0u);
     t4 = in_ecx;
     t5 = in_edx;
     xi_st32(pnx_sp0 + (-580), (uint32_t)(0x1034f7fcu));

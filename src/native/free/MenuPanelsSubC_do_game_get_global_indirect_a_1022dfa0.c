@@ -246,7 +246,7 @@ E_1022dfb3:
     return 0;
 L_1022dfba: ;
 E_1022dfba:
-    if (eax == (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1047fe8eu)))
+    if (eax == (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1047fe8eu)))
     {
         esi = (uint16_t)(XI_GLOBAL(uint32_t, 0x1047fe8cu));
         goto L_1022dfde;
@@ -261,7 +261,7 @@ L_1022dfde: ;
 E_1022dfde:
     if (esi != 0xffffu)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
 E_1022dfea:
@@ -286,7 +286,7 @@ E_1022e015:
     t102 = (game_get_global_indirect_a(&pnx_callee_eax), 0u);
     if (!(t102 & 1u))
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
 E_1022e022:
@@ -299,7 +299,7 @@ L_1022e00c: ;
 E_1022e00c:
     if ((int32_t)esi >= 4)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     goto L_1022e015;
@@ -468,7 +468,7 @@ L_1022e113: ;
 E_1022e113:
     if (esi != 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
 E_1022e11b:
@@ -518,7 +518,7 @@ E_1022e106:
     goto L_1022e113;
 L_1022e10f: ;
 E_1022e10f:
-    esi = (uint32_t)(uintptr_t)(self);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     goto L_1022e113;
 L_1022e128: ;
 E_1022e128:
@@ -564,7 +564,7 @@ E_1022e14f:
     if ((t62 & 0xfu) != 0u)
     {
         esi = t62 & 0xfu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t62;
@@ -577,7 +577,7 @@ E_1022e15f:
     t65 = (game_get_global_indirect_a(&pnx_callee_eax), 0u);
     if ((t65 & 2u) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
 E_1022e16c:
@@ -631,7 +631,7 @@ E_1022e1a8:
     if ((t50 >> 8u & 0xfu) != 0u)
     {
         esi = t50 >> 8u & 0xfu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t50;
@@ -644,7 +644,7 @@ E_1022e1bb:
     t53 = (game_get_global_indirect_a(&pnx_callee_eax), 0u);
     if ((t53 & 4u) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
 E_1022e1c8:
@@ -664,7 +664,7 @@ E_1022e1d5:
     if ((uint8_t)t32 == 0u)
     {
         esi = 0xfffffffcu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t32;
@@ -717,7 +717,7 @@ E_1022e210:
     if ((int32_t)t41 <= 0)
     {
         esi = 0xfffffffcu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t41;
@@ -774,7 +774,7 @@ E_1022e253:
     if ((uint8_t)t17 == 0u)
     {
         esi = 0xfffffffcu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t17;
@@ -827,7 +827,7 @@ E_1022e28e:
     if ((int32_t)t26 <= 0)
     {
         esi = 0xfffffffcu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t26;
@@ -884,7 +884,7 @@ E_1022e2d1:
     if ((uint8_t)t2 == 0u)
     {
         esi = 0xfffffffcu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t2;
@@ -936,7 +936,7 @@ E_1022e30c:
     if ((int32_t)t11 <= 0)
     {
         esi = 0xfffffffcu;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1022e359;
     }
     eax = t11;
@@ -991,8 +991,8 @@ E_1022e34b:
     return 0u;
 L_1022e355: ;
 E_1022e355:
-    esi = (uint32_t)(uintptr_t)(self);
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1022e359: ;
 E_1022e359:
     *out_ebx = in_ebx;

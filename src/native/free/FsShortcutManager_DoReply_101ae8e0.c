@@ -4,6 +4,8 @@
 #include "FsAcquaintanceContainer_getRecvPerson_1018dc70.h"
 #include "FsShortcutManager_busy_flag_ptr_101ae5e0.h"
 #include "FsShortcutManager_clear_busy_flag_101ae5f0.h"
+#include "FsShortcutManager_copy_decided_text_101ae600.h"
+#include "FsTextInput_FsTextInput_closeCommandline_101b5800.h"
 #include "FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply_101b5cb0.h"
 #include "fn_10312031_10312031.h"
 
@@ -11,7 +13,9 @@ uint32_t FsShortcutManager_DoReply(uint32_t in_ebp, uint32_t in_ecx, uint32_t in
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[1116];
@@ -51,7 +55,7 @@ uint32_t eax;
     if ((uint8_t)t2 == 0u)
     {
         edx = t4;
-        XI_GLOBAL(uint32_t, 0x10662c38u) = (uint16_t)(0u);
+        XI_GLOBAL(uint16_t, 0x10662c38u) = (uint16_t)(0u);
 ;
     }
     else
@@ -59,22 +63,22 @@ uint32_t eax;
         eax = t2;
         ecx = t3;
         edx = t4;
-        if ((XI_GLOBAL(uint32_t, 0x1037ade4u)) != 1u)
+        if ((XI_GLOBAL(uint16_t, 0x1037ade4u)) != 1u)
         {
-            XI_GLOBAL(uint32_t, 0x10662c38u) = (uint16_t)(0u);
+            XI_GLOBAL(uint16_t, 0x10662c38u) = (uint16_t)(0u);
 ;
         }
         else
         {
-            XI_GLOBAL(uint32_t, 0x10662c38u) = (uint16_t)((uint16_t)((XI_GLOBAL(uint32_t, 0x10662c38u)) + 1u));
+            XI_GLOBAL(uint16_t, 0x10662c38u) = (uint16_t)((uint16_t)((XI_GLOBAL(uint16_t, 0x10662c38u)) + 1u));
 ;
         }
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (1024), xi_ld32(pnx_sp0 + (-1024)));
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x101ae600u)();
+        t5 = (FsShortcutManager_copy_decided_text(0u, 0u, eax, 0u, ecx, 0u, edx, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t6 = machine_edx;
-        ((uint32_t (*)(void))(uintptr_t)0x101b5800u)();
+        (FsTextInput_FsTextInput_closeCommandline((XI_GLOBAL(uint32_t, 0x10662d40u)), eax, t6, 0u, &pnx_callee_eax), 0u);
         t7 = machine_edx;
         edx = t7;
     }

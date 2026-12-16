@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e80f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConquestCB_101e80f0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
 uint32_t ConquestCB(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -64,10 +65,10 @@ E_101e80f0:
     t3 = (XI_GLOBAL(uint32_t, 0x105781f8u));
     XI_GLOBAL(uint32_t, 0x1066358cu) = (uint32_t)(t1);
 ;
-    XI_GLOBAL(uint32_t, 0x10663588u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10663588u) = (uint8_t)(1u);
 ;
     *out_edx = t2;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 2u);
+    (CTkHelp_SetHelpString(eax, t3, edx), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x105781f8u)) == 0u)
@@ -114,13 +115,13 @@ E_101e8154:
         eax = (t8 & 3u) * 0x20u + 0x20u;
     }
 E_101e816e:
-    if ((XI_GLOBAL(uint32_t, 0x10663628u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10663628u)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663628u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663628u));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663628u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663628u));
 E_101e8177:
         ebx = 0x106635adu;
         edi = 0x1037fd6cu;

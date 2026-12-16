@@ -1,15 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d9e50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvStdChat_do_vsprintf_100d9e50.h"
+#include "ChatLog_AddMessage_10127c00.h"
 #include "XiEvent_CreateAndAddIfListNotEmpty_100ad660.h"
 #include "YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper_101ba200.h"
 #include "battle_message_dispatch_by_kind_100964a0.h"
+#include "fn_10314982_10314982.h"
 #include "fn_10315210_10315210.h"
 
-uint32_t RecvStdChat_do_vsprintf(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t RecvStdChat_do_vsprintf(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -99,7 +103,7 @@ L_100d9fa3: ;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-500));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (28));
     xi_st32(pnx_sp0 + (-544), xi_ld32(pnx_sp0 + (-504)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314982u)((uint32_t)(uintptr_t)(pnx_sp0 + (-500)), arg6, (uint32_t)(uintptr_t)(pnx_sp0 + (28)), in_esi, in_ebx);
+    fn_10314982((uint32_t)(uintptr_t)(pnx_sp0 + (-500)), XI_CAST(unsigned char *, arg6), (uint32_t)(uintptr_t)(pnx_sp0 + (28)), in_esi, in_ebx, eax, 0u, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t2 = in_ecx;
     t3 = in_edx;
     if ((uint8_t)arg1 < 0x22u)
@@ -274,7 +278,7 @@ L_100da0bf: ;
     xi_st32(pnx_sp0 + (-532), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-500))));
     *out_ebx = arg1;
     xi_st32(pnx_sp0 + (512), xi_ld32(pnx_sp0 + (-512)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-500)), (uint32_t)(uintptr_t)(pnx_sp0 + (-504)), 0u, 1u, 0u);
+    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-500)), (uint32_t)(uintptr_t)(pnx_sp0 + (-504)), 0u, 1u, 0u, in_af, in_cf, in_df, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 L_100da0da: ;
     ebx = xi_ld32(pnx_sp0 + (-508));
     esi = xi_ld32(pnx_sp0 + (-512));

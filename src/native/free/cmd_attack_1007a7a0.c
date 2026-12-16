@@ -188,8 +188,8 @@ E_1007a7dc:
     return -arg3;
 L_1007a7e7: ;
 E_1007a7e7:
-    if ((XI_GLOBAL(uint32_t, 0x1047d498u)) == 0u) goto L_1007a804;
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+    if ((XI_GLOBAL(uint8_t, 0x1047d498u)) == 0u) goto L_1007a804;
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
 E_1007a7f0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));

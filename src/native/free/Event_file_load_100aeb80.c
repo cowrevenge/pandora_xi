@@ -17,9 +17,9 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    XI_GLOBAL(uint32_t, 0x10487fc8u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10487fc8u) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x104897e8u) = (uint16_t)((uint16_t)arg1);
+    XI_GLOBAL(uint16_t, 0x104897e8u) = (uint16_t)((uint16_t)arg1);
 ;
     if ((uint16_t)arg1 < 0x7d0u)
     {
@@ -62,7 +62,7 @@ uint32_t eax;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
         t5 = (ErrorReport_NoOpVarargsA(), 0u);
-        XI_GLOBAL(uint32_t, 0x10487fc8u) = (uint8_t)(0xffu);
+        XI_GLOBAL(uint8_t, 0x10487fc8u) = (uint8_t)(0xffu);
 ;
         eax = t5;
     }

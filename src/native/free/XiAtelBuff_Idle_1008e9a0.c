@@ -6,6 +6,7 @@
 #include "CXiSkeletonActor_IsReadCompleteBody_100d12d0.h"
 #include "CalcMove_10XiAtelBuffFv_native_1008cd90.h"
 #include "KmItem_fn_100fc160_100fc160.h"
+#include "ReqChrData_100aec70.h"
 #include "XiAtelBuff_ActorInfoSet_1008e290.h"
 #include "XiAtelBuff_CallInitMotion_1008c480.h"
 #include "XiAtelBuff_CheckDig_1008e740.h"
@@ -590,7 +591,7 @@ E_1008eb72:
                     eax = (eax & 0xffffff00u) | xi_ld8(self + (288));
                     ebp = xi_ld32(self + (364));
 E_1008eb83:
-                    if ((XI_GLOBAL(uint32_t, 0x104807f5u)) != 0u)
+                    if ((XI_GLOBAL(uint8_t, 0x104807f5u)) != 0u)
                     {
 E_1008eb8c:
                         ebp = xi_ld32(self + (372));
@@ -604,7 +605,7 @@ E_1008ec58:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t93 = (uint32_t)(uintptr_t)((XiAtelBuff_CallInitMotion(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t93 = (uint32_t)(uintptr_t)((XiAtelBuff_CallInitMotion(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
                     t94 = in_edx;
                     eax = t93;
                     edx = t94;
@@ -615,13 +616,13 @@ E_1008ec5f:
                 {
                     eax = xi_ld32(self + (368));
 E_1008eba0:
-                    if (xi_ld16(self + (116)) != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+                    if (xi_ld16(self + (116)) != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
                     {
                         edx = xi_ld16(self + (116));
                     }
                     else
                     {
-                        ecx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
+                        ecx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
                         edx = xi_ld16(self + (116));
 E_1008ebb5:
                         if (eax != 0x21u)
@@ -756,7 +757,7 @@ E_1008ec39:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t89 = (uint32_t)(uintptr_t)((XiAtelBuff_CallInitMotion(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t89 = (uint32_t)(uintptr_t)((XiAtelBuff_CallInitMotion(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
                     t90 = in_edx;
                     eax = t89;
                     edx = t90;
@@ -791,9 +792,9 @@ E_1008ec6e:
         }
         eax = xi_ld32(self + (288));
 E_1008ec79:
-        if ((XI_GLOBAL(uint32_t, 0x104807f5u)) == 0u)
+        if ((XI_GLOBAL(uint8_t, 0x104807f5u)) == 0u)
         {
-            ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104807f5u));
+            ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104807f5u));
             goto L_1008ec97;
         }
 E_1008ec83:
@@ -889,7 +890,7 @@ E_1008ed81:
                 t123 = (eax & 0xffff0000u) | xi_ld16(self + (116));
                 *out_esi = (uint32_t)(uintptr_t)(self);
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x100aec70u)(t123);
+                ReqChrData(XI_CAST(unsigned char *, t123), t123, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1008ed8b:
                 xi_st16(self + (508), (uint16_t)(0x258u));
             }

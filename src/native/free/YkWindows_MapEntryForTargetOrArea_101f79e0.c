@@ -6,7 +6,7 @@
 #include "YkWndMapMain_Open_101f9a50.h"
 #include "Yk_FindEntryIndex_101f7430.h"
 
-uint32_t YkWindows_MapEntryForTargetOrArea(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWindows_MapEntryForTargetOrArea(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -102,7 +102,7 @@ L_101f7a63: ;
     *out_edi = arg2;
     *out_eax = t16;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t17 = (YkWndMapMain_Open(0u, XI_CAST(unsigned char *, ebx), arg2, esi, arg1, arg4, 0u, t16, 1u, edx, esi, in_zf, in_edi, edx, esi, esi, arg4, 0u, t16, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t17 = (YkWndMapMain_Open(0u, XI_CAST(unsigned char *, ebx), arg2, esi, arg1, arg4, 0u, t16, 1u, ebx, ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_edi, edx, esi, esi, arg4, 0u, t16, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return (t17 & 0xffffff00u) | 1u;

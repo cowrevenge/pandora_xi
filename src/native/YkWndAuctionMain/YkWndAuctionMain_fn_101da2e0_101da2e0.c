@@ -85,9 +85,9 @@ uint32_t eax;
     default: break;
     }
 E_101da2e0:
-    XI_GLOBAL(uint32_t, 0x1066344eu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1066344eu) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x1066344cu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1066344cu) = (uint8_t)(0u);
 ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;

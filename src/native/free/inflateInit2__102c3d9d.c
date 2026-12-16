@@ -65,7 +65,7 @@ uint32_t cf;
 E_102c3d9d:
     if (arg3 == 0u) goto L_102c3e80;
 E_102c3dae:
-    if (xi_ld8(XI_PTR(unsigned char *, arg3) + (0)) != (XI_GLOBAL(uint32_t, 0x103c7c4cu))) goto L_102c3e80;
+    if (xi_ld8(XI_PTR(unsigned char *, arg3) + (0)) != (XI_GLOBAL(uint8_t, 0x103c7c4cu))) goto L_102c3e80;
     eax = (arg3 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (0));
 E_102c3dbc:
     if (arg4 != 0x38u) goto L_102c3e80;

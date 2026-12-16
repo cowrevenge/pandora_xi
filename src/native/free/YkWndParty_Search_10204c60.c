@@ -49,7 +49,7 @@ E_10204c6a:
         {
             eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 E_10204c73:
-            if ((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u)
+            if ((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)
             {
 E_10204c7c:
                 *out_edx = in_edx;

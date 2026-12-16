@@ -1,10 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_KaListBox_do_free_buffers_wrapper_10230740.h"
+#include "KaListBox_do_free_buffers_wrapper_step_Reset_102316e0.h"
+#include "KaListBox_do_free_buffers_wrapper_step_Reset_a_10231610.h"
+#include "KaListBox_do_free_buffers_wrapper_step_Reset_b_10231550.h"
 #include "KaListBox_free_buffers_wrapper_10231c20.h"
+#include "MenuPanelsSubD_do_free_buffers_a_102307f0.h"
 
-void KaListBox_KaListBox_do_free_buffers_wrapper(struct KaListBox *self, uint32_t arg1)
+void KaListBox_KaListBox_do_free_buffers_wrapper(struct KaListBox *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,9 +35,9 @@ uint32_t t1;
     }
     return;
 L_10230756: ;
-    t2 = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1047fe8eu));
+    t2 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1047fe8eu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102307f0u)(t2);
+    (MenuPanelsSubD_do_free_buffers_a(0u, XI_PTRP(unsigned char *, self), t2, in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);
@@ -35,7 +45,7 @@ L_10230756: ;
     return;
 L_10230774: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10231550u)();
+    (KaListBox_do_free_buffers_wrapper_step_Reset_b(XI_PTRP(uint32_t *, self), 0u, 0u, 0u), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);
@@ -43,7 +53,7 @@ L_10230774: ;
     return;
 L_1023078a: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10231610u)();
+    (KaListBox_do_free_buffers_wrapper_step_Reset_a(XI_PTRP(uint32_t *, self), 0u, 0u, 0u), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);
@@ -51,7 +61,7 @@ L_1023078a: ;
     return;
 L_102307a0: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x102316e0u)();
+    (KaListBox_do_free_buffers_wrapper_step_Reset(XI_PTRP(uint32_t *, self), 0u, 0u, 0u), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);

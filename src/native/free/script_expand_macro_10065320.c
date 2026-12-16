@@ -969,7 +969,7 @@ E_100656f9:
         edx = (edx & 0xffffff00u) | t50;
         ebp = ebp + 1u;
 E_100656d4:
-        xi_st8(XI_PTR(unsigned char *, ebp) + (0), (uint8_t)((XI_GLOBAL(uint32_t, 0x10353b93u))));
+        xi_st8(XI_PTR(unsigned char *, ebp) + (0), (uint8_t)((XI_GLOBAL(uint8_t, 0x10353b93u))));
         ebp = ebp + 1u;
     }
     goto L_10065843;

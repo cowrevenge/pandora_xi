@@ -57,7 +57,7 @@ double d5;
     ecx = t8;
     edx = t9;
     loc_4_f = (double)(float)(double)(int32_t)t1;
-    t10 = (XI_GLOBAL(uint32_t, 0x10385ed0u));
+    t10 = (XI_GLOBAL(uint8_t, 0x10385ed0u));
     self->field_0x10 = (uint8_t)((uint8_t)t10);
 ;
     *out_ecx = (ecx & 0xffffff00u) | t10;

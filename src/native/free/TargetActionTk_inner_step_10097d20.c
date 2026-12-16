@@ -6,7 +6,7 @@ uint32_t TargetActionTk_inner_step(uint32_t in_eax)
 {
 uint32_t eax;
 
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         eax = in_eax;
         goto L_10097d47;

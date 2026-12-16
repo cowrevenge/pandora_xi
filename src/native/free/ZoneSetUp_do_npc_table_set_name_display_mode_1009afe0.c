@@ -172,7 +172,7 @@ L_1009b1ca: ;
     (XiEvent_CodeEntityRenderFlagsMulti_shared_step_b((uint16_t)arg1, 0u), 0u);
     t9 = in_ecx;
     t10 = in_edx;
-    if ((uint16_t)arg1 == (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+    if ((uint16_t)arg1 == (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
     {
         ecx = t9;
         goto L_1009b29a;

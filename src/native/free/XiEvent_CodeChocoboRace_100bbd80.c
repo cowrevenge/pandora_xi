@@ -7,6 +7,7 @@
 #include "XiEvent_CodeChocoboRace_inner_step_b_100f97f0.h"
 #include "XiEvent_CodeChocoboRace_inner_step_c_100f97c0.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 
 void XiEvent_CodeChocoboRace(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -159,7 +160,7 @@ E_100bbde3:
 L_100bbef0: ;
 E_100bbef0:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(6u, ebx);
+    (XiEvent_setwork(6u, ebx, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
 L_100bbf02: ;
 E_100bbf02:
@@ -236,7 +237,7 @@ E_100bbea2:
 L_100bbeaa: ;
 E_100bbeaa:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(8u, ebx);
+    (XiEvent_setwork(8u, ebx, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 0xau)));
     *out_ebx = in_ebx;
     *out_esi = in_esi;

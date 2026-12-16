@@ -259,7 +259,7 @@ uint32_t eax;
         t38 = xi_ld32(self + (8));
         menu_button_draw_text_shadow(XI_CAST(unsigned char *, t38 + 0xc4u), 0xa8u, 0xc8u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0x80808080u, 0u);
         t39 = in_ecx;
-        if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+        if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
         {
             ecx = t39;
             edi = 0u;

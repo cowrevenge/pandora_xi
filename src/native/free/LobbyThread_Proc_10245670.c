@@ -298,9 +298,9 @@ E_1024569c:
     t6 = (NT_SYS_setVersionString(eax, eax, ecx, edx), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d694u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d694u) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x106626d0u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106626d0u) = (uint8_t)(1u);
 ;
     *out_edx = t8;
     t9 = (LobbyThread_Proc_clear_global_helper(), 0u);

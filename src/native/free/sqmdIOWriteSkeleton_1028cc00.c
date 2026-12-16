@@ -3,8 +3,11 @@
 #include "sqmdIOWriteSkeleton_1028cc00.h"
 #include "SqmdModel_FindItemName_10279bc0.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
+#include "SqmdModel_GetItemNameKind3_10279b60.h"
 #include "fn_10314d95_10314d95.h"
 #include "sqmdIOWriteShadowFlags_1028cf60.h"
+#include "sqmdModel_GetItemName_wrapper_b_10279b80.h"
+#include "sqmdModel_GetShaderName_10279b40.h"
 
 void sqmdIOWriteSkeleton(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -204,7 +207,7 @@ E_1028cc57:
             *out_ecx = t5;
             *out_edx = t6;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-56)));
-            t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b80u)(arg1, ebx);
+            t7 = (sqmdModel_GetItemName_wrapper_b(arg1, ebx, eax, ecx, edx, 0u), 0u);
             t8 = in_ecx;
             t9 = machine_edx;
             xi_st32(pnx_sp0 + (-68), (uint32_t)(t7));
@@ -364,7 +367,7 @@ E_1028cd33:
     *out_ecx = t46;
     *out_edx = t47;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-68)));
-    t48 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b60u)(arg1, t42);
+    t48 = (SqmdModel_GetItemNameKind3(arg1, t42, eax, ecx, edx, 0u), 0u);
     t49 = in_ecx;
     t50 = machine_edx;
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t42));
@@ -392,11 +395,11 @@ E_1028cd33:
     *out_edx = t56;
     t57 = xi_ld32(XI_PTR(unsigned char *, arg1) + (152));
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-96)));
-    t58 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b40u)(arg1, t56);
+    t58 = (sqmdModel_GetShaderName(arg1, t56, eax, ecx, edx, 0u), 0u);
     t59 = in_ecx;
     t60 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t58));
-    if ((XI_GLOBAL(uint32_t, 0x109a2794u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109a2794u)) == 0u)
     {
         ecx = t59;
         edx = t60;
@@ -405,7 +408,7 @@ E_1028cd33:
     }
     else
     {
-        eax = (t58 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109a2794u));
+        eax = (t58 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109a2794u));
         ecx = t59;
         edx = t60;
         ebx = t42;
@@ -419,7 +422,7 @@ E_1028cd94:
         fn_10314d95(XI_CAST(unsigned char *, in_ecx), arg2, 0x103ba188u, in_eax, ebx, in_ecx, 0u, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
         t61 = in_ecx;
         t62 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x109a2794u) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x109a2794u) = (uint8_t)(0u);
 ;
         ecx = t61;
         edx = t62;

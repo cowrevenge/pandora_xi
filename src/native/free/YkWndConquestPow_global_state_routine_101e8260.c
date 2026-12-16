@@ -20,7 +20,7 @@ uint32_t cf;
 ;
     XI_GLOBAL(uint32_t, 0x10663560u) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x10663568u) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x10663568u) = (uint16_t)(0u);
 ;
     eax = 0x1066356bu;
 L_101e827f: ;

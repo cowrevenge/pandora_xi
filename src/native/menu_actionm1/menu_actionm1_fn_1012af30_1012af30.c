@@ -4,6 +4,7 @@
 #include "CKaTarget_GetTargetActor_101598a0.h"
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "CTkLoot_HaveData_1013eff0.h"
+#include "CalcMove_fn_100956a0_100956a0.h"
 #include "NetCellFont_IsId50To99Or88Or89_100fd3a0.h"
 #include "XiActor_CXiActor_IsFlag1d0Clear_1008e150.h"
 #include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
@@ -333,7 +334,7 @@ E_1012b023:
     return eax & 0xffffff00u;
 L_1012b02a: ;
 E_1012b02a:
-    if ((XI_GLOBAL(uint32_t, 0x10578174u)) != 1u) goto L_1012aff0;
+    if ((XI_GLOBAL(uint8_t, 0x10578174u)) != 1u) goto L_1012aff0;
 E_1012b033:
     xi_st8(XI_PTR(unsigned char *, arg2) + (0), (uint8_t)(2u));
     *out_esi = in_esi;
@@ -443,7 +444,7 @@ E_1012b0f0:
     *out_eax = t25;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(t25);
+    t26 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, esi), t25);
     t27 = machine_edx;
     if ((uint8_t)t26 == 0u)
     {

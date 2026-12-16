@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmMusicLoadTask_ctor_10037960.h"
 #include "CMoTask_Constructor_10074740.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "glow_tasks_walk_100749b0.h"
 
 void YmMusicLoadTask_ctor(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -31,9 +33,9 @@ uint32_t eax;
         t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x5cu, 4u);
         t2 = machine_edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+        t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
         t4 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t1 != 0u)
         {
@@ -71,7 +73,7 @@ uint32_t eax;
             xi_st32(XI_PTR(unsigned char *, esi) + (76), (uint32_t)(0x1eu));
             xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(5u);
+            (glow_tasks_walk(esi, 5u, eax, esi, 0u, edx, esi), 0u);
         }
     }
     return;

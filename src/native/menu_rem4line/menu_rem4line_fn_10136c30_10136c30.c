@@ -95,7 +95,7 @@ L_10136c6c: ;
     t4 = (CTkEventCtrl_OnKeyDown(XI_CAST(unsigned char *, t3), arg1, edx, edx, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10485a70u)) == 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10485a70u)) == 1u)
     {
         eax = t4;
         ecx = t5;
@@ -114,7 +114,7 @@ L_10136c6c: ;
             *out_edx = t10;
             t11 = (CTkEventCtrl_RemoveAllData(XI_CAST(unsigned char *, (self->field_0x68)), eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x68)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t12 = machine_edx;
-            XI_GLOBAL(uint32_t, 0x10488208u) = (uint8_t)(2u);
+            XI_GLOBAL(uint8_t, 0x10488208u) = (uint8_t)(2u);
 ;
             xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
             t13 = (self->field_0x8);

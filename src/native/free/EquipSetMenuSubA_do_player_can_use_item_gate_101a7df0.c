@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EquipSetMenuSubA_do_player_can_use_item_gate_101a7df0.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
+#include "EquipSetMenuSubA_OnKeyDown_shared_step_101a8a60.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_wrapper_101a7d70.h"
 #include "EquipSetMenuSubA_do_player_can_use_item_gate_inner_step_101a7da0.h"
 #include "FsConfig_setConfigValue_10193830.h"
@@ -9,7 +10,7 @@
 #include "player_can_use_item_gate_10097d50.h"
 #include "style_lock_cooldown_elapsed_101a7d00.h"
 
-uint32_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -114,7 +115,7 @@ E_101a7e34:
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-388), xi_ld32(pnx_sp0 + (-340)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a8a60u)(arg1);
+    t1 = EquipSetMenuSubA_OnKeyDown_shared_step(XI_CAST(unsigned char *, ecx), arg1, edx, edx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 0u)
@@ -178,7 +179,7 @@ E_101a7e6a:
     *out_ebx = in_ebx & 0xffffff00u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (340), xi_ld32(pnx_sp0 + (-340)));
-    t10 = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x22u, eax, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t10 = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x22u, in_af, in_cf, in_df, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, esi, in_of, in_pf, in_sf, in_zf, edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     *out_ebx = xi_ld32(pnx_sp0 + (-332));
     *out_esi = xi_ld32(pnx_sp0 + (-340));
     *out_edi = in_edi;
@@ -304,7 +305,7 @@ E_101a7f3b:
                 edx = t29;
 E_101a7f4e:
                 xi_st32(pnx_sp0 + (-344), (uint32_t)(in_edi));
-                xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-256), (uint8_t)((XI_GLOBAL(uint32_t, 0x103d3c84u))));
+                xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-256), (uint8_t)((XI_GLOBAL(uint8_t, 0x103d3c84u))));
                 edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-255));
                 eax = 0u;
                 ecx = 0x1fu;

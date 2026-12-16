@@ -1,14 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d43e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_CXiSkeletonActor_GetSkeletonFileNo_100d43e0.h"
+#include "XiSkeletonActor_XiSkeletonActor_wraps_IsGlobalNonzero_10087830.h"
 
 uint32_t XiSkeletonActor_CXiSkeletonActor_GetSkeletonFileNo()
 {
+    uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10087830u)();
+    t1 = (XiSkeletonActor_XiSkeletonActor_wraps_IsGlobalNonzero(0u, eax, 0u, &pnx_callee_eax), 0u);
     if ((uint8_t)t1 < 2u)
     {
         eax = (uint8_t)t1;

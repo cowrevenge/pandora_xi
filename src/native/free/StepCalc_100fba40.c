@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fba40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StepCalc_100fba40.h"
+#include "call_XiInfoRead_stub_10253640.h"
 #include "call_XiInfoRead_stub_a_102536c0.h"
 #include "enQueSet_100ddd20.h"
 #include "fn_10312090_10312090.h"
@@ -85,14 +86,14 @@ L_100fbab6: ;
         goto L_100fbab6;
     }
     ecx = (ecx & 0xffffff00u) | t7;
-    t8 = (XI_GLOBAL(uint32_t, 0x104df920u));
+    t8 = (XI_GLOBAL(uint16_t, 0x104df920u));
     xi_st16(XI_PTR(unsigned char *, esi) + (6), (uint16_t)((uint16_t)t8));
     t9 = (XI_GLOBAL(uint32_t, 0x104df924u));
     xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(t9));
     *out_eax = t9;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10253640u)();
+    t10 = (call_XiInfoRead_stub(in_eax, in_ecx, (edx & 0xffff0000u) | t8), 0u);
     t11 = in_ecx;
     t12 = in_edx;
     if (t10 != 0u)

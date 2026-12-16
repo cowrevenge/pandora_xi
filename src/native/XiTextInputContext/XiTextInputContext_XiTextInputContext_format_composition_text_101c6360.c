@@ -600,7 +600,7 @@ E_101c64fc:
         *out_ecx = t12;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (1072), xi_ld32(pnx_sp0 + (-1080)));
-        t13 = font_usgaiji_shape_find(t12, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+        t13 = font_usgaiji_shape_find(t12, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
         t14 = in_ecx;
         t15 = in_edx;
         eax = t13;

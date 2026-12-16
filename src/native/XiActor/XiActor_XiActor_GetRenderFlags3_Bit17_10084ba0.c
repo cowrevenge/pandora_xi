@@ -10,6 +10,6 @@ uint32_t eax;
     eax = (self->atel_work);
     return xi_ld32(XI_PTR(unsigned char *, eax) + (300)) >> 0x11u & 1u;
 L_10084bb4: ;
-    return (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1047d631u));
+    return (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1047d631u));
     return eax;
 }

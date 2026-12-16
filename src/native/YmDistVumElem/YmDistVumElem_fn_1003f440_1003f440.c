@@ -4,11 +4,14 @@
 #include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "CMoVuElem_Draw_10043f40.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "StateBlock_ApplyTSS_1006af90.h"
 #include "TextureHolder_BindWarped_10075700.h"
 #include "YmDistVumElem_fn_1003f8a0_1003f8a0.h"
+#include "YmFreeMem_prefixed_10028700.h"
 #include "fn_103134c6_103134c6.h"
 
 void YmDistVumElem_fn_1003f440(uint32_t pnx_entry, struct YmDistVumElem *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -256,7 +259,7 @@ E_1003f50d:
     *out_edx = (self->field_0x3a) * 3u;
     t27 = (self->field_0x3a);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(t26);
+    t28 = (DynVB_Reserve(XI_CAST(unsigned char *, t26), t26, ecx, &pnx_callee_ecx), 0u);
     t29 = machine_edx;
     *out_edx = t29;
     t30 = (XI_GLOBAL(uint32_t, 0x1047bbb0u));
@@ -413,19 +416,19 @@ E_1003f726:
     t69 = in_ecx;
     t70 = machine_edx;
     *out_edx = t70;
-    t71 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(edi);
+    t71 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, edi), 0u);
     t72 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x1047b9e4u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047b9e4u)) & 1u)
     {
-        eax = (t71 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047b9e4u));
+        eax = (t71 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047b9e4u));
         edx = t72;
     }
     else
     {
-        eax = (t71 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047b9e4u));
+        eax = (t71 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047b9e4u));
         edx = t72;
 E_1003f744:
-        XI_GLOBAL(uint32_t, 0x1047b9e4u) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x1047b9e4u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         *out_eax = eax;
         *out_edx = (edx & 0xffffff00u) | (uint8_t)(eax | 1u);

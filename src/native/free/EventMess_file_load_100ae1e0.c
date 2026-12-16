@@ -50,9 +50,9 @@ uint32_t eax;
     default: break;
     }
 E_100ae1e0:
-    XI_GLOBAL(uint32_t, 0x104896e4u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x104896e4u) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x104886d8u) = (uint16_t)((uint16_t)arg1);
+    XI_GLOBAL(uint16_t, 0x104886d8u) = (uint16_t)((uint16_t)arg1);
 ;
     if ((uint16_t)arg1 < 0x7d0u)
     {
@@ -112,7 +112,7 @@ E_100ae270:
     t9 = (XI_GLOBAL(uint32_t, 0x10487e84u));
     XI_GLOBAL(uint32_t, 0x10489908u) = (uint32_t)(t9);
 ;
-    XI_GLOBAL(uint32_t, 0x104896e4u) = (uint8_t)(2u);
+    XI_GLOBAL(uint8_t, 0x104896e4u) = (uint8_t)(2u);
 ;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -144,7 +144,7 @@ E_100ae2b5:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
         t16 = (ErrorReport_NoOpVarargsA(), 0u);
-        XI_GLOBAL(uint32_t, 0x104896e4u) = (uint8_t)(0xffu);
+        XI_GLOBAL(uint8_t, 0x104896e4u) = (uint8_t)(0xffu);
 ;
         eax = t16;
     }

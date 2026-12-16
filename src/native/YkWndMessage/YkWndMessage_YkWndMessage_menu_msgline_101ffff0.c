@@ -17,7 +17,7 @@ void YkWndMessage_YkWndMessage_menu_msgline(struct YkWndMessage *self, uint32_t 
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t edx;
     uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x10663ac8u)) == 0u) goto L_1020000d;
+    if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) == 0u) goto L_1020000d;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return;

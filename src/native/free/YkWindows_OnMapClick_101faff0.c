@@ -54,7 +54,7 @@ uint32_t eax;
     t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
     t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (2));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = YkWindows_MapEntryForTargetOrArea(XI_CAST(unsigned char *, t4), t4, ecx, (uint32_t)(int16_t)esi, t3, ebx, t4, 0u, arg2, 0u, (uint32_t)(int16_t)esi, arg2, (uint32_t)(int16_t)esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx);
+    t5 = YkWindows_MapEntryForTargetOrArea(XI_CAST(unsigned char *, t4), t4, ecx, (uint32_t)(int16_t)esi, t3, ebx, t4, 0u, arg2, 0u, 0u, 0u, 0u, (uint32_t)(int16_t)esi, arg2, (uint32_t)(int16_t)esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx);
     t6 = in_edx;
     *out_edx = t6;
     return;

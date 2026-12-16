@@ -535,7 +535,7 @@ E_10023936:
         loc_4c = xi_ld32(pnx_sp0 + (-76));
     }
 E_10023953:
-    XI_GLOBAL(uint32_t, 0x10456e3cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10456e3cu) = (uint8_t)(1u);
 ;
     xi_st32(pnx_sp0 + (-80), (uint32_t)(4u));
     t53 = (uint32_t)((int32_t)(xi_ld16(self + (100)) + xi_ld16(self + (102)) + ((uint32_t)((int32_t)(xi_ld16(self + (100)) + xi_ld16(self + (102))) >> 0x1fu) & 3u)) >> 2u);

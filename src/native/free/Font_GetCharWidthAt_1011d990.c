@@ -44,7 +44,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t5);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    font_usgaiji_shape_find(ecx, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    font_usgaiji_shape_find(ecx, ecx, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_1011d9b0: ;
     t6 = xi_ld8(XI_PTR(unsigned char *, esi) + (0)) << 8u | (edx & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (1));
@@ -52,6 +52,6 @@ L_1011d9b0: ;
     arg_0x4 = (uint32_t)(t6);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = (edx & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)t7;
-    font_usgaiji_shape_find(t6, (edx & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)t7, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    font_usgaiji_shape_find(t6, t6, (edx & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)t7, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

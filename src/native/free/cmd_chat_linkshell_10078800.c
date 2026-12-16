@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10078800.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_chat_linkshell_10078800.h"
+#include "ChatLog_AddMessage_10127c00.h"
 #include "FsPreParser_popDefaultHeader_101adb80.h"
 #include "cmd_chat_assist_e_shared_step_10078350.h"
 #include "cmd_chat_prepare_text_1018fb30.h"
 #include "fn_10312031_10312031.h"
 #include "gcChatStdSend_100e3400.h"
+#include "linkshell_format_chat_prefix_100e3750.h"
 #include "player_get_linkshell_id_100e3730.h"
 
 uint32_t cmd_chat_linkshell(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -170,7 +172,7 @@ E_10078894:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2048));
     xi_st32(pnx_sp0 + (2048), xi_ld32(pnx_sp0 + (-2068)));
 
-    t11 = gcChatStdSend(t10, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2048)), 0u, ebx, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t11 = gcChatStdSend(t10, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2048)), 0u, 0u, ebx, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t12 = machine_edx;
     eax = t11;
     edx = t12;
@@ -201,7 +203,7 @@ E_100788e1:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (2068), xi_ld32(pnx_sp0 + (-2068)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e3750u)((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 5u, t13);
+    (linkshell_format_chat_prefix((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 5u, t13, eax, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), edx, esi), 0u);
 E_100788f5:
     xi_st32(pnx_sp0 + (-2084), (uint32_t)(esi));
     t14 = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x3c3a4u;
@@ -224,7 +226,7 @@ E_1007891a:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2056));
     xi_st32(pnx_sp0 + (2080), xi_ld32(pnx_sp0 + (-2068)));
 
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2048)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2056)), 0u, 1u, 0u);
+    t15 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2048)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2056)), 0u, 1u, 0u, af, cf, in_df, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, esi, of, pf, sf, zf, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t16 = machine_edx;
     eax = t15;
     edx = t16;

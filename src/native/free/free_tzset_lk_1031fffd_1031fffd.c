@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_tzset_lk_1031fffd_1031fffd.h"
 #include "fn_10312090_10312090.h"
+#include "fn_10312827_10312827.h"
 #include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "fn_10317480_10317480.h"
@@ -186,7 +187,7 @@ E_1032005a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     t11 = (XI_GLOBAL(uint32_t, 0x109b27e8u)) * 0x3cu;
     t12 = (XI_GLOBAL(uint32_t, 0x109b283cu));
-    t13 = (XI_GLOBAL(uint32_t, 0x109b282eu));
+    t13 = (XI_GLOBAL(uint16_t, 0x109b282eu));
     XI_GLOBAL(uint32_t, 0x103d2d50u) = (uint32_t)(t11);
 ;
     XI_GLOBAL(uint32_t, 0x109b27e0u) = (uint32_t)(1u);
@@ -205,7 +206,7 @@ E_1032007f:
 ;
     }
 E_1032008b:
-    if ((XI_GLOBAL(uint32_t, 0x109b2882u)) == 0u) goto L_103200af;
+    if ((XI_GLOBAL(uint16_t, 0x109b2882u)) == 0u) goto L_103200af;
 E_10320094:
     if ((XI_GLOBAL(uint32_t, 0x109b2890u)) == 0u) goto L_103200af;
     eax = (XI_GLOBAL(uint32_t, 0x109b2890u));
@@ -415,7 +416,7 @@ E_103201bd:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-24)));
-    t45 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10312827u)(esi);
+    t45 = fn_10312827(XI_CAST(unsigned char *, ecx), esi, edi, edx, edx, &pnx_callee_edx);
     t46 = machine_edx;
     XI_GLOBAL(uint32_t, 0x103d2d50u) = (uint32_t)(t45 * 0xe10u);
 ;
@@ -447,7 +448,7 @@ E_103201ea:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t47 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10312827u)(esi + 1u);
+        t47 = fn_10312827(XI_CAST(unsigned char *, ecx), esi + 1u, edi, edx, edx, &pnx_callee_edx);
         t48 = machine_edx;
         t49 = t47 * 0x3cu + (XI_GLOBAL(uint32_t, 0x103d2d50u));
         XI_GLOBAL(uint32_t, 0x103d2d50u) = (uint32_t)(t49);
@@ -505,7 +506,7 @@ E_10320215:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t50 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10312827u)(esi + 1u);
+        t50 = fn_10312827(XI_CAST(unsigned char *, ecx), esi + 1u, edi, edx, edx, &pnx_callee_edx);
         t51 = machine_edx;
         t52 = t50 + (XI_GLOBAL(uint32_t, 0x103d2d50u));
         XI_GLOBAL(uint32_t, 0x103d2d50u) = (uint32_t)(t52);

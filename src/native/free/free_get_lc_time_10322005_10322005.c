@@ -140,9 +140,9 @@ uint32_t eax;
     uint32_t t99;
     if (arg1 != 0u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x109b2a16u));
-        loc_8 = (XI_GLOBAL(uint32_t, 0x109b2a16u));
-        loc_c = (XI_GLOBAL(uint32_t, 0x109b2a18u));
+        eax = (XI_GLOBAL(uint16_t, 0x109b2a16u));
+        loc_8 = (XI_GLOBAL(uint16_t, 0x109b2a16u));
+        loc_c = (XI_GLOBAL(uint16_t, 0x109b2a18u));
         *out_ebx = 1u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
         t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325a60u)(1u, eax, 0x31u, arg1 + 4u);
@@ -361,7 +361,7 @@ uint32_t eax;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x109b2a16u));
+        eax = (XI_GLOBAL(uint16_t, 0x109b2a16u));
         eax = 0xffffffffu;
     }
     *out_ebx = in_ebx;

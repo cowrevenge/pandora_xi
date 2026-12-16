@@ -8,7 +8,7 @@ void CApp_ctor_inner_step_inner_step(unsigned char *self)
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
-    if ((XI_GLOBAL(uint32_t, 0x10455c38u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10455c38u)) != 0u)
     {
         if ((XI_GLOBAL(uint32_t, 0x1045654cu)) != 0u)
         {

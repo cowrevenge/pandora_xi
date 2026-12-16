@@ -4,6 +4,6 @@
 
 void preprocessArg_set_global_helper(uint32_t param)
 {
-XI_GLOBAL(uint32_t, 0x1047d498u) = (uint8_t)((uint8_t)param);
+XI_GLOBAL(uint8_t, 0x1047d498u) = (uint8_t)((uint8_t)param);
 ;
 }

@@ -68,7 +68,7 @@ L_10317ff6: ;
     if (eax != 0u) goto L_10317ff6;
 L_10318022: ;
     t7 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
-    t8 = (XI_GLOBAL(uint32_t, 0x103d0240u));
+    t8 = (XI_GLOBAL(uint8_t, 0x103d0240u));
     xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)((uint8_t)t8));
     eax = (eax & 0xffffff00u) | t7;
     ecx = (ecx & 0xffffff00u) | t8;

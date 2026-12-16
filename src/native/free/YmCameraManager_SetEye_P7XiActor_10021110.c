@@ -84,9 +84,9 @@ double d10;
     double x0;
 ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(in_ebx));
-    if ((XI_GLOBAL(uint32_t, 0x10351220u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10351220u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10351220u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10351220u));
         esi = in_esi;
         edi = in_edi;
     }

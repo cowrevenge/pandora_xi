@@ -142,13 +142,13 @@ E_10038520:
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t15) + (200))))(t15, t14, 0x89u, 0u);
     t16 = in_ecx;
     xi_st8(XI_PTR(unsigned char *, 0x10463950u + (XI_GLOBAL(uint32_t, 0x1047b950u))), (uint8_t)(2u));
-    if ((XI_GLOBAL(uint32_t, 0x10463950u)) == 2u)
+    if ((XI_GLOBAL(uint8_t, 0x10463950u)) == 2u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
-        ecx = (t16 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10463950u));
+        ecx = (t16 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10463950u));
 E_10038675:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
         eax = 0x10463950u;

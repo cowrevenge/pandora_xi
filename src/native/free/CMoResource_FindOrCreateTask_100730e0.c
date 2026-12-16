@@ -4,6 +4,9 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "ResourceLoadTask_Start_10072c30.h"
 #include "YmResourceFile_FindFile_10072270.h"
+#include "YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object_10074a00.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "YmTask_fn_10074f30_10074f30.h"
 
 uint32_t CMoResource_FindOrCreateTask(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -126,7 +129,7 @@ E_10073119:
     *out_edx = edx;
     t5 = (XI_GLOBAL(uint32_t, 0x1047d140u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10074f30u)(arg2, 0x4d727400u);
+    t6 = YmTask_fn_10074f30(XI_CAST(struct YmTask *, t5), arg2, 0x4d727400u, edx, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = in_edx;
     if (t6 != 0u)
@@ -149,9 +152,9 @@ E_1007312e:
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x49u, 4u);
     t10 = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t11 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t9), t10, &pnx_callee_edx), 0u);
     t12 = in_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t9 == 0u)
     {
@@ -178,7 +181,7 @@ E_10073150:
 E_10073180:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10074a00u)();
+    t15 = (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(esi, eax, edx), 0u);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));

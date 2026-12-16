@@ -1,16 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10124440.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Cursor_Init_10124440.h"
+#include "CTkMouse_CTkMouse_SetMousePoint_10124700.h"
 #include "CTkMouse_ResetMouseMoveCenter_101262a0.h"
+#include "KO_MapLocation_fn_10009780_10009780.h"
 #include "ShapeMng_FindShape_10120450.h"
 
 uint32_t Cursor_Init(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -49,8 +55,8 @@ uint32_t eax;
     t1 = (uint32_t)((int32_t)((uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u))) - (uint32_t)((int32_t)(uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u))) >> 0x1fu)) >> 1u);
     xi_st32(self + (4), (uint32_t)(t1));
     xi_st32(self + (12), (uint32_t)(t1));
-    t2 = (XI_GLOBAL(uint32_t, 0x106218bau));
-    t3 = (XI_GLOBAL(uint32_t, 0x106218b6u));
+    t2 = (XI_GLOBAL(uint16_t, 0x106218bau));
+    t3 = (XI_GLOBAL(uint16_t, 0x106218b6u));
     xi_st8(self + (76), (uint8_t)(0u));
     t4 = (uint32_t)((int32_t)((uint32_t)(int16_t)(t2 - t3) - (uint32_t)((int32_t)(uint32_t)(int16_t)(t2 - t3) >> 0x1fu)) >> 1u);
     xi_st32(self + (8), (uint32_t)(t4));
@@ -107,12 +113,12 @@ L_1012450a: ;
         edx = t10;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10009780u)(0u);
+        (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 0u, edx, edx, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t11 = in_edx;
         edx = t11;
     }
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10124700u)((uint32_t)(uintptr_t)(self + 4u), 0u);
+    (CTkMouse_CTkMouse_SetMousePoint((struct CTkMouse *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 4u), 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, 0u, 0u, (uint32_t)(uintptr_t)(self + 4u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = 0u;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u);
 L_10124563: ;

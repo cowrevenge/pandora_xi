@@ -6,6 +6,7 @@
 #include "MenuPanelsSubD_do_GetItemDataMenber_10230930.h"
 #include "draw_string_right_101c9b50.h"
 #include "fn_10312031_10312031.h"
+#include "get_do_menu_button_draw_shape_10231300.h"
 #include "menu_button_rect_get_10117020.h"
 
 void get_do_menu_button_rect_get_a(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -55,7 +56,7 @@ double d4;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(in_edi));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-64), (uint8_t)((XI_GLOBAL(uint32_t, 0x103d3c84u))));
+    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-64), (uint8_t)((XI_GLOBAL(uint8_t, 0x103d3c84u))));
     t1 = arg_0x8;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-63));
     eax = 0u;
@@ -113,7 +114,7 @@ double d4;
     *out_ecx = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-    t5 = MenuPanelsSubD_do_GetItemDataMenber(0u, ebp, eax, in_ecx, edi, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
+    t5 = MenuPanelsSubD_do_GetItemDataMenber(0u, ebp, eax, ebp, ebx, in_ecx, edi, machine_edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
     t6 = in_ecx;
     t7 = machine_edx;
     if ((uint8_t)t5 != 0u)
@@ -174,7 +175,7 @@ double d4;
     *out_eax = t14;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-100)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10231300u)(0xf5u, 0x12u, t14);
+    t15 = (get_do_menu_button_draw_shape(0xf5u, 0x12u, t14, t14, &pnx_callee_eax), 0u);
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72))));
     xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-96)));

@@ -741,7 +741,7 @@ E_10190454:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1084), xi_ld32(pnx_sp0 + (-1084)));
-    t14 = font_usgaiji_shape_find(t13, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    t14 = font_usgaiji_shape_find(t13, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t15 = in_edx;
     eax = t14;
     edx = t15;
@@ -756,7 +756,7 @@ E_1019046c:
     *out_eax = t16;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1084), xi_ld32(pnx_sp0 + (-1084)));
-    t17 = font_usgaiji_shape_find(t16, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    t17 = font_usgaiji_shape_find(t16, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t18 = in_edx;
     eax = t17;
     edx = t18;

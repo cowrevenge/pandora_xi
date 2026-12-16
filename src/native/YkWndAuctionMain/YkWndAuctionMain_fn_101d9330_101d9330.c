@@ -7,9 +7,11 @@
 #include "CTkMoneyCtrl_Open_10140d90.h"
 #include "YkWndAuctionItem_Open_101d8140.h"
 #include "YkWndAuctionMainSubA_do_OpenSearch_101d8800.h"
+#include "YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_101d7760.h"
 #include "YkWndAuctionMain_fn_101da6a0_101da6a0.h"
 #include "YkWndAuctionMain_fn_1020a410_1020a410.h"
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_101d76f0.h"
+#include "YkWndAuctionMarket_OnKeyDown_shared_step_a_101d7660.h"
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_b_10104170.h"
 #include "YkWndSearchList_CloseSearch_1020b3a0.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
@@ -194,7 +196,7 @@ uint32_t eax;
                         *out_edx = edx;
                         t4 = (XI_GLOBAL(uint32_t, 0x10663448u));
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d7760u)(edi);
+                        t5 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, edi), edi, ecx, edx, &pnx_callee_ecx, &pnx_callee_edx);
                         t6 = in_ecx;
                         t7 = machine_edx;
                         if ((uint8_t)t5 == 0u)
@@ -243,7 +245,7 @@ uint32_t eax;
                             *out_eax = eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                            t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d7660u)(edi);
+                            t8 = (YkWndAuctionMarket_OnKeyDown_shared_step_a(edi, edi, eax, ecx, edx), 0u);
                             t9 = machine_edx;
                             *out_edx = t9;
                             t10 = (YkWndAuctionMain_fn_101da6a0(edi, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
@@ -312,7 +314,7 @@ L_101d94a9: ;
         t41 = machine_edx;
         t42 = (t40 & 0xffffff00u) | t38 == 4u;
         t43 = (edi & 0xffff0000u) | t39;
-        t44 = (YkWndAuctionMainSubA_do_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066342cu))), t43, 0u, t42, 1u, (XI_GLOBAL(uint32_t, 0x1066342cu)), t41), 0u);
+        t44 = (YkWndAuctionMainSubA_do_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066342cu))), t43, 0u, t42, 1u, in_df, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x1066342cu)), edi, t41, esi), 0u);
         t45 = machine_edx;
         eax = t44;
         edx = t45;

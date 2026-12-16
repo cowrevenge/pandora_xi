@@ -35,7 +35,7 @@ E_102309d0:
         goto L_10230a2c;
     }
 E_102309d9:
-    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 4u) == 0u)
+    if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 4u) == 0u)
     {
         eax = in_eax;
         goto L_10230a2c;

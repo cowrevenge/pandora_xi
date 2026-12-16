@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x113_sitchair_1007c390.h"
 #include "XiAtelBuff_fn_10095790_10095790.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "cmd_parse_on_off_10079170.h"
 #include "fn_103128b2_103128b2.h"
 #include "player_is_camping_flag_100882c0.h"
@@ -9,6 +10,9 @@
 uint32_t send_0x113_sitchair(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,7 +44,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x50u, 0u);
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x50u, 0u, in_eax, ebx, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -50,9 +54,9 @@ uint32_t eax;
     }
     eax = t1;
     edx = t2;
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) != 0u)
+    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) != 0u)
     {
-        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
         goto L_1007c3c0;
     }
     *out_edx = edx;
@@ -78,19 +82,19 @@ L_1007c3da: ;
         goto L_1007c4dd;
     }
     edx = t4;
-    t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u))) + (368));
+    t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u))) + (368));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t6 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u))), t5);
-    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u))) + (444)) == 0x17u)
+    t6 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u))), t5);
+    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u))) + (444)) == 0x17u)
     {
-        edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
-    loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffffu) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u))) + (444)) << 0x18u);
+        edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
+    loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffffu) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u))) + (444)) << 0x18u);
         goto L_1007c4dd;
     }
-    edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
+    edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
     ebx = (in_ebx & 0xffffff00u) | (uint8_t)t6;
     esi = t5;
-    loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffffu) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u))) + (444)) << 0x18u);
+    loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffffu) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u))) + (444)) << 0x18u);
     if (esi == 0u) goto L_1007c42f;
     if ((uint8_t)ebx == 0u) goto L_1007c4dd;
 L_1007c42f: ;
@@ -157,7 +161,7 @@ L_1007c469: ;
         eax = (eax & 0xffffff00u) | loc_4 >> 0x18u;
         goto L_1007c4a8;
     }
-    t15 = (XI_GLOBAL(uint32_t, 0x10485f7au));
+    t15 = (XI_GLOBAL(uint16_t, 0x10485f7au));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)t15 * 4u))) + (444), (uint8_t)(0x19u));
     edx = (uint32_t)(int16_t)t15;
 L_1007c4b5: ;

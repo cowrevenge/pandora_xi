@@ -3,7 +3,7 @@
 #include "YmGenerater_Stop_100538e0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "Generator_ClearSubobjectOrSetFlag_10053890.h"
-#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
+#include "Idle_11YmGeneraterFP6YmElem_native_100496f0.h"
 #include "YmGenerater_create_kill_task_10053370.h"
 #include "YmResource_AddRef_10071e90.h"
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -179,7 +179,7 @@ E_10053992:
                 t12 = xi_ld32(self + (176));
                 *out_edx = t12;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t13 = Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, esi), t12, eax, ebp, in_ebx, esi, in_edi, machine_edx, esi, in_fswx, eax, ebp, in_ebx, in_edi, machine_edx, esi, t12, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                t13 = Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, esi), t12, eax, ebp, in_ebx, esi, in_edi, machine_edx, esi, in_fswx, eax, ebp, in_ebx, in_edi, machine_edx, esi, t12, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t14 = machine_edx;
                 eax = t13;
                 edx = t14;

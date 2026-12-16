@@ -8,5 +8,5 @@ uint32_t t1;
 
     t1 = xi_ld8(XI_PTR(unsigned char *, in_eax) + (0));
     xi_st8(XI_PTRP(unsigned char *, 0x10456a2cu + (uint32_t)(uintptr_t)(self)), (uint8_t)((uint8_t)((uint8_t)(in_eax >> 8u) + xi_ld8(XI_PTRP(unsigned char *, 0x10456a2cu + (uint32_t)(uintptr_t)(self))))));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((in_eax & 0xffffff00u) | (uint8_t)(in_cf + t1 + (uint8_t)in_eax))) + (4816))))((in_eax & 0xffffff00u) | (uint8_t)(in_cf + t1 + (uint8_t)in_eax), (uint32_t)(uintptr_t)(self), in_edx); return;
 }

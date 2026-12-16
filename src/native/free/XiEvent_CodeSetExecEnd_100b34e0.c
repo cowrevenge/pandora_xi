@@ -6,12 +6,12 @@ void XiEvent_CodeSetExecEnd(unsigned char *self)
 {
 uint32_t t1;
 
-    t1 = (XI_GLOBAL(uint32_t, 0x104808f0u));
-    XI_GLOBAL(uint32_t, 0x104804c2u) = (uint8_t)(1u);
+    t1 = (XI_GLOBAL(uint8_t, 0x104808f0u));
+    XI_GLOBAL(uint8_t, 0x104804c2u) = (uint8_t)(1u);
 ;
     if ((uint8_t)t1 == 0u)
     {
-        XI_GLOBAL(uint32_t, 0x104808f0u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104808f0u) = (uint8_t)(1u);
 ;
     }
     xi_st8(self + (602), (uint8_t)(1u));

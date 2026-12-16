@@ -4,6 +4,6 @@
 
 uint32_t XiEvent_CodeRankingBoard_touch_globals_helper(uint32_t in_eax)
 {
-return (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10480aa9u)) != 0u;
+return (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10480aa9u)) != 0u;
     return 0u;
 }

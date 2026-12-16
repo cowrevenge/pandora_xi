@@ -4,7 +4,7 @@
 
 uint32_t menu_fulllog_fn_101cc4f0()
 {
-const uint32_t w = (XI_GLOBAL(uint32_t, 0x10485f7au));
+const uint32_t w = (XI_GLOBAL(uint16_t, 0x10485f7au));
     if ((uint16_t)w == 0u)
     {
         return 0u;

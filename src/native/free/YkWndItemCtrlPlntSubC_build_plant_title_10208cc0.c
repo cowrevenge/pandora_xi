@@ -27,14 +27,14 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         eax = in_eax;
         edx = in_edx;
         goto L_10208d19;
     }
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) == 0x12u) goto L_10208d14;
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) != 0x12u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) == 0x12u) goto L_10208d14;
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) != 0x12u)
     {
         eax = 0u;
         edx = (in_edx & 0xffffff00u) | 0x12u;

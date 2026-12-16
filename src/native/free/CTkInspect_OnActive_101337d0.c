@@ -65,7 +65,7 @@ uint32_t eax;
         }
         if (xi_ld8(self + (335)) == 0xffu)
         {
-            XI_GLOBAL(uint32_t, 0x105781c2u) = (uint16_t)(0x78u);
+            XI_GLOBAL(uint16_t, 0x105781c2u) = (uint16_t)(0x78u);
 ;
         }
     }

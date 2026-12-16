@@ -23,11 +23,11 @@ uint32_t eax;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     XI_GLOBAL(uint32_t, 0x1047fe88u) = (uint32_t)(eax);
 ;
-    XI_GLOBAL(uint32_t, 0x1047fe8cu) = (uint16_t)((uint16_t)eax);
+    XI_GLOBAL(uint16_t, 0x1047fe8cu) = (uint16_t)((uint16_t)eax);
 ;
-    XI_GLOBAL(uint32_t, 0x1047fe8eu) = (uint8_t)((uint8_t)eax);
+    XI_GLOBAL(uint8_t, 0x1047fe8eu) = (uint8_t)((uint8_t)eax);
 ;
-    XI_GLOBAL(uint32_t, 0x1047fe8fu) = (uint8_t)((uint8_t)eax);
+    XI_GLOBAL(uint8_t, 0x1047fe8fu) = (uint8_t)((uint8_t)eax);
 ;
     XI_GLOBAL(uint32_t, 0x1047feb0u) = (uint32_t)(eax);
 ;

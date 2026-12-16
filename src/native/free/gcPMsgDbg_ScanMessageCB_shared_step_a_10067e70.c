@@ -90,7 +90,7 @@ L_10067eea: ;
 L_10067ef5: ;
     xi_st8(pnx_sp0 + (-1029), (uint8_t)(0u));
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x400u);
 L_10067f03: ;

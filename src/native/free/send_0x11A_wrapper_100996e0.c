@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100996e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x11A_wrapper_100996e0.h"
+#include "send_0x11A_100fd620.h"
 
-uint32_t send_0x11A_wrapper(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t send_0x11A_wrapper(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -11,7 +15,7 @@ uint32_t eax;
     uint32_t t3;
 
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100fd620u)();
+    t1 = send_0x11A(XI_CAST(unsigned char *, in_ecx), 0u, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -21,8 +25,8 @@ uint32_t eax;
     }
     eax = t1;
     edx = t2;
-    t3 = (XI_GLOBAL(uint32_t, 0x10485824u));
-    XI_GLOBAL(uint32_t, 0x10485824u) = (uint8_t)(t3 & 0xdfu);
+    t3 = (XI_GLOBAL(uint8_t, 0x10485824u));
+    XI_GLOBAL(uint8_t, 0x10485824u) = (uint8_t)(t3 & 0xdfu);
 ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;

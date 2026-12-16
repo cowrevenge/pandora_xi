@@ -62,10 +62,10 @@ L_102301e7: ;
     ecx = (XI_GLOBAL(uint32_t, 0x10668ed0u));
     edx = t7;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (KaListBox_KaListBox_do_free_buffers_wrapper(XI_CAST(struct KaListBox *, ecx), 5u), 0u);
+    (KaListBox_KaListBox_do_free_buffers_wrapper(XI_CAST(struct KaListBox *, ecx), 5u, eax, 0u, 0u, 0u, edx, 0u), 0u);
     return;
 L_10230221: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (KaListBox_KaListBox_do_free_buffers_wrapper(XI_CAST(struct KaListBox *, ecx), 6u), 0u);
+    (KaListBox_KaListBox_do_free_buffers_wrapper(XI_CAST(struct KaListBox *, ecx), 6u, eax, 0u, 0u, 0u, edx, 0u), 0u);
     return;
 }

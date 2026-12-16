@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void evb_build_record_dir_path(uint32_t sp0, uint32_t param);
+void evb_build_record_dir_path(uint32_t param);

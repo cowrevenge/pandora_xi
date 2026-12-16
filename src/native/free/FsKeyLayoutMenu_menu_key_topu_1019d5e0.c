@@ -41,7 +41,7 @@ uint32_t eax;
     eax = 0u;
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    if ((XI_GLOBAL(uint32_t, 0x1037a3bcu)) == 0xffffu)
+    if ((XI_GLOBAL(uint16_t, 0x1037a3bcu)) == 0xffffu)
     {
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
     }

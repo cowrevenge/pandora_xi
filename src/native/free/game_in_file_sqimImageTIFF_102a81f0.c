@@ -49,7 +49,7 @@ L_102a8241: ;
     {
         ecx = xi_ld16(XI_PTR(unsigned char *, arg1) + (1572));
     }
-    XI_GLOBAL(uint32_t, 0x109aaaa8u) = (uint16_t)((uint16_t)ecx);
+    XI_GLOBAL(uint16_t, 0x109aaaa8u) = (uint16_t)((uint16_t)ecx);
 ;
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1580));
     XI_GLOBAL(uint32_t, 0x109a2888u) = (uint32_t)(arg2);

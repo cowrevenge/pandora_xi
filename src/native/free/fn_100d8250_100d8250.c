@@ -1,10 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d8250.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_100d8250_100d8250.h"
+#include "fn_100d8340_100d8340.h"
 #include "free_snprintf_10313507_10313507.h"
 
-uint32_t fn_100d8250(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t fn_100d8250(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[616];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 576;
@@ -39,7 +46,7 @@ uint32_t eax;
 E_100d8250:
     xi_st32(pnx_sp0 + (-516), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-520), (uint32_t)(in_edi));
-    t1 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+    t1 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
     xi_st8(pnx_sp0 + (-512), (uint8_t)((uint8_t)t1));
     xi_st8(pnx_sp0 + (-256), (uint8_t)((uint8_t)t1));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-511));
@@ -99,7 +106,7 @@ L_100d831e: ;
 E_100d831e:
     xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-520)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100d8340u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)));
+    fn_100d8340(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), in_df, in_eax, in_ebp, in_ebx, ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t9 = in_edx;
     edx = t9;
 E_100d832b:

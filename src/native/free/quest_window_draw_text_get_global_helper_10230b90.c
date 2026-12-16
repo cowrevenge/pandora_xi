@@ -4,6 +4,6 @@
 
 uint32_t quest_window_draw_text_get_global_helper()
 {
-return (uint32_t)(XI_GLOBAL(uint32_t, 0x104804d6u));
+return (uint32_t)(XI_GLOBAL(uint16_t, 0x104804d6u));
     return 0u;
 }

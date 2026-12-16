@@ -4,7 +4,7 @@
 
 uint32_t App_set_global_indirect(uint32_t param, uint32_t in_eax)
 {
-XI_GLOBAL(uint32_t, 0x104569c4u) = (uint8_t)((uint8_t)param);
+XI_GLOBAL(uint8_t, 0x104569c4u) = (uint8_t)((uint8_t)param);
 ;
     return (in_eax & 0xFFFFFF00u) | ((uint32_t)(uint8_t)param);
     return 0u;

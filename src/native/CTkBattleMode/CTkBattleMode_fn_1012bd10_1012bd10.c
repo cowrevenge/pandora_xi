@@ -239,7 +239,7 @@ E_1012bded:
     return;
 L_1012be01: ;
 E_1012be01:
-    if ((XI_GLOBAL(uint32_t, 0x10487f81u)) == 0u) goto L_1012be18;
+    if ((XI_GLOBAL(uint8_t, 0x10487f81u)) == 0u) goto L_1012be18;
 E_1012be0b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));

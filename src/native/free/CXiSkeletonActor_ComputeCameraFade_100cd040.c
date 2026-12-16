@@ -373,13 +373,13 @@ E_100cd1a5:
     }
 E_100cd1ad:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_ebx));
-    if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
         loc_48 = in_ebx;
         goto L_100cd1f2;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
 E_100cd1bc:
     if (esi == 0u)
     {

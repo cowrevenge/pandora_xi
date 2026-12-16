@@ -24,9 +24,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u)) != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u));
+        eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u));
         if (xi_ld32(XI_PTR(unsigned char *, eax) + (288)) >> 9u & 1u)
         {
             if (xi_ld32(XI_PTR(unsigned char *, eax) + (160)) != 0u)
@@ -39,8 +39,8 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
                 t4 = XiActor_IsLockedStatus(XI_CAST(unsigned char *, ecx), 0u, &pnx_callee_edx);
                 t5 = in_edx;
-                t6 = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x10487e48u));
-                t7 = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x10482f18u));
+                t6 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10487e48u));
+                t7 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10482f18u));
                 t8 = 0x1035af70u + t2 * 0x10u;
                 t9 = 0x1035af70u + t3 * 0x10u;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));

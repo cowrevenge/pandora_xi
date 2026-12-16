@@ -90,9 +90,9 @@ E_1015e0f0:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     t1 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
-    if ((XI_GLOBAL(uint32_t, 0x103722d8u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103722d8u)) == 0u)
     {
-        eax = ((XI_GLOBAL(uint32_t, 0x10456a28u)) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103722d8u));
+        eax = ((XI_GLOBAL(uint32_t, 0x10456a28u)) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103722d8u));
         ebx = in_ebx & 0xffffff00u;
         edi = in_edi;
         loc_c = in_ebx;

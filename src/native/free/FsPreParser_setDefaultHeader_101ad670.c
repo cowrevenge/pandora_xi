@@ -6,6 +6,7 @@
 #include "FsPreParser_isCommandIndex_101ad840.h"
 #include "fn_10312090_10312090.h"
 #include "fn_10313560_10313560.h"
+#include "setHeader_11FsPreParserFPc12FS_CMD_INDEX_native_101adc30.h"
 
 void FsPreParser_setDefaultHeader(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -184,7 +185,7 @@ E_101ad6f3:
             edx = ~ecx;
         }
 E_101ad734:
-        t7 = (XI_GLOBAL(uint32_t, 0x1034f2b8u));
+        t7 = (XI_GLOBAL(uint16_t, 0x1034f2b8u));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
         eax = 0u;
         ecx = 0xffffffffu;
@@ -287,7 +288,7 @@ E_101ad7c7:
     sf = 0u;
     of = 0u;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    t11 = (XI_GLOBAL(uint32_t, 0x1034f2b8u));
+    t11 = (XI_GLOBAL(uint16_t, 0x1034f2b8u));
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t11));
     *out_eax = (eax & 0xffff0000u) | t11;
     *out_edx = edx;
@@ -312,7 +313,7 @@ E_101ad7fa:
     *out_eax = arg1;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t14 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101adc30u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), arg1));
+    t14 = (uint32_t)(uintptr_t)((setHeader_11FsPreParserFPc12FS_CMD_INDEX_native((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), arg1, arg1), 0u));
     t15 = in_edx;
     eax = t14;
     edx = t15;

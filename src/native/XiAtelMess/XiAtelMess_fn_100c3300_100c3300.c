@@ -62,7 +62,7 @@ uint32_t eax;
         eax = t5;
         edx = t6;
         esi = t1;
-        t9 = (XI_GLOBAL(uint32_t, 0x10485f7au));
+        t9 = (XI_GLOBAL(uint16_t, 0x10485f7au));
         arg_0x8 = (uint32_t)((uint16_t)t9);
         eax = (eax & 0xffff0000u) | t9;
         ebx = arg_0x8;
@@ -94,7 +94,7 @@ uint32_t eax;
     {
         ecx = t14;
         edx = t15;
-        t19 = (XI_GLOBAL(uint32_t, 0x10485f7au));
+        t19 = (XI_GLOBAL(uint16_t, 0x10485f7au));
         arg_0x8 = (uint32_t)((uint16_t)t19);
         ecx = (ecx & 0xffff0000u) | t19;
         edi = arg_0x8;

@@ -77,7 +77,7 @@ E_100536c0:
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-8)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100286b0u)(0xfcu, 1u, in_edi, in_esi, in_ebp);
     t2 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d12cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d12cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
     {

@@ -93,7 +93,7 @@ L_1003c900: ;
     t13 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t11), t12, &pnx_callee_edx), 0u);
     t14 = in_ecx;
     t15 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t11 == 0u) goto L_1003c961;
     eax = t13;

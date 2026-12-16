@@ -45,9 +45,9 @@ L_10141e03: ;
         esi = esi + 1u;
         goto L_10141e03;
     }
-    XI_GLOBAL(uint32_t, 0x1057825cu) = (uint8_t)((XI_GLOBAL(uint32_t, 0x1057825cu)) | 4u);
+    XI_GLOBAL(uint8_t, 0x1057825cu) = (uint8_t)((XI_GLOBAL(uint8_t, 0x1057825cu)) | 4u);
 ;
-    XI_GLOBAL(uint32_t, 0x105782aau) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x105782aau) = (uint8_t)(1u);
 ;
     return;
 }

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ba9c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeRequestEventMapNumber_100ba9c0.h"
+#include "XiEvent_setwork_100af310.h"
 
 void XiEvent_CodeRequestEventMapNumber(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -54,7 +55,7 @@ E_100ba9e5:
     {
 E_100ba9e8:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, (XI_GLOBAL(uint32_t, 0x10485a28u)));
+        (XiEvent_setwork(2u, (XI_GLOBAL(uint32_t, 0x10485a28u)), eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
         xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
     }
 L_100ba9ff: ;
@@ -65,7 +66,7 @@ E_100ba9ff:
     return;
 L_100baa09: ;
 E_100baa09:
-    if ((XI_GLOBAL(uint32_t, 0x104804c0u)) != 0u) goto L_100ba9ff;
+    if ((XI_GLOBAL(uint8_t, 0x104804c0u)) != 0u) goto L_100ba9ff;
 E_100baa12:
     xi_st8(self + (602), (uint8_t)(1u));
     xi_st16(self + (598), (uint16_t)((uint16_t)(ecx + 2u)));
@@ -90,7 +91,7 @@ E_100baa3b:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(eax, 4u, 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));
-    XI_GLOBAL(uint32_t, 0x104804c0u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x104804c0u) = (uint8_t)(1u);
 ;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_ebx = in_ebx;

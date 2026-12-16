@@ -26,7 +26,7 @@ uint32_t eax;
     t1 = (CTkEventMsg_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10485a70u)) == 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10485a70u)) == 1u)
     {
         eax = t1 & 0xffffff00u;
         ecx = (t2 & 0xffffff00u) | 1u;

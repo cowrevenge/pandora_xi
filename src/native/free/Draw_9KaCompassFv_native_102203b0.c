@@ -489,7 +489,7 @@ E_102203fd:
     xi_st32(pnx_sp0 + (-180), (uint32_t)(edi));
     *out_ebx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (172), xi_ld32(pnx_sp0 + (-172)));
-    (KaCompass_DrawTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), edi, esi, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, in_zf, eax, ebx, edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (KaCompass_DrawTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), edi, esi, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, in_fswx, in_zf, eax, ebx, edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_10220406:
     *out_ebx = xi_ld32(pnx_sp0 + (-160));
     *out_esi = xi_ld32(pnx_sp0 + (-168));
@@ -914,7 +914,7 @@ E_102206e6:
         loc_9c_f = (double)xi_ldf32(pnx_sp0 + (-156));
 L_102206ec: ;
 E_102206ec:
-        if (eax != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+        if (eax != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
         {
 E_102206fb:
             t111 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + eax * 4u));
@@ -1177,7 +1177,7 @@ E_1022094d:
         *out_ebx = ebx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (172), xi_ld32(pnx_sp0 + (-172)));
-        t152 = (KaCompass_DrawTime(0u, XI_CAST(unsigned char *, ebx), edi, t151, t151, ebp, ebx, ebx, edi, machine_edx, esi, in_zf, t151, ebx, edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t152 = (KaCompass_DrawTime(0u, XI_CAST(unsigned char *, ebx), edi, t151, t151, ebp, ebx, ebx, edi, machine_edx, esi, in_fswx, in_zf, t151, ebx, edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t153 = in_ecx;
         t154 = machine_edx;
         eax = t152;

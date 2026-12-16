@@ -26,9 +26,9 @@ uint32_t eax;
     {
         eax = t1;
         edx = t2;
-        if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u)
+        if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u)
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
         }
         else
         {
@@ -38,7 +38,7 @@ uint32_t eax;
             eax = t3;
         }
     }
-    XI_GLOBAL(uint32_t, 0x10351220u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10351220u) = (uint8_t)(0u);
 ;
     return;
 }

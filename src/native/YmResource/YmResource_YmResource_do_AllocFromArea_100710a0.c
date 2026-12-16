@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100710a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResource_YmResource_do_AllocFromArea_100710a0.h"
+#include "CMoTask_InitAndRegister_10070f90.h"
 #include "CMoTask_InitVariant12_10070f40.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 
 void YmResource_YmResource_do_AllocFromArea(uint32_t pnx_entry, struct YmResource *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -41,13 +44,13 @@ E_100710a0:
 E_100710af:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, eax), edx, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     edx = t4;
     esi = eax;
     eax = t3;
 E_100710bb:
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (esi == 0u)
     {
@@ -66,7 +69,7 @@ E_100710d1:
     *out_eax = eax;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10070f90u)(((uint32_t)(uintptr_t)self->field_0x0), arg1, arg2, 1u);
+    t6 = (CMoTask_InitAndRegister(eax, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)), arg1, arg2, 1u, edx), 0u);
     t7 = machine_edx;
     eax = t6;
     edx = t7;

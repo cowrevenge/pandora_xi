@@ -16,6 +16,7 @@
 #include "FsPhraseConstructor_prev_101ac2c0.h"
 #include "FsPhraseConstructor_removeLastSection_101ad0d0.h"
 #include "FsPhraseConstructor_resetResolving_101abe50.h"
+#include "FsTextBuffer_backspace_101b4d30.h"
 #include "FsTextBuffer_deleteNextChar_101b4e70.h"
 #include "FsTextInput__getLastSection_101b7c20.h"
 #include "FsTextInput_decrementSelectorPage_101b7130.h"
@@ -25,6 +26,8 @@
 #include "FsTextInput_incrementSelector_101b70a0.h"
 #include "FsTextInput_isInputOn_101b5c90.h"
 #include "FsTextInput_onFinalize_101b6c00.h"
+#include "FsTextInput_onFinish_101b6e40.h"
+#include "FsTextInput_onKeyDown_101b5d10.h"
 #include "FsTextInput_updateWordCompletion_101b6ee0.h"
 #include "TextInputFiles_ClearAll_101b4f90.h"
 #include "TextInputFiles_MoveBack_101b4fc0.h"
@@ -771,7 +774,7 @@ E_101b5eee:
 E_101b5ef6:
     xi_st32(pnx_sp0 + (-1076), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (1068), xi_ld32(pnx_sp0 + (-1064)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101b6e40u)(eax, xi_ld32(pnx_sp0 + (-1072)), xi_ld32(pnx_sp0 + (-1068)));
+    (FsTextInput_onFinish((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, xi_ld32(pnx_sp0 + (-1072)), xi_ld32(pnx_sp0 + (-1068)), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
 E_101b5efe:
     *out_ebx = xi_ld32(pnx_sp0 + (-1056));
     *out_esi = xi_ld32(pnx_sp0 + (-1060));
@@ -856,7 +859,7 @@ E_101b5f8c:
 E_101b5f94:
     xi_st32(pnx_sp0 + (-1076), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (1068), xi_ld32(pnx_sp0 + (-1064)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101b6e40u)(eax, xi_ld32(pnx_sp0 + (-1072)), xi_ld32(pnx_sp0 + (-1068)));
+    (FsTextInput_onFinish((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, xi_ld32(pnx_sp0 + (-1072)), xi_ld32(pnx_sp0 + (-1068)), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
 E_101b5f9c:
     *out_ebx = xi_ld32(pnx_sp0 + (-1056));
     *out_esi = xi_ld32(pnx_sp0 + (-1060));
@@ -908,7 +911,7 @@ E_101b5fec:
     if ((uint8_t)eax == 0u) goto L_101b600c;
 E_101b5ff0:
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
-    ((uint32_t (*)(void))(uintptr_t)0x101b4d30u)();
+    FsTextBuffer_backspace((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x8aacu), 0u, eax, (uint32_t)(uintptr_t)(self + 0x8aacu), edi, edx, 0u);
 E_101b5ffb:
     *out_ebx = xi_ld32(pnx_sp0 + (-1056));
     *out_esi = xi_ld32(pnx_sp0 + (-1060));
@@ -951,7 +954,7 @@ E_101b6044:
     xi_st32(pnx_sp0 + (-1072), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-1076), (uint32_t)(0x1bu));
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101b5d10u)(0x1bu, arg2, arg3);
+    FsTextInput_onKeyDown(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0x1bu, arg2, arg3, af, cf, in_df, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, of, pf, sf, zf, ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_101b605d:
     *out_ebx = xi_ld32(pnx_sp0 + (-1056));
     *out_esi = xi_ld32(pnx_sp0 + (-1060));
@@ -1161,7 +1164,7 @@ E_101b61d0:
 E_101b61d8:
     xi_st32(pnx_sp0 + (-1076), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (1068), xi_ld32(pnx_sp0 + (-1064)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101b6e40u)(eax, xi_ld32(pnx_sp0 + (-1072)), xi_ld32(pnx_sp0 + (-1068)));
+    (FsTextInput_onFinish((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, xi_ld32(pnx_sp0 + (-1072)), xi_ld32(pnx_sp0 + (-1068)), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t98 = machine_edx;
     edx = t98;
 E_101b61e0:

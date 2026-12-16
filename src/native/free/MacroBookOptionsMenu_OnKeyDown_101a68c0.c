@@ -6,11 +6,15 @@
 #include "FsMacroContainer_title_file_name_101a27e0.h"
 #include "MacroBookOptionsMenu_format_title_once_101a69f0.h"
 #include "MacroBookOptionsMenu_format_title_wrapper_101a69d0.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
+#include "menu_mcrselop_fn_101a6510_101a6510.h"
+#include "menu_mcrselop_fn_101a6750_101a6750.h"
 
 void MacroBookOptionsMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -84,7 +88,7 @@ L_101a68e1: ;
 L_101a691a: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(1u);
+    t18 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 1u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t19 = machine_edx;
     *out_edx = t19;
     return;
@@ -114,7 +118,7 @@ L_101a694e: ;
     eax = xi_ld32(self + (32));
 L_101a6955: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a6750u)(1u);
+    t9 = (uint32_t)(uintptr_t)((menu_mcrselop_fn_101a6750((struct menu_mcrselop *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, eax, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t10 = machine_edx;
     *out_edx = t10;
     return;
@@ -123,7 +127,7 @@ L_101a6962: ;
     *out_eax = (uint32_t)(int16_t)arg2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a6510u)(t2);
+    t3 = (uint32_t)(uintptr_t)((menu_mcrselop_fn_101a6510((struct menu_mcrselop *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t4 = machine_edx;
     xi_st32(self + (104), (uint32_t)(t2));
     *out_edx = t4;

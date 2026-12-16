@@ -8,13 +8,13 @@ uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
 
-    XI_GLOBAL(uint32_t, 0x10480824u) = (uint8_t)((XI_GLOBAL(uint32_t, 0x10480824u)) | 2u);
+    XI_GLOBAL(uint8_t, 0x10480824u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x10480824u)) | 2u);
 ;
     esi = arg1;
     edi = 0x10480828u;
     ecx = 0x20u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    XI_GLOBAL(uint32_t, 0x104808a8u) = (uint8_t)((XI_GLOBAL(uint32_t, 0x104808a8u)) | 1u);
+    XI_GLOBAL(uint8_t, 0x104808a8u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x104808a8u)) | 1u);
 ;
     return;
 }

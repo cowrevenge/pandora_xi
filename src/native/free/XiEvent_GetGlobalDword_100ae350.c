@@ -4,6 +4,6 @@
 
 uint32_t XiEvent_GetGlobalDword()
 {
-return (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x104896e4u));
+return (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x104896e4u));
     return 0u;
 }

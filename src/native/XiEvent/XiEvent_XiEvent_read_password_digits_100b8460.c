@@ -54,7 +54,7 @@ uint32_t eax;
             }
         }
     }
-    XI_GLOBAL(uint32_t, 0x10489940u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10489940u) = (uint8_t)(0u);
 ;
     *out_edx = edx;
     return;

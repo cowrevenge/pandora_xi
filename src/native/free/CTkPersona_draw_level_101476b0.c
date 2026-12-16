@@ -180,12 +180,12 @@ L_101476e7: ;
             goto L_10147863;
         }
         eax = (eax & 0xffffff00u) | xi_ld8(self + (28));
-        if (!((XI_GLOBAL(uint32_t, 0x1048569au)) & 1u))
+        if (!((XI_GLOBAL(uint8_t, 0x1048569au)) & 1u))
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1048569au));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1048569au));
             goto L_10147863;
         }
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1048569au));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1048569au));
         if ((eax & 2u) == 0u) goto L_1014771f;
         if ((XI_GLOBAL(uint32_t, 0x1048569cu)) < (XI_GLOBAL(uint32_t, 0x104856a0u)) - 1u)
         {
@@ -465,10 +465,10 @@ L_10147863: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-80), (uint32_t)((XI_GLOBAL(uint32_t, 0x10485646u))));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-80), (uint32_t)((XI_GLOBAL(uint16_t, 0x10485646u))));
     *out_ecx = t82;
     *out_edx = t83;
-    t84 = (XI_GLOBAL(uint32_t, 0x10485646u));
+    t84 = (XI_GLOBAL(uint16_t, 0x10485646u));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-60)));
     t85 = format_number_with_separators(t84, 0u, 1u, 0u, ebp, in_ecx, edi, 0u, &pnx_callee_ecx);
     t86 = in_ecx;
@@ -484,11 +484,11 @@ L_10147863: ;
     t90 = machine_edx;
     t91 = (uint16_t)(XI_GLOBAL(uint32_t, 0x10485644u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t91));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-40), (uint32_t)((XI_GLOBAL(uint32_t, 0x10485646u))));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-40), (uint32_t)((XI_GLOBAL(uint16_t, 0x10485646u))));
     eax = t91;
-    ecx = (XI_GLOBAL(uint32_t, 0x10485646u));
+    ecx = (XI_GLOBAL(uint16_t, 0x10485646u));
     edx = t90;
-    x1 = (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10485646u));
+    x1 = (double)(int32_t)(XI_GLOBAL(uint16_t, 0x10485646u));
     x0 = (double)(int32_t)t91;
     goto L_10147993;
 }

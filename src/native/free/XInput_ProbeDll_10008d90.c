@@ -27,9 +27,9 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
-    if ((XI_GLOBAL(uint32_t, 0x10455c38u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10455c38u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10455c38u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c38u));
         goto L_10008e09;
     }
     xi_st8(self + (3232), (uint8_t)(0u));
@@ -63,9 +63,9 @@ L_10008db0: ;
     xi_st32(XI_PTR(unsigned char *, edi) + (3), (uint32_t)(t3));
     t4 = (XI_GLOBAL(uint32_t, 0x1034fb70u));
     xi_st32(XI_PTR(unsigned char *, edi) + (7), (uint32_t)(t4));
-    t5 = (XI_GLOBAL(uint32_t, 0x1034fb74u));
+    t5 = (XI_GLOBAL(uint16_t, 0x1034fb74u));
     xi_st16(XI_PTR(unsigned char *, edi) + (11), (uint16_t)((uint16_t)t5));
-    t6 = (XI_GLOBAL(uint32_t, 0x1034fb76u));
+    t6 = (XI_GLOBAL(uint8_t, 0x1034fb76u));
     xi_st8(XI_PTR(unsigned char *, edi) + (13), (uint8_t)((uint8_t)t6));
     *out_eax = t4;
     *out_edx = (t3 & 0xffffff00u) | t6;

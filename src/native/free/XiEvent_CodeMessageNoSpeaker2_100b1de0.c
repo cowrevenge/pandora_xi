@@ -49,12 +49,12 @@ uint32_t eax;
     {
         eax = t4;
         edx = t5;
-        XI_GLOBAL(uint32_t, 0x10488208u) = (uint8_t)((uint8_t)eax);
+        XI_GLOBAL(uint8_t, 0x10488208u) = (uint8_t)((uint8_t)eax);
 ;
         t6 = xi_ld16(pnx_sp0 + (-10));
-        XI_GLOBAL(uint32_t, 0x10482f40u) = (uint16_t)((uint16_t)t6);
+        XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)t6);
 ;
-        XI_GLOBAL(uint32_t, 0x104855aau) = (uint16_t)((uint16_t)t6);
+        XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)((uint16_t)t6);
 ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));

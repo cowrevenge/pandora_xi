@@ -95,9 +95,9 @@ E_1009e734:
     return xi_ld8(XI_PTR(unsigned char *, 0x10359b30u + arg3));
 L_1009e747: ;
 E_1009e747:
-    if ((uint16_t)arg2 != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+    if ((uint16_t)arg2 != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
     {
-        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
+        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
         goto L_1009e765;
     }
 E_1009e752:

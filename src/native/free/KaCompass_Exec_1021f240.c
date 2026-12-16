@@ -115,11 +115,11 @@ L_1021f2f0: ;
     xi_stf32(self + (36), (float)((float)d20));
     return;
 L_1021f327: ;
-    if ((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)
     {
-        t21 = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485643u)) != 0u;
-    t22 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485642u)));
-        t23 = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+        t21 = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485643u)) != 0u;
+    t22 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485642u)));
+        t23 = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         (KaCompass_CheckJob(t23, t22, t21, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         xi_st8(self + (13), (uint8_t)(2u));

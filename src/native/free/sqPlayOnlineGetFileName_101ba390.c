@@ -117,7 +117,7 @@ E_101ba3d8:
     ecx = t10;
 E_101ba406:
     t12 = xi_ld32(self + (16));
-    xi_st16(XI_PTRP(unsigned char *, pnx_sp0) + (-3), (uint16_t)((XI_GLOBAL(uint32_t, 0x1036fd84u))));
+    xi_st16(XI_PTRP(unsigned char *, pnx_sp0) + (-3), (uint16_t)((XI_GLOBAL(uint16_t, 0x1036fd84u))));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     t13 = xi_ld32(self + (12));

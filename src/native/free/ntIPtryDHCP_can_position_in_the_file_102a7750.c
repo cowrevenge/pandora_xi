@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a7750.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntIPtryDHCP_can_position_in_the_file_102a7750.h"
+#include "fn_103121bf_103121bf.h"
+#include "fn_10313d30_10313d30.h"
 #include "sq_debug_printf_102858b0.h"
 
 void ntIPtryDHCP_can_position_in_the_file(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -34,7 +36,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     t1 = (XI_GLOBAL(uint32_t, 0x109a286cu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313d30u)(arg1, t1, 0u);
+    t2 = (fn_10313d30(arg1, t1, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 == 0u)
@@ -53,7 +55,7 @@ L_102a777f: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x103be2c8u + (uint32_t)((int32_t)t5 >> 1u) * 4u));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)(t6, 1u, arg2, arg1, in_edi, in_esi);
+    t7 = (fn_103121bf(t6, 1u, arg2, arg1, in_eax, ebx, in_ecx, edi, (uint32_t)((int32_t)arg2 >> 0x1fu), esi, &pnx_callee_eax), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     if (t7 != 0u)
@@ -78,9 +80,9 @@ L_102a777f: ;
     t11 = arg2 + (XI_GLOBAL(uint32_t, 0x109a286cu));
     XI_GLOBAL(uint32_t, 0x109a286cu) = (uint32_t)(t11);
 ;
-    if ((XI_GLOBAL(uint32_t, 0x109aa89cu)) != 0u)
+    if ((XI_GLOBAL(uint16_t, 0x109aa89cu)) != 0u)
     {
-        ecx = (t11 & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x109aa89cu));
+        ecx = (t11 & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x109aa89cu));
         goto L_102a77fd;
     }
     esi = ebx;

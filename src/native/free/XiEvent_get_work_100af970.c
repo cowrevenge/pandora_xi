@@ -48,7 +48,7 @@ L_100afa37: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, edx) + (12));
     XI_GLOBAL(uint32_t, 0x10487fd8u) = (uint32_t)(t6);
 ;
-    XI_GLOBAL(uint32_t, 0x10487fdbu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10487fdbu) = (uint8_t)(0u);
 ;
     return 0x10487fccu;
 L_100af9b7: ;

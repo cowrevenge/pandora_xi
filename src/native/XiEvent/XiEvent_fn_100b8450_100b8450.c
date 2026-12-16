@@ -4,6 +4,6 @@
 
 uint32_t XiEvent_fn_100b8450()
 {
-return (XI_GLOBAL(uint32_t, 0x10489940u)) == 0u;
+return (XI_GLOBAL(uint8_t, 0x10489940u)) == 0u;
     return 0u;
 }

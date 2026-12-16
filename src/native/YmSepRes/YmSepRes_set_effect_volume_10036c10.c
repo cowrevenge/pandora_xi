@@ -16,7 +16,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     if (arg2 == 0u) goto L_10036c3f;
-    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) == 0u)
     {
         eax = arg2;
         edx = in_edx;
@@ -27,14 +27,14 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = (SqsSeVolumeDirect(arg1, arg3, arg2, eax, &pnx_callee_eax), 0u);
     t2 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x10463909u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
     *out_edx = t2;
     return;
 L_10036c3f: ;
-    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) == 0u)
     {
-        eax = (arg2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+        eax = (arg2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104638f5u));
         edx = in_edx;
     }
     else
@@ -48,7 +48,7 @@ L_10036c3f: ;
         edx = t4;
     }
 L_10036c5c: ;
-    XI_GLOBAL(uint32_t, 0x10463909u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
     *out_edx = edx;
     return;

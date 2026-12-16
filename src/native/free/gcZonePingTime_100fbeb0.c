@@ -10,6 +10,7 @@
 #include "ntGameHourGet_10103b10.h"
 #include "ntGameMonthGet_10103a90.h"
 #include "ntGameTimeGet_101039e0.h"
+#include "ntGameYearGet_10103a80.h"
 
 uint32_t gcZonePingTime(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -132,7 +133,7 @@ double d2;
     }
 E_100fbeb0:
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    XI_GLOBAL(uint32_t, 0x104df930u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x104df930u) = (uint8_t)(0u);
 ;
     if (t1 == 0u)
     {
@@ -318,7 +319,7 @@ E_100fc022:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
 
-    t44 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103a80u)(esi);
+    t44 = ntGameYearGet(XI_CAST(unsigned char *, esi), esi);
     eax = t44;
 E_100fc02c:
     t45 = xi_divs(ebx, 0x3cu);

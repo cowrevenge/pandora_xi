@@ -52,7 +52,7 @@ E_100ebc2b:
     edi = 0x104ca400u;
     ecx = 0xbu;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    if ((XI_GLOBAL(uint32_t, 0x104ca400u)) == xi_ld16(XI_PTR(unsigned char *, edx + (uint8_t)arg2 * 8u + 0x194c4u))) goto L_100ebc65;
+    if ((XI_GLOBAL(uint16_t, 0x104ca400u)) == xi_ld16(XI_PTR(unsigned char *, edx + (uint8_t)arg2 * 8u + 0x194c4u))) goto L_100ebc65;
 E_100ebc62:
     *out_edx = edx;
     return 0u;

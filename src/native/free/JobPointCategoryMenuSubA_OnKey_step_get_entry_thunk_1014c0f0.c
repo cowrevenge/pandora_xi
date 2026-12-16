@@ -41,9 +41,9 @@ uint32_t eax;
     default: break;
     }
 E_1014c0f0:
-    if ((XI_GLOBAL(uint32_t, 0x1057844du)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1057844du)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1057844du));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1057844du));
 E_1014c0fb:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));

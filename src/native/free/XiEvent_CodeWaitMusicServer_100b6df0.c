@@ -10,8 +10,8 @@ void XiEvent_CodeWaitMusicServer(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
     uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x10482f1cu)) != xi_ld16(XI_PTR(unsigned char *, 0x10485fe4u + (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x10482f1fu)) * 2u))) goto L_100b6e24;
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10482f1cu)));
+    if ((XI_GLOBAL(uint16_t, 0x10482f1cu)) != xi_ld16(XI_PTR(unsigned char *, 0x10485fe4u + (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10482f1fu)) * 2u))) goto L_100b6e24;
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10482f1cu)));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = YmMusicServer_IsReading();
     xi_st8(self + (602), (uint8_t)(1u));

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102323d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_102323d0.h"
+#include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "MenuPanelsSubC_do_GetTableEntry_10233190.h"
 #include "MenuPanelsSubC_do_ctor_10233130.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_102308e0.h"
@@ -61,7 +62,7 @@ uint32_t eax;
     t1 = (edi & 0xffff0000u) | xi_ld16(self + (140));
     xi_st32(pnx_sp0 + (-704), (uint32_t)((uint16_t)t1));
     xi_st32(pnx_sp0 + (-732), xi_ld32(pnx_sp0 + (-700)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1015b9e0u)((uint16_t)t1);
+    t2 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), (uint16_t)t1, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10621808u)), edi, edx, esi, eax, in_ebp, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t2 != 0u)
     {
         esi = t2;
@@ -142,7 +143,7 @@ L_10232475: ;
         xi_st32(pnx_sp0 + (-704), (uint32_t)(edi));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (712), xi_ld32(pnx_sp0 + (-700)));
-        t14 = MenuPanelsSubD_do_GetItemDataMenber(0u, edi, eax, in_ecx, edi, esi, eax, edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
+        t14 = MenuPanelsSubD_do_GetItemDataMenber(0u, edi, eax, in_ebp, in_ebx, in_ecx, edi, in_edx, esi, eax, edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi);
         t15 = in_edx;
         if ((uint8_t)t14 == 0u)
         {

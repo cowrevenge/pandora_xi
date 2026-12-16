@@ -545,7 +545,7 @@ E_10015ebe:
         sf = 1u;
         of = 0u;
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-        t56 = (XI_GLOBAL(uint32_t, 0x1034f2b8u));
+        t56 = (XI_GLOBAL(uint16_t, 0x1034f2b8u));
         xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t56));
         eax = (eax & 0xffff0000u) | t56;
     }

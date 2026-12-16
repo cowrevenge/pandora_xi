@@ -79,7 +79,7 @@ L_100990ec: ;
         t8 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
         t9 = in_ecx;
         t10 = in_edx;
-        if ((uint16_t)t8 == (XI_GLOBAL(uint32_t, 0x10487eecu)))
+        if ((uint16_t)t8 == (XI_GLOBAL(uint16_t, 0x10487eecu)))
         {
             ecx = t9;
             edx = t10;
@@ -103,7 +103,7 @@ L_100990ec: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t13 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
     t14 = in_edx;
-    XI_GLOBAL(uint32_t, 0x10487eecu) = (uint16_t)((uint16_t)t13);
+    XI_GLOBAL(uint16_t, 0x10487eecu) = (uint16_t)((uint16_t)t13);
 ;
     *out_edx = t14;
     return (t13 & 0xffffff00u) | 1u;

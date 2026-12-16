@@ -29,7 +29,7 @@ uint32_t eax;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
     {
-        XI_GLOBAL(uint32_t, 0x1057825cu) = (uint16_t)(0u);
+        XI_GLOBAL(uint16_t, 0x1057825cu) = (uint16_t)(0u);
 ;
         *out_ecx = ecx;
         *out_edx = in_edx;
@@ -37,12 +37,12 @@ uint32_t eax;
         t1 = (CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(&pnx_callee_eax), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x1057825eu) = (uint16_t)((uint16_t)t1);
+        XI_GLOBAL(uint16_t, 0x1057825eu) = (uint16_t)((uint16_t)t1);
 ;
         *out_edx = t3;
         t4 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step();
         t5 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x10578260u) = (uint8_t)((uint8_t)t4);
+        XI_GLOBAL(uint8_t, 0x10578260u) = (uint8_t)((uint8_t)t4);
 ;
         edi = 0x10578262u;
         eax = 0u;
@@ -53,11 +53,11 @@ uint32_t eax;
         t6 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(eax);
         t7 = in_ecx;
         t8 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x1057827au) = (uint8_t)((uint8_t)t6);
+        XI_GLOBAL(uint8_t, 0x1057827au) = (uint8_t)((uint8_t)t6);
 ;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
         t9 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(1u);
-        XI_GLOBAL(uint32_t, 0x1057827bu) = (uint8_t)((uint8_t)t9);
+        XI_GLOBAL(uint8_t, 0x1057827bu) = (uint8_t)((uint8_t)t9);
 ;
     }
     return;

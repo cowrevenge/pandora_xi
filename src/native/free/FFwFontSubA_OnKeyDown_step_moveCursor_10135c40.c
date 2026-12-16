@@ -2,9 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwFontSubA_OnKeyDown_step_moveCursor_10135c40.h"
 #include "CTkEquipBase_moveCursor_10131810.h"
+#include "CTkEquip_do_moveCursor_10131840.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-void FFwFontSubA_OnKeyDown_step_moveCursor(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
+void FFwFontSubA_OnKeyDown_step_moveCursor(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -38,14 +39,14 @@ uint32_t eax;
         goto L_10135c5f;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10131840u)(arg1);
+    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, eax, ecx, in_edx, zf, &pnx_callee_eax), 0u);
     return;
 L_10135c5f: ;
     if (eax != 1u) goto L_10135d5d;
     if (xi_ld16(self + (32)) != 0u) goto L_10135c84;
     eax = (eax & 0xffff0000u) | xi_ld16(self + (32));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10131840u)(arg1);
+    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, eax, ecx, in_edx, zf, &pnx_callee_eax), 0u);
     return;
 L_10135c84: ;
     if ((int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (88)) < 0)

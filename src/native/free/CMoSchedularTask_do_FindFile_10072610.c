@@ -1,11 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10072610.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSchedularTask_do_FindFile_10072610.h"
+#include "CMoSchedularTask_do_FindFile_10072610.h"
 #include "YmResourceFile_FindFile_10072270.h"
 
 uint32_t CMoSchedularTask_do_FindFile(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -62,7 +68,7 @@ uint32_t eax;
     default: break;
     }
 E_10072610:
-    XI_GLOBAL(uint32_t, 0x1047d134u) = (uint8_t)((uint8_t)arg6);
+    XI_GLOBAL(uint8_t, 0x1047d134u) = (uint8_t)((uint8_t)arg6);
 ;
     t1 = xi_ld32(self + (36)) & 0x7fu;
     if ((xi_ld32(self + (36)) & 0x7fu) != 1u)
@@ -185,7 +191,7 @@ E_100726f7:
     if (eax == edx) goto L_1007271c;
 E_100726fb:
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10072610u)(arg1, arg2, arg3, arg4, arg5, arg6);
+    CMoSchedularTask_do_FindFile(0u, XI_CAST(unsigned char *, edx), arg1, arg2, arg3, arg4, arg5, arg6, arg6, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_10072710:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -206,14 +212,14 @@ E_1007271c:
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_10072720: ;
 E_10072720:
-    if ((XI_GLOBAL(uint32_t, 0x1047d134u)) != 0u) goto L_1007275a;
+    if ((XI_GLOBAL(uint8_t, 0x1047d134u)) != 0u) goto L_1007275a;
 E_10072729:
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))) + (262152)) == xi_ld32(XI_PTR(unsigned char *, edx) + (20))) goto L_1007275a;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))) + (262152));
     edx = (XI_GLOBAL(uint32_t, 0x1047d128u));
 E_1007273c:
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10072610u)(arg1, arg2, arg3, arg4, arg5, 0u);
+    CMoSchedularTask_do_FindFile(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), arg1, arg2, arg3, arg4, arg5, 0u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_1007274e:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

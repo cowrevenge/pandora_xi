@@ -17,7 +17,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 
-    XI_GLOBAL(uint32_t, 0x106637a8u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x106637a8u) = (uint8_t)(0u);
 ;
     eax = 0x106637b0u;
 L_101fa6fd: ;
@@ -40,7 +40,7 @@ L_101fa6fd: ;
     }
     else
     {
-        XI_GLOBAL(uint32_t, 0x106637a8u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x106637a8u) = (uint8_t)(1u);
 ;
         t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) & 0x7fu;
         XI_GLOBAL(uint32_t, 0x106637bcu) = (uint32_t)(t1);

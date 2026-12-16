@@ -337,7 +337,7 @@ E_102bcd12:
             goto L_102bcd59;
         }
 E_102bcd16:
-        if (xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) != (XI_GLOBAL(uint32_t, 0x10342de8u)))
+        if (xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) != (XI_GLOBAL(uint8_t, 0x10342de8u)))
         {
             edx = 0x20000u;
             goto L_102bcd39;
@@ -350,7 +350,7 @@ E_102bcd20:
             goto L_102bcd2f;
         }
 E_102bcd24:
-        if (xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) != (XI_GLOBAL(uint32_t, 0x10342deau)))
+        if (xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) != (XI_GLOBAL(uint8_t, 0x10342deau)))
         {
             edx = xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) | 0x20000u;
             goto L_102bcd39;

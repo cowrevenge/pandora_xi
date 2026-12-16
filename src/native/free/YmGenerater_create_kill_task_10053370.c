@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmGenerater_create_kill_task_10053370.h"
 #include "CMoTask_Constructor_10074740.h"
+#include "YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object_10074a00.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 
 void YmGenerater_create_kill_task(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -69,9 +71,9 @@ L_100533b8: ;
     t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x3du, 4u);
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, &pnx_callee_edx), 0u);
     t9 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t6 == 0u)
     {
@@ -95,7 +97,7 @@ L_100533b8: ;
     xi_st32(self + (168), (uint32_t)(edi));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10074a00u)();
+    (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(edi, eax, edx), 0u);
     t12 = machine_edx;
     t13 = xi_ld32(self + (20));
     xi_st32(XI_PTR(unsigned char *, edi) + (52), (uint32_t)(t13));

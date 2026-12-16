@@ -66,7 +66,7 @@ uint32_t eax;
     *out_edx = t1;
     t2 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), &pnx_callee_eax), 0u);
     t3 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x1045b77au)) != 1u)
+    if ((XI_GLOBAL(uint16_t, 0x1045b77au)) != 1u)
     {
         eax = t2;
         edx = t3;

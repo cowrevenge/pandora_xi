@@ -4,7 +4,7 @@
 
 uint32_t quest_window_draw_text_inner_step()
 {
-const uint32_t al = (XI_GLOBAL(uint32_t, 0x104807ECu)) & 1u;
+const uint32_t al = (XI_GLOBAL(uint8_t, 0x104807ECu)) & 1u;
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x104804D4u));
     return al ? ecx : 0u;
     return 0u;

@@ -25,8 +25,8 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0u));
     xi_st8(self + (4), (uint8_t)(0u));
     xi_st8(self + (3069), (uint8_t)((uint8_t)arg2));
-    xi_st16(XI_PTRP(unsigned char *, self) + (3084), (uint16_t)((XI_GLOBAL(uint32_t, 0x104804ccu))));
-    t1 = (XI_GLOBAL(uint32_t, 0x10482f1au));
+    xi_st16(XI_PTRP(unsigned char *, self) + (3084), (uint16_t)((XI_GLOBAL(uint16_t, 0x104804ccu))));
+    t1 = (XI_GLOBAL(uint16_t, 0x10482f1au));
     xi_st16(self + (3086), (uint16_t)((uint16_t)t1));
     esi = arg1;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x621u);
@@ -40,7 +40,7 @@ uint32_t eax;
     {
         eax = t2;
         ecx = t3;
-        t4 = (XI_GLOBAL(uint32_t, 0x10485f7au));
+        t4 = (XI_GLOBAL(uint16_t, 0x10485f7au));
         xi_st16(self + (3070), (uint16_t)((uint16_t)t4));
         ecx = (ecx & 0xffff0000u) | t4;
     }
@@ -58,7 +58,7 @@ uint32_t eax;
     {
         eax = t5;
         edx = t6;
-        xi_st16(XI_PTRP(unsigned char *, self) + (3072), (uint16_t)((XI_GLOBAL(uint32_t, 0x10485f7au))));
+        xi_st16(XI_PTRP(unsigned char *, self) + (3072), (uint16_t)((XI_GLOBAL(uint16_t, 0x10485f7au))));
     }
     else
     {

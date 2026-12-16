@@ -365,7 +365,7 @@ E_101cdbe1:
                             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
                             t38 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t36), t37, &pnx_callee_edx), 0u);
                             t39 = machine_edx;
-                            XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+                            XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
                             if (t36 == 0u)
                             {

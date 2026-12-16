@@ -4,6 +4,6 @@
 
 void gcZone_set_pending_zone_id(uint32_t param)
 {
-XI_GLOBAL(uint32_t, 0x104df920u) = (uint16_t)((uint16_t)param);
+XI_GLOBAL(uint16_t, 0x104df920u) = (uint16_t)((uint16_t)param);
 ;
 }

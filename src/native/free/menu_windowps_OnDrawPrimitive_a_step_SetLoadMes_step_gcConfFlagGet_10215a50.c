@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_10215a50.h"
 #include "CTkHelp_SetHelpString_wrapper_10216970.h"
+#include "CTkHelp_SetHelpString_wrapper_shared_step_10216a50.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
 #include "game_call_helper_indirect_h_shared_step_shared_step_10211ec0.h"
@@ -20,6 +21,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet(uint32_t
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -383,7 +385,7 @@ E_10215c59:
     *out_eax = (eax & 0xffff0000u) | (uint16_t)(t43 + (uint16_t)(t44 - t45));
     t49 = xi_ld32(self + (12));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-    t50 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10216a50u)(xi_ld32(pnx_sp0 + (-44)));
+    t50 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t50;
     ebx = t49;
 E_10215ce8:
@@ -604,13 +606,13 @@ E_10215b36:
     if ((XI_GLOBAL(uint32_t, 0x10664520u)) == 0u) goto L_10215bea;
     eax = (XI_GLOBAL(uint32_t, 0x10664520u));
 E_10215b43:
-    if (!((XI_GLOBAL(uint32_t, 0x1066452cu)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x1066452cu)) & 1u))
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1066452cu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1066452cu));
 E_10215b4c:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(0xd2u));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(9u));
-        XI_GLOBAL(uint32_t, 0x1066452cu) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x1066452cu) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         *out_eax = eax;
         *out_ecx = (ecx & 0xffffff00u) | (uint8_t)(eax | 1u);

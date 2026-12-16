@@ -3,6 +3,9 @@
 #include "ResourceIter_FindOrStartTask_10073d80.h"
 #include "CMoTask_Constructor_10074740.h"
 #include "ResourceLoadTask_Start_10072c30.h"
+#include "YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object_10074a00.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "YmTask_fn_10074f30_10074f30.h"
 
 void ResourceIter_FindOrStartTask(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -68,7 +71,7 @@ L_10073dbe: ;
         *out_edx = in_edx;
         t2 = (XI_GLOBAL(uint32_t, 0x1047d140u));
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10074f30u)(arg2, 0x4d727400u);
+        t3 = YmTask_fn_10074f30(XI_CAST(struct YmTask *, t2), arg2, 0x4d727400u, edx, &pnx_callee_edx);
         t4 = in_ecx;
         t5 = machine_edx;
         if (t3 != 0u)
@@ -89,9 +92,9 @@ L_10073dbe: ;
             t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x49u, 4u);
             t7 = machine_edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-            t8 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+            t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, &pnx_callee_edx), 0u);
             t9 = machine_edx;
-            XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+            XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
             if (t6 == 0u)
             {
@@ -115,7 +118,7 @@ L_10073dbe: ;
             }
             *out_eax = eax;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t12 = ((uint32_t (*)(void))(uintptr_t)0x10074a00u)();
+            t12 = (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(esi, eax, edx), 0u);
             xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2));
             xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
             (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(pnx_sp0 + (12)), arg2, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);

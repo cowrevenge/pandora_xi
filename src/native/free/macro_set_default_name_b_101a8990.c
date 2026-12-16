@@ -23,7 +23,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
     if ((int32_t)((uint8_t)arg1 * 0x14u + (uint8_t)arg2) >= 200) goto L_101a8a2c;
     if (xi_ld8(XI_PTR(unsigned char *, arg3) + (0)) != 0u) goto L_101a8a15;
-    t1 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+    t1 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
     xi_st32(pnx_sp0 + (-15), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-11), (uint32_t)(0u));
     t2 = (uint8_t)arg1 * 0x14u + (uint8_t)arg2 + 1u;

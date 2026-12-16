@@ -93,12 +93,12 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     uint32_t zf;
-    if ((XI_GLOBAL(uint32_t, 0x104e1c3cu)) != 1u)
+    if ((XI_GLOBAL(uint8_t, 0x104e1c3cu)) != 1u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104e1c3cu));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104e1c3cu));
         goto L_10123a89;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104e1c3cu));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104e1c3cu));
     if (arg3 != 4u)
     {
         edx = in_edx;

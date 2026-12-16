@@ -1,11 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102441e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkZip_ctor_102441e0.h"
+#include "Mem_AllocDefault_1002c890.h"
+#include "XiFileImpl_execUserDirectory_102442f0.h"
+#include "YkZip_Get_10211c60.h"
 #include "YkZip_ctor_inner_step_102117e0.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t YkZip_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[368];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 328;
@@ -54,7 +64,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-300), xi_ld32(pnx_sp0 + (-268)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x18u);
+        t1 = (Mem_AllocDefault(0x18u, edx, edx, &pnx_callee_edx), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         if (t1 == 0u)
@@ -68,7 +78,7 @@ uint32_t eax;
             ecx = t2;
             edi = t1;
             t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-            xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-260), (uint8_t)((uint8_t)arg3 != (XI_GLOBAL(uint32_t, 0x10669091u))));
+            xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-260), (uint8_t)((uint8_t)arg3 != (XI_GLOBAL(uint8_t, 0x10669091u))));
             t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
             t6 = xi_ld32(pnx_sp0 + (-260));
             xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033cb80u));
@@ -95,7 +105,7 @@ uint32_t eax;
     *out_edx = edx;
     t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-276)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10211c60u)(0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x100u);
+    t9 = YkZip_Get(XI_CAST(unsigned char *, t8), 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x100u, ebp, ebx, t8, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t10 = in_ecx;
     t11 = machine_edx;
     if (t9 == 0u)
@@ -122,7 +132,7 @@ L_10244264: ;
     xi_st32(pnx_sp0 + (-292), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (-296), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-276)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10211c60u)(t12, ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x100u);
+    t14 = YkZip_Get(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))), t12, ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x100u, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (12))), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg3));
     t15 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     xi_st32(pnx_sp0 + (-284), (uint32_t)(t15));
@@ -131,7 +141,7 @@ L_10244264: ;
     xi_st32(pnx_sp0 + (-296), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-268)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102442f0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), t12, t14, t15, arg3, xi_ld32(pnx_sp0 + (-276)), xi_ld32(pnx_sp0 + (-272)));
+    t16 = XiFileImpl_execUserDirectory(XI_CAST(unsigned char *, t15), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), t12, t14, t15, arg3, eax, ebx, t15, edi, edx, 0u, edx, t14, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t17 = in_ecx;
     t18 = machine_edx;
     if (t12 == 0u)
@@ -159,7 +169,7 @@ L_10244264: ;
     *out_edx = edx;
     t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10211c60u)(0u, 0u, ebx + 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x100u);
+    t21 = YkZip_Get(XI_CAST(unsigned char *, t20), 0u, 0u, ebx + 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x100u, ebp, ebx, t20, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t22 = in_ecx;
     t23 = machine_edx;
     if (t21 != 0u)

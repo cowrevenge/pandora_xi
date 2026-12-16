@@ -31,19 +31,19 @@ uint32_t eax;
     }
     else
     {
-        if ((XI_GLOBAL(uint32_t, 0x10663558u)) == 1u)
+        if ((XI_GLOBAL(uint8_t, 0x10663558u)) == 1u)
         {
-            eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663558u));
+            eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663558u));
             goto L_101e5ce6;
         }
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663558u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663558u));
         if ((uint8_t)eax != 2u)
         {
             edx = in_edx;
             goto L_101e5d56;
         }
 L_101e5ce6: ;
-    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663559u)));
+    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663559u)));
         *out_ecx = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
@@ -59,8 +59,8 @@ L_101e5ce6: ;
         {
             ecx = t3;
             *out_ecx = ecx;
-            *out_edx = (XI_GLOBAL(uint32_t, 0x10663559u));
-            t5 = (XI_GLOBAL(uint32_t, 0x10663559u));
+            *out_edx = (XI_GLOBAL(uint8_t, 0x10663559u));
+            t5 = (XI_GLOBAL(uint8_t, 0x10663559u));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             t6 = item_container_is_accessible(t5, (uint8_t)arg1);
             t7 = in_ecx;
@@ -75,13 +75,13 @@ L_101e5ce6: ;
                 ecx = t7;
                 edx = t8;
                 t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                XI_GLOBAL(uint32_t, 0x10663514u) = (uint8_t)((XI_GLOBAL(uint32_t, 0x10663558u)));
+                XI_GLOBAL(uint8_t, 0x10663514u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x10663558u)));
 ;
                 XI_GLOBAL(uint32_t, 0x10663518u) = (uint32_t)(t9);
 ;
-                XI_GLOBAL(uint32_t, 0x1066351cu) = (uint8_t)(1u);
+                XI_GLOBAL(uint8_t, 0x1066351cu) = (uint8_t)(1u);
 ;
-                XI_GLOBAL(uint32_t, 0x1066351du) = (uint8_t)(0x3cu);
+                XI_GLOBAL(uint8_t, 0x1066351du) = (uint8_t)(0x3cu);
 ;
             }
             if ((XI_GLOBAL(uint32_t, 0x10663520u)) == 0u)

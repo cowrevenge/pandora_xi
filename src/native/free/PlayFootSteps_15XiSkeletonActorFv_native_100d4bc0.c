@@ -1,11 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d4bc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "PlayFootSteps_15XiSkeletonActorFv_100d4bc0.h"
+#include "PlayFootSteps_15XiSkeletonActorFv_native_100d4bc0.h"
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "CMoAttachments_SetTarget_1003b830.h"
-#include "ElemGenerate_11YmGeneraterFP6YmElem_1004e8d0.h"
+#include "ElemGenerate_11YmGeneraterFP6YmElem_native_1004e8d0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
-#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
+#include "Idle_11YmGeneraterFP6YmElem_native_100496f0.h"
 #include "SqsSePlay_10072290.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiArea_GetCurrentWeatherID_101880b0.h"
@@ -22,7 +22,7 @@
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_sub_10027120.h"
 
-void PlayFootSteps_15XiSkeletonActorFv(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void PlayFootSteps_15XiSkeletonActorFv_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -1213,7 +1213,7 @@ E_100d5149:
     {
         ebx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
 E_100d514f:
-        if ((XI_GLOBAL(uint32_t, 0x104638f5u)) != 0u)
+        if ((XI_GLOBAL(uint8_t, 0x104638f5u)) != 0u)
         {
 E_100d5158:
             if (xi_ld32(self + (112)) == 0u)
@@ -1478,7 +1478,7 @@ E_100d5313:
                         xi_st32(pnx_sp0 + (-144), (uint32_t)(0u));
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                        ElemGenerate_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, eax), 0u, in_df, eax, ebp, ebx, eax, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                        ElemGenerate_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, eax), 0u, in_df, eax, ebp, ebx, eax, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                         t142 = machine_edx;
                         edx = t142;
                     }
@@ -1563,7 +1563,7 @@ E_100d539a:
                                     xi_st32(XI_PTR(unsigned char *, edi) + (208), (uint32_t)(0x461c4000u));
                                     xi_st32(XI_PTR(unsigned char *, edi) + (200), (uint32_t)(0u));
                                     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                                    Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, edi), xi_ld32(pnx_sp0 + (-144)), eax, ebp, ebx, edi, edi, machine_edx, in_esi, in_fswx, eax, ebp, ebx, edi, machine_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-144))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                                    Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, edi), xi_ld32(pnx_sp0 + (-144)), eax, ebp, ebx, edi, edi, machine_edx, in_esi, in_fswx, eax, ebp, ebx, edi, machine_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-144))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_100d53b2:
                                     xi_st32(XI_PTR(unsigned char *, edi) + (200), (uint32_t)(0x461c4400u));
                                 }

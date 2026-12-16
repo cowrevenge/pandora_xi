@@ -14,6 +14,7 @@
 #include "StAvatarScene_NoOpB_10272bc0.h"
 #include "StAvatar_SelectIndex_10272a30.h"
 #include "StAvatar_SetFlag3_10272700.h"
+#include "StAvatar_UpdateTransform_10270ee0.h"
 #include "sqrdLight_Init_1026e310.h"
 #include "sqsnSceneAddLight_1028f300.h"
 #include "sqsnScenePreallocate_10290630.h"
@@ -193,7 +194,7 @@ E_10270b80:
     t1 = (SqsnScene_Init(0x1099b13cu, 0x1099b13cu), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1099b168u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1099b168u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x1099b16cu) = (uint32_t)(0x100u);
 ;
@@ -302,7 +303,7 @@ E_10270d30:
     *out_ecx = t28;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t30 = ((uint32_t (*)(void))(uintptr_t)0x10270ee0u)();
+    t30 = (StAvatar_UpdateTransform(ecx, edx), 0u);
     t31 = in_ecx;
     t32 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1099ccf8u) = (uint32_t)(0u);

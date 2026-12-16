@@ -19,9 +19,9 @@ double d1;
     uint32_t t3;
     XI_GLOBAL(uint32_t, 0x103517f4u) = (uint32_t)(arg1);
 ;
-    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) != 0u)
     {
-        eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+        eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104638f5u));
         if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0u)
         {
             esi = (XI_GLOBAL(uint32_t, 0x1046393cu));

@@ -99,7 +99,7 @@ E_100a21ef:
 E_100a21f6:
     if (ecx != 1u) goto L_100a2387;
 E_100a21fd:
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u) goto L_100a22b1;
+    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u) goto L_100a22b1;
 E_100a220b:
     if (eax == 0u) goto L_100a22b1;
 E_100a2213:
@@ -189,7 +189,7 @@ E_100a22b1:
     return (t22 & 0xffffff00u) | 1u;
 L_100a22cb: ;
 E_100a22cb:
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u) goto L_100a2387;
+    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u) goto L_100a2387;
 E_100a22d9:
     if (eax == 0u) goto L_100a2387;
 E_100a22e1:

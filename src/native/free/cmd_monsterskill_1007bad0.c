@@ -4,6 +4,7 @@
 #include "MenuPanels_FindEntryByCallback_10223240.h"
 #include "MenuPanels_SetTargetValuesFor_102233e0.h"
 #include "SeekIdByString_1007a1c0.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
 uint32_t cmd_monsterskill(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -58,7 +59,7 @@ uint32_t eax;
     }
 E_1007bad0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x7fu, 0u);
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x7fu, 0u, in_eax, 0u, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     if ((uint8_t)t1 != 0u)
     {
@@ -100,12 +101,12 @@ E_1007bb20:
 E_1007bb28:
     if ((int32_t)esi >= 2816) goto L_1007bb7c;
 E_1007bb30:
-    if ((XI_GLOBAL(uint32_t, 0x1047d498u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d498u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
         goto L_1007bb49;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
 E_1007bb39:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));

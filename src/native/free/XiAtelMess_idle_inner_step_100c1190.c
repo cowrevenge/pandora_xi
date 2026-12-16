@@ -248,7 +248,7 @@ L_100c154b: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t84 = (CTkPersonaProf_OnDrawPrimitive_shared_step(t82, &pnx_callee_eax), 0u);
     xi_st32(self + (68), (uint32_t)(t84));
-    t85 = ~(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u))) + (292)) >> 0x19u) & 1u;
+    t85 = ~(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u))) + (292)) >> 0x19u) & 1u;
     xi_st32(self + (1780), (uint32_t)(t85));
     if ((xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) & 0x80u) == 0u)
     {

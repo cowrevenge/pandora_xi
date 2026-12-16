@@ -9,6 +9,7 @@
 #include "TextInputFiles_GetSetting41_1019c590.h"
 #include "menu_raid2_fn_10202f00_10202f00.h"
 #include "player_can_use_item_gate_10097d50.h"
+#include "pol_viewer_api_slot_11d0_wrapper_1019c580.h"
 
 void CTkMenuMng_CTkMenuMng_OnMenuSwitchCtrl(uint32_t pnx_entry, struct CTkMenuMng *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -165,9 +166,9 @@ uint32_t eax;
     default: break;
     }
 E_1015f3e0:
-    if ((XI_GLOBAL(uint32_t, 0x103722d8u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103722d8u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103722d8u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103722d8u));
         ecx = (uint32_t)(uintptr_t)(self);
         edx = in_edx;
         ebp = arg_0x4;
@@ -576,7 +577,7 @@ E_1015f67f:
     {
 E_1015f689:
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(void))(uintptr_t)0x1019c580u)();
+        (pol_viewer_api_slot_11d0_wrapper(ecx, eax, ecx, edx), 0u);
     }
 E_1015f68e:
     *out_ebx = in_ebx;

@@ -7,7 +7,7 @@
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "operator_delete_10311bf0.h"
 
-void XiSkeletonActor_XiSkeletonActor_empty_vslot190(struct XiSkeletonActor *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiSkeletonActor_XiSkeletonActor_empty_vslot190(struct XiSkeletonActor *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -93,7 +93,7 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
             xi_st8(XI_PTR(unsigned char *, esi) + (3), (uint8_t)(0u));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            (XiSkeletonActor_FindModResList(0u, XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), esi, arg2, 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+            (XiSkeletonActor_FindModResList(0u, XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), esi, arg2, 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), esi, in_fswx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
             t7 = machine_edx;
             if (arg2 == 0u)
             {

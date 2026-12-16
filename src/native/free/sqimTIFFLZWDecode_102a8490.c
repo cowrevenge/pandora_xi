@@ -156,7 +156,7 @@ E_102a8527:
 E_102a8533:
     XI_GLOBAL(uint32_t, 0x109a288cu) = (uint32_t)(0x109a30a0u);
 ;
-    XI_GLOBAL(uint32_t, 0x109aaab0u) = (uint16_t)(9u);
+    XI_GLOBAL(uint16_t, 0x109aaab0u) = (uint16_t)(9u);
 ;
     XI_GLOBAL(uint32_t, 0x109a2868u) = (uint32_t)(0x1ffu);
 ;
@@ -270,8 +270,8 @@ E_102a861d:
     {
         ecx = t11;
 E_102a8639:
-        t14 = (XI_GLOBAL(uint32_t, 0x109aaab0u));
-        XI_GLOBAL(uint32_t, 0x109aaab0u) = (uint16_t)((uint16_t)(t14 + 1u));
+        t14 = (XI_GLOBAL(uint16_t, 0x109aaab0u));
+        XI_GLOBAL(uint16_t, 0x109aaab0u) = (uint16_t)((uint16_t)(t14 + 1u));
 ;
         if ((uint16_t)(t14 + 1u) <= 0xcu)
         {
@@ -291,11 +291,11 @@ E_102a8639:
             sf = (int16_t)((uint16_t)(t14 + 1u) - 0xcu) < 0;
             of = (((uint16_t)(t14 + 1u) ^ 0xcu) & ((uint16_t)(t14 + 1u) ^ (uint16_t)((uint16_t)(t14 + 1u) - 0xcu))) >> 0xfu;
 E_102a864f:
-            XI_GLOBAL(uint32_t, 0x109aaab0u) = (uint16_t)(0xcu);
+            XI_GLOBAL(uint16_t, 0x109aaab0u) = (uint16_t)(0xcu);
 ;
         }
 E_102a8658:
-        t15 = (1u << ((XI_GLOBAL(uint32_t, 0x109aaab0u)) & 0x1fu)) - 1u;
+        t15 = (1u << ((XI_GLOBAL(uint8_t, 0x109aaab0u)) & 0x1fu)) - 1u;
         XI_GLOBAL(uint32_t, 0x109a2868u) = (uint32_t)(t15);
 ;
         t16 = 0x109a2888u + t15 * 8u;

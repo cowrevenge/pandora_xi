@@ -603,9 +603,9 @@ E_10001777:
     }
 L_1000185b: ;
 E_1000185b:
-    if ((XI_GLOBAL(uint32_t, 0x1034f92cu)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1034f92cu)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1034f92cu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1034f92cu));
         goto L_10001aff;
     }
 E_10001868:
@@ -886,19 +886,19 @@ E_10001949:
         t89 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t90 = machine_edx;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t89));
-        t91 = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218b8u)) - (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218b4u));
+        t91 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b8u)) - (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b4u));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t91));
         *out_ecx = t91;
-        t92 = (XI_GLOBAL(uint32_t, 0x106218b4u));
+        t92 = (XI_GLOBAL(uint16_t, 0x106218b4u));
         d93 = xi_fr(pnx_fcw, (double)(int32_t)t91 * xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-40)) / (double)(int32_t)t80));
         xi_fpush(pnx_st, pnx_top, d93);
         t94 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t95 = in_ecx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t94));
-        t96 = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218bau)) - (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218b6u));
+        t96 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218bau)) - (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b6u));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t96));
-        *out_edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218b6u));
-        t97 = (XI_GLOBAL(uint32_t, 0x106218b6u));
+        *out_edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b6u));
+        t97 = (XI_GLOBAL(uint16_t, 0x106218b6u));
         d98 = xi_fr(pnx_fcw, (double)(int32_t)t96 * xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-36)) / (double)arg_0x4));
         xi_fpush(pnx_st, pnx_top, d98);
         t99 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

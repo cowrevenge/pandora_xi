@@ -4,7 +4,7 @@
 
 uint32_t content_flag_test(uint32_t param)
 {
-const uint32_t mask = (XI_GLOBAL(uint32_t, 0x10480824u));
+const uint32_t mask = (XI_GLOBAL(uint8_t, 0x10480824u));
     return ((mask & (uint8_t)param) != 0u) ? 1u : 0u;
     return 0u;
 }

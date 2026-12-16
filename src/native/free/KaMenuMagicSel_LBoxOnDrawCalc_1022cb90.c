@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMagicSel_LBoxOnDrawCalc_1022cb90.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 #include "CTkMouse_IsLockedByMenu_101262e0.h"
 #include "KaComDataBuf_Exec_1021eb10.h"
+#include "KaMenuMagicSel_wraps_GetEntryPtr_1022bf80.h"
 #include "XiAtelMess_fn_1022bda0_1022bda0.h"
 #include "menu_miss00_fn_1022c730_1022c730.h"
 
@@ -18,6 +20,8 @@ void KaMenuMagicSel_LBoxOnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -165,7 +169,7 @@ E_1022cc33:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1022bf80u)(xi_ld32(pnx_sp0 + (-28)));
+                    t15 = (KaMenuMagicSel_wraps_GetEntryPtr(eax, xi_ld32(pnx_sp0 + (-28)), eax, 0u, eax, edi, edx, 0u), 0u);
                     t16 = machine_edx;
                     eax = t15;
                     edx = t16;
@@ -339,7 +343,7 @@ E_1022ccd2:
                     xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
                     xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-                    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+                    t27 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, machine_edx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                     eax = t27;
 E_1022ccf0:
                     if ((uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8)) - (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-12)) == 0xc6u)

@@ -12,13 +12,13 @@ uint32_t eax;
     }
     else
     {
-        eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10578175u)) == 0u;
+        eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10578175u)) == 0u;
     }
-    XI_GLOBAL(uint32_t, 0x10578175u) = (uint8_t)((uint8_t)eax);
+    XI_GLOBAL(uint8_t, 0x10578175u) = (uint8_t)((uint8_t)eax);
 ;
     if ((uint8_t)eax != 0u)
     {
-        XI_GLOBAL(uint32_t, 0x10578174u) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x10578174u) = (uint8_t)(0u);
 ;
     }
     return;

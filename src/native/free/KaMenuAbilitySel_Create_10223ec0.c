@@ -7,13 +7,16 @@
 #include "KaComDataBuf_KaComDataBuf_set_enable_const_1021e820.h"
 #include "KaListBox_SetCursor_10221b90.h"
 #include "KaListBox_SetListCnt_10221a80.h"
+#include "KaMenuAbilitySel_make_ability_index_10223c90.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "MenuPanels_IsListedIdFlagged_102231f0.h"
+#include "send_0x01C_command_data_req_100fc9c0.h"
 
 void KaMenuAbilitySel_Create(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -109,7 +112,7 @@ E_10223ec0:
 E_10223edd:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(void))(uintptr_t)0x10223c90u)();
+        KaMenuAbilitySel_make_ability_index(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))), eax, (XI_GLOBAL(uint32_t, 0x10667150u)), edx, esi, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
         t1 = machine_edx;
         t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))) + (5984));
         *out_eax = (XI_GLOBAL(uint32_t, 0x10667150u));
@@ -171,7 +174,7 @@ E_10223f6d:
             if ((uint8_t)t11 == 0u) goto L_10223fc2;
             edx = t12;
 E_10223f7a:
-            if ((XI_GLOBAL(uint32_t, 0x10485641u)) < xi_ld8(XI_PTR(unsigned char *, loc_8) + (15))) goto L_10223fc2;
+            if ((XI_GLOBAL(uint8_t, 0x10485641u)) < xi_ld8(XI_PTR(unsigned char *, loc_8) + (15))) goto L_10223fc2;
 E_10223f89:
 L_10223f8d: ;
 E_10223f8d:
@@ -259,18 +262,18 @@ E_10223fff:
                 if (ebp == 0u)
                 {
 E_10224003:
-                    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u)
+                    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
                     {
-                        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+                        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
                     }
                     else
                     {
-                        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
+                        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
 E_1022400e:
                         *out_eax = eax;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
-                        t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc9c0u)(eax, 1u);
+                        t19 = send_0x01C_command_data_req(XI_CAST(unsigned char *, eax), 1u, 1u, ecx, &pnx_callee_eax, &pnx_callee_ecx);
                         t20 = machine_edx;
                         eax = t19;
                         edx = t20;

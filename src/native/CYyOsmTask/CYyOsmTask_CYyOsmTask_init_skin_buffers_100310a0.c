@@ -25,7 +25,7 @@ uint32_t eax;
     uint32_t t7;
     t1 = xi_divs(xi_ld32(XI_PTR(unsigned char *, arg1) + (12)), (self->field_0x10));
     t2 = xi_mods(xi_ld32(XI_PTR(unsigned char *, arg1) + (12)), (self->field_0x10));
-    if ((XI_GLOBAL(uint32_t, 0x1045b770u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1045b770u)) & 1u)
     {
         ebp = t1;
         edi = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
@@ -34,12 +34,12 @@ uint32_t eax;
     else
     {
         eax = (t1 & 0xffffff00u) | 1u;
-        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1045b770u));
+        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1045b770u));
         edx = t2;
         ebp = t1;
         edi = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
         loc_4 = t1;
-        XI_GLOBAL(uint32_t, 0x1045b770u) = (uint8_t)((uint8_t)(ecx | eax));
+        XI_GLOBAL(uint8_t, 0x1045b770u) = (uint8_t)((uint8_t)(ecx | eax));
 ;
         eax = 0x1045b6a8u;
         ecx = 0xau;

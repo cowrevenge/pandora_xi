@@ -22,14 +22,14 @@ uint32_t ecx;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    if ((XI_GLOBAL(uint32_t, 0x10667175u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10667175u)) & 1u)
     {
         edx = in_edx;
     }
     else
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10667175u)));
-        XI_GLOBAL(uint32_t, 0x10667175u) = (uint8_t)((uint8_t)(ecx | 1u));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10667175u)));
+        XI_GLOBAL(uint8_t, 0x10667175u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
         *out_eax = (in_eax & 0xffffff00u) | 1u;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(ecx | 1u);

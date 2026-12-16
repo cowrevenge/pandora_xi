@@ -2,12 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x027_talknumwork2_100a1dc0.h"
 #include "battle_message_dispatch_by_kind_100964a0.h"
+#include "recv_do_SearthPcNameIndex_100a1eb2.h"
 #include "spell_id_is_valid_10086fc0.h"
 
 uint32_t recv_0x027_talknumwork2(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[472];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 432;
@@ -55,7 +59,7 @@ E_100a1dc0:
     if ((t1 & 0x80u) != 0u)
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_18c = ((xi_ld32(pnx_sp0 + (-396)) & 0xffff0000u) | 0x200u) & 0xff00ffffu;
         goto L_100a1e32;
@@ -110,7 +114,7 @@ E_100a1e28:
     return eax & 0xffffff00u;
 L_100a1e32: ;
 E_100a1e32:
-    XI_GLOBAL(uint32_t, 0x104804ccu) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x104804ccu) = (uint16_t)(0u);
 ;
     t7 = xi_ld16(XI_PTR(unsigned char *, arg3) + (10)) & 0x7fffu;
     *out_eax = eax;
@@ -136,10 +140,10 @@ E_100a1e58:
 L_100a1e62: ;
 E_100a1e62:
     t11 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
-    XI_GLOBAL(uint32_t, 0x10482f40u) = (uint16_t)((uint16_t)t11);
+    XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)t11);
 ;
     t12 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
-    XI_GLOBAL(uint32_t, 0x104855aau) = (uint16_t)((uint16_t)t12);
+    XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)((uint16_t)t12);
 ;
     if (xi_ld16(XI_PTR(unsigned char *, arg3) + (12)) >= 8u)
     {
@@ -158,14 +162,14 @@ E_100a1e81:
         eax = (uint16_t)eax;
     }
 E_100a1e97:
-    if ((((XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u))) & 0x40u) == 0u)
+    if ((((XI_GLOBAL(uint8_t, 0x104808fcu)) | (XI_GLOBAL(uint8_t, 0x1047fb40u))) & 0x40u) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
-        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104808fcu)) | (XI_GLOBAL(uint8_t, 0x1047fb40u));
+        edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047fb40u));
         goto L_100100a1eb2;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
-    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104808fcu)) | (XI_GLOBAL(uint8_t, 0x1047fb40u));
+    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047fb40u));
 E_100a1ea8:
     *out_ebp = in_ebp;
     *out_edx = edx;
@@ -178,6 +182,6 @@ E_100100a1eb2:
     xi_st32(pnx_sp0 + (400), xi_ld32(pnx_sp0 + (-400)));
     *out_ebp = arg3;
     *out_edx = edx;
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a1eb2u)(eax, ecx, edx);
+    return recv_do_SearthPcNameIndex(0u, 0u, eax, 0u, 0u, ecx, 0u, edx, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return eax;
 }

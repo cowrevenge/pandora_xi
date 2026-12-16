@@ -117,8 +117,8 @@ E_101d0eb8:
         ecx = eax;
 E_101d0ec5:
         xi_st32(pnx_sp0 + (-520), (uint32_t)(in_esi));
-        t5 = xi_divs((uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1066317au)), 0xau);
-        t6 = xi_mods((uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1066317au)), 0xau);
+        t5 = xi_divs((uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1066317au)), 0xau);
+        t6 = xi_mods((uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1066317au)), 0xau);
         xi_st32(pnx_sp0 + (-524), (uint32_t)(t6 + 0x61u));
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-528), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
         t7 = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
@@ -172,21 +172,21 @@ E_101d0f32:
         eax = t22;
         edx = t23;
 E_101d0f38:
-        if ((uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1037e862u)) != eax)
+        if ((uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1037e862u)) != eax)
         {
-            ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1037e862u));
+            ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1037e862u));
             esi = xi_ld32(pnx_sp0 + (-520));
 E_101d0f4f:
-            XI_GLOBAL(uint32_t, 0x1066317au) = (uint8_t)(0u);
+            XI_GLOBAL(uint8_t, 0x1066317au) = (uint8_t)(0u);
 ;
         }
         else
         {
-            ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1037e862u));
+            ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1037e862u));
             esi = xi_ld32(pnx_sp0 + (-520));
 E_101d0f47:
-            t24 = (XI_GLOBAL(uint32_t, 0x1066317au));
-            XI_GLOBAL(uint32_t, 0x1066317au) = (uint8_t)((uint8_t)(t24 + 1u));
+            t24 = (XI_GLOBAL(uint8_t, 0x1066317au));
+            XI_GLOBAL(uint8_t, 0x1066317au) = (uint8_t)((uint8_t)(t24 + 1u));
 ;
         }
 E_101d0f55:
@@ -210,7 +210,7 @@ E_101d0f5a:
         eax = t28;
         ecx = t29;
 E_101d0f60:
-        XI_GLOBAL(uint32_t, 0x1037e862u) = (uint8_t)((uint8_t)eax);
+        XI_GLOBAL(uint8_t, 0x1037e862u) = (uint8_t)((uint8_t)eax);
 ;
     }
 E_101d0f68:
@@ -250,7 +250,7 @@ E_101d0faf:
         goto L_101d0ff3;
     }
 E_101d0fb4:
-    t34 = (XI_GLOBAL(uint32_t, 0x10456ae0u));
+    t34 = (XI_GLOBAL(uint8_t, 0x10456ae0u));
     if ((uint8_t)t34 == 0u)
     {
         eax = arg1;

@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_recruitlist_1007d910.h"
 #include "YkWndSearchList_YkWndSearchList_open_name_search_1020c390.h"
+#include "YkWndSearchList_YkWndSearchList_wraps_AddMsg_1020c410.h"
+#include "YkWndSearchList_fn_1020c3e0_1020c3e0.h"
 #include "cmd_do_strncmp_10077ba0.h"
 #include "normalize_player_name_case_10077c30.h"
 
-uint32_t cmd_recruitlist(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_recruitlist(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -93,7 +95,7 @@ E_1007d941:
 E_1007d94b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x1020c3e0u)();
+    YkWndSearchList_fn_1020c3e0(eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     t3 = machine_edx;
     *out_edx = t3;
     return arg3;
@@ -135,7 +137,7 @@ E_1007d984:
 E_1007d98e:
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (8));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1020c410u)(t13);
+    YkWndSearchList_YkWndSearchList_wraps_AddMsg(t13, in_eax, t13, t13, &pnx_callee_eax);
     t14 = machine_edx;
     *out_edx = t14;
     return arg3;
@@ -147,7 +149,7 @@ E_1007d9a1:
 E_1007d9ab:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        YkWndSearchList_YkWndSearchList_open_name_search(0u, XI_CAST(struct YkWndSearchList *, ecx), eax, ecx, in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        YkWndSearchList_YkWndSearchList_open_name_search(0u, XI_CAST(struct YkWndSearchList *, ecx), in_df, eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t15 = machine_edx;
         edx = t15;
     }

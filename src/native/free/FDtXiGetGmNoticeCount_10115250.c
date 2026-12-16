@@ -12,14 +12,14 @@ uint32_t eax;
         goto L_1011527b;
     }
     eax = (XI_GLOBAL(uint32_t, 0x104e1710u));
-    if ((XI_GLOBAL(uint32_t, 0x104e1716u)) != 0u) goto L_1011527b;
+    if ((XI_GLOBAL(uint16_t, 0x104e1716u)) != 0u) goto L_1011527b;
     if ((XI_GLOBAL(uint32_t, 0x104e1718u)) != 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x104e1718u));
         goto L_1011527b;
     }
     eax = (XI_GLOBAL(uint32_t, 0x104e1718u));
-    if ((XI_GLOBAL(uint32_t, 0x104e1720u)) == 0u) goto L_1011527b;
+    if ((XI_GLOBAL(uint16_t, 0x104e1720u)) == 0u) goto L_1011527b;
     return (eax & 0xffff0000u) | 1u;
 L_1011527b: ;
     return eax & 0xffff0000u;

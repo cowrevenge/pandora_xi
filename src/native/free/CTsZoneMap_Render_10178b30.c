@@ -169,7 +169,7 @@ E_10178b70:
             }
             eax = (XI_GLOBAL(uint32_t, 0x1047bc8cu));
 E_10178b7e:
-    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1065ca28u)));
+    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065ca28u)));
             *out_edx = loc_4;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t2 = (uint32_t)(uintptr_t)(CTsZoneMap_Render_inner_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3959cu), loc_4, t1, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u));

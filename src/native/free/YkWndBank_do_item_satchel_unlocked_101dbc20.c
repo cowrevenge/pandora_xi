@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dbc20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBank_do_item_satchel_unlocked_101dbc20.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
 #include "menu_itmstora_fn_100ec470_100ec470.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
 uint32_t YkWndBank_do_item_satchel_unlocked(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -204,7 +206,7 @@ L_101dbd18: ;
 E_101dbd18:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(loc_c);
+    t22 = gcItemMaxSpaceGet(XI_CAST(uint32_t *, loc_c), loc_c, &pnx_callee_ecx);
     eax = t22;
 L_101dbd1d: ;
 E_101dbd1d:

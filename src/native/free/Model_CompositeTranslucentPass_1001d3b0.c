@@ -105,7 +105,7 @@ E_1001d3b0:
     else
     {
 E_1001d3c2:
-        if ((XI_GLOBAL(uint32_t, 0x10456d48u)) != 0u)
+        if ((XI_GLOBAL(uint8_t, 0x10456d48u)) != 0u)
         {
             eax = (XI_GLOBAL(uint32_t, 0x10456d4cu));
             goto L_1001d3e4;

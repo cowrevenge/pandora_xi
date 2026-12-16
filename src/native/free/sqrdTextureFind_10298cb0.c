@@ -99,7 +99,7 @@ E_10298ceb:
     t11 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(t10));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t11 | 1u));
-    if ((XI_GLOBAL(uint32_t, 0x103bbde0u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103bbde0u)) == 0u)
     {
         loc_8 = in_esi;
     }

@@ -237,7 +237,7 @@ L_100d6e3e: ;
         t27 = xi_ld32(XI_PTR(unsigned char *, t25) + (0));
         XI_GLOBAL(uint32_t, 0x10457268u) = (uint32_t)(t27);
 ;
-        XI_GLOBAL(uint32_t, 0x104570fcu) = (uint8_t)(t27 != 0u);
+        XI_GLOBAL(uint8_t, 0x104570fcu) = (uint8_t)(t27 != 0u);
 ;
         eax = t27;
     }
@@ -264,7 +264,7 @@ L_100d6e3e: ;
         t33 = (self->sema);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t34 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t33) + (44))))((uint32_t)(uintptr_t)(self));
-        XI_GLOBAL(uint32_t, 0x104572b0u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104572b0u) = (uint8_t)(1u);
 ;
         t35 = 0x80000000u - (t34 & 0xff000000u) | 0x808080u;
         XI_GLOBAL(uint32_t, 0x104574b4u) = (uint32_t)(t35);
@@ -286,7 +286,7 @@ L_100d6e3e: ;
     else
     {
         esi = xi_ld32(pnx_sp0 + (-8));
-        XI_GLOBAL(uint32_t, 0x104570f0u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104570f0u) = (uint8_t)(1u);
 ;
     }
     *out_ebx = ebx;

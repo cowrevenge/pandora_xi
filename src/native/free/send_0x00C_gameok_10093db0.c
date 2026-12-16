@@ -55,7 +55,7 @@ L_10093dce: ;
     else
     {
         edx = t4 & 0xfffffffeu;
-        XI_GLOBAL(uint32_t, 0x104807f3u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x104807f3u) = (uint8_t)(1u);
 ;
     }
     XI_GLOBAL(uint32_t, 0x1047d3f0u) = (uint32_t)(1u);

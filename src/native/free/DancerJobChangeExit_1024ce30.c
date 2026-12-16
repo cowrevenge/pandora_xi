@@ -115,7 +115,7 @@ E_1024cecb:
         xi_st32(XI_PTR(unsigned char *, eax) + (52), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (52)) | 1u));
     }
 E_1024cece:
-    XI_GLOBAL(uint32_t, 0x106218e6u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106218e6u) = (uint8_t)(1u);
 ;
     *out_esi = in_esi;
     return;

@@ -17,7 +17,7 @@ uint32_t t1;
     t2 = (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (48))), 0u, 0u, 0u), 0u);
     t3 = machine_edx;
     (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2154u))) + (48))), 0u, 0u, 0u), 0u);
-    XI_GLOBAL(uint32_t, 0x10487fc9u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10487fc9u) = (uint8_t)(0u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 1u)));
     return;

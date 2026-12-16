@@ -407,7 +407,7 @@ L_100b0cca: ;
     if (eax != 1u) goto L_100b0d50;
     eax = eax - 1u;
     t49 = (XI_GLOBAL(uint32_t, 0x1047d3e8u));
-    XI_GLOBAL(uint32_t, 0x104886f4u) = (uint8_t)(2u);
+    XI_GLOBAL(uint8_t, 0x104886f4u) = (uint8_t)(2u);
 ;
     if (t49 == 0u) goto L_100b0d50;
     ecx = t49;
@@ -419,7 +419,7 @@ L_100b0cca: ;
     return;
 L_100b0d0a: ;
     t50 = (XI_GLOBAL(uint32_t, 0x1047d3e8u));
-    XI_GLOBAL(uint32_t, 0x104886f4u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x104886f4u) = (uint8_t)(0u);
 ;
     if (t50 == 0u) goto L_100b0d50;
     ecx = t50;
@@ -431,7 +431,7 @@ L_100b0d0a: ;
     return;
 L_100b0d38: ;
     t51 = (XI_GLOBAL(uint32_t, 0x1047d3e8u));
-    XI_GLOBAL(uint32_t, 0x104886f4u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x104886f4u) = (uint8_t)(1u);
 ;
     if (t51 != 0u)
     {

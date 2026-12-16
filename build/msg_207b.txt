@@ -1,0 +1,26 @@
+Pass 207 release: 1,627 units re-rendered so an image global is touched at the guest's width
+
+build/ent207.json (the 1,294 installed rows the census named) released through the pass-206 path. It wrote 1,627
+units: 1,294 asked plus the caller closure, KEEP OLD 0, and it iterated to 6 rounds in one chunk - the fixed
+point doing real work. Every shipped row passed the release gate: classify clean AND compile ok at x64 AND x86
+AND include-ok against the header name the unit actually #includes.
+
+Withheld chain (notes/BLOCKED.csv, now 10 rows). The rule widens a re-rendered signature, so a caller that the
+station REFUSES cannot follow it, and the callee must stay at HEAD - which then makes that callee's own HEAD
+text stale against its re-rendered callees, so they stay at HEAD too. The chain, each row recorded with the
+refusal that forces it: 1015fa00 CTkMenuMng_CTkMenuMng_OnCalc (31 -> 33) and 100731b0 YmResourceFile_ReferenceLoad
+(22 -> 23), both held by the station-refused row 10011a00 Frame_Render ('guest plumbing left after rewrite:
+vendor helper call (not modelled)'), and below them 10125360 CTkMenuMng_OnLButtonDown (31 -> 33), 1015ef60
+CTkMenuMng_OnPhaseCtrl (21 -> 28) and 10073430 MeshResourceMng_ResolveTree (23 -> 24). Nothing was hand-edited:
+build/restore206.py deletes what the release wrote, `git checkout HEAD` restores the HEAD files and copies the
+HEAD registry record verbatim, then the release re-renders the callers of each restored entry (25 rows in the
+first round, 36 in the second).
+
+This is the same decision pass 206 recorded - restore the callee rather than patch a caller or publish an alias
+header - now expressed as an instrument, and it generalises: a withheld callee forces its own callees to stay
+put, because the HEAD text of a withheld row still has to compile. That is worth writing into the release path
+itself next time these rows move.
+
+Committed with the release: notes/native_registry.json, types/HAZARDS.csv rows, notes/PASS207*_RESHIPPED.csv,
+notes/BLOCKED.csv, and the instruments build/mkpool207j.py + build/gatepool207.py + build/callerline207.py +
+build/block207chain.py + build/cell_eax_207.json + build/pool207.json + build/pool207gate.json.

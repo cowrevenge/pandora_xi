@@ -600,7 +600,7 @@ E_100145eb:
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-112)));
     (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t57), t58, &pnx_callee_edx), 0u);
     t59 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t57 == 0u)
     {
@@ -886,13 +886,13 @@ E_10014936:
     t112 = (XI_GLOBAL(uint32_t, 0x10480af0u));
     xi_st32(XI_PTR(unsigned char *, t112) + (288), (uint32_t)(t111));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10480af0u))) + (160), (uint32_t)(esi));
-    if ((XI_GLOBAL(uint32_t, 0x10358188u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10358188u)) == 0u)
     {
-        eax = (t112 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10358188u));
+        eax = (t112 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10358188u));
     }
     else
     {
-        eax = (t112 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10358188u));
+        eax = (t112 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10358188u));
 E_10014962:
         xi_st32(pnx_sp0 + (-116), (uint32_t)(esi));
         *out_eax = eax;

@@ -16,7 +16,7 @@ uint32_t AllianceList1Menu_close(unsigned char *self, uint32_t eax, uint32_t ebp
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 /* mov al, byte ptr [0x106643a1] */
-    *out_eax = (in_eax & 0xFFFFFF00u) | (uint32_t)(XI_GLOBAL(uint32_t, 0x106643A1u));
+    *out_eax = (in_eax & 0xFFFFFF00u) | (uint32_t)(XI_GLOBAL(uint8_t, 0x106643A1u));
 
     /* sub esp, 8 */
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));

@@ -4,7 +4,7 @@
 
 uint32_t KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper()
 {
-uint8_t val = (XI_GLOBAL(uint32_t, 0x1066716Eu));
+uint8_t val = (XI_GLOBAL(uint8_t, 0x1066716Eu));
     return (val == 0) ? 1u : 0u;
     return 0u;
 }

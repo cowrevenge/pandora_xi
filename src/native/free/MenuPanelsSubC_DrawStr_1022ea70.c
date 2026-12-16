@@ -24,14 +24,14 @@ uint32_t eax;
         goto L_1022eaa5;
     }
     eax = xi_ld32(self + (100));
-    if ((XI_GLOBAL(uint32_t, 0x1047fe8fu)) != 1u) goto L_1022eaa5;
+    if ((XI_GLOBAL(uint8_t, 0x1047fe8fu)) != 1u) goto L_1022eaa5;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)(KaListBox_EnableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi));
     t2 = machine_edx;
     *out_edx = t2;
-    (MenuPanelsSubC_do_SetLoadMes((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (MenuPanelsSubC_do_SetLoadMes((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0u, 0u, 0u, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     t4 = (XI_GLOBAL(uint32_t, 0x105781f8u));
     arg_0x4 = (uint32_t)(1u);

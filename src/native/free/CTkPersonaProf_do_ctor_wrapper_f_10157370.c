@@ -14,6 +14,7 @@
 #include "XiString_c_str_wrapper_a_10258730.h"
 #include "forward_to_XiString_c_str_stub_a_10258910.h"
 #include "forward_to_XiString_c_str_stub_c_10258c50.h"
+#include "ntSysChatPrint_100d9b20.h"
 
 uint32_t CTkPersonaProf_do_ctor_wrapper_f(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -267,7 +268,7 @@ E_10157425:
     xi_st32(pnx_sp0 + (-208), (uint32_t)(0x29u));
     *out_edx = t51;
     xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-180)));
-    t52 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100d9b20u)(0x29u, 0u, 0u, 0u, 0u, t49, arg3 + 0x80u);
+    t52 = ntSysChatPrint(0x29u, 0u, 0u, 0u, 0u, t49, arg3 + 0x80u, 0u, cf, 0u, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, 0u, 0u, zf, ebx, 0u, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t53 = machine_edx;
     *out_edx = t53;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-176)));
@@ -313,7 +314,7 @@ E_10157485:
     xi_st32(pnx_sp0 + (-208), (uint32_t)(0x29u));
     *out_edx = t38;
     xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-180)));
-    t39 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100d9b20u)(0x29u, 0u, 0u, 0u, 0u, t36, arg3 + 0x80u);
+    t39 = ntSysChatPrint(0x29u, 0u, 0u, 0u, 0u, t36, arg3 + 0x80u, 0u, cf, 0u, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, 0u, 0u, zf, ebx, 0u, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t40 = machine_edx;
     *out_edx = t40;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-176)));
@@ -364,7 +365,7 @@ E_101574e5:
     xi_st32(pnx_sp0 + (-208), (uint32_t)(0x29u));
     *out_edx = t24;
     xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-180)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100d9b20u)(0x29u, 0u, 0u, 0u, 0u, t22, arg3 + 0x80u);
+    t25 = ntSysChatPrint(0x29u, 0u, 0u, 0u, 0u, t22, arg3 + 0x80u, 0u, cf, 0u, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, 0u, 0u, zf, ebx, 0u, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t26 = machine_edx;
     *out_edx = t26;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-176)));
@@ -410,7 +411,7 @@ E_10157557:
     xi_st32(pnx_sp0 + (-208), (uint32_t)(0x29u));
     *out_edx = t12;
     xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-180)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100d9b20u)(0x29u, 0u, 0u, 0u, 0u, t10, arg3 + 0x80u);
+    t13 = ntSysChatPrint(0x29u, 0u, 0u, 0u, 0u, t10, arg3 + 0x80u, 0u, cf, 0u, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, 0u, 0u, zf, ebx, 0u, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t14 = machine_edx;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-176)));

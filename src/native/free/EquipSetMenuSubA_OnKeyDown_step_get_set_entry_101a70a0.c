@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EquipSetMenuSubA_OnKeyDown_step_get_set_entry_101a70a0.h"
 #include "EquipSetMenu_get_set_entry_101a8960.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_ctor_101c5be0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
@@ -37,7 +38,7 @@ uint32_t eax;
     if (xi_ld32(self + (8)) != 0u)
     {
         eax = xi_ld32(self + (8));
-        t1 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+        t1 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
         t2 = xi_ld8(self + (32));
         xi_st32(pnx_sp0 + (-15), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-11), (uint32_t)(0u));
@@ -128,7 +129,7 @@ L_101a70f1: ;
             xi_st32(self + (28), (uint32_t)(eax));
         }
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t17 = ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+        t17 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
         t18 = xi_ld32(self + (28));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t18));
         (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t18, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);

@@ -41,7 +41,7 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-14), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-12), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-10), (uint16_t)(0u));
-    t2 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+    t2 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
     xi_st32(pnx_sp0 + (-7), (uint32_t)(0u));
     xi_st8(pnx_sp0 + (-8), (uint8_t)((uint8_t)t2));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(int8_t)t1));

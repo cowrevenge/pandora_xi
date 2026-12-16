@@ -102,14 +102,14 @@ E_10045963:
     ecx = t1;
     edx = t2;
 E_1004597b:
-    if (!((XI_GLOBAL(uint32_t, 0x1047bbf4u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x1047bbf4u)) & 1u))
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bbf4u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bbf4u));
 E_10045984:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x10045a30u));
         XI_GLOBAL(uint32_t, 0x1047bc10u) = (uint32_t)(0u);
 ;
-        XI_GLOBAL(uint32_t, 0x1047bbf4u) = (uint8_t)((uint8_t)(eax | 1u));
+        XI_GLOBAL(uint8_t, 0x1047bbf4u) = (uint8_t)((uint8_t)(eax | 1u));
 ;
         XI_GLOBAL(uint32_t, 0x1047bc14u) = (uint32_t)(0u);
 ;

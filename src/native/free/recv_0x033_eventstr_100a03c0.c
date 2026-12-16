@@ -45,9 +45,9 @@ uint32_t eax;
     uint32_t t9;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx));
-    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
         goto L_100a0401;
     }
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -86,13 +86,13 @@ L_100a0410: ;
     EventLock(1u, eax);
     t4 = machine_edx;
     t5 = arg_0xc;
-    XI_GLOBAL(uint32_t, 0x10487e48u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10487e48u) = (uint8_t)(1u);
 ;
     t6 = xi_ld16(XI_PTR(unsigned char *, t5) + (14));
-    XI_GLOBAL(uint32_t, 0x104804c4u) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x104804c4u) = (uint16_t)(0u);
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebp));
-    XI_GLOBAL(uint32_t, 0x1047fb40u) = (uint16_t)((uint16_t)((t6 & 0xffff00ffu) | (t6 >> 8u | 0x20u) << 8u));
+    XI_GLOBAL(uint16_t, 0x1047fb40u) = (uint16_t)((uint16_t)((t6 & 0xffff00ffu) | (t6 >> 8u | 0x20u) << 8u));
 ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
     eax = 0u;
@@ -156,16 +156,16 @@ L_100a04aa: ;
     t17 = (InitEvent(t15, t16, t15, t14, 0u, eax, 0u, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t18 = machine_edx;
     t19 = xi_ld16(XI_PTR(unsigned char *, esi) + (10));
-    XI_GLOBAL(uint32_t, 0x10485f7cu) = (uint16_t)((uint16_t)t19);
+    XI_GLOBAL(uint16_t, 0x10485f7cu) = (uint16_t)((uint16_t)t19);
 ;
     t20 = xi_ld16(XI_PTR(unsigned char *, esi) + (12));
-    XI_GLOBAL(uint32_t, 0x1047fb3au) = (uint16_t)((uint16_t)t20);
+    XI_GLOBAL(uint16_t, 0x1047fb3au) = (uint16_t)((uint16_t)t20);
 ;
     t21 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
     XI_GLOBAL(uint32_t, 0x10480aa4u) = (uint32_t)(t21);
 ;
     t22 = xi_ld32(pnx_sp0 + (-8));
-    XI_GLOBAL(uint32_t, 0x10482f1au) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (8)));
+    XI_GLOBAL(uint16_t, 0x10482f1au) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (8)));
 ;
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = t22;

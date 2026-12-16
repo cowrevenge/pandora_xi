@@ -4,7 +4,7 @@
 
 uint32_t YkWndMapMain_draw_marks_inner_step_b(uint32_t arg1)
 {
-if ((XI_GLOBAL(uint32_t, 0x106637a9u)) == 0u) goto L_101f72f7;
+if ((XI_GLOBAL(uint8_t, 0x106637a9u)) == 0u) goto L_101f72f7;
     return xi_ld32(XI_PTR(unsigned char *, 0x106637e8u + arg1 * 0x10u));
 L_101f72f7: ;
     return 3u;

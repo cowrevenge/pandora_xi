@@ -157,9 +157,9 @@ E_1007561d:
         xi_st32(XI_PTR(unsigned char *, t11) + (4), (uint32_t)(t10));
         t12 = (XI_GLOBAL(uint32_t, 0x1047d158u));
         xi_st32(XI_PTR(unsigned char *, t12) + (8), (uint32_t)(0u));
-        t13 = (t11 & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x1047d150u));
+        t13 = (t11 & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1047d150u));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t13));
-        t14 = (t12 & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x1047d200u));
+        t14 = (t12 & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1047d200u));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t14));
         *out_eax = 0u;
         t15 = App_InitScene_shared_step_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t14, t13, 0u, &pnx_callee_eax);

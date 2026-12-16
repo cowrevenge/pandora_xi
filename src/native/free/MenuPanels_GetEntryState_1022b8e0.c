@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022b8e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_GetEntryState_1022b8e0.h"
+#include "Acter_NoneOfIdsInTable_shared_step_1021e670.h"
 #include "MenuPanels_ComputeEntryFlags_1022d370.h"
 #include "MenuPanels_ComputeEntryMode_1022d510.h"
 #include "MenuPanels_DecodeEntryState_1022d290.h"
+#include "MenuPanels_do_known_abilities_bits_get_10223360.h"
 #include "TargetMenu_GetActiveEntry16_101304a0.h"
 #include "menu_miss00_fn_1022c770_1022c770.h"
 #include "player_can_use_item_gate_10097d50.h"
@@ -260,7 +262,7 @@ E_1022b93e:
             *out_eax = (t5 & 0xffffff00u) | (t8 >> 5u & 1u);
             *out_edx = (t6 & 0xffffff00u) | t9 == 7u;
             xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
-            t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x199u);
+            t10 = Acter_NoneOfIdsInTable_shared_step(0x199u);
             t11 = in_ecx;
             t12 = in_edx;
             if ((uint8_t)t10 == 0u)
@@ -297,7 +299,7 @@ E_1022b9e4:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-            t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x163u);
+            t13 = Acter_NoneOfIdsInTable_shared_step(0x163u);
             t14 = in_ecx;
             t15 = in_edx;
             if ((uint8_t)t13 == 0u)
@@ -342,7 +344,7 @@ E_1022ba0e:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
-            t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x4eu);
+            t16 = Acter_NoneOfIdsInTable_shared_step(0x4eu);
             t17 = in_ecx;
             t18 = in_edx;
             if ((uint8_t)t16 == 0u)
@@ -360,7 +362,7 @@ E_1022ba1d:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223360u)(0x445u);
+            t19 = (MenuPanels_do_known_abilities_bits_get(0x445u, eax, ecx, edx, &pnx_callee_eax), 0u);
             t20 = in_ecx;
             t21 = in_edx;
             if ((uint8_t)t19 == 0u)
@@ -395,7 +397,7 @@ E_1022ba60:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x164u);
+            t22 = Acter_NoneOfIdsInTable_shared_step(0x164u);
             t23 = in_ecx;
             t24 = in_edx;
             if ((uint8_t)t22 == 0u)
@@ -464,7 +466,7 @@ E_1022ba9c:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x16eu);
+            t25 = Acter_NoneOfIdsInTable_shared_step(0x16eu);
             t26 = in_ecx;
             t27 = in_edx;
             if ((uint8_t)t25 == 0u)
@@ -497,7 +499,7 @@ E_1022babe:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x16fu);
+            t28 = Acter_NoneOfIdsInTable_shared_step(0x16fu);
             t29 = in_ecx;
             t30 = in_edx;
             if ((uint8_t)t28 == 0u)
@@ -530,7 +532,7 @@ E_1022bae0:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x207u);
+            t31 = Acter_NoneOfIdsInTable_shared_step(0x207u);
             t32 = in_ecx;
             t33 = in_edx;
             if ((uint8_t)t31 == 0u)
@@ -575,7 +577,7 @@ E_1022bb0d:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x4fu);
+            t36 = Acter_NoneOfIdsInTable_shared_step(0x4fu);
             t37 = in_ecx;
             t38 = in_edx;
             if ((uint8_t)t36 == 0u)
@@ -608,7 +610,7 @@ E_1022bb2a:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t39 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x26du);
+            t39 = Acter_NoneOfIdsInTable_shared_step(0x26du);
             t40 = in_ecx;
             t41 = in_edx;
             if ((uint8_t)t39 == 0u)
@@ -657,7 +659,7 @@ E_1022bb5d:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x1fcu);
+            t42 = Acter_NoneOfIdsInTable_shared_step(0x1fcu);
             t43 = in_ecx;
             t44 = in_edx;
             if ((uint8_t)t42 == 0u)
@@ -792,7 +794,7 @@ E_1022bcaa:
                     xi_st32(pnx_sp0 + (-56), (uint32_t)(0x248u));
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-52)));
-                    t55 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x248u);
+                    t55 = Acter_NoneOfIdsInTable_shared_step(0x248u);
                     t56 = in_ecx;
                     if ((uint8_t)t55 == 0u)
                     {
@@ -923,8 +925,8 @@ E_1022bbfd:
     eax = t52 >> 0x1fu;
     edx = t52 + (t52 >> 0x1fu);
 E_1022bc21:
-    t53 = xi_divs(((XI_GLOBAL(uint32_t, 0x104856f6u)) & 0x7fffu) << 8u, (uint32_t)(int16_t)edx);
-    t54 = xi_mods(((XI_GLOBAL(uint32_t, 0x104856f6u)) & 0x7fffu) << 8u, (uint32_t)(int16_t)edx);
+    t53 = xi_divs(((XI_GLOBAL(uint16_t, 0x104856f6u)) & 0x7fffu) << 8u, (uint32_t)(int16_t)edx);
+    t54 = xi_mods(((XI_GLOBAL(uint16_t, 0x104856f6u)) & 0x7fffu) << 8u, (uint32_t)(int16_t)edx);
     if ((int16_t)(t53 - 0x100u) >= 0)
     {
         eax = t53 - 0x100u;

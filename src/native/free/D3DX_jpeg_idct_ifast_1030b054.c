@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1030b054.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jpeg_idct_ifast_1030b054.h"
+#include "D3DX_midct8x8aan_1030ceea.h"
 #include "D3DX_pidct8x8aan_1030cb8f.h"
 
 void D3DX_jpeg_idct_ifast(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -24,7 +25,7 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (284)) + 0x80u;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg2) + (80));
     t3 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)) & 0xfffffff8u;
-    if ((XI_GLOBAL(uint32_t, 0x103ce448u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103ce448u)) == 0u)
     {
         eax = t1;
         ecx = t3;
@@ -50,7 +51,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-76)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ceeau)(arg3, loc_a8, loc_a4, arg4, arg5, loc_98, xi_ld32(pnx_sp0 + (-148)), xi_ld32(pnx_sp0 + (-144)), xi_ld32(pnx_sp0 + (-140)), xi_ld32(pnx_sp0 + (-136)), xi_ld32(pnx_sp0 + (-132)), xi_ld32(pnx_sp0 + (-128)), xi_ld32(pnx_sp0 + (-124)), xi_ld32(pnx_sp0 + (-120)), xi_ld32(pnx_sp0 + (-116)), xi_ld32(pnx_sp0 + (-112)), xi_ld32(pnx_sp0 + (-108)), xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), xi_ld32(pnx_sp0 + (-92)), xi_ld32(pnx_sp0 + (-88)), xi_ld32(pnx_sp0 + (-84)), xi_ld32(pnx_sp0 + (-80)));
+        t4 = (D3DX_midct8x8aan(arg3, loc_a8, loc_a4, arg4, arg5, loc_98, xi_ld32(pnx_sp0 + (-148)), xi_ld32(pnx_sp0 + (-144)), xi_ld32(pnx_sp0 + (-140)), eax, 0u, 0u, 0u), 0u);
         t5 = in_edx;
         eax = t4;
         edx = t5;

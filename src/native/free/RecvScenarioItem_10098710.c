@@ -66,15 +66,15 @@ L_10098741: ;
         }
         ecx = t3;
         edx = edx + 4u;
-        if ((XI_GLOBAL(uint32_t, 0x104802bau)) == 0u)
+        if ((XI_GLOBAL(uint16_t, 0x104802bau)) == 0u)
         {
-            pf = PARITY((uint8_t)(XI_GLOBAL(uint32_t, 0x104802bau)));
-            zf = (XI_GLOBAL(uint32_t, 0x104802bau)) == 0u;
-            sf = (int16_t)(XI_GLOBAL(uint32_t, 0x104802bau)) < 0;
+            pf = PARITY((uint8_t)(XI_GLOBAL(uint16_t, 0x104802bau)));
+            zf = (XI_GLOBAL(uint16_t, 0x104802bau)) == 0u;
+            sf = (int16_t)(XI_GLOBAL(uint16_t, 0x104802bau)) < 0;
             t4 = xi_ld8(XI_PTR(unsigned char *, arg3) + (132));
-            XI_GLOBAL(uint32_t, 0x104802bau) = (uint16_t)(1u);
+            XI_GLOBAL(uint16_t, 0x104802bau) = (uint16_t)(1u);
 ;
-            XI_GLOBAL(uint32_t, 0x104802b8u) = (uint16_t)((uint16_t)((XI_GLOBAL(uint32_t, 0x104802b8u)) | 1u << (t4 & 0x1fu)));
+            XI_GLOBAL(uint16_t, 0x104802b8u) = (uint16_t)((uint16_t)((XI_GLOBAL(uint16_t, 0x104802b8u)) | 1u << (t4 & 0x1fu)));
 ;
             ecx = (ecx & 0xffffff00u) | t4;
             edx = 1u << (t4 & 0x1fu);

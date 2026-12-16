@@ -67,9 +67,9 @@ uint32_t eax;
             edx = t9;
         }
     }
-    if ((XI_GLOBAL(uint32_t, 0x109f8269u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109f8269u)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109f8269u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109f8269u));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-8)));
         (SqNibbleSwap_SwapNibblesXor(arg1, arg2 * arg3, eax, edx), 0u);
     }

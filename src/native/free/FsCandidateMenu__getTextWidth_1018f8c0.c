@@ -66,7 +66,7 @@ L_1018f8fb: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t2 = font_usgaiji_shape_find(t1, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+        t2 = font_usgaiji_shape_find(t1, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
         t3 = in_ecx;
         t4 = machine_edx;
         eax = t2;

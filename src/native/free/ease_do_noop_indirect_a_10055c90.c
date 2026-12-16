@@ -47,14 +47,14 @@ double d1;
     default: break;
     }
 E_10055c90:
-    if (!((XI_GLOBAL(uint32_t, 0x1047bc98u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x1047bc98u)) & 1u))
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bc98u)));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bc98u)));
 E_10055c9f:
         xi_st32(pnx_sp0 + (-88), (uint32_t)(0x10055e90u));
         XI_GLOBAL(uint32_t, 0x1047bc9cu) = (uint32_t)(0u);
 ;
-        XI_GLOBAL(uint32_t, 0x1047bc98u) = (uint8_t)((uint8_t)(ecx | 1u));
+        XI_GLOBAL(uint8_t, 0x1047bc98u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
         XI_GLOBAL(uint32_t, 0x1047bca0u) = (uint32_t)(0xbf800000u);
 ;

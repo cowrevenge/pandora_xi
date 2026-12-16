@@ -14,9 +14,9 @@ const uint32_t result = (in_eax & 0xFFFFFF00u) | (param & 0xFFu);
         const uint32_t p1 = 0x1057825cu;
         xi_st8(XI_PTR(unsigned char *, p1) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, p1) + (0)) | 2u)));
 
-        XI_GLOBAL(uint32_t, 0x10578260u) = (uint8_t)((uint8_t)param);
+        XI_GLOBAL(uint8_t, 0x10578260u) = (uint8_t)((uint8_t)param);
 ;
-        XI_GLOBAL(uint32_t, 0x105782AAu) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x105782AAu) = (uint8_t)(1u);
 ;
     }
 

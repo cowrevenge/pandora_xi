@@ -44,7 +44,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (((XI_GLOBAL(uint32_t, 0x1099b0d8u)) & 8u) == 0u)
+    if (((XI_GLOBAL(uint8_t, 0x1099b0d8u)) & 8u) == 0u)
     {
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
@@ -52,7 +52,7 @@ uint32_t eax;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1099b0d8u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1099b0d8u));
         esi = arg_0x4;
         *out_eax = eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);

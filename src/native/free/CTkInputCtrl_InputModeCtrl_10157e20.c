@@ -86,8 +86,8 @@ E_10157e20:
     if (xi_ld8(self + (84)) != 0u) goto L_10157f91;
     eax = (in_eax & 0xffffff00u) | xi_ld8(self + (84));
 E_10157e2e:
-    if ((XI_GLOBAL(uint32_t, 0x10482f18u)) != 0u) goto L_10157f91;
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f18u));
+    if ((XI_GLOBAL(uint8_t, 0x10482f18u)) != 0u) goto L_10157f91;
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f18u));
 E_10157e3b:
     if (xi_ld16(self + (104)) != 0u)
     {

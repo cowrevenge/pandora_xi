@@ -10,6 +10,7 @@
 #include "YkWndPartyLeader_ConfirmChange_10204e50.h"
 #include "YkWndPartyMember_OnOK_10205280.h"
 #include "YkWndParty_Search_10204c60.h"
+#include "call_gcGroupBreakupSet_stub_10205010.h"
 #include "party_menu_ask_kick_10204fe0.h"
 #include "party_menu_ask_leader_change_10205040.h"
 #include "party_menu_open_name_search_10204ed0.h"
@@ -234,7 +235,7 @@ E_10205f54:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x10205010u)();
+    t16 = (call_gcGroupBreakupSet_stub(0u, eax, edx), 0u);
     t17 = machine_edx;
     eax = t16;
     edx = t17;
@@ -314,7 +315,7 @@ E_10205fad:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = party_menu_open_name_search(eax, 0u, 0u, edx, 0u);
+    t2 = party_menu_open_name_search(eax, 0u, 0u, 0u, 0u, edx, 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

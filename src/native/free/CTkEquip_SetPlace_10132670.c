@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10132670.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_SetPlace_10132670.h"
+#include "CTkEquip_do_MapChar_101c8730.h"
 
 uint32_t CTkEquip_SetPlace(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -36,9 +41,9 @@ E_10132670:
         goto L_101326b7;
     }
 E_1013267b:
-    if ((int8_t)(XI_GLOBAL(uint32_t, 0x1036f7aau)) < 0)
+    if ((int8_t)(XI_GLOBAL(uint8_t, 0x1036f7aau)) < 0)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036f7aau));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036f7aau));
         goto L_101326b7;
     }
 E_10132686:
@@ -57,7 +62,7 @@ E_1013268b:
     t4 = in_ecx;
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c8730u)(arg1, t3, 0u);
+    t6 = CTkEquip_do_MapChar(0u, XI_CAST(unsigned char *, in_ecx), arg1, t3, 0u, in_ecx, edi, t5, esi, in_ebx, edi, t5, esi, t3, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
     t7 = machine_edx;
     if (t6 == 0u) goto L_101326c0;
     eax = t6;

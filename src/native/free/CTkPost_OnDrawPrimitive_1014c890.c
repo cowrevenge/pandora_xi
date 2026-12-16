@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPost_OnDrawPrimitive_1014c890.h"
 #include "CTkItemData_IsLoaded_1015bd70.h"
+#include "CTkItemInfo_CTkItemInfo_do_reset_state_1013e200.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMoney_DrawMoneyStringRA_10140910.h"
 #include "CTkPost_draw_title_1014dc80.h"
@@ -207,7 +208,7 @@ E_1014c9a5:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e200u)(0u, 0u, 0u, 0u);
+        t12 = (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 0u, 0u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10578204u)), &pnx_callee_eax), 0u);
         t13 = machine_edx;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
         eax = t12;
@@ -227,7 +228,7 @@ E_1014c977:
         *out_eax = eax;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e200u)(t8, ebx + 0x2cu, 0u, 0u);
+        t9 = (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), t8, ebx + 0x2cu, 0u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10578204u)), &pnx_callee_eax), 0u);
         t10 = machine_edx;
         if (xi_ld16(XI_PTR(unsigned char *, ebx) + (32)) != 0xffffu)
         {

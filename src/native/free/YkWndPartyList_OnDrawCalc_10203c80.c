@@ -15,6 +15,7 @@
 #include "YkWndPartyList_any_row_flagged_10201ed0.h"
 #include "YkWndPartyList_fn_102034a0_102034a0.h"
 #include "YkWndPartyList_update_mouse_hover_10203fe0.h"
+#include "menu_fep_fn_1011ba40_1011ba40.h"
 #include "menu_raid2_fn_101cc550_101cc550.h"
 
 void YkWndPartyList_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
@@ -130,7 +131,7 @@ uint32_t eax;
     return;
 L_10203caa: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    t3 = (XI_GLOBAL(uint32_t, 0x106643a3u));
+    t3 = (XI_GLOBAL(uint8_t, 0x106643a3u));
     t4 = (XI_GLOBAL(uint32_t, 0x10664394u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
     (YkPartyListBaseSubA_OnInitialUpdatePrimitive_shared_step(), 0u);
@@ -197,7 +198,7 @@ L_10203d41: ;
         *out_edx = edx;
         t31 = (XI_GLOBAL(uint32_t, 0x105781a8u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t32 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+        t32 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t31), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
         t33 = in_ecx;
         t34 = machine_edx;
         if ((uint8_t)t32 != 0u)
@@ -210,7 +211,7 @@ L_10203d41: ;
         *out_edx = edx;
         t35 = (XI_GLOBAL(uint32_t, 0x106627a0u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t36 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+        t36 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t35), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
         t37 = in_ecx;
         t38 = machine_edx;
         if ((uint8_t)t36 != 0u)
@@ -223,7 +224,7 @@ L_10203d41: ;
         *out_edx = edx;
         t39 = (XI_GLOBAL(uint32_t, 0x106627a4u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t40 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+        t40 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t39), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
         t41 = in_ecx;
         t42 = machine_edx;
         if ((uint8_t)t40 != 0u)
@@ -392,13 +393,13 @@ L_10203f79: ;
     XI_GLOBAL(uint32_t, 0x106643e0u) = (uint32_t)(0u);
 ;
 L_10203f7f: ;
-    if (ebp != (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x106643a3u)))
+    if (ebp != (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x106643a3u)))
     {
-        eax = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x106643a3u));
+        eax = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x106643a3u));
         ecx = (XI_GLOBAL(uint32_t, 0x10664394u));
         goto L_10203f96;
     }
-    eax = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x106643a3u));
+    eax = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x106643a3u));
     ecx = (XI_GLOBAL(uint32_t, 0x10664394u));
     if (loc_4 == ecx) goto L_10203fb3;
 L_10203f96: ;
@@ -483,8 +484,8 @@ L_10203d0e: ;
     loc_18 = 1u;
     goto L_10203d31;
 L_10203d1b: ;
-    if ((XI_GLOBAL(uint32_t, 0x106643a2u)) == 0xfu) goto L_10203d2e;
-    ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106643a2u));
+    if ((XI_GLOBAL(uint8_t, 0x106643a2u)) == 0xfu) goto L_10203d2e;
+    ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106643a2u));
     if (esi != (uint8_t)ecx)
     {
         edx = (uint8_t)ecx;
@@ -496,11 +497,11 @@ L_10203d2e: ;
     loc_18 = 2u;
     goto L_10203d31;
 L_10203ea8: ;
-    if ((XI_GLOBAL(uint32_t, 0x106643a1u)) != 0xfu)
+    if ((XI_GLOBAL(uint8_t, 0x106643a1u)) != 0xfu)
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t51 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+        t51 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x106643acu))), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
         t52 = machine_edx;
         if ((uint8_t)t51 != 0u)
         {
@@ -516,11 +517,11 @@ L_10203ea8: ;
             edx = t53;
         }
     }
-    if ((XI_GLOBAL(uint32_t, 0x106643a2u)) != 0xfu)
+    if ((XI_GLOBAL(uint8_t, 0x106643a2u)) != 0xfu)
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t54 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+        t54 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x106643b0u))), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
         t55 = machine_edx;
         if ((uint8_t)t54 != 0u)
         {

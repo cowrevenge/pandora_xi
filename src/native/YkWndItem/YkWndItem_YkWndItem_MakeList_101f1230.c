@@ -2,8 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItem_YkWndItem_MakeList_101f1230.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkEquip_do_ResetState_1015a680.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
+#include "FaqHelp_Rebuild_1021c7e0.h"
+#include "KmItem_KmItem_read_members_for_YkWndItem_MakeList_1021ccb0.h"
 #include "YkWindows_Return8_101effd0.h"
 #include "YkWndItem_YkWndItem_free_list_101f1100.h"
 #include "YkWndItem_container_string_id_101effe0.h"
@@ -17,6 +20,8 @@
 void YkWndItem_YkWndItem_MakeList(uint32_t pnx_entry, struct YkWndItem *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -501,7 +506,7 @@ E_101f1463:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-        t51 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021c7e0u)(0u, 1u, 0x12u, 0u);
+        t51 = FaqHelp_Rebuild(0u, XI_CAST(unsigned char *, ecx), 0u, 1u, 0x12u, 0u, in_df, eax, ebp, ebx, ecx, edi, edx, in_esi, ebp, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t52 = machine_edx;
         eax = t51;
         edx = t52;
@@ -543,7 +548,7 @@ E_101f12ed:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-    t20 = ((uint32_t (*)(void))(uintptr_t)0x1021ccb0u)();
+    t20 = KmItem_KmItem_read_members_for_YkWndItem_MakeList(XI_CAST(struct KmItem *, (XI_GLOBAL(uint32_t, 0x10666e38u))));
     t21 = machine_edx;
     eax = t20;
     edx = t21;
@@ -770,7 +775,7 @@ E_101f1597:
     *out_eax = eax;
     *out_ecx = (ecx & 0xffffff00u) | (uint8_t)(t70 + 1u);
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-56)));
-    t71 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015a680u)(xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), xi_ld32(pnx_sp0 + (-60)));
+    t71 = CTkEquip_do_ResetState(xi_ld32(pnx_sp0 + (-68)), in_eax, in_ecx, edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t72 = in_ecx;
     t73 = machine_edx;
     eax = t71;

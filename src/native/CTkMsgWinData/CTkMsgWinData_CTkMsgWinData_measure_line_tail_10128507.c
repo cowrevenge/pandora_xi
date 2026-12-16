@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMsgWinData_CTkMsgWinData_measure_line_tail_10128507.h"
 #include "char_is_double_byte_lead_1011da80.h"
+#include "font_decode_char_1011d940.h"
 
 uint32_t CTkMsgWinData_CTkMsgWinData_measure_line_tail(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -178,7 +181,7 @@ E_101285bd:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-            t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d940u)(esi);
+            t7 = font_decode_char(XI_CAST(unsigned char *, esi), esi, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
             t8 = machine_edx;
             edx = t8;
             edi = eax;

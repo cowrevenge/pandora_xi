@@ -22,7 +22,7 @@ double d2;
         goto L_1008e466;
     }
     eax = (self->field_0x120);
-    if ((XI_GLOBAL(uint32_t, 0x104807f5u)) == 0u) goto L_1008e466;
+    if ((XI_GLOBAL(uint8_t, 0x104807f5u)) == 0u) goto L_1008e466;
     if ((eax >> 8u & 2u) == 0u) goto L_1008e4a1;
     t1 = (self->field_0xa0);
     d2 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (self->field_0xd4)) + (608))) + (364)) * (double)(XI_GLOBAL(uint32_t, 0x10329a34u)));

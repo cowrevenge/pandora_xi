@@ -5,14 +5,17 @@
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "NT_NT_SYS_getWorldNameForKita_100db7b0.h"
 #include "NetCellFont_GetRecordWordFwd_100db780.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
 #include "YkWndMessage_OnKeyDown_inner_step_100f71b0.h"
 #include "YkWndMessage_OnKeyDown_inner_step_a_100f70a0.h"
 #include "YkWndMessage_OnKeyDown_inner_step_b_100f7060.h"
 #include "YkWndMessage_OnKeyDown_step_gcPMsgReplyFriendAcceptAndRequest4_100f7340.h"
+#include "YkWndMessage_YkWndMessage_SaveInputString_101feec0.h"
 #include "fn_10312031_10312031.h"
 #include "gcPMsgSendFriendRequest_100f6fe0.h"
 #include "gcPMsgSendKnockMessage2_100f7130.h"
 #include "gcPMsgSendKnockMessage_100f70e0.h"
+#include "pol_viewer_api_slot_10bc_1031120e.h"
 
 void YkWndMessage_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -229,7 +232,7 @@ E_101ff40b:
     xi_st32(pnx_sp0 + (-340), (uint32_t)(1u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-400), xi_ld32(pnx_sp0 + (-336)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101feec0u)(1u);
+    (YkWndMessage_YkWndMessage_SaveInputString((struct YkWndMessage *)(uintptr_t)(uintptr_t)(self), 1u, (uint32_t)(int16_t)arg1 - 3u, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     ecx = t15;
@@ -336,7 +339,7 @@ E_101ff775:
             edx = t87;
         }
 E_101ff77f:
-        XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
 ;
     }
 E_101ff786:
@@ -677,7 +680,7 @@ E_101ff7a1:
     xi_st32(pnx_sp0 + (-340), (uint32_t)(1u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (360), xi_ld32(pnx_sp0 + (-336)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(1u);
+    t13 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 1u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t14 = machine_edx;
     eax = t13;
     edx = t14;
@@ -693,7 +696,7 @@ E_101ff7ba:
     xi_st32(pnx_sp0 + (-340), (uint32_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (336), xi_ld32(pnx_sp0 + (-336)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101feec0u)(0u);
+    t11 = (uint32_t)(uintptr_t)((YkWndMessage_YkWndMessage_SaveInputString((struct YkWndMessage *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(int16_t)arg1 - 3u, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t12 = machine_edx;
     eax = t11;
     edx = t12;
@@ -719,7 +722,7 @@ E_101ff7de:
     xi_st32(pnx_sp0 + (-340), (uint32_t)(4u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (336), xi_ld32(pnx_sp0 + (-336)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(4u);
+    t9 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 4u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t10 = machine_edx;
     eax = t9;
     edx = t10;
@@ -735,7 +738,7 @@ E_101ff7f7:
     xi_st32(pnx_sp0 + (-340), (uint32_t)(5u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (336), xi_ld32(pnx_sp0 + (-336)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(5u);
+    t7 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 5u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t8 = machine_edx;
     eax = t7;
     edx = t8;
@@ -751,7 +754,7 @@ E_101ff810:
     xi_st32(pnx_sp0 + (-340), (uint32_t)(3u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (336), xi_ld32(pnx_sp0 + (-336)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(3u);
+    t5 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 3u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t6 = machine_edx;
     eax = t5;
     edx = t6;

@@ -13,12 +13,12 @@ uint32_t eax;
     {
         eax = arg1;
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0)));
-        edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103d0240u));
+        edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103d0240u));
         goto L_10318058;
     }
     eax = arg1;
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0)));
-    edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103d0240u));
+    edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103d0240u));
 L_1031804c: ;
     if ((uint8_t)ecx == (uint8_t)edx) goto L_10318058;
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) != 0u)

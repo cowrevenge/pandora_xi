@@ -4,6 +4,6 @@
 
 void frame_set_skip_draw_flag(uint32_t param)
 {
-XI_GLOBAL(uint32_t, 0x104569C5u) = (uint8_t)((uint8_t)param);
+XI_GLOBAL(uint8_t, 0x104569C5u) = (uint8_t)((uint8_t)param);
 ;
 }

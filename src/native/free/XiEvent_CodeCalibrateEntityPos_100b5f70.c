@@ -162,7 +162,7 @@ E_100b5fc1:
                 {
                     esi = t5;
 E_100b606d:
-                    if (ebp != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+                    if (ebp != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
                     {
 E_100b60ca:
                         t24 = xi_ld32(XI_PTR(unsigned char *, esi) + (328));

@@ -146,9 +146,9 @@ L_10147f4d: ;
         {
             eax = t13;
             edx = t15;
-            t16 = (XI_GLOBAL(uint32_t, 0x10485640u));
+            t16 = (XI_GLOBAL(uint8_t, 0x10485640u));
             xi_st8(self + (21), (uint8_t)((uint8_t)t16));
-            t17 = (XI_GLOBAL(uint32_t, 0x10485642u));
+            t17 = (XI_GLOBAL(uint8_t, 0x10485642u));
             xi_st8(self + (22), (uint8_t)((uint8_t)t17));
             eax = (eax & 0xffffff00u) | t17;
             edx = (edx & 0xffffff00u) | t16;

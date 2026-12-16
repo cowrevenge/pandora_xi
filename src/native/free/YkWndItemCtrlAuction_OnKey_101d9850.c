@@ -14,7 +14,7 @@
 #include "YkWndItem_Close_101f2600.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void YkWndItemCtrlAuction_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndItemCtrlAuction_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -338,7 +338,7 @@ E_101d997b:
     xi_st32(pnx_sp0 + (-160), (uint32_t)(t37));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-148)));
-    (YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(0u, t37, t36, t35, ebx, t35, t35, &pnx_callee_ebx), 0u);
+    (YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(0u, t37, t36, t35, in_df, in_ebp, ebx, in_edi, t35, esi, t35, &pnx_callee_ebx), 0u);
     t38 = in_ecx;
     t39 = machine_edx;
     xi_st8(self + (4), (uint8_t)(1u));

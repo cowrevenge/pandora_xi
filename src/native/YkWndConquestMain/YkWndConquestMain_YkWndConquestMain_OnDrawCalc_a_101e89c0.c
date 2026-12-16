@@ -181,7 +181,7 @@ L_101e8a0d: ;
         ecx = t22;
 L_101e8a69: ;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
-        t24 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
+        t24 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(t24));
         d25 = xi_fr(pnx_fcw, (double)(int32_t)t24 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
         xi_fpush(pnx_st, pnx_top, d25);

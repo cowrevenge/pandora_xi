@@ -2,19 +2,28 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdParseTextureTag_1029d3e0.h"
 #include "SqmdModel_AppendPairFlagged_1027a240.h"
+#include "SqmdModel_in_file_sqmdModel_c_10279910.h"
 #include "SqmdModel_in_file_sqmdModel_d_1027a310.h"
+#include "sqParserIsDelimiter_102afbc0.h"
 #include "sqScript_TokenEquals_1028a170.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmdModel_ptr_list_append_102799e0.h"
 #include "sqmdParseFloat_102afce0.h"
+#include "sqmdParseInt_102afcb0.h"
 #include "sqmdParseShapeTag_do_mdlview_printf_to_output_1028a280.h"
 #include "sqmdParseShapeTag_return_constant_helper_102afdf0.h"
+#include "sqmdParseTextureTag_in_file_sqmdModel_10279470.h"
+#include "sqrdTextureFind_10298cb0.h"
 #include "sqrdTextureNew_10298b50.h"
 
-uint32_t sqmdParseTextureTag(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqmdParseTextureTag(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[636];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 596;
@@ -170,7 +179,7 @@ E_1029d3e0:
     xi_st32(pnx_sp0 + (-532), (uint32_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-524));
     xi_st32(pnx_sp0 + (-568), xi_ld32(pnx_sp0 + (-540)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-524)));
+    t1 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-524)), in_eax, &pnx_callee_eax);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u)
@@ -251,7 +260,7 @@ E_1029d483:
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528));
     xi_st32(pnx_sp0 + (556), xi_ld32(pnx_sp0 + (-540)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)));
+    t18 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)), in_eax, &pnx_callee_eax);
     t19 = in_ecx;
     t20 = machine_edx;
     if ((uint8_t)t18 != 0u)
@@ -306,7 +315,7 @@ E_1029d4df:
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-532))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-540)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-532)));
+    t30 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-532)), in_eax, &pnx_callee_eax);
     t31 = in_ecx;
     t32 = machine_edx;
     if ((uint8_t)t30 != 0u)
@@ -387,7 +396,7 @@ E_1029d521:
     edx = t50;
     edi = t38;
 E_1029d55c:
-    if ((XI_GLOBAL(uint32_t, 0x109a2795u)) == 0u) goto L_1029d572;
+    if ((XI_GLOBAL(uint8_t, 0x109a2795u)) == 0u) goto L_1029d572;
 E_1029d565:
     t51 = (xi_ld32(XI_PTR(unsigned char *, edi) + (32)) & 0xffffff00u) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (32)) | 8u);
     xi_st32(XI_PTR(unsigned char *, edi) + (32), (uint32_t)(t51));
@@ -401,7 +410,7 @@ E_1029d6b6:
     xi_st32(pnx_sp0 + (-556), (uint32_t)(arg1));
     *out_edx = t92;
     xi_st32(pnx_sp0 + (552), xi_ld32(pnx_sp0 + (-540)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102799e0u)(arg1, t93, 0u, t92);
+    (sqmdModel_ptr_list_append(XI_CAST(unsigned char *, ecx), arg1, t93, 0u, t92, eax, 0u, 0u, ecx, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t94 = in_ecx;
     t95 = machine_edx;
     if (xi_ld32(pnx_sp0 + (-532)) == 0u)
@@ -423,7 +432,7 @@ E_1029d6d2:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-540)));
-        t97 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279910u)(arg1, eax, 0u, t96);
+        t97 = (SqmdModel_in_file_sqmdModel_c(XI_CAST(unsigned char *, t96), arg1, eax, 0u, t96, eax, 0u, 0u, t96, edx, 0u, edx, &pnx_callee_edx), 0u);
         t98 = in_ecx;
         t99 = machine_edx;
         eax = t97;
@@ -436,7 +445,7 @@ E_1029d6e2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-528)));
-    t100 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279470u)(arg1, edi, xi_ld32(pnx_sp0 + (-540)), xi_ld32(pnx_sp0 + (-536)), xi_ld32(pnx_sp0 + (-532)));
+    t100 = (sqmdParseTextureTag_in_file_sqmdModel(XI_CAST(unsigned char *, ecx), arg1, edi, eax, 0u, edi, edx, 0u, edx, &pnx_callee_edx), 0u);
     t101 = in_ecx;
     t102 = machine_edx;
     xi_st32(pnx_sp0 + (-552), (uint32_t)(edi));
@@ -456,7 +465,7 @@ E_1029d572:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (544), xi_ld32(pnx_sp0 + (-540)));
-    t52 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10298cb0u)(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)));
+    t52 = sqrdTextureFind(0u, XI_CAST(unsigned char *, ecx), edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), in_df, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t53 = in_ecx;
     t54 = machine_edx;
     if (t52 == 0u)
@@ -532,7 +541,7 @@ E_1029d604:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-540)));
-    t69 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afcb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)));
+    t69 = sqmdParseInt((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), &pnx_callee_st, &pnx_callee_top, 0u);
     t70 = in_ecx;
     t71 = machine_edx;
     if ((uint8_t)t69 != 0u)
@@ -607,7 +616,7 @@ E_1029d657:
     return t83 & 0xffffff00u;
 L_1029d688: ;
 E_1029d688:
-    if ((XI_GLOBAL(uint32_t, 0x109a2795u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109a2795u)) == 0u)
     {
 E_1029d6a2:
         t88 = xi_ld32(pnx_sp0 + (-520));
@@ -624,7 +633,7 @@ E_1029d6a2:
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x109a2795u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x109a2795u));
 E_1029d691:
         *out_eax = eax;
         *out_ecx = ecx;

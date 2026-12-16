@@ -4,6 +4,7 @@
 #include "CTkEquipBase_moveCursor_10131810.h"
 #include "CTkEquip_CloseEquip_101332d0.h"
 #include "CTkEquip_SetEquip_10132b90.h"
+#include "CTkEquip_do_moveCursor_10131840.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "FaqHelp_Rebuild_1021c7e0.h"
 #include "YkWndItemCtrlEquip_select_slot_for_item_101316a0.h"
@@ -506,7 +507,7 @@ E_10132503:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131840u)(ecx);
+    t21 = (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, ecx), ecx, eax, ecx, edx, zf, &pnx_callee_eax), 0u);
     t22 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -526,7 +527,7 @@ E_1013251a:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131840u)(ecx);
+    t2 = (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, ecx), ecx, eax, ecx, edx, zf, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

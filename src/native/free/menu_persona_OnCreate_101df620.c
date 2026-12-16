@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_persona_OnCreate_101df620.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper_101df130.h"
 #include "Scene_GetTableValue_1025b580.h"
+#include "YkCommon_Init_101c8260.h"
 #include "file_buffer_alloc_and_read_101c8290.h"
 #include "file_read_whole_now_101c8380.h"
 #include "get_font_by_index_101c8c30.h"
@@ -12,6 +14,7 @@ void menu_persona_OnCreate(unsigned char *self, uint32_t in_eax, uint32_t in_ebp
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -51,7 +54,7 @@ L_101df626: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101df130u)(t1);
+    t2 = KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(XI_CAST(unsigned char *, t1), t1, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     xi_st8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) + 0x60u), (uint8_t)((uint8_t)t2));
@@ -87,7 +90,7 @@ L_101df626: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t7 = ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
+            t7 = (YkCommon_Init(eax, eax, 0u, 0u, eax, edi, edx, 0u, &pnx_callee_eax), 0u);
             t8 = machine_edx;
             eax = t7;
             edx = t8;

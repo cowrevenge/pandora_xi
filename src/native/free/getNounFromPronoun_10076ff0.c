@@ -9,6 +9,7 @@
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "FsTextInput_convertToString_101b7280.h"
+#include "FsWordCategory_do_GetCell_10223a90.h"
 #include "GetMonsterName_1008a8e0.h"
 #include "KaCompass_SearchNearestYell_1021f030.h"
 #include "KaMenuMagicGetRecastTime_1022b2f0.h"
@@ -418,7 +419,7 @@ E_1007705f:
     if ((uint8_t)arg2 != 0u) goto L_10077077;
     eax = (eax & 0xffffff00u) | (uint8_t)arg2;
 E_1007706a:
-    if ((XI_GLOBAL(uint32_t, 0x1047d495u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d495u)) == 0u)
     {
         ebp = 0u;
         goto L_100778c1;
@@ -820,7 +821,7 @@ E_1007736c:
     eax = t83;
     ecx = t84;
 E_1007737e:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         ebp = 0u;
         goto L_100778c1;
@@ -859,7 +860,7 @@ E_10077399:
     }
     eax = t81;
 E_100773ab:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         ebp = 0u;
         goto L_100778c1;
@@ -930,16 +931,16 @@ E_10077416:
     return 0x1047d360u;
 L_10077440: ;
 E_10077440:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         ebp = 0u;
         goto L_100778c1;
     }
 E_1007744d:
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) == 0u) goto L_100774ae;
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485642u));
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) == 0u) goto L_100774ae;
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485642u));
 E_10077458:
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-344), (uint32_t)((XI_GLOBAL(uint32_t, 0x10485643u))));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-344), (uint32_t)((XI_GLOBAL(uint8_t, 0x10485643u))));
     xi_st32(pnx_sp0 + (-348), (uint32_t)((uint8_t)eax));
     xi_st32(pnx_sp0 + (-352), (uint32_t)(2u));
     *out_eax = eax;
@@ -1004,7 +1005,7 @@ E_10077505:
     return 0x1047d360u;
 L_100774be: ;
 E_100774be:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         ebp = 0u;
         goto L_100778c1;
@@ -1021,36 +1022,36 @@ E_100774cb:
     goto L_10077505;
 L_100774dd: ;
 E_100774dd:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         ebp = 0u;
         goto L_100778c1;
     }
 E_100774ea:
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) == 0u)
     {
         ebp = 0u;
         goto L_100778c1;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485642u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485642u));
 E_100774f7:
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-344), (uint32_t)((XI_GLOBAL(uint32_t, 0x10485643u))));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-344), (uint32_t)((XI_GLOBAL(uint8_t, 0x10485643u))));
     xi_st32(pnx_sp0 + (-348), (uint32_t)((uint8_t)eax));
     ecx = (uint8_t)eax;
-    edx = (XI_GLOBAL(uint32_t, 0x10485643u));
+    edx = (XI_GLOBAL(uint8_t, 0x10485643u));
     loc_15c = (uint8_t)eax;
-    loc_158 = (XI_GLOBAL(uint32_t, 0x10485643u));
+    loc_158 = (XI_GLOBAL(uint8_t, 0x10485643u));
     goto L_10077505;
 L_10077534: ;
 E_10077534:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
     {
         ebp = 0u;
         goto L_100778c1;
     }
 E_10077541:
     eax = (uint16_t)(XI_GLOBAL(uint32_t, 0x10485644u));
-    edx = (XI_GLOBAL(uint32_t, 0x10485646u));
+    edx = (XI_GLOBAL(uint16_t, 0x10485646u));
     goto L_10077554;
 L_1007757a: ;
 E_1007757a:
@@ -1335,7 +1336,7 @@ E_10077742:
     *out_ebx = in_ebx;
     *out_ecx = t33;
     *out_edx = t34;
-    t35 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223a90u)(xi_ld32(pnx_sp0 + (-344)));
+    t35 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-344))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-344))), esi);
     t36 = in_ecx;
     t37 = machine_edx;
     eax = t35;

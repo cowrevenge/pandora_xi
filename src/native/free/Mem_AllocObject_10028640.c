@@ -17,16 +17,16 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x10456fa8u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x10456fa8u)) & 1u)
     {
         edx = in_edx;
     }
     else
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10456fa8u)));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456fa8u)));
         XI_GLOBAL(uint32_t, 0x10456facu) = (uint32_t)(0x103299f0u);
 ;
-        XI_GLOBAL(uint32_t, 0x10456fa8u) = (uint8_t)((uint8_t)(ecx | 1u));
+        XI_GLOBAL(uint8_t, 0x10456fa8u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(ecx | 1u);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

@@ -37,13 +37,13 @@ uint32_t eax;
     default: break;
     }
 E_101e4380:
-    XI_GLOBAL(uint32_t, 0x10663514u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10663514u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x10663518u) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x1066351cu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1066351cu) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x1066351du) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1066351du) = (uint8_t)(0u);
 ;
     if ((self->field_0x6c) == 0u)
     {

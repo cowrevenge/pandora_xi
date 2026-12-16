@@ -76,9 +76,9 @@ E_101d95c6:
             auction_send_bid(eax, arg1, t3, (XI_GLOBAL(uint32_t, 0x10663460u)), eax, in_ecx, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t4 = machine_edx;
             t5 = (XI_GLOBAL(uint32_t, 0x105781f8u));
-            XI_GLOBAL(uint32_t, 0x1066344eu) = (uint8_t)(1u);
+            XI_GLOBAL(uint8_t, 0x1066344eu) = (uint8_t)(1u);
 ;
-            XI_GLOBAL(uint32_t, 0x1066344du) = (uint8_t)(0u);
+            XI_GLOBAL(uint8_t, 0x1066344du) = (uint8_t)(0u);
 ;
             if (t5 == 0u)
             {

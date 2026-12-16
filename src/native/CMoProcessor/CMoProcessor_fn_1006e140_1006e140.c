@@ -17,16 +17,16 @@ double d2;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x1047cf32u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047cf32u)) & 1u)
     {
         edx = in_edx;
     }
     else
     {
-        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047cf32u));
+        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047cf32u));
         XI_GLOBAL(uint32_t, 0x1047cb30u) = (uint32_t)(0x3f800000u);
 ;
-        XI_GLOBAL(uint32_t, 0x1047cf32u) = (uint8_t)((uint8_t)(ecx | 1u));
+        XI_GLOBAL(uint8_t, 0x1047cf32u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
         XI_GLOBAL(uint32_t, 0x1047cb34u) = (uint32_t)(0u);
 ;

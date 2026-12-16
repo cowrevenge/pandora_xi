@@ -295,14 +295,14 @@ E_1007a3be:
     loc_1c = xi_ld32(pnx_sp0 + (-28));
 L_1007a3c6: ;
 E_1007a3c6:
-    if ((XI_GLOBAL(uint32_t, 0x1047d3feu)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d3feu)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d3feu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d3feu));
         edi = 0u;
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d3feu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d3feu));
 E_1007a3d1:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
         *out_edx = edx;

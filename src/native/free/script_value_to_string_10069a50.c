@@ -36,7 +36,7 @@ L_10069a7a: ;
     fn_10312031(0x1047bf64u, XI_CAST(unsigned char *, 0x10353bacu), (uint32_t)(uintptr_t)(cow_dlo((double)xi_ldf32(self + (0)))), (uint32_t)(uintptr_t)(cow_dhi((double)xi_ldf32(self + (0)))), eax, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     return 0x1047bf64u;
 L_10069a9a: ;
-    XI_GLOBAL(uint32_t, 0x1047bf64u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047bf64u) = (uint8_t)(0u);
 ;
     return 0x1047bf64u;
 L_10069aa7: ;

@@ -22,9 +22,9 @@ E_10017630:
     eax = t1;
     ecx = t2;
 E_1001763c:
-    XI_GLOBAL(uint32_t, 0x10456a50u) = (uint8_t)((uint8_t)((XI_GLOBAL(uint32_t, 0x10456a50u)) + 1u));
+    XI_GLOBAL(uint8_t, 0x10456a50u) = (uint8_t)((uint8_t)((XI_GLOBAL(uint8_t, 0x10456a50u)) + 1u));
 ;
-    XI_GLOBAL(uint32_t, 0x10456a51u) = (uint8_t)((uint8_t)arg2);
+    XI_GLOBAL(uint8_t, 0x10456a51u) = (uint8_t)((uint8_t)arg2);
 ;
     return;
 }

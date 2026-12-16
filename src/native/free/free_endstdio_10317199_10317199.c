@@ -41,7 +41,7 @@ uint32_t eax;
     t1 = (uint32_t)(uintptr_t)((free_flushall_103188a1((uint32_t)(uintptr_t)(self), eax, in_edx), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x109b26fcu)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x109b26fcu)) == 0u)
     {
         eax = t1;
         edx = t3;

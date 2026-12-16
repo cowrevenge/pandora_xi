@@ -4,6 +4,6 @@
 
 uint32_t EventStartWait_get_global_helper()
 {
-return (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x10487fc8u));
+return (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10487fc8u));
     return 0u;
 }

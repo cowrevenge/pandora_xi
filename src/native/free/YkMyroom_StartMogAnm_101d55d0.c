@@ -49,7 +49,7 @@ uint32_t eax;
     if (arg1 != 1u) goto L_101d567c;
     xi_st32(self + (64), (uint32_t)(2u));
     xi_st32(self + (60), (uint32_t)(0xb4u));
-    XI_GLOBAL(uint32_t, 0x10482f18u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(1u);
 ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     (YkMyroom_set_moogle_flag(0u, edx, edx, &pnx_callee_edx), 0u);
@@ -74,7 +74,7 @@ L_101d560b: ;
         ecx = t4;
         edx = t5;
     }
-    XI_GLOBAL(uint32_t, 0x10482f18u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(1u);
 ;
     *out_eax = eax;
     *out_ecx = ecx;

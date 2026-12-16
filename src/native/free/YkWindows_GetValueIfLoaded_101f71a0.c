@@ -4,7 +4,7 @@
 
 uint32_t YkWindows_GetValueIfLoaded()
 {
-const uint8_t byte = (uint8_t)(XI_GLOBAL(uint32_t, 0x106637A8u));
+const uint8_t byte = (uint8_t)(XI_GLOBAL(uint8_t, 0x106637A8u));
     const uint32_t value = (XI_GLOBAL(uint32_t, 0x106637E0u));
     return (byte != 0u) ? value : 0u;
     return 0u;

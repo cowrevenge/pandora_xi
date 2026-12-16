@@ -396,7 +396,7 @@ E_10134921:
 E_10134929:
     XI_GLOBAL(uint32_t, 0x105781c4u) = (uint32_t)(eax);
 ;
-    XI_GLOBAL(uint32_t, 0x105781c0u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x105781c0u) = (uint8_t)(0u);
 ;
     goto L_10134935;
 L_1013495e: ;
@@ -421,7 +421,7 @@ E_1013496f:
 E_10134977:
     XI_GLOBAL(uint32_t, 0x105781c4u) = (uint32_t)(eax);
 ;
-    XI_GLOBAL(uint32_t, 0x105781c0u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x105781c0u) = (uint8_t)(0u);
 ;
 L_10134983: ;
 E_10134983:

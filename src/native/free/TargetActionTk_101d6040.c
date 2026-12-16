@@ -100,12 +100,12 @@ E_101d604f:
     edx = xi_ld32(XI_PTR(unsigned char *, t2) + (56));
     ebx = (in_ebx & 0xffffff00u) | (uint8_t)t1;
 E_101d6065:
-    if ((XI_GLOBAL(uint32_t, 0x106631d0u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x106631d0u)) == 0u)
     {
-        eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106631d0u));
+        eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106631d0u));
         goto L_101d6072;
     }
-    eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106631d0u));
+    eax = (arg1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106631d0u));
 E_101d606e:
     *out_ebx = in_ebx;
     *out_edx = edx;

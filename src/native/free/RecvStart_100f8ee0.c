@@ -150,7 +150,7 @@ E_100f8f86:
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-124)));
     t17 = fn_10312090(0x104df910u, edi, 0x10u, t14, machine_edx, &pnx_callee_edx);
     t18 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x104df91fu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x104df91fu) = (uint8_t)(0u);
 ;
     *out_esi = in_esi;
     *out_edi = in_edi;

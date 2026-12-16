@@ -26,7 +26,7 @@ double d4;
     t3 = (ntGameTimeGet(0u, 0u, 0u, &pnx_callee_eax), 0u);
     d4 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
     t5 = arg_0xc;
-    XI_GLOBAL(uint32_t, 0x1065ca28u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1065ca28u) = (uint8_t)(1u);
 ;
     arg_0xc = (uint32_t)(t3 - arg1);
     XI_GLOBAL(uint32_t, 0x10376ff0u) = (float)xi_fr(pnx_fcw, d4 / (double)(int32_t)t5);

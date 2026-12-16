@@ -6,6 +6,9 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndTrack_MakeList_inner_step_101fb390.h"
+#include "YkWndTrack_MakeList_step_world_to_map_pos_101fb440.h"
+#include "YkWndTrack_YkWndTrack_GetCurEntry_101fb400.h"
+#include "YkWndTrack_YkWndTrack_free_lists_101fb330.h"
 #include "gcTrackingListNum_100f94b0.h"
 #include "gcTrackingList_100f9480.h"
 #include "item_list_row_reset_colors_101f4af0.h"
@@ -14,6 +17,8 @@ void YkWndTrack_MakeList(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, 
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -81,7 +86,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(void))(uintptr_t)0x101fb330u)();
+    (YkWndTrack_YkWndTrack_free_lists((struct YkWndTrack *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     *out_edx = t2;
@@ -252,7 +257,7 @@ L_101fb62a: ;
                 t36 = (t35 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp) + (4));
                 *out_edx = t36;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t37 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101fb440u)(esi + 6u, esi + 8u, t36, t35);
+    t37 = (uint32_t)(uintptr_t)(YkWndTrack_MakeList_step_world_to_map_pos(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi + 6u, esi + 8u, t36, t35, (uint32_t)(uintptr_t)(self), t35, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax));
                 t38 = in_ecx;
                 t39 = machine_edx;
                 if ((uint8_t)t37 == 0u)
@@ -313,7 +318,7 @@ L_101fb6c0: ;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), t49, t48, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t50 = machine_edx;
-    t51 = ((uint32_t (*)(void))(uintptr_t)0x101fb400u)();
+    t51 = (uint32_t)(uintptr_t)(YkWndTrack_YkWndTrack_GetCurEntry((struct YkWndTrack *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self)));
     t52 = in_ecx;
     if (t51 == 0u)
     {
@@ -350,13 +355,13 @@ L_101fb5f3: ;
     edx = t34;
     goto L_101fb62a;
 L_101fb606: ;
-    if ((uint16_t)xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) == (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+    if ((uint16_t)xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) == (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
     {
         ecx = (uint16_t)xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
         goto L_101fb6ab;
     }
     ecx = (uint16_t)xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
-    edx = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
+    edx = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
     xi_st8(XI_PTR(unsigned char *, esi) + (2), (uint8_t)(8u));
     xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)(0xb9u));
     eax = ebp + 8u;

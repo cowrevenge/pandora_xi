@@ -56,7 +56,7 @@ unsigned af;
     }
 E_10016e40:
     eax = arg2;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_10016e53: ;
 E_10016e53:
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
@@ -84,7 +84,7 @@ E_10016e5d:
     t3 = (XI_GLOBAL(uint32_t, 0x10350720u));
     t4 = (XI_GLOBAL(uint32_t, 0x10350724u));
     xi_st32(XI_PTR(unsigned char *, edi) + (-1), (uint32_t)(t2));
-    t5 = (XI_GLOBAL(uint32_t, 0x10350728u));
+    t5 = (XI_GLOBAL(uint16_t, 0x10350728u));
     xi_st32(XI_PTR(unsigned char *, edi) + (3), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))));
     xi_st32(XI_PTR(unsigned char *, edi) + (7), (uint32_t)(t4));

@@ -4,7 +4,7 @@
 
 uint32_t YkWndListItem_global_state_small(uint32_t entry_edx, uint32_t *out_edx)
 {
-const uint32_t b = (XI_GLOBAL(uint32_t, 0x106637a8u));
+const uint32_t b = (XI_GLOBAL(uint8_t, 0x106637a8u));
     const uint32_t m = (XI_GLOBAL(uint32_t, 0x106637dcu));
 
     *out_edx = entry_edx;

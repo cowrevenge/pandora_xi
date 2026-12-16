@@ -69,7 +69,7 @@ uint32_t eax;
             {
                 eax = t10;
                 edx = t11;
-                XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(1u);
+                XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
 ;
             }
         }

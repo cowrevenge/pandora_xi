@@ -43,12 +43,12 @@ L_1022b822: ;
     return (eax & 0xffffff00u) | 1u;
 L_1022b827: ;
     if (xi_ld16(XI_PTR(unsigned char *, arg1 + ecx * 2u + 0xeu)) <= (uint8_t)(eax >> 8u)) goto L_1022b822;
-    if (xi_ld16(XI_PTR(unsigned char *, arg1 + (XI_GLOBAL(uint32_t, 0x10485642u)) * 2u + 0xeu)) <= (XI_GLOBAL(uint32_t, 0x10485643u)))
+    if (xi_ld16(XI_PTR(unsigned char *, arg1 + (XI_GLOBAL(uint8_t, 0x10485642u)) * 2u + 0xeu)) <= (XI_GLOBAL(uint8_t, 0x10485643u)))
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10485642u));
+        eax = (XI_GLOBAL(uint8_t, 0x10485642u));
         goto L_1022b822;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x10485642u));
+    eax = (XI_GLOBAL(uint8_t, 0x10485642u));
 L_1022b849: ;
     return eax & 0xffffff00u;
     return eax;

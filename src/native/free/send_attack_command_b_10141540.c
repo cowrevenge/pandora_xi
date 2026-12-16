@@ -48,7 +48,7 @@ uint32_t eax;
             edx = t1;
             xi_st32(pnx_sp0 + (-68), (uint32_t)(in_edi));
             t2 = xi_ld32(pnx_sp0 + (-64));
-            t3 = (XI_GLOBAL(uint32_t, 0x103d3c84u));
+            t3 = (XI_GLOBAL(uint8_t, 0x103d3c84u));
             edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-63));
             eax = 0u;
             ecx = 0xfu;

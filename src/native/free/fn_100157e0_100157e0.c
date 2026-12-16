@@ -353,9 +353,9 @@ E_10015909:
                     else
                     {
 E_10015919:
-                        if ((XI_GLOBAL(uint32_t, 0x104569ecu)) != 1u)
+                        if ((XI_GLOBAL(uint8_t, 0x104569ecu)) != 1u)
                         {
-                            ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104569ecu));
+                            ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104569ecu));
                             ebp = eax;
                         }
                         else
@@ -373,7 +373,7 @@ E_10015933:
                             if ((uint8_t)eax != 0u)
                             {
 E_10015941:
-                                if ((XI_GLOBAL(uint32_t, 0x104569ecu)) == 1u)
+                                if ((XI_GLOBAL(uint8_t, 0x104569ecu)) == 1u)
                                 {
 E_1001594a:
                                     *out_eax = (XI_GLOBAL(uint32_t, 0x104569a8u));
@@ -391,7 +391,7 @@ E_1001595c:
                                     if ((uint8_t)eax != 0u)
                                     {
 E_1001596a:
-                                        if ((XI_GLOBAL(uint32_t, 0x104569ecu)) == 1u)
+                                        if ((XI_GLOBAL(uint8_t, 0x104569ecu)) == 1u)
                                         {
 E_10015973:
                                             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
@@ -403,7 +403,7 @@ E_10015973:
                                     else
                                     {
 E_10015963:
-                                        XI_GLOBAL(uint32_t, 0x104569ecu) = (uint8_t)((uint8_t)eax);
+                                        XI_GLOBAL(uint8_t, 0x104569ecu) = (uint8_t)((uint8_t)eax);
 ;
                                     }
                                 }
@@ -411,7 +411,7 @@ E_10015963:
                             else
                             {
 E_1001593a:
-                                XI_GLOBAL(uint32_t, 0x104569ecu) = (uint8_t)((uint8_t)eax);
+                                XI_GLOBAL(uint8_t, 0x104569ecu) = (uint8_t)((uint8_t)eax);
 ;
                             }
                         }
@@ -563,7 +563,7 @@ E_10015a3f:
     ecx = t80;
     edx = t81;
 E_10015a44:
-    if ((XI_GLOBAL(uint32_t, 0x104569ecu)) == 1u)
+    if ((XI_GLOBAL(uint8_t, 0x104569ecu)) == 1u)
     {
 E_10015a4d:
         *out_eax = eax;

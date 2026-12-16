@@ -23,7 +23,7 @@ uint32_t eax;
 ;
     XI_GLOBAL(uint32_t, 0x1048081cu) = (uint32_t)(arg5);
 ;
-    XI_GLOBAL(uint32_t, 0x10480825u) = (uint8_t)((uint8_t)arg1);
+    XI_GLOBAL(uint8_t, 0x10480825u) = (uint8_t)((uint8_t)arg1);
 ;
     *out_edx = arg5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));

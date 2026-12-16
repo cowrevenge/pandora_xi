@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100431b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmDistMmdElem_fn_100431b0_100431b0.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "RegisterWithProcessor_10045d40.h"
 #include "StateBlock_ApplyTSS_1006af90.h"
@@ -98,7 +100,7 @@ E_100431bc:
         xi_st32(XI_PTR(unsigned char *, t2) + (2704), (uint32_t)(t1));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+        (BeginEffectOffscreenPass_shared_step(eax, t3, edx), 0u);
         t4 = machine_edx;
         d5 = (double)(self->field_0x120);
         xi_stf32(XI_PTR(unsigned char *, t3) + (32), (uint32_t)((float)d5));
@@ -109,7 +111,7 @@ E_100431bc:
         t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, t7) + (0)), t7, 0u, 0x18u, 2u);
         *out_edx = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
         t9 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x10u, t3);
+        (KO_MapLocation_fn_1000bd50(xi_ld32(XI_PTR(unsigned char *, t9) + (3528)), 0x10u, t3, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (3528))), edx), 0u);
         t10 = machine_edx;
         t11 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
         t12 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
@@ -120,16 +122,16 @@ E_100431bc:
         edx = t10;
     }
 E_1004326d:
-    if ((XI_GLOBAL(uint32_t, 0x1047bb74u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047bb74u)) & 1u)
     {
         eax = (eax & 0xffffff00u) | 1u;
     }
     else
     {
         eax = (eax & 0xffffff00u) | 1u;
-        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb74u));
+        ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb74u));
 E_10043279:
-        XI_GLOBAL(uint32_t, 0x1047bb74u) = (uint8_t)((uint8_t)(ecx | eax));
+        XI_GLOBAL(uint8_t, 0x1047bb74u) = (uint8_t)((uint8_t)(ecx | eax));
 ;
         *out_eax = eax;
         *out_edx = (edx & 0xffffff00u) | (uint8_t)(ecx | eax);

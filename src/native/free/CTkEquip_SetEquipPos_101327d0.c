@@ -340,17 +340,17 @@ E_10132909:
     }
     edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (5332));
 E_10132918:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u)) goto L_10132965;
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)) goto L_10132965;
 E_10132921:
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) == 0xdu) goto L_10132965;
-    ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) == 0xdu) goto L_10132965;
+    ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
 E_1013292c:
-    if ((XI_GLOBAL(uint32_t, 0x10485642u)) == 0xdu)
+    if ((XI_GLOBAL(uint8_t, 0x10485642u)) == 0xdu)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485642u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485642u));
         goto L_10132965;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485642u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485642u));
 E_10132935:
     if ((uint8_t)ecx == 6u) goto L_10132965;
 E_1013293a:

@@ -2,14 +2,19 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwHnHead_OnKeyDown_1023ec90.h"
 #include "CIwHnHead_CIwHnHead_OnKeyDown_inner_step_1023ec00.h"
+#include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 
-void CIwHnHead_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CIwHnHead_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -320,7 +325,7 @@ L_1023ee06: ;
     *out_edx = t9;
     t10 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118170u)(t9);
+    t11 = (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, t10), t9, in_ebx, t10, in_edi, edx, in_esi, in_edi, edx, in_esi, t9, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     *out_edx = t13;

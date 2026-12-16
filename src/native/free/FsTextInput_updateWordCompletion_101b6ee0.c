@@ -239,7 +239,7 @@ E_101b7012:
                         t18 = fn_10312090(0x10662d58u, arg1, 0x40u, eax, machine_edx, &pnx_callee_edx);
                         eax = t18;
 E_101b701f:
-                        XI_GLOBAL(uint32_t, 0x10662d97u) = (uint8_t)(0u);
+                        XI_GLOBAL(uint8_t, 0x10662d97u) = (uint8_t)(0u);
 ;
                     }
                 }

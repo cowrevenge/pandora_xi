@@ -36,13 +36,13 @@ uint32_t eax;
     default: break;
     }
 E_10074920:
-    XI_GLOBAL(uint32_t, 0x1047d13du) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13du) = (uint8_t)(1u);
 ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(arg1, 4u);
     t2 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
     {
@@ -62,9 +62,9 @@ E_10074948:
         ebp = t3;
     }
 E_10074955:
-    XI_GLOBAL(uint32_t, 0x1047d13du) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d13du) = (uint8_t)(0u);
 ;
-    esi = (uint32_t)(uintptr_t)(self);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edi = ebp;
     ecx = arg1 >> 2u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

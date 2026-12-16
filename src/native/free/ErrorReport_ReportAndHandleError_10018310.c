@@ -37,7 +37,7 @@ uint32_t eax;
     default: break;
     }
 E_10018310:
-    if ((XI_GLOBAL(uint32_t, 0x10350e38u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10350e38u)) == 0u)
     {
         edx = in_edx;
         goto L_10018348;

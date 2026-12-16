@@ -8,9 +8,13 @@
 #include "FDtBrowser_CurNode_1010a4d0.h"
 #include "FDtBrowser_MoveTo_1010a420.h"
 #include "FDtHistIter_IsDone_1010f510.h"
+#include "FDtHistIter_Next_1010f540.h"
 #include "FDtHistIter_dtor_1010f340.h"
 #include "FDtHist_SetAttrValue_1010d5e0.h"
+#include "FDtXiRemoveGmNotice_10115280.h"
 #include "FaqWndMainW_GetCurrentNode_1010f350.h"
+#include "FaqWndMainW_close_and_return_1021bb70.h"
+#include "FaqWndMainW_close_and_return_wrapper_102197d0.h"
 #include "FaqWndMainW_fixPageOffset_10217ec0.h"
 #include "FaqWndMainW_onFileViewKeyDown_1021b1d0.h"
 #include "FaqWndMainW_scroll_by_102180b0.h"
@@ -18,7 +22,9 @@
 #include "NetCellFont_RefStringCtor_10109140.h"
 #include "NetCellFont_Release_101090a0.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_setString_101c5f30.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "fn_10312031_10312031.h"
 
@@ -529,7 +535,7 @@ E_1021a2b3:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t79 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(1u);
+    t79 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 1u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t80 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -542,7 +548,7 @@ E_1021a2ca:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(7u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t77 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(7u);
+    t77 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 7u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t78 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -555,7 +561,7 @@ E_1021a2e1:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(6u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t75 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(6u);
+    t75 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 6u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t76 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -568,7 +574,7 @@ E_1021a2f8:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(8u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t73 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(8u);
+    t73 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 8u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t74 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -684,7 +690,7 @@ E_1021a39b:
     t17 = in_ecx;
     t18 = machine_edx;
     *out_edx = t18;
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1021bb70u)();
+    t19 = (FaqWndMainW_close_and_return(), 0u);
     t20 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -1011,7 +1017,7 @@ E_1021a646:
     t65 = in_ecx;
     t66 = machine_edx;
     *out_edx = t66;
-    t67 = ((uint32_t (*)(void))(uintptr_t)0x1021bb70u)();
+    t67 = (FaqWndMainW_close_and_return(), 0u);
     t68 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -1091,7 +1097,7 @@ E_1021a6bc:
 ;
     t109 = xi_ld32(pnx_sp0 + (-60));
     t110 = xi_ld32(pnx_sp0 + (-64));
-    XI_GLOBAL(uint32_t, 0x1066469cu) = (uint16_t)((uint16_t)t107);
+    XI_GLOBAL(uint16_t, 0x1066469cu) = (uint16_t)((uint16_t)t107);
 ;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = t110;
@@ -1334,7 +1340,7 @@ E_1021a87d:
     t171 = machine_edx;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(ebp));
     *out_edx = t171;
-    t172 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102197d0u)(ebp);
+    t172 = (FaqWndMainW_close_and_return_wrapper((uint32_t)(uintptr_t)(self), ebp, (uint32_t)(uintptr_t)(self), edx), 0u);
     t173 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -1394,11 +1400,11 @@ E_1021a8be:
     t126 = in_ecx;
     t127 = machine_edx;
     *out_edx = t127;
-    t128 = ((uint32_t (*)(void))(uintptr_t)0x10115280u)();
+    t128 = (FDtXiRemoveGmNotice(eax, ecx, edx), 0u);
     t129 = machine_edx;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(ebp));
     *out_edx = t129;
-    t130 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102197d0u)(ebp);
+    t130 = (FaqWndMainW_close_and_return_wrapper((uint32_t)(uintptr_t)(self), ebp, (uint32_t)(uintptr_t)(self), edx), 0u);
     t131 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-56));
     *out_esi = xi_ld32(pnx_sp0 + (-64));
@@ -1477,7 +1483,7 @@ E_1021a942:
     *out_ebx = 0u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t143 = ((uint32_t (*)(void))(uintptr_t)0x1010f540u)();
+    t143 = (FDtHistIter_Next(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), machine_edx, esi, &pnx_callee_eax), 0u);
     t144 = machine_edx;
     *out_edx = t144;
     t145 = (FDtHistIter_IsDone(t143, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), machine_edx), 0u);
@@ -1547,17 +1553,17 @@ E_1021a95b:
         eax = (self->field_0x344);
 E_1021a965:
         xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-        ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+        (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
     }
 E_1021a970:
     t148 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint16_t)edi * 4u + 0x2c4u));
     self->field_0x344 = (uint32_t)(t148);
 ;
-    if ((uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1066469bu)) != (uint16_t)edi)
+    if ((uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1066469bu)) != (uint16_t)edi)
     {
         eax = (uint16_t)edi;
         ecx = t148;
-        edx = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1066469bu));
+        edx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1066469bu));
 E_1021a996:
         xi_st32(pnx_sp0 + (-72), (uint32_t)(0x103d3c84u));
         loc_48 = 0x103d3c84u;
@@ -1566,7 +1572,7 @@ E_1021a996:
     {
         eax = (uint16_t)edi;
         ecx = t148;
-        edx = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x1066469bu));
+        edx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1066469bu));
 E_1021a98f:
         xi_st32(pnx_sp0 + (-72), (uint32_t)(0x10664550u));
         loc_48 = 0x10664550u;
@@ -1897,7 +1903,7 @@ E_1021acb6:
     *out_eax = arg1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t230 = ((uint32_t (*)(void))(uintptr_t)0x1021bb70u)();
+    t230 = (FaqWndMainW_close_and_return(), 0u);
     t231 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

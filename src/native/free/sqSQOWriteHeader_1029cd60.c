@@ -60,7 +60,7 @@ uint32_t eax;
 E_1029cd60:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    t1 = (XI_GLOBAL(uint32_t, 0x109a2828u));
+    t1 = (XI_GLOBAL(uint8_t, 0x109a2828u));
     t2 = arg_0x4;
     xi_st8(pnx_sp0 + (-1), (uint8_t)((uint8_t)t1));
     if (t2 != 0u)
@@ -77,9 +77,9 @@ L_1029cd78: ;
 E_1029cd78:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
-    XI_GLOBAL(uint32_t, 0x109a2828u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x109a2828u) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x109f8268u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x109f8268u) = (uint8_t)(0u);
 ;
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
@@ -205,7 +205,7 @@ L_1029ce4d: ;
 E_1029ce4d:
     t25 = xi_ld8(pnx_sp0 + (-1));
     t26 = xi_ld32(pnx_sp0 + (-8));
-    XI_GLOBAL(uint32_t, 0x109a2828u) = (uint8_t)((uint8_t)t25);
+    XI_GLOBAL(uint8_t, 0x109a2828u) = (uint8_t)((uint8_t)t25);
 ;
     *out_esi = t26;
     return ((eax | t25) & 0xffffff00u) | (uint8_t)(t25 | 0xffu);

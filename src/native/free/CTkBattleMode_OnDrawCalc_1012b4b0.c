@@ -380,7 +380,7 @@ E_1012b5c4:
     eax = t25;
     edx = t26;
 E_1012b5d6:
-    XI_GLOBAL(uint32_t, 0x10578174u) = (uint8_t)((uint8_t)eax);
+    XI_GLOBAL(uint8_t, 0x10578174u) = (uint8_t)((uint8_t)eax);
 ;
     ecx = edi * 2u;
 L_1012b5fd: ;
@@ -868,7 +868,7 @@ E_1012b580:
 E_1012b58b:
     if (!(xi_ld32(XI_PTR(unsigned char *, ebp) + (464)) >> 8u & 1u)) goto L_1012b5a4;
 E_1012b596:
-    XI_GLOBAL(uint32_t, 0x10578174u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10578174u) = (uint8_t)(0u);
 ;
     ecx = 7u;
     edi = 0u;
@@ -883,7 +883,7 @@ E_1012b5a8:
     goto L_1012b5ad;
 L_1012b5e0: ;
 E_1012b5e0:
-    XI_GLOBAL(uint32_t, 0x10578174u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10578174u) = (uint8_t)(0u);
 ;
     eax = 1u;
     ecx = edi * 2u + 1u;

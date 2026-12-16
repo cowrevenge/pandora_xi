@@ -6,6 +6,7 @@
 #include "YkWndAuctionItem_Open_101d8140.h"
 #include "YkWndAuctionMain_fn_101da6a0_101da6a0.h"
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_101d76f0.h"
+#include "YkWndAuctionMarket_OnKeyDown_shared_step_a_101d7660.h"
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_b_10104170.h"
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_a_101040e0.h"
 #include "YmSePlayBeep_10037c50.h"
@@ -112,7 +113,7 @@ E_101dabf6:
     t24 = xi_ld16(XI_PTR(unsigned char *, edx) + (2248));
     *out_eax = t24;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d7660u)(t24);
+    t25 = (YkWndAuctionMarket_OnKeyDown_shared_step_a(t24, t24, eax, ecx, edx), 0u);
     t26 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))) + (2248));
     *out_edx = (XI_GLOBAL(uint32_t, 0x10663428u));
     t27 = (XI_GLOBAL(uint32_t, 0x10663428u));
@@ -207,7 +208,7 @@ E_101dac8a:
     goto L_101dad2c;
 L_101dac93: ;
 E_101dac93:
-    if ((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u) goto L_101daca6;
+    if ((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u) goto L_101daca6;
 E_101dac9c:
     *out_eax = eax;
     *out_edx = edx;

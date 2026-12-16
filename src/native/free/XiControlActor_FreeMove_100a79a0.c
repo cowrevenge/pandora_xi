@@ -146,9 +146,9 @@ E_100a79a0:
     t16 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10487f81u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f81u)) == 0u)
     {
-        eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+        eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
         edx = t18;
         loc_74 = in_ebx;
         loc_78 = in_esi;
@@ -156,7 +156,7 @@ E_100a79a0:
     }
     else
     {
-        eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+        eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
         ecx = t17;
         edx = t18;
 E_100a7a0b:

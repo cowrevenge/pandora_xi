@@ -4,6 +4,7 @@
 #include "AfterimageTask_SetCaster_10062830.h"
 #include "AfterimageTask_SetTarget_10062880.h"
 #include "YmSchedulerTask_YmSchedulerTask_ctor_base_10057270.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 
 uint32_t Scheduler_CreateTask(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -46,9 +47,9 @@ E_10056ce0:
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x14au, 4u);
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
     t3 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
     {

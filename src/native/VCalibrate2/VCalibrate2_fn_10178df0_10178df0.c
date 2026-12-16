@@ -75,7 +75,7 @@ uint32_t eax;
         self->field_0x170 = (uint32_t)(0x3f000000u);
 ;
     }
-    XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)(1u);
 ;
     t1 = (self->field_0x38);
     xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + t1 * 0x78u + 0x64u), (uint32_t)(arg1));

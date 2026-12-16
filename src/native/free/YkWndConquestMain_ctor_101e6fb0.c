@@ -223,7 +223,7 @@ E_101e6fb0:
     xi_st32(self + (0), (uint32_t)(0x10339bc0u));
     XI_GLOBAL(uint32_t, 0x1066358cu) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x10663588u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10663588u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x10663644u) = (uint32_t)(0u);
 ;

@@ -4,8 +4,11 @@
 #include "CTkInputCtrl_Init_101578f0.h"
 #include "CTkMenuMng_OnZoneChange_1015eea0.h"
 #include "CliLocalTask_1008abe0.h"
+#include "LobbyThread_SendCmd11_10246810.h"
+#include "XiAtelBuff_dtor_1008a7b0.h"
 #include "XiAtelMess_XiAtelMess_list_singleton_100c3190.h"
 #include "XiAtelMess_list_free_all_100c3220.h"
+#include "XiEvent_ResetActersAndGlobals_100ae3f0.h"
 #include "YkMyroom_YkMyroom_dtor_101d2f00.h"
 #include "operator_delete_10311bf0.h"
 
@@ -153,7 +156,7 @@ E_10093b7d:
         *out_eax = in_eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10246810u)(0xffffffffu);
+        t1 = (LobbyThread_SendCmd11(0xffffffffu, eax, 0u, ecx, edi, edx, esi), 0u);
         t2 = machine_edx;
         eax = t1;
         edx = t2;
@@ -226,7 +229,7 @@ E_10093bcd:
     t16 = (XiAtelMess_list_free_all(XI_CAST(unsigned char *, t14), eax, t14, edx, eax, edx, &pnx_callee_eax), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) == 0u)
     {
         eax = t16;
         ecx = t17;
@@ -243,7 +246,7 @@ E_10093be1:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t19 = ((uint32_t (*)(void))(uintptr_t)0x100ae3f0u)();
+        t19 = (XiEvent_ResetActersAndGlobals(0u, eax, 0u, ecx, edi, edx, esi, 0u, 0u, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t20 = in_ecx;
         t21 = machine_edx;
         eax = t19;
@@ -251,10 +254,10 @@ E_10093be1:
         edx = t21;
     }
 E_10093be6:
-    if ((XI_GLOBAL(uint32_t, 0x104807f3u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104807f3u)) != 0u)
     {
 E_10093bee:
-        XI_GLOBAL(uint32_t, 0x104807f3u) = (uint8_t)(3u);
+        XI_GLOBAL(uint8_t, 0x104807f3u) = (uint8_t)(3u);
 ;
         *out_ecx = ecx;
         *out_edx = edx;
@@ -267,10 +270,10 @@ E_10093bee:
         edx = t24;
     }
 E_10093bfa:
-    if ((XI_GLOBAL(uint32_t, 0x10482f1eu)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10482f1eu)) != 0u)
     {
 E_10093c02:
-        XI_GLOBAL(uint32_t, 0x10482f1eu) = (uint8_t)(3u);
+        XI_GLOBAL(uint8_t, 0x10482f1eu) = (uint8_t)(3u);
 ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
@@ -296,7 +299,7 @@ E_10093c25:
 E_10093c2b:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t29 = ((uint32_t (*)(void))(uintptr_t)0x1008a7b0u)();
+        t29 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, machine_edx), edi, esi, esi, 0u, &pnx_callee_esi), 0u);
         t30 = in_ecx;
         t31 = machine_edx;
         *out_edx = t31;
@@ -324,7 +327,7 @@ E_10093c54:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10246810u)(0xffffffffu);
+        (LobbyThread_SendCmd11(0xffffffffu, eax, 0u, ecx, edi, edx, esi), 0u);
         t34 = in_ecx;
         t35 = machine_edx;
         ecx = t34;
@@ -445,7 +448,7 @@ E_10093c5b:
     t87 = operator_delete(t86, machine_eax);
     XI_GLOBAL(uint32_t, 0x10487ee8u) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x1048098cu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1048098cu) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x10480ae8u) = (uint32_t)(0u);
 ;

@@ -69,13 +69,13 @@ double d8;
         eax = t2;
         edx = t3;
         edi = t1;
-        if ((XI_GLOBAL(uint32_t, 0x10463924u)) == 0u)
+        if ((XI_GLOBAL(uint8_t, 0x10463924u)) == 0u)
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10463924u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10463924u));
         }
         else
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10463924u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10463924u));
             edi = 0x14u;
         }
     }
@@ -102,8 +102,8 @@ double d8;
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     if (eax != 0x80fu) goto L_100383ac;
 L_1003839c: ;
-    if ((XI_GLOBAL(uint32_t, 0x104638f4u)) != 0u) goto L_100383c8;
-    XI_GLOBAL(uint32_t, 0x104638f4u) = (uint8_t)(1u);
+    if ((XI_GLOBAL(uint8_t, 0x104638f4u)) != 0u) goto L_100383c8;
+    XI_GLOBAL(uint8_t, 0x104638f4u) = (uint8_t)(1u);
 ;
 L_100383ac: ;
     *out_edx = edx;

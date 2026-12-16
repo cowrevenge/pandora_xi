@@ -114,7 +114,7 @@ L_101c948c: ;
         {
             t10 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
             xi_st32(pnx_sp0 + (-20), (uint32_t)(t10));
-            t11 = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x10662f64u));
+            t11 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10662f64u));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t11));
             t12 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6)) * esi;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t12));
@@ -134,7 +134,7 @@ L_101c948c: ;
             {
                 t4 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(t4));
-                t5 = (uint32_t)(int8_t)(XI_GLOBAL(uint32_t, 0x10662f64u));
+                t5 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10662f64u));
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(t5));
                 t6 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6));
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(t6));

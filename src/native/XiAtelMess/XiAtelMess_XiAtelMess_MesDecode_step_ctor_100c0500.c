@@ -6,6 +6,7 @@
 #include "DmsgTextSubG_wraps_dtor_10258a20.h"
 #include "DmsgTextSubH_wraps_dtor_10258b00.h"
 #include "DmsgText_AppendIdString_1025afd0.h"
+#include "DmsgText_AppendNode_wrapper_1025b2e0.h"
 #include "DmsgText_AppendStringNode_1025af10.h"
 #include "DmsgText_AppendTypeTwo_1025b200.h"
 #include "DmsgText_ComposeTextB_1025aac0.h"
@@ -20,6 +21,7 @@
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "KaBuffData_ctor_wrapper_a_10258b50.h"
 #include "KaBuffData_ctor_wrapper_d_10258a60.h"
+#include "KaMenuBuff_do_GetCell_10227590.h"
 #include "TargetMenu_GetObjectPtr_1015b270.h"
 #include "TargetMenu_IndexOf_wrapper_10154a40.h"
 #include "TargetMenu_get_member_indirect_c_101554f0.h"
@@ -31,6 +33,7 @@
 #include "XiAtelMess_MesDecode_step_ctor_step_AppendNode_a_1025b340.h"
 #include "XiAtelMess_MesDecode_step_ctor_step_AppendNode_b_1025b270.h"
 #include "XiAtelMess_MesDecode_step_ctor_step_AssignCStr_1025b420.h"
+#include "XiAtelMess_MesDecode_step_ctor_step_AssignCStr_a_1025aeb0.h"
 #include "XiAtelMess_MesDecode_step_ctor_step_HasNoHead_1025b090.h"
 #include "XiAtelMess_MesDecode_step_ctor_step_ctor_1025b180.h"
 #include "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance_100c04a0.h"
@@ -971,7 +974,7 @@ E_100c05f0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (368), xi_ld32(pnx_sp0 + (-368)));
 
-    t320 = ((uint32_t (*)(void))(uintptr_t)0x1025b2e0u)();
+    t320 = (DmsgText_AppendNode_wrapper(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x720u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x720u), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t321 = machine_edx;
     eax = t320;
     edx = t321;
@@ -1102,7 +1105,7 @@ E_100c06b6:
     *out_eax = t299;
     xi_st32(pnx_sp0 + (368), xi_ld32(pnx_sp0 + (-368)));
 
-    t300 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10227590u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284)), t299);
+    t300 = (KaMenuBuff_do_GetCell(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671b4u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284)), t299, (uint32_t)(uintptr_t)((self->field_0x4)), 0u, (uint32_t)(uintptr_t)((self->field_0x4)), &pnx_callee_edx), 0u);
     eax = t300;
 E_100c06d9:
     xi_st32(pnx_sp0 + (-372), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284))));
@@ -2162,7 +2165,7 @@ E_100c0d0a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (368), xi_ld32(pnx_sp0 + (-368)));
 
-    t97 = ((uint32_t (*)(void))(uintptr_t)0x1025aeb0u)();
+    t97 = (XiAtelMess_MesDecode_step_ctor_step_AssignCStr_a(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x720u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x720u), edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t98 = machine_edx;
     eax = t97;
     edx = t98;

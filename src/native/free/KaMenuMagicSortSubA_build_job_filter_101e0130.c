@@ -15,26 +15,26 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x10485640u)) != 0x10u)
+    if ((XI_GLOBAL(uint8_t, 0x10485640u)) != 0x10u)
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u)));
-        if ((XI_GLOBAL(uint32_t, 0x10485642u)) != 0x10u)
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u)));
+        if ((XI_GLOBAL(uint8_t, 0x10485642u)) != 0x10u)
         {
             xi_st8(self + (29), (uint8_t)(0u));
         }
         else
         {
             xi_st8(self + (28), (uint8_t)(1u));
-            t1 = (XI_GLOBAL(uint32_t, 0x10485643u));
+            t1 = (XI_GLOBAL(uint8_t, 0x10485643u));
             xi_st8(self + (29), (uint8_t)((uint8_t)t1));
             ecx = (ecx & 0xffffff00u) | t1;
         }
     }
     else
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u)));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u)));
         xi_st8(self + (28), (uint8_t)(0u));
-        xi_st8(XI_PTRP(unsigned char *, self) + (29), (uint8_t)((XI_GLOBAL(uint32_t, 0x10485641u))));
+        xi_st8(XI_PTRP(unsigned char *, self) + (29), (uint8_t)((XI_GLOBAL(uint8_t, 0x10485641u))));
     }
     t2 = xi_ld32(self + (12));
     xi_st32(self + (20), (uint32_t)(0u));

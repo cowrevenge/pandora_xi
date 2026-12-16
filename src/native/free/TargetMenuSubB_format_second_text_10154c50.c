@@ -3,8 +3,9 @@
 #include "TargetMenuSubB_format_second_text_10154c50.h"
 #include "DmsgText_ExpandFormCodes_10258450.h"
 #include "TextInputFiles_Append_1018d440.h"
+#include "XiString_XiString_clear_1018d3d0.h"
 
-void TargetMenuSubB_format_second_text(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void TargetMenuSubB_format_second_text(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -29,7 +30,7 @@ uint32_t eax;
     uint32_t t8;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x1018d3d0u)();
+    XiString_XiString_clear(XI_CAST(struct XiString *, arg1), eax, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t1 = in_ecx;
     t2 = machine_edx;
     if (xi_ld32(self + (20)) == 0u)
@@ -44,7 +45,7 @@ uint32_t eax;
         edx = t2;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, ecx), arg1, arg2, arg3, eax, eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, ecx), arg1, arg2, arg3, eax, in_af, in_cf, in_df, eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t3 = machine_edx;
         if (xi_ld32(self + (4)) == 0u)
         {
@@ -72,7 +73,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = t6;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-            t7 = (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, ecx), arg1, 0xffffffffu, arg3, t6, eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            t7 = (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, ecx), arg1, 0xffffffffu, arg3, t6, in_af, in_cf, in_df, eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t8 = machine_edx;
             eax = t7;
             edx = t8;

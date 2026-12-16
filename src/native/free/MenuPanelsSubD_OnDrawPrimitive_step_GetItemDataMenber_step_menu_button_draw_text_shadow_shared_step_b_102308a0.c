@@ -6,7 +6,7 @@ uint32_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_
 {
 uint32_t eax;
 
-    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 2u) == 0u)
+    if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 2u) == 0u)
     {
         eax = in_eax;
         goto L_102308da;

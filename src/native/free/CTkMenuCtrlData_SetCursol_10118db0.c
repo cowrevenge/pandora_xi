@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10118db0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
+#include "CTkDrawCtrlButton_SetMenuCtrlID_10119970.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.h"
@@ -134,7 +135,7 @@ E_10118df5:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-                t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10119970u)(0u);
+                t4 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, 0u), 0u, edx, &pnx_callee_edx), 0u);
                 t5 = machine_edx;
                 eax = t4;
                 edx = t5;
@@ -164,7 +165,7 @@ E_10118e16:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-                t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10119970u)(3u);
+                t9 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, 3u), 3u, edx, &pnx_callee_edx), 0u);
                 t10 = machine_edx;
                 eax = t9;
                 edx = t10;
@@ -203,7 +204,7 @@ E_10118e4a:
                     *out_edi = edi;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t14 = (uint32_t)(uintptr_t)(CTkMenuCtrlData_OnKeyDown(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 9u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_zf, eax, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t14 = (uint32_t)(uintptr_t)(CTkMenuCtrlData_OnKeyDown(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 9u, in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, eax, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
                     t15 = machine_edx;
                     eax = t14;
                     edx = t15;

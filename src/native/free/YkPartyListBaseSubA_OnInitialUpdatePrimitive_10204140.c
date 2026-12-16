@@ -24,7 +24,7 @@ uint32_t t1;
     uint32_t t9;
     XI_GLOBAL(uint32_t, 0x106643dcu) = (uint32_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x106643a6u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x106643a6u) = (uint8_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x106643e4u) = (uint32_t)(0u);
 ;

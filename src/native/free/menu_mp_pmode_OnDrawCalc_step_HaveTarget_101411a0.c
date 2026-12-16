@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101411a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mp_pmode_OnDrawCalc_step_HaveTarget_101411a0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInputCtrl_HaveTarget_10158470.h"
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "TargetMenu_Is1FFDifferentFromActer_10133a40.h"
@@ -133,7 +134,7 @@ E_10141228:
                     t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, esi);
                     t14 = in_edx;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-                    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t13, 0u);
+                    (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
                     xi_st8(self + (60), (uint8_t)(0u));
                 }
             }

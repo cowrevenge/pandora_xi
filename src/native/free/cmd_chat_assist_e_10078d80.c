@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10078d80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_chat_assist_e_10078d80.h"
+#include "ChatLog_AddMessage_10127c00.h"
 #include "FsPreParser_popDefaultHeader_101adb80.h"
 #include "cmd_chat_assist_e_shared_step_10078350.h"
 #include "cmd_chat_prepare_text_1018fb30.h"
@@ -159,7 +160,7 @@ E_10078e02:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1024), xi_ld32(pnx_sp0 + (-1044)));
-    t7 = gcChatStdSend(0x23u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), 0u, ebx, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t7 = gcChatStdSend(0x23u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), 0u, 0u, ebx, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t8 = in_ecx;
     t9 = machine_edx;
     if ((uint8_t)t7 == 1u)
@@ -265,7 +266,7 @@ E_10078ed7:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1032));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1052), xi_ld32(pnx_sp0 + (-1048)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1032)), 0u, 1u, 0u);
+    t19 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1032)), 0u, 1u, 0u, af, cf, in_df, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, esi, of, pf, sf, zf, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t20 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x10662da4u)) == 0u)
     {

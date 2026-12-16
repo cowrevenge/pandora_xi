@@ -3,6 +3,7 @@
 #include "YkWndMessage_YkWndMessage_do_AddMessage7Code37B_10200080.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "KaHelpMes_SetLoadMes_10221270.h"
+#include "YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_c_100f72b0.h"
 
 void YkWndMessage_YkWndMessage_do_AddMessage7Code37B(uint32_t pnx_entry, struct YkWndMessage *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -36,8 +37,8 @@ uint32_t eax;
     }
 E_10200080:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(in_esi));
-    if ((XI_GLOBAL(uint32_t, 0x10663ac8u)) == 0u) goto L_102000a9;
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10663ac8u));
+    if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) == 0u) goto L_102000a9;
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663ac8u));
 E_10200092:
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x7au));
     xi_st32(pnx_sp0 + (-180), xi_ld32(pnx_sp0 + (-132)));
@@ -78,7 +79,7 @@ E_102000f1:
     *out_eax = t3;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-172)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f72b0u)(t4);
+    t5 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_c(t4, 0u, 0u, 0u);
     t6 = in_edx;
     eax = t5;
     edx = t6;
@@ -95,7 +96,7 @@ E_10200132:
             (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         }
 E_1020013c:
-        XI_GLOBAL(uint32_t, 0x10663ac8u) = (uint8_t)(1u);
+        XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
 ;
     }
 E_10200143:

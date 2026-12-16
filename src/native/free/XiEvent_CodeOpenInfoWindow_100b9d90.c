@@ -8,6 +8,7 @@
 #include "XiEvent_CodeOpenInfoWindow_inner_step_1022a640.h"
 #include "XiEvent_XiEvent_get_work_wrapper_100af960.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 #include "YkWndSearchMenuZone_fn_1020f1d0_1020f1d0.h"
 
 void XiEvent_CodeOpenInfoWindow(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -177,29 +178,29 @@ E_100b9e66:
     t13 = (uint32_t)(uintptr_t)((XiEvent_getwork(4u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t14 = in_ecx;
     t15 = in_edx;
-    t16 = (XI_GLOBAL(uint32_t, 0x104886c2u));
-    XI_GLOBAL(uint32_t, 0x104886c2u) = (uint16_t)((XI_GLOBAL(uint32_t, 0x104886c2u)) ^ ((t13 ^ t16) & 0xfu));
+    t16 = (XI_GLOBAL(uint8_t, 0x104886c2u));
+    XI_GLOBAL(uint16_t, 0x104886c2u) = (uint16_t)((XI_GLOBAL(uint16_t, 0x104886c2u)) ^ ((t13 ^ t16) & 0xfu));
 ;
     *out_eax = (t13 ^ t16) & 0xfu;
     *out_edx = t15;
     t17 = (uint32_t)(uintptr_t)((XiEvent_getwork(6u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t18 = in_ecx;
     t19 = in_edx;
-    t20 = (XI_GLOBAL(uint32_t, 0x104886c2u));
-    XI_GLOBAL(uint32_t, 0x104886c2u) = (uint16_t)((XI_GLOBAL(uint32_t, 0x104886c2u)) ^ ((t17 << 4u ^ t20) & 0xf0u));
+    t20 = (XI_GLOBAL(uint8_t, 0x104886c2u));
+    XI_GLOBAL(uint16_t, 0x104886c2u) = (uint16_t)((XI_GLOBAL(uint16_t, 0x104886c2u)) ^ ((t17 << 4u ^ t20) & 0xf0u));
 ;
     *out_eax = (t17 << 4u ^ t20) & 0xf0u;
     *out_edx = t19;
     t21 = (uint32_t)(uintptr_t)((XiEvent_getwork(8u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t22 = in_edx;
-    t23 = (XI_GLOBAL(uint32_t, 0x104886c2u));
-    XI_GLOBAL(uint32_t, 0x104886c2u) = (uint16_t)((uint16_t)(t23 ^ ((t21 << 8u ^ t23) & 0xf00u)));
+    t23 = (XI_GLOBAL(uint16_t, 0x104886c2u));
+    XI_GLOBAL(uint16_t, 0x104886c2u) = (uint16_t)((uint16_t)(t23 ^ ((t21 << 8u ^ t23) & 0xf00u)));
 ;
     *out_eax = (t21 & 0xffff0000u) | (t23 ^ ((t21 << 8u ^ t23) & 0xf00u));
     *out_edx = t22;
     t24 = (uint32_t)(uintptr_t)((XiEvent_getwork(0xau, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t25 = in_edx;
-    XI_GLOBAL(uint32_t, 0x104886c4u) = (uint8_t)((uint8_t)t24);
+    XI_GLOBAL(uint8_t, 0x104886c4u) = (uint8_t)((uint8_t)t24);
 ;
     t26 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_work_wrapper(0xcu, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     XI_GLOBAL(uint32_t, 0x104886c5u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (0)));
@@ -210,11 +211,11 @@ E_100b9e66:
     t28 = xi_ld32(XI_PTR(unsigned char *, t26) + (8));
     XI_GLOBAL(uint32_t, 0x104886cdu) = (uint32_t)(t28);
 ;
-    XI_GLOBAL(uint32_t, 0x104886d1u) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t26) + (12)));
+    XI_GLOBAL(uint16_t, 0x104886d1u) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t26) + (12)));
 ;
     t29 = (XI_GLOBAL(uint32_t, 0x10578204u));
     t30 = xi_ld8(XI_PTR(unsigned char *, t26) + (14));
-    XI_GLOBAL(uint32_t, 0x104886d3u) = (uint8_t)((uint8_t)t30);
+    XI_GLOBAL(uint8_t, 0x104886d3u) = (uint8_t)((uint8_t)t30);
 ;
     *out_edi = edi;
     (CTkItemInfo_fn_1013e520(0u, XI_CAST(struct CTkItemInfo *, t29), t11, 0x104886bcu, 0u, t26, (t28 & 0xffffff00u) | t30, in_esi, t26, (t28 & 0xffffff00u) | t30, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
@@ -267,7 +268,7 @@ L_100b9f98: ;
 E_100b9f98:
     t5 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (110));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, t5);
+    (XiEvent_setwork(2u, t5, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
     *out_ebx = in_ebx;
     *out_esi = in_esi;

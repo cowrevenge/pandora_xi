@@ -21,6 +21,7 @@
 #include "CYyVbMng_fn_1003b080_1003b080.h"
 #include "Camera_PickNearestAspect_100156a0.h"
 #include "CreateSharedVertexBuffers_10029a50.h"
+#include "FaqSystemInit_1021bb90.h"
 #include "FontGlyphCache_GetCounterBlock_1025e0d0.h"
 #include "GammaRamp_ApplyIfChanged_10017230.h"
 #include "Gfx_InitObject_100035f0.h"
@@ -46,7 +47,9 @@
 #include "StringPageInit_10152f80.h"
 #include "TargetMenu_LoadAllMessageTables_10153c10.h"
 #include "TextInputFiles_CreateDatManager_101a8d40.h"
+#include "TextInputFiles_CreateEmptyObject_101ab080.h"
 #include "TkInit_10165070.h"
+#include "XiBootInitialize_create_acquaintance_container_101a8b50.h"
 #include "XiCapture_ctor_10017bb0.h"
 #include "XiInfo_ctor_10253300.h"
 #include "XiTimerLow_create_100191d0.h"
@@ -651,7 +654,7 @@ E_10010d86:
     t22 = in_ecx;
     t23 = machine_edx;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0xd64u));
-    XI_GLOBAL(uint32_t, 0x1047d13du) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13du) = (uint8_t)(1u);
 ;
     *out_edx = t23;
     t24 = (Mem_AllocDefault(0xd64u, edx, edx, &pnx_callee_edx), 0u);
@@ -697,7 +700,7 @@ E_10010dd1:
     t31 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d140u) = (uint32_t)(ebp);
 ;
-    XI_GLOBAL(uint32_t, 0x1047d13du) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1047d13du) = (uint8_t)(0u);
 ;
     *out_ecx = t30;
     *out_edx = t31;
@@ -742,7 +745,7 @@ E_10010e52:
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
     t42 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t40), t41, &pnx_callee_edx), 0u);
     t43 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t40 == 0u)
     {
@@ -1131,7 +1134,7 @@ E_1001115c:
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
     t119 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t117), t118, &pnx_callee_edx), 0u);
     t120 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t117 == 0u)
     {
@@ -1361,7 +1364,7 @@ E_100112ed:
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
     t181 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t179), t180, &pnx_callee_edx), 0u);
     t182 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t179 == 0u)
     {
@@ -1394,7 +1397,7 @@ E_1001131f:
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
     t190 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t188), t189, &pnx_callee_edx), 0u);
     t191 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t188 == 0u)
     {
@@ -1772,10 +1775,10 @@ E_100114a9:
     xi_st16(self + (16), (uint16_t)((uint16_t)t249));
     t250 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     xi_st16(XI_PTRP(unsigned char *, self) + (18), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t250) + (352))));
-    xi_st16(XI_PTRP(unsigned char *, self) + (20), (uint16_t)((XI_GLOBAL(uint32_t, 0x10456ac8u))));
+    xi_st16(XI_PTRP(unsigned char *, self) + (20), (uint16_t)((XI_GLOBAL(uint16_t, 0x10456ac8u))));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
-    t251 = (XI_GLOBAL(uint32_t, 0x10456a90u));
+    t251 = (XI_GLOBAL(uint16_t, 0x10456a90u));
     xi_st16(self + (22), (uint16_t)((uint16_t)t251));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     *out_ecx = (t250 & 0xffff0000u) | t251;

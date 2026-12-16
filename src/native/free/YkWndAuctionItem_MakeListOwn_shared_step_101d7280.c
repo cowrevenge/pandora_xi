@@ -22,6 +22,6 @@ L_101d7290: ;
 L_101d72a5: ;
     return 0u;
 L_101d72a8: ;
-    return (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, 0x1037ed6au + ecx * 4u));
+return (uint32_t)(uintptr_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, 0x1037ed6au + ecx * 4u)));
     return eax;
 }

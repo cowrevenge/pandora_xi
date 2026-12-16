@@ -8,7 +8,7 @@ uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
 
-    if ((XI_GLOBAL(uint32_t, 0x103821f5u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103821f5u)) == 0u)
     {
         eax = 0u;
         goto L_101f7479;

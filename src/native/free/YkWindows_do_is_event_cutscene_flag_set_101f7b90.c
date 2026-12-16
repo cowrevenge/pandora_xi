@@ -22,14 +22,14 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    if ((XI_GLOBAL(uint32_t, 0x106638a0u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x106638a0u)) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106638a0u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106638a0u));
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106638a0u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106638a0u));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, in_ecx), 0u, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);

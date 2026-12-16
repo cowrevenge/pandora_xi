@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    XI_GLOBAL(uint32_t, 0x10487f80u) = (uint8_t)((uint8_t)arg1);
+    XI_GLOBAL(uint8_t, 0x10487f80u) = (uint8_t)((uint8_t)arg1);
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
@@ -27,7 +27,7 @@ uint32_t eax;
     {
         eax = t1;
         ecx = t2;
-        if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u)
+        if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u)
         {
             xi_st8(XI_PTR(unsigned char *, eax) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (178)) & 0xfbu));
         }

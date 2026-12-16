@@ -1305,13 +1305,13 @@ E_1016508d:
     esi = eax;
     eax = t11;
 E_10165094:
-    XI_GLOBAL(uint32_t, 0x106218b4u) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x106218b4u) = (uint16_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x106218b6u) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x106218b6u) = (uint16_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x106218b8u) = (uint16_t)((uint16_t)eax);
+    XI_GLOBAL(uint16_t, 0x106218b8u) = (uint16_t)((uint16_t)eax);
 ;
-    XI_GLOBAL(uint32_t, 0x106218bau) = (uint16_t)((uint16_t)esi);
+    XI_GLOBAL(uint16_t, 0x106218bau) = (uint16_t)((uint16_t)esi);
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
@@ -2467,7 +2467,7 @@ E_10165641:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t224 = (CTkStringDlg_ctor(eax, 0u, eax, eax, edx, &pnx_callee_eax), 0u);
+        t224 = (CTkStringDlg_ctor(eax, edx, eax, eax, edx, &pnx_callee_eax), 0u);
         t225 = in_ecx;
         t226 = machine_edx;
         eax = t224;
@@ -4348,7 +4348,7 @@ E_10165f99:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t563 = (NetCellFont_ClearWords_wrapper_b(eax, 0u, eax, eax, &pnx_callee_eax), 0u);
+        t563 = (NetCellFont_ClearWords_wrapper_b(eax, edx, eax, eax, &pnx_callee_eax), 0u);
         t564 = in_ecx;
         t565 = machine_edx;
         eax = t563;
@@ -4488,7 +4488,7 @@ E_10166057:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t587 = (menu_mp_ctor(eax, 0u, eax, eax, edx, esi, &pnx_callee_eax), 0u);
+        t587 = (menu_mp_ctor(eax, edx, eax, eax, edx, esi, &pnx_callee_eax), 0u);
         t588 = in_ecx;
         t589 = machine_edx;
         eax = t587;

@@ -170,20 +170,20 @@ E_10023bd0:
     eax = t2;
 E_10023be5:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
-    if ((XI_GLOBAL(uint32_t, 0x10456e3cu)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10456e3cu)) == 0u)
     {
         loc_40 = in_ebx;
         loc_44 = in_ebp;
         loc_48 = in_esi;
         loc_4c = in_edi;
         loc_30 = eax;
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10456e3cu));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456e3cu));
     }
     else
     {
         loc_30 = eax;
 E_10023bf6:
-        XI_GLOBAL(uint32_t, 0x10456e3cu) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x10456e3cu) = (uint8_t)(0u);
 ;
         t3 = xi_ld32(self + (94));
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t3));

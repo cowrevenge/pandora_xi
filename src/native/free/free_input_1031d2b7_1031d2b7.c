@@ -1689,7 +1689,7 @@ E_1031d54d:
     goto L_1031d550;
 L_1031d5ab: ;
 E_1031d5ab:
-    t61 = (XI_GLOBAL(uint32_t, 0x103d0240u));
+    t61 = (XI_GLOBAL(uint8_t, 0x103d0240u));
     if ((uint8_t)t61 == (uint8_t)ebx)
     {
 E_1031d5b3:
@@ -1715,7 +1715,7 @@ E_1031d5bd:
             eax = t62;
             edx = t63;
 E_1031d5c6:
-            t64 = (XI_GLOBAL(uint32_t, 0x103d0240u));
+            t64 = (XI_GLOBAL(uint8_t, 0x103d0240u));
             xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)((uint8_t)t64));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
             ecx = xi_ld32(pnx_sp0 + (-472));

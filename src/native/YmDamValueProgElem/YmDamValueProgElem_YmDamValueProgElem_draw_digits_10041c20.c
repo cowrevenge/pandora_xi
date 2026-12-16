@@ -222,16 +222,16 @@ E_10041d08:
                 loc_320 = 0x10u;
             }
 E_10041d14:
-            if ((XI_GLOBAL(uint32_t, 0x1047bac0u)) & 1u)
+            if ((XI_GLOBAL(uint8_t, 0x1047bac0u)) & 1u)
             {
                 eax = (eax & 0xffffff00u) | 1u;
             }
             else
             {
                 eax = (eax & 0xffffff00u) | 1u;
-                ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bac0u));
+                ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bac0u));
 E_10041d20:
-                XI_GLOBAL(uint32_t, 0x1047bac0u) = (uint8_t)((uint8_t)(ecx | eax));
+                XI_GLOBAL(uint8_t, 0x1047bac0u) = (uint8_t)((uint8_t)(ecx | eax));
 ;
                 *out_eax = eax;
                 *out_edx = (edx & 0xffffff00u) | (uint8_t)(ecx | eax);

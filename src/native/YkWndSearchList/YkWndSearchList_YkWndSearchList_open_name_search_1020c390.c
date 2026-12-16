@@ -3,15 +3,18 @@
 #include "YkWndSearchList_YkWndSearchList_open_name_search_1020c390.h"
 #include "FFWCaClrQueryZone_10107b40.h"
 #include "YkWndSearchList_InitInfo_1020a600.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "YkWndSearchList_open_name_search_inner_step_10108010.h"
 #include "YkWndSearchList_open_name_search_read_members_helper_10108030.h"
 
-uint32_t YkWndSearchList_YkWndSearchList_open_name_search(uint32_t pnx_entry, struct YkWndSearchList *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndSearchList_YkWndSearchList_open_name_search(uint32_t pnx_entry, struct YkWndSearchList *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -44,7 +47,7 @@ E_1020c390:
     }
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 E_1020c39c:
-    if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u)) goto L_1020c3dc;
+    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)) goto L_1020c3dc;
 E_1020c3a5:
     *out_eax = eax;
     *out_edx = in_edx;
@@ -68,7 +71,7 @@ E_1020c3a5:
     t10 = YkWndSearchList_open_name_search_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu));
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(2u, (uint32_t)(uintptr_t)(self) + 0x5cu, 1u, 0u, 0u, 0u);
+    t12 = (YkWndSearchList_OpenSearch(0u, XI_PTRP(unsigned char *, self), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), 1u, 0u, 0u, 0u, in_df, t10, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, t10, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return (t12 & 0xffffff00u) | 1u;

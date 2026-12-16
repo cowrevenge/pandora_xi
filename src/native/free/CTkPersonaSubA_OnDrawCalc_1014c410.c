@@ -137,7 +137,7 @@ L_1014c439: ;
             {
                 ecx = (uint8_t)(XI_GLOBAL(uint32_t, 0x10485640u));
                 edx = 1u << ((XI_GLOBAL(uint32_t, 0x10485640u)) & 0x1fu);
-                xi_st32(XI_PTRP(unsigned char *, ecx * 4u + (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)((XI_GLOBAL(uint32_t, 0x10485699u))));
+                xi_st32(XI_PTRP(unsigned char *, ecx * 4u + (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)((XI_GLOBAL(uint8_t, 0x10485699u))));
             }
         }
     }
@@ -161,8 +161,8 @@ L_1014c439: ;
     {
         ecx = t15;
         edx = t16;
-        xi_st8(XI_PTRP(unsigned char *, self) + (28), (uint8_t)((XI_GLOBAL(uint32_t, 0x10485640u))));
-        xi_st8(XI_PTRP(unsigned char *, self) + (29), (uint8_t)((XI_GLOBAL(uint32_t, 0x10485642u))));
+        xi_st8(XI_PTRP(unsigned char *, self) + (28), (uint8_t)((XI_GLOBAL(uint8_t, 0x10485640u))));
+        xi_st8(XI_PTRP(unsigned char *, self) + (29), (uint8_t)((XI_GLOBAL(uint8_t, 0x10485642u))));
     }
     eax = 0u;
     ecx = 1u;

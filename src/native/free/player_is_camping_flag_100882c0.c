@@ -4,6 +4,6 @@
 
 uint32_t player_is_camping_flag(uint32_t in_eax)
 {
-return (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d6a0u)) != 0u;
+return (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d6a0u)) != 0u;
     return 0u;
 }

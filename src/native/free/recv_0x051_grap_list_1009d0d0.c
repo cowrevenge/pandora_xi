@@ -11,7 +11,8 @@ uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     ;
-    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au)));
+
+    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au)));
     *out_eax = arg3 + 4u;
     *out_edx = in_edx;
     t2 = (ZoneSetUp_do_npc_table_set_name_display_mode(XI_CAST(unsigned char *, t1), t1, arg3 + 4u, 0u, 0u, t1, 0u, &pnx_callee_eax, &pnx_callee_ecx), 0u);

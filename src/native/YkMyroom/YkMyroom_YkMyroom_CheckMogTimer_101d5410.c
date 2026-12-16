@@ -209,7 +209,7 @@ L_101d5435: ;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
         (system_message_decode_and_put(0u, 0x52u, in_df, eax, ebp, ebx, ecx, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
-    XI_GLOBAL(uint32_t, 0x10482f18u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(0u);
 ;
     self->mog_stat = (uint32_t)(0u);
 ;
@@ -278,7 +278,7 @@ L_101d54f7: ;
     t43 = (YkMyroom_set_moogle_flag(1u, edx, edx, &pnx_callee_edx), 0u);
     t44 = in_ecx;
     t45 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x10482f18u) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(0u);
 ;
     if ((uint8_t)ebx != 0u)
     {

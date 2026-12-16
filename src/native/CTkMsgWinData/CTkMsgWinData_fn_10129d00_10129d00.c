@@ -8,12 +8,12 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
-    if ((XI_GLOBAL(uint32_t, 0x1036e6e8u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1036e6e8u)) == 0u)
     {
         edx = in_edx;
         goto L_10129d25;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1036e6e8u));
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036e6e8u));
     ecx = 0u;
 L_10129d10: ;
     if ((uint8_t)eax == (uint32_t)(int16_t)arg1) goto L_10129d2b;

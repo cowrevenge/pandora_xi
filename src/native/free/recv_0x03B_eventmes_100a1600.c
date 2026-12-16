@@ -98,7 +98,7 @@ E_100a1644:
 E_100a1659:
     if (ecx == 0u) goto L_100a1749;
 E_100a1661:
-    XI_GLOBAL(uint32_t, 0x104804ccu) = (uint16_t)((uint16_t)edx);
+    XI_GLOBAL(uint16_t, 0x104804ccu) = (uint16_t)((uint16_t)edx);
 ;
     t7 = xi_ld16(XI_PTR(unsigned char *, arg3) + (10)) & 0x7fffu;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t7));
@@ -121,11 +121,11 @@ E_100a1661:
     edi = t8;
 E_100a1687:
     t11 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
-    XI_GLOBAL(uint32_t, 0x10482f40u) = (uint16_t)((uint16_t)t11);
+    XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)t11);
 ;
-    XI_GLOBAL(uint32_t, 0x104855aau) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg3) + (8)));
+    XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg3) + (8)));
 ;
-    XI_GLOBAL(uint32_t, 0x10488208u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10488208u) = (uint8_t)(1u);
 ;
     if ((xi_ld8(XI_PTR(unsigned char *, arg3) + (11)) & 0x80u) != 0u)
     {

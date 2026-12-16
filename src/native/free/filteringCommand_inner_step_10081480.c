@@ -5,7 +5,7 @@
 uint32_t filteringCommand_inner_step(uint32_t param)
 {
 const uint32_t shifted = 1u << (param & 31u);
-    const uint32_t nonzero = ((XI_GLOBAL(uint32_t, 0x1047d499u)) & (uint8_t)shifted) != 0u;
+    const uint32_t nonzero = ((XI_GLOBAL(uint8_t, 0x1047d499u)) & (uint8_t)shifted) != 0u;
 
     return (shifted & 0xFFFFFF00u) | nonzero;
     return 0u;

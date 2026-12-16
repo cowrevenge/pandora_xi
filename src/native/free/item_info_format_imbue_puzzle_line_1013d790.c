@@ -392,7 +392,7 @@ E_1013d790:
     xi_st32(pnx_sp0 + (-592), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-596), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-600), (uint32_t)(in_edi));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-576), (uint8_t)((XI_GLOBAL(uint32_t, 0x103d3c84u))));
+    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-576), (uint8_t)((XI_GLOBAL(uint8_t, 0x103d3c84u))));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-575));
     eax = 0u;
     ecx = 0x1du;

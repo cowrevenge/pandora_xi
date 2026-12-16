@@ -140,7 +140,7 @@ E_1019c646:
     eax = (uint32_t)(uintptr_t)(edi + (uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x29u);
 E_1019c65e:
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-32), (uint32_t)((XI_GLOBAL(uint32_t, 0x1037a800u))));
-    t7 = (XI_GLOBAL(uint32_t, 0x1037a804u));
+    t7 = (XI_GLOBAL(uint8_t, 0x1037a804u));
     xi_st32(pnx_sp0 + (-27), (uint32_t)(0u));
     xi_st8(pnx_sp0 + (-28), (uint8_t)((uint8_t)t7));
     xi_st32(pnx_sp0 + (-23), (uint32_t)(0u));

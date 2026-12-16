@@ -149,12 +149,12 @@ E_1007b792:
 E_1007b796:
     if ((int32_t)edi >= 1024) goto L_1007b813;
 E_1007b79e:
-    if ((XI_GLOBAL(uint32_t, 0x1047d498u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047d498u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
         goto L_1007b7b9;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047d498u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d498u));
 E_1007b7a7:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
     *out_ebx = arg3;

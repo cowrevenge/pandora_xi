@@ -8,7 +8,7 @@ uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
 
-    if ((XI_GLOBAL(uint32_t, 0x104e1b5cu)) != 0u)
+    if ((XI_GLOBAL(uint16_t, 0x104e1b5cu)) != 0u)
     {
         esi = arg3;
         edi = 0x104e1b44u;

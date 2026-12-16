@@ -37,12 +37,12 @@ double d2;
     }
     eax = t1;
     x0 = d3;
-    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104638f5u));
         goto L_1003600e;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104638f5u));
     if (x0 == (double)(XI_GLOBAL(uint32_t, 0x10351708u)))
     {
         eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x10351708u)), (*pnx_top), 0u, in_fswx);

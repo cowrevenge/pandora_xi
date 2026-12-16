@@ -7,6 +7,8 @@
 #include "CMoDistMorphElem_do_Insert_1006ae30.h"
 #include "CMoVuElem_Draw_10043f40.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "KO_MapLocation_fn_10009ea0_10009ea0.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "RegisterWithProcessor_10045d40.h"
@@ -214,7 +216,7 @@ E_100426f0:
     xi_st32(pnx_sp0 + (-176), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-180), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(uintptr_t)(self));
-    if ((XI_GLOBAL(uint32_t, 0x1047bb40u)) & 1u)
+    if ((XI_GLOBAL(uint8_t, 0x1047bb40u)) & 1u)
     {
         loc_a8 = in_ebx;
         loc_ac = in_ebp;
@@ -224,12 +226,12 @@ E_100426f0:
     }
     else
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb40u)));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb40u)));
 E_10042710:
         xi_st32(pnx_sp0 + (-184), (uint32_t)(0x10042cf0u));
         XI_GLOBAL(uint32_t, 0x1047bb04u) = (uint32_t)(0u);
 ;
-        XI_GLOBAL(uint32_t, 0x1047bb40u) = (uint8_t)((uint8_t)(ecx | 1u));
+        XI_GLOBAL(uint8_t, 0x1047bb40u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
         XI_GLOBAL(uint32_t, 0x1047bb08u) = (uint32_t)(0u);
 ;
@@ -463,7 +465,7 @@ E_100429a6:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(4u);
+        t31 = (DynVB_Reserve(XI_CAST(unsigned char *, 4u), 4u, ecx, &pnx_callee_ecx), 0u);
         t32 = in_edx;
         eax = t31;
         edx = t32;
@@ -549,15 +551,15 @@ E_10042a90:
         eax = t57;
         edx = t58;
 E_10042aa7:
-        if (((XI_GLOBAL(uint32_t, 0x1047bb40u)) & 2u) != 0u)
+        if (((XI_GLOBAL(uint8_t, 0x1047bb40u)) & 2u) != 0u)
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb40u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb40u));
         }
         else
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb40u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb40u));
 E_10042ab5:
-            XI_GLOBAL(uint32_t, 0x1047bb40u) = (uint8_t)((uint8_t)(eax | 2u));
+            XI_GLOBAL(uint8_t, 0x1047bb40u) = (uint8_t)((uint8_t)(eax | 2u));
 ;
             *out_eax = eax;
             *out_edx = (edx & 0xffffff00u) | (uint8_t)(eax | 2u);
@@ -625,7 +627,7 @@ E_10042b1f:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        t72 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(6u);
+        t72 = (DynVB_Reserve(XI_CAST(unsigned char *, 6u), 6u, ecx, &pnx_callee_ecx), 0u);
         t73 = in_edx;
         eax = t72;
         edx = t73;
@@ -729,15 +731,15 @@ E_10042c3b:
         eax = t89;
         edx = t90;
 E_10042c5a:
-        if (((XI_GLOBAL(uint32_t, 0x1047bb40u)) & 4u) != 0u)
+        if (((XI_GLOBAL(uint8_t, 0x1047bb40u)) & 4u) != 0u)
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb40u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb40u));
         }
         else
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bb40u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bb40u));
 E_10042c63:
-            XI_GLOBAL(uint32_t, 0x1047bb40u) = (uint8_t)((uint8_t)(eax | 4u));
+            XI_GLOBAL(uint8_t, 0x1047bb40u) = (uint8_t)((uint8_t)(eax | 4u));
 ;
             *out_eax = eax;
             *out_edx = (edx & 0xffffff00u) | (uint8_t)(eax | 4u);

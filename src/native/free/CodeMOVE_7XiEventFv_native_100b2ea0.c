@@ -223,7 +223,7 @@ E_100b316f:
             t42 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (320));
             xi_st32(pnx_sp0 + (-12), (uint32_t)(t42));
             xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-            if (eax != (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)))
+            if (eax != (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
             {
                 eax = t40;
                 ecx = t42;

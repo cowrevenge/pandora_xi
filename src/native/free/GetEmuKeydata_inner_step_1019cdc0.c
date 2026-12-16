@@ -16,7 +16,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x1037a290u)) == 0u)
+    if ((XI_GLOBAL(uint16_t, 0x1037a290u)) == 0u)
     {
         eax = in_eax;
         goto L_1019cdf2;

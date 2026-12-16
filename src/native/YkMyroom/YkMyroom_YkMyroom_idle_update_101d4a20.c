@@ -154,8 +154,8 @@ E_101d4a73:
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_101d4b95;
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 E_101d4a80:
-    if ((XI_GLOBAL(uint32_t, 0x106631d0u)) != 0u) goto L_101d4b95;
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x106631d0u));
+    if ((XI_GLOBAL(uint8_t, 0x106631d0u)) != 0u) goto L_101d4b95;
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106631d0u));
 E_101d4a8d:
     if ((self->field_0x812) != 0u)
     {

@@ -4,7 +4,7 @@
 
 uint32_t menu_abisortw_fn_10225330()
 {
-const uint32_t index = (uint32_t)(XI_GLOBAL(uint32_t, 0x1066716Eu));
-    return (uint32_t)xi_ld8(XI_PTR(unsigned char *, 0x10666EACu + index * 2u));
+const uint32_t index = (uint32_t)(XI_GLOBAL(uint8_t, 0x1066716Eu));
+return (uint32_t)(uintptr_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, 0x10666EACu + index * 2u)));
     return 0u;
 }

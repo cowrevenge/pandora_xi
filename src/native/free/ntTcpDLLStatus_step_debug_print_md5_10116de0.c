@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10116de0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpDLLStatus_step_debug_print_md5_10116de0.h"
+#include "debug_print_md5_10116d30.h"
 
 uint32_t ntTcpDLLStatus_step_debug_print_md5(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t *out_ebx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -53,7 +55,7 @@ L_10116e0b: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (312), (uint32_t)(t18));
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10116d30u)(arg1, t18);
+    t19 = debug_print_md5(arg1, t18, eax, ebp, ecx, edx, esi, &pnx_callee_ecx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (312), (uint32_t)(t19));
     t20 = xi_ld32(XI_PTR(unsigned char *, arg2) + (32));
     xi_st32(XI_PTR(unsigned char *, arg1) + (6688), (uint32_t)(t20));
@@ -90,7 +92,7 @@ L_10116e85: ;
     t16 = xi_ld32(XI_PTR(unsigned char *, arg1) + (312));
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10116d30u)(arg1, t16);
+    t17 = debug_print_md5(arg1, t16, eax, ebp, ecx, edx, esi, &pnx_callee_ecx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (312), (uint32_t)(t17));
     *out_ebx = in_ebx;
     return 1u;
@@ -106,7 +108,7 @@ L_10116ea5: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (304), (uint32_t)(t13));
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10116d30u)(arg1, t12);
+    t14 = debug_print_md5(arg1, t12, eax, ebp, ecx, edx, esi, &pnx_callee_ecx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (312), (uint32_t)(t14));
     *out_ebx = in_ebx;
     return 1u;
@@ -114,7 +116,7 @@ L_10116eed: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (312));
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10116d30u)(arg1, t2);
+    t3 = debug_print_md5(arg1, t2, eax, ebp, ecx, edx, esi, &pnx_callee_ecx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (312), (uint32_t)(t3));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg2) + (28));
     xi_st32(XI_PTR(unsigned char *, arg1) + (2660), (uint32_t)(t4));

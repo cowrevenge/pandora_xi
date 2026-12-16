@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ba5d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCategory_FsWordCategory_parse_eng_entries_101ba5d0.h"
+#include "FsWordCategory_do_GetCell_10223a90.h"
+#include "MenuPanels_GetRowFirstCell_1022bf00.h"
+#include "XiAtelMess_fn_10223930_10223930.h"
+#include "XiAtelMess_fn_1022bda0_1022bda0.h"
 #include "fn_10313979_10313979.h"
 
 uint32_t FsWordCategory_FsWordCategory_parse_eng_entries(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -188,9 +193,9 @@ L_101ba665: ;
 E_101ba665:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1022bda0u)(eax);
+    t7 = (XiAtelMess_fn_1022bda0(eax, ecx, edx, &pnx_callee_eax), 0u);
     t8 = in_edx;
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1022bf00u)(xi_ld32(pnx_sp0 + (-8)));
+    t9 = (MenuPanels_GetRowFirstCell(xi_ld32(pnx_sp0 + (-8)), eax, t7, edx, 0u), 0u);
     t10 = in_ecx;
     eax = t9;
     ecx = t10;
@@ -199,10 +204,10 @@ L_101ba674: ;
 E_101ba674:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223930u)(eax);
+    t3 = (XiAtelMess_fn_10223930(eax, ecx, edx, &pnx_callee_eax), 0u);
     t4 = in_edx;
     *out_ecx = t3;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223a90u)(xi_ld32(pnx_sp0 + (-8)));
+    t5 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), 0u);
     t6 = in_ecx;
     eax = t5;
     ecx = t6;

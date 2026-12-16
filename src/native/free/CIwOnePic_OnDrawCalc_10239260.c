@@ -3,10 +3,13 @@
 #include "CIwOnePic_OnDrawCalc_10239260.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "LobbyScreen_LoadResourceOnce_10245540.h"
+#include "LobbyScreen_ReleaseResource_10245500.h"
 #include "YmResourceFile_ReferenceLoad_100731b0.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "YmResource_fn_10071050_10071050.h"
 #include "YmResource_fn_10071060_10071060.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
+#include "YmSoundElem_SetEffectVolume_10036020.h"
 #include "YmSoundElem_SetZoneVolume_10035f80.h"
 
 void CIwOnePic_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -186,7 +189,7 @@ E_102392e2:
         xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
         t7 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t8 = machine_edx;
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x10071050u)();
+    t9 = (uint32_t)(uintptr_t)((YmResource_fn_10071050(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, edx, 0u), 0u));
         xi_st32(self + (52), (uint32_t)(0u));
         eax = t9;
     }
@@ -322,7 +325,7 @@ E_102393cd:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10245500u)();
+    t18 = (LobbyScreen_ReleaseResource(0u, 0u, ecx, 0u, edx, 0u, 0u, 0u, zf, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t19 = machine_edx;
     t20 = xi_ld32(self + (32)) + 1u;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t20));
@@ -339,7 +342,7 @@ E_102393cd:
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10036020u)(0u);
+    (YmSoundElem_SetEffectVolume(0u, t26, t26, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t27 = machine_edx;
     t28 = xi_ld32(self + (24)) + 1u;
     xi_st32(self + (24), (uint32_t)(t28));

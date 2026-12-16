@@ -4,7 +4,7 @@
 
 uint32_t YkWindows_GetEntryFieldA(uint32_t param)
 {
-if ((XI_GLOBAL(uint32_t, 0x106637a8u)) == 0u)
+if ((XI_GLOBAL(uint8_t, 0x106637a8u)) == 0u)
     {
         return 0u;
     }

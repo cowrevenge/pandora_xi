@@ -1,12 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008c480.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_CallInitMotion_1008c480.h"
+#include "CXiSkeletonActor_IsReadCompleteBody_100d12d0.h"
+#include "XiAtelBuff_SetStatusMotion_1008c6c0.h"
+#include "XiSkeletonActor_GetDvdPosUpperBodyLayer_ii_100cf100.h"
 #include "XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper_100d60c0.h"
+#include "XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled_100cf060.h"
 
-void XiAtelBuff_CallInitMotion(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiAtelBuff_CallInitMotion(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -114,7 +121,7 @@ E_1008c4a3:
 E_1008c4a7:
                     *out_edx = in_edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                    t1 = ((uint32_t (*)(void))(uintptr_t)0x100d12d0u)();
+                    t1 = CXiSkeletonActor_IsReadCompleteBody(XI_CAST(unsigned char *, edi), eax, edi, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t2 = machine_edx;
                     if ((uint8_t)t1 == 0u)
                     {
@@ -129,7 +136,7 @@ E_1008c4b2:
                         *out_eax = eax;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100cf100u)(0u);
+                        t3 = XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(XI_CAST(unsigned char *, edi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
                         t4 = machine_edx;
                         xi_st32(self + (296), (uint32_t)(xi_ld32(self + (296)) | 0x80000000u));
                         eax = t3;
@@ -142,36 +149,36 @@ E_1008c4b2:
 E_1008c4c5:
     if ((xi_ld32(self + (296)) & 0x20000000u) != 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1008c65c;
     }
 E_1008c4d5:
     if (xi_ld8(self + (238)) == 3u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1008c604;
     }
     eax = (eax & 0xffffff00u) | xi_ld8(self + (238));
 E_1008c4e3:
     if ((uint8_t)eax == 4u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1008c604;
     }
 E_1008c4eb:
     if ((uint8_t)eax == 5u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1008c604;
     }
 E_1008c4f3:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100d12d0u)();
+    t5 = CXiSkeletonActor_IsReadCompleteBody(XI_CAST(unsigned char *, edi), eax, edi, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = machine_edx;
     if ((uint8_t)t5 == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1008c65c;
     }
     edx = t6;
@@ -193,16 +200,16 @@ L_1008c523: ;
 E_1008c523:
     if (xi_ld32(self + (164)) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1008c65c;
     }
     ecx = xi_ld32(self + (164));
 E_1008c531:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x100d12d0u)();
+    t15 = CXiSkeletonActor_IsReadCompleteBody(XI_CAST(unsigned char *, ecx), eax, edi, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if ((uint8_t)t15 == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1008c65c;
     }
     eax = t15;
@@ -210,10 +217,10 @@ E_1008c53e:
     t16 = xi_ld32(self + (368));
     *out_edx = t16;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1008c6c0u)(t16);
+    XiAtelBuff_SetStatusMotion(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t16, eax, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t17 = machine_edx;
     edx = t17;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1008c604: ;
 E_1008c604:
     t29 = xi_ld32(self + (296)) | 0x20000000u;
@@ -230,7 +237,7 @@ E_1008c62d:
         if ((uint8_t)eax == 5u) goto L_1008c652;
 E_1008c631:
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t30 = ((uint32_t (*)(void))(uintptr_t)0x100d12d0u)();
+        t30 = CXiSkeletonActor_IsReadCompleteBody(XI_CAST(unsigned char *, edi), eax, edi, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if ((uint8_t)t30 == 0u) goto L_1008c65c;
         eax = t30;
 E_1008c63c:
@@ -260,7 +267,7 @@ E_1008c551:
     t14 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, edi) + (2008), (uint32_t)(0x20202020u));
     edx = t14;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     goto L_1008c604;
 L_1008c589: ;
 E_1008c589:
@@ -269,7 +276,7 @@ E_1008c589:
     (XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t8 = machine_edx;
     edx = t8;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     goto L_1008c604;
 L_1008c598: ;
 E_1008c598:
@@ -286,7 +293,7 @@ E_1008c598:
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (664))))(t22, 0x74696e69u, t22, 0u);
     t24 = machine_edx;
     t25 = xi_ld32(self + (160));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100cf060u)(t25);
+    XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled(XI_CAST(struct XiSkeletonActor *, edi), t25, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     xi_st32(XI_PTR(unsigned char *, edi) + (2008), (uint32_t)(0x20202020u));
     t26 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (uint8_t)t19);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (0));

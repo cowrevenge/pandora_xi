@@ -17,6 +17,6 @@ uint32_t eax;
     t1 = player_get_sub_job_level_inner_step(eax);
     return (uint8_t)t1;
 L_101cc5e8: ;
-return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10485641u)));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint8_t, 0x10485641u)));
     return eax;
 }

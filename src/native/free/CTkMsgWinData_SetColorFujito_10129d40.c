@@ -19,7 +19,7 @@ const unsigned char *param_addr = pnx_sp0 + (4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
     uint32_t eax = 0u;
-    uint8_t dl = (XI_GLOBAL(uint32_t, 0x1036e6e8u));
+    uint8_t dl = (XI_GLOBAL(uint8_t, 0x1036e6e8u));
     const uint8_t cl = 0x8fu;
 
     if (dl != cl)
@@ -34,7 +34,7 @@ const unsigned char *param_addr = pnx_sp0 + (4);
     }
 
 
-    XI_GLOBAL(uint32_t, 0x1036e88au) = (uint8_t)(cl);
+    XI_GLOBAL(uint8_t, 0x1036e88au) = (uint8_t)(cl);
 ;
     xi_st32(XI_PTR(unsigned char *, 0x1036e6ecu + eax * 8u), (uint32_t)(edx));
 

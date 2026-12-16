@@ -4,7 +4,7 @@
 
 uint32_t game_set_global_indirect_e(uint32_t param, uint32_t in_eax)
 {
-XI_GLOBAL(uint32_t, 0x103bf820u) = (uint8_t)((uint8_t)(param & 0xFFu));
+XI_GLOBAL(uint8_t, 0x103bf820u) = (uint8_t)((uint8_t)(param & 0xFFu));
 ;
     return (in_eax & 0xFFFFFF00u) | (uint8_t)(param & 0xFFu);
     return 0u;

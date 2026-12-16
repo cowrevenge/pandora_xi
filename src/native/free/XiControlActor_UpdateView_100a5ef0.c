@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a5ef0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_UpdateView_100a5ef0.h"
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiControlActor_SetAutoRunning_100a6070.h"
 #include "YmDB_SetProjection_10015290.h"
 #include "YmSePlayOpenMainWindow_10037ef0.h"
 #include "config_get_value_10193850.h"
@@ -9,6 +11,7 @@
 void XiControlActor_UpdateView(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -73,20 +76,20 @@ uint32_t eax;
     eax = xi_ld32(self + (112));
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (288)) >> 7u & 1u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_100a6009;
     }
     ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (288)) >> 7u;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (300)) >> 0xdu & 1u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_100a6009;
     }
     edx = xi_ld32(XI_PTR(unsigned char *, eax) + (300)) >> 0xdu;
 L_100a5f2b: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3fu, 0x1cu, 1u, 0xffffffffu);
+    t1 = CTkInputCtrl_fn_10123a70(0x3fu, 0x1cu, 1u, ecx, machine_edx, machine_edx, 0x1cu, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -96,19 +99,19 @@ L_100a5f2b: ;
     {
         eax = t1;
         edx = t2;
-        if ((XI_GLOBAL(uint32_t, 0x10487f81u)) == 0u)
+        if ((XI_GLOBAL(uint8_t, 0x10487f81u)) == 0u)
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
             loc_c = 1u;
         }
         else
         {
-            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f81u));
+            eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f81u));
             loc_c = 0u;
         }
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100a6070u)(loc_c);
+        (XiControlActor_SetAutoRunning(loc_c, machine_edx, loc_c, &pnx_callee_edx), 0u);
         t3 = machine_edx;
         edx = t3;
     }
@@ -138,7 +141,7 @@ L_100a5f73: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a6070u)(0u);
+    t8 = (XiControlActor_SetAutoRunning(0u, machine_edx, 0u, &pnx_callee_edx), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     eax = t8;
@@ -147,46 +150,46 @@ L_100a5f73: ;
 L_100a5f7c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3fu, 0x10u, 1u, 0xffffffffu);
+    t11 = CTkInputCtrl_fn_10123a70(0x3fu, 0x10u, 1u, ecx, machine_edx, machine_edx, 0x10u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     if ((uint8_t)t11 == 0u)
     {
         edx = t13;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
         ecx = t12;
         edx = t13;
-        t14 = (edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u;
-        *out_ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+        t14 = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u;
+        *out_ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
         *out_edx = t14;
-        t15 = (XI_GLOBAL(uint32_t, 0x10487f80u));
+        t15 = (XI_GLOBAL(uint8_t, 0x10487f80u));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t16 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a8cc0u)(t14, in_esi, (uint32_t)(uintptr_t)(self)));
         t17 = in_ecx;
         t18 = machine_edx;
-        if ((XI_GLOBAL(uint32_t, 0x10487f80u)) != 0u)
+        if ((XI_GLOBAL(uint8_t, 0x10487f80u)) != 0u)
         {
-            eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+            eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
             ecx = t17;
             edx = t18;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015290u)(0x438c0000u);
+            t27 = (YmDB_SetProjection(0x438c0000u, eax, ecx, edx), 0u);
             t28 = in_ecx;
             t29 = machine_edx;
             eax = t27;
             ecx = t28;
             edx = t29;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {
-            eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+            eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
             ecx = t17;
             edx = t18;
             *out_ecx = ecx;

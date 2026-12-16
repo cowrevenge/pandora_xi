@@ -77,7 +77,7 @@ L_10148ea3: ;
     eax = t11;
     edx = t12;
     if (!(xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 1u)) goto L_10148eba;
-    if ((XI_GLOBAL(uint32_t, 0x10485641u)) >= 0x63u) goto L_10148ec6;
+    if ((XI_GLOBAL(uint8_t, 0x10485641u)) >= 0x63u) goto L_10148ec6;
 L_10148eba: ;
     *out_eax = eax;
     *out_edx = edx;

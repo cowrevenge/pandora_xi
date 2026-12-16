@@ -150,7 +150,7 @@ uint32_t eax;
     XI_GLOBAL(uint32_t, 0x1066347cu) = (uint32_t)(ebx);
 ;
     t20 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
-    XI_GLOBAL(uint32_t, 0x10663478u) = (uint16_t)((uint16_t)t20);
+    XI_GLOBAL(uint16_t, 0x10663478u) = (uint16_t)((uint16_t)t20);
 ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));

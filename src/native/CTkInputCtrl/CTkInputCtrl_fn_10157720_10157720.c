@@ -11,12 +11,12 @@ double d2;
     uint32_t t1;
     uint32_t t4;
 
-    t1 = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218b8u));
+    t1 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b8u));
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg1 - xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)))) / xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));
     d3 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     self->field_0x8c = (float)((float)d2);
 ;
-    t4 = (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x106218bau));
+    t4 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218bau));
     self->field_0x55 = (uint8_t)(1u);
 ;
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg2 - xi_fr(pnx_fcw, (double)(int32_t)t4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)))) / xi_fr(pnx_fcw, (double)(int32_t)t4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));

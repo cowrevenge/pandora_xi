@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008b410.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump_1008b410.h"
+#include "send_0x11D_jump_100a2720.h"
 
 uint32_t XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump(struct XiAtelBuff *self)
 {
@@ -21,7 +22,7 @@ uint32_t eax;
     else
     {
         eax = t1;
-        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (self->field_0x74) == (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au));
+        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (self->field_0x74) == (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
         edx = (t1 >> 0x16u & 0xffffff00u) | (t1 >> 0x16u & 1u);
         if ((uint8_t)edx != (eax >> 0x15u & 1u))
         {

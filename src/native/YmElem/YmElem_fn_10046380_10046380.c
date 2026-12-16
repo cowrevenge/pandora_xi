@@ -66,9 +66,9 @@ uint32_t eax;
     (XiZone_XiZone_GetAmbient(XI_CAST(struct XiZone *, t2), 0x1047bbd8u, eax, 0u), 0u);
     t3 = in_ecx;
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x1047bbd8u))));
-    if ((XI_GLOBAL(uint32_t, 0x1047bbdau)) < 0x80u)
+    if ((XI_GLOBAL(uint8_t, 0x1047bbdau)) < 0x80u)
     {
-        eax = ((XI_GLOBAL(uint32_t, 0x1047bbd8u)) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bbdau));
+        eax = ((XI_GLOBAL(uint32_t, 0x1047bbd8u)) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bbdau));
         ecx = (t3 & 0xffffff00u) | 0x80u;
         loc_8 = (XI_GLOBAL(uint32_t, 0x1047bbd8u));
         eax = (uint8_t)eax * 2u;

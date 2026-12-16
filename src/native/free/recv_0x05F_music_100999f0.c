@@ -15,7 +15,7 @@ uint32_t eax;
     {
         eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (4));
         t1 = xi_ld16(XI_PTR(unsigned char *, arg3) + (6));
-        XI_GLOBAL(uint32_t, 0x10482f1cu) = (uint16_t)(0xffffu);
+        XI_GLOBAL(uint16_t, 0x10482f1cu) = (uint16_t)(0xffffu);
 ;
         xi_st16(XI_PTR(unsigned char *, 0x10485fe4u + (uint16_t)eax * 2u), (uint16_t)((uint16_t)t1));
         eax = (uint16_t)eax;

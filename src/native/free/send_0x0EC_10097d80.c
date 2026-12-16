@@ -19,9 +19,9 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    if ((XI_GLOBAL(uint32_t, 0x10487ef4u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487ef4u)) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487ef4u));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487ef4u));
         edx = in_edx;
         goto L_10097dc5;
     }
@@ -63,7 +63,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(eax, 4u, 0u);
     t8 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x10487ef4u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10487ef4u) = (uint8_t)(1u);
 ;
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;

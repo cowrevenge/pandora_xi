@@ -197,11 +197,11 @@ E_101d663d:
         edx = t31;
     }
 E_101d6657:
-    XI_GLOBAL(uint32_t, 0x106631d0u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106631d0u) = (uint8_t)(1u);
 ;
-    XI_GLOBAL(uint32_t, 0x106218e6u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x106218e6u) = (uint8_t)(1u);
 ;
-    XI_GLOBAL(uint32_t, 0x10482f18u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(1u);
 ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

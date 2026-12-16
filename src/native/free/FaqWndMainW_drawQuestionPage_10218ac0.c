@@ -4,6 +4,7 @@
 #include "FDtBrowser_CurDepth_1010a4f0.h"
 #include "FDtBrowser_CurNode_1010a4d0.h"
 #include "FDtHistIter_IsDone_1010f510.h"
+#include "FDtHistIter_Next_1010f540.h"
 #include "FDtHistIter_dtor_1010f340.h"
 #include "FDtNodeSlotIter_Slot_101124b0.h"
 #include "FDtSlot_DispText_10110ac0.h"
@@ -20,6 +21,7 @@
 #include "GNString_ctor_RC8GNString_101091b0.h"
 #include "NetCellFont_Release_101090a0.h"
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
+#include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "font_char_advance_1011d840.h"
 
 void FaqWndMainW_drawQuestionPage(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -535,7 +537,7 @@ E_10218cd4:
         xi_st32(pnx_sp0 + (-224), (uint32_t)(t58));
         *out_edx = t59;
         xi_st32(pnx_sp0 + (204), xi_ld32(pnx_sp0 + (-220)));
-        t60 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6020u)(t58);
+        t60 = XiTextInputContext_getDisplayString((uint32_t)(uintptr_t)(xi_ld32(self + (836))), XI_CAST(unsigned char *, t58), t58, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
         t61 = machine_edx;
         xi_st32(pnx_sp0 + (-228), (uint32_t)(t60));
         *out_edx = t61;
@@ -651,7 +653,7 @@ E_102190c0:
         xi_st16(self + (600), (uint16_t)((uint16_t)(xi_ld16(self + (600)) + 1u)));
         *out_ebx = t106;
         *out_edx = t104;
-        t107 = ((uint32_t (*)(void))(uintptr_t)0x1010f540u)();
+        t107 = (FDtHistIter_Next(t105, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-116)), machine_edx, 0u, &pnx_callee_eax), 0u);
         t108 = machine_edx;
         xi_st32(pnx_sp0 + (-172), (uint32_t)(t106 + 1u));
         *out_edx = t108;
@@ -688,7 +690,7 @@ E_10219138:
     {
         eax = eax - 3u;
 E_10219164:
-        XI_GLOBAL(uint32_t, 0x1066469cu) = (uint16_t)((uint16_t)(-((xi_ld8(XI_PTR(unsigned char *, ecx) + (24)) & 0x80u) != 0u) + 2u));
+        XI_GLOBAL(uint16_t, 0x1066469cu) = (uint16_t)((uint16_t)(-((xi_ld8(XI_PTR(unsigned char *, ecx) + (24)) & 0x80u) != 0u) + 2u));
 ;
     }
     else
@@ -699,14 +701,14 @@ E_1021913d:
         {
 E_1021914b:
             t113 = xi_ld8(XI_PTR(unsigned char *, ecx) + (24));
-            XI_GLOBAL(uint32_t, 0x1066469cu) = (uint16_t)((uint8_t)(~t113 | 0x40u) >> 6u);
+            XI_GLOBAL(uint16_t, 0x1066469cu) = (uint16_t)((uint8_t)(~t113 | 0x40u) >> 6u);
 ;
             edx = (edx & 0xffff0000u) | (uint8_t)(~t113 | 0x40u) >> 6u;
         }
         else
         {
 E_10219140:
-            XI_GLOBAL(uint32_t, 0x1066469cu) = (uint16_t)(1u);
+            XI_GLOBAL(uint16_t, 0x1066469cu) = (uint16_t)(1u);
 ;
         }
     }
@@ -1231,7 +1233,7 @@ E_102190af:
     goto L_102190b1;
 L_10219178: ;
 E_10219178:
-    XI_GLOBAL(uint32_t, 0x1066469cu) = (uint16_t)(0u);
+    XI_GLOBAL(uint16_t, 0x1066469cu) = (uint16_t)(0u);
 ;
     goto L_1021917f;
 }

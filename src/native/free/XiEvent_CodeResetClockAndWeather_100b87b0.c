@@ -18,21 +18,21 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x104886dau)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104886dau)) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104886dau));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104886dau));
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104886dau));
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104886dau));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = (EnableGameTimer_10XiDateTimeFv_native(), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
-        XI_GLOBAL(uint32_t, 0x1065cb20u) = (uint8_t)(0u);
+        XI_GLOBAL(uint8_t, 0x1065cb20u) = (uint8_t)(0u);
 ;
         eax = t1;
         ecx = t2;

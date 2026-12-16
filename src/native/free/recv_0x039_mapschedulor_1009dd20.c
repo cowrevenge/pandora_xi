@@ -254,7 +254,7 @@ E_1009de2d:
     ecx = (XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
     ebx = (XI_GLOBAL(uint32_t, 0x1047fb40u));
 E_1009de40:
-    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) == 0u) goto L_1009de54;
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) == 0u) goto L_1009de54;
 E_1009de4a:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

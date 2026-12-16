@@ -253,7 +253,7 @@ E_1022cfda:
     return 4u;
 L_1022cfe3: ;
 E_1022cfe3:
-    if ((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u) goto L_1022cff5;
+    if ((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u) goto L_1022cff5;
 E_1022cfec:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -279,8 +279,8 @@ E_1022d016:
     t21 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
     t22 = (t21 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (68));
     t23 = (esi + 0xeu & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (2));
-    t24 = (t22 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485643u));
-    t25 = (t23 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485642u));
+    t24 = (t22 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485643u));
+    t25 = (t23 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485642u));
     t26 = (t24 & 0xffffff00u) | (uint8_t)(edx >> 8u);
     *out_ebx = ebx;
     *out_eax = t26;
@@ -347,7 +347,7 @@ E_1022d091:
 E_1022d099:
     if ((int32_t)edi >= 736) goto L_1022d0fd;
 E_1022d0a1:
-    if ((int16_t)(XI_GLOBAL(uint32_t, 0x106679e0u)) <= 0) goto L_1022d0b4;
+    if ((int16_t)(XI_GLOBAL(uint16_t, 0x106679e0u)) <= 0) goto L_1022d0b4;
 E_1022d0ab:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -355,7 +355,7 @@ E_1022d0ab:
     return 6u;
 L_1022d0b4: ;
 E_1022d0b4:
-    t38 = (XI_GLOBAL(uint32_t, 0x10485640u));
+    t38 = (XI_GLOBAL(uint8_t, 0x10485640u));
     arg_0x4 = (uint32_t)(t38 != 0x10u);
     ecx = (ecx & 0xffffff00u) | t38 != 0x10u;
     ebx = arg_0x4;

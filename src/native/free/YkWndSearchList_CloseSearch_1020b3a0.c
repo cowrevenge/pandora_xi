@@ -19,7 +19,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    XI_GLOBAL(uint32_t, 0x106644ecu) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x106644ecu) = (uint8_t)(0u);
 ;
     *out_eax = xi_ld32(self + (0));
     *out_edx = in_edx;

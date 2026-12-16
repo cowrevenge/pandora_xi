@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102390d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwTownMenu_OnKeyDown_102390d0.h"
+#include "CIwTownMenu_fn_10238f50_10238f50.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
@@ -80,7 +81,7 @@ E_10239112:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10238f50u)(eax);
+        t7 = (CIwTownMenu_fn_10238f50(eax, 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_edx), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         xi_st32(self + (28), (uint32_t)((uint32_t)(int16_t)arg2));

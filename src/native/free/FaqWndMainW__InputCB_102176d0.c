@@ -342,9 +342,9 @@ E_10217778:
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-100)));
     t25 = fn_10312090(0x10664550u, t22, 0x14au, t22, machine_edx, &pnx_callee_edx);
     t26 = machine_edx;
-    XI_GLOBAL(uint32_t, 0x1066469au) = (uint8_t)(0u);
+    XI_GLOBAL(uint8_t, 0x1066469au) = (uint8_t)(0u);
 ;
-    XI_GLOBAL(uint32_t, 0x1066469bu) = (uint8_t)((uint8_t)ebx);
+    XI_GLOBAL(uint8_t, 0x1066469bu) = (uint8_t)((uint8_t)ebx);
 ;
     t27 = xi_ld32(XI_PTR(unsigned char *, edi) + (2288));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(t27));

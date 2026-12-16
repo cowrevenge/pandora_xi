@@ -11,12 +11,13 @@
 #include "StDancer_SetFlags_102517d0.h"
 #include "StDancer_SetVisible_wrapper_1024ce10.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
+#include "YmSoundElem_SetEffectVolume_10036020.h"
 #include "config_get_value_10193850.h"
 #include "gcPolMessageInit_100f76b0.h"
 #include "gcPolMessageTerm_100f76d0.h"
 #include "menu_keytops3_fn_10239480_10239480.h"
 
-void DancerJobChange(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void DancerJobChange(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -131,7 +132,7 @@ E_1024cb24:
     *out_edx = edx;
     t3 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = NT_SYS_Proc(0u, XI_CAST(unsigned char *, t3), eax, in_ebx, t3, edx, esi, in_ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t4 = NT_SYS_Proc(0u, XI_CAST(unsigned char *, t3), in_cf, eax, in_ebp, in_ebx, t3, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t5 = in_ecx;
     t6 = machine_edx;
     if (edi != 1u)
@@ -180,7 +181,7 @@ E_1024cb6a:
     *out_edx = edx;
     t19 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t20 = NT_SYS_Proc(0u, XI_CAST(unsigned char *, t19), eax, in_ebx, t19, edx, esi, in_ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t20 = NT_SYS_Proc(0u, XI_CAST(unsigned char *, t19), in_cf, eax, in_ebp, in_ebx, t19, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t21 = in_ecx;
     t22 = machine_edx;
     *out_edx = t22;
@@ -243,7 +244,7 @@ E_1024cbc1:
     t32 = in_ecx;
     t33 = machine_edx;
     *out_ecx = t32;
-    t34 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10036020u)(0u);
+    t34 = (YmSoundElem_SetEffectVolume(0u, t33, t33, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t35 = in_ecx;
     t36 = machine_edx;
     *out_edx = t36;
@@ -259,7 +260,7 @@ E_1024cbf8:
     *out_edx = edx;
     t39 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t40 = NT_SYS_Proc(0u, XI_CAST(unsigned char *, t39), eax, in_ebx, t39, edx, esi, in_ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t40 = NT_SYS_Proc(0u, XI_CAST(unsigned char *, t39), in_cf, eax, in_ebp, in_ebx, t39, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t41 = in_ecx;
     t42 = machine_edx;
     if (esi != 1u)

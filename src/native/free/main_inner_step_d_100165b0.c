@@ -304,7 +304,7 @@ E_10016717:
         t18 = (XI_GLOBAL(uint32_t, 0x103506acu));
         t19 = (XI_GLOBAL(uint32_t, 0x103506b0u));
         xi_st32(XI_PTR(unsigned char *, edi) + (-1), (uint32_t)(t18));
-        t20 = (XI_GLOBAL(uint32_t, 0x103506b8u));
+        t20 = (XI_GLOBAL(uint16_t, 0x103506b8u));
         xi_st32(XI_PTR(unsigned char *, edi) + (3), (uint32_t)(t19));
         xi_st32(XI_PTR(unsigned char *, edi) + (7), (uint32_t)(t17));
         xi_st16(XI_PTR(unsigned char *, edi) + (11), (uint16_t)((uint16_t)t20));

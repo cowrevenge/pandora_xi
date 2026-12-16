@@ -3,7 +3,10 @@
 #include "NT_SYS_Proc_100daf30.h"
 #include "App_SetGlobalAndClearCamera_10017670.h"
 #include "CApp_get_instance_10016410.h"
+#include "CliLocalTask_1008abe0.h"
 #include "KmItem_fn_100fc160_100fc160.h"
+#include "NT_SYS_ProcBase_100da750.h"
+#include "NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk_100f7960.h"
 #include "NetCellFont_IsInitialized_100dc2c0.h"
 #include "POLSTAT_OnlineStatGet_100f7a80.h"
 #include "gcConfSet2_100e46a0.h"
@@ -11,11 +14,20 @@
 #include "gcZoneBackUpPos_100f9d70.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 #include "nt_sys_is_initialized_100dbca0.h"
+#include "pol_viewer_api_slot_b04_10310bbd.h"
+#include "pol_viewer_api_slot_d18_10310dd8.h"
 
-uint32_t NT_SYS_Proc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t NT_SYS_Proc(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -162,7 +174,7 @@ L_100daf48: ;
 E_100daf48:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t62 = ((uint32_t (*)(void))(uintptr_t)0x100da750u)();
+    t62 = (uint32_t)(uintptr_t)(NT_SYS_ProcBase(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_cf, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_of, in_pf, in_sf, in_zf, eax, in_ebp, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t63 = in_ecx;
     t64 = machine_edx;
     *out_ecx = t63;
@@ -247,7 +259,7 @@ L_100dafb3: ;
 E_100dafb3:
     t78 = xi_ld32(self + (8)) + 1u;
     xi_st32(self + (8), (uint32_t)(t78));
-    XI_GLOBAL(uint32_t, 0x10482f1eu) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10482f1eu) = (uint8_t)(1u);
 ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -256,7 +268,7 @@ L_100dafc7: ;
 E_100dafc7:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t55 = ((uint32_t (*)(void))(uintptr_t)0x100da750u)();
+    t55 = (uint32_t)(uintptr_t)(NT_SYS_ProcBase(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_cf, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_of, in_pf, in_sf, in_zf, eax, in_ebp, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t56 = in_ecx;
     t57 = machine_edx;
     *out_ecx = t56;
@@ -265,16 +277,16 @@ E_100dafc7:
     t59 = in_ecx;
     t60 = machine_edx;
     xi_st32(self + (184), (uint32_t)(t58));
-    if ((XI_GLOBAL(uint32_t, 0x10482f1eu)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10482f1eu)) != 0u)
     {
-        eax = (t58 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f1eu));
+        eax = (t58 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f1eu));
         ecx = t59;
         edx = t60;
         ebx = (in_ebx & 0xffffff00u) | (uint8_t)t55;
     }
     else
     {
-        eax = (t58 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10482f1eu));
+        eax = (t58 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f1eu));
         ecx = t59;
         edx = t60;
         ebx = (in_ebx & 0xffffff00u) | (uint8_t)t55;
@@ -283,7 +295,7 @@ E_100dafe4:
     }
 E_100dafe7:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t61 = ((uint32_t (*)(void))(uintptr_t)0x1008abe0u)();
+    t61 = (CliLocalTask(0u, XI_CAST(unsigned char *, in_ecx), eax, in_ebp, ebx, in_ecx, in_edi, machine_edx, in_esi, in_fswx, eax, in_ebp, in_edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return (t61 & 0xffffff00u) | (uint8_t)ebx;
@@ -291,7 +303,7 @@ L_100daff2: ;
 E_100daff2:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t41 = ((uint32_t (*)(void))(uintptr_t)0x100da750u)();
+    t41 = (uint32_t)(uintptr_t)(NT_SYS_ProcBase(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_cf, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_of, in_pf, in_sf, in_zf, eax, in_ebp, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t42 = in_ecx;
     t43 = machine_edx;
     *out_ecx = t42;
@@ -302,7 +314,7 @@ E_100daff2:
     xi_st32(self + (184), (uint32_t)(t44));
     *out_ecx = t45;
     *out_edx = t46;
-    t47 = ((uint32_t (*)(void))(uintptr_t)0x1008abe0u)();
+    t47 = (CliLocalTask(0u, XI_CAST(unsigned char *, in_ecx), t44, in_ebp, ebx, in_ecx, in_edi, machine_edx, in_esi, in_fswx, t44, in_ebp, in_edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t48 = in_ecx;
     t49 = machine_edx;
     *out_ecx = t48;
@@ -338,7 +350,7 @@ L_100db036: ;
 E_100db036:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t36 = ((uint32_t (*)(void))(uintptr_t)0x100da750u)();
+    t36 = (uint32_t)(uintptr_t)(NT_SYS_ProcBase(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_cf, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_of, in_pf, in_sf, in_zf, eax, in_ebp, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t37 = in_ecx;
     t38 = machine_edx;
     t39 = xi_ld32(self + (8)) + 1u;
@@ -390,7 +402,7 @@ E_100db05a:
     *out_ecx = t12;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100f7960u)();
+    t14 = (NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(eax, ecx, edx, &pnx_callee_eax), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     *out_ecx = t15;

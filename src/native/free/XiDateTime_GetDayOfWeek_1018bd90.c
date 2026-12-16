@@ -30,9 +30,9 @@ uint32_t eax;
     }
     eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (9)));
-    if ((XI_GLOBAL(uint32_t, 0x1065cb20u)) != 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1065cb20u)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1065cb20u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065cb20u));
         goto L_1018bdb6;
     }
     *out_ecx = ecx;

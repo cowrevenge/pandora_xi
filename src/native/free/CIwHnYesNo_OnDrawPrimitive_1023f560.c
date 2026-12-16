@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023f560.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwHnYesNo_OnDrawPrimitive_1023f560.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "fn_1023f450_1023f450.h"
 #include "fn_10312031_10312031.h"
 
@@ -11,6 +12,8 @@ void CIwHnYesNo_OnDrawPrimitive(unsigned char *self, uint32_t in_df, uint32_t in
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1916];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1876;
@@ -37,7 +40,7 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-1804), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-1808), (uint32_t)(in_edi));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-1024), (uint8_t)((XI_GLOBAL(uint32_t, 0x103d3c84u))));
+    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-1024), (uint8_t)((XI_GLOBAL(uint8_t, 0x103d3c84u))));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1023));
     eax = 0u;
     ecx = 0xffu;
@@ -103,7 +106,7 @@ L_1023f69b: ;
     xi_st16(pnx_sp0 + (-1794), (uint16_t)(0u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1800));
     xi_st32(pnx_sp0 + (1804), xi_ld32(pnx_sp0 + (-1808)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-1800)));
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t13), (uint32_t)(uintptr_t)(pnx_sp0 + (-1800)), edi, in_edx, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-1800)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t14 = in_edx;
     xi_st16(pnx_sp0 + (-1800), (uint16_t)((uint16_t)(xi_ld16(pnx_sp0 + (-1800)) + 0x30u)));
     xi_st16(pnx_sp0 + (-1798), (uint16_t)((uint16_t)(xi_ld16(pnx_sp0 + (-1798)) + 4u)));

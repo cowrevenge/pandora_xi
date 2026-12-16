@@ -45,13 +45,13 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, t1) + (32), (uint32_t)(arg1));
     xi_st32(XI_PTR(unsigned char *, t1) + (36), (uint32_t)(1u));
     xi_st32(XI_PTR(unsigned char *, t4) + (28), (uint32_t)(t1));
-    if ((XI_GLOBAL(uint32_t, 0x103bbde0u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x103bbde0u)) == 0u)
     {
         ebx = t4;
     }
     else
     {
-        eax = (t7 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103bbde0u));
+        eax = (t7 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103bbde0u));
         edx = t8;
         ebx = t4;
         esi = t1;

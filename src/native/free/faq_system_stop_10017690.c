@@ -4,6 +4,7 @@
 #include "CTkMenuMng_DeleteMenuAll_1015d9e0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "FDtXiRestart_101151e0.h"
+#include "SqsMusicVolumeTranslate_10246790.h"
 #include "gcPolMessageTerm_100f76d0.h"
 #include "sqPolSetReturnValue_10310f85.h"
 
@@ -67,13 +68,13 @@ E_10017690:
     ecx = t3;
     edx = t4;
 E_100176a5:
-    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104638f5u));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104638f5u));
 E_100176ae:
         if ((XI_GLOBAL(uint32_t, 0x1046393cu)) == 0u)
         {
@@ -87,7 +88,7 @@ E_100176b8:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10246790u)(0xffffffffu, 0u, 0u);
+            t5 = (SqsMusicVolumeTranslate(0xffffffffu, 0u, 0u, eax, 0u, ecx, 0u, edx, 0u), 0u);
             t6 = in_ecx;
             t7 = machine_edx;
             eax = t5;
@@ -132,9 +133,9 @@ E_100176d6:
 E_100176e0: ;
     }
 E_100176e3:
-    if ((XI_GLOBAL(uint32_t, 0x10456a50u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10456a50u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10456a50u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456a50u));
 E_100176ec:
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
         (sqPolSetReturnValue(XI_CAST(unsigned char *, 0u), edx), 0u);

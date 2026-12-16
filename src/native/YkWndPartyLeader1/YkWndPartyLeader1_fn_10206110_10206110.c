@@ -9,6 +9,8 @@
 #include "YkWndPartyMember_OnOK_10205280.h"
 #include "YkWndParty_OpenConfirmYesno_10204ee0.h"
 #include "YkWndParty_Search_10204c60.h"
+#include "call_gcGroupBreakupSet_stub_10205010.h"
+#include "call_gcGroupLeaveSet_stub_a_10205260.h"
 #include "party_menu_ask_kick_10204fe0.h"
 #include "party_menu_ask_leader_change_10205040.h"
 #include "party_menu_open_name_search_10204ed0.h"
@@ -106,7 +108,7 @@ L_1020615f: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10205010u)();
+    t9 = (call_gcGroupBreakupSet_stub(0u, eax, edx), 0u);
     t10 = machine_edx;
     *out_edx = t10;
     return;
@@ -114,7 +116,7 @@ L_10206167: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10205260u)();
+    t7 = (call_gcGroupLeaveSet_stub_a(0u, eax, edx), 0u);
     t8 = machine_edx;
     *out_edx = t8;
     return;
@@ -143,7 +145,7 @@ L_1020619a: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = party_menu_open_name_search(eax, 0u, 0u, edx, 0u);
+    t2 = party_menu_open_name_search(eax, 0u, 0u, 0u, 0u, edx, 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

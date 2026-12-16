@@ -11,7 +11,7 @@ void EnableGameTimer_10XiDateTimeFv_native()
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-XI_GLOBAL(uint32_t, 0x10377c6cu) = (uint8_t)((uint8_t)1u);
+XI_GLOBAL(uint8_t, 0x10377c6cu) = (uint8_t)((uint8_t)1u);
 ;
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x1065cb04u));

@@ -1,15 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084210.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_EnableUserControlCamera_10084210.h"
+#include "Camera_PlaceRelativeToActor_10021680.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "YmDB_SetProjection_10015290.h"
 #include "camera_manager_get_current_camera_10015250.h"
 #include "config_get_value_10193850.h"
 
-void XiActor_EnableUserControlCamera(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiActor_EnableUserControlCamera(uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -37,7 +43,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 ;
-    XI_GLOBAL(uint32_t, 0x10351220u) = (uint8_t)(1u);
+    XI_GLOBAL(uint8_t, 0x10351220u) = (uint8_t)(1u);
 ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
@@ -71,7 +77,7 @@ uint32_t eax;
         t9 = machine_edx;
         *out_edx = t9;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10021680u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-24)));
+        t10 = (Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-24)), eax, in_ebx, t8, in_edi, edx, in_esi, in_fswx, in_ebx, edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t11 = in_ecx;
         t12 = machine_edx;
         *out_ecx = t11;
@@ -85,12 +91,12 @@ uint32_t eax;
         ecx = t14;
         edx = t15;
     }
-    if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x10487f80u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
         goto L_1008429f;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x438c0000u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x438c0000u));
     *out_eax = eax;

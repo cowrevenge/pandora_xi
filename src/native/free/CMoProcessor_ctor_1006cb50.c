@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006cb50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoProcessor_ctor_1006cb50.h"
+#include "CMoProcessor_InitRotationMatrices_1006ce70.h"
 #include "Mem_AllocDefault_1002c890.h"
+#include "ProcessorInit_InitMatrices_100700e0.h"
+#include "Processor_InitIdentityMatrices_1006ef70.h"
 #include "VectorCtorIterator_CallForEachElement_10001070.h"
 
 void CMoProcessor_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -43,14 +46,14 @@ uint32_t eax;
     t1 = ((uint32_t (*)(void))(uintptr_t)0x1006cce0u)();
     t2 = in_ecx;
     t3 = machine_edx;
-    if ((XI_GLOBAL(uint32_t, 0x1047cf78u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047cf78u)) == 0u)
     {
-        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047cf78u));
+        eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047cf78u));
         ecx = t2;
         edx = t3;
         goto L_1006cbb3;
     }
-    eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047cf78u));
+    eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047cf78u));
     ecx = t2;
     edx = t3;
     *out_eax = eax;
@@ -74,20 +77,20 @@ uint32_t eax;
     t7 = (VectorCtorIterator_CallForEachElement(0u, esi + 0x810u, 0x40u, 4u, 0x1006cc30u, in_eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t8 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c368u));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x1006ce70u)();
+    t9 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, t7, t8, t8, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c298u));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x1006ef70u)();
+    t11 = (Processor_InitIdentityMatrices(XI_CAST(unsigned char *, esi), 0u, t9, t10, t10, &pnx_callee_edx), 0u);
     XI_GLOBAL(uint32_t, 0x1047cf7cu) = (uint32_t)(esi);
 ;
     return;
 L_1006cbb3: ;
-    if ((XI_GLOBAL(uint32_t, 0x1047ce60u)) == 0u)
+    if ((XI_GLOBAL(uint8_t, 0x1047ce60u)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047ce60u));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047ce60u));
         goto L_1006cbf1;
     }
-    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047ce60u));
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047ce60u));
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
@@ -103,10 +106,10 @@ L_1006cbb3: ;
     esi = t12;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c368u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x1006ce70u)();
+    t14 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, eax, edx, edx, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c1c8u));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x100700e0u)();
+    t16 = (ProcessorInit_InitMatrices(XI_CAST(unsigned char *, esi), 0u, t14, t15, t15, &pnx_callee_edx), 0u);
     XI_GLOBAL(uint32_t, 0x1047cf7cu) = (uint32_t)(esi);
 ;
     return;
@@ -126,7 +129,7 @@ L_1006cbf1: ;
     esi = t17;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c368u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1006ce70u)();
+    t19 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, eax, edx, edx, &pnx_callee_edx), 0u);
     XI_GLOBAL(uint32_t, 0x1047cf7cu) = (uint32_t)(esi);
 ;
     return;
