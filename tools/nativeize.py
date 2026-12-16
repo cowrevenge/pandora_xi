@@ -55,6 +55,12 @@ ACCESS_OPS = tuple(sorted(WRITE_OPS | READ_OPS))
 # word. Module level, next to OPW/READ_OPS, so the control asks the station's own pattern.
 NARROW_GLOBAL_OPS207 = {'rd8': 'uint8_t', 'rd16': 'uint16_t',
                        'wr8': 'uint8_t', 'wr16': 'uint16_t'}
+FLOAT_GLOBAL_OPS211 = {'rdf32': 'float', 'wrf32': 'float',
+                       'rdf64': 'double', 'wrf64': 'double'}
+# PASS 211: the float spellings of the same defect. rdf80/wrf80 are deliberately absent - this file already
+# owns the 80-bit form (the loaders map names `rdf80 -> xi_ld80`, _F80_LOAD guards it, and the comments at
+# :5814 say why a broad f?80 sweep would collide). Image globals only: other bases go through the loaders map.
+
 CAST = re.compile(r'^\(\s*(?:(?:const|unsigned|signed|volatile)\s+)*'
                   r'(?:uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t|'
                   r'CowU8|CowU16|CowU32|CowU64|CowS32|CowAddr|size_t|uintptr_t|'
@@ -6272,6 +6278,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             if (os.environ.get('PNX_NARROWGLOBAL207', '1').strip().lower()
                     not in ('0', 'off', 'no', 'false') and op in NARROW_GLOBAL_OPS207):
                 t = NARROW_GLOBAL_OPS207[op]
+            elif (os.environ.get('PNX_FLOATGLOBAL211', '1').strip().lower()
+                    not in ('0', 'off', 'no', 'false') and op in FLOAT_GLOBAL_OPS211):
+                # PASS 211: the guest moved a FLOAT or a DOUBLE through this address, so C has to too. An
+                # integer XI_GLOBAL here reinterprets the bit pattern on a read and, on a store, writes C's
+                # conversion of the value - which is why these rows are filed `memory`, not `eax`.
+                t = FLOAT_GLOBAL_OPS211[op]
             else:
                 t = 'uint32_t'
             arg = m.group(1)
