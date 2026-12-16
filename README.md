@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 2.7% judged gold on the 32-bit judge (591 gold of 2,101 judged there), pass rate 28.1% (gold / judged). 578 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 2.8% judged gold on the 32-bit judge (598 gold of 2,149 judged there), pass rate 27.8% (gold / judged). 585 of that gold survived the sabotage control on that judge.
 
-Measured at commit d927c0b2, 2026-12-17 06:19 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 8b110531, 2026-12-17 06:46 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (29,398 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
+x64 DLL: LINKED (29,448 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,184 / 21,505 functions
-judged   #...................   2.7%  591 / 21,505  (32-bit judge; 2,101 rows judged there)
+judged   #...................   2.8%  598 / 21,505  (32-bit judge; 2,149 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,20 +27,20 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 591 |
-| of those, survived the sabotage control on THAT judge | 578 |
-| rows judged on the 32-bit judge so far | 2,101 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 598 |
+| of those, survived the sabotage control on THAT judge | 585 |
+| rows judged on the 32-bit judge so far | 2,149 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 5,188 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 2,101 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,020 units     488 gold     579 judged there   84.3%
-  makes calls to another unit by name         8,615 units      73 gold   1,108 judged there    6.6%
-  calls through a raw address                 5,188 units       0 gold     230 judged there    0.0%
-  has pnx_frame                               9,962 units       6 gold     831 judged there    0.7%
-  x87                                         1,790 units      30 gold     291 judged there   10.3%
+unit texts on disk this run; gold and judged are the 32-bit judge, 2,147 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,020 units     495 gold     601 judged there   82.4%
+  makes calls to another unit by name         8,615 units      73 gold   1,122 judged there    6.5%
+  calls through a raw address                 5,188 units       0 gold     236 judged there    0.0%
+  has pnx_frame                               9,962 units       6 gold     846 judged there    0.7%
+  x87                                         1,790 units      30 gold     296 judged there   10.1%
 
 Raw-address call sites left: 11,937 (in 5,188 units, 3,149 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
 Fixed-offset accesses left: 43,088 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,377 units) - counted this run
@@ -52,8 +52,8 @@ Classes offset-free / total: 0 / 514
 | Units on disk (generated, incl. 96 still guest-shaped and listed) | 21,280 |
 | Registry entries (what nativeize shipped) | 21,280 |
 | Classes typed / total known | 462 / 514 |
-| Fields typed (pointer / float / int) | 671 / 470 / 4,369 |
-| Unknown fields | 1,192 |
+| Fields typed (pointer / float / int) | 671 / 470 / 4,370 |
+| Unknown fields | 1,193 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
 | HAZARDS.csv rows | 439,276 |
@@ -62,7 +62,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 216 | class: pass 216: Phase 4 measured the typing bar and took the promotion back out. Promoting object-variable offsets to fields works mechanically (43 fields for XiSkeletonActor, six arms green) but typing PART of a class is a regression: once the station believes a variable is struct C * it demands EVERY constant offset off that object be declared, so 38 of 137 units stopped rendering. 0 of 14 candidate classes are typable today. No station change, no unit re-rendered, +0 gold from rules. | group taken: Phase 4, one class per pass, ranked by fixed-offset accesses (build/rank216.py): XiAtelMess 354 sites, XiSkeletonActor 313, YmElem 172, CTkMenuMng 138, FsTextInput 132. Promotable-with-evidence rows exist for 84 classes (236 rows) but none is fully nameable yet. | rule changed: build/patch_promote216.py (WRITTEN, CONTROLLED, THEN REVERTED): promote a listed object-variable offset to a decided FIELD when the body is copied with that variable renamed to self and the file OWN mine_unit()/kind_of() give one known kind and one width, corroborated by >= 2 units, with an address signal required for a pointer claim, and limited to a class list so one class is typed per pass. tools/mine_fields.py is back at pass 214 state. | +0 native, +2 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
+Last pass: pass 218 | class: pass 218: Phase 4 step 2, type the VARIABLE that carries the object. Written, gate-passed, compile-failed, taken back out. tools/nativeize.py is at HEAD and no unit was released. | group taken: Phase 4 step 2 on the same class as pass 217 (YmResource, 25 fixed-offset sites, 50 installed units). The field was landed in pass 217 but changed no product text because the station types every non-self local uint32_t. | rule changed: build/patch_objvarptr218.py (REVERTED, kept with its four hunks and its class-level known answer): type a variable struct C * when the unit text proves it carries an object of C - A bound from self or a load based on self, B the object slot of a cow_thiscall / cow_bridge / cow_call_regs / cow_fastcall to a callee whose class the ORACLE says is C, C assigned the result of such a call - and every constant displacement through it is a declared field (a computed index or a negative displacement disqualifies the variable). Gated by types/PROMOTE_CLASSES.txt and PNX_CLASSPOINTER214=0. | +0 native, +9 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

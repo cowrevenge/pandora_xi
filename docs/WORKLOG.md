@@ -14619,6 +14619,86 @@ re-render its units, rejudge, and only then push. (2) Keep the drain running. (3
 
 <!-- PANDORA-PASS-216:END -->
 
+<!-- PANDORA-PASS-218:BEGIN -->
+## Pass 218 - Phase 4 step 2 (type the VARIABLE): written, gate-passed, compile-failed, taken back out
+
+**Group taken:** Phase 4 step 2, same class as pass 217 (`YmResource`, 25 fixed-offset sites). **Rule written and
+reverted** (`build/patch_objvarptr218.py`); `tools/nativeize.py` is at HEAD; **no unit released, +0 gold from rules**.
+The drain moved the board: **judged gold 598** of 2,141 on the 32-bit judge, **585** control-trusted.
+
+### What the rule had to be
+Pass 217 proved the field is not enough: the station types every non-self local and parameter as `uint32_t`, so the
+unit keeps emitting a byte access. Step 2 says to type the variable that **carries** the object as a real pointer.
+The rule I wrote does that with the unit's own text as the proof, and asks the station's own oracle for a callee's
+class instead of growing a second classifier:
+
+* **A** the variable is bound from `self`, or from a load whose base is `self`;
+* **B** it is the object slot of a `cow_thiscall` / `cow_bridge` / `cow_call_regs` / `cow_fastcall` to a callee whose
+  class the **oracle** says is C;
+* **C** it is assigned the result of a call to such a callee;
+
+and then only if **every constant displacement taken through it is a declared field of C** - a computed index or a
+negative displacement disqualifies that variable, which is what keeps a unit that renders today from being refused
+tomorrow. Class-gated by `types/PROMOTE_CLASSES.txt`, switch `PNX_CLASSPOINTER214=0`.
+
+### What passed, and what did not
+Its apply gate asks a **diff over the whole listed class**, never a presence test and never one hand-picked unit (the
+two mistakes this project has already paid for): **2 units of `YmResource` gain a typed member access through a
+non-self variable** - `10071060` and `100720b0`, both `eax`:
+
+    eax = (struct YmResource *)(uintptr_t)(t2);
+    if ((eax->field_0x0) != 0u)
+
+`build/control_objvarptr218.py`, seven arms:
+
+* **arm 1 population** PASS (2 winners); **arm 2 attributable** PASS - with `PNX_CLASSPOINTER214=0` the renders are
+  identical to the **HEAD** station for all 50 units of the class, so the switch really is the rule;
+* **arm 5 can-fail** PASS - 0 of 170 units of other classes moved; **arm 6 no-drift** PASS - 0 of 140 gold renders
+  moved, and the class's 3 gold rows are named for re-judging;
+* **arm 3 shape** FAILED and **arm 7 compile** FAILED: **0 of 2 changed units compile at either width.**
+
+### The cause, read off the compiler rather than guessed
+`build/why218.py` prints the emitted unit and the messages:
+
+    error: redefinition of 'eax' with a different type: 'struct YmResource *' vs 'uint32_t'
+    error: member reference type 'uint32_t' (aka 'unsigned int') is not a pointer
+
+The station keeps the lift's own `uint32_t eax;` declaration lines **verbatim** and emits the typed declarations from
+a **different** pass, so setting `types[eax]` added a `struct YmResource *eax;` next to the surviving
+`uint32_t eax;` while the uses stayed on the integer. My first hunk (rewriting the declaration before the includes
+are assembled) fixed the second half of that but not the first: the two declaration sources have to be reconciled in
+**one** place, and where that place is has to be read out of the station's declaration pipeline, not prodded.
+
+### Decision
+Reverted rather than hacked around. `build/patch_objvarptr218.py` keeps all four hunks and its class-level known
+answer, and the named reopen condition is in this section: **find the single site that owns local declarations (the
+lift's `uint32_t name;` lines and the `types`-driven declarations are two sources today) and make the rule set the
+type there**, then re-run the same seven arms - arms 1, 2, 5 and 6 are already green, so this is a targeted fix, not
+a redesign. Until arm 7 is green, no unit of the class may be released.
+
+### Instruments added (committed)
+`build/patch_objvarptr218.py`, `build/control_objvarptr218.py`, `build/why218.py` (renders and compiles a unit and
+prints the compiler's own lines - the instrument that turned 'arm 7 failed' into a named defect),
+`build/adddecl218.py`, `build/fixanchor218.py`, `build/cmpanchor218.py` (when an anchor does not match, print both
+sides by repr instead of guessing escapes - three of my rounds went to string delimiters and escaped quotes).
+
+### Standing lessons re-earned this pass
+* A **presence test is not a diff**. The first gate asked "does any unit emit `x->field_0x`" and nine said yes with the
+  rule off, because the station already emits `self->field_0x`.
+* Do not **hand-pick the known-answer unit**: pass 214's gate asserted a premise about one unit that pass 216 later
+  measured to be false (the offsets were never declared). Ask the whole class.
+* `types[...]` in this station is not the only thing that decides a declaration; a typing rule must find the site that
+  owns declarations.
+
+### State and next
+Native 21,184 / 21,505 = 98.5%; judged gold **598** / 2,141 judged, 585 control-trusted; x64 0 / x86 0 errors;
+`notes/WALL.md` 4 groups; classes offset-free 0 / 514. The drain is running on `pool195.json` with `XCHUNK=2`.
+Next: (1) the single declaration site above, then release `10071060` / `100720b0` and re-judge the class's 3 gold
+rows; (2) more classes through pass 217's `typableall217.py` list (7 qualify today) - each is a field-level typing
+that is already proven drift-free; (3) the named Phase-1 stub link condition.
+
+<!-- PANDORA-PASS-218:END -->
+
 
 ## Pass 208 follow-up (measured, not yet fixed): a by-name call passes 32 bits where the callee reads 16
 
