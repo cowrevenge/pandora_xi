@@ -1,0 +1,35 @@
+Pass 207 repair: a frozen-row guard in the release, and the tree back to the single known error
+
+The pass-207 release left the tree with THREE failures, and getting to zero took a real mechanism rather than a
+sequence of restores. Sequence, and the mistake worth keeping:
+
+1. `whichcallee206b.py` (match by ENTRY through the row's own includes) named the callees whose arity the frozen
+   caller cannot follow. Restoring them surfaced their own staleness one level down, so I chased it one level per
+   12-minute build and ended up with 3 failures instead of 1.
+2. `build/withhold207b.py` does it in one pass: walk the frozen row's text and for every callee ask the question
+   clang asks - does this row supply FEWER arguments than that callee's current header declares - withhold it,
+   then repeat on that entry's HEAD text because a frozen row is frozen all the way down. Run on seed `10011a00`
+   it named exactly the two rows the build was still reporting and nothing else. The criterion is ARITY, not
+   "the text changed" - a body-only change is harmless to callers and must be kept.
+3. A frozen row is frequently also a caller, and feeding it to the release re-rendered it and silently
+   re-applied the widening. My caller list dropped them, but the release's own closure re-added them. So the
+   guard belongs in the release: `build/patch_frozen207.py` + `patch_frozen207b.py` put FROZEN207 (from
+   `build/ent207withheld.json`, extendable with PNX_FROZEN) in front of BOTH queue sources - the caller closure
+   and the dangling-include queue - and print what it dropped so a frozen row can never move silently.
+4. The trap that cost the most was bookkeeping, and it is now written into the instrument: I had **committed the
+   release before the repair was finished**, so `git checkout HEAD -- <callee>` was restoring the widened
+   headers - my two earlier "restores" were no-ops that looked like successes. `build/frozenrestore207.py`
+   restores the frozen rows from the pre-release commit (REF, default f249f801) for both the files and the
+   registry record, and then prints the arity each one now declares, which is what proved the fix: `10118260`
+   went 26 -> 20 and `10129d90` 23 -> 14, exactly the counts the frozen rows supply. Lesson: do not commit a
+   release as final while a repair is still open, and when a restore is the fix, print the property you restored.
+
+Also fixed on the way: `build/patch_frozen207.py` first found its anchors 0 times because `build/reship_184.py`
+is an LF file while `tools/nativeize.py` is CRLF - the standing trap - so the script now detects the target's
+newline and translates every anchor to it.
+
+VERIFIED: `build/whole188.py` (the trusted cross-unit compile) x64 ok 21,279 fail 1, x86 ok 21,279 fail 1,
+unmeasured 0, pointer-width warnings 0 - back to the single recorded failure
+`free/D3DX_png_read_row_102ef619.c`. Seven rows stay frozen to the pre-release commit and are recorded in
+`notes/BLOCKED.csv` (12 rows), all under `10011a00 Frame_Render`, which the station refuses with 'guest plumbing
+left after rewrite: vendor helper call (not modelled)' - that lane is the reopen condition for this whole chain.

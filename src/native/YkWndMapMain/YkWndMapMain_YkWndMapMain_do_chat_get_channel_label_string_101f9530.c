@@ -274,7 +274,7 @@ E_101f972c:
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            (YkWindows_AddMessage32(0u, 0u, eax, ebp, ebx, ecx, edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
+            (YkWindows_AddMessage32(eax, ecx, edi, edx, 0u), 0u);
             t36 = in_edx;
             edx = t36;
 E_101f9733: ;

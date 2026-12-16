@@ -49,7 +49,7 @@ double d10;
     ecx = (XI_GLOBAL(uint32_t, 0x10578198u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = CTkDelivery_CTkDelivery_CanEnterDeliveryBox(XI_CAST(struct CTkDelivery *, ecx), 0u, 0u, 0u, 0u, 0u, 0u, ecx, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_edx);
+    t2 = CTkDelivery_CTkDelivery_CanEnterDeliveryBox(XI_CAST(struct CTkDelivery *, ecx), 0u, ecx, 0u, edx, 0u, edx, &pnx_callee_edx);
     if ((uint8_t)t2 != 1u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

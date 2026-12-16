@@ -15,7 +15,7 @@
 #include "menu_statpup_OnDrawCalc_read_members_helper_10207980.h"
 #include "menu_statpup_OnDrawCalc_shared_step_10207960.h"
 
-void menu_statpup_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_statpup_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -531,7 +531,7 @@ E_102080e7:
                 *out_edi = (uint32_t)(uintptr_t)(self);
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                t8 = CTkMenuCtrlData_OnKeyDown(0u, XI_CAST(unsigned char *, esi), arg1, in_af, in_cf, in_df, eax, ebp, ebx, esi, in_edi, machine_edx, esi, in_of, in_pf, in_sf, in_zf, eax, in_edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                t8 = CTkMenuCtrlData_OnKeyDown(0u, XI_CAST(unsigned char *, esi), arg1, eax, ebp, ebx, esi, in_edi, machine_edx, esi, in_zf, eax, in_edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t9 = machine_edx;
                 eax = t8;
                 edx = t9;

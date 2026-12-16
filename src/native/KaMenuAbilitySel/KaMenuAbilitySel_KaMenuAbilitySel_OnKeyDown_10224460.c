@@ -12,7 +12,7 @@
 #include "YmSePlayWindowSelect_10037e90.h"
 #include "menu_abisortw_fn_10222b90_10222b90.h"
 
-void KaMenuAbilitySel_KaMenuAbilitySel_OnKeyDown(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void KaMenuAbilitySel_KaMenuAbilitySel_OnKeyDown(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -145,7 +145,7 @@ L_1022452b: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 5u;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = KaMenuAbilitySel_SelectTarget(0u, XI_PTRP(unsigned char *, self), in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t16 = KaMenuAbilitySel_SelectTarget(0u, XI_PTRP(unsigned char *, self), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t17 = in_ecx;
     t18 = in_edx;
     if ((uint8_t)t16 != 0u)

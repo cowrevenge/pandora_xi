@@ -238,7 +238,7 @@ E_100a3b1c:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t55 = YkWndAuctionMain_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663400u))), 0u, 0u, 0u, 0u, 0u, (XI_GLOBAL(uint32_t, 0x10663400u)), 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_edx);
+    t55 = YkWndAuctionMain_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663400u))), 0u, (XI_GLOBAL(uint32_t, 0x10663400u)), 0u, edx, 0u, 0u, edx, &pnx_callee_edx);
     t56 = machine_edx;
     eax = t55;
     edx = t56;
