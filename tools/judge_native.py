@@ -51,7 +51,7 @@ VENDOR_WORKING = os.environ.get(
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import judge_stubs as STUBS                                        # noqa: E402
-REF_STUBS = (os.environ.get('PNX_REF_STUBS', '0').strip().lower()
+REF_STUBS = (os.environ.get('PNX_REF_STUBS', '1').strip().lower()   # PASS 219: on by default, measured
              in ('1', 'on', 'yes', 'true'))
 LAST_STUBBED = set()
 
@@ -204,6 +204,11 @@ def link_files_for(entry):
     unit = next((f for f in files if f.endswith('.c')), None)
     if not unit or not entry:
         return files
+    # PASS 219: a row whose callees were answered by a REFERENCE STUB must compile the shim too, because that is
+    # the file the stub was pasted into. Without this the callee body is withheld (it is in LAST_STUBBED, correctly)
+    # and nothing defines the name: the row is booked link_error for a prover gap, not a unit defect - measured on
+    # 10018ee0 (`unresolved external symbol _fn_10312031`) and on all 16 rows of build/stubconvert215.py.
+    _needs_shim219 = (entry in STUBBED_CALLERS)
     try:
         _u201 = open(unit, encoding='utf-8', errors='replace').read()
     except OSError:
@@ -212,7 +217,7 @@ def link_files_for(entry):
     # wrapper means the callee is named only in the shim, so the shim (which #includes the unit .c) is the
     # TU that must be compiled - otherwise the call is unresolved and the row is booked link_error for a
     # prover gap, not a unit defect.
-    if 'pnx_tail_' not in _u201 and 'pnx_call_' not in _u201:
+    if not _needs_shim219 and 'pnx_tail_' not in _u201 and 'pnx_call_' not in _u201:
         return files
     shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % entry)
     if not os.path.exists(shim):
@@ -232,6 +237,9 @@ def link_files_for(entry):
 
 
 LAST_COPIED = []
+# PASS 219: which entries in THIS chunk had a reference stub pasted into their shim. A stub is only faithful if the
+# translation unit the prover actually compiles is the one that contains it - see link_files_for.
+STUBBED_CALLERS = set()
 
 
 def assemble(entries):
@@ -246,6 +254,7 @@ def assemble(entries):
         # which callees are stubbed is a property of THIS chunk: link_closure is asked about this chunk's
         # symbols, and carrying a previous chunk's stub set would withhold a body this chunk really needs
         LAST_STUBBED.clear()
+        STUBBED_CALLERS.clear()      # PASS 219: same chunk-scoped lifetime as the stub set itself
     shutil.rmtree(TREE, ignore_errors=True)
     os.makedirs(os.path.join(TREE, 'layout'), exist_ok=True)
     shutil.copytree(os.path.join(VENDOR_WORKING, 'layout'), os.path.join(TREE, 'layout'),
@@ -278,6 +287,7 @@ def assemble(entries):
                     covered = set()
                 else:
                     shim_txt = bound
+                    STUBBED_CALLERS.add(e)            # PASS 219: the shim is now the TU that defines these calls
                     LAST_STUBBED.update(covered)   # .update, not |=: augmented assignment would make the
                                                    # module global local and raise UnboundLocalError here
             elif refused:

@@ -1,0 +1,75 @@
+{
+ "rows": [
+  "10132180",
+  "1015def0",
+  "10225680",
+  "10316dab"
+ ],
+ "res": {
+  "10132180": {
+   "off": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "26/26",
+    "clean": 100,
+    "src": "native-x86"
+   },
+   "on": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "26/26",
+    "clean": 100,
+    "src": "native-x86"
+   }
+  },
+  "1015def0": {
+   "off": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "10/10",
+    "clean": 160,
+    "src": "native-x86"
+   },
+   "on": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "10/10",
+    "clean": 160,
+    "src": "native-x86"
+   }
+  },
+  "10225680": {
+   "off": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "21/21",
+    "clean": 100,
+    "src": "native-x86"
+   },
+   "on": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "21/21",
+    "clean": 100,
+    "src": "native-x86"
+   }
+  },
+  "10316dab": {
+   "off": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "3/3",
+    "clean": 100,
+    "src": "native-x86"
+   },
+   "on": {
+    "tier": "gold",
+    "why": "",
+    "blocks": "3/3",
+    "clean": 100,
+    "src": "native-x86"
+   }
+  }
+ },
+ "lost": []
+}

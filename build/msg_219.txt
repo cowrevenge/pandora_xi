@@ -1,0 +1,26 @@
+Pass 219: Phase 1 unblocked - the reference stub now lives in the compiled translation unit
+
+Group: Phase 1, judge every unit on its own body. The pass-215 reopen condition was that the object
+carrying the pasted stub must be the object the prover compiles for that row. It was not: a unit that
+calls its callee by registry name has neither pnx_tail_ nor pnx_call_ in its text, so link_files_for
+kept the UNIT and discarded the shim that holds the stub, and every stubbed row died on an unresolved
+external symbol for the callee.
+
+Rules shipped (tools/judge_native.py, build/patch_stubtu219.py + build/patch_stubdefault219.py):
+STUBBED_CALLERS records which entries had a stub pasted (chunk-scoped like LAST_STUBBED) and those
+entries now compile their shim exactly as a seamed entry does. The pass-194 shim-includes-the-unit rule
+and the pass-199 sibling-.c discipline are untouched, so the unit is still compiled once. PNX_REF_STUBS
+now defaults ON, with =0 kept as the control arm.
+
+Measured: one row per judge_x86 call (a 16-row chunk overflows the COW_LIFT_EXTRA_SRCS environment cap
+and loses a source - that is how the earlier run booked link_error for every row and mistook it for a
+verdict). 16 rows that were 100 percent link_error with stubs on now answer, and coverage rose where the
+callee body had been the wall: 100230d0 0/84 to 84/84, 10018ee0 0/49 to 13/49, 100191d0 0/21 to 10/21,
+1000a070 0/18 to 16/18. First-mismatch reasons became visible instead of collapsing into fault (callee-
+saved register, call count).
+
+Acceptance gate build/stubgate219.py, both ways, one row per call: gold OFF 4, gold ON 4 of 4, lost [].
+No gold was claimed from stubs in this pass - the +14 gold on the board is the drain, which is running
+on pool195.json with XCHUNK=1. The 8,615-unit makes-calls lens (6.5 percent) is now judgeable per body.
+
+x64 0 errors, x86 0 errors, pointer-width 0. Judged gold 605 of 2,180 on the 32-bit judge, 592 trusted.

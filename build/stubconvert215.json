@@ -70,133 +70,105 @@
    "fault",
    "0/31",
    1
-  ],
-  [
-   "10028700",
-   "fail",
-   "fault",
-   "0/5",
-   1
-  ],
-  [
-   "10028e70",
-   "fail",
-   "fault",
-   "0/8",
-   1
   ]
  ],
  "on": {
   "10132180": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "gold",
+   "why": "",
+   "blocks": "26/26",
+   "clean": 100,
    "src": "native-x86"
   },
   "1015def0": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "gold",
+   "why": "",
+   "blocks": "10/10",
+   "clean": 160,
    "src": "native-x86"
   },
   "10225680": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "gold",
+   "why": "",
+   "blocks": "21/21",
+   "clean": 100,
    "src": "native-x86"
   },
   "10316dab": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
    "src": "native-x86"
   },
   "1000a070": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "callee-saved register",
+   "blocks": "16/18",
+   "clean": 0,
    "src": "native-x86"
   },
   "100119a0": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/12",
+   "clean": 0,
    "src": "native-x86"
   },
   "10016590": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/4",
+   "clean": 0,
    "src": "native-x86"
   },
   "100186a0": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/12",
+   "clean": 0,
    "src": "native-x86"
   },
   "10018e50": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/11",
+   "clean": 0,
    "src": "native-x86"
   },
   "10018ee0": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "13/49",
+   "clean": 0,
    "src": "native-x86"
   },
   "100191d0": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "call count",
+   "blocks": "10/21",
+   "clean": 46,
    "src": "native-x86"
   },
   "100230d0": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "84/84",
+   "clean": 112,
    "src": "native-x86"
   },
   "10025010": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/10",
+   "clean": 0,
    "src": "native-x86"
   },
   "100286b0": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
-   "src": "native-x86"
-  },
-  "10028700": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
-   "src": "native-x86"
-  },
-  "10028e70": {
-   "tier": "error",
-   "why": "link_error",
-   "blocks": null,
-   "clean": null,
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/31",
+   "clean": 0,
    "src": "native-x86"
   }
  },
@@ -272,20 +244,6 @@
    "tier": "fail",
    "why": "fault",
    "blocks": "0/31",
-   "clean": 0,
-   "src": "native-x86"
-  },
-  "10028700": {
-   "tier": "fail",
-   "why": "fault",
-   "blocks": "0/5",
-   "clean": 0,
-   "src": "native-x86"
-  },
-  "10028e70": {
-   "tier": "fail",
-   "why": "fault",
-   "blocks": "0/8",
    "clean": 0,
    "src": "native-x86"
   }

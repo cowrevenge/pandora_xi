@@ -68,9 +68,18 @@ def main():
     os.environ.pop('PNX_X86_BOOK', None)
     os.environ['PNX_X86_PROVE'] = '0'
     os.environ['PNX_REF_STUBS'] = '1'
-    ON = load_judge('on215')
+    ON = load_judge('on219')
     ON.REF_STUBS = True
-    b = ON.judge_x86(rows)
+    # ONE ROW PER judge_x86 CALL. The first version of this measurement handed all 16 rows to one chunk and every
+    # row came back link_error: a chunk that size pulls a hundreds-of-files link closure, COW_LIFT_EXTRA_SRCS hits
+    # the environment cap and is TRIMMED, and the row loses a source it needed - a prover gap booked as a verdict.
+    # The standing rule in this repo is one row per chunk when a verdict is being certified; it applies here too.
+    b = {}
+    for _e in rows:
+        r1 = ON.judge_x86([_e]) or {}
+        b[_e] = r1.get(_e)
+        print('   judged %s -> %s %s %s' % (_e, (b[_e] or {}).get('tier'), (b[_e] or {}).get('why'),
+                                            (b[_e] or {}).get('blocks')), flush=True)
     lost, converted, gold_new = [], [], []
     for e in rows:
         old = x86.get(e) or {}
