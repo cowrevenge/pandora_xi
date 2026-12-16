@@ -1,0 +1,14 @@
+{
+ "built": 58,
+ "refused": {
+  "original reads g->edi which the signature does not supply": 1,
+  "original reads g->eax,esi which the signature does not supply": 1,
+  "original reads g->esi which the signature does not supply": 2,
+  "return kind strict": 1,
+  "parameter in_df is outside the vocabulary": 6,
+  "parameter eax is outside the vocabulary": 1,
+  "parameter in_sf is outside the vocabulary": 1,
+  "parameter in_af is outside the vocabulary": 1
+ },
+ "invisible": []
+}

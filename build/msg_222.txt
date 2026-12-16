@@ -1,0 +1,37 @@
+Pass 222: the seam stub now really fires (58 of 72), and what it exposed is the composition group
+
+Group: Phase 1 continued - the named next rule from pass 221, which gates the biggest Phase 3 group (frame x fault,
+453 rows). Machinery shipped in tools/judge_native.py behind ONE switch PNX_STUB_SEAM222, measured and OFF by
+default (the way pass 215 shipped reference stubs), so no gold was lost to get this measurement.
+
+TWO INDEPENDENT BLOCKERS, both proven before either was touched. A tail-seam unit does not name its callee at all:
+for 0x100299e0 the unit body is `pnx_tail_100279a0_100299e0();` and the call `MathVector_Nop();` lives in the shim
+inside pnx_seam_real. So (1) the stub decision could not see the dependency - fixed by reading the field the station
+already wrote for exactly this reason, the registry row's `tail_seam` (the same field link_closure has trusted since
+pass 189); and (2) the paste silently gave up because _paste_stubs looks for `cow_fn_<entry>` to bind
+pnx_ref_guest, and a seam shim has no such function - the station writes the marshalling function under the vendor
+name `cow_lift_<entry>` (build/patch_stubseam222.py, build/patch_stubpaste222b.py, build/patch_stubseamoff222c.py).
+
+MEASURED ON THE WHOLE POPULATION IT TOUCHES. build/seamdrift222.py re-judged all 72 gold rows on the counted judge
+that carry a recorded tail_seam, one row per judge_x86 call, with the seam path on, reading the evidence from the
+shim the prover was handed:
+  - the reference stub replaced the callee in 58 of 72 rows (before this pass: 0);
+  - three stopped being gold once their callee was replaced by a stub running the vendor proven version:
+    10043e40 (fail, callee-saved register), 1005e300 (fail, callee-saved register), 1011d970 (fail, fault) - the
+    definition of a row that was gold only because its callee body was linked next to it. They are recorded in
+    notes/COMPOSITION.csv with lane, callee, both arms and first mismatch;
+  - two more (101c49a0, 101c49b0) came back link_error and are the CRT wctomb collision already booked at pass 221 -
+    counted separately, not charged to this rule.
+Re-run in the SHIPPED configuration (switch off): gold LOST 0, stub fired 0, VERDICT SAFE TO SHIP.
+
+TRAP THAT NEARLY KILLED A CORRECT RULE: my first paste test used a synthetic stub block with no trailing newline, so
+it was glued onto the entry function line and the ^-anchored binding pattern could not reach it - the known answer
+said None and I nearly reverted. The production block always ends with a newline; build the patch by EXTRACTING the
+function from the file and asserting each substring count (build/pastestep222.py), not by typing escapes.
+
+REOPEN CONDITION (named, not hoped for): work the two callee-saved-register rows - find which callee-saved register
+the stub path leaves unrestored, fix the generator rule, never hand-edit a unit - then flip PNX_STUB_SEAM222=1.
+
+Board: 98.5% native, 2.9% judged gold on the 32-bit judge (631 of 2,269 judged), pass rate 27.8%, 621
+control-trusted, 284 gold rows re-proved against the bytes on disk; x64 0 errors, x86 0 errors, pointer-width 0;
+groups in notes/WALL.md 4. Drain running on XPOOL=stale; gold movement is the drain, not this rule.

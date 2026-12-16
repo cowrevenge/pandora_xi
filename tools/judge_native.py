@@ -105,6 +105,16 @@ REF_STUBS = (os.environ.get('PNX_REF_STUBS', '1').strip().lower()   # PASS 219: 
 LAST_STUBBED = set()
 
 
+# PASS 222: a tail-seam row's callee call is emitted in the SHIM, not the unit, so the unit text alone makes
+# the row look like it calls nobody. The station recorded the dependency when it emitted the seam; use it.
+# PASS 222c: MEASURED AND SHUT OFF BY DEFAULT. build/seamdrift222.py showed the seam stub firing on 58 of
+# 72 tail-seam gold rows, and three of those rows (10043e40, 1005e300, 1011d970) were gold ONLY because
+# their caller was linked against the real callee body - they are the composition group in
+# notes/COMPOSITION.csv. Until that group is worked, gold-stays-gold outranks the coverage, so the whole
+# seam path is one switch: set PNX_STUB_SEAM222=1 to measure it again.
+STUB_SEAM222 = (os.environ.get('PNX_STUB_SEAM222') or '0').strip().lower() not in ('0', 'off', 'no', '')
+
+
 def _ref_stub_block(entry, caller_text, under_test=()):
     """Stubs for the callees this unit calls by name, the entries covered, and why the rest are not.
 
@@ -114,7 +124,18 @@ def _ref_stub_block(entry, caller_text, under_test=()):
     """
     skip = set(under_test) | {entry}
     texts, covered, refused = [], set(), {}
-    for ce in STUBS.caller_callees(caller_text, exclude=entry):
+    want = list(STUBS.caller_callees(caller_text, exclude=entry))
+    if STUB_SEAM222:
+        # PASS 189 recorded this dependency for exactly the same reason link_closure reads it ('a tail call
+        # rewritten to go through the harness's call seam leaves NO callee name in the unit'), so the stub
+        # decision reads the same field instead of inventing a second spelling of the fact.
+        _rec = _registry().get(entry) or {}
+        _ts = _rec.get('tail_seam')
+        _cands = _ts if isinstance(_ts, (list, tuple, set)) else ([_ts] if isinstance(_ts, str) else [])
+        for _t in _cands:
+            if len(_t) == 8 and _t != entry and _t not in want:
+                want.append(_t)
+    for ce in want:
         if ce in skip:
             refused[ce] = 'under test in this chunk'
             continue
@@ -135,14 +156,24 @@ def _ref_stub_block(entry, caller_text, under_test=()):
     return head + '\n\n'.join(texts) + '\n/* ===== end reference stubs ===== */\n', covered, refused
 
 
+def _paste_alt(entry):
+    """The name(s) the entry's own function may go by in a generated shim.
+
+    PASS 222: an ordinary shim defines `cow_fn_<entry>`; a TAIL-SEAM shim (pass 189) defines `cow_lift_<entry>` and
+    the seam wrapper is what receives the Guest*. Accepting only the first spelling made the paste silently give up
+    on every seam row. Gated by STUB_SEAM222 so the shipped default is HEAD's behaviour exactly.
+    """
+    return 'cow_(?:fn|lift)_%s' % entry if STUB_SEAM222 else 'cow_fn_%s' % entry
+
+
 def _paste_stubs(shim_txt, entry, stub_src):
     """Stubs after the shim's includes but before cow_fn_<entry>, plus the one line that binds the guest."""
-    m = re.search(r'^[A-Za-z_][\w\s\*]*\bcow_fn_%s\s*\(' % entry, shim_txt, re.M)
+    m = re.search(r'^[A-Za-z_][\w\s\*]*\b%s\s*\(' % _paste_alt(entry), shim_txt, re.M)
     if not m:
         return None                              # nothing to bind to: leave the shim exactly as the station wrote it
     out = shim_txt[:m.start()] + stub_src + shim_txt[m.start():]
-    m2 = (re.search(r'^[A-Za-z_][\w\s\*]*\bcow_fn_%s\s*\([^)]*\)\s*\{' % entry, out, re.M)
-          or re.search(r'^[A-Za-z_][\w\s\*]*\bcow_fn_%s\s*\([^)]*\)\s*\n\s*\{' % entry, out, re.M))
+    m2 = (re.search(r'^[A-Za-z_][\w\s\*]*\b%s\s*\([^)]*\)\s*\{' % _paste_alt(entry), out, re.M)
+          or re.search(r'^[A-Za-z_][\w\s\*]*\b%s\s*\([^)]*\)\s*\n\s*\{' % _paste_alt(entry), out, re.M))
     if not m2:
         return None
     return (out[:m2.end()]

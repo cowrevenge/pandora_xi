@@ -1,0 +1,1098 @@
+{
+ "10003640": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10003700",
+  "stubbed": [
+   "10003700"
+  ],
+  "pasted": [
+   "10003700"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 6,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10009720": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100035b0",
+  "stubbed": [
+   "100035b0"
+  ],
+  "pasted": [
+   "100035b0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1000d3d0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1000d620",
+  "stubbed": [
+   "1000d620"
+  ],
+  "pasted": [
+   "1000d620"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10010340": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10010360": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100279a0",
+  "stubbed": [
+   "100279a0"
+  ],
+  "pasted": [
+   "100279a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100192f0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10019270",
+  "stubbed": [
+   "10019270"
+  ],
+  "pasted": [
+   "10019270"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100194e0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10019270",
+  "stubbed": [
+   "10019270"
+  ],
+  "pasted": [
+   "10019270"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1001a650": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10032a70",
+  "stubbed": [
+   "10032a70"
+  ],
+  "pasted": [
+   "10032a70"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1001ac30": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1001b140",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1001b3f0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100196e0",
+  "stubbed": [
+   "100196e0"
+  ],
+  "pasted": [
+   "100196e0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1001e6c0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "100279a0",
+  "stubbed": [
+   "100279a0"
+  ],
+  "pasted": [
+   "100279a0"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100298e0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10029900": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100279a0",
+  "stubbed": [
+   "100279a0"
+  ],
+  "pasted": [
+   "100279a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10029920": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10029940": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100279a0",
+  "stubbed": [
+   "100279a0"
+  ],
+  "pasted": [
+   "100279a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10029960": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10029980": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100279a0",
+  "stubbed": [
+   "100279a0"
+  ],
+  "pasted": [
+   "100279a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100299c0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100299e0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100279a0",
+  "stubbed": [
+   "100279a0"
+  ],
+  "pasted": [
+   "100279a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10029a20": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10029a40": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100279a0",
+  "stubbed": [
+   "100279a0"
+  ],
+  "pasted": [
+   "100279a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1002f1c0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "1002f1a0",
+  "stubbed": [
+   "1002f1a0"
+  ],
+  "pasted": [
+   "1002f1a0"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10033620": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10033670": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10027990",
+  "stubbed": [
+   "10027990"
+  ],
+  "pasted": [
+   "10027990"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10043e40": {
+  "tier": "fail",
+  "why": "callee-saved register",
+  "blocks": "3/3",
+  "clean": 0,
+  "tail_seam": "10043f00",
+  "stubbed": [
+   "10043f00"
+  ],
+  "pasted": [
+   "10043f00"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10054450": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10047fe0",
+  "stubbed": [
+   "10047fe0"
+  ],
+  "pasted": [
+   "10047fe0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 7,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10054470": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10053840",
+  "stubbed": [
+   "10053840"
+  ],
+  "pasted": [
+   "10053840"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100570b0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10069b60",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10057be0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1003b6d0",
+  "stubbed": [
+   "1003b6d0"
+  ],
+  "pasted": [
+   "1003b6d0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10057bf0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1003b700",
+  "stubbed": [
+   "1003b700"
+  ],
+  "pasted": [
+   "1003b700"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1005e300": {
+  "tier": "fail",
+  "why": "callee-saved register",
+  "blocks": "3/3",
+  "clean": 8,
+  "tail_seam": "10081550",
+  "stubbed": [
+   "10081550"
+  ],
+  "pasted": [
+   "10081550"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100611d0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1003b6d0",
+  "stubbed": [
+   "1003b6d0"
+  ],
+  "pasted": [
+   "1003b6d0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10061370": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1003b6d0",
+  "stubbed": [
+   "1003b6d0"
+  ],
+  "pasted": [
+   "1003b6d0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10061520": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1003b6d0",
+  "stubbed": [
+   "1003b6d0"
+  ],
+  "pasted": [
+   "1003b6d0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10061720": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1003b6d0",
+  "stubbed": [
+   "1003b6d0"
+  ],
+  "pasted": [
+   "1003b6d0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1006a060": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10009e20",
+  "stubbed": [
+   "10009e20"
+  ],
+  "pasted": [
+   "10009e20"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 6,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1006a610": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1006a9d0",
+  "stubbed": [
+   "1006a9d0"
+  ],
+  "pasted": [
+   "1006a9d0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10070f80": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100747c0",
+  "stubbed": [
+   "100747c0"
+  ],
+  "pasted": [
+   "100747c0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10076790": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10257b80",
+  "stubbed": [
+   "10257b80"
+  ],
+  "pasted": [
+   "10257b80"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10081780": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100814a0",
+  "stubbed": [
+   "100814a0"
+  ],
+  "pasted": [
+   "100814a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100a5660": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100814a0",
+  "stubbed": [
+   "100814a0"
+  ],
+  "pasted": [
+   "100814a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100a56b0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100814a0",
+  "stubbed": [
+   "100814a0"
+  ],
+  "pasted": [
+   "100814a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100a5700": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100a5730",
+  "stubbed": [
+   "100a5730"
+  ],
+  "pasted": [
+   "100a5730"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100a5720": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100a5760",
+  "stubbed": [
+   "100a5760"
+  ],
+  "pasted": [
+   "100a5760"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "100d9900": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "100da680",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 3,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1010ea00": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101090a0",
+  "stubbed": [
+   "101090a0"
+  ],
+  "pasted": [
+   "101090a0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1010f340": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101122b0",
+  "stubbed": [
+   "101122b0"
+  ],
+  "pasted": [
+   "101122b0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1010f510": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10112420",
+  "stubbed": [
+   "10112420"
+  ],
+  "pasted": [
+   "10112420"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101100b0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10112520",
+  "stubbed": [
+   "10112520"
+  ],
+  "pasted": [
+   "10112520"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1011d970": {
+  "tier": "fail",
+  "why": "fault",
+  "blocks": "4/4",
+  "clean": 71,
+  "tail_seam": "1011d440",
+  "stubbed": [
+   "1011d440"
+  ],
+  "pasted": [
+   "1011d440"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 6,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10126290": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1015edb0",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101315b0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "10126330",
+  "stubbed": [
+   "10126330"
+  ],
+  "pasted": [
+   "10126330"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10137690": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "10126330",
+  "stubbed": [
+   "10126330"
+  ],
+  "pasted": [
+   "10126330"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101389b0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "10126330",
+  "stubbed": [
+   "10126330"
+  ],
+  "pasted": [
+   "10126330"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10139f30": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "10126330",
+  "stubbed": [
+   "10126330"
+  ],
+  "pasted": [
+   "10126330"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1013a980": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "10126330",
+  "stubbed": [
+   "10126330"
+  ],
+  "pasted": [
+   "10126330"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10141ec0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "100fd4f0",
+  "stubbed": [
+   "100fd4f0"
+  ],
+  "pasted": [
+   "100fd4f0"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1014d8a0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "4/4",
+  "clean": 100,
+  "tail_seam": "1014d000",
+  "stubbed": [
+   "1014d000"
+  ],
+  "pasted": [
+   "1014d000"
+  ],
+  "stored_blocks": "4/4",
+  "secs": 7,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101779b0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10173ae0",
+  "stubbed": [
+   "10173ae0"
+  ],
+  "pasted": [
+   "10173ae0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10181ba0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10173c10",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 7,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1018ba60": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "10178780",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "1019eac0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "1019e260",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 4,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c4800": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101bf7f0",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 7,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c4900": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101c0260",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 6,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c4990": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101c09b0",
+  "stubbed": [
+   "101c09b0"
+  ],
+  "pasted": [
+   "101c09b0"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 6,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c49a0": {
+  "tier": "error",
+  "why": "link_error",
+  "blocks": null,
+  "clean": null,
+  "tail_seam": "101c0a40",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 10,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c49b0": {
+  "tier": "error",
+  "why": "link_error",
+  "blocks": null,
+  "clean": null,
+  "tail_seam": "101c0c10",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 10,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c4b40": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101c1c90",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c4ba0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101c2030",
+  "stubbed": [
+   "101c2030"
+  ],
+  "pasted": [
+   "101c2030"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c4bf0": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101c2450",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "101c4c80": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "101c2900",
+  "stubbed": [],
+  "pasted": [],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ },
+ "10328107": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "tail_seam": "102e1439",
+  "stubbed": [
+   "102e1439"
+  ],
+  "pasted": [
+   "102e1439"
+  ],
+  "stored_blocks": "3/3",
+  "secs": 5,
+  "decided_error": "NameError(\"name 'NATIVE' is not defined\")"
+ }
+}

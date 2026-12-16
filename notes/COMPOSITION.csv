@@ -1,22 +1,94 @@
-entry,callees,stub_tier,stub_why,stub_blocks,stub_clean,real_tier,real_why,real_blocks,real_clean,stored_blocks,stored_clean,stub_arm_replaced,verdict,trusted
-10002c00,100170a0,fail,memory,13/13,139,fail,memory,13/13,139,13/13,100,NONE,not gold under a stub (drift from the store); not gold with the real callee (gold depends on the stub),True
-10003640,10003700,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-1000d3d0,1000d620,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10010340,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10010360,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100192f0,10019270,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100194e0,10019270,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-1001a650,10032a70,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-1001e6c0,100279a0,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100298e0,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029900,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029920,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029940,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029960,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029980,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100299c0,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100299e0,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029a20,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029a40,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10033620,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10033670,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+entry,lane,callees,stub_tier,stub_why,stub_blocks,stub_clean,real_tier,real_why,real_blocks,stub_arm_replaced,stored_blocks,verdict,blocked
+10002c00,,100170a0,fail,memory,13/13,139,fail,memory,13/13,NONE,13/13,not gold under a stub (drift from the store); not gold with the real callee (gold depends on the stub),
+10003640,,10003700,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+1000d3d0,,1000d620,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10010340,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10010360,,100279a0,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+100192f0,,10019270,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+100194e0,,10019270,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+1001a650,,10032a70,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+1001e6c0,,100279a0,gold,,4/4,100,gold,,4/4,NONE,4/4,"stub arm did not fire (stub refused, real body linked)",
+100298e0,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10029900,,100279a0,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10029920,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10029940,,100279a0,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10029960,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10029980,,100279a0,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+100299c0,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+100299e0,,100279a0,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10029a20,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10029a40,,100279a0,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10033620,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10033670,,10027990,gold,,3/3,100,gold,,3/3,NONE,3/3,"stub arm did not fire (stub refused, real body linked)",
+10003640,tail_seam,10003700,gold,,3/3,100,gold,,3/3,10003700,3/3,ok,
+10009720,tail_seam,100035b0,gold,,3/3,100,gold,,3/3,100035b0,3/3,ok,
+1000d3d0,tail_seam,1000d620,gold,,3/3,100,gold,,3/3,1000d620,3/3,ok,
+10010340,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+10010360,tail_seam,100279a0,gold,,3/3,100,gold,,3/3,100279a0,3/3,ok,
+100192f0,tail_seam,10019270,gold,,3/3,100,gold,,3/3,10019270,3/3,ok,
+100194e0,tail_seam,10019270,gold,,3/3,100,gold,,3/3,10019270,3/3,ok,
+1001a650,tail_seam,10032a70,gold,,3/3,100,gold,,3/3,10032a70,3/3,ok,
+1001ac30,tail_seam,1001b140,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+1001b3f0,tail_seam,100196e0,gold,,3/3,100,gold,,3/3,100196e0,3/3,ok,
+1001e6c0,tail_seam,100279a0,gold,,4/4,100,gold,,4/4,100279a0,4/4,ok,
+100298e0,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+10029900,tail_seam,100279a0,gold,,3/3,100,gold,,3/3,100279a0,3/3,ok,
+10029920,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+10029940,tail_seam,100279a0,gold,,3/3,100,gold,,3/3,100279a0,3/3,ok,
+10029960,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+10029980,tail_seam,100279a0,gold,,3/3,100,gold,,3/3,100279a0,3/3,ok,
+100299c0,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+100299e0,tail_seam,100279a0,gold,,3/3,100,gold,,3/3,100279a0,3/3,ok,
+10029a20,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+10029a40,tail_seam,100279a0,gold,,3/3,100,gold,,3/3,100279a0,3/3,ok,
+1002f1c0,tail_seam,1002f1a0,gold,,4/4,100,gold,,4/4,1002f1a0,4/4,ok,
+10033620,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+10033670,tail_seam,10027990,gold,,3/3,100,gold,,3/3,10027990,3/3,ok,
+10043e40,tail_seam,10043f00,fail,callee-saved register,3/3,0,gold,,3/3,10043f00,3/3,composition group: gold only with the real callee body,
+10054450,tail_seam,10047fe0,gold,,3/3,100,gold,,3/3,10047fe0,3/3,ok,
+10054470,tail_seam,10053840,gold,,3/3,100,gold,,3/3,10053840,3/3,ok,
+100570b0,tail_seam,10069b60,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+10057be0,tail_seam,1003b6d0,gold,,3/3,100,gold,,3/3,1003b6d0,3/3,ok,
+10057bf0,tail_seam,1003b700,gold,,3/3,100,gold,,3/3,1003b700,3/3,ok,
+1005e300,tail_seam,10081550,fail,callee-saved register,3/3,8,gold,,3/3,10081550,3/3,composition group: gold only with the real callee body,
+100611d0,tail_seam,1003b6d0,gold,,3/3,100,gold,,3/3,1003b6d0,3/3,ok,
+10061370,tail_seam,1003b6d0,gold,,3/3,100,gold,,3/3,1003b6d0,3/3,ok,
+10061520,tail_seam,1003b6d0,gold,,3/3,100,gold,,3/3,1003b6d0,3/3,ok,
+10061720,tail_seam,1003b6d0,gold,,3/3,100,gold,,3/3,1003b6d0,3/3,ok,
+1006a060,tail_seam,10009e20,gold,,3/3,100,gold,,3/3,10009e20,3/3,ok,
+1006a610,tail_seam,1006a9d0,gold,,3/3,100,gold,,3/3,1006a9d0,3/3,ok,
+10070f80,tail_seam,100747c0,gold,,3/3,100,gold,,3/3,100747c0,3/3,ok,
+10076790,tail_seam,10257b80,gold,,3/3,100,gold,,3/3,10257b80,3/3,ok,
+10081780,tail_seam,100814a0,gold,,3/3,100,gold,,3/3,100814a0,3/3,ok,
+100a5660,tail_seam,100814a0,gold,,3/3,100,gold,,3/3,100814a0,3/3,ok,
+100a56b0,tail_seam,100814a0,gold,,3/3,100,gold,,3/3,100814a0,3/3,ok,
+100a5700,tail_seam,100a5730,gold,,3/3,100,gold,,3/3,100a5730,3/3,ok,
+100a5720,tail_seam,100a5760,gold,,3/3,100,gold,,3/3,100a5760,3/3,ok,
+100d9900,tail_seam,100da680,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+1010ea00,tail_seam,101090a0,gold,,3/3,100,gold,,3/3,101090a0,3/3,ok,
+1010f340,tail_seam,101122b0,gold,,3/3,100,gold,,3/3,101122b0,3/3,ok,
+1010f510,tail_seam,10112420,gold,,3/3,100,gold,,3/3,10112420,3/3,ok,
+101100b0,tail_seam,10112520,gold,,3/3,100,gold,,3/3,10112520,3/3,ok,
+1011d970,tail_seam,1011d440,fail,fault,4/4,71,gold,,4/4,1011d440,4/4,composition group: gold only with the real callee body,
+10126290,tail_seam,1015edb0,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+101315b0,tail_seam,10126330,gold,,4/4,100,gold,,4/4,10126330,4/4,ok,
+10137690,tail_seam,10126330,gold,,4/4,100,gold,,4/4,10126330,4/4,ok,
+101389b0,tail_seam,10126330,gold,,4/4,100,gold,,4/4,10126330,4/4,ok,
+10139f30,tail_seam,10126330,gold,,4/4,100,gold,,4/4,10126330,4/4,ok,
+1013a980,tail_seam,10126330,gold,,4/4,100,gold,,4/4,10126330,4/4,ok,
+10141ec0,tail_seam,100fd4f0,gold,,4/4,100,gold,,4/4,100fd4f0,4/4,ok,
+1014d8a0,tail_seam,1014d000,gold,,4/4,100,gold,,4/4,1014d000,4/4,ok,
+101779b0,tail_seam,10173ae0,gold,,3/3,100,gold,,3/3,10173ae0,3/3,ok,
+10181ba0,tail_seam,10173c10,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+1018ba60,tail_seam,10178780,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+1019eac0,tail_seam,1019e260,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+101c4800,tail_seam,101bf7f0,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+101c4900,tail_seam,101c0260,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+101c4990,tail_seam,101c09b0,gold,,3/3,100,gold,,3/3,101c09b0,3/3,ok,
+101c49a0,tail_seam,101c0a40,error,link_error,,,gold,,3/3,NONE,3/3,composition group: gold only with the real callee body,crt-name-collision
+101c49b0,tail_seam,101c0c10,error,link_error,,,gold,,3/3,NONE,3/3,composition group: gold only with the real callee body,crt-name-collision
+101c4b40,tail_seam,101c1c90,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+101c4ba0,tail_seam,101c2030,gold,,3/3,100,gold,,3/3,101c2030,3/3,ok,
+101c4bf0,tail_seam,101c2450,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+101c4c80,tail_seam,101c2900,gold,,3/3,100,gold,,3/3,NONE,3/3,ok,
+10328107,tail_seam,102e1439,gold,,3/3,100,gold,,3/3,102e1439,3/3,ok,
