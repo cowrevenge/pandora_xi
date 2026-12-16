@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 2.7% judged gold on the 32-bit judge (582 gold of 2,047 judged there), pass rate 28.4% (gold / judged). 569 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 2.7% judged gold on the 32-bit judge (589 gold of 2,091 judged there), pass rate 28.2% (gold / judged). 576 of that gold survived the sabotage control on that judge.
 
-Measured at commit b270bb88, 2026-12-17 03:24 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit ec0870ca, 2026-12-17 04:38 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (29,052 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
+x64 DLL: LINKED (29,398 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,184 / 21,505 functions
-judged   #...................   2.7%  582 / 21,505  (32-bit judge; 2,047 rows judged there)
+judged   #...................   2.7%  589 / 21,505  (32-bit judge; 2,091 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,23 +27,23 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 582 |
-| of those, survived the sabotage control on THAT judge | 569 |
-| rows judged on the 32-bit judge so far | 2,047 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 589 |
+| of those, survived the sabotage control on THAT judge | 576 |
+| rows judged on the 32-bit judge so far | 2,091 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
-| raw call (a unit that still calls a constant address is not native) | 5,198 |
+| raw call (a unit that still calls a constant address is not native) | 5,188 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 2,047 rows judged there.
+unit texts on disk this run; gold and judged are the 32-bit judge, 2,091 rows judged there.
   leaf: no calls, no raw call, no pnx_frame   6,020 units     486 gold     577 judged there   84.2%
-  makes calls to another unit by name         8,605 units      73 gold   1,070 judged there    6.8%
-  calls through a raw address                 5,198 units       0 gold     218 judged there    0.0%
-  has pnx_frame                               9,962 units       3 gold     780 judged there    0.4%
-  x87                                         1,790 units      23 gold     246 judged there    9.3%
+  makes calls to another unit by name         8,615 units      73 gold   1,103 judged there    6.6%
+  calls through a raw address                 5,188 units       0 gold     227 judged there    0.0%
+  has pnx_frame                               9,962 units       6 gold     823 judged there    0.7%
+  x87                                         1,790 units      30 gold     284 judged there   10.6%
 
-Raw-address call sites left: 11,956 (in 5,198 units, 3,157 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
-Fixed-offset accesses left: 43,085 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,376 units) - counted this run
+Raw-address call sites left: 11,937 (in 5,188 units, 3,149 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
+Fixed-offset accesses left: 43,088 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,377 units) - counted this run
 Classes offset-free / total: 0 / 514
 
 
@@ -56,13 +56,13 @@ Classes offset-free / total: 0 / 514
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 439,177 |
+| HAZARDS.csv rows | 439,276 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 210 (recorded at e138f840; this board at b270bb88) | class: pass 210: the narrow-parameter rule - a call by name must hand the callee the word width its own vendor adapter reads - then the eax group walled under the wall rule. | group taken: Phase 3, group = `eax` as the first mismatch (all kinds), 110 rows: calls|eax 39, pnx_frame|calls|eax 21, leaf|eax 15, pnx_frame|x87|eax 11, pnx_frame|eax 10. Second consecutive fix on this group under 20 gold (pass 207 added 1, this added 0), so it is now in notes/WALL.md with three reopen conditions. The table is notes/GROUPS.csv, written by build/groups210.py. | rule changed: tools/nativeize.py: callee_param_word_forms(callee) reads the vendor lift COW_ADAPTER - the const uint32_t definitions it makes and its own call cow_fn_<e>(g, A0, A1, ...) - and returns the shape of each declared parameter (sext8/sext16 from a mask-and-or sign extension over rd8/rd16 of a stack word, zext8/zext16 from a masked narrow read). narrow_word_wrap emits what the adapter would have passed, as C conversions, one evaluation. Wired at the two plain-append sites of conv_args positional loop, NOT at fill_reg_tail, which only receives parameters the site did not supply (the reason pass 209 was inert). Fail closed; PNX_NARROWWORD209=0 restores the old text; PNX_NARROWWORD209_DEBUG=1 names every decline with both counts. | +0 native, +37 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 3 (level-2 headings)
+Last pass: pass 212 | class: pass 212: a float store through a pointer now passes a FLOAT (xi_stf32 takes a float; we were handing it (uint32_t)(v), so C truncated the value before the memcpy) - second mechanism on the memory group. | group taken: Phase 3, group = `memory` as the first mismatch (61 failed rows, notes/GROUPS.csv). This is the second fix on it (pass 211 was the float IMAGE-GLOBAL width), so if this one also adds fewer than 20 gold the wall rule fires and the group goes to notes/WALL.md. Rows that showed the defect: 0x1001d000 (1,562 B, blocks 25/25 full coverage, clean=79) and its sibling 0x1001d050. | rule changed: tools/nativeize.py: FLOAT_STORE_VALUE_TYPES212 = {wrf32: float, wrf64: double, wrf80: double}, consulted by one guarded reassignment of `cast` inside wr_sub so BOTH PTR: store branches pass the type the storer actually takes. The bug was that `cast` is keyed by byte WIDTH in an integer-only table ({4: uint32_t}), so a wrf32 (width 4) got (uint32_t) on a parameter declared float, and the float-shape branch below it was unreachable for PTR destinations. PNX_FLOATSTORE212=0 restores the pre-pass text; integer storers keep their integer cast. | +0 native, +7 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 3 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
