@@ -2447,6 +2447,81 @@ def frame_input_197(frame_args, text, off, entry=None):
     return _name
 
 
+# PASS 210: what width does a callee's OWN adapter read each of its parameters from? The adapter is the
+# vendor's rendering of that function's first instructions, so it - not our prototype - decides what shape the
+# callee expects a word in. A call by name skips that adapter, so the caller has to put the width back.
+_NW_READ = re.compile(r'^rd(8|16|32)\(\s*(?:sp0|g->esp)\s*\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*\)'
+                      r'\s*(?:&\s*(0x[0-9a-fA-F]+)u?\s*)?$')
+_NW_SEXT = re.compile(r'^\(\s*(\w+)\s*&\s*(0x80u|0x8000u)\s*\)\s*\?\s*\(\s*(\w+)\s*\|\s*'
+                      r'(0xFFFFFF00u|0xFFFF0000u)\s*\)\s*:\s*(\w+)\s*\)?$')
+
+
+def callee_param_word_forms(callee_entry):
+    """['sext16', None, ...] positionally, or None when the adapter does not say cleanly.
+
+    Reads only the vendor lift's COW_ADAPTER: the narrow reads it performs, and its own call
+    `cow_fn_<e>(g, A0, A1, ...)` - which is what binds a declared parameter to a shape. The DEFINITION
+    `uint32_t cow_fn_<e>(Guest* g, uint32_t param)` also matches a naive search and its argument list is TYPES,
+    so the call is required to start with exactly `g`; without that guard the known-answer row returned
+    [None, None] and the rule looked inert. Fail closed on everything: no lift, no call, an unresolvable
+    expression, an unrecognised width. (nativeize.py does not import io, so this uses open() - a NameError here
+    would be swallowed by the fail-closed except and look like an honest refusal.)
+    """
+    try:
+        p = os.path.join(LIFTED, 'cow_%s.c' % callee_entry)
+        if not os.path.exists(p):
+            return None
+        f = open(p, 'r', encoding='utf-8', errors='replace')
+        txt = f.read()
+        f.close()
+        body = re.sub(r'/\*.*?\*/', ' ', txt, flags=re.S)
+        defs = {}
+        for m in re.finditer(r'const\s+uint32_t\s+(\w+)\s*=\s*([^;]+);', body):
+            defs[m.group(1)] = m.group(2).strip()
+        args = None
+        for m209 in re.finditer(r'\bcow_fn_%s\s*\(([^)]*)\)' % re.escape(callee_entry), body):
+            a209 = [x.strip() for x in m209.group(1).split(',') if x.strip()]
+            if a209 and a209[0] == 'g':
+                args = a209[1:]
+                break
+        if args is None:
+            return None
+        forms = []
+        for a in args:
+            d = defs.get(a)
+            if d is None:
+                forms.append(None)
+                continue
+            sx = _NW_SEXT.match(d)
+            if sx and sx.group(1) == sx.group(3) == sx.group(5):
+                want = sx.group(4).replace('FFFFFF00', '80').replace('FFFF0000', '8000')
+                if sx.group(2) == want:
+                    base = defs.get(sx.group(1))
+                    mm = _NW_READ.match(base or '')
+                    forms.append(('sext' + mm.group(1)) if mm and mm.group(1) in ('8', '16') else None)
+                    continue
+                forms.append(None)
+                continue
+            mm = _NW_READ.match(d)
+            forms.append(('zext' + mm.group(1)) if mm and mm.group(1) in ('8', '16') else None)
+        return forms or None
+    except Exception:                                            # noqa: BLE001
+        return None
+
+
+def narrow_word_wrap(v, form):
+    """the value the callee's adapter would have handed its body, as C conversions (one evaluation)."""
+    if form == 'sext8':
+        return '(uint32_t)(int32_t)(int8_t)(%s)' % v
+    if form == 'sext16':
+        return '(uint32_t)(int32_t)(int16_t)(%s)' % v
+    if form == 'zext8':
+        return '(uint32_t)(uint8_t)(%s)' % v
+    if form == 'zext16':
+        return '(uint32_t)(uint16_t)(%s)' % v
+    return v
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False,
@@ -6529,6 +6604,42 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # those apart - the first draft of this pass used the broad set and moved the installed unit
         # 0x10136e60 for exactly that reason (build/drift169.py).
         _arr169 = set(array_declared_names(out))
+        # PASS 210: the widths the callee's own vendor adapter reads each parameter at. A call by name
+        # enters our C body and never runs that adapter, so a parameter the adapter takes from an 8- or
+        # 16-bit read of a stack word would otherwise arrive 32 bits wide and the callee's body would
+        # compute on bits the machine never gave it. Positional, because the adapter's own call is what
+        # binds a parameter to a shape - and if that list does not line up with the values we are about
+        # to pass, nothing is wrapped. PNX_NARROWWORD209=0 restores today's expressions exactly.
+        _forms209 = None
+        if os.environ.get('PNX_NARROWWORD209', '1').strip().lower() \
+                not in ('0', 'off', 'no', 'false'):
+            try:
+                _forms209 = callee_param_word_forms('%08x' % tgt)
+            except Exception:                        # noqa: BLE001
+                _forms209 = None
+            if _forms209 and len(_forms209) != len(supplied):
+                if os.environ.get('PNX_NARROWWORD209_DEBUG', '').strip():
+                    print('narrow209 decline 0x%08x: the adapter names %d parameter word(s), '
+                          'this site supplies %d value(s)' % (tgt, len(_forms209), len(supplied)),
+                          flush=True)
+                _forms209 = None
+
+        def _narrow209(v, idx, ty):
+            if not _forms209 or idx >= len(_forms209):
+                return v
+            f209 = _forms209[idx]
+            if not f209 or (ty and ty.rstrip().endswith('*')):
+                return v                            # the crossing rules own a pointer parameter
+            if '& 0x' in v or any(k in v for k in ('(int8_t)', '(int16_t)', '(uint8_t)', '(uint16_t)')):
+                return v                            # already width-shaped; do not stack casts
+            w209 = narrow_word_wrap(v, f209)
+            if w209 != v:
+                hazards.append('gives the callee 0x%x parameter %d the %s-bit word its own vendor '
+                               'adapter reads at [esp+..]: a call by name skips that adapter, so the '
+                               'body would otherwise see the full 32 bits'
+                               % (tgt, idx, f209[2:]))
+            return w209
+
         _out = []
         for _i, _a in enumerate(supplied):
             _t = _at[_i] if _i < len(_at) else None
@@ -6548,7 +6659,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                    'declares nothing we can read for that position)'
                                    % (_a[:32], tgt))
                 else:
-                    _out.append(_a)
+                    _out.append(_narrow209(_a, _i, _t))
                 continue
             _want_ptr = _t.rstrip().endswith('*')
             # TWO claims, answering two questions. `_is_ptr_expr` reads the TEXT (a load, a macro, a
@@ -6591,7 +6702,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 hazards.append('passes the address %s to 0x%x as an integer register value'
                                % (_a[:32], tgt))
             else:
-                _out.append(_a)
+                _out.append(_narrow209(_a, _i, _t))
         # the callee may also declare the registers it reads and writes. The call helpers never
         # modelled register effects, so the CALLER answers: its own register locals for inputs, a
         # scratch local for outputs. Every claim is logged; the judge decides.
