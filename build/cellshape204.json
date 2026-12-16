@@ -1,0 +1,282 @@
+[
+ {
+  "entry": "101201c0",
+  "tail": true,
+  "pushes": 1,
+  "esp_advance": false,
+  "rt_return": false
+ },
+ {
+  "entry": "10136430",
+  "tail": true,
+  "pushes": 1,
+  "esp_advance": false,
+  "rt_return": false
+ },
+ {
+  "entry": "10001240",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "100027f0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10002840",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10002f20",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10003d70",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10004bd0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10007860",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "100091b0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10009920",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10009dc0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10009f20",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10181590",
+  "tail": true,
+  "pushes": 0,
+  "esp_advance": true,
+  "rt_return": false
+ },
+ {
+  "entry": "1000a4f0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000a820",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000abe0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000b460",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000b7c0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000c050",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000c0b0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000cb20",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000cc00",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000cd00",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000cdf0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000cf20",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000e250",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "1000feb0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10010100",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10014390",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "100150d0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10015120",
+  "tail": false,
+  "pushes": 2,
+  "esp_advance": true,
+  "rt_return": true
+ },
+ {
+  "entry": "10015510",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "100157e0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10015ab0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "100160c0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10016f60",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "10017d90",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "100180d0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ },
+ {
+  "entry": "100185a0",
+  "tail": false,
+  "pushes": -1,
+  "esp_advance": false,
+  "rt_return": true
+ }
+]

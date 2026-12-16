@@ -1,0 +1,102 @@
+{
+ "picked": [
+  "10070020",
+  "10070ad0",
+  "10070e20",
+  "10070e40",
+  "101620d0",
+  "10002e60",
+  "10015480",
+  "10030c60",
+  "1003ab80",
+  "100745d0",
+  "100745f0",
+  "10082460"
+ ],
+ "verdicts": {
+  "10070020": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/6",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "10070ad0": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/4",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "10070e20": {
+   "tier": "fail",
+   "why": "eax",
+   "blocks": "0/6",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "10070e40": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/6",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "101620d0": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/5",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "10002e60": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/5",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "10015480": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/3",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "10030c60": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/3",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "1003ab80": {
+   "tier": "noisy",
+   "why": "fault",
+   "blocks": "0/5",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "100745d0": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/3",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "100745f0": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/3",
+   "clean": 0,
+   "src": "native-x86"
+  },
+  "10082460": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "0/3",
+   "clean": 0,
+   "src": "native-x86"
+  }
+ }
+}

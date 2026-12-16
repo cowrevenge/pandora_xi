@@ -1,0 +1,16 @@
+{
+ "cell": "pnx_frame|fault",
+ "asked": [
+  "101201c0",
+  "10136430",
+  "10001240",
+  "100027f0",
+  "10002840",
+  "10002f20"
+ ],
+ "buckets": {
+  "('fault', 'A-clean', 'B@0', 'esp-delta=+8')": 3,
+  "('fault', 'A-clean', 'B@0', 'esp-delta=+24')": 1,
+  "('fault', 'A-clean', 'B@0', 'esp-delta=+4')": 2
+ }
+}

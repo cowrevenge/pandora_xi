@@ -1,0 +1,80 @@
+[
+ {
+  "entry": "101201c0",
+  "npush": 1,
+  "tier": "fail",
+  "why": "fault"
+ },
+ {
+  "entry": "1012e5b0",
+  "npush": 1,
+  "tier": "fail",
+  "why": "callee-saved register"
+ },
+ {
+  "entry": "10136430",
+  "npush": 1,
+  "tier": "fail",
+  "why": "fault"
+ },
+ {
+  "entry": "101398e0",
+  "npush": 1,
+  "tier": "fail",
+  "why": "callee-saved register"
+ },
+ {
+  "entry": "10148bb0",
+  "npush": 1,
+  "tier": "fail",
+  "why": "eax"
+ },
+ {
+  "entry": "1014c800",
+  "npush": 1,
+  "tier": "fail",
+  "why": "callee-saved register"
+ },
+ {
+  "entry": "10151100",
+  "npush": 1,
+  "tier": "fail",
+  "why": "callee-saved register"
+ },
+ {
+  "entry": "1018ef00",
+  "npush": 1,
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101d71a0",
+  "npush": 2,
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101f44b0",
+  "npush": 1,
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101f6870",
+  "npush": 2,
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102b3840",
+  "npush": 1,
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f7710",
+  "npush": 1,
+  "tier": null,
+  "why": null
+ }
+]

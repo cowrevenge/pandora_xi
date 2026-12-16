@@ -2,13 +2,13 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 2.3% judged gold on the 32-bit judge (484 gold of 1,599 judged there), pass rate 30.3% (gold / judged). 473 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 2.3% judged gold on the 32-bit judge (486 gold of 1,605 judged there), pass rate 30.3% (gold / judged). 473 of that gold survived the sabotage control on that judge.
 
 x64 DLL: LINKED (27,293 objects) | x64 errors 1 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 1 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,180 / 21,505 functions
-judged   #...................   2.3%  484 / 21,505  (32-bit judge; 1,599 rows judged there)
+judged   #...................   2.3%  486 / 21,505  (32-bit judge; 1,605 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,9 +25,9 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 484 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 486 |
 | of those, survived the sabotage control on THAT judge | 473 |
-| rows judged on the 32-bit judge so far | 1,599 |
+| rows judged on the 32-bit judge so far | 1,605 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
@@ -59,7 +59,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 203: the shim entry name collided with the unit name. Followed the pass-202 instrument's second label (arity, 92 rows) and 84 of them are one cause - the shim defines the vendor lift's function name as its Guest* entry while our unit was named from the same symbol, so the judge's translation unit had two definitions of one name with two signatures (C2084 / C2197). | group taken: arity 92 rows -> 84 by one cause (build/aritycause203.py), none of them gold, 4 filed nocompile and 87 never reaching a verdict. Evidence 1002ac60: unit defines LookAt_8KzObjectFPfP6KzElemi(pnx_entry, self, arg1, ... 28 params) while the shim defines void LookAt_8KzObjectFPfP6KzElemi(Guest* g), which is the name the vendor adapter calls. | rule changed: build/patch_namecollide203.py: at the naming site, when fname == orig_fn, suffix OUR function _native and leave the vendor entry alone so the adapter text stays byte-identical. Fires only on equality; PNX_NAMECOLLIDE203=0 restores today's naming word for word, and PNX_NAMECOLLIDE203_WITHHOLD=<entries> suppresses it per row (needed for the mirror case). Arms: population 60/60, attributable 40/40 reproduce the defect OFF, shape 0 bodies changed, predicate non-colliding row keeps its name and switch-off == HEAD, can-fail 0/150, no-drift 0 gold in the set and 0 of 120 gold moved, compile 30/30 both widths. | +0 native, +75 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
+Last pass: pass 204: retried the ordinary-call seam now its reopening condition is met. Reverted again - 0 gold on a 12-row sample - but it named the cell's real cause, which is not call parity. | group taken: pnx_frame x fault, 391 rows (re-grouped over 1,605 judged rows; makes_calls x fault is 392 and walled). Head rows share one mechanism: `fault 0/-1073741819 @00000000` with side A clean and side B below A on esp. A shape census over 40 rows says 36 of 40 are NOT tail entries (shim has rt_return, no esp advance), so the esp delta is a symptom of B dying before its epilogue. | rule changed: no rule shipped. link_closure verified to satisfy the reopening condition (link_closure([100013c0]) -> 152 files, containing CApp_CApp_start_main_loop_flag_10001c80.c, nt_game_shutdown_if_running_100d9a40.c, operator_delete_10311bf0.c, Acter_ShutdownGlobals_10093b70.c - the four that caused pass 201 LNK2019s), so both pass-201 patches were re-applied and measured: 12-row sample re-rendered and judged = 0 gold, 11 fail + 1 noisy, 0 link_error, seam present in 7 of 12 shims. Reverted, and the 12 rows re-rendered back (0 pnx_call_ left in src/native). | +0 native, +2 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

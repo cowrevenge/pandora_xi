@@ -1,0 +1,36 @@
+Pass 204: seam retried after its reopening condition was met - 0 gold, but the cell's real cause is named
+
+The reopening condition for the walled seam group is now satisfied, verified directly rather than assumed:
+link_closure(['100013c0']) returns 152 files and includes all four symbols that produced pass 201's LNK2019s
+(CApp_CApp_start_main_loop_flag_10001c80.c, nt_game_shutdown_if_running_100d9a40.c, operator_delete_10311bf0.c,
+Acter_ShutdownGlobals_10093b70.c). So both pass-201 patches were re-applied - their built-in known-answer
+controls still pass (ordinary entry accepted, jmp-target declined, switch-off declines) - and measured on a
+12-row sample from the two big fault cells: re-rendered, then judged on the counted 32-bit judge.
+
+Sample result: 0 gold, 11 fail + 1 noisy, 0 link_error. The seam fired in 7 of 12 shims; the other 5 still
+decline on the x87/out-parameter shape. Reverted per never ship a rule that gains 0, and the 12 rows re-rendered
+back so the tree matches the committed station (0 pnx_call_ left in src/native).
+
+The more useful result is that call parity is NOT this cell's cause. On a seamed row the harness reports
+COWDIFF CALLS 10002e60 state 0: A made 0, B made 0 while the raw line reads
+fault 0/-1073741819 @00000000 - side A clean, side B faulting at address 0. 10002e60 is a tail entry whose seam
+the harness ANSWERS, and the g->esp advance lives inside real(), which never runs when a stub answers; B then
+leaves through rt_return with esp still on the zeroed return-address slot and jumps to 0. A shape census over 40
+rows of the cell says 36 of 40 are not tail entries at all (shim has rt_return, no esp advance), so the esp
+deltas first read as the cause are a symptom of B dying before its epilogue. Named next mechanism, in
+notes/WALL.md: apply the tail esp/return discipline on the seam ANSWERED path (our emitted wrapper, not the
+harness) without double-popping when auto_stub already applied its own s.pop.
+
+Also re-grouped the failures over the current 1,605-row store before choosing: makes_calls x fault 392 (walled)
+and pnx_frame x fault 391 are now near-equal, so the untaken cell was taken. build/reason204.py reads the
+harness's own unmasked numbers for a chunk (fault code, fault address, esp A minus B) so a cell is priced by
+mechanism rather than by label; build/cellshape204.py adds the tail/push/esp-advance census.
+
+One trap re-earned, and it would have silently destroyed two shipped rules: patch_callseam201.py --revert
+restored its pass-201-era snapshot and deleted the pass-202 and pass-203 rules from tools/nativeize.py (git diff
+--stat: 8 insertions / 68 deletions against HEAD). Caught with git diff and fixed by git checkout, then verified
+by counting the markers (202 and 203 present, 201 absent) and importing the station. A --revert restores a
+snapshot: reverting an OLD patch must always be followed by a diff against HEAD.
+
+Board: native 98.5%, 486 judged gold of 1,611 on the counted judge, 475 control-trusted, x64/x86 21,279 ok and
+1 fail (the recorded frozen row in notes/BLOCKED.csv), pointer-width 0, DLL LINKED.
