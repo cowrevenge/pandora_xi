@@ -58,6 +58,89 @@ FAR_FLOOR = 0x20000
 FAR_CEILING = int(os.environ.get('PNX_FAR_CEILING', '0x400000'), 0)
 FAR_MIN_UNITS = int(os.environ.get('PNX_FAR_MIN_UNITS', '2'))
 
+# PASS 214 (Phase 4): the offsets only reachable through an OBJECT VARIABLE - a register local the lift uses as
+# the object, which SELF_ACC cannot see because it follows the literal name `self`. See the patch script's
+# docstring for the measurement that put these rows in their OWN file instead of types/fields.csv: feeding them
+# to the generator moved a struct member through the pass-178 recovered-union machinery, and a listing must not
+# change struct layout. kind `objectvar` is therefore never a decided kind.
+OBJVAR_ON = (os.environ.get('PNX_OBJVAR_UNKNOWN') or '1') != '0'
+OBJVAR_MIN_UNITS = int(os.environ.get('PNX_OBJVAR_MIN_UNITS', '2'))
+OBJVAR_KIND = 'objectvar'
+OBJVAR_DEFAULT = os.path.join(ROOT, 'types', 'OBJECTVARS.csv')
+_OBJVAR_CALL = re.compile(r'\b([A-Za-z_]\w*)\s*=\s*(cow_thiscall|cow_bridge\w*|cow_call_regs|cow_fastcall)'
+                          r'\s*\(([^;]*)\)\s*;', re.S)
+_OBJVAR_FROMSELF = re.compile(r'\b([A-Za-z_]\w*)\s*=\s*self\s*;')
+_OBJVAR_FROMSELFLOAD = re.compile(r'\b([A-Za-z_]\w*)\s*=\s*(?:rd8|rd16|rd32|rd64|rdf32|rdf64|rdf80)'
+                                  r'\(\s*self\b[^;]*\)\s*;')
+
+
+def split_call_args(argtext):
+    """Split a call's argument list on top-level commas (the station's own idiom, written once here so the
+    object-variable evidence does not re-invent paren matching)."""
+    out, depth, cur = [], 0, ''
+    for ch in argtext:
+        if ch == '(':
+            depth += 1
+            cur += ch
+        elif ch == ')':
+            depth -= 1
+            cur += ch
+        elif ch == ',' and depth == 0:
+            out.append(cur.strip())
+            cur = ''
+        else:
+            cur += ch
+    if cur.strip():
+        out.append(cur.strip())
+    return out
+
+
+def object_variables(body, cls_of, cls):
+    """Prove which locals of this unit ARE an object of `cls`, and list the offsets taken off each.
+
+    Returns {variable: ({offset: op}, [evidence letters])}. Fail closed: no evidence means no variable, and an
+    offset reached only through an unproven variable is simply not reported. Evidence letters are recorded per
+    variable so the listing can say WHY it believes the variable is an object.
+    """
+    prove = {}                      # variable -> set of evidence letters
+    for m in _OBJVAR_FROMSELF.finditer(body):
+        prove.setdefault(m.group(1), set()).add('A')
+    for m in _OBJVAR_FROMSELFLOAD.finditer(body):
+        prove.setdefault(m.group(1), set()).add('A')
+    for m in _OBJVAR_CALL.finditer(body):
+        dest, helper, argtext = m.group(1), m.group(2), m.group(3)
+        args = split_call_args(argtext)
+        if not args:
+            continue
+        tstart = 1 if args[0] == 'g' else 0        # these helpers take the Guest* first
+        if tstart >= len(args):
+            continue
+        tgt = re.search(r'(?:COW_IMG\(\s*)?(0x[0-9a-fA-F]{5,10})', args[tstart])
+        if not tgt:
+            continue                                # a computed target is not a claim about its class
+        c214 = cls_of(int(tgt.group(1), 16))
+        if not c214 or norm_class(c214) != norm_class(cls):
+            continue
+        rest = args[tstart + 1:]
+        if rest and re.fullmatch(r'[A-Za-z_]\w*', rest[0]):
+            prove.setdefault(rest[0], set()).add('B')   # the callee's object slot is an object
+        if re.fullmatch(r'[A-Za-z_]\w*', dest):
+            prove.setdefault(dest, set()).add('C')       # the result of a call to one of ours
+    out = {}
+    for var in sorted(prove):
+        hits = {}
+        pat = re.compile(r'\b(?:rd8|rd16|rd32|rd64|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)'
+                         r'\s*\(\s*' + re.escape(var) +
+                         r'\s*(?:([+-])\s*(0x[0-9a-fA-F]+|\d+)u?)?\s*[,)]')
+        for m in pat.finditer(body):
+            off = int(m.group(2), 16) if m.group(2) else 0
+            if m.group(1) == '-':
+                off = -off
+            hits[off] = m.group(0).split('(')[0].strip()
+        if hits:
+            out[var] = (hits, sorted(prove[var]))
+    return out
+
 SELF_ACC = re.compile(r'\b(%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*[,)]' % OP_ALTS)
 ASSIGN_FROM_SELF = re.compile(
     r'\b(\w+)\s*=\s*(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)\s*;' % OP_ALTS)
@@ -550,6 +633,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=0, help='scan only N units (smoke test)')
     ap.add_argument('--out', default=OUT)
+    ap.add_argument('--objectvars', default=OBJVAR_DEFAULT,
+                    help='where to LIST the object-variable unknowns (pass 214; the generator never reads it)')
+
     ap.add_argument('--selftest', action='store_true')
     args = ap.parse_args()
 
@@ -612,7 +698,18 @@ def main():
         return 0
 
     mined = {}          # (class_norm, offset) -> record
+    objvar = {}         # PASS 214: (class_norm, offset) -> {'class':, 'fns':, 'ops':, 'evid':}
     stats = collections.Counter()
+    _cls214_cache = {}
+
+    def _cls214(a214):
+        # The class of a CALL TARGET, for the object-variable rule's evidence B and C. class_of() below is this
+        # file's own authority for it, so it is asked and memoised - never re-implemented here.
+        c214 = _cls214_cache.get(a214)
+        if c214 is None:
+            c214 = class_of(a214)[0] or ''
+            _cls214_cache[a214] = c214
+        return c214
     files = [f for f in os.listdir(LIFTED) if f.startswith('cow_') and f.endswith('.c')]
     if args.limit:
         files = files[:args.limit]
@@ -629,6 +726,25 @@ def main():
         stats['class_from_' + csrc] += 1
         txt = open(os.path.join(LIFTED, fn), encoding='utf-8', errors='replace').read()
         acc, nbinds = mine_unit(txt)
+        # PASS 214 (Phase 4): list what only an OBJECT VARIABLE can show. It runs whether or not mine_unit found
+        # anything, because the units that need it are exactly the ones whose object arrives in a register local.
+        if OBJVAR_ON:
+            _typed214 = {'0x%x' % o for (c0, o) in mined if c0 == norm_class(cls)}
+            body214 = txt.split('/* COW_ADAPTER BEGIN')[0]
+            for _n214, (_hits214, _ev214) in object_variables(body214, _cls214, cls).items():
+                if _n214 == 'self':
+                    continue                    # self-relative accesses are mine_unit's decided business
+                for _off214, _op214 in _hits214.items():
+                    if '0x%x' % _off214 in _typed214:
+                        continue                # the class already declares it: typed, not unknown
+                    if _off214 < 0 or _off214 > FAR_CEILING:
+                        stats['objvar_rejected_outofrange'] += 1
+                        continue                # a negative or absurd offset is a mis-read, not an unknown
+                    r214 = objvar.setdefault((norm_class(cls), _off214),
+                                             {'class': cls, 'fns': set(), 'ops': set(), 'evid': set()})
+                    r214['fns'].add(m.group(1))
+                    r214['ops'].add(_op214)
+                    r214['evid'].update(_ev214)
         if not acc:
             stats['class_but_no_self_fields'] += 1
             continue
@@ -685,6 +801,38 @@ def main():
                     'name_source', 'ashita_candidate', 'evidence', 'example_fn',
                     'class_source', 'kinds_seen', 'multi_self', 'widths_seen'])
         _far_admitted = set()
+        # PASS 214: the LISTED unknowns go to their OWN file, which tools/gen_classes.py never opens. That is the
+        # whole safety argument for this pass: types/fields.csv below is written exactly as it was before the rule
+        # existed, so a listing cannot move the generated struct layout. (The first draft put these rows IN
+        # fields.csv and the control caught CTkMenuMng field_0x6c re-emitted at another width - build/ctk214.py.)
+        if OBJVAR_ON:
+            _ov = args.objectvars
+            _ovdir = os.path.dirname(_ov)
+            if _ovdir:
+                os.makedirs(_ovdir, exist_ok=True)
+            _listed = []
+            for key in sorted(objvar, key=lambda k: (k[0], k[1])):
+                r214 = objvar[key]
+                if len(r214['fns']) < OBJVAR_MIN_UNITS:
+                    stats['objvar_rejected_uncorroborated'] += 1
+                    continue
+                if key in mined:
+                    continue                    # a decided row for this offset wins; nothing to list
+                _ws214 = sorted({OPS.get(o, 4) for o in r214['ops']})
+                stats['objvar_listed'] += 1
+                _listed.append([r214['class'], '0x%x' % key[1],
+                                _ws214[0] if len(_ws214) == 1 else '',
+                                OBJVAR_KIND, '.'.join(str(x) for x in _ws214),
+                                len(r214['fns']), sorted(r214['fns'])[0],
+                                'objectvar:%s|%s' % ('|'.join(sorted(r214['evid'])),
+                                                     '|'.join(sorted(r214['ops']))),
+                                'oracle|name'])
+            with open(_ov, 'w', encoding='utf-8', newline='') as ofh:
+                ow = csv.writer(ofh)
+                ow.writerow(['class', 'offset', 'width', 'kind', 'widths_seen', 'units',
+                             'example_fn', 'evidence', 'class_source'])
+                ow.writerows(_listed)
+            print('objectvar listed: %d rows -> %s' % (len(_listed), os.path.relpath(_ov, ROOT)))
         for key in sorted(mined, key=lambda k: (k[0], k[1])):
             r = mined[key]
             # PASS 132: a FAR offset is one the pre-pass guard refused outright. Believe it only when the

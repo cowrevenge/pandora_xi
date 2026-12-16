@@ -1,0 +1,59 @@
+{
+ "listed": 278,
+ "classes": 101,
+ "vcalibrate2": [
+  "0x0",
+  "0x4"
+ ],
+ "fields_identical": true,
+ "top": [
+  [
+   "XiSkeletonActor",
+   44
+  ],
+  [
+   "KO",
+   35
+  ],
+  [
+   "FsTextInput",
+   11
+  ],
+  [
+   "XiActor",
+   11
+  ],
+  [
+   "YmElem",
+   8
+  ],
+  [
+   "FsPs2TextInput",
+   7
+  ],
+  [
+   "menu_windowps",
+   6
+  ],
+  [
+   "XiControlActor",
+   6
+  ],
+  [
+   "XiAtelBuff",
+   5
+  ],
+  [
+   "XiModelActor",
+   5
+  ],
+  [
+   "YkFurniture",
+   5
+  ],
+  [
+   "KaListBox",
+   4
+  ]
+ ]
+}
