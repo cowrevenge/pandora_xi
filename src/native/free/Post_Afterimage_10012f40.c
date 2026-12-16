@@ -75,7 +75,7 @@ double d36;
     if ((XI_GLOBAL(uint32_t, 0x10456910u)) != 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x10456910u));
-        if (!((double)(XI_GLOBAL(uint32_t, 0x1045689cu)) <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+        if (!((double)(XI_GLOBAL(float, 0x1045689cu)) <= (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
             if ((XI_GLOBAL(uint32_t, 0x10456920u)) == 1u)
             {
@@ -243,7 +243,7 @@ L_1001316f: ;
             t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t31) + (200))))(t31, t30, 0x14u, 6u);
             t34 = in_ecx;
             t35 = machine_edx;
-            d36 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1045689cu)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
+            d36 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1045689cu)) * (double)(XI_GLOBAL(float, 0x10329a20u)));
             xi_fpush(pnx_st, pnx_top, d36);
             t37 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             if (esi != 0u)

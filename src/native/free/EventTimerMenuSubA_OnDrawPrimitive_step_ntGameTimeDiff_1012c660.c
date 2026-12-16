@@ -221,7 +221,7 @@ E_1012c734:
                 t29 = xi_ld32(self + (32));
                 t30 = (uint32_t)((int32_t)(t29 << 0x17u) >> 0x17u);
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t30));
-                d31 = xi_fr(pnx_fcw, (double)(int32_t)t30 - xi_fr(pnx_fcw, d28 * (double)(XI_GLOBAL(uint32_t, 0x1032a3e8u))));
+                d31 = xi_fr(pnx_fcw, (double)(int32_t)t30 - xi_fr(pnx_fcw, d28 * (double)(XI_GLOBAL(float, 0x1032a3e8u))));
                 xi_fpush(pnx_st, pnx_top, d31);
                 t32 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t33 = ((t32 ^ t29) & 0x1ffu) ^ t29;

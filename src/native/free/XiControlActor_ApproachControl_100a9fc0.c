@@ -129,7 +129,7 @@ E_100a9fcc:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))));
-    if (!(d4 <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d4 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
         eax = t5;
         loc_2c_f = (double)(float)x0;
@@ -262,17 +262,17 @@ E_100aa0d0:
 E_100aa0e0:
     d35 = xi_fr(pnx_fcw, (double)arg_0x4 - x0);
     arg_0x4 = (float)((float)d35);
-    if (!(d35 < (double)(XI_GLOBAL(uint32_t, 0x10329a18u))))
+    if (!(d35 < (double)(XI_GLOBAL(float, 0x10329a18u))))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d35, (double)(XI_GLOBAL(uint32_t, 0x10329a18u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d35, (double)(XI_GLOBAL(float, 0x10329a18u)), (*pnx_top), 0u, in_fswx);
         goto L_100aa11e;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d35, (double)(XI_GLOBAL(uint32_t, 0x10329a18u)), (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d35, (double)(XI_GLOBAL(float, 0x10329a18u)), (*pnx_top), 0u, in_fswx);
 E_100aa0f5:
     d36 = (double)arg_0x4;
-    if ((xi_fsw(d36, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
+    if ((xi_fsw(d36, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
     {
-        eax = xi_fsw(d36, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
+        eax = xi_fsw(d36, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
         goto L_100aa11e;
     }
 E_100aa108:
@@ -285,7 +285,7 @@ E_100aa108:
 L_100aa11e: ;
 E_100aa11e:
     d38 = (double)arg_0x4;
-    if (!(d38 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))) goto L_100aa145;
+    if (!(d38 < (double)(XI_GLOBAL(float, 0x103295d8u)))) goto L_100aa145;
 E_100aa12f:
     t39 = xi_ld32(pnx_sp0 + (-52));
     xi_st32(self + (264), (uint32_t)(0u));

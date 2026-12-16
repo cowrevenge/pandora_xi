@@ -96,7 +96,7 @@ E_102bb300:
     eax = t2;
 E_102bb313:
     d3 = (double)arg_0xc;
-    if (d3 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_102bb371;
+    if (d3 != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_102bb371;
 E_102bb329:
     t4 = arg_0x10;
     xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(0u));
@@ -187,7 +187,7 @@ E_102bb3d3:
     eax = t13;
     ecx = t14;
 E_102bb3dd:
-    d15 = (XI_GLOBAL(uint32_t, 0x1032abc8u));
+    d15 = (XI_GLOBAL(double, 0x1032abc8u));
     arg_0x8 = (uint32_t)(eax);
     arg_0x10 = (uint32_t)(eax + 1u);
     xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))));
@@ -211,7 +211,7 @@ E_102bb3dd:
 E_102bb3fd:
     d22 = xi_fr(pnx_fcw, x1 * (double)arg_0xc);
     xi_st32(pnx_sp0 + (-100), (uint32_t)(ecx));
-    d23 = xi_fr(pnx_fcw, d22 - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    d23 = xi_fr(pnx_fcw, d22 - (double)(XI_GLOBAL(float, 0x1032961cu)));
     xi_stf32(pnx_sp0 + (-100), (float)((float)(double)(float)d23));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-92)));
@@ -248,7 +248,7 @@ E_102bb441:
 E_102bb44c:
     eax = 1u;
     ecx = ebp;
-    x2 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    x2 = (double)(XI_GLOBAL(float, 0x103295d8u));
 L_102bb459: ;
 E_102bb459:
     if ((int32_t)(eax + 1u) < 4)

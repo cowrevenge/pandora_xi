@@ -13,7 +13,7 @@ void D3DXMatrixPerspectiveFovRH_wrapper(uint32_t arg4, uint32_t arg9, uint32_t a
 double d1;
     uint32_t t2;
     uint32_t t3;
-    d1 = (double)(float)xi_fr(pnx_fcw, atan2((double)arg_0x8, (XI_GLOBAL(uint32_t, 0x10336790u))));
+    d1 = (double)(float)xi_fr(pnx_fcw, atan2((double)arg_0x8, (XI_GLOBAL(double, 0x10336790u))));
     *out_eax = arg1;
     *out_edx = arg4;
     t2 = (D3DXMatrixPerspectiveFovRH(arg1, cow_f2bits(d1), arg4, arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u), 0u);

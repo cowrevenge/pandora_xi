@@ -55,7 +55,7 @@ uint32_t al_m10;
     }
 E_10268f40:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    d1 = xi_fr(pnx_fcw, arg_0x8 * (XI_GLOBAL(uint32_t, 0x10340ad0u)));
+    d1 = xi_fr(pnx_fcw, arg_0x8 * (XI_GLOBAL(double, 0x10340ad0u)));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(in_edi));
     *out_edx = in_edx;

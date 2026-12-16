@@ -104,7 +104,7 @@ E_102b7c10:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (304));
     xi_st32(pnx_sp0 + (-1604), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-1584), (uint32_t)(0u));
-    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)(int32_t)t1);
+    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)(int32_t)t1);
     xi_stf32(pnx_sp0 + (-1608), (float)((float)(double)(float)d2));
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) <= 0)
     {

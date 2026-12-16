@@ -63,7 +63,7 @@ L_1004946c: ;
     return t7;
 L_10049485: ;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

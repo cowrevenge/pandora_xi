@@ -35,7 +35,7 @@ double d10;
     xi_st32(XI_PTR(unsigned char *, t1) + (52), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, t1) + (56), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, t1) + (60), (uint32_t)(0u));
-    d3 = xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x1032a100u)) - d2);
+    d3 = xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1032a100u)) - d2);
     d4 = xi_fr(pnx_fcw, sin((double)arg_0x14));
     arg_0x14 = (float)((float)d3);
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 * xi_fr(pnx_fcw, d3 * (double)arg_0x8)) + d2);

@@ -327,7 +327,7 @@ E_100244c7:
     t30 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), &pnx_callee_st, &pnx_callee_top, 0u);
     t31 = in_ecx;
     d32 = xi_fpop(pnx_st, pnx_top);
-    if (!(d32 < (double)(XI_GLOBAL(uint32_t, 0x1032a1a8u))))
+    if (!(d32 < (double)(XI_GLOBAL(float, 0x1032a1a8u))))
     {
         ecx = t31;
         goto L_10024550;
@@ -358,9 +358,9 @@ E_10024550:
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-116)));
     t36 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), &pnx_callee_st, &pnx_callee_top, 0u);
     d37 = xi_fpop(pnx_st, pnx_top);
-    if ((xi_fsw(d37, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d37, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d37, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d37, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
         goto L_10024599;
     }
 E_1002458b:
@@ -475,12 +475,12 @@ E_1002462a:
     t64 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), &pnx_callee_st, &pnx_callee_top, 0u);
     t65 = machine_edx;
     d66 = xi_fpop(pnx_st, pnx_top);
-    if (!(d66 < (double)(XI_GLOBAL(uint32_t, 0x1032a1a8u))))
+    if (!(d66 < (double)(XI_GLOBAL(float, 0x1032a1a8u))))
     {
         edx = t65;
         goto L_100246f9;
     }
-    eax = (t64 & 0xffff0000u) | (uint16_t)xi_fsw(d66, (double)(XI_GLOBAL(uint32_t, 0x1032a1a8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t64 & 0xffff0000u) | (uint16_t)xi_fsw(d66, (double)(XI_GLOBAL(float, 0x1032a1a8u)), (*pnx_top), 0u, in_fswx);
     edx = t65;
 E_100246a5:
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
@@ -619,7 +619,7 @@ E_1002478a:
     t107 = in_ecx;
     t108 = machine_edx;
     d109 = xi_fpop(pnx_st, pnx_top);
-    if (!(d109 < (double)(XI_GLOBAL(uint32_t, 0x1032a1a8u))))
+    if (!(d109 < (double)(XI_GLOBAL(float, 0x1032a1a8u))))
     {
         ecx = t107;
         goto L_10024861;

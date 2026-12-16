@@ -43,7 +43,7 @@ L_1028c53d: ;
         goto L_1028c524;
     }
 L_1028c545: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_1028c54f: ;
     xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (64)));

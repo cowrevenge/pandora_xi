@@ -360,9 +360,9 @@ E_101f9643:
 E_101f965d:
     if (edx != (uint32_t)(int16_t)(uintptr_t)(self->field_0x102)) goto L_101f96f1;
 E_101f966c:
-    d9 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (8)) * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+    d9 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (8)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
     xi_stf32(pnx_sp0 + (-16), (float)((float)(double)(float)d9));
-    d10 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (12)) * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+    d10 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (12)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)d10));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(cow_f2bits((double)(float)d10)));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(cow_f2bits((double)(float)d9)));

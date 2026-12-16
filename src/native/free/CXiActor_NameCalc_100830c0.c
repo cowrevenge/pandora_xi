@@ -115,7 +115,7 @@ L_1008315e: ;
         t14 = xi_mods(t12 << 4u, 0x168u);
         xi_st8(XI_PTR(unsigned char *, arg4) + (3), (uint8_t)(0u));
         arg_0xc = (uint32_t)(t14);
-        d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x1032a840u))))) * (double)(XI_GLOBAL(uint32_t, 0x1032b08cu))) + (double)(XI_GLOBAL(uint32_t, 0x1032d3dcu))) * (double)(int32_t)t11);
+        d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032a840u))))) * (double)(XI_GLOBAL(float, 0x1032b08cu))) + (double)(XI_GLOBAL(float, 0x1032d3dcu))) * (double)(int32_t)t11);
         xi_fpush(pnx_st, pnx_top, d15);
         t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t17 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) | ((t16 & 0xffffff00u) | (t16 & 0x80u)) << 0x11u;

@@ -25,18 +25,18 @@ uint32_t eax;
         ecx = t3;
         goto L_100222ca;
     }
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_100222ca: ;
     t4 = xi_ld8(XI_PTR(unsigned char *, eax + ecx + 0x14u));
     arg_0x4 = (uint32_t)((uint8_t)t4);
     if ((uint8_t)t4 != 0xffu) goto L_100222df;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_100222df: ;
     t5 = (uint8_t)arg_0x4;
     arg_0x4 = (uint32_t)(t5);
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x1032a428u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032a428u))));
     return eax;
     return eax;
 }

@@ -36,13 +36,13 @@ L_1001b53f: ;
     return;
 L_1001b552: ;
     d2 = (double)arg_0x4;
-    if (!(d2 <= (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+    if (!(d2 <= (double)(XI_GLOBAL(float, 0x1032961cu))))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
     }
     else
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
         xi_st32(self + (12), (uint32_t)(0u));
         xi_st8(self + (8), (uint8_t)(2u));
     }

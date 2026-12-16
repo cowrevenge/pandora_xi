@@ -11,14 +11,14 @@ double d1;
     uint32_t eax;
     double x0;
     d1 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)arg_0x8);
-    if (!((double)(XI_GLOBAL(uint32_t, 0x10345db4u)) <= d1))
+    if (!((double)(XI_GLOBAL(float, 0x10345db4u)) <= d1))
     {
         x0 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)arg_0x8);
         goto L_102d622b;
     }
-    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw((double)(XI_GLOBAL(uint32_t, 0x10345db4u)), d1, (*pnx_top), 1u, in_fswx);
+    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw((double)(XI_GLOBAL(float, 0x10345db4u)), d1, (*pnx_top), 1u, in_fswx);
     x0 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)arg_0x8);
-    if (!(x0 <= (double)(XI_GLOBAL(uint32_t, 0x10340be8u)))) goto L_102d622d;
+    if (!(x0 <= (double)(XI_GLOBAL(float, 0x10340be8u)))) goto L_102d622d;
     return 1u;
 L_102d622b: ;
 L_102d622d: ;

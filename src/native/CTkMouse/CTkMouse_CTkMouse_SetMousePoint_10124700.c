@@ -78,7 +78,7 @@ L_1012471b: ;
         d1 = (double)xi_as_f32(arg_0x8);
         t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
         t3 = arg_0x4;
-        d4 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        d4 = (double)(XI_GLOBAL(float, 0x103295d8u));
         self->field_0x4 = (uint32_t)(t2);
 ;
         t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (4));

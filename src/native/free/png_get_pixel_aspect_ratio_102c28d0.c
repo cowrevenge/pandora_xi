@@ -35,7 +35,7 @@ uint32_t eax;
     return t1;
 L_102c2907: ;
     *out_edx = 0u;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

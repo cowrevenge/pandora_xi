@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10295340.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoMixerMotion_in_file_sqmoMixerMotion_a_10295340.h"
+#include "SqConnector_forward_indirect_1028d990.h"
 #include "game_do_vec4_copy_10294fb0.h"
 #include "game_in_file_sqmoMixerMotion_b_shared_step_a_1027d0d0.h"
 #include "game_in_file_sqmoMixerMotion_b_shared_step_b_1027d0a0.h"
@@ -145,12 +146,12 @@ E_10295340:
 L_10295362: ;
 E_10295362:
     d1 = fabs((double)xi_ldf32(XI_PTR(unsigned char *, ecx * 4u + arg_0xc)));
-    if (d1 < (XI_GLOBAL(uint32_t, 0x10340b18u)))
+    if (d1 < (XI_GLOBAL(double, 0x10340b18u)))
     {
-        eax = (arg_0xc & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
+        eax = (arg_0xc & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
         goto L_10295385;
     }
-    eax = (arg_0xc & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
+    eax = (arg_0xc & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
 E_1029537b:
     if (esi + 1u == 0x10u) goto L_102954ee;
     esi = esi + 1u;
@@ -183,7 +184,7 @@ E_1029538a:
 L_10295398: ;
 E_10295398:
     d2 = fabs((double)xi_ldf32(XI_PTR(unsigned char *, ecx * 4u + arg_0xc)));
-    if (d2 < (XI_GLOBAL(uint32_t, 0x10340b18u))) goto L_1029545e;
+    if (d2 < (XI_GLOBAL(double, 0x10340b18u))) goto L_1029545e;
     edx = arg_0xc;
 E_102953b5:
     t3 = xi_ld32(XI_PTR(unsigned char *, ecx * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (32))));
@@ -473,9 +474,9 @@ E_10295502:
     edi = arg_0x14;
 L_10295510: ;
 E_10295510:
-    if (fabs((double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0))) < (XI_GLOBAL(uint32_t, 0x10340b18u)))
+    if (fabs((double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0))) < (XI_GLOBAL(double, 0x10340b18u)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(fabs((double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0))), (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(fabs((double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0))), (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
     }
     else
     {

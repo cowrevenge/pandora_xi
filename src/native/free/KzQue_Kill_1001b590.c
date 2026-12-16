@@ -20,7 +20,7 @@ double d1;
     eax = eax - 1u;
 L_1001b59e: ;
     d1 = (double)xi_ldf32(self + (32));
-    d2 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d2 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_stf32(self + (20), (float)((float)d1));
     xi_stf32(self + (12), (float)((float)d1));
     if (!(d1 <= d2))

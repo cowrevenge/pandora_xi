@@ -5,6 +5,7 @@
 #include "SqItemValue_GetValueByItemKind_10285020.h"
 #include "SqItemValue_SetValueByType_10284ff0.h"
 #include "StAvatar_UpdateCameraFollow_shared_step_1027aee0.h"
+#include "game_in_file_sqmoMixerMotion_b_shared_step_1028d910.h"
 #include "sqmoMotionDispatchByType_1028d930.h"
 
 void SqMatrixConnect_do_sqmoMotionDispatchByType(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
@@ -322,16 +323,16 @@ E_1027e9df:
     d33 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-100)) - (double)xi_ldf32(pnx_sp0 + (-36)));
     d34 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-84)) - (double)xi_ldf32(pnx_sp0 + (-20)));
     d35 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d32 * d32) + xi_fr(pnx_fcw, d33 * d33)) + xi_fr(pnx_fcw, d34 * d34));
-    if ((xi_fsw(d35, (double)(XI_GLOBAL(uint32_t, 0x10340b5cu)), (*pnx_top), 3u, in_fswx) & 0x4100u) == 0u)
+    if ((xi_fsw(d35, (double)(XI_GLOBAL(float, 0x10340b5cu)), (*pnx_top), 3u, in_fswx) & 0x4100u) == 0u)
     {
         x0 = xi_fr(pnx_fcw, x0 + x0);
         goto L_1027ea46;
     }
-    eax = xi_fsw(d35, (double)(XI_GLOBAL(uint32_t, 0x10340b5cu)), (*pnx_top), 3u, in_fswx) & 0x4100u;
+    eax = xi_fsw(d35, (double)(XI_GLOBAL(float, 0x10340b5cu)), (*pnx_top), 3u, in_fswx) & 0x4100u;
     x0 = xi_fr(pnx_fcw, x0 + x0);
 E_1027ea24:
-    if ((xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x10340b58u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u) goto L_1027ea48;
-    eax = xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x10340b58u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+    if ((xi_fsw(x0, (double)(XI_GLOBAL(float, 0x10340b58u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u) goto L_1027ea48;
+    eax = xi_fsw(x0, (double)(XI_GLOBAL(float, 0x10340b58u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_1027ea33:
     xi_st32(pnx_sp0 + (-180), (uint32_t)(1u));
     t36 = xi_ld32(XI_PTR(unsigned char *, arg3) + (180));

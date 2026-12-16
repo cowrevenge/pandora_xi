@@ -3,6 +3,7 @@
 #include "game_forward_indirect_t_step_sys_get_frame_delta_clamped_102164c0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
+#include "sqKBSearchSetKeyWordCheck_10310a26.h"
 
 uint32_t game_forward_indirect_t_step_sys_get_frame_delta_clamped(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -48,7 +49,7 @@ E_102164c0:
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_ecx = t2;
     *out_edx = t3;
-    d5 = xi_fr(pnx_fcw, d4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d5 = xi_fr(pnx_fcw, d4 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d5);
     t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;

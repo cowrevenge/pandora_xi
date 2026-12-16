@@ -601,7 +601,7 @@ E_1008de95:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t33 = (uint32_t)(uintptr_t)((YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(eax + 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, ecx, edx), 0u));
     d34 = xi_fpop(pnx_st, pnx_top);
-    if (!(d34 < (double)(XI_GLOBAL(uint32_t, 0x1032d6bcu)))) goto L_1008e0c2;
+    if (!(d34 < (double)(XI_GLOBAL(float, 0x1032d6bcu)))) goto L_1008e0c2;
 E_1008deb6:
     XI_GLOBAL(uint8_t, 0x10480aecu) = (uint8_t)(1u);
 ;

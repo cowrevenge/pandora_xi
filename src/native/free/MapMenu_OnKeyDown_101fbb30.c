@@ -11,6 +11,7 @@
 #include "YkWndTrack_YkWndTrack_GetCurEntry_101fb400.h"
 #include "YkWndTrack_YkWndTrack_wraps_CloseDrawMenu_101fb9a0.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "gcTrackingStartSet_100f93c0.h"
 #include "get_font_by_index_101c8c30.h"
 
 void MapMenu_OnKeyDown(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -85,9 +86,9 @@ double d5;
     t3 = (XI_GLOBAL(uint32_t, 0x106218b8u));
     t4 = (XI_GLOBAL(uint32_t, 0x106218b4u));
     arg_0x4 = (uint32_t)(t2);
-    d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u)));
+    d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032ac88u)));
     d6 = (double)(float)xi_fr(pnx_fcw, d5 + d5);
-    d7 = (double)(float)xi_fr(pnx_fcw, d5 * (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u)));
+    d7 = (double)(float)xi_fr(pnx_fcw, d5 * (double)(XI_GLOBAL(float, 0x1032a3a0u)));
     t8 = (XI_GLOBAL(uint32_t, 0x10663888u));
     (YkWndMapMain_DisableMarkEdit(XI_CAST(unsigned char *, t8), cow_f2bits(d7), cow_f2bits(d6), machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx), 0u);
     t9 = in_ecx;
@@ -126,7 +127,7 @@ L_101fbbf4: ;
     *out_ecx = ecx;
     *out_edx = t23;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f93c0u)(t23);
+    t24 = gcTrackingStartSet(XI_CAST(unsigned char *, t23), t23, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t25 = in_ecx;
     t26 = machine_edx;
     if ((uint8_t)t24 != 0u)

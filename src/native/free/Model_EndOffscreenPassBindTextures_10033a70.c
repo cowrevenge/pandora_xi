@@ -137,7 +137,7 @@ E_10033bfe:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
     t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0)), t19, 0x3cu, t20, loc_8);
     t22 = in_edx;
-    if (!((double)(XI_GLOBAL(uint32_t, 0x1045b80cu)) < (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u))))
+    if (!((double)(XI_GLOBAL(float, 0x1045b80cu)) < (double)(XI_GLOBAL(float, 0x1032a3a0u))))
     {
         edx = t22;
         goto L_10033d0b;

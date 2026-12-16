@@ -115,7 +115,7 @@ E_10281460:
         esi = arg_0x4;
         loc_10 = t10;
 E_102814d3:
-        d13 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)arg_0x8);
+        d13 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)arg_0x8);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
         arg_0x4 = xi_as_u32((float)((float)d13));
         edi = arg_0x4;

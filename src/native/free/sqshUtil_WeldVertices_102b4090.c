@@ -49,13 +49,13 @@ double d1;
     uint32_t t8;
     uint32_t t9;
     d1 = (double)xi_as_f32(arg_0x18);
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x1032a42cu))))
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x1032a42cu))))
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x1032a42cu)), (*pnx_top), 0u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x1032a42cu)), (*pnx_top), 0u, in_fswx);
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x1032a42cu)), (*pnx_top), 0u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x1032a42cu)), (*pnx_top), 0u, in_fswx);
         arg_0x18 = (uint32_t)(0x358637bdu);
     }
     t2 = arg_0x8;

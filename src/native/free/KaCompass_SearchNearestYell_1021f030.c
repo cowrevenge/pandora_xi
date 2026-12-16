@@ -50,7 +50,7 @@ E_1021f030:
     }
     eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u));
 E_1021f04d:
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_1021f059: ;
 E_1021f059:
@@ -97,16 +97,16 @@ E_1021f0ab:
 E_1021f0b0:
                             d1 = xi_fr(pnx_fcw, x0 - (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (4)));
                             xi_stf32(pnx_sp0 + (-16), (float)((float)(double)(float)d1));
-                            d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x1 - (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (12))) * (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)));
-                            if (cow_bits2f(loc_14) == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+                            d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x1 - (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (12))) * (double)(XI_GLOBAL(float, 0x1032a3f0u)));
+                            if (cow_bits2f(loc_14) == (double)(XI_GLOBAL(float, 0x103295d8u)))
                             {
-                                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(cow_bits2f(loc_14), (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 4u, in_fswx);
+                                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(cow_bits2f(loc_14), (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 4u, in_fswx);
                                 loc_10_f = (double)(float)d1;
                                 x3 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * d2) + xi_fr(pnx_fcw, (double)(float)d1 * (double)(float)d1))));
                                 x2 = d2;
                                 goto L_1021f0f8;
                             }
-                            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(cow_bits2f(loc_14), (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 4u, in_fswx);
+                            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(cow_bits2f(loc_14), (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 4u, in_fswx);
                             loc_10_f = (double)(float)d1;
                             x3 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * d2) + xi_fr(pnx_fcw, (double)(float)d1 * (double)(float)d1))));
                             x2 = d2;

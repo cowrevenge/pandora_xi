@@ -625,13 +625,13 @@ E_102dc725:
 E_102dc73b:
             d47 = xi_ldf64(pnx_sp0 + (-88));
             xi_stf64(pnx_sp0 + (-364), (double)(d47));
-            xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-372), (uint64_t)((XI_GLOBAL(uint32_t, 0x10346130u))));
+            xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-372), (uint64_t)((XI_GLOBAL(double, 0x10346130u))));
             t48 = xi_ld32(pnx_sp0 + (-8));
             xi_st32(pnx_sp0 + (-376), (uint32_t)(t48));
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-360)));
-            t49 = (D3DX_png_set_gamma(t48, cow_dlo((XI_GLOBAL(uint32_t, 0x10346130u))), cow_dhi((XI_GLOBAL(uint32_t, 0x10346130u))), cow_dlo(d47), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            t49 = (D3DX_png_set_gamma(t48, cow_dlo((XI_GLOBAL(double, 0x10346130u))), cow_dhi((XI_GLOBAL(double, 0x10346130u))), cow_dlo(d47), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
             t50 = in_ecx;
             t51 = machine_edx;
             eax = t49;
@@ -1146,25 +1146,25 @@ E_102dc93d:
     }
 E_102dc954:
     d110 = (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-8))) + (304));
-    if ((xi_fsw(d110, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
+    if ((xi_fsw(d110, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
     {
         edx = xi_ld32(pnx_sp0 + (-8));
         goto L_102dc9cd;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d110, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d110, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
     edx = xi_ld32(pnx_sp0 + (-8));
 E_102dc96a:
     d111 = (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (308));
-    if ((xi_fsw(d111, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
+    if ((xi_fsw(d111, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
     {
         ecx = edx + 0x134u;
         goto L_102dc9cd;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d111, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d111, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
     ecx = edx + 0x134u;
 E_102dc97f:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
-    d112 = xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x1032a100u)) / xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (304))));
+    d112 = xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1032a100u)) / xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (304))));
     xi_stf64(pnx_sp0 + (-80), (double)(d112));
     loc_18 = 0u;
     loc_50_d = d112;
@@ -1173,14 +1173,14 @@ E_102dc993:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    d113 = xi_fr(pnx_fcw, (double)(int32_t)loc_18 * (XI_GLOBAL(uint32_t, 0x1033cd88u)));
+    d113 = xi_fr(pnx_fcw, (double)(int32_t)loc_18 * (XI_GLOBAL(double, 0x1033cd88u)));
     xi_fpush(pnx_st, pnx_top, loc_50_d);
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-328)));
     t114 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312cd0u)(xi_ld32(pnx_sp0 + (-356)), xi_ld32(pnx_sp0 + (-352)), xi_ld32(pnx_sp0 + (-348)), xi_ld32(pnx_sp0 + (-344)), xi_ld32(pnx_sp0 + (-340)), xi_ld32(pnx_sp0 + (-336)), xi_ld32(pnx_sp0 + (-332)));
     t115 = in_ecx;
     t116 = machine_edx;
     *out_edx = t116;
-    d117 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d113 * (XI_GLOBAL(uint32_t, 0x10342dc8u))) + (XI_GLOBAL(uint32_t, 0x1032ab90u)));
+    d117 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d113 * (XI_GLOBAL(double, 0x10342dc8u))) + (XI_GLOBAL(double, 0x1032ab90u)));
     xi_fpush(pnx_st, pnx_top, d117);
     xi_st32(pnx_sp0 + (328), xi_ld32(pnx_sp0 + (-356)));
     t118 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

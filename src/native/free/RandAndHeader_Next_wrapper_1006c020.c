@@ -17,7 +17,7 @@ uint32_t t1;
     t2 = xi_divu(t1, 0x186a0u);
     t3 = xi_modu(t1, 0x186a0u);
     *out_edx = t3;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t3, 0u) * (double)(XI_GLOBAL(uint32_t, 0x1032c144u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t3, 0u) * (double)(XI_GLOBAL(float, 0x1032c144u))));
     return t2;
     return 0u;
 }

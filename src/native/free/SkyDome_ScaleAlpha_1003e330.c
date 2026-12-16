@@ -20,12 +20,12 @@ double d1;
     uint32_t t5;
     double x0;
     d1 = (double)arg_0x8;
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))) goto L_1003e392;
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x1032961cu)))) goto L_1003e392;
     t2 = xi_ld8(self + (3));
     d3 = xi_fr(pnx_fcw, (double)(int32_t)t2 * (double)arg_0x8);
-    if (!(d3 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d3 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
-        eax = (t2 & 0xffff0000u) | (uint16_t)xi_fsw(d3, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        eax = (t2 & 0xffff0000u) | (uint16_t)xi_fsw(d3, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
         loc_4 = t2;
         x0 = d3;
         xi_fpush(pnx_st, pnx_top, x0);

@@ -162,7 +162,7 @@ E_101c97f4:
         t6 = in_ecx;
         t7 = machine_edx;
         arg_0x8 = (uint32_t)(t5);
-        d8 = xi_fr(pnx_fcw, (double)arg_0x4 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)xi_as_f32(arg_0x14)) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));
+        d8 = xi_fr(pnx_fcw, (double)arg_0x4 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)xi_as_f32(arg_0x14)) * (double)(XI_GLOBAL(float, 0x10329a08u))));
         arg_0x4 = (float)((float)d8);
         eax = t5;
         ecx = t6;
@@ -216,20 +216,20 @@ E_101c9834:
     loc_4 = t12;
 E_101c9856:
     d13 = (double)xi_as_f32(arg_0x14);
-    if (d13 != (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))
+    if (d13 != (double)(XI_GLOBAL(float, 0x1032961cu)))
     {
-        eax = (arg4 & 0xffff0000u) | (uint16_t)xi_fsw(d13, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (arg4 & 0xffff0000u) | (uint16_t)xi_fsw(d13, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
         goto L_101c9947;
     }
-    eax = (arg4 & 0xffff0000u) | (uint16_t)xi_fsw(d13, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+    eax = (arg4 & 0xffff0000u) | (uint16_t)xi_fsw(d13, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
 E_101c986b:
     d14 = (double)arg_0x18;
-    if (d14 != (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))
+    if (d14 != (double)(XI_GLOBAL(float, 0x1032961cu)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
         goto L_101c9947;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
 E_101c9880:
     *out_ecx = ecx;
     *out_edx = edx;

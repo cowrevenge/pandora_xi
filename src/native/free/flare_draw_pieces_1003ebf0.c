@@ -152,7 +152,7 @@ E_1003ec10:
     eax = t7;
     edx = t8;
 E_1003ec3b:
-    d9 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (8)) * (double)(XI_GLOBAL(uint32_t, 0x1032a9f0u)));
+    d9 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (8)) * (double)(XI_GLOBAL(float, 0x1032a9f0u)));
     xi_stf32(pnx_sp0 + (-36), (float)((float)(double)(float)d9));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     *out_edx = edx;
@@ -164,7 +164,7 @@ E_1003ec3b:
     eax = t11;
     edx = t12;
 E_1003ec58:
-    d13 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (12)) * (double)(XI_GLOBAL(uint32_t, 0x1032a9f0u)));
+    d13 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (12)) * (double)(XI_GLOBAL(float, 0x1032a9f0u)));
     xi_stf32(pnx_sp0 + (-28), (float)((float)(double)(float)d13));
     *out_eax = eax;
     *out_edx = edx;

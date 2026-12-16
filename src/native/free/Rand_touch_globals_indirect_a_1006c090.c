@@ -7,7 +7,7 @@ uint32_t Rand_touch_globals_indirect_a(uint32_t in_eax, float arg_0x4, double *p
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x1032c14cu))));
+xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032c14cu))));
     return in_eax;
     return 0u;
 }

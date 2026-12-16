@@ -260,7 +260,7 @@ E_10184dbf: ;
     }
 E_10184dcf:
     d28 = (double)arg_0x8;
-    if (d28 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d28 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
 E_10184dfa:
         XI_GLOBAL(uint32_t, 0x10377358u) = (uint32_t)(0x3f800000u);

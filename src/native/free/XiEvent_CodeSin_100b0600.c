@@ -26,7 +26,7 @@ double d3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
     t2 = machine_edx;
-    d3 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x1032d694u)));
+    d3 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(float, 0x1032d694u)));
     *out_edx = t2;
     t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(5u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
     t5 = in_ecx;

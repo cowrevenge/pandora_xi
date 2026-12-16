@@ -23,7 +23,7 @@ double d4;
     xi_st8(XI_PTR(unsigned char *, t1) + (135), (uint8_t)(1u));
     t2 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
     t3 = (XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u));
-    d4 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t2 * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u))) * (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u)));
+    d4 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t2 * (double)(XI_GLOBAL(float, 0x1032ac88u))) * (double)(XI_GLOBAL(float, 0x1032a3a0u)));
     *out_edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (YkWndMapMain_DisableMarkEdit((unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits(d4), 0xbf800000u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx), 0u);

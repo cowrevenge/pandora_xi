@@ -129,7 +129,7 @@ L_10316f64: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(ecx));
-    d11 = xi_fr(pnx_fcw, arg_0x4 + (XI_GLOBAL(uint32_t, 0x1034a1e0u)));
+    d11 = xi_fr(pnx_fcw, arg_0x4 + (XI_GLOBAL(double, 0x1034a1e0u)));
     xi_stf64(pnx_sp0 + (-32), (double)(d11));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(ecx));

@@ -4,6 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "fn_10312090_10312090.h"
 #include "free_ftol_10311c6c_10311c6c.h"
+#include "sqKBSearchGetRecordCheck_10310a3c.h"
 
 uint32_t pol_do_sys_get_frame_delta_clamped(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -103,7 +104,7 @@ E_102160a0:
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_ecx = t2;
     *out_edx = t3;
-    d5 = xi_fr(pnx_fcw, d4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d5 = xi_fr(pnx_fcw, d4 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d5);
     t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;

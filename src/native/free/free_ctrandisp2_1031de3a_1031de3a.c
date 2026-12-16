@@ -171,9 +171,9 @@ E_1031dead:
 L_1031deaf: ;
 E_1031deaf:
     xi_st32(XI_PTR(unsigned char *, in_ebp) + (-142), (uint32_t)(4u));
-    d3 = xi_fr(pnx_fcw, xi_fscale(xin0, (XI_GLOBAL(uint32_t, 0x1034a438u))));
-    { const uint16_t pnx_fcom_ = xi_fsw(fabs(d3), (XI_GLOBAL(uint32_t, 0x1034a428u)), 0u, 0u, 0u); *out_c3 = (uint32_t)((pnx_fcom_ >> 14) & 1u); *out_c2 = (uint32_t)((pnx_fcom_ >> 10) & 1u); *out_c0 = (uint32_t)((pnx_fcom_ >> 8) & 1u); };
-    if (fabs(d3) >= (XI_GLOBAL(uint32_t, 0x1034a428u)))
+    d3 = xi_fr(pnx_fcw, xi_fscale(xin0, (XI_GLOBAL(double, 0x1034a438u))));
+    { const uint16_t pnx_fcom_ = xi_fsw(fabs(d3), (XI_GLOBAL(double, 0x1034a428u)), 0u, 0u, 0u); *out_c3 = (uint32_t)((pnx_fcom_ >> 14) & 1u); *out_c2 = (uint32_t)((pnx_fcom_ >> 10) & 1u); *out_c0 = (uint32_t)((pnx_fcom_ >> 8) & 1u); };
+    if (fabs(d3) >= (XI_GLOBAL(double, 0x1034a428u)))
     {
         x0 = d3;
     }
@@ -181,15 +181,15 @@ E_1031deaf:
     {
         x0 = d3;
 E_1031ded5:
-        x0 = xi_fr(pnx_fcw, x0 * (XI_GLOBAL(uint32_t, 0x1034a448u)));
+        x0 = xi_fr(pnx_fcw, x0 * (XI_GLOBAL(double, 0x1034a448u)));
     }
     goto L_1031df09;
 L_1031dedd: ;
 E_1031dedd:
     xi_st32(XI_PTR(unsigned char *, in_ebp) + (-142), (uint32_t)(3u));
-    d2 = xi_fr(pnx_fcw, xi_fscale(xin0, (XI_GLOBAL(uint32_t, 0x1034a430u))));
-    { const uint16_t pnx_fcom_ = xi_fsw(fabs(d2), (XI_GLOBAL(uint32_t, 0x1034a420u)), 0u, 0u, 0u); *out_c3 = (uint32_t)((pnx_fcom_ >> 14) & 1u); *out_c2 = (uint32_t)((pnx_fcom_ >> 10) & 1u); *out_c0 = (uint32_t)((pnx_fcom_ >> 8) & 1u); };
-    if (!(fabs(d2) > (XI_GLOBAL(uint32_t, 0x1034a420u))))
+    d2 = xi_fr(pnx_fcw, xi_fscale(xin0, (XI_GLOBAL(double, 0x1034a430u))));
+    { const uint16_t pnx_fcom_ = xi_fsw(fabs(d2), (XI_GLOBAL(double, 0x1034a420u)), 0u, 0u, 0u); *out_c3 = (uint32_t)((pnx_fcom_ >> 14) & 1u); *out_c2 = (uint32_t)((pnx_fcom_ >> 10) & 1u); *out_c0 = (uint32_t)((pnx_fcom_ >> 8) & 1u); };
+    if (!(fabs(d2) > (XI_GLOBAL(double, 0x1034a420u))))
     {
         x0 = d2;
     }
@@ -197,7 +197,7 @@ E_1031dedd:
     {
         x0 = d2;
 E_1031df03:
-        x0 = xi_fr(pnx_fcw, x0 * (XI_GLOBAL(uint32_t, 0x1034a440u)));
+        x0 = xi_fr(pnx_fcw, x0 * (XI_GLOBAL(double, 0x1034a440u)));
     }
     goto L_1031df09;
 }

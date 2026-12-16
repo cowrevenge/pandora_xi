@@ -43,17 +43,17 @@ double d10;
     t4 = machine_edx;
     d5 = xi_fpop(pnx_st, pnx_top);
     arg_0xc = (float)((float)d5);
-    if (!(d5 < (XI_GLOBAL(uint32_t, 0x10340b18u))))
+    if (!(d5 < (XI_GLOBAL(double, 0x10340b18u))))
     {
         ecx = t3;
         edx = t4;
         esi = t1;
         goto L_1027478e;
     }
-    eax = (t2 & 0xffff0000u) | (uint16_t)xi_fsw(d5, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
+    eax = (t2 & 0xffff0000u) | (uint16_t)xi_fsw(d5, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
     edx = t4;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_1027478e: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebx));

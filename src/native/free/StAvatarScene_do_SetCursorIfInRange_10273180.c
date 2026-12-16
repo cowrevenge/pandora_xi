@@ -67,8 +67,8 @@ double d2;
 ;
         edx = 0u;
     }
-    d2 = (double)(XI_GLOBAL(uint32_t, 0x1099b138u));
-    d3 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d2 = (double)(XI_GLOBAL(float, 0x1099b138u));
+    d3 = (double)(XI_GLOBAL(float, 0x103295d8u));
     XI_GLOBAL(uint32_t, 0x1099b130u) = (uint32_t)(edx);
 ;
     if (!(d2 <= d3)) goto L_10273203;

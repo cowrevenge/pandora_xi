@@ -88,7 +88,7 @@ L_100a804c: ;
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (432))))((uint32_t)(uintptr_t)(self));
     t7 = machine_edx;
     d8 = xi_fpop(pnx_st, pnx_top);
-    d9 = xi_fr(pnx_fcw, d8 * (double)(XI_GLOBAL(uint32_t, 0x1032b160u)));
+    d9 = xi_fr(pnx_fcw, d8 * (double)(XI_GLOBAL(float, 0x1032b160u)));
     arg_0x4 = xi_as_u32((float)((float)d9));
     *out_edx = t7;
     t10 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
@@ -144,6 +144,6 @@ L_100a808e: ;
     }
     eax = t24;
 L_100a80c0: ;
-    x0 = (double)(XI_GLOBAL(uint32_t, 0x1032a3bcu));
+    x0 = (double)(XI_GLOBAL(float, 0x1032a3bcu));
     goto L_100a8033;
 }

@@ -160,7 +160,7 @@ E_100d66f9:
 E_100d670a:
     t16 = xi_ld32(pnx_sp0 + (-20));
     d17 = (double)xi_ldf32(pnx_sp0 + (-12));
-    XI_GLOBAL(uint32_t, 0x10456da8u) = (float)d17;
+    XI_GLOBAL(float, 0x10456da8u) = (float)d17;
 ;
     *out_esi = t16;
     *out_edi = in_edi;
@@ -179,8 +179,8 @@ E_100d6719:
     eax = t19;
     edx = t20;
 E_100d672a:
-    d21 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) * (double)(XI_GLOBAL(uint32_t, 0x10329a34u)));
-    XI_GLOBAL(uint32_t, 0x10456da8u) = (float)d21;
+    d21 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) * (double)(XI_GLOBAL(float, 0x10329a34u)));
+    XI_GLOBAL(float, 0x10456da8u) = (float)d21;
 ;
 L_100d673a: ;
 E_100d673a:

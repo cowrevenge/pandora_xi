@@ -35,9 +35,9 @@ double d4;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     t2 = xi_ld32(XI_PTR(unsigned char *, eax + ecx * 4u + 0x18u));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
-    d4 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)arg_0xc);
+    d4 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0xc);
     arg_0x18 = (float)((float)d4);
-    d5 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)arg_0x10);
+    d5 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0x10);
     arg_0x4 = (float)((float)d5);
     if ((int32_t)t2 > 0)
     {

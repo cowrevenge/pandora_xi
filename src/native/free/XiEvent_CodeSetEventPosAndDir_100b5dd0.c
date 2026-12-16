@@ -80,7 +80,7 @@ E_100b5ddd:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(3u));
     t3 = xi_ld32(self + (608));
-    d4 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+    d4 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(float, 0x1032a22cu)));
     xi_stf32(XI_PTR(unsigned char *, t3) + (320), (uint32_t)((float)d4));
     *out_eax = t3;
     *out_edx = edx;
@@ -92,7 +92,7 @@ E_100b5ddd:
 E_100b5e00:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(5u));
-    d7 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+    d7 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(float, 0x1032a22cu)));
     xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (328), (uint32_t)((float)d7));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
@@ -102,7 +102,7 @@ E_100b5e23:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(7u));
     t9 = xi_ld32(self + (608));
-    d10 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+    d10 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(float, 0x1032a22cu)));
     xi_stf32(XI_PTR(unsigned char *, t9) + (324), (uint32_t)((float)d10));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
@@ -110,7 +110,7 @@ E_100b5e23:
     eax = t11;
 E_100b5e46:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
-    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(uint32_t, 0x10329d2cu))) * (double)(XI_GLOBAL(uint32_t, 0x10330250u)));
+    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(float, 0x10329d2cu))) * (double)(XI_GLOBAL(float, 0x10330250u)));
     xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (340), (uint32_t)((float)d12));
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u)) != 0u)
     {

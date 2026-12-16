@@ -22,8 +22,8 @@ double d1;
     uint32_t t6;
     uint32_t t7;
     d1 = (double)arg_0xc;
-    if (!(d1 < (XI_GLOBAL(uint32_t, 0x10340b18u)))) goto L_10274b5a;
-    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(uint32_t, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
+    if (!(d1 < (XI_GLOBAL(double, 0x10340b18u)))) goto L_10274b5a;
+    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
     if ((double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) == (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))
     {
         eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)), (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)), (*pnx_top), 0u, in_fswx);

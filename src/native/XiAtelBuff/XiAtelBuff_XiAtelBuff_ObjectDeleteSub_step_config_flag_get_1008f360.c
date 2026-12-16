@@ -222,14 +222,14 @@ E_1008f44e:
                             t25 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                             t26 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (444))))(esi);
                             d27 = xi_fr(pnx_fcw, d24 * d24);
-                            if ((xi_fsw(d27, (double)(XI_GLOBAL(uint32_t, 0x1032a98cu)), (*pnx_top), 1u, in_fswx) & 0x4100u) == 0u)
+                            if ((xi_fsw(d27, (double)(XI_GLOBAL(float, 0x1032a98cu)), (*pnx_top), 1u, in_fswx) & 0x4100u) == 0u)
                             {
                                 x0 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t26) + (8)) - cow_bits2f(loc_8));
 E_1008f4d1: ;
                             }
                             else
                             {
-                                eax = xi_fsw(d27, (double)(XI_GLOBAL(uint32_t, 0x1032a98cu)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+                                eax = xi_fsw(d27, (double)(XI_GLOBAL(float, 0x1032a98cu)), (*pnx_top), 1u, in_fswx) & 0x4100u;
                                 loc_18_f = d20;
                                 x0 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t26) + (8)) - cow_bits2f(loc_8));
 E_1008f49f:

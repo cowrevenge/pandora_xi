@@ -65,14 +65,14 @@ double d2;
         edx = t1;
     }
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x8));
-    XI_GLOBAL(uint32_t, 0x1047cd68u) = (float)d2;
+    XI_GLOBAL(float, 0x1047cd68u) = (float)d2;
 ;
-    XI_GLOBAL(uint32_t, 0x1047cd74u) = (float)-d2;
+    XI_GLOBAL(float, 0x1047cd74u) = (float)-d2;
 ;
     d3 = xi_fr(pnx_fcw, cos((double)arg_0x8));
-    XI_GLOBAL(uint32_t, 0x1047cd78u) = (float)d3;
+    XI_GLOBAL(float, 0x1047cd78u) = (float)d3;
 ;
-    XI_GLOBAL(uint32_t, 0x1047cd64u) = (float)d3;
+    XI_GLOBAL(float, 0x1047cd64u) = (float)d3;
 ;
     esi = 0x1047cd50u;
     edi = arg1;

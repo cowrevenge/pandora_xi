@@ -77,25 +77,25 @@ E_10033360:
     x0 = d6;
 E_10033377:
     arg_0x8 = xi_as_u32((float)((float)x0));
-    if ((xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(x0, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(x0, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_10033397:
         d7 = (double)xi_as_f32(arg_0x8);
-        if (!(d7 < (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u))))
+        if (!(d7 < (double)(XI_GLOBAL(float, 0x1032a3f0u))))
         {
-            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)), (*pnx_top), 0u, in_fswx);
+            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(float, 0x1032a3f0u)), (*pnx_top), 0u, in_fswx);
         }
         else
         {
-            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)), (*pnx_top), 0u, in_fswx);
+            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(float, 0x1032a3f0u)), (*pnx_top), 0u, in_fswx);
 E_100333a8:
             arg_0x8 = (uint32_t)(0xbf800000u);
         }
     }
     else
     {
-        eax = xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(x0, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_1003338d:
         arg_0x8 = (uint32_t)(0x3f800000u);
     }
@@ -117,7 +117,7 @@ E_100333b9:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    d13 = xi_fr(pnx_fcw, d12 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d13 = xi_fr(pnx_fcw, d12 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     arg_0x4 = (float)((float)d13);
     arg_0x8 = (float)((float)xi_fr(pnx_fcw, sin(d13)));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));

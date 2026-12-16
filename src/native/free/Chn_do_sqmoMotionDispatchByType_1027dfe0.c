@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Chn_do_sqmoMotionDispatchByType_1027dfe0.h"
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_1027ca10.h"
+#include "game_in_file_sqmoMixerMotion_b_shared_step_1028d910.h"
 #include "sqmoMotionDispatchByType_1028d930.h"
 
 void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
@@ -31,7 +32,7 @@ double d10;
         *out_eax = arg2;
         *out_edx = t4;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028d910u)(arg2, t4);
+        t5 = (game_in_file_sqmoMixerMotion_b_shared_step(XI_CAST(unsigned char *, arg2), t4, arg2, t4), 0u);
         t6 = machine_edx;
         eax = t5;
         edx = t6;
@@ -74,7 +75,7 @@ double d10;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (156));
         edx = t9;
-        d10 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156)));
+        d10 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156)));
         d11 = xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));
         xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d11));
         d12 = xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (8)));

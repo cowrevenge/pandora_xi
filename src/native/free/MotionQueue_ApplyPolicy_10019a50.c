@@ -49,7 +49,7 @@ double d1;
 E_10019a50:
     d1 = (double)arg_0xc;
     t2 = (uint32_t)(int16_t)xi_ld16(self + (50));
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x1032a1a8u))))
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x1032a1a8u))))
     {
         ecx = t2;
         loc_4 = t2;

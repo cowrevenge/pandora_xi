@@ -8,7 +8,10 @@
 #include "CMoDistModelElem_IsDistortedMode_1003fcb0.h"
 #include "CMoDistMorphElem_ValidateMorphData_10042d00.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "Mem_AllocObject_10028640.h"
+#include "YmFreeMem_prefixed_10028700.h"
 #include "YmScheduler_fn_1003fd70_1003fd70.h"
 #include "d3d_state_cache_get_transform_wrapper_1006a4a0.h"
 
@@ -155,9 +158,9 @@ E_10043347:
     edx = t2;
     x0 = d3;
 E_1004334c:
-    if (x0 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (x0 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_1004355e;
     }
 L_1004335d: ;
@@ -190,7 +193,7 @@ E_10043385:
         t5 = xi_ld16(XI_PTR(unsigned char *, loc_1c) + (54));
         t6 = (XI_GLOBAL(uint32_t, 0x1047bbb0u));
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(t4);
+        t7 = (DynVB_Reserve(XI_CAST(unsigned char *, t4), t4, ecx, &pnx_callee_ecx), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         eax = t7;
@@ -348,7 +351,7 @@ E_100434d4:
         edx = t36;
 E_100434df:
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(ebp);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, ebp), edx, ebp), 0u);
 E_100434e5:
         if (loc_c != 0u)
         {
@@ -395,7 +398,7 @@ E_1004355e:
 L_10043521: ;
 E_10043521:
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(ebp);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, ebp), edx, ebp), 0u);
 E_10043527:
     goto L_1004352a;
 }

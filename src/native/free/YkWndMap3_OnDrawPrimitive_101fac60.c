@@ -35,9 +35,9 @@ double d5;
         t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (388));
         t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (152));
-        d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10329a30u))) * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+        d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x10329a30u))) * (double)(XI_GLOBAL(float, 0x10329a18u)));
         arg_0xc = xi_as_u32((float)((float)d5));
-        if ((xi_fsw(d5, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+        if ((xi_fsw(d5, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
         {
             ecx = t3;
             ebx = t4;

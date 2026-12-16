@@ -74,7 +74,7 @@ E_1031ea69:
         t6 = xi_ld32(pnx_sp0 + (-16)) | 0x300u;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t6));
         pnx_fcw = (uint16_t)t6;
-        d7 = xi_fr(pnx_fcw, xin1 * (XI_GLOBAL(uint32_t, 0x103d2ae4u)));
+        d7 = xi_fr(pnx_fcw, xin1 * (XI_GLOBAL(double, 0x103d2ae4u)));
         xi_st80(pnx_sp0 + (-52), (double)(d7));
         eax = t6;
         edx = 2u;
@@ -84,9 +84,9 @@ E_1031ea69:
     {
         eax = xi_ld32(pnx_sp0 + (-20)) & 0x7fffu;
 E_1031ea51:
-        d4 = xi_fr(pnx_fcw, xin0 * (XI_GLOBAL(uint32_t, 0x103d2ae4u)));
+        d4 = xi_fr(pnx_fcw, xin0 * (XI_GLOBAL(double, 0x103d2ae4u)));
         xi_st80(pnx_sp0 + (-28), (double)(d4));
-        d5 = xi_fr(pnx_fcw, xin1 * (XI_GLOBAL(uint32_t, 0x103d2ae4u)));
+        d5 = xi_fr(pnx_fcw, xin1 * (XI_GLOBAL(double, 0x103d2ae4u)));
         xi_st80(pnx_sp0 + (-52), (double)(d5));
         edx = 3u;
         loc_34_t = d5;

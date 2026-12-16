@@ -162,7 +162,7 @@ E_1018ae6f:
                 t19 = machine_edx;
                 (Blend_FreeResult((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
                 t20 = xi_ld32(self + (8));
-                d21 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)xi_ldf32(self + (28)));
+                d21 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(self + (28)));
                 xi_st32(self + (32), (uint32_t)(t14));
                 xi_stf32(XI_PTR(unsigned char *, t20) + (28), (uint32_t)((float)d21));
             }

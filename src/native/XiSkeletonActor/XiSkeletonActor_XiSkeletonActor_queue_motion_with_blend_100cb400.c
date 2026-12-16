@@ -130,7 +130,7 @@ L_100cb423: ;
                             t19 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (48))))(edi);
                             t20 = machine_edx;
                             d21 = xi_fpop(pnx_st, pnx_top);
-                            if (d21 <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+                            if (d21 <= (double)(XI_GLOBAL(float, 0x103295d8u)))
                             {
                                 edx = t20;
                             }

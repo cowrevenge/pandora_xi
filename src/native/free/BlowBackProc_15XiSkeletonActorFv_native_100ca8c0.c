@@ -41,11 +41,11 @@ double d4;
     return;
 L_100ca8dc: ;
     d4 = (double)xi_ldf32(self + (324));
-    if (d4 <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d4 <= (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         d5 = (double)xi_ldf32(self + (328));
-        if ((xi_fsw(d5, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
+        if ((xi_fsw(d5, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
         {
             t6 = (xi_ld32(self + (276)) & 0xff31ffffu) | 0x310000u;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));

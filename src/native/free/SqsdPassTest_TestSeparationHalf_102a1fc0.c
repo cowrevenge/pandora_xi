@@ -41,7 +41,7 @@ double d1;
     d7 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t4 + 0x14u));
-    d8 = xi_fr(pnx_fcw, d7 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d8 = xi_fr(pnx_fcw, d7 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     arg_0x4 = xi_as_u32((float)((float)d8));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));

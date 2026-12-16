@@ -91,7 +91,7 @@ double d4;
     return 0xffffffffu;
 L_102740a8: ;
     d4 = (double)arg_0x14;
-    if ((xi_fsw(d4, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d4, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
         ebp = ecx * 0xd8u + xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
         goto L_102741e9;

@@ -798,12 +798,12 @@ E_1012b7de:
     }
 E_1012b815:
     d89 = (double)xi_ldf32(self + (96));
-    if (!(d89 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d89 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d89, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d89, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_1012b86b;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d89, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d89, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
 E_1012b825:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(5u));

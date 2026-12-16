@@ -33,7 +33,7 @@ E_10019568:
         eax = 1u;
     }
 E_1001956d:
-    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10329cd8u)) / (double)(int64_t)cow_i64(eax, 0u));
+    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329cd8u)) / (double)(int64_t)cow_i64(eax, 0u));
     self->field_0x4 = (float)((float)d2);
 ;
     *out_esi = in_esi;

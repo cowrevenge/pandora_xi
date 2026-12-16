@@ -280,13 +280,13 @@ L_10053b03: ;
     t19 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, ecx), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t20 = machine_edx;
     d21 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (208));
-    if (d21 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d21 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t19 & 0xffff0000u) | (uint16_t)xi_fsw(d21, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t19 & 0xffff0000u) | (uint16_t)xi_fsw(d21, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         edx = t20;
         goto L_10053b50;
     }
-    eax = (t19 & 0xffff0000u) | (uint16_t)xi_fsw(d21, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t19 & 0xffff0000u) | (uint16_t)xi_fsw(d21, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     edx = t20;
     d22 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (208));
     d23 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (200));
@@ -434,13 +434,13 @@ L_10053ba7: ;
     t44 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, ecx), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t45 = machine_edx;
     d46 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (208));
-    if (d46 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d46 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t44 & 0xffff0000u) | (uint16_t)xi_fsw(d46, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t44 & 0xffff0000u) | (uint16_t)xi_fsw(d46, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         edx = t45;
         goto L_10053ba7;
     }
-    eax = (t44 & 0xffff0000u) | (uint16_t)xi_fsw(d46, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t44 & 0xffff0000u) | (uint16_t)xi_fsw(d46, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     edx = t45;
     d47 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (208));
     d48 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (200));

@@ -24,7 +24,7 @@ L_10268422: ;
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(t1);   /* kernel32.dll!EnterCriticalSection */
     t3 = in_ecx;
     t4 = machine_edx;
-    d5 = xi_fr(pnx_fcw, (double)(int64_t)(int64_t)xi_ld64(XI_PTR(unsigned char *, arg1) + (24)) * (XI_GLOBAL(uint32_t, 0x10340ac8u)));
+    d5 = xi_fr(pnx_fcw, (double)(int64_t)(int64_t)xi_ld64(XI_PTR(unsigned char *, arg1) + (24)) * (XI_GLOBAL(double, 0x10340ac8u)));
     xi_stf64(XI_PTR(unsigned char *, arg2) + (0), (uint64_t)(d5));
     *out_edx = t4;
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(t1);   /* kernel32.dll!LeaveCriticalSection */

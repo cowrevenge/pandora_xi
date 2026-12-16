@@ -7,7 +7,7 @@ uint32_t XiActor_XiActor_get_default_scale_vector(uint32_t arg2, uint32_t *out_e
 double d1;
     uint32_t t2;
 
-    d1 = (double)(XI_GLOBAL(uint32_t, 0x1035823cu));
+    d1 = (double)(XI_GLOBAL(float, 0x1035823cu));
     xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d1));
     xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)((XI_GLOBAL(uint32_t, 0x10358240u))));
     t2 = (XI_GLOBAL(uint32_t, 0x10358244u));

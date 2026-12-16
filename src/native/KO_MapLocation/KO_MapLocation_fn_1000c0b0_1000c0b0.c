@@ -546,7 +546,7 @@ E_1000c0cc:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0x3f800000u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
-        d56 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (8)) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+        d56 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (8)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3f800000u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x3f800000u));
@@ -575,7 +575,7 @@ E_1000c0cc:
         xi_stf32(pnx_sp0 + (-112), (float)((float)d63));
         t64 = ((uint32_t)(uintptr_t)self->field_0xc);
         xi_st32(pnx_sp0 + (-160), (uint32_t)(t64));
-        d65 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg4) + (8)) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+        d65 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg4) + (8)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
         xi_stf32(pnx_sp0 + (-84), (float)((float)(double)(float)d65));
         d66 = (double)(float)(double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg4) + (0));
         xi_stf32(pnx_sp0 + (-56), (float)((float)d66));
@@ -589,7 +589,7 @@ E_1000c0cc:
         *out_ebx = arg2;
         KO_MapLocation_fn_1000cd00(XI_PTRP(struct KO_MapLocation *, self), 5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
         t68 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-        d69 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10329a08u)) * (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg4) + (8)));
+        d69 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329a08u)) * (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg4) + (8)));
         xi_st32(pnx_sp0 + (-152), (uint32_t)(t68));
         xi_st32(pnx_sp0 + (-156), (uint32_t)(0u));
         t70 = ((uint32_t)(uintptr_t)self->field_0xc);

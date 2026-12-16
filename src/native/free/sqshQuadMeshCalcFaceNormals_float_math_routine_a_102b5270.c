@@ -122,7 +122,7 @@ E_102b52ba:
 E_102b52df:
     d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)arg_0x14) + (double)xi_ldf32(pnx_sp0 + (-8)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)d16));
-    d17 = xi_fr(pnx_fcw, (double)arg_0x14 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d17 = xi_fr(pnx_fcw, (double)arg_0x14 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     arg_0x14 = (float)((float)d17);
     d18 = (double)arg_0x4;
     arg_0x4 = (float)((float)xi_fr(pnx_fcw, d18 + d18));

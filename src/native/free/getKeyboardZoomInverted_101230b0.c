@@ -29,16 +29,16 @@ uint32_t eax;
         edx = t3;
         goto L_101230ce;
     }
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_101230ce: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t4 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa5u, 4u, ecx, machine_edx, machine_edx, 0xa5u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t4 == 0u) goto L_101230ec;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032a3f0u)));
     return eax;
 L_101230ec: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

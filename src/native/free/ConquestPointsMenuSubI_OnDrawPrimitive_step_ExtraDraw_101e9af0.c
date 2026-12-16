@@ -64,7 +64,7 @@ double d12;
             loc_4 = t4;
             if ((int32_t)eax < 100)
             {
-                d13 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+                d13 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x10329a18u)));
                 eax = arg1 + 4u;
                 edx = arg2 + 1u;
                 loc_1c = 0u;
@@ -78,7 +78,7 @@ double d12;
                 t10 = xi_divs(arg_0xc - 0x64u, 0x65u);
                 t11 = xi_mods(arg_0xc - 0x64u, 0x65u);
                 arg_0xc = (uint32_t)(t11);
-                d12 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+                d12 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x10329a18u)));
                 eax = t10;
                 edx = t11;
                 loc_1c = 0u;
@@ -100,7 +100,7 @@ double d12;
             t7 = xi_divs(arg_0xc - 0x64u, 0x65u);
             t8 = xi_mods(arg_0xc - 0x64u, 0x65u);
             arg_0xc = (uint32_t)(t8);
-            d9 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+            d9 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x10329a18u)));
             eax = t7;
             edx = t8;
             loc_1c = 8u;

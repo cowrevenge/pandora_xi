@@ -4,7 +4,7 @@
 
 uint32_t ElemIdle_11YmGeneraterFP6YmElem_return_float_constant_helper(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1065cb14u)));
+xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1065cb14u)));
     return 0u;
     return 0u;
 }

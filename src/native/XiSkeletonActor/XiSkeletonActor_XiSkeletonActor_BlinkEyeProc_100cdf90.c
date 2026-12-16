@@ -68,13 +68,13 @@ E_100cdf90:
     d5 = xi_fr(pnx_fcw, (double)(self->field_0x8b8) - d4);
     self->field_0x8b8 = (float)((float)d5);
 ;
-    if (!(d5 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d5 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
         loc_c = in_esi;
     }
     else
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         ecx = t2;
         edx = t3;
 E_100cdfb8:

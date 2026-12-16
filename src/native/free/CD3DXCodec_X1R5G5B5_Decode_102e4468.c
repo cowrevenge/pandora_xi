@@ -34,7 +34,7 @@ double d2;
         eax = xi_ld32(self + (24)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
         edx = arg_0xc;
         edi = xi_ld32(self + (24)) + xi_ld32(self + (4184)) * 2u + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1034617cu));
+        x0 = (double)(XI_GLOBAL(float, 0x1034617cu));
 L_102e449e: ;
         t1 = xi_ld16(XI_PTR(unsigned char *, eax) + (0)) >> 0xau & 0x1fu;
         arg_0xc = (uint32_t)(t1);

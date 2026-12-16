@@ -203,11 +203,11 @@ E_101f8477:
         arg_0xc = (uint32_t)(t19);
         t22 = (uint32_t)(int16_t)(t20 - t21);
         t23 = xi_ld16(self + (20));
-        d24 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u)));
+        d24 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032ac88u)));
         arg_0xc = (uint32_t)(t22);
         xi_st16(self + (20), (uint16_t)((uint16_t)((t23 & 0xffffff00u) | (uint8_t)(t23 | 2u))));
-        d25 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u)));
-        d26 = xi_fr(pnx_fcw, d24 * (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u)));
+        d25 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032ac88u)));
+        d26 = xi_fr(pnx_fcw, d24 * (double)(XI_GLOBAL(float, 0x1032a3a0u)));
         xi_stf32(self + (96), (float)((float)d25));
         xi_stf32(self + (100), (float)((float)d26));
         t27 = (XI_GLOBAL(uint32_t, 0x106218b4u));
@@ -218,7 +218,7 @@ E_101f8477:
         t30 = (uint32_t)(int16_t)(t28 - t27);
         t31 = arg_0xc;
         arg_0xc = (uint32_t)(t30);
-        d32 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t31 * xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u)))) * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+        d32 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t31 * xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032ac88u)))) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
         xi_stf32(self + (104), (float)((float)d32));
         xi_stf32(self + (88), (float)((float)d32));
         *out_edx = t30;

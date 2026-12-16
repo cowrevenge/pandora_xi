@@ -10,7 +10,7 @@ const double xin0 = xi_st(pnx_st, pnx_top, 0);
     return 7u;
 L_1031b1b9: ;
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xin0 + (XI_GLOBAL(uint32_t, 0x1034a380u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xin0 + (XI_GLOBAL(double, 0x1034a380u))));
     return 1u;
     return 0u;
 }

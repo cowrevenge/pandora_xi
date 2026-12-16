@@ -29,28 +29,28 @@ double d1;
     }
     eax = eax - 1u;
     d1 = (double)arg_0x4;
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x1032961cu))))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
         goto L_1001b443;
     }
-    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)arg_0x4);
+    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0x4);
     xi_st32(self + (120), (uint32_t)(0u));
     xi_st32(self + (116), (uint32_t)(arg1));
     xi_stf32(self + (112), (float)((float)d2));
     return;
 L_1001b443: ;
-    d3 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10329990u)) - (double)arg_0x4);
+    d3 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329990u)) - (double)arg_0x4);
     xi_st32(self + (112), (uint32_t)(0u));
     xi_stf32(self + (116), (float)((float)d3));
-    d4 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    d4 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)(XI_GLOBAL(float, 0x1032961cu)));
     xi_stf32(self + (120), (float)((float)d4));
     return;
 L_1001b467: ;
     d5 = (double)arg_0x4;
-    if (!(d5 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))) goto L_1001b496;
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
-    d6 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)arg_0x4);
+    if (!(d5 < (double)(XI_GLOBAL(float, 0x1032961cu)))) goto L_1001b496;
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+    d6 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0x4);
     xi_st32(self + (120), (uint32_t)(0u));
     xi_st32(self + (116), (uint32_t)(arg1));
     xi_stf32(self + (112), (float)((float)d6));

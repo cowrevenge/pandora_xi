@@ -12,11 +12,11 @@ double d2;
     uint32_t t1;
     uint32_t t3;
     t1 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x80);
-    d2 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u)));
+    d2 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(float, 0x1032ac88u)));
     xi_stf32(XI_PTR(unsigned char *, arg_0x4) + (0), (uint32_t)((float)d2));
     t3 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x82);
     arg_0x4 = (uint32_t)(t3);
-    d4 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10335310u)));
+    d4 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10335310u)));
     xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d4));
     return;
 }

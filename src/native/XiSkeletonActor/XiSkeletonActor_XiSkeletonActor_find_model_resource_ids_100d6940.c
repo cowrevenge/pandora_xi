@@ -447,7 +447,7 @@ E_100d6aab:
     t27 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (448))))((uint32_t)(uintptr_t)(self));
     t28 = machine_edx;
     t29 = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
-    d30 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t27) + (4)) - (double)(XI_GLOBAL(uint32_t, 0x10330274u)));
+    d30 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t27) + (4)) - (double)(XI_GLOBAL(float, 0x10330274u)));
     arg_0x10 = xi_as_u32((float)((float)d30));
     *out_eax = t29;
     *out_edx = t28;

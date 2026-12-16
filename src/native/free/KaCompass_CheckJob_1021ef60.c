@@ -20,11 +20,11 @@ double d3;
     if ((uint8_t)arg1 == 0xdu)
     {
         loc_8 = xi_ld32(pnx_sp0 + (-8)) & 0xffffff00u;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x10329a34u));
+        x0 = (double)(XI_GLOBAL(float, 0x10329a34u));
         goto L_1021ef87;
     }
     loc_8 = xi_ld32(pnx_sp0 + (-8)) & 0xffffff00u;
-    x0 = (double)(XI_GLOBAL(uint32_t, 0x10329a34u));
+    x0 = (double)(XI_GLOBAL(float, 0x10329a34u));
     if ((uint8_t)arg2 != 0xdu)
     {
         loc_4 = 0x3f4ccccdu;
@@ -32,7 +32,7 @@ double d3;
     }
 L_1021ef87: ;
     loc_4 = 0x3f800000u;
-    x0 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
+    x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
 L_1021ef97: ;
     if ((uint8_t)arg1 - 6u > 0xau) goto L_1021efb3;
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x1021effcu + xi_ld8(XI_PTR(unsigned char *, 0x1021f004u + (uint8_t)arg1 - 6u)) * 4u));
@@ -66,7 +66,7 @@ L_1021efb3: ;
 L_1021efd8: ;
     loc_8 = (loc_8 & 0xffffff00u) | 1u;
 L_1021efdd: ;
-    d3 = (double)(float)xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x103344b4u)));
+    d3 = (double)(float)xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x103344b4u)));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (Menu_SetPanelMetrics(cow_f2bits(d3), loc_4, loc_8, loc_4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return;

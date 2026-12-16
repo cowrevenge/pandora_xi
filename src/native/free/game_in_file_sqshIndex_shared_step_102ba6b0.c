@@ -60,7 +60,7 @@ double d1;
         eax = xi_fsw(d1, d2, (*pnx_top), 1u, in_fswx) & 0x4100u;
         ebp = t3;
         x0 = d1;
-        x1 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
@@ -84,7 +84,7 @@ double d1;
         ecx = t5;
         edx = t6;
         loc_4 = t4;
-        x1 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
@@ -109,7 +109,7 @@ double d1;
         ecx = t9;
         edx = t10;
         loc_8 = t8;
-        x1 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
@@ -122,7 +122,7 @@ double d1;
     xi_fpush(pnx_st, pnx_top, x1);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
-    d13 = (XI_GLOBAL(uint32_t, 0x1032a108u));
+    d13 = (XI_GLOBAL(double, 0x1032a108u));
     arg_0x4 = (uint32_t)(t12);
     if ((xi_fsw(x0, d13, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
     {

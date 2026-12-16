@@ -69,7 +69,7 @@ E_10061548:
     if (eax == 0u) goto L_1006159f;
 E_1006154c:
     *out_edx = edx;
-    d4 = (XI_GLOBAL(uint32_t, 0x1032abc8u));
+    d4 = (XI_GLOBAL(double, 0x1032abc8u));
     d5 = (double)xi_ldf32(self + (124));
     xi_fpush(pnx_st, pnx_top, d4);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));

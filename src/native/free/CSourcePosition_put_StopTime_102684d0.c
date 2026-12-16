@@ -34,7 +34,7 @@ double d5;
     t3 = in_ecx;
     t4 = machine_edx;
     *out_edx = t4;
-    d5 = xi_fr(pnx_fcw, arg_0x8 * (XI_GLOBAL(uint32_t, 0x10340ad0u)));
+    d5 = xi_fr(pnx_fcw, arg_0x8 * (XI_GLOBAL(double, 0x10340ad0u)));
     xi_fpush(pnx_st, pnx_top, d5);
     t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = machine_edx;

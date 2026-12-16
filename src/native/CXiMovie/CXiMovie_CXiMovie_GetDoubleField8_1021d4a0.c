@@ -11,7 +11,7 @@ uint32_t eax;
     xi_fpush(pnx_st, pnx_top, xi_ldf64(XI_PTR(unsigned char *, eax) + (8)));
     return eax;
 L_1021d4ad: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

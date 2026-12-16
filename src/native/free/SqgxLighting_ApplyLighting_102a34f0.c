@@ -33,7 +33,7 @@ double d4;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
-    d4 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (48)));
+    d4 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (48)));
     xi_stf32(pnx_sp0 + (-4), (float)((float)d4));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     *out_edx = t3;

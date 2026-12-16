@@ -29,7 +29,7 @@ double d1;
     xi_stf32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)((float)d1));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(uintptr_t)(self));
-    d2 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1037731cu)) + (double)(self->field_0x170));
+    d2 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1037731cu)) + (double)(self->field_0x170));
     xi_stf32(pnx_sp0 + (-20), (float)((float)d2));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)(self));

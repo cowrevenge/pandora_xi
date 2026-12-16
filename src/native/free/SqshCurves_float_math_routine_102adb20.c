@@ -74,11 +74,11 @@ L_102adb5b: ;
     xi_stf32(XI_PTR(unsigned char *, ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), (uint32_t)((float)d3));
     if ((int32_t)(edi + edx) < 0)
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
         eax = arg1;
         esi = ebp;
 L_102adbc4: ;

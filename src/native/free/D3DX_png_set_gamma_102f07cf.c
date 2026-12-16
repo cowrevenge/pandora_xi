@@ -12,8 +12,8 @@ double d1;
     double x0;
     double x1;
     d1 = arg_0x8;
-    d2 = fabs(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * arg_0x10) - (XI_GLOBAL(uint32_t, 0x1032a100u))));
-    if ((xi_fsw(d2, (XI_GLOBAL(uint32_t, 0x1033cd90u)), (*pnx_top), 2u, in_fswx) >> 8u & 0x41u) != 0u)
+    d2 = fabs(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * arg_0x10) - (XI_GLOBAL(double, 0x1032a100u))));
+    if ((xi_fsw(d2, (XI_GLOBAL(double, 0x1033cd90u)), (*pnx_top), 2u, in_fswx) >> 8u & 0x41u) != 0u)
     {
         x1 = arg_0x10;
         x0 = d1;

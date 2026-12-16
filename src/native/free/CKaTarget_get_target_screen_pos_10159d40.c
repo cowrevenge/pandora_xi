@@ -72,7 +72,7 @@ double d14;
     else
     {
         ecx = esi;
-        d5 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) - (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+        d5 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) - (double)(XI_GLOBAL(float, 0x10329a08u)));
         xi_stf32(pnx_sp0 + (-12), (float)((float)d5));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));

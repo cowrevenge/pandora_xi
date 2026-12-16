@@ -30,9 +30,9 @@ double d4;
     t2 = in_ecx;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
-    if (d4 < (double)(XI_GLOBAL(uint32_t, 0x1032a378u)))
+    if (d4 < (double)(XI_GLOBAL(float, 0x1032a378u)))
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(uint32_t, 0x1032a378u)), (*pnx_top), 0u, in_fswx);
+        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(float, 0x1032a378u)), (*pnx_top), 0u, in_fswx);
     }
     else
     {

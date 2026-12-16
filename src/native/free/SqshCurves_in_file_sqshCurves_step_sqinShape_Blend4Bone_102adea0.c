@@ -46,7 +46,7 @@ double d1;
     {
         ebx = arg_0xc;
         arg_0xc = (uint32_t)(ebx - 1u);
-        d1 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)(int32_t)arg_0xc);
+        d1 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)(int32_t)arg_0xc);
         xi_stf32(pnx_sp0 + (-100), (float)((float)d1));
     }
     else

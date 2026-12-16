@@ -8,12 +8,12 @@ double d1;
     uint32_t eax;
 
     d1 = (double)xi_ldf32(self + (12));
-    if (d1 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d1 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_10055145;
     }
-    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     return eax & 0xffffff00u;
 L_10055145: ;
     xi_st8(self + (16), (uint8_t)((uint8_t)arg2));

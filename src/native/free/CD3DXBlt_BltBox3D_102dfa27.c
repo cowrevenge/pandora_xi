@@ -624,7 +624,7 @@ E_102dfcdd:
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(t43));
                 loc_30 = 0u;
                 loc_38 = t43;
-                x0 = (double)(XI_GLOBAL(uint32_t, 0x1032a3bcu));
+                x0 = (double)(XI_GLOBAL(float, 0x1032a3bcu));
 L_102dfce9: ;
 E_102dfce9:
                 d44 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, loc_30 * 0x20u + xi_ld32(pnx_sp0 + (-64)) + 8u)) + (double)xi_ldf32(XI_PTR(unsigned char *, loc_30 * 0x20u + xi_ld32(pnx_sp0 + (-28)) + 8u)));

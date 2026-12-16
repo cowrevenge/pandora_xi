@@ -89,7 +89,7 @@ double d12;
         t10 = in_ecx;
         t11 = machine_edx;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t10));
-        d12 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 + (double)(XI_GLOBAL(uint32_t, 0x1032a1acu)));
+        d12 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 + (double)(XI_GLOBAL(float, 0x1032a1acu)));
         xi_stf32(pnx_sp0 + (-36), (float)((float)d12));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
         *out_ebx = arg1;

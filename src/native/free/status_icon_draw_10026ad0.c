@@ -67,7 +67,7 @@ L_10026af3: ;
         t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (244))))(ecx, t1, 0u, ecx);
         t4 = in_edx;
         d5 = (double)arg_0xc;
-        if (d5 != (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))
+        if (d5 != (double)(XI_GLOBAL(float, 0x1032961cu)))
         {
             edx = t4;
             t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
@@ -81,8 +81,8 @@ L_10026af3: ;
         t9 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (36));
         t10 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (38));
         d11 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)t9 * (double)arg_0xc);
-        d12 = xi_fr(pnx_fcw, (double)(int32_t)arg2 - (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
-        d13 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+        d12 = xi_fr(pnx_fcw, (double)(int32_t)arg2 - (double)(XI_GLOBAL(float, 0x10329a08u)));
+        d13 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(XI_GLOBAL(float, 0x10329a08u)));
         d14 = xi_fr(pnx_fcw, (double)(int32_t)t10 * (double)arg_0xc);
         arg_0x4 = xi_as_u32((float)((float)d12));
         t15 = arg_0x4;
@@ -110,9 +110,9 @@ L_10026af3: ;
     t21 = (uint32_t)(uintptr_t)(KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 0x1cu, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx));
         t22 = in_edx;
         d23 = (double)arg_0xc;
-        if (d23 == (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))
+        if (d23 == (double)(XI_GLOBAL(float, 0x1032961cu)))
         {
-            eax = (t21 & 0xffff0000u) | (uint16_t)xi_fsw(d23, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+            eax = (t21 & 0xffff0000u) | (uint16_t)xi_fsw(d23, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
         }
         else
         {

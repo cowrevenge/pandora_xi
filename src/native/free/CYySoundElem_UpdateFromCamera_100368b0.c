@@ -77,14 +77,14 @@ E_100368b0:
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
     d5 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (272)) - d4);
-    if (!(d5 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+    if (!(d5 < (double)(XI_GLOBAL(float, 0x1032961cu))))
     {
         ecx = t2;
         edx = t3;
     }
     else
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
         ecx = t2;
         edx = t3;
 E_100368ce:
@@ -95,7 +95,7 @@ E_100368ce:
         t6 = in_ecx;
         t7 = machine_edx;
         d8 = xi_fpop(pnx_st, pnx_top);
-        d9 = xi_fr(pnx_fcw, d8 + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+        d9 = xi_fr(pnx_fcw, d8 + (double)(XI_GLOBAL(float, 0x1032961cu)));
         xi_stf32(self + (272), (float)((float)d9));
         ecx = t6;
         edx = t7;

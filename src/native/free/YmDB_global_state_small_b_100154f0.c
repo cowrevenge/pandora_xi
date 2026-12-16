@@ -6,8 +6,8 @@ uint32_t YmDB_global_state_small_b(double *pnx_st, unsigned *pnx_top, uint32_t p
 {
 double d1;
 
-    d1 = xi_fr(pnx_fcw, atan2((XI_GLOBAL(uint32_t, 0x10329d40u)), (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (756))));
+    d1 = xi_fr(pnx_fcw, atan2((XI_GLOBAL(double, 0x10329d40u)), (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (756))));
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, d1 + d1));
-    return (XI_GLOBAL(uint32_t, 0x104568fcu));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104568fcu)));
     return 0u;
 }

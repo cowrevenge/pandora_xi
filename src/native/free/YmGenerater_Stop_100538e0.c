@@ -161,7 +161,7 @@ E_1005395c:
 E_10053960:
                 *out_edx = edx;
                 t7 = xi_ld16(XI_PTR(unsigned char *, esi) + (214));
-                d8 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)) + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+                d8 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)) + (double)(XI_GLOBAL(float, 0x1032961cu)));
                 xi_fpush(pnx_st, pnx_top, d8);
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
                 t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

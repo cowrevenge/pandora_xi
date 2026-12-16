@@ -94,7 +94,7 @@ L_1006feb0: ;
         d2 = (double)(self->field_0xbac);
         t3 = (self->field_0xba0);
         d4 = (double)(self->field_0xba4);
-        d5 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        d5 = (double)(XI_GLOBAL(float, 0x103295d8u));
         arg_0xc = (uint32_t)(t3);
         if (!(d2 < d5))
         {
@@ -109,20 +109,20 @@ L_1006feb0: ;
             x0 = d4;
             x1 = -x1;
         }
-        if (x1 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+        if (x1 != (double)(XI_GLOBAL(float, 0x103295d8u)))
         {
-            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
+            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
         }
         else
         {
-            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
-            x1 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
+            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
+            x1 = (double)(XI_GLOBAL(float, 0x1032961cu));
         }
-        d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_as_f32(arg_0xc) * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / x1)) + (double)(XI_GLOBAL(uint32_t, 0x1032961cu))) * (double)arg_0x18);
-        d7 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / x1);
+        d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_as_f32(arg_0xc) * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x1)) + (double)(XI_GLOBAL(float, 0x1032961cu))) * (double)arg_0x18);
+        d7 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x1);
         arg_0xc = xi_as_u32((float)((float)d6));
         xi_stf32(XI_PTR(unsigned char *, ecx) + (28), (uint32_t)((float)d6));
-        d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - xi_fr(pnx_fcw, x0 * d7)) * (double)arg_0x1c);
+        d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, x0 * d7)) * (double)arg_0x1c);
         xi_stf32(XI_PTR(unsigned char *, ecx) + (32), (uint32_t)((float)d8));
         d9 = (double)xi_as_f32(arg_0xc);
         if (!(d9 < cow_bits2f(loc_14)))

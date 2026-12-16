@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_UpdateNodes_102502f0.h"
 #include "StAvatarGetClosestMonolith_10250c20.h"
+#include "StAvatar_SetEntryColor_10272810.h"
 #include "StAvatar_SetEntryTransform_102728a0.h"
 #include "ZoneMap_GetAddr0E4_10186f70.h"
 #include "sqxfXformTD_Update_1026e210.h"
@@ -86,7 +87,7 @@ L_10250304: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
     *out_edx = t4;
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-40)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10272810u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), in_edi, in_esi);
+    (StAvatar_SetEntryColor(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), XI_CAST(double *, in_edi), XI_CAST(unsigned *, in_esi), 0u), 0u);
     t5 = in_edx;
     if ((int32_t)(esi + 1u) < 5)
     {
@@ -111,28 +112,28 @@ L_10250304: ;
         ecx = xi_ld32(pnx_sp0 + (-36));
         esi = t6;
         d9 = (double)xi_ldf32(XI_PTR(unsigned char *, 0x103890f0u + ecx * 0x24u));
-        if ((xi_fsw(d9, (double)(XI_GLOBAL(uint32_t, 0x10329fd8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+        if ((xi_fsw(d9, (double)(XI_GLOBAL(float, 0x10329fd8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
         {
             edx = ecx * 9u;
-            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x1033cd98u)) - (double)xi_ldf32(XI_PTR(unsigned char *, 0x103890f0u + edx * 4u))) * (XI_GLOBAL(uint32_t, 0x1033cd90u)));
+            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1033cd98u)) - (double)xi_ldf32(XI_PTR(unsigned char *, 0x103890f0u + edx * 4u))) * (XI_GLOBAL(double, 0x1033cd90u)));
         }
         else
         {
-            x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+            x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
         }
-        d10 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103895e8u + ecx * 0xcu)) * x0) * (XI_GLOBAL(uint32_t, 0x1033cd88u)));
+        d10 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103895e8u + ecx * 0xcu)) * x0) * (XI_GLOBAL(double, 0x1033cd88u)));
         xi_stf32(pnx_sp0 + (-32), (float)((float)d10));
-        d11 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103895ecu + ecx * 0xcu)) * x0) * (XI_GLOBAL(uint32_t, 0x1033cd88u)));
+        d11 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103895ecu + ecx * 0xcu)) * x0) * (XI_GLOBAL(double, 0x1033cd88u)));
         xi_stf32(pnx_sp0 + (-28), (float)((float)d11));
         xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
         xi_st32(pnx_sp0 + (-56), (uint32_t)(2u));
-        d12 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, 0x103895f0u + ecx * 0xcu))) * (XI_GLOBAL(uint32_t, 0x1033cd88u)));
+        d12 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, 0x103895f0u + ecx * 0xcu))) * (XI_GLOBAL(double, 0x1033cd88u)));
         xi_stf32(pnx_sp0 + (-24), (float)((float)d12));
         t13 = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t13));
         *out_edx = t13;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-40)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10272810u)(2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)));
+        (StAvatar_SetEntryColor(2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-48))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-44))), 0u), 0u);
         t14 = in_edx;
         edx = t14;
     }
@@ -170,7 +171,7 @@ L_1025044e: ;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-48)));
     t29 = (ZoneMap_GetAddr0E4((XI_GLOBAL(uint32_t, 0x1065cb04u)), &pnx_callee_eax), 0u);
     t30 = in_edx;
-    d31 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_ldf32(pnx_sp0 + (-40)));
+    d31 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_ldf32(pnx_sp0 + (-40)));
     arg_0x4 = xi_as_u32((float)((float)d31));
     d32 = xi_fr(pnx_fcw, d31 * (double)xi_ldf32(XI_PTR(unsigned char *, t29) + (0)));
     xi_stf32(XI_PTR(unsigned char *, t23) + (20), (uint32_t)((float)d32));
@@ -196,17 +197,17 @@ L_1025044e: ;
 L_102503f5: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
-    d15 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + esi * 4u))) + (20)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3acu)));
+    d15 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + esi * 4u))) + (20)) * (double)(XI_GLOBAL(float, 0x1032a3acu)));
     xi_stf32(pnx_sp0 + (-32), (float)((float)d15));
-    d16 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + esi * 4u))) + (24)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3acu)));
+    d16 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + esi * 4u))) + (24)) * (double)(XI_GLOBAL(float, 0x1032a3acu)));
     xi_stf32(pnx_sp0 + (-28), (float)((float)d16));
-    d17 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + esi * 4u))) + (28)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3acu)));
+    d17 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + esi * 4u))) + (28)) * (double)(XI_GLOBAL(float, 0x1032a3acu)));
     xi_stf32(pnx_sp0 + (-24), (float)((float)d17));
     t18 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + esi * 4u))) + (32));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t18));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-40)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10272810u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), in_edi, in_esi);
+    (StAvatar_SetEntryColor(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), XI_CAST(double *, in_edi), XI_CAST(unsigned *, in_esi), 0u), 0u);
     t19 = in_edx;
     if ((int32_t)(esi + 1u) < 5)
     {

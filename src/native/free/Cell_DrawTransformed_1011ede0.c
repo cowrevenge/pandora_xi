@@ -162,9 +162,9 @@ L_1011ee53: ;
 E_1011ee53:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(in_edi));
-    d14 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d14 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_stf32(pnx_sp0 + (-36), (float)((float)(double)(float)d14));
-    d15 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 - (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d15 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 - (double)(XI_GLOBAL(float, 0x10329a08u)));
     arg_0x8 = (float)((float)d15);
     ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc8u);
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u);

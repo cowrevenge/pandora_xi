@@ -32,7 +32,7 @@ E_100dc0e0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x10492e10u));
-    d3 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, 0u) * (double)(XI_GLOBAL(uint32_t, 0x10331810u)));
+    d3 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, 0u) * (double)(XI_GLOBAL(float, 0x10331810u)));
     xi_fpush(pnx_st, pnx_top, d3);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t4 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

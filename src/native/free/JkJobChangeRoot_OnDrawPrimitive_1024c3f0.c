@@ -76,17 +76,17 @@ uint32_t eax;
         {
             t1 = xi_ld32(self + (44));
             xi_st32(pnx_sp0 + (-260), (uint32_t)(t1));
-            if ((xi_fsw((double)(int32_t)t1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
+            if ((xi_fsw((double)(int32_t)t1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
             {
                 edx = t1;
             }
             else
             {
-                eax = xi_fsw((double)(int32_t)t1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
+                eax = xi_fsw((double)(int32_t)t1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
                 edx = t1;
                 t2 = xi_ld32(self + (48));
                 xi_st32(pnx_sp0 + (-260), (uint32_t)(t2));
-                if ((xi_fsw((double)(int32_t)t2, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) == 0u)
+                if ((xi_fsw((double)(int32_t)t2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) == 0u)
                 {
                     ecx = t2;
                     xi_st32(pnx_sp0 + (-276), (uint32_t)(0u));

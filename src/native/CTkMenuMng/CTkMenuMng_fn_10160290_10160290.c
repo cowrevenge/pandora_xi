@@ -9,7 +9,7 @@ uint32_t eax;
     if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0)) != 0x40u) goto L_101602ab;
     eax = (XI_GLOBAL(uint32_t, 0x10456a28u));
     if ((uint8_t)arg1 != 0u) goto L_101602ab;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_101602ab: ;
     xi_fpush(pnx_st, pnx_top, (double)(self->field_0x84));

@@ -489,7 +489,7 @@ E_10147cb8:
     xi_st32(pnx_sp0 + (-220), (uint32_t)(t63));
     xi_st32(pnx_sp0 + (-228), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t63));
-    d64 = xi_fr(pnx_fcw, (double)(int32_t)t63 * (double)(XI_GLOBAL(uint32_t, 0x10330250u)));
+    d64 = xi_fr(pnx_fcw, (double)(int32_t)t63 * (double)(XI_GLOBAL(float, 0x10330250u)));
     xi_stf32(pnx_sp0 + (-232), (float)((float)(double)(float)d64));
     t65 = xi_ld32(self + (80));
     xi_st32(pnx_sp0 + (-236), (uint32_t)(t65));

@@ -31,7 +31,7 @@ L_10036196: ;
     if ((XI_GLOBAL(uint32_t, 0x10463914u)) != arg1)
     {
         t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
-        d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10351708u)) * (double)(XI_GLOBAL(uint32_t, 0x1032a34cu)));
+        d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10351708u)) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
         XI_GLOBAL(uint32_t, 0x10463918u) = (uint32_t)(t1);
 ;
         *out_edx = in_edx;

@@ -142,7 +142,7 @@ E_1031738d: ;
                     loc_18 = edi;
                     x0 = arg_0x4;
 E_10317360:
-                    d6 = xi_fr(pnx_fcw, x0 + (XI_GLOBAL(uint32_t, 0x1034a1e0u)));
+                    d6 = xi_fr(pnx_fcw, x0 + (XI_GLOBAL(double, 0x1034a1e0u)));
                     d7 = arg_0x4;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 

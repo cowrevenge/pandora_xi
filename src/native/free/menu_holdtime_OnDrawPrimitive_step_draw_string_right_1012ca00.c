@@ -39,7 +39,7 @@ double d1;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    d1 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (32)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3c8u)));
+    d1 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (32)) * (double)(XI_GLOBAL(float, 0x1032a3c8u)));
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-24)));
     t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

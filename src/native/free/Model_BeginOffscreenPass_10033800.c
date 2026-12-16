@@ -74,9 +74,9 @@ uint32_t eax;
     }
     eax = t2;
     edx = t3;
-    if (!((double)(XI_GLOBAL(uint32_t, 0x1045b80cu)) < (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u))))
+    if (!((double)(XI_GLOBAL(float, 0x1045b80cu)) < (double)(XI_GLOBAL(float, 0x1032a3a0u))))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)(XI_GLOBAL(uint32_t, 0x1045b80cu)), (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)(XI_GLOBAL(float, 0x1045b80cu)), (double)(XI_GLOBAL(float, 0x1032a3a0u)), (*pnx_top), 0u, in_fswx);
         goto L_10033a4a;
     }
     if (xi_ld32(self + (8)) == 0u)

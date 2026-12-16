@@ -363,13 +363,13 @@ E_102991ad:
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (84));
 E_102991bb:
         d38 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (352));
-        if ((xi_fsw(d38, (XI_GLOBAL(uint32_t, 0x10340b68u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+        if ((xi_fsw(d38, (XI_GLOBAL(double, 0x10340b68u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
         {
-            eax = xi_fsw(d38, (XI_GLOBAL(uint32_t, 0x10340b68u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+            eax = xi_fsw(d38, (XI_GLOBAL(double, 0x10340b68u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
         }
         else
         {
-            eax = xi_fsw(d38, (XI_GLOBAL(uint32_t, 0x10340b68u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+            eax = xi_fsw(d38, (XI_GLOBAL(double, 0x10340b68u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_102991d4:
             t39 = xi_ld32(XI_PTR(unsigned char *, arg1) + (348));
             *out_eax = eax;

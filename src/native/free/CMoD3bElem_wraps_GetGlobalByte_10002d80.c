@@ -20,11 +20,11 @@ uint32_t edx;
     }
     edx = t2;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return 0u;
 L_10002d90: ;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x10456a68u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x10456a68u)));
     return 0u;
     return 0u;
 }

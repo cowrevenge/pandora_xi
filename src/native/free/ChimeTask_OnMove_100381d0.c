@@ -54,7 +54,7 @@ E_100381d0:
     t2 = machine_edx;
     d3 = xi_fpop(pnx_st, pnx_top);
     d4 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (52)) - d3);
-    d5 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d5 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(self + (52), (uint32_t)(cow_f2bits(d4)));
     if (!(d4 < d5))
     {

@@ -435,12 +435,12 @@ E_100835ed:
 L_100835f7: ;
 E_100835f7:
     d30 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (140));
-    if (!(d30 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d30 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_10083614;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
 E_1008360a:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

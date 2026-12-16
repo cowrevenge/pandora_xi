@@ -36,7 +36,7 @@ E_10022190:
 E_1002219c:
     if ((int32_t)eax >= 0) goto L_100221ac;
 E_100221a3:
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_100221ac: ;
 E_100221ac:
@@ -45,11 +45,11 @@ E_100221ac:
     arg_0x4 = (uint32_t)(t4);
     if ((uint32_t)(int8_t)t5 != 0xffu) goto L_100221c5;
 E_100221bc:
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_100221c5: ;
 E_100221c5:
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a18u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10329a18u))));
     return eax;
     return eax;
 }

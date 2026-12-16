@@ -13,22 +13,22 @@ double d3;
 
     t1 = xi_ld32(self + (8)) - xi_ld32(self + (60));
     t2 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
-    d3 = xi_fr(pnx_fcw, (double)(int32_t)t1 / xi_fr(pnx_fcw, (double)(int32_t)t2 * (double)(XI_GLOBAL(uint32_t, 0x1032a39cu))));
-    if ((xi_fsw(d3, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    d3 = xi_fr(pnx_fcw, (double)(int32_t)t1 / xi_fr(pnx_fcw, (double)(int32_t)t2 * (double)(XI_GLOBAL(float, 0x1032a39cu))));
+    if ((xi_fsw(d3, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d3, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d3, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 1u, in_fswx) & 0x4100u;
         loc_4 = t2;
         x0 = d3;
         goto L_101261db;
     }
     loc_4 = t2;
     x0 = d3;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_101261db: ;
-    if (x0 < (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)))
+    if (x0 < (double)(XI_GLOBAL(float, 0x1032a3f0u)))
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u));
+        x0 = (double)(XI_GLOBAL(float, 0x1032a3f0u));
     }
     xi_fpush(pnx_st, pnx_top, x0);
     return eax;

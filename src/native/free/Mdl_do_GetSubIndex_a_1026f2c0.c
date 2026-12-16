@@ -40,7 +40,7 @@ L_1026f2d4: ;
         {
             eax = ((XI_GLOBAL(uint32_t, 0x1099aedcu)) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + (XI_GLOBAL(uint32_t, 0x1099aedcu))));
             esi = ebx + (XI_GLOBAL(uint32_t, 0x1099aedcu));
-            d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (172)) + (double)(XI_GLOBAL(uint32_t, 0x1033cd84u)));
+            d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (172)) + (double)(XI_GLOBAL(float, 0x1033cd84u)));
             xi_stf32(XI_PTR(unsigned char *, esi) + (172), (uint32_t)((float)d1));
             d2 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (168));
             if ((xi_fsw(d1, d2, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)

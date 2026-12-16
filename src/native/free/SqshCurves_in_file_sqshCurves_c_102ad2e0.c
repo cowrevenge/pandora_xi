@@ -194,7 +194,7 @@ E_102ad361:
 L_102ad374: ;
 E_102ad374:
     d7 = (double)arg_0x8;
-    if (d7 != (XI_GLOBAL(uint32_t, 0x1032a108u)))
+    if (d7 != (XI_GLOBAL(double, 0x1032a108u)))
     {
 E_102ad39a:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(ecx - 1u));
@@ -212,7 +212,7 @@ E_102ad3c2: ;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d7, (XI_GLOBAL(uint32_t, 0x1032a108u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d7, (XI_GLOBAL(double, 0x1032a108u)), (*pnx_top), 0u, in_fswx);
 E_102ad385:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-28)));
@@ -220,7 +220,7 @@ E_102ad385:
         eax = t8;
 E_102ad38a:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
-        x0 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(uint32_t, 0x10340be0u)));
+        x0 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(float, 0x10340be0u)));
     }
 E_102ad3c5:
     if (xi_ld32(XI_PTR(unsigned char *, ebp * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)))) == 0u)
@@ -239,7 +239,7 @@ E_102ad3cf:
 E_102ad3e2:
             xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-8), (uint32_t)(eax - 1u));
-            d11 = xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x1032a100u)) / (double)(int32_t)(eax - 1u));
+            d11 = xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1032a100u)) / (double)(int32_t)(eax - 1u));
             xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d11));
             if ((int32_t)eax > 0)
             {
@@ -259,7 +259,7 @@ E_102ad407:
                 edx = t14;
 E_102ad40c:
                 xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
-                d15 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(uint32_t, 0x10340be0u)));
+                d15 = xi_fr(pnx_fcw, (double)(int32_t)eax * (double)(XI_GLOBAL(float, 0x10340be0u)));
                 xi_stf32(XI_PTR(unsigned char *, edi + esi * 8u), (uint32_t)((float)d15));
                 d16 = (double)xi_ldf32(pnx_sp0 + (-12));
                 xi_stf32(XI_PTR(unsigned char *, edi + esi * 8u + 4u), (uint32_t)((float)d16));

@@ -39,9 +39,9 @@ double d2;
     esi = 0u;
 L_102bc3e6: ;
     edx = 0u;
-    x2 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
-    x1 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
-    x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    x2 = (double)(XI_GLOBAL(float, 0x103295d8u));
+    x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
+    x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
 L_102bc3fa: ;
     if ((int32_t)(edx + 1u) < 4)
     {

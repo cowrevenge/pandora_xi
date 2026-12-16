@@ -70,7 +70,7 @@ E_10178637:
     arg_0x4 = (uint32_t)((uint8_t)t4);
     xi_st32(XI_PTR(unsigned char *, t2) + (8), (uint32_t)(1u));
     xi_st32(XI_PTR(unsigned char *, t2) + (24), (uint32_t)(0x3f000000u));
-    d6 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (double)(XI_GLOBAL(uint32_t, 0x1032a778u)));
+    d6 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (double)(XI_GLOBAL(float, 0x1032a778u)));
     xi_st32(XI_PTR(unsigned char *, t2) + (28), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, t2) + (32), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, t2) + (36), (uint32_t)(0u));
@@ -82,12 +82,12 @@ E_10178637:
     arg_0x4 = (uint32_t)((uint8_t)arg3);
     xi_st32(XI_PTR(unsigned char *, t2) + (52), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, t2) + (56), (uint32_t)(0u));
-    d8 = xi_fr(pnx_fcw, (double)(int32_t)t7 * (double)(XI_GLOBAL(uint32_t, 0x1032a778u)));
+    d8 = xi_fr(pnx_fcw, (double)(int32_t)t7 * (double)(XI_GLOBAL(float, 0x1032a778u)));
     xi_stf32(XI_PTR(unsigned char *, t2) + (16), (uint32_t)((float)d8));
-    d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x1032a778u)));
+    d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032a778u)));
     xi_stf32(XI_PTR(unsigned char *, t2) + (20), (uint32_t)((float)d9));
     d10 = (double)arg_0x10;
-    d11 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d11 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(XI_PTR(unsigned char *, t2) + (60), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
     t12 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
     xi_st32(XI_PTR(unsigned char *, t2) + (64), (uint32_t)(t12));
@@ -101,7 +101,7 @@ E_10178637:
     }
     edx = t2 + 8u;
 E_101786ea:
-    d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)arg_0x10);
+    d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)arg_0x10);
     xi_st32(XI_PTR(unsigned char *, edx) + (96), (uint32_t)(arg4));
     xi_stf32(XI_PTR(unsigned char *, edx) + (92), (uint32_t)((float)d14));
     return ebx;

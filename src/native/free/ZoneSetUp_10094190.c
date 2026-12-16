@@ -1777,7 +1777,7 @@ E_1009489b:
             ecx = t333;
 E_100948e6:
             t335 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246624));
-            d336 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-40)) - (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+            d336 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-40)) - (double)(XI_GLOBAL(float, 0x1032a22cu)));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t335));
             xi_stf32(pnx_sp0 + (-12), (float)((float)(double)(float)d336));
             xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
@@ -1908,7 +1908,7 @@ E_1009493c:
     t391 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (265646)) >> 6u;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t391));
     t392 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    d393 = xi_fr(pnx_fcw, (double)(int32_t)t391 * (double)(XI_GLOBAL(uint32_t, 0x1032a378u)));
+    d393 = xi_fr(pnx_fcw, (double)(int32_t)t391 * (double)(XI_GLOBAL(float, 0x1032a378u)));
     xi_stf32(XI_PTR(unsigned char *, esi) + (348), (uint32_t)((float)d393));
     t394 = (t392 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246790));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t394));

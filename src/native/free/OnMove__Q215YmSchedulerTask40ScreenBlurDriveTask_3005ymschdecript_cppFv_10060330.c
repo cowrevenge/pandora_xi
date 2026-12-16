@@ -47,7 +47,7 @@ double d1;
     double x0;
     d1 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (52)) - (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)));
     t2 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-    d3 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d3 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_stf32(self + (52), (float)((float)d1));
     if (!(d1 < d3))
     {

@@ -213,13 +213,13 @@ L_10018961: ;
         eax = xi_ld32(self + (288));
         ecx = t9;
         edx = t10;
-        x0 = xi_fr(pnx_fcw, d11 * (double)(XI_GLOBAL(uint32_t, 0x10329fd8u)));
+        x0 = xi_fr(pnx_fcw, d11 * (double)(XI_GLOBAL(float, 0x10329fd8u)));
     }
     else
     {
         eax = xi_ld32(self + (288));
         edx = t10;
-        x0 = xi_fr(pnx_fcw, d11 * (double)(XI_GLOBAL(uint32_t, 0x10329fd8u)));
+        x0 = xi_fr(pnx_fcw, d11 * (double)(XI_GLOBAL(float, 0x10329fd8u)));
         xi_stf32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)((float)x0));
         *out_eax = eax;
         *out_edx = edx;

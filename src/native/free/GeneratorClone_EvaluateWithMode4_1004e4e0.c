@@ -40,7 +40,7 @@ L_1004e50b: ;
     xi_fpush(pnx_st, pnx_top, d4);
     return eax;
 L_1004e525: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

@@ -32,7 +32,7 @@ uint32_t cf;
     t2 = xi_ld32(XI_PTR(unsigned char *, 0x10344e4cu + arg3 * 0xcu + (t1 >> 0x17u) * 0xcu - xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (20)) * 4u)) - (t1 & 0x7f800000u);
     t3 = arg_0x4;
     t4 = xi_ld32(XI_PTR(unsigned char *, 0x10344e4cu + arg3 * 0xcu + (t1 >> 0x17u) * 0xcu - xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (20)) * 4u));
-    d5 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
+    d5 = (double)(XI_GLOBAL(float, 0x1032961cu));
     arg_0x4 = (uint32_t)(t2);
     esi = arg2;
     edi = t3;

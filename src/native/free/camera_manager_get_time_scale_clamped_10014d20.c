@@ -8,12 +8,12 @@ double d1;
     uint32_t ecx;
 
     d1 = (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (40));
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x1032961cu))))
     {
         ecx = (XI_GLOBAL(uint32_t, 0x104568fcu));
         goto L_10014d3d;
     }
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return 0u;
 L_10014d3d: ;
     xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (40)));

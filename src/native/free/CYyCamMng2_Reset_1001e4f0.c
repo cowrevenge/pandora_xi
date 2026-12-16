@@ -44,7 +44,7 @@ double d9;
     VCalibrate2_fn_10026eb0((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x50u), (uint32_t)(uintptr_t)(self + 0x44u), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = machine_edx;
-    d9 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (88)) + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    d9 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (88)) + (double)(XI_GLOBAL(float, 0x1032961cu)));
     xi_stf32(self + (88), (float)((float)d9));
     xi_st32(self + (92), (uint32_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa8u);

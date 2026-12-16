@@ -911,15 +911,15 @@ E_10089456:
     if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10487ee8u)) + (0)) == 0u)
     {
         loc_4 = t129;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10487ee8u));
         loc_4 = t129;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
 E_1008946c:
-        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3c8u))) / (double)(int32_t)loc_4);
+        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) * (double)(XI_GLOBAL(float, 0x1032a3c8u))) / (double)(int32_t)loc_4);
     }
 E_1008947b:
     t130 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10487ee4u)) + (0));

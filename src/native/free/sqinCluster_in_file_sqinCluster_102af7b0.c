@@ -168,7 +168,7 @@ L_102af883: ;
                 edx = t20;
             }
             xi_st32(pnx_sp0 + (-32), (uint32_t)(ecx));
-            d21 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)(int32_t)arg8);
+            d21 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)(int32_t)arg8);
             xi_stf32(pnx_sp0 + (-32), (float)((float)d21));
             xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
             xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));

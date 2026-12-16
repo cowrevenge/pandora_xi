@@ -30,7 +30,7 @@ E_10019441:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t3));
     *out_esi = in_esi;
     *out_edx = t3;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, t3) / (double)(int64_t)(int64_t)(uintptr_t)(self->field_0x10)) * (XI_GLOBAL(uint32_t, 0x1032a110u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, t3) / (double)(int64_t)(int64_t)(uintptr_t)(self->field_0x10)) * (XI_GLOBAL(double, 0x1032a110u))));
 return (uint32_t)(uintptr_t)((self->field_0x24));
     return 0u;
 }

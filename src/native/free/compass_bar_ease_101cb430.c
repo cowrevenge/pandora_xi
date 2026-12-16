@@ -47,7 +47,7 @@ uint32_t cf;
         arg_0x20 = (uint32_t)((uint8_t)arg7);
         x0 = (double)(int32_t)arg_0x20;
     }
-    d1 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+    d1 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x10329a18u)));
     arg_0x20 = xi_as_u32((float)((float)d1));
     t2 = arg_0x20;
     *out_ecx = arg1;
@@ -58,7 +58,7 @@ uint32_t cf;
     t5 = (uint8_t)arg7 - (uint8_t)t4;
     arg_0x20 = (uint32_t)(t5);
     *out_ecx = t3;
-    d6 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x20 * (double)(XI_GLOBAL(uint32_t, 0x1032ae5cu)));
+    d6 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x20 * (double)(XI_GLOBAL(float, 0x1032ae5cu)));
     xi_fpush(pnx_st, pnx_top, d6);
     t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t8 = in_ecx;

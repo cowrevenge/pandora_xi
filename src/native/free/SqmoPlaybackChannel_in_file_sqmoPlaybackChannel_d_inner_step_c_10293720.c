@@ -60,7 +60,7 @@ double d1;
 E_10293720:
     if ((int32_t)arg4 <= 0) goto L_10293838;
 E_1029372f:
-    d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_as_f32(arg_0x14));
+    d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_as_f32(arg_0x14));
     arg_0x14 = (uint32_t)(arg3 - 2u);
     eax = arg3 - 2u;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

@@ -132,7 +132,7 @@ E_10297ff8:
     t4 = SqVec_Dot(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
     t5 = in_edx;
     d6 = xi_fpop(pnx_st, pnx_top);
-    if (!(d6 <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d6 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
         edx = t5;
 E_1029801a:
@@ -224,7 +224,7 @@ E_1029808a:
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
         t15 = SqVec_Dot(t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
         d16 = xi_fpop(pnx_st, pnx_top);
-        if (!(d16 <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+        if (!(d16 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
 E_102980de:
             eax = 0u;
@@ -310,7 +310,7 @@ E_1029812e:
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
         t25 = SqVec_Dot(t22, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
         d26 = xi_fpop(pnx_st, pnx_top);
-        if (!(d26 <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+        if (!(d26 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
 E_10298185:
             eax = 0u;

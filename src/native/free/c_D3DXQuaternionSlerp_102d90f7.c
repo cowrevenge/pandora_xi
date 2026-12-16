@@ -27,9 +27,9 @@ double d1;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(uintptr_t)(self));
     d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg_0xc) + (0))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0xc) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (8)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0xc) + (4)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0xc) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (12))));
-    if (xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 2u, in_fswx) >> 8u & 1u)
+    if (xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 2u, in_fswx) >> 8u & 1u)
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
         ecx = arg_0x8;
         edx = arg_0xc;
         x1 = d1;
@@ -38,7 +38,7 @@ double d1;
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 2u, in_fswx);
         ecx = arg_0x8;
         edx = arg_0xc;
         x1 = d1;
@@ -48,7 +48,7 @@ double d1;
     d2 = xi_fr(pnx_fcw, (double)arg_0x8 * x1);
     arg_0xc = (float)((float)d2);
     d3 = xi_fr(pnx_fcw, 1.0 - d2);
-    if ((xi_fsw(d3, (double)(XI_GLOBAL(uint32_t, 0x10340be8u)), (*pnx_top), 2u, in_fswx) >> 8u & 0x41u) != 0u)
+    if ((xi_fsw(d3, (double)(XI_GLOBAL(float, 0x10340be8u)), (*pnx_top), 2u, in_fswx) >> 8u & 0x41u) != 0u)
     {
         x1 = d2;
         x1 = (double)arg_0x10;
@@ -56,7 +56,7 @@ double d1;
     else
     {
         x1 = d2;
-        d4 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - xi_fr(pnx_fcw, x1 * x1))));
+        d4 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, x1 * x1))));
         d5 = xi_fr(pnx_fcw, atan2(d4, (double)arg_0xc));
         arg_0xc = (float)((float)d5);
         d6 = (double)(float)xi_fr(pnx_fcw, 1.0 / d4);

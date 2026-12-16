@@ -83,7 +83,7 @@ double d12;
     {
         ecx = 0x103ccb50u;
     }
-    d4 = (double)(XI_GLOBAL(uint32_t, 0x10329e94u));
+    d4 = (double)(XI_GLOBAL(float, 0x10329e94u));
     xi_st32(self + (44), (uint32_t)(ecx));
     t5 = arg_0x8 >> 3u;
     xi_st32(self + (4200), (uint32_t)(t5));

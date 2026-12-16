@@ -167,7 +167,7 @@ E_1016bf8e:
     loc_98 = 4u;
 L_1016bf9c: ;
 E_1016bf9c:
-    d9 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d9 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0u));
     eax = ebx;
     ecx = ebp;

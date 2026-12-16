@@ -201,7 +201,7 @@ double d103;
     xi_st32(pnx_sp0 + (-208), xi_ld32(pnx_sp0 + (-104)));
     t2 = M4fInverseGeneral(t1, 0u, 0u, 0u, 0u, esi, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
-    if (!(fabs(d3) < (XI_GLOBAL(uint32_t, 0x10340b28u))))
+    if (!(fabs(d3) < (XI_GLOBAL(double, 0x10340b28u))))
     {
         esi = t1;
         x0 = d3;
@@ -255,7 +255,7 @@ L_1027f69b: ;
     xi_st32(pnx_sp0 + (-152), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     t19 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    d20 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / x0);
+    d20 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x0);
     arg_0x8 = (float)((float)d20);
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-116)));

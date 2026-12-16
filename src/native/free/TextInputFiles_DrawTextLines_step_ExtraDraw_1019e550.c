@@ -190,7 +190,7 @@ E_1019e662:
             {
 E_1019e667:
                 *out_edx = edx;
-                d25 = xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10337188u)));
+                d25 = xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(float, 0x10337188u)));
                 xi_fpush(pnx_st, pnx_top, d25);
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
                 t26 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
@@ -380,7 +380,7 @@ E_1019e7c8:
             {
 E_1019e7cd:
                 *out_edx = edx;
-                d54 = xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10337188u)));
+                d54 = xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(float, 0x10337188u)));
                 xi_fpush(pnx_st, pnx_top, d54);
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
                 t55 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

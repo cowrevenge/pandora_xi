@@ -181,7 +181,7 @@ E_10063ca3:
             t6 = (uint32_t)(int16_t)xi_ld16(self + (68));
             xi_st32(pnx_sp0 + (-2624), (uint32_t)(t6));
             ecx = t6;
-            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)(int32_t)t6) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)(int32_t)t6) * (double)(XI_GLOBAL(float, 0x10329a08u)));
         }
 E_10063cc5:
         xi_fpush(pnx_st, pnx_top, x0);
@@ -297,7 +297,7 @@ E_10063d94:
     }
 E_10063da7:
     d23 = (double)xi_ldf32(self + (4));
-    d24 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d23 * d23) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d24 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d23 * d23) * (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_stf32(pnx_sp0 + (-2620), (float)((float)(double)(float)d24));
     d25 = xi_fr(pnx_fcw, (double)(float)d24 * (double)xi_ldf32(self + (40)));
     xi_stf32(pnx_sp0 + (-2600), (float)((float)(double)(float)d25));

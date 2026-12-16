@@ -178,9 +178,9 @@ E_10087f6b:
     xi_st32(pnx_sp0 + (-120), (uint32_t)(t4));
     t5 = (uint32_t)(int16_t)xi_ld16(self + (330));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(t5));
-    d6 = xi_fr(pnx_fcw, (double)(int32_t)t4 * (double)(XI_GLOBAL(uint32_t, 0x1032d694u)));
+    d6 = xi_fr(pnx_fcw, (double)(int32_t)t4 * (double)(XI_GLOBAL(float, 0x1032d694u)));
     xi_stf32(pnx_sp0 + (-116), (float)((float)(double)(float)d6));
-    d7 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (double)(XI_GLOBAL(uint32_t, 0x1032d690u)));
+    d7 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (double)(XI_GLOBAL(float, 0x1032d690u)));
     xi_stf32(pnx_sp0 + (-120), (float)((float)(double)(float)d7));
     if ((int8_t)xi_ld8(self + (288)) >= 0)
     {
@@ -327,7 +327,7 @@ E_1008817e:
         {
             eax = t46 >> 0x11u;
 E_100881ae:
-            d47 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-92)) - (double)(XI_GLOBAL(uint32_t, 0x1032a404u)));
+            d47 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-92)) - (double)(XI_GLOBAL(float, 0x1032a404u)));
             xi_stf32(pnx_sp0 + (-92), (float)((float)(double)(float)d47));
             loc_5c_f = (double)(float)d47;
         }
@@ -339,7 +339,7 @@ E_100881bc:
         t49 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t48) + (272))))(edi);
         t50 = machine_edx;
         d51 = xi_fpop(pnx_st, pnx_top);
-        if (!(d51 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+        if (!(d51 < (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
             edx = t50;
 E_100881db:
@@ -354,7 +354,7 @@ E_100881d3:
             x0 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (1876));
         }
 E_100881e5:
-        d53 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-92)) - xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x1032a404u))));
+        d53 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-92)) - xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x1032a404u))));
         xi_stf32(pnx_sp0 + (-92), (float)((float)(double)(float)d53));
         loc_5c_f = (double)(float)d53;
     }

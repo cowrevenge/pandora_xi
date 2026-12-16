@@ -24,7 +24,7 @@ double d1;
     xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)((float)-d3));
     t4 = xi_ld32(self + (213320));
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t4));
-    d5 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(self + (213324)) * (double)(XI_GLOBAL(uint32_t, 0x1032ae50u)));
+    d5 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(self + (213324)) * (double)(XI_GLOBAL(float, 0x1032ae50u)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d5));
     t6 = xi_ld32(self + (213328));
     xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(t6));

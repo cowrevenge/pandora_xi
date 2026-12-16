@@ -31,7 +31,7 @@ double d1;
     uint32_t t6;
     uint32_t t8;
     double x0;
-    d1 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d1 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
     t2 = (YmScheduler_fn_1003fd70((uint32_t)(uintptr_t)(self), in_eax, in_edx, &pnx_callee_eax), 0u);
     if ((self->field_0x36) == 0u)
@@ -50,12 +50,12 @@ double d1;
         loc_10 = 0x49742400u;
         loc_c = 0xc9742400u;
         loc_14 = 0xc9742400u;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1032ad14u));
+        x0 = (double)(XI_GLOBAL(float, 0x1032ad14u));
     }
     else
     {
         eax = (uint16_t)eax * 3u;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1032ad14u));
+        x0 = (double)(XI_GLOBAL(float, 0x1032ad14u));
         edx = eax;
         loc_4 = 0x49742400u;
         loc_8 = 0x49742400u;
@@ -135,16 +135,16 @@ L_1003fe03: ;
     d11 = (double)(float)xi_fr(pnx_fcw, cow_bits2f(loc_c) - cow_bits2f(loc_8));
     d12 = xi_fr(pnx_fcw, x0 - cow_bits2f(loc_4));
     d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 * d12) + xi_fr(pnx_fcw, d11 * d11)) + xi_fr(pnx_fcw, d10 * d10));
-    if (d13 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d13 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
         x0 = d13;
         goto L_1003fed0;
     }
     x0 = d13;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sqrt(x0)) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sqrt(x0)) * (double)(XI_GLOBAL(float, 0x10329a08u))));
     return eax;
 L_1003fed0: ;
-    x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
 L_1003fed8: ;
     xi_fpush(pnx_st, pnx_top, x0);
     return eax;

@@ -77,7 +77,7 @@ double d10;
             t8 = machine_edx;
             d9 = xi_fpop(pnx_st, pnx_top);
             *out_edx = t8;
-            d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 * (double)(XI_GLOBAL(uint32_t, 0x1032d3d8u))) * (double)(XI_GLOBAL(uint32_t, 0x1032d6b4u)));
+            d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 * (double)(XI_GLOBAL(float, 0x1032d3d8u))) * (double)(XI_GLOBAL(float, 0x1032d6b4u)));
             xi_fpush(pnx_st, pnx_top, d10);
             t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t12 = machine_edx;

@@ -117,7 +117,7 @@ E_10244b02:
     edx = t10;
 E_10244b09:
     t11 = (XI_GLOBAL(uint32_t, 0x1066905cu));
-    d12 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+    d12 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(float, 0x10329a18u)));
     xi_stf32(XI_PTR(unsigned char *, t11) + (20), (uint32_t)((float)d12));
     if (esi == 0x64u)
     {

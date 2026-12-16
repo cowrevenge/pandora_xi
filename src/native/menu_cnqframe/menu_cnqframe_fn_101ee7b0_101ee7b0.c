@@ -191,7 +191,7 @@ E_101ee805:
     t8 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ebp) + (6)) - (uint32_t)(int16_t)(uintptr_t)(self->field_0x6c);
     t9 = (self->field_0x6c);
     arg_0x4 = (uint32_t)(t8);
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(self->field_0x24)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(self->field_0x24)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d10);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
@@ -199,7 +199,7 @@ E_101ee805:
     t13 = xi_ld16(XI_PTR(unsigned char *, ebp) + (8));
     arg_0x4 = (uint32_t)(t11);
     t14 = (uint32_t)(int16_t)t13 - (uint32_t)(int16_t)t12;
-    d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t14 - (double)(self->field_0x28)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t14 - (double)(self->field_0x28)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d15);
     t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, ebp) + (0)) & 0x10u) != 0u)

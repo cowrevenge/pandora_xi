@@ -10,7 +10,7 @@ uint32_t packet_byte_to_radians(uint32_t arg_0x4, double *pnx_st, unsigned *pnx_
 uint32_t t1;
     t1 = (uint8_t)arg_0x4;
     arg_0x4 = (uint32_t)(t1);
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10331818u))) * (double)(XI_GLOBAL(uint32_t, 0x1032ae50u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10331818u))) * (double)(XI_GLOBAL(float, 0x1032ae50u))));
     return 0u;
     return 0u;
 }

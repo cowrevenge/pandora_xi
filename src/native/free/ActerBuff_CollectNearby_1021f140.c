@@ -46,9 +46,9 @@ L_1021f180: ;
     if (xi_ld32(XI_PTR(unsigned char *, edx) + (160)) == 0u) goto L_1021f214;
     eax = xi_ld32(XI_PTR(unsigned char *, edx) + (160));
     d3 = (double)(float)xi_fr(pnx_fcw, cow_bits2f(loc_20) - (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (4)));
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_18) - (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (12))) * (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)));
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_18) - (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (12))) * (double)(XI_GLOBAL(float, 0x1032a3f0u)));
     d5 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * d4) + xi_fr(pnx_fcw, d3 * d3))));
-    if ((xi_fsw(d5, (double)(XI_GLOBAL(uint32_t, 0x10329fd8u)), (*pnx_top), 0u, in_fswx) & 0x100u) == 0u) goto L_1021f214;
+    if ((xi_fsw(d5, (double)(XI_GLOBAL(float, 0x10329fd8u)), (*pnx_top), 0u, in_fswx) & 0x100u) == 0u) goto L_1021f214;
     if ((uint8_t)ecx - 0x20u > 7u)
     {
         ecx = (uint8_t)ecx;

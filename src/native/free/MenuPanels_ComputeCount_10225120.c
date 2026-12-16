@@ -65,7 +65,7 @@ L_102251af: ;
     t9 = arg_0xc;
     arg_0xc = (uint32_t)(t8);
     *out_edx = t8;
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t9 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x1032b160u))) * (double)(int32_t)t9)) / (double)(int32_t)arg2);
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t9 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032b160u))) * (double)(int32_t)t9)) / (double)(int32_t)arg2);
     xi_fpush(pnx_st, pnx_top, d10);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

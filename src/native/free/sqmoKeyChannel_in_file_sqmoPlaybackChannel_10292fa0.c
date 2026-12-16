@@ -58,7 +58,7 @@ L_10292fc8: ;
     t6 = (sq_debug_printf(0x103bb444u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     *out_edx = t7;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return t6;
 L_10292ff1: ;
     *out_eax = arg1;
@@ -73,7 +73,7 @@ L_10292ff1: ;
     t11 = (sq_debug_printf(0x103bb430u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     *out_edx = t12;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return t11;
     return 0u;
 }

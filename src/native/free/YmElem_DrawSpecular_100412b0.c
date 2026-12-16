@@ -422,7 +422,7 @@ E_1004142b:
 E_10041380:
             d12 = (double)(float)-(double)xi_ldf32(self + (420));
             xi_stf32(pnx_sp0 + (-36), (float)((float)d12));
-            d13 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (416)) + (double)(XI_GLOBAL(uint32_t, 0x1032addcu)));
+            d13 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (416)) + (double)(XI_GLOBAL(float, 0x1032addcu)));
             xi_stf32(pnx_sp0 + (-40), (float)((float)(double)(float)-d13));
             d14 = (double)(float)-(double)xi_ldf32(self + (412));
             xi_stf32(pnx_sp0 + (-44), (float)((float)d14));

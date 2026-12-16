@@ -100,7 +100,7 @@ E_102b5205:
 E_102b5225:
     d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)arg_0x10) + (double)xi_ldf32(pnx_sp0 + (-8)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)d10));
-    d11 = xi_fr(pnx_fcw, (double)arg_0x10 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d11 = xi_fr(pnx_fcw, (double)arg_0x10 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     arg_0x10 = (float)((float)d11);
     d12 = (double)arg_0x4;
     arg_0x4 = (float)((float)xi_fr(pnx_fcw, d12 + d12));

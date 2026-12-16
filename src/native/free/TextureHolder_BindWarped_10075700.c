@@ -112,9 +112,9 @@ E_10075700:
     ecx = xi_ld32(self + (0));
 E_10075713:
     d1 = (double)arg_0xc;
-    if (d1 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d1 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_10075751;
     }
 E_10075724:
@@ -204,8 +204,8 @@ E_100757c6:
 E_100757da:
     t15 = (XI_GLOBAL(uint32_t, 0x1047d150u)) - 1u;
     t16 = (XI_GLOBAL(uint32_t, 0x1047d150u)) * 2u + 2u;
-    d17 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)(int32_t)t15);
-    d18 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)(int32_t)t15) * (double)xi_as_f32(arg_0x10)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3b0u)));
+    d17 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)(int32_t)t15);
+    d18 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)(int32_t)t15) * (double)xi_as_f32(arg_0x10)) * (double)(XI_GLOBAL(float, 0x1032a3b0u)));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1047d150u));
     *out_edx = t16;
     t19 = (XI_GLOBAL(uint32_t, 0x1047d150u));
@@ -250,7 +250,7 @@ E_10075843:
         xi_st32(XI_PTR(unsigned char *, eax) + (40), (uint32_t)(0x3f800000u));
         xi_stf32(XI_PTR(unsigned char *, eax) + (28), (uint32_t)((float)(double)(int32_t)t26));
         xi_stf32(XI_PTR(unsigned char *, eax) + (32), (uint32_t)((float)(double)(int32_t)t24));
-        d27 = xi_fr(pnx_fcw, d25 + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+        d27 = xi_fr(pnx_fcw, d25 + (double)(XI_GLOBAL(float, 0x1032961cu)));
         xi_stf32(XI_PTR(unsigned char *, eax) + (48), (uint32_t)((float)d27));
         xi_stf32(XI_PTR(unsigned char *, eax) + (52), (uint32_t)((float)x1));
         if ((int32_t)(ecx + 1u) < (int32_t)((XI_GLOBAL(uint32_t, 0x1047d150u)) + 1u))

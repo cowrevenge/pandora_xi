@@ -221,13 +221,13 @@ double d101;
     t3 = in_ecx;
     t4 = machine_edx;
     d5 = xi_fpop(pnx_st, pnx_top);
-    if (!(fabs(d5) < (XI_GLOBAL(uint32_t, 0x10340b28u))))
+    if (!(fabs(d5) < (XI_GLOBAL(double, 0x10340b28u))))
     {
         esi = t1;
         x0 = d5;
         goto L_1027f156;
     }
-    eax = (t2 & 0xffff0000u) | (uint16_t)xi_fsw(fabs(d5), (XI_GLOBAL(uint32_t, 0x10340b28u)), (*pnx_top), 1u, in_fswx);
+    eax = (t2 & 0xffff0000u) | (uint16_t)xi_fsw(fabs(d5), (XI_GLOBAL(double, 0x10340b28u)), (*pnx_top), 1u, in_fswx);
     ecx = t3;
     edx = t4;
     esi = t1;
@@ -301,7 +301,7 @@ L_1027f156: ;
     xi_st32(pnx_sp0 + (-152), (uint32_t)(t16));
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     t27 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    d28 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / x0);
+    d28 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x0);
     arg_0x8 = (float)((float)d28);
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-116)));

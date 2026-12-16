@@ -20,7 +20,7 @@ L_1027e439: ;
     }
     eax = eax + 1u;
     d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))) goto L_1027e45a;
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x103295d8u)))) goto L_1027e45a;
 L_1027e457: ;
     return 0u;
 L_1027e45a: ;

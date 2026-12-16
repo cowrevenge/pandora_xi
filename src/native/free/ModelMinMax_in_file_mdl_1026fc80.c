@@ -169,7 +169,7 @@ E_1026fd08:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t13));
         t14 = xi_ld32(XI_PTR(unsigned char *, 0x103b12b4u + ebp));
         t15 = (XI_GLOBAL(uint32_t, 0x1099aed0u));
-        d16 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / cow_bits2f(t13));
+        d16 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / cow_bits2f(t13));
         arg_0x4 = (uint32_t)(t14);
         xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)d16));
         if ((int32_t)(XI_GLOBAL(uint32_t, 0x1099aeccu)) <= 0)

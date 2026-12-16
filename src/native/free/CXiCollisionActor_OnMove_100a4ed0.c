@@ -555,8 +555,8 @@ E_100a502a:
         eax = (eax & 0xffffff00u) | xi_ld8(self + (1504));
 E_100a5034:
         d32 = xi_fr(pnx_fcw, sqrt((double)xi_ldf32(pnx_sp0 + (-144))));
-        if ((xi_fsw(d32, (double)(XI_GLOBAL(uint32_t, 0x1032df48u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u) goto L_100a505b;
-        eax = xi_fsw(d32, (double)(XI_GLOBAL(uint32_t, 0x1032df48u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        if ((xi_fsw(d32, (double)(XI_GLOBAL(float, 0x1032df48u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u) goto L_100a505b;
+        eax = xi_fsw(d32, (double)(XI_GLOBAL(float, 0x1032df48u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_100a5049:
         *out_eax = eax;
         *out_edx = xi_ld32(self + (0));
@@ -594,8 +594,8 @@ E_100a5077:
         eax = (eax & 0xffffff00u) | xi_ld8(self + (1505));
 E_100a5081:
         d39 = (double)xi_ldf32(self + (188));
-        if ((xi_fsw(d39, (double)(XI_GLOBAL(uint32_t, 0x10329cecu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u) goto L_100a50b8;
-        eax = xi_fsw(d39, (double)(XI_GLOBAL(uint32_t, 0x10329cecu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        if ((xi_fsw(d39, (double)(XI_GLOBAL(float, 0x10329cecu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u) goto L_100a50b8;
+        eax = xi_fsw(d39, (double)(XI_GLOBAL(float, 0x10329cecu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_100a5096:
         *out_eax = eax;
         *out_edx = xi_ld32(self + (0));
@@ -1011,7 +1011,7 @@ E_100a5194:
     ecx = t68;
     x0 = d69;
 E_100a5199:
-    d70 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x1032df44u)));
+    d70 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x1032df44u)));
     xi_st32(pnx_sp0 + (-192), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156))));
     xi_st32(pnx_sp0 + (-196), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
     xi_stf32(pnx_sp0 + (-144), (float)((float)(double)(float)d70));
@@ -1042,12 +1042,12 @@ E_100a51d5:
     eax = t73;
     x0 = d74;
 E_100a51f5:
-    if ((xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x10329a18u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(x0, (double)(XI_GLOBAL(float, 0x10329a18u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x10329a18u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(x0, (double)(XI_GLOBAL(float, 0x10329a18u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
         goto L_100a521c;
     }
-    eax = xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x10329a18u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+    eax = xi_fsw(x0, (double)(XI_GLOBAL(float, 0x10329a18u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
 E_100a5207:
     d75 = (double)xi_ldf32(pnx_sp0 + (-144));
     if ((xi_fsw(d75, x0, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
@@ -1063,13 +1063,13 @@ L_100a521e: ;
 E_100a521e:
     d76 = xi_fr(pnx_fcw, loc_90_f + (double)xi_ldf32(self + (244)));
     xi_stf32(self + (244), (float)((float)d76));
-    if ((xi_fsw(d76, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d76, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d76, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d76, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
     }
     else
     {
-        eax = xi_fsw(d76, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d76, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_100a523d:
         xi_st32(self + (244), (uint32_t)(0x3f800000u));
     }
@@ -1079,7 +1079,7 @@ E_100a5247:
         eax = (eax & 0xffffff00u) | xi_ld8(self + (1524));
 E_100a5251:
         d77 = (double)xi_ldf32(self + (244));
-        d78 = (double)(XI_GLOBAL(uint32_t, 0x1032df40u));
+        d78 = (double)(XI_GLOBAL(float, 0x1032df40u));
         xi_st8(self + (1524), (uint8_t)(1u));
         if ((xi_fsw(d77, d78, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
         {

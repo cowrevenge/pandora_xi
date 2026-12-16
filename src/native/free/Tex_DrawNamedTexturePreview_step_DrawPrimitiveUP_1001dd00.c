@@ -55,11 +55,11 @@ double d1;
     default: break;
     }
 E_1001dd00:
-    d1 = xi_fr(pnx_fcw, (double)arg_0x4 + (double)(XI_GLOBAL(uint32_t, 0x1032a344u)));
+    d1 = xi_fr(pnx_fcw, (double)arg_0x4 + (double)(XI_GLOBAL(float, 0x1032a344u)));
     xi_st32(pnx_sp0 + (-112), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(arg2));
     xi_stf32(pnx_sp0 + (-84), (float)((float)(double)(float)d1));
-    d2 = xi_fr(pnx_fcw, (double)arg_0x8 + (double)(XI_GLOBAL(uint32_t, 0x1032a344u)));
+    d2 = xi_fr(pnx_fcw, (double)arg_0x8 + (double)(XI_GLOBAL(float, 0x1032a344u)));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-104), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0x3f800000u));

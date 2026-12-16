@@ -33,7 +33,7 @@ L_1006d31d: ;
     ebx = 4u;
     edi = ebp + edx;
 L_1006d329: ;
-    d2 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d2 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(0u));
     ecx = edi;
     esi = 4u;

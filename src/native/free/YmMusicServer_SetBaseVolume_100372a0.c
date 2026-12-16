@@ -26,7 +26,7 @@ double d1;
         {
             esi = (XI_GLOBAL(uint32_t, 0x1046393cu));
             *out_edx = in_edx;
-            d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x103517f8u)) * (double)arg_0x4) * (double)(XI_GLOBAL(uint32_t, 0x1032a34cu)));
+            d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103517f8u)) * (double)arg_0x4) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
             xi_fpush(pnx_st, pnx_top, d1);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

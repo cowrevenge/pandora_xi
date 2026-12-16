@@ -26,27 +26,27 @@ double d1;
     double x2;
 ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebx));
-    d1 = (double)(float)(double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d1 = (double)(float)(double)(XI_GLOBAL(float, 0x103295d8u));
     xi_stf32(pnx_sp0 + (-12), (float)((float)d1));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebp));
-    d2 = (double)(float)(double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d2 = (double)(float)(double)(XI_GLOBAL(float, 0x103295d8u));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d2));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_esi));
-    d3 = (double)(float)(double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d3 = (double)(float)(double)(XI_GLOBAL(float, 0x103295d8u));
     xi_stf32(pnx_sp0 + (-4), (float)((float)d3));
     if ((int32_t)arg3 <= 0)
     {
-        x2 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
-        x1 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x2 = (double)(XI_GLOBAL(float, 0x103295d8u));
+        x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = arg2;
     }
     else
     {
-        x2 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
-        x1 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x2 = (double)(XI_GLOBAL(float, 0x103295d8u));
+        x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi));
         edx = arg2;
         esi = 0u;

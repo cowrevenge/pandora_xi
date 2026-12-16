@@ -152,9 +152,9 @@ L_100a4e1b: ;
             t15 = in_ecx;
             t16 = in_edx;
             d17 = (double)xi_ldf32(pnx_sp0 + (-172));
-            if ((xi_fsw(d17, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+            if ((xi_fsw(d17, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
             {
-                eax = xi_fsw(d17, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+                eax = xi_fsw(d17, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
                 edx = t16;
             }
             else

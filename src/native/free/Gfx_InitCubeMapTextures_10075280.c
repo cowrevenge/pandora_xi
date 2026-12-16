@@ -259,13 +259,13 @@ E_100753d3:
         xi_st32(pnx_sp0 + (-60), (uint32_t)(0x44u));
         t33 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
         t34 = xi_ld32(pnx_sp0 + (-36));
-        XI_GLOBAL(uint32_t, 0x103546f8u) = (float)(double)(int32_t)t34;
+        XI_GLOBAL(float, 0x103546f8u) = (float)(double)(int32_t)t34;
 ;
-        XI_GLOBAL(uint32_t, 0x103546f4u) = (float)(double)(int32_t)t34;
+        XI_GLOBAL(float, 0x103546f4u) = (float)(double)(int32_t)t34;
 ;
-        XI_GLOBAL(uint32_t, 0x103546e4u) = (float)(double)(int32_t)t34;
+        XI_GLOBAL(float, 0x103546e4u) = (float)(double)(int32_t)t34;
 ;
-        XI_GLOBAL(uint32_t, 0x103546ccu) = (float)(double)(int32_t)t34;
+        XI_GLOBAL(float, 0x103546ccu) = (float)(double)(int32_t)t34;
 ;
         t35 = xi_ld32(XI_PTR(unsigned char *, t33) + (3772));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(t35));

@@ -164,8 +164,8 @@ E_102cdcb5:
         edx = 0x80u;
 L_102cdcba: ;
 E_102cdcba:
-        d6 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) - xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x103cbfccu)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (512))));
-        d7 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x103cbfccu)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (512)));
+        d6 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) - xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103cbfccu)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (512))));
+        d7 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103cbfccu)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (512)));
         xi_stf32(XI_PTR(unsigned char *, eax) + (512), (uint32_t)((float)d6));
         d8 = xi_fr(pnx_fcw, d7 + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
         xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d8));

@@ -68,7 +68,7 @@ E_10064010:
     xi_st32(pnx_sp0 + (-84), (uint32_t)(4u));
     xi_st16(self + (68), (uint16_t)((uint16_t)(xi_ld16(self + (68)) + 1u)));
     t1 = xi_ld16(self + (68));
-    d2 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (24)) - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    d2 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (24)) - (double)(XI_GLOBAL(float, 0x1032961cu)));
     xi_stf32(self + (24), (float)((float)d2));
     t3 = (uint32_t)(int16_t)t1 * 0x24u;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t3));

@@ -48,7 +48,7 @@ L_10069f10: ;
         ecx = ((t3 | t5) & 0xffffff00u) | ((uint8_t)t5 == 0u & (uint8_t)t2);
         d6 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (3760)) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
         xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d6));
-        if ((xi_fsw(d6, (double)(XI_GLOBAL(uint32_t, 0x10329ce0u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
+        if ((xi_fsw(d6, (double)(XI_GLOBAL(float, 0x10329ce0u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
         {
             xi_st8(XI_PTR(unsigned char *, esi) + (256), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0))));
             edx = 0x100u;

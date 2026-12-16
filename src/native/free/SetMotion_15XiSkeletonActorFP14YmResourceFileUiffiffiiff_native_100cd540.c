@@ -494,7 +494,7 @@ E_100cd729:
 L_100cd740: ;
 E_100cd740:
     t43 = xi_ld8(pnx_sp0 + (-63));
-    d44 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x10) * (double)(XI_GLOBAL(uint32_t, 0x1032df40u)));
+    d44 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x10) * (double)(XI_GLOBAL(float, 0x1032df40u)));
     arg_0x8 = (uint32_t)(ebp);
     arg_0x10 = xi_as_u32((float)((float)d44));
     if ((uint8_t)t43 == 0u)

@@ -16,7 +16,7 @@ double d1;
     d2 = xi_fr(pnx_fcw, (double)arg_0x4 * xi_fr(pnx_fcw, d1 * d1));
     d3 = xi_fr(pnx_fcw, d1 * d1);
     d4 = xi_fr(pnx_fcw, d2 + d2);
-    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 - xi_fr(pnx_fcw, d3 + d3)) + (double)arg_0x4) * (double)arg_0x10) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 - xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(uint32_t, 0x10329d38u)))) + (double)(XI_GLOBAL(uint32_t, 0x1032961cu))) * (double)arg_0x8)) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(uint32_t, 0x10329d38u))) - d4) * (double)arg_0xc));
+    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 - xi_fr(pnx_fcw, d3 + d3)) + (double)arg_0x4) * (double)arg_0x10) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 - xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(float, 0x10329d38u)))) + (double)(XI_GLOBAL(float, 0x1032961cu))) * (double)arg_0x8)) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(float, 0x10329d38u))) - d4) * (double)arg_0xc));
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, d5 + xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 - d3) * (double)arg_0x14)));
     return;
 }

@@ -83,7 +83,7 @@ E_10044af1:
     }
 E_10044af7:
     d1 = (double)xi_ldf32(self + (276));
-    d2 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d2 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st8(self + (376), (uint8_t)(1u));
     if (d1 == d2)
     {
@@ -94,12 +94,12 @@ E_10044b15:
     t3 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (272)) - (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)));
     xi_stf32(self + (272), (float)((float)d4));
-    if (!(d4 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+    if (!(d4 < (double)(XI_GLOBAL(float, 0x1032961cu))))
     {
         edx = in_edx;
         goto L_10044ba2;
     }
-    eax = (t3 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+    eax = (t3 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
 E_10044b39:
     if (edi == 0u) goto L_10044b8c;
 E_10044b3d:
@@ -109,7 +109,7 @@ E_10044b3d:
     t5 = (uint32_t)(uintptr_t)((CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, edi, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t6 = machine_edx;
     d7 = (double)xi_ldf32(self + (272));
-    if (!(d7 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+    if (!(d7 < (double)(XI_GLOBAL(float, 0x1032961cu))))
     {
         edx = t6;
         goto L_10044ba2;

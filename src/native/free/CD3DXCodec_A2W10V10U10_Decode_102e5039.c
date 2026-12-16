@@ -55,7 +55,7 @@ E_102e5039:
         edx = arg_0xc;
         ebx = xi_ld32(self + (24)) + xi_ld32(self + (4184)) * 4u + xi_ld32(self + (4180)) * arg2 + xi_ld32(self + (4176)) * arg_0x4;
 E_102e506a:
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1032ac88u));
+        x0 = (double)(XI_GLOBAL(float, 0x1032ac88u));
 L_102e5072: ;
 E_102e5072:
         t1 = (uint16_t)(uint32_t)((int32_t)(uint32_t)(int16_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0)) >> 0x14u << 6u) >> 6u);
@@ -84,10 +84,10 @@ E_102e5072:
         {
             x1 = (double)(int32_t)arg_0xc;
 E_102e50d3:
-            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(uint32_t, 0x10345da4u)));
+            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102e50d9:
-        d11 = xi_fr(pnx_fcw, x1 * (double)(XI_GLOBAL(uint32_t, 0x1032a84cu)));
+        d11 = xi_fr(pnx_fcw, x1 * (double)(XI_GLOBAL(float, 0x1032a84cu)));
         xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)d11));
         if (eax + 4u < ebx)
         {

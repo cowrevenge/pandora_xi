@@ -17,7 +17,7 @@ double d3;
     t2 = machine_edx;
     d3 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t2;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(float, 0x1032a3f0u))));
     return t1;
     return 0u;
 }

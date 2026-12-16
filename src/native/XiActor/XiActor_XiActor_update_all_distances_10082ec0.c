@@ -29,9 +29,9 @@ L_10082ece: ;
         if (xi_ld16(XI_PTR(unsigned char *, esi) + (178)) == 0u)
         {
             d1 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (140));
-            if ((xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
+            if ((xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
             {
-                eax = xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
+                eax = xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
                 t5 = xi_ld8(XI_PTR(unsigned char *, esi) + (178));
                 xi_st8(XI_PTR(unsigned char *, esi) + (176), (uint8_t)(1u));
                 xi_st8(XI_PTR(unsigned char *, esi) + (178), (uint8_t)((uint8_t)(t5 | 1u)));

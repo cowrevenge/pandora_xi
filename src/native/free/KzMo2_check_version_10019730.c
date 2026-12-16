@@ -214,7 +214,7 @@ E_100197c4:
             {
 E_10019805:
                 t11 = xi_ld32(XI_PTRP(unsigned char *, ebx * 4u + esi * 4u + (uint32_t)(uintptr_t)(self) + 0x82u));
-                if (cow_bits2f(t11) != (double)(XI_GLOBAL(uint32_t, 0x1032a1a4u)))
+                if (cow_bits2f(t11) != (double)(XI_GLOBAL(float, 0x1032a1a4u)))
                 {
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 }
@@ -237,7 +237,7 @@ E_100197ce:
                     edx = ebp;
 L_100197d8: ;
 E_100197d8:
-                    if (cow_bits2f(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) == (double)(XI_GLOBAL(uint32_t, 0x1032a1a4u)))
+                    if (cow_bits2f(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) == (double)(XI_GLOBAL(float, 0x1032a1a4u)))
                     {
 E_100197ef:
                         xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(0xc0b00000u));
@@ -411,7 +411,7 @@ E_10019935:
     edx = (uint32_t)(uintptr_t)(eax * 4u + (uint32_t)(uintptr_t)(self) + 0x3au);
 L_1001993d: ;
 E_1001993d:
-            if (cow_bits2f(xi_ld32(XI_PTR(unsigned char *, edx) + (0))) != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_100199eb;
+            if (cow_bits2f(xi_ld32(XI_PTR(unsigned char *, edx) + (0))) != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_100199eb;
 E_10019958:
             if (ecx + 1u < ebp)
             {
@@ -446,7 +446,7 @@ E_1001999e:
     edx = (uint32_t)(uintptr_t)(eax * 4u + (uint32_t)(uintptr_t)(self) + 0x3au);
 L_100199a6: ;
 E_100199a6:
-            if (cow_bits2f(xi_ld32(XI_PTR(unsigned char *, edx) + (0))) != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_100199eb;
+            if (cow_bits2f(xi_ld32(XI_PTR(unsigned char *, edx) + (0))) != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_100199eb;
 E_100199bd:
             if (ecx + 1u < ebp)
             {
@@ -493,10 +493,10 @@ E_10019a1e:
 L_10019962: ;
 E_10019962:
     t29 = xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + loc_14 * 4u + 0x4eu));
-    if (cow_bits2f(t29) != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_100199eb;
+    if (cow_bits2f(t29) != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_100199eb;
     goto L_10019985;
 L_100199c7: ;
 E_100199c7:
-    if (cow_bits2f(eax) != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_100199eb;
+    if (cow_bits2f(eax) != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_100199eb;
     goto L_100199dc;
 }

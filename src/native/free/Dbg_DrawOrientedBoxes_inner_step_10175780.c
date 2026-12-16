@@ -72,7 +72,7 @@ L_10175842: ;
     ebp = 4u;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
 L_1017584d: ;
-    d4 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d4 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
     eax = edi;
     ecx = ebx;

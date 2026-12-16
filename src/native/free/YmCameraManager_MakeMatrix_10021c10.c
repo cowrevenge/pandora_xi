@@ -111,9 +111,9 @@ double d21;
     t19 = in_ecx;
     t20 = machine_edx;
     d21 = (double)xi_ldf32(self + (124));
-    if (d21 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d21 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t18 & 0xffff0000u) | (uint16_t)xi_fsw(d21, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t18 & 0xffff0000u) | (uint16_t)xi_fsw(d21, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     }
     else
     {

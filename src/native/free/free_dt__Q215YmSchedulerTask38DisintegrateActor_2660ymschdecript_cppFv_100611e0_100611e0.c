@@ -61,14 +61,14 @@ E_100611fc:
         t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (92))))(t3, t4);
         t7 = machine_edx;
         d8 = (double)xi_ldf32(self + (124));
-        if (d8 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+        if (d8 != (double)(XI_GLOBAL(float, 0x103295d8u)))
         {
-            eax = (t6 & 0xffff0000u) | (uint16_t)xi_fsw(d8, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+            eax = (t6 & 0xffff0000u) | (uint16_t)xi_fsw(d8, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
             edx = t7;
         }
         else
         {
-            eax = (t6 & 0xffff0000u) | (uint16_t)xi_fsw(d8, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+            eax = (t6 & 0xffff0000u) | (uint16_t)xi_fsw(d8, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
             edx = t7;
 E_1006121e:
             *out_eax = eax;

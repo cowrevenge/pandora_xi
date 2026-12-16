@@ -7,6 +7,7 @@
 #include "DynVB_Constructor_10043df0.h"
 #include "DynVB_Create_10043e50.h"
 #include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
 #include "DynVB_Unlock_100441a0.h"
 #include "Mem_AllocObject_10028640.h"
 #include "TexRef_ResolveByName_10075520.h"
@@ -181,7 +182,7 @@ L_1003e767: ;
             t16 = in_edx;
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t15));
             xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
-            d17 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)(int64_t)cow_i64(t15, 0u));
+            d17 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)(int64_t)cow_i64(t15, 0u));
             xi_stf32(pnx_sp0 + (-28), (float)((float)d17));
             *out_edx = t16;
             t18 = (CMoD3aRes_create_buffers_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u), &pnx_callee_eax), 0u);
@@ -189,7 +190,7 @@ L_1003e767: ;
             t20 = in_edx;
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t18));
             xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
-            d21 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)(int64_t)cow_i64(t18, 0u));
+            d21 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)(int64_t)cow_i64(t18, 0u));
             xi_stf32(pnx_sp0 + (-24), (float)((float)d21));
             eax = t18;
             ecx = t19;
@@ -236,7 +237,7 @@ L_1003e767: ;
     t27 = in_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(ebx));
     *out_edx = t27;
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10044010u)(ebx);
+    t28 = (DynVB_Reserve(XI_CAST(unsigned char *, ebx), ebx, ecx, &pnx_callee_ecx), 0u);
     t29 = in_edx;
     *out_edx = t29;
     t30 = DynVB_Lock(0u, XI_CAST(unsigned char *, edi), eax, ebx, edi, edi, edx, in_esi, ebx, edi, in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);

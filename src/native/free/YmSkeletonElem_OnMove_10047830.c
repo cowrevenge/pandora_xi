@@ -160,16 +160,16 @@ double d11;
         t10 = machine_edx;
         d11 = xi_fpop(pnx_st, pnx_top);
         d12 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (272)) - d11);
-        if (!(d12 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+        if (!(d12 < (double)(XI_GLOBAL(float, 0x1032961cu))))
         {
-            eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d12, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+            eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d12, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
             edx = t10;
             loc_4 = xi_ld32(pnx_sp0 + (-4));
             loc_8 = xi_ld32(pnx_sp0 + (-8));
         }
         else
         {
-            eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d12, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+            eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d12, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
             ecx = t9;
             edx = t10;
             *out_edx = edx;
@@ -177,7 +177,7 @@ double d11;
             t13 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
             t14 = machine_edx;
             d15 = xi_fpop(pnx_st, pnx_top);
-            d16 = xi_fr(pnx_fcw, d15 + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+            d16 = xi_fr(pnx_fcw, d15 + (double)(XI_GLOBAL(float, 0x1032961cu)));
             xi_stf32(self + (272), (float)((float)d16));
             eax = t13;
             edx = t14;

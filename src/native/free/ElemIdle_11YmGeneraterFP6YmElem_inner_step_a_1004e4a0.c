@@ -38,7 +38,7 @@ L_1004e4bf: ;
     return ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, t2), eax, eax, t2, in_fswx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return eax;
 L_1004e4ce: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

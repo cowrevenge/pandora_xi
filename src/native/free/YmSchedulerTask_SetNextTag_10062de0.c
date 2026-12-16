@@ -13,7 +13,7 @@ double d1;
         if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
         {
             d1 = (double)xi_ldf32(self + (160));
-            if (d1 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+            if (d1 != (double)(XI_GLOBAL(float, 0x103295d8u)))
             {
                 d2 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (152)) - (double)xi_ldf32(self + (160)));
                 xi_stf32(self + (152), (float)((float)d2));

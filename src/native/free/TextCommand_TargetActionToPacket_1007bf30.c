@@ -275,12 +275,12 @@ E_1007c08f:
     d11 = xi_fr(pnx_fcw, cow_bits2f(t7) - cow_bits2f(t10));
     d12 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (8)) - cow_bits2f(t9));
     d13 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d11 * d11) + xi_fr(pnx_fcw, d12 * d12)) + xi_fr(pnx_fcw, (double)(float)d8 * (double)(float)d8))));
-    if ((xi_fsw(d13, (XI_GLOBAL(uint32_t, 0x1032cf50u)), (*pnx_top), 2u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d13, (XI_GLOBAL(double, 0x1032cf50u)), (*pnx_top), 2u, in_fswx) & 0x4100u) != 0u)
     {
         loc_cc_f = (double)(float)d8;
         goto L_1007c13d;
     }
-    eax = xi_fsw(d13, (XI_GLOBAL(uint32_t, 0x1032cf50u)), (*pnx_top), 2u, in_fswx) & 0x4100u;
+    eax = xi_fsw(d13, (XI_GLOBAL(double, 0x1032cf50u)), (*pnx_top), 2u, in_fswx) & 0x4100u;
     ebx = (in_ebx & 0xffffff00u) | (uint8_t)arg4;
 L_1007c0ec: ;
 E_1007c0ec:

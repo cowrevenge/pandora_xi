@@ -56,7 +56,7 @@ double d4;
         ebx = t5;
         ebp = t9;
         arg_0x8 = (uint32_t)(edx);
-        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(uint32_t, 0x10329a18u))) - (double)(XI_GLOBAL(uint32_t, 0x1032a85cu)));
+        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(float, 0x10329a18u))) - (double)(XI_GLOBAL(float, 0x1032a85cu)));
     }
     else
     {
@@ -64,7 +64,7 @@ double d4;
         ebx = t5;
         ebp = t9;
         arg_0x8 = (uint32_t)(edx);
-        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(uint32_t, 0x10329a18u))) - (double)(XI_GLOBAL(uint32_t, 0x1032d42cu)));
+        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(float, 0x10329a18u))) - (double)(XI_GLOBAL(float, 0x1032d42cu)));
     }
     arg_0x8 = xi_as_u32((float)((float)x0));
     t10 = arg_0x8;

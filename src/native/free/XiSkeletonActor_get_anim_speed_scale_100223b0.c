@@ -12,10 +12,10 @@ uint32_t eax;
         goto L_100223c0;
     }
     eax = (in_eax & 0xffffff00u) | xi_ld8(self + (37));
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_100223c0: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)(uint8_t)eax * (double)(XI_GLOBAL(uint32_t, 0x10329a18u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)(uint8_t)eax * (double)(XI_GLOBAL(float, 0x10329a18u))));
     return (uint8_t)eax;
     return eax;
 }

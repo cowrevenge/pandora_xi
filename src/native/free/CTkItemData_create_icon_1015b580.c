@@ -66,7 +66,7 @@ double d11;
             d11 = (double)arg_0xc;
             xi_st32(pnx_sp0 + (-24), (uint32_t)(arg6));
             xi_st32(pnx_sp0 + (-28), (uint32_t)(arg4));
-            if (d11 != (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))
+            if (d11 != (double)(XI_GLOBAL(float, 0x1032961cu)))
             {
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(int16_t)arg2));

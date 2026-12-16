@@ -135,12 +135,12 @@ E_10081c14:
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (428))))((uint32_t)(uintptr_t)(self), 0x40a00000u);
     t15 = in_ecx;
     t16 = machine_edx;
-    d17 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x103581a0u)) * (double)(XI_GLOBAL(uint32_t, 0x1032cfdcu)));
+    d17 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103581a0u)) * (double)(XI_GLOBAL(float, 0x1032cfdcu)));
     *out_eax = xi_ld32(self + (0));
     t18 = xi_ld32(self + (0));
     t19 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (420))))((uint32_t)(uintptr_t)(self), cow_f2bits(d17)));
     t20 = in_ecx;
-    d21 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x103581a0u)) * (double)(XI_GLOBAL(uint32_t, 0x1032cfd8u)));
+    d21 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103581a0u)) * (double)(XI_GLOBAL(float, 0x1032cfd8u)));
     *out_edx = xi_ld32(self + (0));
     t22 = xi_ld32(self + (0));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t22) + (436))))((uint32_t)(uintptr_t)(self), cow_f2bits(d21));

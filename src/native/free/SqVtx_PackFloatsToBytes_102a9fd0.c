@@ -71,7 +71,7 @@ L_102aa024: ;
                 loc_10 = 0u;
 L_102aa040: ;
                 *out_edx = edx;
-                d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
+                d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)) * (double)(XI_GLOBAL(float, 0x10329a20u)));
                 xi_fpush(pnx_st, pnx_top, d4);
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-28)));
                 t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

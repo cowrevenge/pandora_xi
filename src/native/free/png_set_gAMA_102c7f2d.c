@@ -30,16 +30,16 @@ double d1;
         if (arg2 != 0u)
         {
             d1 = arg_0xc;
-            if ((xi_fsw(d1, (XI_GLOBAL(uint32_t, 0x103433d8u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
+            if ((xi_fsw(d1, (XI_GLOBAL(double, 0x103433d8u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
             {
-                eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(uint32_t, 0x103433d8u)), (*pnx_top), 0u, in_fswx);
+                eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(double, 0x103433d8u)), (*pnx_top), 0u, in_fswx);
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = in_edx;
                 x0 = arg_0xc;
             }
             else
             {
-                eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(uint32_t, 0x103433d8u)), (*pnx_top), 0u, in_fswx);
+                eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(double, 0x103433d8u)), (*pnx_top), 0u, in_fswx);
                 *out_eax = eax;
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
@@ -48,18 +48,18 @@ double d1;
                 eax = t2;
                 ecx = 0x103c9690u;
                 edx = t3;
-                x0 = (XI_GLOBAL(uint32_t, 0x103433d8u));
+                x0 = (XI_GLOBAL(double, 0x103433d8u));
             }
             xi_stf32(XI_PTR(unsigned char *, arg2) + (40), (uint32_t)((float)x0));
             *out_ecx = ecx;
             *out_edx = edx;
-            d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x10342dc0u)) * x0) + (XI_GLOBAL(uint32_t, 0x1032ab90u)));
+            d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x10342dc0u)) * x0) + (XI_GLOBAL(double, 0x1032ab90u)));
             xi_fpush(pnx_st, pnx_top, d4);
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
             t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t6 = in_ecx;
             t7 = machine_edx;
-            d8 = (XI_GLOBAL(uint32_t, 0x1032a108u));
+            d8 = (XI_GLOBAL(double, 0x1032a108u));
             xi_st32(XI_PTR(unsigned char *, arg2) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (8)) | 1u));
             xi_st32(XI_PTR(unsigned char *, arg2) + (252), (uint32_t)(t5));
             if (x0 == d8)

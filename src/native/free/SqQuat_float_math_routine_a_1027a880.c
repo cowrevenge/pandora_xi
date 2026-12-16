@@ -19,8 +19,8 @@ double d1;
     ;
     const double xin0 = xi_st(pnx_st, pnx_top, 0);
 
-    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTRP(unsigned char *, in_ebp * 4u + (uint32_t)(uintptr_t)(self))) + (double)xi_ldf32(XI_PTRP(unsigned char *, in_ebx * 4u + (uint32_t)(uintptr_t)(self)))) * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10329a08u)) / xin0));
-    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10329a08u)) / xin0);
+    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTRP(unsigned char *, in_ebp * 4u + (uint32_t)(uintptr_t)(self))) + (double)xi_ldf32(XI_PTRP(unsigned char *, in_ebx * 4u + (uint32_t)(uintptr_t)(self)))) * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329a08u)) / xin0));
+    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329a08u)) / xin0);
     xi_stf32(XI_PTR(unsigned char *, in_eax + in_esi * 4u), (uint32_t)((float)d1));
     t3 = xi_ld32(pnx_sp0 + (-4));
     d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + in_edi * 4u + in_edx * 0xcu)) + (double)xi_ldf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + in_edi * 0xcu + in_edx * 4u))) * d2);

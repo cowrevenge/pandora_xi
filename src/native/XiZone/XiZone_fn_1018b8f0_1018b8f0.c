@@ -58,12 +58,12 @@ double d3;
         edx = t6;
     }
     d8 = (double)(self->field_0x1d0);
-    if ((xi_fsw(d8, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d8, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
         x0 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(pnx_sp0 + (-4)));
         goto L_1018b953;
     }
-    eax = xi_fsw(d8, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+    eax = xi_fsw(d8, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
     x0 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(pnx_sp0 + (-4)));
     d9 = (double)(self->field_0x1d0);
     if (!(x0 < d9)) goto L_1018b959;

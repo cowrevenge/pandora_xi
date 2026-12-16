@@ -246,16 +246,16 @@ E_10083996:
                 edx = t27;
                 x0 = d28;
 E_100839a0:
-                if (!(x0 < (double)(XI_GLOBAL(uint32_t, 0x1032d3e0u))))
+                if (!(x0 < (double)(XI_GLOBAL(float, 0x1032d3e0u))))
                 {
-                    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x1032d3e0u)), (*pnx_top), 0u, in_fswx);
+                    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(float, 0x1032d3e0u)), (*pnx_top), 0u, in_fswx);
                     loc_78 = xi_ld32(pnx_sp0 + (-120));
                     loc_68_f = (double)xi_ldf32(pnx_sp0 + (-104));
                     loc_64 = xi_ld32(pnx_sp0 + (-100));
                 }
                 else
                 {
-                    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x1032d3e0u)), (*pnx_top), 0u, in_fswx);
+                    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(float, 0x1032d3e0u)), (*pnx_top), 0u, in_fswx);
 E_100839b0:
                     d29 = (double)xi_ldf32(pnx_sp0 + (-92));
                     d30 = (double)xi_ldf32(pnx_sp0 + (-76));

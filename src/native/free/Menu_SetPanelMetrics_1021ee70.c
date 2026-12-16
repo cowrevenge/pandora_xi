@@ -13,7 +13,7 @@ double d1;
     if ((XI_GLOBAL(uint32_t, 0x10666e84u)) != 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x10666e84u));
-        d1 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+        d1 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x10329a08u)));
         xi_st32(XI_PTR(unsigned char *, eax) + (52), (uint32_t)(arg1));
         xi_stf32(XI_PTR(unsigned char *, eax) + (56), (uint32_t)((float)d1));
         d2 = (double)arg_0x8;

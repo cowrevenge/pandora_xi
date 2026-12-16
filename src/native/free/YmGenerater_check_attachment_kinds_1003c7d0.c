@@ -88,14 +88,14 @@ double d13;
     if (!(xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) & 1u))
     {
         eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
+        x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
         goto L_1003c84c;
     }
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
-    x0 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
+    x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
     if ((uint8_t)ebx == 0u) goto L_1003c846;
     d13 = (double)arg_0x8;
-    if (d13 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_1003c846;
+    if (d13 == (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_1003c846;
 L_1003c842: ;
     x0 = (double)arg_0x8;
 L_1003c846: ;
@@ -105,9 +105,9 @@ L_1003c846: ;
 L_1003c84c: ;
     if ((uint8_t)ebx != 0u) goto L_1003c846;
     d14 = (double)arg_0x8;
-    if (d14 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_1003c842;
+    if (d14 != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_1003c842;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x10329a08u)));
     return eax;
     return eax;
 }

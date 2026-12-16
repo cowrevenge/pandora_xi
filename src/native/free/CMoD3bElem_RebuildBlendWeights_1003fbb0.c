@@ -69,9 +69,9 @@ E_1003fbcd:
     t1 = CMoD3bElem_wraps_GetGlobalByte(eax, in_ecx, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     t2 = machine_edx;
     d3 = xi_fpop(pnx_st, pnx_top);
-    if (d3 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d3 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d3, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d3, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         edx = t2;
         goto L_1003fc2a;
     }

@@ -59,7 +59,7 @@ E_102e4669:
         edx = arg_0xc;
         edi = xi_ld32(self + (24)) + xi_ld32(self + (4184)) * 4u + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
 E_102e469a:
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x10346180u));
+        x0 = (double)(XI_GLOBAL(float, 0x10346180u));
 L_102e46a7: ;
 E_102e46a7:
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0x3ffu;
@@ -73,7 +73,7 @@ E_102e46a7:
         {
             x1 = (double)(int32_t)arg_0xc;
 E_102e46b5:
-            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(uint32_t, 0x10345da4u)));
+            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102e46bb:
         xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
@@ -88,7 +88,7 @@ E_102e46bb:
         {
             x1 = (double)(int32_t)arg_0xc;
 E_102e46d0:
-            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(uint32_t, 0x10345da4u)));
+            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102e46d6:
         xi_stf32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
@@ -103,7 +103,7 @@ E_102e46d6:
         {
             x1 = (double)(int32_t)arg_0xc;
 E_102e46ec:
-            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(uint32_t, 0x10345da4u)));
+            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102e46f2:
         xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
@@ -118,10 +118,10 @@ E_102e46f2:
         {
             x1 = (double)(int32_t)arg_0xc;
 E_102e4706:
-            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(uint32_t, 0x10345da4u)));
+            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102e470c:
-        d9 = xi_fr(pnx_fcw, x1 * (double)(XI_GLOBAL(uint32_t, 0x1032a84cu)));
+        d9 = xi_fr(pnx_fcw, x1 * (double)(XI_GLOBAL(float, 0x1032a84cu)));
         xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)d9));
         if (eax + 4u < edi)
         {

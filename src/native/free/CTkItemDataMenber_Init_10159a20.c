@@ -123,7 +123,7 @@ double d16;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t20));
     t22 = arg_0x4;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t22));
-    d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t20 * (double)xi_ldf32(pnx_sp0 + (-8))) * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+    d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t20 * (double)xi_ldf32(pnx_sp0 + (-8))) * (double)(XI_GLOBAL(float, 0x10329a18u)));
     d24 = xi_fr(pnx_fcw, d23 * (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (0)));
     xi_stf32(XI_PTR(unsigned char *, t22) + (0), (uint32_t)((float)d24));
     d25 = xi_fr(pnx_fcw, d23 * (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (8)));

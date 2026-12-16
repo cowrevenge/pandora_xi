@@ -3,6 +3,7 @@
 #include "StAvatarRender_102501e0.h"
 #include "SqgxContext_Nop_10282650.h"
 #include "StAvatarRender_reset_global_helper_10283270.h"
+#include "StAvatar_DrawScene_10271810.h"
 #include "StAvatar_IsFlag20_10251980.h"
 #include "StAvatar_UpdateNodes_102502f0.h"
 #include "reset_g_sqgxRenderStateDirty_used_by_StAvatarRender_10281520.h"
@@ -140,7 +141,7 @@ double d35;
         t23 = in_ecx;
         t24 = machine_edx;
         *out_edx = t24;
-        t25 = ((uint32_t (*)(void))(uintptr_t)0x10271810u)();
+        t25 = (StAvatar_DrawScene(ecx, eax, edx), 0u);
         t26 = machine_edx;
         *out_edx = t26;
         t27 = (StAvatar_IsFlag20(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106693fcu))), &pnx_callee_eax), 0u);
@@ -164,7 +165,7 @@ double d35;
             t32 = (sqgxColor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
             t33 = in_ecx;
             t34 = machine_edx;
-            d35 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (64)) * (double)(XI_GLOBAL(uint32_t, 0x1033cd84u))));
+            d35 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (64)) * (double)(XI_GLOBAL(float, 0x1033cd84u))));
             xi_stf32(pnx_sp0 + (-24), (float)((float)d35));
             *out_ecx = t33;
             *out_edx = t34;

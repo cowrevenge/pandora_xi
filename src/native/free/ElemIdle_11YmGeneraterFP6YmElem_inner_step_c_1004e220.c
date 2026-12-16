@@ -16,9 +16,9 @@ double d1;
     uint32_t eax;
     uint32_t t3;
     d1 = (double)arg_0x4;
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_1004e23c;
     }
     xi_st8(self + (0), (uint8_t)(0u));

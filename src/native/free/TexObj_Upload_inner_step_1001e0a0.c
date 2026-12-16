@@ -150,8 +150,8 @@ E_1001e219:
 E_1001e1cb:
                 *out_ecx = ecx;
                 *out_edx = edx;
-                d14 = xi_fr(pnx_fcw, (double)(int32_t)loc_18 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032a34cu)) / xi_fr(pnx_fcw, sqrt((double)(int64_t)cow_i64(eax, 0u)))));
-                d15 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032a34cu)) / xi_fr(pnx_fcw, sqrt((double)(int64_t)cow_i64(eax, 0u))));
+                d14 = xi_fr(pnx_fcw, (double)(int32_t)loc_18 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032a34cu)) / xi_fr(pnx_fcw, sqrt((double)(int64_t)cow_i64(eax, 0u)))));
+                d15 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032a34cu)) / xi_fr(pnx_fcw, sqrt((double)(int64_t)cow_i64(eax, 0u))));
                 xi_fpush(pnx_st, pnx_top, d14);
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-84)));
                 t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
@@ -164,7 +164,7 @@ E_1001e1cb:
                 t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t21 = in_ecx;
                 t22 = in_edx;
-                d23 = xi_fr(pnx_fcw, d15 * (double)(XI_GLOBAL(uint32_t, 0x1032a348u)));
+                d23 = xi_fr(pnx_fcw, d15 * (double)(XI_GLOBAL(float, 0x1032a348u)));
                 xi_fpush(pnx_st, pnx_top, d23);
                 t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 ecx = 0x80u - t24;

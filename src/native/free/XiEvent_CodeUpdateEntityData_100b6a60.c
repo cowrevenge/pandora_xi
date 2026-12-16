@@ -182,7 +182,7 @@ L_100b6bcc: ;
     t23 = (uint32_t)(uintptr_t)((XiEvent_getwork(6u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t23));
     t24 = xi_ld32(pnx_sp0 + (-20));
-    d25 = xi_fr(pnx_fcw, (double)(int32_t)t23 * (double)(XI_GLOBAL(uint32_t, 0x1032a378u)));
+    d25 = xi_fr(pnx_fcw, (double)(int32_t)t23 * (double)(XI_GLOBAL(float, 0x1032a378u)));
     xi_stf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (608))) + (360), (uint32_t)((float)d25));
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));

@@ -316,8 +316,8 @@ E_10071298:
     edx = t2;
 E_100712a8:
     d3 = (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))) + (262156));
-    if ((xi_fsw(d3, (double)(XI_GLOBAL(uint32_t, 0x1032c8d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u) goto L_100712d5;
-    eax = xi_fsw(d3, (double)(XI_GLOBAL(uint32_t, 0x1032c8d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+    if ((xi_fsw(d3, (double)(XI_GLOBAL(float, 0x1032c8d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u) goto L_100712d5;
+    eax = xi_fsw(d3, (double)(XI_GLOBAL(float, 0x1032c8d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 L_100712c2: ;
 E_100712c2:
     esi = 4u;

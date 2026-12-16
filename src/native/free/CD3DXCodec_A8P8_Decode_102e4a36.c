@@ -53,7 +53,7 @@ L_102e4a68: ;
         t7 = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
         arg_0xc = (uint32_t)(t7);
         t8 = arg_0x4;
-        d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10329e94u)));
+        d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x10329e94u)));
         xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)d9));
         if (eax + 2u < t8)
         {

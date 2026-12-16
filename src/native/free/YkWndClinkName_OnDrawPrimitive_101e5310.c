@@ -130,7 +130,7 @@ L_101e541d: ;
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-48), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (0))));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x3f800000u));
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-56), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (0))));
-    d11 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edi) + (0)) * (double)(XI_GLOBAL(uint32_t, 0x1033976cu)));
+    d11 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edi) + (0)) * (double)(XI_GLOBAL(float, 0x1033976cu)));
     xi_stf32(pnx_sp0 + (-56), (float)((float)d11));
     t12 = (uint32_t)(int16_t)(xi_ld32(pnx_sp0 + (-6)) + 1u);
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t12));

@@ -51,12 +51,12 @@ E_102d8fa1:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (12));
-    if (!(d1 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x1032961cu))))
     {
         esi = arg_0x8;
         goto L_102d9002;
     }
-    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
     esi = arg_0x8;
 E_102d8fb9:
     *out_eax = eax;

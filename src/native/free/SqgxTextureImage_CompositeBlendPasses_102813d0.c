@@ -102,7 +102,7 @@ E_102813d0:
         edx = t11;
         esi = arg_0x4;
 E_1028140e:
-        d12 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)arg_0x8);
+        d12 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)arg_0x8);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
         arg_0x4 = xi_as_u32((float)((float)d12));
         edi = arg_0x4;

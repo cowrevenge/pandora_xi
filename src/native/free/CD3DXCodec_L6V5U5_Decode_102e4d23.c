@@ -37,7 +37,7 @@ double d4;
         edx = arg_0xc;
         edi = xi_ld32(self + (24)) + xi_ld32(self + (4184)) * 2u + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
         ebx = in_ebx;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1032a9f0u));
+        x0 = (double)(XI_GLOBAL(float, 0x1032a9f0u));
 L_102e4d5a: ;
         t1 = (uint32_t)(int8_t)(uint32_t)((int32_t)(uint32_t)(int8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (0)) << 3u) >> 3u);
         t2 = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
@@ -51,7 +51,7 @@ L_102e4d5a: ;
         xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)0.0));
         t6 = xi_ld16(XI_PTR(unsigned char *, eax) + (0)) >> 0xau;
         arg_0xc = (uint32_t)(t6);
-        d7 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10346178u)));
+        d7 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x10346178u)));
         xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)d7));
         if (eax + 2u < edi)
         {

@@ -145,7 +145,7 @@ E_100a2259:
     t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xfu, eax + 8u);
     t11 = in_ecx;
     t12 = in_edx;
-    d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (32)) * (double)(XI_GLOBAL(uint32_t, 0x1032d6c8u))) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (32)) * (double)(XI_GLOBAL(float, 0x1032d6c8u))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_st32(pnx_sp0 + (-536), (uint32_t)(t10));
     *out_ecx = t11;
     *out_edx = t12;

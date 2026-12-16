@@ -225,23 +225,23 @@ E_100b6589:
         t12 = in_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t11));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(4u));
-        d13 = xi_fr(pnx_fcw, (double)(int32_t)t11 * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
-        XI_GLOBAL(uint32_t, 0x10489920u) = (float)d13;
+        d13 = xi_fr(pnx_fcw, (double)(int32_t)t11 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
+        XI_GLOBAL(float, 0x10489920u) = (float)d13;
 ;
         *out_edx = t12;
     t14 = (uint32_t)(uintptr_t)((XiEvent_getwork(4u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         t15 = in_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t14));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(6u));
-        d16 = xi_fr(pnx_fcw, (double)(int32_t)t14 * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
-        XI_GLOBAL(uint32_t, 0x10489924u) = (float)d16;
+        d16 = xi_fr(pnx_fcw, (double)(int32_t)t14 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
+        XI_GLOBAL(float, 0x10489924u) = (float)d16;
 ;
     t17 = (uint32_t)(uintptr_t)((XiEvent_getwork(6u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t17));
         XI_GLOBAL(uint32_t, 0x1048992cu) = (uint32_t)(0x3f800000u);
 ;
-        d18 = xi_fr(pnx_fcw, (double)(int32_t)t17 * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
-        XI_GLOBAL(uint32_t, 0x10489928u) = (float)d18;
+        d18 = xi_fr(pnx_fcw, (double)(int32_t)t17 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
+        XI_GLOBAL(float, 0x10489928u) = (float)d18;
 ;
     }
 E_100b65f1:

@@ -52,7 +52,7 @@ double d8;
     esi = (arg1 & 3u) * 0x20u + (arg2 & 3u) * 4u + t6;
     edi = 0u;
 L_102e2d18: ;
-    d8 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi + (ecx & 3u) * 4u)) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi + arg_0xc + 0xcu)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u))));
+    d8 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi + (ecx & 3u) * 4u)) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi + arg_0xc + 0xcu)) * (double)(XI_GLOBAL(float, 0x10329a20u))));
     xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)((uint8_t)(uint32_t)xi_fist32(pnx_fcw, d8)));
     if (ecx + 1u < xi_ld32(self + (4184)))
     {

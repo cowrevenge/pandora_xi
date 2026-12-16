@@ -4,7 +4,7 @@
 
 uint32_t XiActor_GetDepthScale(uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return in_eax;
     return 0u;
 }

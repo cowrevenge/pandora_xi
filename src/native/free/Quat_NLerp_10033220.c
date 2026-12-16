@@ -34,9 +34,9 @@ double d1;
 ;
     d1 = (double)arg_0xc;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(in_esi));
-    if (d1 != (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))
+    if (d1 != (double)(XI_GLOBAL(float, 0x1032961cu)))
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
         ecx = arg_0x8;
         goto L_1003325e;
     }
@@ -51,7 +51,7 @@ double d1;
     return;
 L_1003325e: ;
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (8)) * (double)xi_ldf32(self + (8)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (4)) * (double)xi_ldf32(self + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) * (double)xi_ldf32(self + (0))));
-    if (!(d5 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d5 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
         t10 = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
@@ -65,7 +65,7 @@ L_1003325e: ;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         d6 = (double)(float)-(double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0));
         xi_stf32(pnx_sp0 + (-32), (float)((float)d6));
         d7 = (double)(float)-(double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (4));
@@ -76,7 +76,7 @@ L_1003325e: ;
         xi_stf32(pnx_sp0 + (-20), (float)((float)d9));
         edx = in_edx;
     }
-    d13 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)arg_0xc);
+    d13 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0xc);
     arg_0x8 = (float)((float)d13);
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-36)));
     (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, edx, &pnx_callee_eax), 0u);

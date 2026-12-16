@@ -281,7 +281,7 @@ L_10290c47: ;
     t16 = in_ecx;
     t17 = in_edx;
     d18 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (68));
-    if (!(d18 < (double)(XI_GLOBAL(uint32_t, 0x10340b74u))))
+    if (!(d18 < (double)(XI_GLOBAL(float, 0x10340b74u))))
     {
         ecx = t16;
         edx = t17;
@@ -374,17 +374,17 @@ L_10290d1b: ;
             ebp = ebp | 1u;
         }
         d28 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (68));
-        if ((xi_fsw(d28, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+        if ((xi_fsw(d28, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
         {
-            eax = xi_fsw(d28, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+            eax = xi_fsw(d28, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
         }
         else
         {
-            eax = xi_fsw(d28, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+            eax = xi_fsw(d28, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
             if (xi_ld8(XI_PTR(unsigned char *, esi) + (160)) & 1u)
             {
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(ecx));
-                d29 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (68)));
+                d29 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (68)));
                 xi_stf32(pnx_sp0 + (-36), (float)((float)d29));
                 *out_ecx = ecx;
                 *out_edx = edx;
@@ -452,7 +452,7 @@ L_10290d1b: ;
             ecx = t45;
             edx = t46;
             d47 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (68));
-            if (d47 < (double)(XI_GLOBAL(uint32_t, 0x10340b74u)))
+            if (d47 < (double)(XI_GLOBAL(float, 0x10340b74u)))
             {
                 t48 = xi_ld32(XI_PTR(unsigned char *, esi) + (120));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(t48));

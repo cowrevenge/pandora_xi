@@ -19,17 +19,17 @@ double d1;
     d2 = (double)(self->field_0x8);
     d3 = (double)(self->field_0xc);
     d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(self->field_0x0) * (double)(self->field_0x0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3));
-    if ((xi_fsw(d4, (XI_GLOBAL(uint32_t, 0x1032a108u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d4, (XI_GLOBAL(double, 0x1032a108u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d4, (XI_GLOBAL(uint32_t, 0x1032a108u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d4, (XI_GLOBAL(double, 0x1032a108u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
         x0 = d4;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
+        x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
     }
     else
     {
-        eax = xi_fsw(d4, (XI_GLOBAL(uint32_t, 0x1032a108u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d4, (XI_GLOBAL(double, 0x1032a108u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
         x0 = d4;
-        x0 = xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x1032a100u)) / xi_fr(pnx_fcw, sqrt(x0)));
+        x0 = xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1032a100u)) / xi_fr(pnx_fcw, sqrt(x0)));
     }
     d5 = xi_fr(pnx_fcw, x0 * (double)(self->field_0x0));
     self->field_0x0 = (float)((float)d5);

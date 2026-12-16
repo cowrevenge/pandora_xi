@@ -29,7 +29,7 @@ L_100699fe: ;
     xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(self + (0)));
     return eax;
 L_10069a04: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

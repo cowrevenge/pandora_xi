@@ -184,12 +184,12 @@ E_10082ce9:
         x0 = d21;
 E_10082d09:
         d23 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (140));
-        if (!(d23 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+        if (!(d23 < (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
-            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d23, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d23, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
             goto L_10082d24;
         }
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d23, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d23, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
 E_10082d1c:
         xi_stf32(pnx_sp0 + (-28), (float)((float)(double)(float)x0));
         edi = esi;

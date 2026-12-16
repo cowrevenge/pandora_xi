@@ -149,7 +149,7 @@ L_10018d70: ;
             xi_st32(pnx_sp0 + (-4), (uint32_t)(t19));
             *out_edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32));
             t20 = xi_ld16(XI_PTR(unsigned char *, esi) + (32));
-            d21 = xi_fr(pnx_fcw, (double)(int32_t)t18 - xi_fr(pnx_fcw, (double)(int32_t)t19 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));
+            d21 = xi_fr(pnx_fcw, (double)(int32_t)t18 - xi_fr(pnx_fcw, (double)(int32_t)t19 * (double)(XI_GLOBAL(float, 0x10329a08u))));
             xi_fpush(pnx_st, pnx_top, d21);
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
             t22 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

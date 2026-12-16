@@ -59,7 +59,7 @@ L_101248dc: ;
     t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     d8 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (112)) - (double)(int32_t)(uint32_t)(int16_t)t7);
     xi_stf32(self + (112), (float)((float)d8));
-    if (!(d8 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d8 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
         loc_4 = (uint32_t)(int16_t)t7;
         goto L_10124924;

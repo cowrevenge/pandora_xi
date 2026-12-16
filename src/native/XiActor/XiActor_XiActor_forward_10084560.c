@@ -17,7 +17,7 @@ uint32_t ecx;
     return XiActor_forward_inner_step(XI_CAST(unsigned char *, ecx), &pnx_callee_st, &pnx_callee_top, 0u);
     return 0u;
 L_1008456c: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return 0u;
     return 0u;
 }

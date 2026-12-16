@@ -9,10 +9,10 @@ uint32_t t1;
 
     t1 = XiSkeletonActor_fn_10087670();
     if ((uint8_t)t1 != 0u) goto L_100877a0;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return 0u;
 L_100877a0: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10480814u)) * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10480814u)) * (double)(XI_GLOBAL(float, 0x1032a22cu))));
     return 0u;
     return 0u;
 }

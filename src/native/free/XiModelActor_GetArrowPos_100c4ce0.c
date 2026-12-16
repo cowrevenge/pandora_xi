@@ -186,13 +186,13 @@ E_100c4ce0:
     t40 = (KO_MapLocation_fn_1000bd50((XI_GLOBAL(uint32_t, 0x1045666cu)), 0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (XI_GLOBAL(uint32_t, 0x1045666cu)), edx), 0u);
     t41 = machine_edx;
     d42 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
-    if (!(d42 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d42 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
-        eax = (t40 & 0xffff0000u) | (uint16_t)xi_fsw(d42, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t40 & 0xffff0000u) | (uint16_t)xi_fsw(d42, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         edx = t41;
         goto L_100c4e20;
     }
-    eax = (t40 & 0xffff0000u) | (uint16_t)xi_fsw(d42, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t40 & 0xffff0000u) | (uint16_t)xi_fsw(d42, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     edx = t41;
 E_100c4dfb:
     *out_eax = eax;

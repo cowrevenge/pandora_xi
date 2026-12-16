@@ -96,8 +96,8 @@ L_100c547a: ;
         eax = t12;
         edx = t13;
 L_100c549c: ;
-        d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10456da8u)) * (double)(XI_GLOBAL(uint32_t, 0x10329a34u)));
-        XI_GLOBAL(uint32_t, 0x10456da8u) = (float)d14;
+        d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10456da8u)) * (double)(XI_GLOBAL(float, 0x10329a34u)));
+        XI_GLOBAL(float, 0x10456da8u) = (float)d14;
 ;
     }
 L_100c54ae: ;

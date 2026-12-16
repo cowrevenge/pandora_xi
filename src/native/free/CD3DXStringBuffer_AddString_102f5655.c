@@ -67,10 +67,10 @@ L_102f5666: ;
     {
         esi = xi_ld32(self + (8));
         x0 = (double)(int32_t)xi_ld32(self + (8));
-        x0 = xi_fr(pnx_fcw, x0 + (double)(XI_GLOBAL(uint32_t, 0x10345da4u)));
+        x0 = xi_fr(pnx_fcw, x0 + (double)(XI_GLOBAL(float, 0x10345da4u)));
     }
     *out_edx = in_edx;
-    d2 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x1032a404u)));
+    d2 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x1032a404u)));
     xi_fpush(pnx_st, pnx_top, d2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
     t3 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);

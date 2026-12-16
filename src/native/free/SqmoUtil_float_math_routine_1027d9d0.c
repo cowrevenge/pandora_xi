@@ -3,6 +3,7 @@
 #include "SqmoUtil_float_math_routine_1027d9d0.h"
 #include "SqmoFrameChannel_in_file_sqmoMixerMotion_10294990.h"
 #include "SqmoKeyChannel_Create_102957d0.h"
+#include "chnBlendBuild_forward_helper_1028d9a0.h"
 #include "sqmoKeyChannelNew_10295c20.h"
 #include "sqmoMixerMotionAddInputMotion_10295740.h"
 #include "sqmoMixerMotionSetEntrySize_102956b0.h"
@@ -138,12 +139,12 @@ E_1027da17:
         if (ebx != eax)
         {
 E_1027da23:
-            x0 = (XI_GLOBAL(uint32_t, 0x1032a108u));
+            x0 = (XI_GLOBAL(double, 0x1032a108u));
         }
         else
         {
 E_1027da1b:
-            x0 = (XI_GLOBAL(uint32_t, 0x1032a100u));
+            x0 = (XI_GLOBAL(double, 0x1032a100u));
         }
 E_1027da29:
         xi_stf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, esi) + (48))), (uint32_t)((float)x0));
@@ -172,7 +173,7 @@ E_1027da41:
         loc_4 = t11;
     }
 E_1027da61:
-    d12 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+    d12 = (double)(XI_GLOBAL(float, 0x103295d8u));
     arg_0x8 = xi_as_u32((float)((float)d12));
     if ((int32_t)edi <= 0)
     {
@@ -225,7 +226,7 @@ E_1027dab4:
     t19 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d9a0u)(t19);
+    t20 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, t19), edx, t19), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     ecx = t21;

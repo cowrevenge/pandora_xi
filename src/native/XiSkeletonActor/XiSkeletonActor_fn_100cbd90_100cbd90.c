@@ -24,12 +24,12 @@ double d1;
         goto L_100cbdd2;
     }
     d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (140));
-    if ((xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
+    if ((xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
     {
-        eax = xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
+        eax = xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
         goto L_100cbdbc;
     }
-    eax = xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
+    eax = xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100cbde0u)(eax, arg1, in_edx); return;
 L_100cbdbc: ;

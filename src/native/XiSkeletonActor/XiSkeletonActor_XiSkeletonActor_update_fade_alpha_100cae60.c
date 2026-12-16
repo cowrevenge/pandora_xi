@@ -102,8 +102,8 @@ E_100caeb3:
 L_100caecb: ;
 E_100caecb:
     d6 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (2080));
-    if ((xi_fsw(d6, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u) goto L_100caf26;
-    eax = xi_fsw(d6, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
+    if ((xi_fsw(d6, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u) != 0u) goto L_100caf26;
+    eax = xi_fsw(d6, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
 E_100caee0:
     t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (2080));
     arg_0x4 = (uint32_t)(t7);
@@ -114,7 +114,7 @@ E_100caee0:
     d10 = xi_fpop(pnx_st, pnx_top);
     d11 = xi_fr(pnx_fcw, (double)arg_0x4 - d10);
     xi_stf32(XI_PTR(unsigned char *, esi) + (2080), (uint32_t)((float)d11));
-    if (!(d11 <= (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))) goto L_100caf26;
+    if (!(d11 <= (double)(XI_GLOBAL(float, 0x103295d8u)))) goto L_100caf26;
     edx = t9;
 E_100caf06:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (2076)) == 1u)

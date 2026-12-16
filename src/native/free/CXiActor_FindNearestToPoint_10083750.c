@@ -303,9 +303,9 @@ E_1008386b:
                                     eax = xi_fsw(d41, d42, (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_1008387c:
                                     d43 = (double)xi_ldf32(pnx_sp0 + (-84));
-                                    if ((xi_fsw(d43, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+                                    if ((xi_fsw(d43, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
                                     {
-                                        eax = xi_fsw(d43, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+                                        eax = xi_fsw(d43, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
                                         loc_74 = xi_ld32(pnx_sp0 + (-116));
                                         loc_7c = xi_ld32(pnx_sp0 + (-124));
                                     }

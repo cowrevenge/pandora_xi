@@ -22,7 +22,7 @@ double x0;
 L_1031b07f: ;
     xi_st8(XI_PTR(unsigned char *, in_ebp) + (-144), (uint8_t)(1u));
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, x0 + (XI_GLOBAL(uint32_t, 0x103d0994u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, x0 + (XI_GLOBAL(double, 0x103d0994u))));
     return in_eax;
     return 0u;
 }

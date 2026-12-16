@@ -159,7 +159,7 @@ L_100aa96f: ;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
             (vec3_scale_to((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x130u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), arg3), 0u);
             d37 = (double)arg_0x14;
-            d38 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+            d38 = (double)(XI_GLOBAL(float, 0x103295d8u));
             xi_st32(self + (320), (uint32_t)(arg4));
             if (d37 != d38)
             {
@@ -170,7 +170,7 @@ L_100aa96f: ;
             {
                 eax = (arg4 & 0xffff0000u) | (uint16_t)xi_fsw(d37, d38, (*pnx_top), 1u, in_fswx);
                 x0 = d37;
-                x0 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
+                x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
             }
             t39 = xi_ld8(self + (258));
             xi_stf32(self + (324), (float)((float)x0));

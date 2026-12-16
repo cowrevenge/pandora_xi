@@ -36,12 +36,12 @@ double d4;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d4));
-    if (d4 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d4 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_102afe5c;
     }
-    eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     ecx = t2;
     edx = t3;
     *out_eax = eax;

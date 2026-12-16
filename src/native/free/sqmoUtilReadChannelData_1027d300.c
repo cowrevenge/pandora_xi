@@ -151,7 +151,7 @@ L_1027d373: ;
         xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-100)));
         t12 = StAvatar_UpdateCameraFollow_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), &pnx_callee_st, &pnx_callee_top, 0u);
         d13 = xi_fpop(pnx_st, pnx_top);
-        if (d13 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+        if (d13 < (double)(XI_GLOBAL(float, 0x103295d8u)))
         {
             t14 = arg_0x4;
             d15 = (double)xi_ldf32(pnx_sp0 + (-32));

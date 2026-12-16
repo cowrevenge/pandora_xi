@@ -42,25 +42,25 @@ double d1;
     return 0x8876086cu;
 L_1000bf52: ;
     d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (64));
-    if (d1 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_1000bfc9;
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    if (d1 != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_1000bfc9;
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (68));
-    if (d2 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_1000bfc9;
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    if (d2 != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_1000bfc9;
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (72));
-    if (d3 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_1000bfc9;
+    if (d3 != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_1000bfc9;
     return 0x8876086cu;
 L_1000bf8f: ;
     d4 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (76));
-    if (!(d4 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(d4 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_1000bfac;
     }
     return 0x8876086cu;
 L_1000bfac: ;
     d5 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (92));
-    if (!(d5 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))) goto L_1000bfc9;
+    if (!(d5 < (double)(XI_GLOBAL(float, 0x103295d8u)))) goto L_1000bfc9;
     return 0x8876086cu;
 L_1000bfc9: ;
     xi_st32(pnx_sp0 + (-116), (uint32_t)(in_esi));

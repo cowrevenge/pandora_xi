@@ -20,7 +20,7 @@ double d1;
     double d6;
     uint32_t eax;
 ;
-    d1 = (XI_GLOBAL(uint32_t, 0x109fa3d0u));
+    d1 = (XI_GLOBAL(double, 0x109fa3d0u));
     xi_stf64(XI_PTR(unsigned char *, in_ebp) + (-24), (uint64_t)(d1));
     { /* movaps xmm1, xmm0 */ pnx_xmm[1] = pnx_xmm[0]; }
     { /* movaps xmm6, xmmword ptr [0x103ce8b0] */ uint32_t A = 0x103ce8b0u; pnx_xmm[6] = pnx_ld128(A); }

@@ -94,8 +94,8 @@ L_101f980b: ;
     edx = t19;
 L_101f9839: ;
 L_101f983c: ;
-    d20 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (8)) * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
-    d21 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (12)) * (double)(XI_GLOBAL(uint32_t, 0x1032a22cu)));
+    d20 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (8)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
+    d21 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (12)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
     if ((uint16_t)(-(xi_ld16(XI_PTR(unsigned char *, esi) + (2)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (2)))) != (uint16_t)arg2)
     {
         ecx = -(xi_ld16(XI_PTR(unsigned char *, esi) + (2)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (2)));

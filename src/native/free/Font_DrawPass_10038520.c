@@ -169,7 +169,7 @@ E_1003867d:
 E_1003868a:
             t17 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (1));
             xi_st32(pnx_sp0 + (-4), (uint32_t)(t17));
-            d18 = xi_fr(pnx_fcw, (double)(int32_t)t17 * (double)(XI_GLOBAL(uint32_t, 0x10329ce4u)));
+            d18 = xi_fr(pnx_fcw, (double)(int32_t)t17 * (double)(XI_GLOBAL(float, 0x10329ce4u)));
             xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d18));
             eax = eax + 2u;
         }

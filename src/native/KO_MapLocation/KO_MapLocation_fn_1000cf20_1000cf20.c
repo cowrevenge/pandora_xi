@@ -51,7 +51,7 @@ E_1000cf20:
         eax = (self->field_0x810);
         edx = t3;
 E_1000cf51:
-        d4 = (double)(float)-(double)(XI_GLOBAL(uint32_t, 0x1034ffa0u));
+        d4 = (double)(float)-(double)(XI_GLOBAL(float, 0x1034ffa0u));
         xi_stf32(pnx_sp0 + (-16), (float)((float)d4));
     }
     else

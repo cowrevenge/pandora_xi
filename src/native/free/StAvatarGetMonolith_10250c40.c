@@ -90,14 +90,14 @@ E_10250c59:
 E_10250c66:
     if (eax == 0u)
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1033cda0u));
+        x0 = (double)(XI_GLOBAL(float, 0x1033cda0u));
 E_10250c7b:
         arg_0xc = (uint32_t)(0x3f8ccccdu);
         esi = 0xffffffffu;
     }
     else
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1033cda0u));
+        x0 = (double)(XI_GLOBAL(float, 0x1033cda0u));
 E_10250c70:
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
         arg_0xc = (uint32_t)(t1);
@@ -170,14 +170,14 @@ E_10250cf0:
 E_10250cf2:
     if (eax == 0u)
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1033cb1cu));
+        x0 = (double)(XI_GLOBAL(float, 0x1033cb1cu));
 E_10250d07:
         arg_0xc = (uint32_t)(0xbf8ccccdu);
         esi = 0xffffffffu;
     }
     else
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x1033cb1cu));
+        x0 = (double)(XI_GLOBAL(float, 0x1033cb1cu));
 E_10250cfc:
         t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
         arg_0xc = (uint32_t)(t4);

@@ -10,9 +10,9 @@ uint32_t BSplineFunc(float arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10
 double d1;
     double d2;
     double d3;
-    d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)arg_0x4);
+    d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0x4);
     d2 = (double)arg_0x4;
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * (double)arg_0x4) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)arg_0xc) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)arg_0x8)) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * d2) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)arg_0x10));
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * (double)arg_0x4) + (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)arg_0xc) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) * (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)arg_0x8)) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * d2) * (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)arg_0x10));
     xi_fpush(pnx_st, pnx_top, d3);
     return 0u;
     return 0u;

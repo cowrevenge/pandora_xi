@@ -17,7 +17,7 @@ double d3;
     uint32_t t7;
     t1 = arg_0x4;
     t2 = (uint8_t)(t1 >> 0x10u);
-    d3 = (double)(XI_GLOBAL(uint32_t, 0x10329e94u));
+    d3 = (double)(XI_GLOBAL(float, 0x10329e94u));
     arg_0x4 = (uint32_t)(t2);
     t4 = (uint8_t)(t1 >> 8u);
     d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d3);

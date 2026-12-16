@@ -594,7 +594,7 @@ E_10204595:
     t59 = in_ecx;
     t60 = (uint32_t)((int32_t)((uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u))) - (uint32_t)((int32_t)(uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u))) >> 0x1fu)) >> 1u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t60));
-    d61 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1033b10cu)) * (double)(int32_t)t60) + (double)(int32_t)t60);
+    d61 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1033b10cu)) * (double)(int32_t)t60) + (double)(int32_t)t60);
     xi_fpush(pnx_st, pnx_top, d61);
     t62 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t62));

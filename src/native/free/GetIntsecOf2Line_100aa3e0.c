@@ -78,7 +78,7 @@ E_100aa3e0:
     t5 = in_ecx;
     t6 = in_edx;
     d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) * (double)xi_ldf32(pnx_sp0 + (-16))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-32)) * (double)xi_ldf32(pnx_sp0 + (-20)))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) * (double)xi_ldf32(pnx_sp0 + (-24))));
-    if (d7 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d7 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
         x0 = d7;
         goto L_100aa493;

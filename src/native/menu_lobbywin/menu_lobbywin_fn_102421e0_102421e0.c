@@ -361,12 +361,12 @@ E_102423ce:
 E_102423d3:
         if (ebx == 0u) goto L_10242415;
 E_102423d7:
-        d16 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10388778u)) + (double)(self->field_0xb48));
+        d16 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10388778u)) + (double)(self->field_0xb48));
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-68), (uint32_t)((XI_GLOBAL(uint32_t, 0x10388784u))));
         xi_stf32(pnx_sp0 + (-80), (float)((float)(double)(float)d16));
-        d17 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1038877cu)) + (double)(self->field_0xb4c));
+        d17 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1038877cu)) + (double)(self->field_0xb4c));
         xi_stf32(pnx_sp0 + (-76), (float)((float)(double)(float)d17));
-        d18 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10388780u)) + (double)(self->field_0xb50));
+        d18 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10388780u)) + (double)(self->field_0xb50));
         xi_stf32(pnx_sp0 + (-72), (float)((float)(double)(float)d18));
         loc_44 = (XI_GLOBAL(uint32_t, 0x10388784u));
         loc_50_f = (double)(float)d16;

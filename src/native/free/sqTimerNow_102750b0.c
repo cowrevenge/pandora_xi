@@ -117,7 +117,7 @@ E_10275115:
     q13 = (int64_t)(XI_GLOBAL(uint32_t, 0x1099cee0u));
     XI_GLOBAL(uint32_t, 0x1099cee8u) = (uint32_t)(t11);
 ;
-    d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10340b14u)) / (double)(int64_t)q13);
+    d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10340b14u)) / (double)(int64_t)q13);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t11 - t12));
     t15 = xi_ld32(pnx_sp0 + (-4));
     XI_GLOBAL(uint32_t, 0x1099ceecu) = (uint32_t)(t15);

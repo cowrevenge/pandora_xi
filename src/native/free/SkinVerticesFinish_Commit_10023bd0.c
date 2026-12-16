@@ -265,7 +265,7 @@ E_10023c8f:
             x0 = d14;
 E_10023c9e:
             d15 = (double)xi_ldf32(pnx_sp0 + (-60));
-            d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * d15) * (double)(XI_GLOBAL(uint32_t, 0x1032a3acu)));
+            d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * d15) * (double)(XI_GLOBAL(float, 0x1032a3acu)));
             if ((xi_fsw(x0, d16, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
             {
                 eax = xi_fsw(x0, d16, (*pnx_top), 0u, in_fswx) & 0x4100u;
@@ -388,7 +388,7 @@ E_10023d91:
             x0 = d32;
 E_10023da0:
             d33 = (double)xi_ldf32(pnx_sp0 + (-60));
-            d34 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d33 * d33) * (double)(XI_GLOBAL(uint32_t, 0x1032a3acu)));
+            d34 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d33 * d33) * (double)(XI_GLOBAL(float, 0x1032a3acu)));
             if ((xi_fsw(x0, d34, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
             {
 E_10023dbe:

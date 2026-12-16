@@ -22,12 +22,12 @@ double d1;
     uint32_t eax;
 
     d1 = (double)xi_ldf32(self + (124));
-    if (d1 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d1 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_10021af3;
     }
-    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     return (eax & 0xffffff00u) | 1u;
 L_10021af3: ;
     d2 = (double)xi_ldf32(self + (96));

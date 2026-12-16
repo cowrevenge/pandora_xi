@@ -25,10 +25,10 @@ uint32_t eax;
         zf = -eax == 0u;
     }
     if (!zf) goto L_101f75ee;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_101f75ee: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1033a7dcu)) / (double)(int32_t)arg_0x4));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1033a7dcu)) / (double)(int32_t)arg_0x4));
     return eax;
     return eax;
 }

@@ -117,7 +117,7 @@ double d14;
     if (t12 != 0u) goto L_102501a3;
     eax = t12;
     edx = t13;
-    d14 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)(XI_GLOBAL(uint32_t, 0x10329ce4u)));
+    d14 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)(XI_GLOBAL(float, 0x10329ce4u)));
     arg_0x4 = (float)((float)d14);
     d15 = (double)xi_ldf32(pnx_sp0 + (-4));
     d16 = (double)arg_0x4;
@@ -154,7 +154,7 @@ L_10250145: ;
         {
             eax = t20;
             edx = t21;
-            d22 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+            d22 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)(XI_GLOBAL(float, 0x1032961cu)));
             arg_0x4 = (float)((float)d22);
             d23 = (double)xi_ldf32(pnx_sp0 + (-4));
             d24 = (double)arg_0x4;

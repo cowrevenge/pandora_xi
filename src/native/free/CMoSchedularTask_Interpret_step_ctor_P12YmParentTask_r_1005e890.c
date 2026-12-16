@@ -58,7 +58,7 @@ double d7;
     xi_st8(self + (160), (uint8_t)(0u));
     xi_st8(self + (163), (uint8_t)(0u));
     xi_st32(self + (148), (uint32_t)(arg8));
-    d7 = xi_fr(pnx_fcw, (double)(int32_t)arg3 - (double)(XI_GLOBAL(uint32_t, 0x1047bf14u)));
+    d7 = xi_fr(pnx_fcw, (double)(int32_t)arg3 - (double)(XI_GLOBAL(float, 0x1047bf14u)));
     xi_stf32(self + (120), (float)((float)d7));
     if (xi_ld32(self + (116)) == 0u) goto L_1005e952;
     eax = xi_ld32(self + (116));

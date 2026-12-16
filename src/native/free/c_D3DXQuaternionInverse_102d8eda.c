@@ -38,7 +38,7 @@ double d1;
     t5 = arg_0x8;
     arg_0x8 = (float)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3)) + xi_fr(pnx_fcw, d4 * d4)));
     d6 = (double)arg_0x8;
-    if ((xi_fsw(d6, (double)(XI_GLOBAL(uint32_t, 0x10345db8u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
+    if ((xi_fsw(d6, (double)(XI_GLOBAL(float, 0x10345db8u)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
     {
         edx = t5;
         goto L_102d8f75;

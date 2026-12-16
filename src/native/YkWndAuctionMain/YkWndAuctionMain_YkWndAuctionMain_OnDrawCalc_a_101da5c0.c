@@ -60,9 +60,9 @@ E_101da5d0:
         d4 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (4)) - (double)(self->field_0x14));
         d5 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (12)) - (double)(self->field_0x1c));
         d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * d5) + xi_fr(pnx_fcw, d4 * d4));
-        if ((xi_fsw(d6, (double)(XI_GLOBAL(uint32_t, 0x103344b4u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+        if ((xi_fsw(d6, (double)(XI_GLOBAL(float, 0x103344b4u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
         {
-            eax = xi_fsw(d6, (double)(XI_GLOBAL(uint32_t, 0x103344b4u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+            eax = xi_fsw(d6, (double)(XI_GLOBAL(float, 0x103344b4u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
         }
         else
         {

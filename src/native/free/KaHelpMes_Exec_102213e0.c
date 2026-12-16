@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaHelpMes_Exec_102213e0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "KaHelpMes_char_width_10221770.h"
 #include "KaHelpMes_update_scroll_10220e90.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
@@ -112,7 +113,7 @@ unsigned af;
                 *out_ecx = t4;
                 *out_edx = t5;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-                t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10221770u)(t3);
+                t6 = KaHelpMes_char_width(t3, t3, eax, ecx);
                 t7 = in_ecx;
                 t8 = machine_edx;
                 *out_ecx = t7;
@@ -123,7 +124,7 @@ unsigned af;
                 t11 = machine_edx;
                 d12 = xi_fpop(pnx_st, pnx_top);
                 *out_ecx = t10;
-                d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 * (double)(XI_GLOBAL(uint32_t, 0x1032a1acu))) + (double)(int32_t)xi_ld32(self + (76)));
+                d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 * (double)(XI_GLOBAL(float, 0x1032a1acu))) + (double)(int32_t)xi_ld32(self + (76)));
                 xi_fpush(pnx_st, pnx_top, d13);
                 t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t15 = in_ecx;

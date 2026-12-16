@@ -9,7 +9,7 @@ uint32_t sqmoMixerMotion_Sample_inner_step(uint32_t arg1, uint32_t arg_0x8, doub
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     if ((int32_t)arg1 > 0) goto L_1027d10f;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_1027d10f: ;
     if ((int32_t)arg1 < (int32_t)arg_0x8)
@@ -17,7 +17,7 @@ L_1027d10f: ;
         eax = arg_0x8;
         goto L_1027d11e;
     }
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_1027d11e: ;
     arg_0x8 = (uint32_t)(eax - 1u);

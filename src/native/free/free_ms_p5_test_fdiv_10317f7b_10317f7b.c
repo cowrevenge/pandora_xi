@@ -16,8 +16,8 @@ double d1;
     default: break;
     }
 E_10317f7b:
-    d1 = xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x1034a2c8u)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(uint32_t, 0x1034a2c8u)) / (XI_GLOBAL(uint32_t, 0x1034a2d0u))) * (XI_GLOBAL(uint32_t, 0x1034a2d0u))));
-    if (!(d1 > (XI_GLOBAL(uint32_t, 0x1034a1e0u)))) goto L_10317fb5;
+    d1 = xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1034a2c8u)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1034a2c8u)) / (XI_GLOBAL(double, 0x1034a2d0u))) * (XI_GLOBAL(double, 0x1034a2d0u))));
+    if (!(d1 > (XI_GLOBAL(double, 0x1034a1e0u)))) goto L_10317fb5;
 E_10317fb0:
     return 1u;
 L_10317fb5: ;

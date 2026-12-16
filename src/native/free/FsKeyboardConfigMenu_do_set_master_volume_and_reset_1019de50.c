@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019de50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyboardConfigMenu_do_set_master_volume_and_reset_1019de50.h"
+#include "YmSoundElem_SetBaseVolume_10035e80.h"
 
 void FsKeyboardConfigMenu_do_set_master_volume_and_reset(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,7 +46,7 @@ L_1019de69: ;
     t7 = arg_0x8;
     arg_0x8 = (uint32_t)(t6);
     xi_st32(self + (40), (uint32_t)(t6));
-    d8 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+    d8 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(float, 0x10329a18u)));
     arg_0x8 = xi_as_u32((float)((float)d8));
     *out_eax = t6;
     *out_ecx = (uint32_t)(uintptr_t)(self);
@@ -61,7 +65,7 @@ L_1019de69: ;
     *out_ecx = t13;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035e80u)(t15);
+    t16 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, t15), 0u, 0u, 0u, t15, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t17 = in_ecx;
     t18 = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));

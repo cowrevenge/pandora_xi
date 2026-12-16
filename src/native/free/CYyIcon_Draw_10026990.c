@@ -110,8 +110,8 @@ E_10026a07:
         t7 = arg_0x10;
         arg_0x10 = (uint32_t)(t6);
         arg_0xc = (float)((float)(double)(int32_t)t7);
-        d8 = xi_fr(pnx_fcw, (double)(int32_t)arg2 - (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
-        d9 = xi_fr(pnx_fcw, (double)(int32_t)arg1 - (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+        d8 = xi_fr(pnx_fcw, (double)(int32_t)arg2 - (double)(XI_GLOBAL(float, 0x10329a08u)));
+        d9 = xi_fr(pnx_fcw, (double)(int32_t)arg1 - (double)(XI_GLOBAL(float, 0x10329a08u)));
         t10 = arg_0x10;
         arg_0x10 = xi_as_u32((float)((float)d8));
         t11 = arg_0x10;

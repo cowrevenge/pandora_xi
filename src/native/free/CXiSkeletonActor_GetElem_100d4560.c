@@ -336,7 +336,7 @@ E_100d4772:
     edx = t45;
     x0 = d46;
 E_100d477c:
-    if (!(x0 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+    if (!(x0 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
 E_100d47cf:
         *out_edx = edx;
@@ -350,10 +350,10 @@ E_100d47cf:
     }
     else
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
 E_100d4789:
         d47 = (double)xi_ldf32(self + (1884));
-        if (!(d47 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+        if (!(d47 < (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
 E_100d47c7:
             x0 = (double)xi_ldf32(self + (1884));
@@ -373,9 +373,9 @@ E_100d479c:
             edx = t50;
             x0 = d51;
 E_100d47a6:
-            if (!(x0 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
+            if (!(x0 < (double)(XI_GLOBAL(float, 0x103295d8u))))
             {
-                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
 E_100d47bb:
                 *out_edx = xi_ld32(self + (0));
                 t52 = xi_ld32(self + (0));

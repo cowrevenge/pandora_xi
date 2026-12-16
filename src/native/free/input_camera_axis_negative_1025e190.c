@@ -60,12 +60,12 @@ E_1025e199:
     t5 = in_ecx;
     t6 = machine_edx;
     d7 = xi_fpop(pnx_st, pnx_top);
-    if (d7 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d7 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t4 & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t4 & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_1025e1f0;
     }
-    eax = (t4 & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t4 & 0xffff0000u) | (uint16_t)xi_fsw(d7, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     ecx = t5;
     edx = t6;
 E_1025e1b2:
@@ -76,12 +76,12 @@ E_1025e1b2:
     t9 = in_ecx;
     t10 = machine_edx;
     d11 = xi_fpop(pnx_st, pnx_top);
-    if (d11 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d11 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d11, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d11, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_1025e1f0;
     }
-    eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d11, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t8 & 0xffff0000u) | (uint16_t)xi_fsw(d11, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     ecx = t9;
     edx = t10;
 E_1025e1cb:
@@ -94,15 +94,15 @@ E_1025e1cb:
     }
     eax = t12;
 E_1025e1e2:
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_1025e1e9: ;
 E_1025e1e9:
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_1025e1f0: ;
 E_1025e1f0:
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
     return eax;
 }

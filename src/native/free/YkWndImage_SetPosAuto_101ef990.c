@@ -51,13 +51,13 @@ double d10;
     t7 = xi_ld16(self + (110));
     d8 = xi_fr(pnx_fcw, (double)(int32_t)t2 + (double)xi_as_f32(arg_0x8));
     arg_0x8 = xi_as_u32((float)((float)d8));
-    d9 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)t6 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_ldf32(self + (88)))) + (double)xi_ldf32(self + (40))) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) + (double)(int32_t)(uint32_t)(int16_t)t7));
-    d10 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)t4 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_ldf32(self + (88)))) + (double)xi_ldf32(self + (36))) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) + (double)(int32_t)(uint32_t)(int16_t)t3));
+    d9 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)t6 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_ldf32(self + (88)))) + (double)xi_ldf32(self + (40))) + (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)(int32_t)(uint32_t)(int16_t)t7));
+    d10 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)t4 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_ldf32(self + (88)))) + (double)xi_ldf32(self + (36))) + (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)(int32_t)(uint32_t)(int16_t)t3));
     d11 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 * d9) + xi_fr(pnx_fcw, d10 * d10));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t12 = CTkInputCtrl_fn_10014cf0((uint32_t)(int16_t)t3, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     d13 = xi_fpop(pnx_st, pnx_top);
-    d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)(XI_GLOBAL(uint32_t, 0x10329a34u)));
+    d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)(XI_GLOBAL(float, 0x10329a34u)));
     if ((xi_fsw(d14, d11, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
     {
         loc_4_f = d11;

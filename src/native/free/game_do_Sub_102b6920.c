@@ -300,7 +300,7 @@ E_102b6a59:
         t16 = SqVec_Dot(t10, esi, &pnx_callee_st, &pnx_callee_top, 0u);
         t17 = in_edx;
         d18 = xi_fpop(pnx_st, pnx_top);
-        d19 = xi_fr(pnx_fcw, d18 + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+        d19 = xi_fr(pnx_fcw, d18 + (double)(XI_GLOBAL(float, 0x1032961cu)));
         xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72))));
         xi_st32(pnx_sp0 + (-204), (uint32_t)(ebx));
         t20 = xi_ld32(pnx_sp0 + (-140));
@@ -335,7 +335,7 @@ E_102b6ae7:
         d30 = (double)xi_ldf32(pnx_sp0 + (-128));
         xi_st32(pnx_sp0 + (-160), (uint32_t)(ebx));
         d31 = xi_fr(pnx_fcw, d30 * d30);
-        d32 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / xi_fr(pnx_fcw, xi_fr(pnx_fcw, d31 + xi_fr(pnx_fcw, d29 * d29)) + xi_fr(pnx_fcw, d28 * d28)));
+        d32 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / xi_fr(pnx_fcw, xi_fr(pnx_fcw, d31 + xi_fr(pnx_fcw, d29 * d29)) + xi_fr(pnx_fcw, d28 * d28)));
         xi_stf32(pnx_sp0 + (-140), (float)((float)(double)(float)d32));
         d33 = (double)(float)xi_fr(pnx_fcw, (double)(float)d32 * d31);
         xi_stf32(pnx_sp0 + (-116), (float)((float)d33));

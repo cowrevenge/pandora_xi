@@ -24,13 +24,13 @@ double d1;
         eax = arg_0x8;
         ecx = 0u;
         edx = arg_0x8 - 1u;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
         eax = arg_0x8;
         edx = arg_0x8 - 1u;
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
         ecx = 0u;
 L_10293878: ;
         d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1 + ecx * 4u));

@@ -254,7 +254,7 @@ L_102cbcd9: ;
 L_102cbd50: ;
     ecx = 4u;
 L_102cbd55: ;
-    d30 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (2048))) * (double)(XI_GLOBAL(uint32_t, 0x10343d7cu)));
+    d30 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (2048))) * (double)(XI_GLOBAL(float, 0x10343d7cu)));
     d31 = (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (2048));
     xi_stf32(XI_PTR(unsigned char *, eax) + (2048), (uint32_t)((float)d30));
     d32 = xi_fr(pnx_fcw, d31 + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));

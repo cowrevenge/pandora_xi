@@ -4,7 +4,7 @@
 
 uint32_t CXiSkeletonActor_GetWalkSpeed(unsigned char *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)xi_ldf32(self + (152)) * (double)(XI_GLOBAL(uint32_t, 0x1032a84cu))));
+xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)xi_ldf32(self + (152)) * (double)(XI_GLOBAL(float, 0x1032a84cu))));
     return in_eax;
     return 0u;
 }

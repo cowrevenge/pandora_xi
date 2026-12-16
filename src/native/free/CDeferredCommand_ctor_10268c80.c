@@ -93,7 +93,7 @@ E_10268c80:
     t3 = in_ecx;
     t4 = machine_edx;
     xi_st32(self + (72), (uint32_t)(0u));
-    d5 = xi_fr(pnx_fcw, arg_0x14 * (XI_GLOBAL(uint32_t, 0x10340ad0u)));
+    d5 = xi_fr(pnx_fcw, arg_0x14 * (XI_GLOBAL(double, 0x10340ad0u)));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(2u));
     xi_st32(self + (76), (uint32_t)(0x80004004u));
     xi_st32(self + (0), (uint32_t)(0x10340af4u));

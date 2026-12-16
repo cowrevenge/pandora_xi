@@ -23,7 +23,7 @@ double d1;
     uint32_t t7;
 ;
     d1 = arg_0x8;
-    if ((XI_GLOBAL(uint32_t, 0x1032a108u)) != d1) goto L_102679c9;
+    if ((XI_GLOBAL(double, 0x1032a108u)) != d1) goto L_102679c9;
     return 0x80070057u;
 L_102679c9: ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));

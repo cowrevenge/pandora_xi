@@ -82,7 +82,7 @@ double d10;
         t13 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t13));
         *out_edx = t12;
-        d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - d10) * (double)(int32_t)t11) - (double)(XI_GLOBAL(uint32_t, 0x1032a698u))) - (double)(int32_t)t12) + (double)(int32_t)t13);
+        d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - d10) * (double)(int32_t)t11) - (double)(XI_GLOBAL(float, 0x1032a698u))) - (double)(int32_t)t12) + (double)(int32_t)t13);
         xi_fpush(pnx_st, pnx_top, d14);
         t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t16 = machine_edx;

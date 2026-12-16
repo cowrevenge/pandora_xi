@@ -269,7 +269,7 @@ E_1004e80d:
             }
 E_1004e81d:
             *out_edx = edx;
-            d14 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)) + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+            d14 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)) + (double)(XI_GLOBAL(float, 0x1032961cu)));
             xi_fpush(pnx_st, pnx_top, d14);
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 

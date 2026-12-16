@@ -358,7 +358,7 @@ E_1003cf58:
                 {
                     esi = esi * 0x10u + 0x20u;
 E_1003cfc3:
-                    d57 = (double)(XI_GLOBAL(uint32_t, 0x1032a3dcu));
+                    d57 = (double)(XI_GLOBAL(float, 0x1032a3dcu));
                     xi_stf32(XI_PTR(unsigned char *, esi + xi_ld32(self + (196)) + 4u), (uint32_t)((float)d57));
                     loc_24 = xi_ld32(pnx_sp0 + (-36));
                     loc_28 = xi_ld32(pnx_sp0 + (-40));
@@ -369,7 +369,7 @@ E_1003cfc3:
                 {
                     esi = esi * 0x10u + 0x20u;
 E_1003cfb1:
-                    d56 = (double)(XI_GLOBAL(uint32_t, 0x1032ab40u));
+                    d56 = (double)(XI_GLOBAL(float, 0x1032ab40u));
                     xi_stf32(XI_PTR(unsigned char *, esi + xi_ld32(self + (196)) + 4u), (uint32_t)((float)d56));
                     loc_24 = xi_ld32(pnx_sp0 + (-36));
                     loc_28 = xi_ld32(pnx_sp0 + (-40));

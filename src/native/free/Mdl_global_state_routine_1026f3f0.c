@@ -24,7 +24,7 @@ double d1;
 L_1026f408: ;
         if ((xi_ld8(XI_PTR(unsigned char *, ecx + edx)) & 0x20u) != 0u)
         {
-            d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx + edx + 0xa0u)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)));
+            d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx + edx + 0xa0u)) * (double)(XI_GLOBAL(float, 0x1032a3f0u)));
             xi_stf32(XI_PTR(unsigned char *, ecx + edx + 0xa0u), (uint32_t)((float)d1));
             eax = eax + 1u;
             ecx = (XI_GLOBAL(uint32_t, 0x1099aedcu));

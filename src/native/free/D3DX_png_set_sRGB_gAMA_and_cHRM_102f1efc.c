@@ -46,6 +46,7 @@ E_102f1f0b:
             *out_eax = in_eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+
     t1 = (uint32_t)(uintptr_t)(D3DX_png_set_sRGB((uint32_t)(uintptr_t)(self), arg1, arg2, arg3, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx, &pnx_callee_edx));
             t2 = in_ecx;
             t3 = machine_edx;
@@ -56,7 +57,7 @@ E_102f1f19:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-            (D3DX_png_set_gAMA(arg1, arg2, cow_dlo((XI_GLOBAL(uint32_t, 0x10343428u)))), 0u);
+            (D3DX_png_set_gAMA(arg1, arg2, cow_dlo((XI_GLOBAL(double, 0x10343428u)))), 0u);
             t4 = machine_edx;
             edx = t4;
 E_102f1f30: ;

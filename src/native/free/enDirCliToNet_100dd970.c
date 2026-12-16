@@ -20,7 +20,7 @@ double d4;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * (double)(XI_GLOBAL(uint32_t, 0x1032a344u))) * (double)(XI_GLOBAL(uint32_t, 0x10331814u))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * (double)(XI_GLOBAL(float, 0x1032a344u))) * (double)(XI_GLOBAL(float, 0x10331814u))));
     free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

@@ -141,11 +141,11 @@ E_10317446:
 E_1031744b:
         if (xi_ld8(XI_PTR(unsigned char *, esi) + (0)) != 0x2du)
         {
-            x0 = (XI_GLOBAL(uint32_t, 0x103d2fecu));
+            x0 = (XI_GLOBAL(double, 0x103d2fecu));
         }
         else
         {
-            x0 = (XI_GLOBAL(uint32_t, 0x103d2fecu));
+            x0 = (XI_GLOBAL(double, 0x103d2fecu));
 E_10317456:
             x0 = -x0;
         }

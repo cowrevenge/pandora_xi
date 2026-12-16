@@ -669,12 +669,12 @@ E_1007722f:
     t94 = KaCompass_SearchNearestYell(0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-324)), eax, ecx, edi, esi, in_fswx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t95 = machine_edx;
     d96 = xi_fpop(pnx_st, pnx_top);
-    if (d96 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d96 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
         ebp = 0u;
         goto L_100778c1;
     }
-    eax = (t94 & 0xffff0000u) | (uint16_t)xi_fsw(d96, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t94 & 0xffff0000u) | (uint16_t)xi_fsw(d96, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     edx = t95;
 E_10077252:
     t97 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-324))) + (116));

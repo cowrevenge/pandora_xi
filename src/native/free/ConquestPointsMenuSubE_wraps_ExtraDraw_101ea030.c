@@ -29,7 +29,7 @@ double d1;
     else
     {
         ecx = xi_ld32(self + (44));
-        d1 = (double)(float)xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
+        d1 = (double)(float)xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(float, 0x10329a18u)));
         t2 = (uint32_t)(int16_t)arg2 + 2u;
         t3 = (uint32_t)(int16_t)arg1 + 1u;
         *out_eax = t2;

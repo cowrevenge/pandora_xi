@@ -32,7 +32,7 @@ uint32_t eax;
         esi = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
         goto L_100d4b3e;
     }
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
     return eax;
 L_100d4b3e: ;
     *out_edx = edx;
@@ -70,7 +70,7 @@ L_100d4b80: ;
     return eax;
 L_100d4b84: ;
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
-    x0 = (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u));
+    x0 = (double)(XI_GLOBAL(float, 0x1032a3a0u));
 L_100d4b8a: ;
     xi_fpush(pnx_st, pnx_top, x0);
     return eax;

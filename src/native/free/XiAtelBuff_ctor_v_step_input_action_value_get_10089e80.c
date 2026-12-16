@@ -26,15 +26,15 @@ double d2;
     x0 = d2;
     if (eax != 1u) goto L_10089ed2;
     eax = eax - 1u;
-    if (x0 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_10089ebd;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
+    if (x0 == (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_10089ebd;
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_10089ebd: ;
     xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)(0u));
     xi_fpush(pnx_st, pnx_top, x0);
     return eax;
 L_10089ec1: ;
-    if (x0 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (x0 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
         xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)((uint8_t)((uint8_t)ecx + 1u)));
     }

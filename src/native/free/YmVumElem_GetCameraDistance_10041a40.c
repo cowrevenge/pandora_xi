@@ -35,12 +35,12 @@ E_10041a40:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     if (xi_ld32(self + (260)) == 0u)
     {
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
         eax = xi_ld32(self + (260));
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x103295d8u));
+        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
 E_10041a56:
         if (xi_ld8(self + (377)) == 0u)
         {

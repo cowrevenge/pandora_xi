@@ -170,15 +170,15 @@ E_1025087a:
         edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
 E_102508b0:
         d14 = (double)xi_ldf32(XI_PTR(unsigned char *, 0x10389338u + eax * 4u));
-        if (!(d14 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+        if (!(d14 < (double)(XI_GLOBAL(float, 0x1032961cu))))
         {
-            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
 E_102508cd:
             ecx = xi_ld32(XI_PTR(unsigned char *, 0x103895a8u + ecx * 4u));
         }
         else
         {
-            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+            eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
 E_102508c4:
             ecx = xi_ld32(XI_PTR(unsigned char *, 0x103895c8u + ecx * 4u));
         }
@@ -290,15 +290,15 @@ E_10250929:
             edx = t28;
 E_1025095f:
             d29 = (double)xi_ldf32(XI_PTR(unsigned char *, 0x10389338u + eax * 4u));
-            if (!(d29 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))
+            if (!(d29 < (double)(XI_GLOBAL(float, 0x1032961cu))))
             {
-                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d29, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d29, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
 E_1025097c:
                 ecx = xi_ld32(XI_PTR(unsigned char *, 0x103895a8u + ecx * 4u));
             }
             else
             {
-                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d29, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+                eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d29, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
 E_10250973:
                 ecx = xi_ld32(XI_PTR(unsigned char *, 0x103895c8u + ecx * 4u));
             }

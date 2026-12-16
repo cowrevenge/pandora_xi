@@ -90,27 +90,27 @@ E_10159ba0:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-    if (d15 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d15 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (t13 & 0xffff0000u) | (uint16_t)xi_fsw(d15, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (t13 & 0xffff0000u) | (uint16_t)xi_fsw(d15, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_10159c4f;
     }
-    eax = (t13 & 0xffff0000u) | (uint16_t)xi_fsw(d15, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (t13 & 0xffff0000u) | (uint16_t)xi_fsw(d15, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
     loc_1c_f = (double)(float)d14;
 E_10159c0e:
     d16 = (double)xi_ldf32(pnx_sp0 + (-20));
-    if (d16 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+    if (d16 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d16, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d16, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         goto L_10159c4f;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d16, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d16, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
 E_10159c1f:
     d17 = (double)xi_ldf32(pnx_sp0 + (-32));
-    if (d17 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_10159c41;
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d17, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+    if (d17 != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_10159c41;
+    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d17, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
 E_10159c30:
-    if (loc_1c_f == (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_10159c6d;
+    if (loc_1c_f == (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_10159c6d;
 L_10159c41: ;
 E_10159c41:
     t18 = xi_ld32(pnx_sp0 + (-32));

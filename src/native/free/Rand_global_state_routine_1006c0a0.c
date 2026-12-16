@@ -15,7 +15,7 @@ uint32_t eax;
         goto L_1006c0b0;
     }
     eax = arg_0x4;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x10329a08u)));
     return eax;
 L_1006c0b0: ;
     if (eax != 8u) goto L_1006c0c2;

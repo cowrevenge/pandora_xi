@@ -173,9 +173,9 @@ L_1009849f: ;
                     ebp = (in_ebp & 0xffff0000u) | t18;
                 }
                 d30 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-24)) + (double)xi_ldf32(pnx_sp0 + (-28))) + (double)xi_ldf32(pnx_sp0 + (-32)));
-                if (d30 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
+                if (d30 != (double)(XI_GLOBAL(float, 0x103295d8u)))
                 {
-                    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+                    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
                     if ((XI_GLOBAL(uint8_t, 0x10482f18u)) == 0u)
                     {
                         t31 = xi_ld32(self + (120));

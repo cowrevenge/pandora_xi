@@ -33,7 +33,7 @@ double d5;
     t4 = in_ecx;
     xi_st32(pnx_sp0 + (-264), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-260), (uint32_t)(0u));
-    d5 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t3, 0u) * (double)(XI_GLOBAL(uint32_t, 0x10329a38u)));
+    d5 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t3, 0u) * (double)(XI_GLOBAL(float, 0x10329a38u)));
     xi_stf64(pnx_sp0 + (-272), (double)(d5));
     xi_st32(pnx_sp0 + (-276), (uint32_t)(0x1034ffbcu));
     xi_st32(pnx_sp0 + (-280), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));

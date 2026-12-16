@@ -47,7 +47,7 @@ E_102e51ec:
         edx = arg_0xc;
         esi = xi_ld32(self + (24)) + xi_ld32(self + (4184)) * 4u + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
 E_102e5219:
-        x0 = (double)(XI_GLOBAL(uint32_t, 0x10329e9cu));
+        x0 = (double)(XI_GLOBAL(float, 0x10329e9cu));
 L_102e5220: ;
 E_102e5220:
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
@@ -60,7 +60,7 @@ E_102e5220:
         {
             x1 = (double)(int32_t)arg_0xc;
 E_102e5232:
-            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(uint32_t, 0x10345da4u)));
+            x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102e5238:
         xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
