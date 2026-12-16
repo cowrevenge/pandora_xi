@@ -4,21 +4,21 @@
 
 ## Pandora XI: 98.5% native, 2.3% judged gold on the 32-bit judge (497 gold of 1,715 judged there), pass rate 29.0% (gold / judged). 484 of that gold survived the sabotage control on that judge.
 
-x64 DLL: LINKED (27,531 objects) | x64 errors 1 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 1 | measured by full build (all 21,280 units on disk)
+x64 DLL: LINKED (28,516 objects) | x64 errors 1 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 1 | measured by full build (all 21,280 units on disk)
 
 ```
-native   ####################  98.5%  21,181 / 21,505 functions
+native   ####################  98.5%  21,184 / 21,505 functions
 judged   #...................   2.3%  497 / 21,505  (32-bit judge; 1,715 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 21,181 | 98.5% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 21,184 | 98.5% |
 | of which judged gold (x64 backlog store) | 4,851 | 22.9% |
 | compiled x64, not judged yet | 16,428 | 76.4% |
 | judged, failed (vendor lift is the reference) | 7,564 | 35.2% |
-| still vendor lift, not native yet | 324 | 1.5% |
+| still vendor lift, not native yet | 321 | 1.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 | | |
 | :-- | --: |
@@ -46,20 +46,20 @@ Classes offset-free / total: 0 / 514
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 99 still guest-shaped and listed) | 21,280 |
+| Units on disk (generated, incl. 96 still guest-shaped and listed) | 21,280 |
 | Registry entries (what nativeize shipped) | 21,280 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,369 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 423,356 |
+| HAZARDS.csv rows | 441,719 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 205: the raw-call decline is a helper-SPELLING gap. Rule written, seven arms passed, then reverted because the release did not reach a caller fixed point when headers changed. Tree is at the pass-204 commit; the rule and control are kept in build/ with a named reopen condition. | group taken: pnx_frame / makes_calls x fault, continued. Of 838 failed rows in the fault cells, 180 (21%) still carry a raw host call ((uint32_t (*)(...))(uintptr_t)0xX)(...), and for 129 every target is already a native unit. Mechanism from the harness: [recomp] FATAL at 00000000: indirect call/jump to an address with no translation, booked as fault 0/-1073741819 @00000000 with A clean. | rule changed: build/patch_undercall205.py: admit the bare spellings cdecl/stdcall to pass 91's under-supply delegation (bounded by len(_hdr) <= OVERSUPPLY_MAX; PNX_UNDERCALL205=0 restores the old set). Cause is vocabulary: OVERSUPPLY_HELPERS is spelled cow_cdecl/cow_stdcall while these sites arrive as cdecl/stdcall, so fill_reg_tail - which can name the missing positions - never ran. Decline evidence came from instrumenting a COPY of the station at the decision site, because the rollback there deletes the explaining sentence. SHIPPED? No: reverted. | +0 native, +2 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 2
+Last pass: pass 206: the release reaches a fixed point for header changes, the raw-call rule lands, and a new station rule stops a re-render from renaming an installed unit. The fault first-mismatch group is walled with evidence. | group taken: Phase 3, pnx_frame / makes_calls x fault - CLOSED to notes/WALL.md this pass (three fixes in a row under 20 gold). Cells: makes_calls x fault 389, pnx_frame x fault 326, x87 x fault 95, raw_call x fault 58 = 868 of the 1,109 failed rows. | rule changed: two rules, both in this pass. (1) build/patch_dangling206.py: build/reship_184.py now unions dangling-include rows into the rounds queue and iterates to a fixed point (round cap 20), which was the named reopen condition of pass 205; control build/dangtest206.py PASS on five arms. (2) build/patch_namestable206.py: a RE-RENDER must not rename an installed unit - reuse the name the entry already publishes when its registry record is self-consistent, fail closed otherwise; PNX_NAMESTABLE206=0 restores the old derivation; control build/control_namestable206.py PASS on five arms (OFF reproduces the doubled name, a row with no record falls through). Then build/patch_undercall205.py released: bare cdecl/stdcall admitted to the under-supply delegation. | +0 native, +11 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 2
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
