@@ -39,6 +39,55 @@ PROVER = os.path.join('tools', 'cow', 'ghidra', 'lift_proof.py')
 VENDOR_WORKING = os.environ.get(
     'COW_VENDOR_WORKING', r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything')
 
+
+def verdict_fingerprint_220(entry):
+    """sha1 over the files a 32-bit verdict for ENTRY was produced from. STUB mode included.
+
+    This is the answer to 'which bytes proved this row'. It reads the SAME files the prover is given:
+    native_files_for(entry) is the shipping resolver (unit .c, its header), and the shim is the one assemble()
+    writes into JUDGE_SRC. A missing file contributes the literal NONE, so the fingerprint always exists and a
+    missing input is itself recorded rather than silently ignored.
+    """
+    h = hashlib.sha1()
+    h.update(b'fp220 stub=' + (b'1' if REF_STUBS else b'0'))
+    try:
+        files = native_files_for(entry)
+    except Exception:                                          # noqa: BLE001 - fail OPEN here, a hash is not a gate
+        files = []
+    for p in sorted(set(files)):
+        h.update(os.path.basename(p).encode('utf-8'))
+        h.update(b'\0')
+        try:
+            with open(p, 'rb') as fh:
+                h.update(fh.read())
+        except Exception:                                      # noqa: BLE001
+            h.update(b'NONE')
+        h.update(b'\0')
+    shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % entry)
+    h.update(b'shim\0')
+    try:
+        with open(shim, 'rb') as fh:
+            h.update(fh.read())
+    except Exception:                                          # noqa: BLE001
+        h.update(b'NONE')
+    return h.hexdigest()[:16]
+
+
+def x86_scratch_220():
+    """PASS 220: the NAMES of the 32-bit prover scratch (chunk tag + relative build directory).
+
+    They used to be literals inside judge_x86, so only one 32-bit judge could run at a time and every probe had
+    to stop the standing drain. An environment override lets a second process - the composition check, a
+    single-row measurement - work in its own directory. THE DEFAULT IS THE WORDS THAT WERE THERE, so with no
+    environment set the drain's path is the path it has always had.
+    """
+    tag = (os.environ.get('PNX_X86_TAG') or 'pnx32').strip() or 'pnx32'
+    rel = (os.environ.get('PNX_X86_BUILD') or '').strip()
+    if not rel:
+        rel = os.path.join('build', 'lift_pnx32_x86') if tag == 'pnx32' \
+            else os.path.join('build', 'lift_%s_x86' % tag)
+    return tag, rel
+
 # PHASE 1: reference stubs. In the JUDGE BUILD ONLY, every call the unit under test makes to another native unit is
 # answered by a stub that runs the vendor's PROVEN version through the vendor's own call helpers, so a failing
 # callee can no longer fail its callers and the judge queue can run in any order. The stubs live in THIS file's
@@ -716,12 +765,13 @@ def judge_x86(entries):
 
     os.environ['COW_LIFT_EXTRA_SRCS'] = extra_srcs_env(_extras)
     os.environ['COW_LIFT_SRC'] = TREE
-    os.environ['COW_LIFT_TAG'] = 'pnx32'
+    _x220_tag, _x220_build = x86_scratch_220()
+    os.environ['COW_LIFT_TAG'] = _x220_tag
     # architecture-tagged, on purpose: the prover caches an object under BUILD_DIR/<subdir>/<hash of the
     # SOURCE TEXT>/, so the target architecture never enters the key. A 32-bit run reusing objects a 64-bit
     # run left at the same hash links x64 code into an /MACHINE:X86 image and dies with LNK1112 - which is
     # what it did until this directory was named for the architecture it builds for.
-    os.environ['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnx32_x86')
+    os.environ['COW_LIFT_BUILD'] = _x220_build
     for p in (os.path.join(VENDOR_WORKING, 'tools'),
               os.path.join(VENDOR_WORKING, 'tools', 'cow'),
               os.path.join(VENDOR_WORKING, 'tools', 'cow', 'ghidra')):
@@ -737,7 +787,7 @@ def judge_x86(entries):
 
     # lift_proof reads COW_LIFT_BUILD at import time, and in a long-lived process (this one, or the judge
     # loop) it may already be imported - so set the attribute too, not just the environment.
-    LP.BUILD_DIR = os.path.join(VENDOR_WORKING, 'build', 'lift_pnx32_x86')
+    LP.BUILD_DIR = os.path.join(VENDOR_WORKING, _x220_build)
     # NOT msvc_env('x86'): that is vcvarsall x86, whose cl.exe is a 32-BIT process, and the 57,000-line
     # translated files in generated/all die in it with C1002 'compiler is out of heap space in pass 2' at
     # /O2 (observed on funcs_051.c). amd64_x86 is the 64-bit HOST that EMITS x86: same target, same
@@ -808,7 +858,7 @@ def judge_x86(entries):
     # only, so the define comes out by swapping the imported function in THIS process for one that
     # compiles the same sources the flat way, into a directory named for the configuration.
     def _image_objs_flat(env):
-        objdir = os.path.join(VENDOR_WORKING, 'build', 'lift_pnx32_x86', 'img')
+        objdir = os.path.join(VENDOR_WORKING, _x220_build, 'img')
         os.makedirs(objdir, exist_ok=True)
         # the cache identity, as theirs is: the flags AND the two headers whose code is inlined into
         # every object. Drop either and a stale generation keeps serving a build that quietly lacks the

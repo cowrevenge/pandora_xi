@@ -15,7 +15,10 @@ Differences from the queue:
     this is the number the README headline reports
 
 Pools: XPOOL=todo (default) = rows with no verdict on EITHER judge (never judged), oldest-first by entry;
-XPOOL=changed = rows whose unit bytes differ from the verdict's `src` sha; XPOOL=<file.json> = a JSON list.
+XPOOL=changed = every installed row (re-ask every byte); XPOOL=<file.json> = a JSON list.
+XPOOL=stale (PASS 220) = every GOLD row whose recorded fingerprint is missing or no longer matches the unit,
+header and shim it was judged from. That promise is what this file always claimed and never kept: `src` is
+the constant 'native-x86', not a hash, so no verdict ever noticed that the bytes had moved.
 """
 import importlib.util
 import json
@@ -69,6 +72,20 @@ def units_on_disk():
 
 def pool(have):
     mode = os.environ.get('XPOOL', 'todo')
+    if mode == 'stale':
+        # PASS 220: the goal is that judged gold is the REAL number. A gold row whose bytes moved since it was
+        # proved is not a claim about this tree, so ask it again. The fingerprint comes from the shipping judge
+        # (tools/judge_native.py), not from a copy of its logic here - a probe that re-implements the solver is
+        # how inert rules got shipped in passes 146 and 154.
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import judge_native as _J
+        want = [e for e, v in sorted((have or {}).items())
+                if (v or {}).get('tier') == 'gold'
+                and v.get('fp') != _J.verdict_fingerprint_220(e)]
+        gold_all = sum(1 for v in (have or {}).values() if (v or {}).get('tier') == 'gold')
+        print('  stale: %d of %d gold rows have no current fingerprint - asking them first'
+              % (len(want), gold_all), flush=True)
+        return want
     if mode.endswith('.json') and os.path.isfile(os.path.join(HERE, mode)):
         rows = sorted(json.load(open(os.path.join(HERE, mode), encoding='utf-8')))
         # filter by what the store already holds. The file is a PLAN, not a queue position: without this a
@@ -165,6 +182,14 @@ def main():
         for e in batch:
             r = v.get(e) or {'tier': 'error', 'why': 'queue_missing'}
             r['src'] = 'native-x86'
+            # PASS 220: say WHICH BYTES this verdict was proved on. `src` is a constant, so without this the
+            # store cannot tell a gold row of this tree from a gold row of a tree that no longer exists.
+            try:
+                r['fp'] = JN.verdict_fingerprint_220(e)
+            except Exception as exc:                          # noqa: BLE001 - provenance must not lose a verdict
+                print('  fp(%s) failed %r' % (e, exc), flush=True)
+                r['fp'] = None
+            r['ts'] = time.strftime('%Y-%m-%dT%H:%M:%S%z')
             cur[e] = r
         gold = [e for e in batch if (cur.get(e) or {}).get('tier') == 'gold']
         prev = json.load(open(MIRROR, encoding='utf-8')) if os.path.isfile(MIRROR) else {}

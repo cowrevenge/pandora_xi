@@ -1,0 +1,32 @@
+Pass 220 step 1: judged gold now says which bytes it was proved on, and a probe no longer stops the drain
+
+Group: Phase 3, and the goal line 'make judged gold the real number'.
+
+MEASURED FIRST (build/calib220.py, the drain's own configuration, six stored-gold rows re-judged one row per
+call): five reproduce tier/why/blocks/clean EXACTLY; 10002c00 comes back fail / memory / clean=139 against a
+stored gold / clean=100. The reason is not a unit and not my probe - the counted store's only provenance field
+is src, and that is the CONSTANT 'native-x86'. A row booked before pass 207 re-rendered 1,627 units keeps
+counting as gold although the bytes that proved it are gone. The file always promised the check (its own docstring
+says XPOOL=changed compares bytes to the verdict src sha) and never kept it.
+
+SHIPPED (three patches, all reversible with --revert, all with a known answer inside the apply gate):
+ - build/patch_fp220.py: tools/judge_native.py gains verdict_fingerprint_220(entry), sha1 over the installed unit
+   .c, the header it includes, the generated shim, and the stub arm. Known answer: stable across calls, and it
+   CHANGES when the stub arm flips. (My first version passed py_compile and died at runtime - hashing a str; the
+   known-answer leg is what caught it.)
+ - build/patch_queue32_fp220.py: the standing drain books fp + ts with every verdict and gains XPOOL=stale, which
+   re-asks every GOLD row whose fingerprint is missing or moved. Running now: 632 of 632 gold rows have no current
+   fingerprint, so the whole gold set is being re-proved against the tree we have.
+ - build/patch_status220.py: the board adds 'gold rows re-proved against the bytes on disk this run', counted
+   fresh, and prints NOT MEASURED while no row carries a fingerprint - the board spec's rule, not an old value.
+
+ALSO SHIPPED (the machinery that let the drain keep running): build/patch_tag220.py gives judge_x86 an
+x86_scratch_220() for the prover tag and build directory. Before it, only one 32-bit judge could run at a time and
+every measurement stopped the drain, against 'the 32-bit drain has to run continuously'. The first version only
+overrode the two os.environ lines and was INERT (LP.BUILD_DIR is set from a literal after the import); the smoke
+test build/smoke220.py proved the override now fires - the probe wrote its own lift_pnx32smoke220_x86 while the
+drain's directory kept moving. Defaults are the words that were there, so the drain's path is unchanged.
+
+Board: 98.5% native, 2.9% judged gold on the 32-bit judge (632 gold of 2,269 judged), pass rate 27.9%, 619
+control-trusted; x64 0 errors, x86 0 errors, pointer-width 0; groups in notes/WALL.md 4. The gold movement is the
+drain, not these patches.

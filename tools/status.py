@@ -563,6 +563,29 @@ def render(m):
     ap('| 32-bit judge (build/judge/verdicts_x86.json): gold | %s |' % n(len(_g32)))
     ap('| of those, survived the sabotage control on THAT judge | %s |' % n(len(_t32)))
     ap('| rows judged on the 32-bit judge so far | %s |' % n(len(_x86)))
+    # PASS 220: judged gold is only a claim about THIS tree if the bytes that produced it still exist.
+    # The store's `src` is the constant 'native-x86', so the fingerprint the drain now records is the only
+    # provenance there is. Counted fresh from the store and the files; NOT MEASURED when no row has one yet.
+    _fp_now = None
+    try:
+        import judge_native as _JN220
+        _fp_now = getattr(_JN220, 'verdict_fingerprint_220', None)
+    except Exception:                                           # noqa: BLE001 - the board degrades, never lies
+        _fp_now = None
+    if _fp_now is None or not any((v or {}).get('fp') for v in _x86.values()):
+        ap('| gold rows re-proved against the bytes on disk this run | NOT MEASURED |')
+    else:
+        _cur220 = 0
+        for _e220, _v220 in _x86.items():
+            if not isinstance(_v220, dict) or _v220.get('tier') != 'gold':
+                continue
+            try:
+                if _v220.get('fp') and _v220.get('fp') == _fp_now(_e220):
+                    _cur220 += 1
+            except Exception:                                   # noqa: BLE001 - an unreadable row is not current
+                pass
+        ap('| gold rows re-proved against the bytes on disk this run | %s of %s |'
+           % (n(_cur220), n(len(_g32))))
     _b189 = os.path.join(ROOT, 'build', 'board189.json')
     if os.path.exists(_b189):
         try:
