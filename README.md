@@ -2,13 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 2.3% judged gold on the 32-bit judge (497 gold of 1,715 judged there), pass rate 29.0% (gold / judged). 484 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 2.5% judged gold on the 32-bit judge (534 gold of 1,867 judged there), pass rate 28.6% (gold / judged). 521 of that gold survived the sabotage control on that judge.
 
-x64 DLL: LINKED (28,517 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
+Measured at commit e138f840, 2026-12-16 19:18 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+
+x64 DLL: LINKED (28,575 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,184 / 21,505 functions
-judged   #...................   2.3%  497 / 21,505  (32-bit judge; 1,715 rows judged there)
+judged   #...................   2.5%  534 / 21,505  (32-bit judge; 1,867 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,23 +27,23 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 497 |
-| of those, survived the sabotage control on THAT judge | 484 |
-| rows judged on the 32-bit judge so far | 1,715 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 534 |
+| of those, survived the sabotage control on THAT judge | 521 |
+| rows judged on the 32-bit judge so far | 1,867 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
-| raw call (a unit that still calls a constant address is not native) | 5,219 |
+| raw call (a unit that still calls a constant address is not native) | 5,216 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 1,715 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame       0 units       0 gold       0 judged there     n/a
-  makes calls to another unit by name        16,061 units     497 gold   1,579 judged there   31.5%
-  calls through a raw address                 5,219 units       0 gold     136 judged there    0.0%
-  has pnx_frame                               9,962 units       2 gold     607 judged there    0.3%
-  x87                                         1,790 units      18 gold     193 judged there    9.3%
+unit texts on disk this run; gold and judged are the 32-bit judge, 1,867 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,020 units     443 gold     528 judged there   83.9%
+  makes calls to another unit by name         8,587 units      73 gold     996 judged there    7.3%
+  calls through a raw address                 5,216 units       0 gold     172 judged there    0.0%
+  has pnx_frame                               9,962 units       2 gold     688 judged there    0.3%
+  x87                                         1,790 units      18 gold     213 judged there    8.5%
 
-Raw-address call sites left: 12,007 (in 5,219 units, 8,171 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
-Fixed-offset accesses left: 43,080 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,375 units) - counted this run
+Raw-address call sites left: 11,995 (in 5,216 units, 3,166 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
+Fixed-offset accesses left: 43,081 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,375 units) - counted this run
 Classes offset-free / total: 0 / 514
 
 
@@ -54,13 +56,13 @@ Classes offset-free / total: 0 / 514
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 439,207 |
+| HAZARDS.csv rows | 439,766 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 208 (recorded at b3d740d9; this board at 6155a9a9) | class: pass 208: finished pass 207 so the tree builds with 0 x64 and 0 x86 errors, and rebuilt the status board to recount every number from the tree this run. | group taken: not a Phase-3 group. Two blocking items from the goal: (1) the last x64/x86 compile error, free/D3DX_png_read_row_102ef619.c, a station-refused row whose callee had legitimately widened; (2) the status board, which was still printing the pass-185 sidecar for raw-address sites, raw-call units, fixed-offset sites and the whole pass-rate-by-kind block. | rule changed: no station rule. Two instruments: build/freeclose208.py computes the frozen closure to a fixed point (the text that must compile is the text on disk; the test is the one clang asks, supplied < declared; to freeze means restoring files AND registry record from the newest commit whose published header declared the arity the caller needs, never a hand-edit), and tools/status.py now recounts everything - _sidecar() reads the tree and the verdict stores instead of build/board185.json, unmeasurable numbers print NOT MEASURED, the WALL count is stated as level-2 headings, and Last pass names the pass number and the commit it was recorded at. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 2 (level-2 headings)
+Last pass: pass 208 (recorded at 6155a9a9; this board at e138f840) | class: pass 208: finished pass 207 so the tree builds with 0 x64 and 0 x86 errors, and rebuilt the status board to recount every number from the tree this run. | group taken: not a Phase-3 group. Two blocking items from the goal: (1) the last x64/x86 compile error, free/D3DX_png_read_row_102ef619.c, a station-refused row whose callee had legitimately widened; (2) the status board, which was still printing the pass-185 sidecar for raw-address sites, raw-call units, fixed-offset sites and the whole pass-rate-by-kind block. | rule changed: no station rule. Two instruments: build/freeclose208.py computes the frozen closure to a fixed point (the text that must compile is the text on disk; the test is the one clang asks, supplied < declared; to freeze means restoring files AND registry record from the newest commit whose published header declared the arity the caller needs, never a hand-edit), and tools/status.py now recounts everything - _sidecar() reads the tree and the verdict stores instead of build/board185.json, unmeasurable numbers print NOT MEASURED, the WALL count is stated as level-2 headings, and Last pass names the pass number and the commit it was recorded at. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 3 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

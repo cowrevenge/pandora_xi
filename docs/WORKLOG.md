@@ -14047,6 +14047,88 @@ it. Top callees by waiting callers: `1015e350` (229), `101c9b50` (64), `10118db0
 
 <!-- PANDORA-PASS-209:END -->
 
+<!-- PANDORA-PASS-210:BEGIN -->
+Pass 210: the narrow-parameter rule (a call by name must hand the callee the width its own adapter reads), the
+first honest Phase-3 group table, and the `eax` group walled.
+
+**Where the pass started.** Pass 209 had designed the narrow-word rule and reverted it because its own control
+proved it inert. The reason was recorded rather than re-derived: `fill_reg_tail` only receives the parameters a
+call site did NOT supply (`if params is not None and len(params) > len(_out):`), so a rule there cannot see this
+class. This pass put it where the banked note said it belonged.
+
+**The rule** (`tools/nativeize.py`, PNX_NARROWWORD209=0 restores today's expressions exactly).
+`callee_param_word_forms(callee)` reads only the vendor lift's `COW_ADAPTER` - the `const uint32_t` definitions
+it makes, and its own call `cow_fn_<e>(g, A0, A1, ...)`, which is what binds a declared parameter to a shape -
+and returns the shape of each parameter positionally: `sext8`/`sext16` (a mask-and-or sign extension over an
+`rd8`/`rd16` of a stack word), `zext8`/`zext16` (a masked narrow read), or None. `narrow_word_wrap` emits the
+value the adapter would have handed the body, as plain C conversions, one evaluation:
+`(uint32_t)(int32_t)(int16_t)(v)`. It is wired at the two plain-append sites of `conv_args`' positional loop,
+so it sees exactly the values this site supplies. It fails closed: no adapter, an unresolvable expression, an
+unrecognised width, a parameter the type rules call a pointer, a value already masked or width-cast, or a
+positional list that does not line up with the values being passed.
+
+**Evidence that it is a real infidelity, not a guess.** `0x1000d2e0` (364 B, blocks 4/4, clean=7, why=eax) calls
+`swap_bytes_u16` (`0x1000d0f0`), which is judged GOLD on its own body (blocks 7/7, clean 100). Its adapter is:
+
+    const uint32_t raw   = rd16(sp0 + 4u) & 0xFFFFu;
+    const uint32_t param = (raw & 0x8000u) ? (raw | 0xFFFF0000u) : raw;
+    const uint32_t result = cow_fn_1000d0f0(g, param);
+
+Side A gets the sign-extended 16-bit word; our call by name entered the body and gave it all 32 bits. This is
+the goal's own Phase-3 signature - a caller whose callees are all gold still fails, so the call itself is wrong.
+
+**Two instrument bugs caught before they could lie.** (1) Arm 1 of the control printed `49 rows changed, 45 of
+them contain a narrowing wrap`, which reads as four unexplained changes. Its `WRAP` pattern only allowed 8/16
+widths, so the four `sext` rows were invisible to the arm, not to the rule: `build/chk210.py` diffed all four
+and every one is a wrap (`t10 = swap_bytes_u16((uint32_t)(int32_t)(int16_t)(t9));`), and
+`build/wrapcheck210.py` re-rendered all 49 and found **0 without a wrap**. (2) A first probe of why the other
+698 family rows declined claimed `rows where a site lines up with narrow forms: 1`, which contradicted the
+station's own 49. The probe was counting the number of ARGUMENTS to the helper call instead of the values passed
+to the callee - the same words-versus-parameters units error as pass 150's floor. The station's in-process count
+is the authority; the probe was discarded as an instrument, kept as evidence of the trap.
+**Standing practice re-applied:** the rule now ships its own debug print
+(`PNX_NARROWWORD209_DEBUG=1` names every decline with both counts), per pass 202.
+
+**Seven-arm control** `build/control_narrowword209.py`, gated IN PROCESS (both arms ask the station; OFF is the
+rule's own switch inside the shipping function), VERDICT PASS on the whole 747-row family: population 49 rows
+changed and all 49 contain the wrap; attributable 150 rows outside the family, 0 moved; shape 12 rows - line
+count unchanged, no non-wrap line added, `classify` still clean; predicate known answer `1000d0f0 -> ['sext16']`
+OK and the helper refuses 200/200 rows it should; no-drift 140 judged-gold rows byte-identical (0 gold live in
+the family); compile 29 ok / 1 not ok at x64 AND x86 with the header written at the include name.
+
+**Release.** `build/reship_184.py` with the frozen guard active: 49 asked, 57 shipped (the caller closure added
+8), 0 refused, fixed point in 2 rounds. `build/whole188.py` recompiled all 21,280 units:
+**x64 ok 21,280 fail 0 unmeasured 0 pointer-width 0; x86 ok 21,280 fail 0 unmeasured 0 pointer-width 0.**
+
+**Re-judged, and the honest number.** `build/mkpool210.py` built the 53-row pool (the released rows plus the
+caller-closure rows found from `git status`, so a release cannot claim credit for rows it never judged);
+before it held 2 fail, 1 nocompile and 50 never judged. All 53 were judged on the 32-bit judge:
+44 fail, 6 error (a NO_ANSWER state, so they will be re-asked, not a lost proof), 1 each noisy / nocompile /
+hang, and **0 gold**. Store: gold 534, trusted 521, judged 1,856 - the gold movement this turn is the standing
+32-bit drain, not this rule.
+
+**Phase 3 step 1, done once and saved.** `build/groups210.py` now groups every failed unit by kind and first
+mismatch and writes `notes/GROUPS.csv`, so no pass re-derives the table. It imports `tools/status.py` and
+`build.py`'s `units()` so the board and the table cannot disagree - the first version read the unit paths out of
+the registry record, which has no `path` key, so it saw no files at all and reported EVERY group as `leaf`. The
+honest table (1,179 failed rows) is dominated by `fault` (walled at 206) and `eax`:
+`calls|fault` 399, `pnx_frame|calls|fault` 213, `pnx_frame|fault` 75, `pnx_frame|x87|calls|fault` 73,
+`raw|pnx_frame|fault` 62, `raw|fault` 40, `calls|eax` 39, `pnx_frame|calls|eax` 21, `leaf|fault` 20,
+`raw|pnx_frame|x87|fault` 20, then `memory` (17 + 14 + 7 + 7), `out-of-region write` (16), `call count` (15),
+`st0` (10).
+
+**The wall rule fires on `eax`.** Pass 207 (narrow image global, 1,627 units) added **1 gold**; pass 210 (this
+rule, 57 units) added **0**. Two consecutive fixes on one group under 20 gold: the group is written into
+`notes/WALL.md` with the evidence, both fixes, the pass-209 attempt that was not a fix, and three named reopen
+conditions - reference stubs defaulting on (its gate is the one row `101cc4c0`), the per-site store/value log,
+and the frame-word / guest-plumbing decisions. Both rules stay shipped because each removed a proven infidelity
+and neither moved a gold render; neither counts as progress under this goal.
+
+**Next group, by units:** the `memory` first mismatch (17 `leaf` + 14 `calls` + 7 `pnx_frame|calls` +
+7 `pnx_frame|x87` = the largest unclaimed group after the two walled ones).
+
+<!-- PANDORA-PASS-210:END -->
+
 
 ## Pass 208 follow-up (measured, not yet fixed): a by-name call passes 32 bits where the callee reads 16
 
