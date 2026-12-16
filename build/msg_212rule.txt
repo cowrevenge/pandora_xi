@@ -1,0 +1,45 @@
+Pass 212 rule: a float store through a pointer passes a FLOAT, not the integer of the access width
+
+Phase 3, group = `memory` as the first mismatch (61 failed rows; notes/GROUPS.csv), second mechanism on it after
+pass 211. The row that shows it is 0x1001d000 (1,562 B, blocks 25/25 - FULL coverage, clean=79, why=memory), so
+this is a pure value disagreement, not a reachability one:
+
+  vendor   wrf32(arg2, (float)d4);
+  ours     xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d4));
+
+but src/native/include/xi_native.h:191 is `static inline void xi_stf32(unsigned char *p, float v) { memcpy(p, &v,
+sizeof v); }` - the second argument is a FLOAT. Handing it `(uint32_t)((float)d4)` makes C convert the float to
+an integer and back before the memcpy: a 0.7f value is stored as 0x00000000 where the guest stored 0x3f333333.
+It compiles at both widths precisely because a uint32_t converts to float silently, so the type system cannot
+see the bug and only the judge can. This is the same class pass 211 fixed on the IMAGE-GLOBAL path (there the
+type argument of XI_GLOBAL carried the width); this is the pointer / loaded-base path.
+
+CAUSE, one line: inside wr_sub, `cast = {1:'uint8_t',2:'uint16_t',4:'uint32_t',8:'uint64_t'}[width]` is an
+integer-only table keyed by byte WIDTH, and the `if nd.startswith('PTR:')` branch returns
+`xi_<op>(ptr, (cast)(val))` with it. A `wrf32` is 4 bytes wide, so it became `(uint32_t)`. The float-shape branch
+directly below (`if op in FLOAT_WRITE_OPS:` - 'a float store is an assignment to a float field, not a 4-byte
+integer store') exists and is right, but it is only reached when the destination is NOT a PTR: address.
+
+RULE: FLOAT_STORE_VALUE_TYPES212 = {'wrf32': 'float', 'wrf64': 'double', 'wrf80': 'double'} (xi_stf32 takes a
+float, xi_stf64 and xi_st80 take a double - xi_native.h:191-192, :362), consulted by one guarded reassignment of
+`cast` so BOTH PTR branches get it. PNX_FLOATSTORE212=0 restores today's text word for word. wr8/wr16/wr32/wr64
+keep their integer cast, which is correct for them, so the branch can still say NO.
+
+CENSUS (build/floatstore212.py, read-only so the standing drain kept the CPU): 619 installed units emit an
+INTEGER value into xi_stf32/xi_stf64. On the counted 32-bit judge 0 of them are gold, 75 fail and 534 have never
+been judged; 0 are gold in the x64 backlog store. The vendor has 1,357 lifts containing a wrf32/wrf64 store, so
+the class is real rather than a single row's story.
+
+SEVEN-ARM CONTROL build/control_floatstore212.py, gated IN PROCESS (both arms call the station's own
+NZ.transpile; OFF is the rule's own switch inside the shipping function), 250 rows of the population, VERDICT
+PASS: 246 rows changed and 239 no longer pass an integer into a float storer while doing pass a float; the
+KNOWN ANSWER row 1001d000 has the integer value with the rule off and a float value with it on; 150 outside rows
+identical; shape 12 rows with unchanged line count, only float-store lines differing, classify clean; predicate
+map exact and 35/60 rows still legitimately integer-cast on an INTEGER storer; no-drift 140 judged-gold rows
+byte-identical and 0 gold inside the population (which the census independently measured); compile 246 ok /
+4 not ok at x64 AND x86 with the header at the include name. The patch script also carries the known answer
+inside its own apply gate (and the switch-OFF reproduction of the old text), because an inert rule is the failure
+mode this repo has been bitten by three times.
+
+7 rows in the sampled population still pass an integer; they are a different spelling the rule does not own and
+are left listed rather than absorbed by widening the pattern without evidence.

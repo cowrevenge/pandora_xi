@@ -3449,6 +3449,10 @@ def find_accesses(text):
                         break
 
 FLOAT_WRITE_OPS = {'wrf32', 'wrf64', 'wrf80'}
+# PASS 212: the C type the FLOAT storer takes, which is not the integer of the access width. xi_stf32 takes a
+# float and xi_stf64 / xi_st80 take a double (src/native/include/xi_native.h:191-192, :362), so casting the
+# value to uint32_t truncates it before the memcpy and the judge sees a store side A never made.
+FLOAT_STORE_VALUE_TYPES212 = {'wrf32': 'float', 'wrf64': 'double', 'wrf80': 'double'}
 # the Ghidra lifts name their integer type CowU32; a native unit has no reason to know that word
 GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
                   ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
@@ -6359,6 +6363,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 return None
             return _s123
         cast = {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[width]
+        if (os.environ.get('PNX_FLOATSTORE212', '1').strip().lower()
+                not in ('0', 'off', 'no', 'false') and op in FLOAT_STORE_VALUE_TYPES212):
+            # the table above is keyed by byte WIDTH and is integer-only, so a wrf32 (width 4) arrived here as
+            # 'uint32_t' - and the PTR: branch below returns before the float-shape branch can apply. The
+            # storer's own parameter type is the claim that matters.
+            cast = FLOAT_STORE_VALUE_TYPES212[op]
         dest_t = member_types.get(nd)
         if nd.startswith('PTR:'):
             return 'xi_%s(%s, (%s)(%s))' % (LDST.get(op, 'st32'), nd[4:], cast, val)
