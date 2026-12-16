@@ -4,10 +4,10 @@
   "universe": 21505,
   "native_pct": 98.5,
   "judged_gold": 497,
-  "dll": "LINKED (28,516 objects)",
-  "x64_errors": 1,
+  "dll": "LINKED (28,517 objects)",
+  "x64_errors": 0,
   "ptrw_warnings": 0,
-  "x86_errors": 1
+  "x86_errors": 0
  },
  "class": "pass 208: finished pass 207 so the tree builds with 0 x64 and 0 x86 errors, and rebuilt the status board to recount every number from the tree this run.",
  "commit": "a02cab4f",
@@ -30,6 +30,6 @@
  "x64_after": 0,
  "x64_before": 0,
  "base_commit": "7065fc50",
- "sha": "b3d740d9",
+ "sha": "6155a9a9",
  "wall_groups": 1
 }
