@@ -1,0 +1,215 @@
+{
+ "VCalibrate2": {
+  "units_seen": 36,
+  "offsets": 25,
+  "new": 10,
+  "new_corroborated": 1,
+  "rows": [
+   {
+    "offset": "0x0",
+    "units": 7,
+    "typed": false,
+    "evidence": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "offset": "0x4",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x8",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0xc",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x10",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x14",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x18",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x1c",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x24",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x34",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x38",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x3c",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x40",
+    "units": 3,
+    "typed": true,
+    "evidence": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "offset": "0x44",
+    "units": 4,
+    "typed": true,
+    "evidence": [
+     "A",
+     "B",
+     "self"
+    ]
+   },
+   {
+    "offset": "0x50",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x54",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "A",
+     "self"
+    ]
+   },
+   {
+    "offset": "0x58",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x5c",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x64",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0xa4",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   },
+   {
+    "offset": "0x150",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x16c",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x170",
+    "units": 2,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x174",
+    "units": 1,
+    "typed": true,
+    "evidence": [
+     "self"
+    ]
+   },
+   {
+    "offset": "0x92e",
+    "units": 1,
+    "typed": false,
+    "evidence": [
+     "A"
+    ]
+   }
+  ]
+ }
+}

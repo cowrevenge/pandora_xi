@@ -1,0 +1,1575 @@
+[
+ {
+  "class": "CMoProcessor",
+  "offset": "0x8",
+  "units": 25,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3",
+   "arg4"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x4",
+  "units": 26,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3",
+   "arg4"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x0",
+  "units": 26,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3",
+   "arg4"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x12",
+  "units": 9,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x32",
+  "units": 10,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x52",
+  "units": 10,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x48",
+  "units": 10,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x44",
+  "units": 5,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x36",
+  "units": 10,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x28",
+  "units": 5,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x60",
+  "units": 5,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x16",
+  "units": 10,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x20",
+  "units": 10,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4",
+   "arg5"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x24",
+  "units": 8,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x56",
+  "units": 8,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "offset": "0x40",
+  "units": 8,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "arg4"
+  ]
+ },
+ {
+  "class": "CTkDrawMessageWindow",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg_0x4"
+  ]
+ },
+ {
+  "class": "CTkEquip",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg4"
+  ]
+ },
+ {
+  "class": "CTkItemInfo",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "CTkMenuMng",
+  "offset": "0x0",
+  "units": 10,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg_0x4",
+   "param_1"
+  ]
+ },
+ {
+  "class": "CTkMenuMng",
+  "offset": "0x12",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "CTkMenuMng",
+  "offset": "0x16",
+  "units": 4,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "CTkMenuMng",
+  "offset": "0x4",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "CTkMsgWinData",
+  "offset": "0x20",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "CTkMsgWinData",
+  "offset": "0x24",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "CTkMsgWinData",
+  "offset": "0x0",
+  "units": 5,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3",
+   "arg_0x4"
+  ]
+ },
+ {
+  "class": "CTkMyRoom",
+  "offset": "0x0",
+  "units": 5,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "CYyOsmTask",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1"
+  ]
+ },
+ {
+  "class": "CYyOsmTask",
+  "offset": "0x4",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1"
+  ]
+ },
+ {
+  "class": "CYyOsmTask",
+  "offset": "0x12",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1"
+  ]
+ },
+ {
+  "class": "FDtSelectionNode",
+  "offset": "0x0",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "FDtSubSlot",
+  "offset": "0x8",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_1",
+   "param_3"
+  ]
+ },
+ {
+  "class": "FDtSubSlot",
+  "offset": "0x20",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_3"
+  ]
+ },
+ {
+  "class": "FDtSubSlot",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "FDtXi",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg4"
+  ]
+ },
+ {
+  "class": "FsChatFilterConfigMenu",
+  "offset": "0x0",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "FsConfig",
+  "offset": "0x4",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "FsConfig",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "FsPhraseConstructor",
+  "offset": "0x0",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg3",
+   "arg5",
+   "param_1"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_2"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "offset": "0x148",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_3"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "offset": "0x80",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_3"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "offset": "0x156",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_3"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "offset": "0x84",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_3"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "offset": "0x96",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_3"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "offset": "0x152",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_3"
+  ]
+ },
+ {
+  "class": "KaMenuMagicSel",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "KO",
+  "offset": "0x8",
+  "units": 5,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3"
+  ]
+ },
+ {
+  "class": "KO",
+  "offset": "0x0",
+  "units": 5,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3"
+  ]
+ },
+ {
+  "class": "KO",
+  "offset": "0x4",
+  "units": 5,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3"
+  ]
+ },
+ {
+  "class": "KO_MapLocation",
+  "offset": "0x0",
+  "units": 7,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg3",
+   "arg4"
+  ]
+ },
+ {
+  "class": "KO_MapLocation",
+  "offset": "0x8",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg3",
+   "arg4"
+  ]
+ },
+ {
+  "class": "KO_MapLocation",
+  "offset": "0x4",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg3",
+   "arg4"
+  ]
+ },
+ {
+  "class": "KO_MapLocation",
+  "offset": "0x12",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg3",
+   "arg4"
+  ]
+ },
+ {
+  "class": "KzFQuat",
+  "offset": "0x8",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "KzFQuat",
+  "offset": "0x4",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "KzFQuat",
+  "offset": "0x0",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "KzFQuat",
+  "offset": "0x12",
+  "units": 4,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "KzMotionQueList",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1"
+  ]
+ },
+ {
+  "class": "KzOSM",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "in_edx",
+   "param_1"
+  ]
+ },
+ {
+  "class": "KzOSM",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "in_edx",
+   "param_1"
+  ]
+ },
+ {
+  "class": "menu_bluinven",
+  "offset": "0x0",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg4",
+   "arg_0x4",
+   "param_1"
+  ]
+ },
+ {
+  "class": "menu_cnqframe",
+  "offset": "0x0",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg5",
+   "arg_0x4"
+  ]
+ },
+ {
+  "class": "menu_itemctrl",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "menu_itemctrl",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "menu_windowps",
+  "offset": "0x44",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "menu_windowps",
+  "offset": "0x48",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "menu_windowps",
+  "offset": "0x40",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x8",
+  "units": 5,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "src"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x4",
+  "units": 5,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "src"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x0",
+  "units": 5,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2",
+   "src"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x32",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x44",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x36",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x228",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x96",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x232",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x236",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x224",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "VCalibrate2",
+  "offset": "0x68",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiActor",
+  "offset": "0x0",
+  "units": 12,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "node",
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiActor",
+  "offset": "0x178",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiActor",
+  "offset": "0x8",
+  "units": 4,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiActor",
+  "offset": "0x4",
+  "units": 4,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiActor",
+  "offset": "0x12",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiAtelMess",
+  "offset": "0x0",
+  "units": 8,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiControlActor",
+  "offset": "0x8",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiControlActor",
+  "offset": "0x4",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiControlActor",
+  "offset": "0x0",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiControlActor",
+  "offset": "0x12",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiControlActor",
+  "offset": "0x120",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiControlActor",
+  "offset": "0x124",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiDancerActor",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiDancerActor",
+  "offset": "0x4",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiDancerActor",
+  "offset": "0x0",
+  "units": 6,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiDancerActor",
+  "offset": "0x112",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiModelActor",
+  "offset": "0x0",
+  "units": 5,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg3",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiModelActor",
+  "offset": "0x8",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg3",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiModelActor",
+  "offset": "0x4",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg3",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiModelActor",
+  "offset": "0x12",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x0",
+  "units": 18,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg5",
+   "arg_0x14"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x48",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x16",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x20",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x52",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x56",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x60",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "offset": "0x64",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x0",
+  "units": 5,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2",
+   "arg_0x4"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x12",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x24",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x72",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x44",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x88",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x80",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x100",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x40",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x20",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x64",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x32",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x84",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x4",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x48",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x96",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x36",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x28",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x16",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x76",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x92",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "offset": "0x68",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "YkJpeg",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "YkWndAuctionMain",
+  "offset": "0x0",
+  "units": 16,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "YkWndBank",
+  "offset": "0x2",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg4"
+  ]
+ },
+ {
+  "class": "YkWndClinkList",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg2",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YkWndFriendMain",
+  "offset": "0x12",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg2",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YkWndFriendMain",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg2",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YkWndItemCtrlAuction",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "YkWndItemCtrlAuction",
+  "offset": "0x4",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg2"
+  ]
+ },
+ {
+  "class": "YkWndPartyLeader1",
+  "offset": "0x8",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "YkWndPartyLeader1",
+  "offset": "0x44",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "param_1"
+  ]
+ },
+ {
+  "class": "YmAttachments",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg2",
+   "arg3"
+  ]
+ },
+ {
+  "class": "YmCameraManager",
+  "offset": "0x0",
+  "units": 3,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YmCameraManager",
+  "offset": "0x8",
+  "units": 2,
+  "already_typed": false,
+  "params": [
+   "arg1"
+  ]
+ },
+ {
+  "class": "YmCameraManager",
+  "offset": "0x4",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1"
+  ]
+ },
+ {
+  "class": "YmCombineWeather",
+  "offset": "0x0",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1"
+  ]
+ },
+ {
+  "class": "YmElem",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg_0x4",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YmGenerater",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg_0x4"
+  ]
+ },
+ {
+  "class": "YmResource",
+  "offset": "0x0",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YmResource",
+  "offset": "0x24",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "eax",
+   "in_eax"
+  ]
+ },
+ {
+  "class": "YmSchedulerTask",
+  "offset": "0x0",
+  "units": 3,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "arg_0x4",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YmTask",
+  "offset": "0x8",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "YmTask",
+  "offset": "0x32",
+  "units": 4,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "YmTask",
+  "offset": "0x4",
+  "units": 4,
+  "already_typed": true,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "YmTask",
+  "offset": "0x12",
+  "units": 4,
+  "already_typed": false,
+  "params": [
+   "arg1",
+   "param_2"
+  ]
+ },
+ {
+  "class": "YmVuAnmElem",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg2",
+   "param_1"
+  ]
+ },
+ {
+  "class": "YmVuDistProgElem",
+  "offset": "0x0",
+  "units": 2,
+  "already_typed": true,
+  "params": [
+   "arg2",
+   "param_1"
+  ]
+ }
+]

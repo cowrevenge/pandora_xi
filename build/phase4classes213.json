@@ -1,0 +1,3562 @@
+[
+ {
+  "class": "VCalibrate2",
+  "sites": 572,
+  "units": 21,
+  "distinct_offsets": 62,
+  "typed_offsets": 4,
+  "untyped_offsets": 58,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "1045666c",
+   "3fff",
+   "7fff",
+   "e",
+   "16",
+   "1b",
+   "1c",
+   "10"
+  ]
+ },
+ {
+  "class": "XiAtelMess",
+  "sites": 354,
+  "units": 11,
+  "distinct_offsets": 49,
+  "typed_offsets": 5,
+  "untyped_offsets": 44,
+  "listed_unknown": 4,
+  "top_untyped": [
+   "c64",
+   "100c03cc",
+   "100c114c",
+   "c50",
+   "10489948",
+   "100bf2a8",
+   "10621808",
+   "106671b4"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor",
+  "sites": 302,
+  "units": 51,
+  "distinct_offsets": 80,
+  "typed_offsets": 14,
+  "untyped_offsets": 66,
+  "listed_unknown": 3,
+  "top_untyped": [
+   "10329d2c",
+   "10329d28",
+   "3f800000",
+   "10329d30",
+   "7f",
+   "ffffffff",
+   "2b",
+   "1045ec28"
+  ]
+ },
+ {
+  "class": "CYyOsmTask",
+  "sites": 223,
+  "units": 4,
+  "distinct_offsets": 22,
+  "typed_offsets": 2,
+  "untyped_offsets": 20,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "7f",
+   "40",
+   "14",
+   "18",
+   "20",
+   "30",
+   "24",
+   "34"
+  ]
+ },
+ {
+  "class": "CTkMenuMng",
+  "sites": 202,
+  "units": 67,
+  "distinct_offsets": 38,
+  "typed_offsets": 7,
+  "untyped_offsets": 31,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "1045666c",
+   "10456a28",
+   "e",
+   "104e1d4c",
+   "f",
+   "d",
+   "ffffff00"
+  ]
+ },
+ {
+  "class": "YmElem",
+  "sites": 164,
+  "units": 12,
+  "distinct_offsets": 43,
+  "typed_offsets": 3,
+  "untyped_offsets": 40,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047bfa8",
+   "1047cf7c",
+   "c4",
+   "13",
+   "104568fc",
+   "19",
+   "10631f24",
+   "a10"
+  ]
+ },
+ {
+  "class": "KO_MapLocation",
+  "sites": 133,
+  "units": 32,
+  "distinct_offsets": 48,
+  "typed_offsets": 5,
+  "untyped_offsets": 43,
+  "listed_unknown": 5,
+  "top_untyped": [
+   "18",
+   "1045666c",
+   "e",
+   "10329a08",
+   "1c",
+   "ffffffff",
+   "10",
+   "a8"
+  ]
+ },
+ {
+  "class": "FsTextInput",
+  "sites": 132,
+  "units": 15,
+  "distinct_offsets": 24,
+  "typed_offsets": 3,
+  "untyped_offsets": 21,
+  "listed_unknown": 3,
+  "top_untyped": [
+   "103d3c64",
+   "10621838",
+   "1066268c",
+   "78",
+   "a",
+   "1066269c",
+   "10456a28",
+   "101b35f8"
+  ]
+ },
+ {
+  "class": "KmItem",
+  "sites": 111,
+  "units": 11,
+  "distinct_offsets": 16,
+  "typed_offsets": 2,
+  "untyped_offsets": 14,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "104dfd98",
+   "288",
+   "10665a80",
+   "10665a68",
+   "106646a8",
+   "10665a74",
+   "80",
+   "10621808"
+  ]
+ },
+ {
+  "class": "YkMyroom",
+  "sites": 111,
+  "units": 35,
+  "distinct_offsets": 38,
+  "typed_offsets": 9,
+  "untyped_offsets": 29,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "10480af0",
+   "1045666c",
+   "144",
+   "10621838",
+   "104dfd98",
+   "1047d600",
+   "2d4",
+   "10664420"
+  ]
+ },
+ {
+  "class": "YmGenerater",
+  "sites": 106,
+  "units": 9,
+  "distinct_offsets": 31,
+  "typed_offsets": 1,
+  "untyped_offsets": 30,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "19",
+   "72",
+   "10049218",
+   "a",
+   "2e",
+   "100496b4",
+   "7f",
+   "1047d128"
+  ]
+ },
+ {
+  "class": "XiAtelBuff",
+  "sites": 101,
+  "units": 14,
+  "distinct_offsets": 45,
+  "typed_offsets": 3,
+  "untyped_offsets": 42,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "30687366",
+   "10487ee8",
+   "37687366",
+   "38687366",
+   "39687366",
+   "10487ee0",
+   "32687366",
+   "33687366"
+  ]
+ },
+ {
+  "class": "menu_lobbywin",
+  "sites": 70,
+  "units": 6,
+  "distinct_offsets": 43,
+  "typed_offsets": 2,
+  "untyped_offsets": 41,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "104568fc",
+   "3f800000",
+   "b0",
+   "40000000",
+   "10669080",
+   "500",
+   "1066908c",
+   "80808080"
+  ]
+ },
+ {
+  "class": "YkWndBank",
+  "sites": 70,
+  "units": 4,
+  "distinct_offsets": 21,
+  "typed_offsets": 0,
+  "untyped_offsets": 21,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10663468",
+   "10663740",
+   "103601bc",
+   "101db64c",
+   "10663474",
+   "101db67c",
+   "a",
+   "101db668"
+  ]
+ },
+ {
+  "class": "KO",
+  "sites": 62,
+  "units": 11,
+  "distinct_offsets": 22,
+  "typed_offsets": 1,
+  "untyped_offsets": 21,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "7fff",
+   "f",
+   "10329ce4",
+   "3fff",
+   "70",
+   "78",
+   "20",
+   "1032a3f0"
+  ]
+ },
+ {
+  "class": "CYyOs2VtxBuffer",
+  "sites": 58,
+  "units": 5,
+  "distinct_offsets": 24,
+  "typed_offsets": 2,
+  "untyped_offsets": 22,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "c",
+   "18",
+   "103515e8",
+   "103515ec",
+   "1045666c",
+   "103515f0",
+   "ffffffff",
+   "ffff"
+  ]
+ },
+ {
+  "class": "YkWndAuctionMain",
+  "sites": 57,
+  "units": 24,
+  "distinct_offsets": 18,
+  "typed_offsets": 0,
+  "untyped_offsets": 18,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "10333360",
+   "10663428",
+   "1066342c",
+   "10480af0",
+   "7ec",
+   "ffff",
+   "10338be8"
+  ]
+ },
+ {
+  "class": "CTkMsgWinData",
+  "sites": 56,
+  "units": 21,
+  "distinct_offsets": 36,
+  "typed_offsets": 1,
+  "untyped_offsets": 35,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10578158",
+   "3d",
+   "10621940",
+   "ffff0000",
+   "10128c50",
+   "1012863c",
+   "f",
+   "1036f120"
+  ]
+ },
+ {
+  "class": "XiActor",
+  "sites": 54,
+  "units": 26,
+  "distinct_offsets": 32,
+  "typed_offsets": 1,
+  "untyped_offsets": 31,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "fc",
+   "1032b108",
+   "1032b7f8",
+   "fd",
+   "1047d61c",
+   "400",
+   "40400000",
+   "ffffff00"
+  ]
+ },
+ {
+  "class": "YmDistVumElem",
+  "sites": 51,
+  "units": 3,
+  "distinct_offsets": 22,
+  "typed_offsets": 2,
+  "untyped_offsets": 20,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "24",
+   "1047bfa8",
+   "c",
+   "1047cf7c",
+   "18",
+   "1032ac88",
+   "10",
+   "14"
+  ]
+ },
+ {
+  "class": "XiZone",
+  "sites": 50,
+  "units": 8,
+  "distinct_offsets": 17,
+  "typed_offsets": 2,
+  "untyped_offsets": 15,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "3f800000",
+   "437f0000",
+   "1065cb04",
+   "10329a20",
+   "ffffffff",
+   "43c80000",
+   "10377c58",
+   "1f4"
+  ]
+ },
+ {
+  "class": "FaqWndMainW",
+  "sites": 48,
+  "units": 5,
+  "distinct_offsets": 24,
+  "typed_offsets": 7,
+  "untyped_offsets": 17,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10456a28",
+   "ffffff6a",
+   "96",
+   "10662d40",
+   "104e1bf8",
+   "f",
+   "fffffff1",
+   "10385cec"
+  ]
+ },
+ {
+  "class": "KzObject",
+  "sites": 44,
+  "units": 12,
+  "distinct_offsets": 23,
+  "typed_offsets": 8,
+  "untyped_offsets": 15,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1045666c",
+   "2b",
+   "10457540",
+   "1047b974",
+   "1045ec20",
+   "1047d128",
+   "206c7462",
+   "656c6469"
+  ]
+ },
+ {
+  "class": "menu_cnqframe",
+  "sites": 44,
+  "units": 5,
+  "distinct_offsets": 15,
+  "typed_offsets": 1,
+  "untyped_offsets": 14,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "1f",
+   "1045666c",
+   "10",
+   "1057847c",
+   "10456a28",
+   "20",
+   "ff"
+  ]
+ },
+ {
+  "class": "YmAttachments",
+  "sites": 43,
+  "units": 12,
+  "distinct_offsets": 7,
+  "typed_offsets": 2,
+  "untyped_offsets": 5,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "34",
+   "1032f910",
+   "1047cf7c",
+   "1003bde8",
+   "d8"
+  ]
+ },
+ {
+  "class": "CMoProcessor",
+  "sites": 42,
+  "units": 16,
+  "distinct_offsets": 16,
+  "typed_offsets": 4,
+  "untyped_offsets": 12,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "1047cf7c",
+   "a10",
+   "103295d8",
+   "1047ce68",
+   "1047cd98",
+   "1047cb70",
+   "1047cbf0",
+   "1047ce20"
+  ]
+ },
+ {
+  "class": "menu_bluinven",
+  "sites": 42,
+  "units": 8,
+  "distinct_offsets": 24,
+  "typed_offsets": 0,
+  "untyped_offsets": 24,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10385118",
+   "ff",
+   "f",
+   "106638a8",
+   "1b",
+   "1f",
+   "40",
+   "103850a8"
+  ]
+ },
+ {
+  "class": "XiControlActor",
+  "sites": 42,
+  "units": 29,
+  "distinct_offsets": 19,
+  "typed_offsets": 3,
+  "untyped_offsets": 16,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "1047d600",
+   "3f490e56",
+   "bf490e56",
+   "10487f1c",
+   "6e69616d",
+   "10487f58",
+   "10487f74",
+   "1035bbfc"
+  ]
+ },
+ {
+  "class": "XiDancerActor",
+  "sites": 39,
+  "units": 13,
+  "distinct_offsets": 18,
+  "typed_offsets": 1,
+  "untyped_offsets": 17,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10480af0",
+   "10",
+   "ffff",
+   "fffffffe",
+   "31",
+   "36",
+   "14",
+   "20"
+  ]
+ },
+ {
+  "class": "XiEvent",
+  "sites": 39,
+  "units": 14,
+  "distinct_offsets": 13,
+  "typed_offsets": 3,
+  "untyped_offsets": 10,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10480af0",
+   "ff",
+   "1065cb04",
+   "180",
+   "fffffffe",
+   "bf800000",
+   "1035cfe0",
+   "1035cfe4"
+  ]
+ },
+ {
+  "class": "YkWndItemCtrlAuction",
+  "sites": 37,
+  "units": 8,
+  "distinct_offsets": 21,
+  "typed_offsets": 0,
+  "untyped_offsets": 21,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "80808080",
+   "10578204",
+   "106633f0",
+   "28",
+   "104dfd98",
+   "10578158",
+   "10456a28"
+  ]
+ },
+ {
+  "class": "CTkInspect",
+  "sites": 36,
+  "units": 10,
+  "distinct_offsets": 26,
+  "typed_offsets": 0,
+  "untyped_offsets": 26,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "105781b8",
+   "105781bc",
+   "ffffffff",
+   "18",
+   "ffff",
+   "10666e2c",
+   "10666e30",
+   "10666e34"
+  ]
+ },
+ {
+  "class": "KaListBox",
+  "sites": 34,
+  "units": 9,
+  "distinct_offsets": 23,
+  "typed_offsets": 2,
+  "untyped_offsets": 21,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "fff",
+   "ffff",
+   "1ff",
+   "e000",
+   "102307cc",
+   "103862c8",
+   "c",
+   "33"
+  ]
+ },
+ {
+  "class": "menu_itemctrl",
+  "sites": 34,
+  "units": 9,
+  "distinct_offsets": 24,
+  "typed_offsets": 2,
+  "untyped_offsets": 22,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10480af0",
+   "104dfd98",
+   "10456a28",
+   "40",
+   "17",
+   "1037f16c",
+   "48",
+   "54"
+  ]
+ },
+ {
+  "class": "CTkFullLog",
+  "sites": 32,
+  "units": 7,
+  "distinct_offsets": 16,
+  "typed_offsets": 3,
+  "untyped_offsets": 13,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "80",
+   "b",
+   "f",
+   "10456a28",
+   "10578158",
+   "10137f14",
+   "104e1d4c",
+   "7f"
+  ]
+ },
+ {
+  "class": "menu_raid2",
+  "sites": 32,
+  "units": 9,
+  "distinct_offsets": 12,
+  "typed_offsets": 0,
+  "untyped_offsets": 12,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "7c",
+   "10663b52",
+   "106643ec",
+   "50",
+   "10621838",
+   "1057876c",
+   "10663af0",
+   "10663af4"
+  ]
+ },
+ {
+  "class": "YmResource",
+  "sites": 32,
+  "units": 15,
+  "distinct_offsets": 16,
+  "typed_offsets": 4,
+  "untyped_offsets": 12,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "1047cf80",
+   "100d1400",
+   "100a8fb0",
+   "10462538",
+   "1047d128",
+   "44",
+   "100d0e80",
+   "1047d124"
+  ]
+ },
+ {
+  "class": "menu_actionm1",
+  "sites": 30,
+  "units": 4,
+  "distinct_offsets": 15,
+  "typed_offsets": 0,
+  "untyped_offsets": 15,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1012b2a8",
+   "104dfd98",
+   "1057876c",
+   "ff000000",
+   "16",
+   "1047d600",
+   "18",
+   "1012b26c"
+  ]
+ },
+ {
+  "class": "menu_keylayou",
+  "sites": 30,
+  "units": 6,
+  "distinct_offsets": 17,
+  "typed_offsets": 0,
+  "untyped_offsets": 17,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "3f800000",
+   "c",
+   "e",
+   "f",
+   "10662778",
+   "b",
+   "10336e58"
+  ]
+ },
+ {
+  "class": "menu_level",
+  "sites": 30,
+  "units": 2,
+  "distinct_offsets": 16,
+  "typed_offsets": 0,
+  "untyped_offsets": 16,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "3f800000",
+   "80808080",
+   "10485656",
+   "10352ff0",
+   "40",
+   "103715c8",
+   "1036f9d0",
+   "1047d600"
+  ]
+ },
+ {
+  "class": "YkWndItem",
+  "sites": 30,
+  "units": 2,
+  "distinct_offsets": 19,
+  "typed_offsets": 2,
+  "untyped_offsets": 17,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "18",
+   "10666e38",
+   "10666e4c",
+   "10666e50",
+   "10666e54",
+   "10666e58",
+   "10666e5c",
+   "10666e60"
+  ]
+ },
+ {
+  "class": "CTkEquip",
+  "sites": 29,
+  "units": 7,
+  "distinct_offsets": 10,
+  "typed_offsets": 3,
+  "untyped_offsets": 7,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "105781b8",
+   "10621808",
+   "1f7",
+   "1f",
+   "10485824",
+   "1036f734",
+   "10132f38"
+  ]
+ },
+ {
+  "class": "YkWndPartyLeader1",
+  "sites": 29,
+  "units": 16,
+  "distinct_offsets": 12,
+  "typed_offsets": 0,
+  "untyped_offsets": 12,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10333360",
+   "104dfd98",
+   "10621838",
+   "b",
+   "70",
+   "ff",
+   "64",
+   "9534"
+  ]
+ },
+ {
+  "class": "YkWndPartySolo1",
+  "sites": 29,
+  "units": 11,
+  "distinct_offsets": 14,
+  "typed_offsets": 0,
+  "untyped_offsets": 14,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10385388",
+   "10456a28",
+   "80808080",
+   "10333360",
+   "10621838",
+   "a",
+   "f",
+   "10204a50"
+  ]
+ },
+ {
+  "class": "KaMenuAbilitySel",
+  "sites": 28,
+  "units": 8,
+  "distinct_offsets": 15,
+  "typed_offsets": 0,
+  "untyped_offsets": 15,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10667144",
+   "10621838",
+   "10386159",
+   "10667170",
+   "10667164",
+   "10667148",
+   "10333360",
+   "10225f10"
+  ]
+ },
+ {
+  "class": "CXiMovie",
+  "sites": 27,
+  "units": 3,
+  "distinct_offsets": 7,
+  "typed_offsets": 2,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1045666c",
+   "10666e7c",
+   "1b",
+   "11",
+   "144"
+  ]
+ },
+ {
+  "class": "YmSchedulerTask",
+  "sites": 27,
+  "units": 7,
+  "distinct_offsets": 13,
+  "typed_offsets": 5,
+  "untyped_offsets": 8,
+  "listed_unknown": 3,
+  "top_untyped": [
+   "1047d140",
+   "ff000000",
+   "4d730000",
+   "1032b860",
+   "1032b844",
+   "d",
+   "16",
+   "10062d10"
+  ]
+ },
+ {
+  "class": "YyMcb",
+  "sites": 27,
+  "units": 2,
+  "distinct_offsets": 9,
+  "typed_offsets": 0,
+  "untyped_offsets": 9,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1045666c",
+   "10463950",
+   "1b",
+   "e",
+   "10463954",
+   "1046394f",
+   "13",
+   "14"
+  ]
+ },
+ {
+  "class": "menu_keytops3",
+  "sites": 26,
+  "units": 5,
+  "distinct_offsets": 14,
+  "typed_offsets": 0,
+  "untyped_offsets": 14,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "104dfd98",
+   "10621838",
+   "10578470",
+   "ffff",
+   "1057876c",
+   "1012e858",
+   "1012e864",
+   "10578204"
+  ]
+ },
+ {
+  "class": "CTkInputCtrl",
+  "sites": 25,
+  "units": 8,
+  "distinct_offsets": 16,
+  "typed_offsets": 1,
+  "untyped_offsets": 15,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1036db18",
+   "1036cf60",
+   "3f800000",
+   "1036d6b0",
+   "10",
+   "fffffffb",
+   "104568fc",
+   "80"
+  ]
+ },
+ {
+  "class": "YmResourceFile",
+  "sites": 25,
+  "units": 5,
+  "distinct_offsets": 18,
+  "typed_offsets": 0,
+  "untyped_offsets": 18,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "7ffff",
+   "7f",
+   "1047d124",
+   "1047cf80",
+   "1047d128",
+   "fd",
+   "1032c934",
+   "ffffff80"
+  ]
+ },
+ {
+  "class": "CTkMouse",
+  "sites": 24,
+  "units": 6,
+  "distinct_offsets": 15,
+  "typed_offsets": 1,
+  "untyped_offsets": 14,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "104e1d4c",
+   "1036e4f8",
+   "1036e4ec",
+   "3f800000",
+   "1036e4f4",
+   "1036e4fa",
+   "1036e4e8",
+   "80808080"
+  ]
+ },
+ {
+  "class": "KzAfterImage",
+  "sites": 24,
+  "units": 2,
+  "distinct_offsets": 24,
+  "typed_offsets": 14,
+  "untyped_offsets": 10,
+  "listed_unknown": 10,
+  "top_untyped": [
+   "10",
+   "4c",
+   "54",
+   "54c",
+   "a4",
+   "f4",
+   "144",
+   "144c"
+  ]
+ },
+ {
+  "class": "menu_tskill2",
+  "sites": 24,
+  "units": 4,
+  "distinct_offsets": 8,
+  "typed_offsets": 3,
+  "untyped_offsets": 5,
+  "listed_unknown": 3,
+  "top_untyped": [
+   "10456a28",
+   "10663740",
+   "10621838",
+   "10578158",
+   "106634d0"
+  ]
+ },
+ {
+  "class": "YkWndSearchMain",
+  "sites": 24,
+  "units": 5,
+  "distinct_offsets": 15,
+  "typed_offsets": 0,
+  "untyped_offsets": 15,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10664494",
+   "10480af0",
+   "10663ab8",
+   "10662d40",
+   "f",
+   "10385a07",
+   "700",
+   "10333360"
+  ]
+ },
+ {
+  "class": "YmMmdElem",
+  "sites": 22,
+  "units": 6,
+  "distinct_offsets": 10,
+  "typed_offsets": 0,
+  "untyped_offsets": 10,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047bfa8",
+   "1047b9d8",
+   "1047b9c8",
+   "1047b9b8",
+   "1032b238",
+   "3c",
+   "89",
+   "1c"
+  ]
+ },
+ {
+  "class": "FsConfig",
+  "sites": 21,
+  "units": 5,
+  "distinct_offsets": 4,
+  "typed_offsets": 1,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "fffffffc",
+   "43",
+   "10336a04"
+  ]
+ },
+ {
+  "class": "menu_cmbhwin",
+  "sites": 21,
+  "units": 5,
+  "distinct_offsets": 16,
+  "typed_offsets": 1,
+  "untyped_offsets": 15,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106634cc",
+   "10621838",
+   "48",
+   "80808080",
+   "106634b8",
+   "101e2d9c",
+   "106634ac",
+   "10578204"
+  ]
+ },
+ {
+  "class": "XiInfo",
+  "sites": 21,
+  "units": 2,
+  "distinct_offsets": 6,
+  "typed_offsets": 0,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "14",
+   "10389d18",
+   "10389d0d",
+   "10389d10",
+   "10389d14",
+   "10389d08"
+  ]
+ },
+ {
+  "class": "YmScheduler",
+  "sites": 21,
+  "units": 11,
+  "distinct_offsets": 15,
+  "typed_offsets": 3,
+  "untyped_offsets": 12,
+  "listed_unknown": 3,
+  "top_untyped": [
+   "20",
+   "10",
+   "152",
+   "1047cf7c",
+   "104e1bf8",
+   "1047b970",
+   "1035120c",
+   "10351210"
+  ]
+ },
+ {
+  "class": "FsPhraseConstructor",
+  "sites": 20,
+  "units": 7,
+  "distinct_offsets": 11,
+  "typed_offsets": 4,
+  "untyped_offsets": 7,
+  "listed_unknown": 4,
+  "top_untyped": [
+   "20",
+   "c2c",
+   "81",
+   "c2d",
+   "c31",
+   "80",
+   "1c2"
+  ]
+ },
+ {
+  "class": "FsPs2TextInput",
+  "sites": 20,
+  "units": 1,
+  "distinct_offsets": 7,
+  "typed_offsets": 0,
+  "untyped_offsets": 7,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "103d3c64",
+   "10621838",
+   "10456a28",
+   "78",
+   "a",
+   "4f",
+   "101b26f8"
+  ]
+ },
+ {
+  "class": "menu_iteminfo",
+  "sites": 20,
+  "units": 3,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10456a28",
+   "c",
+   "383",
+   "80808080",
+   "13"
+  ]
+ },
+ {
+  "class": "CTkBattleMode",
+  "sites": 19,
+  "units": 5,
+  "distinct_offsets": 10,
+  "typed_offsets": 0,
+  "untyped_offsets": 10,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1a",
+   "1036f248",
+   "1057847c",
+   "10621838",
+   "fe",
+   "10480af0",
+   "42700000",
+   "1012be40"
+  ]
+ },
+ {
+  "class": "CTkItemInfo",
+  "sites": 19,
+  "units": 11,
+  "distinct_offsets": 9,
+  "typed_offsets": 1,
+  "untyped_offsets": 8,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10578204",
+   "ff",
+   "80808080",
+   "7400",
+   "10621838",
+   "ffff",
+   "ffffffff",
+   "10"
+  ]
+ },
+ {
+  "class": "XiModelActor",
+  "sites": 19,
+  "units": 6,
+  "distinct_offsets": 10,
+  "typed_offsets": 1,
+  "untyped_offsets": 9,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "2e",
+   "3f800000",
+   "7f",
+   "ffff",
+   "ffffffff",
+   "656e7566",
+   "6e75665f",
+   "5f"
+  ]
+ },
+ {
+  "class": "YmDistMmdElem",
+  "sites": 19,
+  "units": 2,
+  "distinct_offsets": 8,
+  "typed_offsets": 0,
+  "untyped_offsets": 8,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047bfa8",
+   "1047cf7c",
+   "1047bb68",
+   "18",
+   "b",
+   "10",
+   "a10",
+   "3c"
+  ]
+ },
+ {
+  "class": "menu_abisortw",
+  "sites": 18,
+  "units": 8,
+  "distinct_offsets": 10,
+  "typed_offsets": 1,
+  "untyped_offsets": 9,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "10667034",
+   "10666eac",
+   "10667035",
+   "e",
+   "10667150",
+   "10224ef0",
+   "10226a50"
+  ]
+ },
+ {
+  "class": "YmTask",
+  "sites": 18,
+  "units": 9,
+  "distinct_offsets": 6,
+  "typed_offsets": 2,
+  "untyped_offsets": 4,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "10075000",
+   "10621838",
+   "1047bff8",
+   "ff"
+  ]
+ },
+ {
+  "class": "FDtXi",
+  "sites": 17,
+  "units": 5,
+  "distinct_offsets": 5,
+  "typed_offsets": 2,
+  "untyped_offsets": 3,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "1c",
+   "104e1b6c",
+   "10"
+  ]
+ },
+ {
+  "class": "menu_roomlist",
+  "sites": 17,
+  "units": 4,
+  "distinct_offsets": 7,
+  "typed_offsets": 1,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "101f6ff8",
+   "104e1d4c",
+   "80808080",
+   "54",
+   "10621838",
+   "101f6fcc"
+  ]
+ },
+ {
+  "class": "FDtSelectionNode",
+  "sites": 16,
+  "units": 12,
+  "distinct_offsets": 7,
+  "typed_offsets": 1,
+  "untyped_offsets": 6,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "efefefef",
+   "10332e88",
+   "1036bf28",
+   "1036bf1c",
+   "10332e90",
+   "10332f3c"
+  ]
+ },
+ {
+  "class": "FsMacroContainer",
+  "sites": 16,
+  "units": 8,
+  "distinct_offsets": 9,
+  "typed_offsets": 0,
+  "untyped_offsets": 9,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1f",
+   "103d3c84",
+   "17c",
+   "3d",
+   "1db0",
+   "10662db0",
+   "10578158",
+   "10360244"
+  ]
+ },
+ {
+  "class": "OnKeyDown",
+  "sites": 16,
+  "units": 4,
+  "distinct_offsets": 10,
+  "typed_offsets": 0,
+  "untyped_offsets": 10,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "c",
+   "a",
+   "f",
+   "10621838",
+   "b",
+   "10480af0",
+   "10",
+   "e"
+  ]
+ },
+ {
+  "class": "XiTextInputContext",
+  "sites": 16,
+  "units": 3,
+  "distinct_offsets": 9,
+  "typed_offsets": 2,
+  "untyped_offsets": 7,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "7f",
+   "41c",
+   "41b",
+   "41a",
+   "64",
+   "fe",
+   "10662d40"
+  ]
+ },
+ {
+  "class": "CIwOnePic",
+  "sites": 15,
+  "units": 2,
+  "distinct_offsets": 10,
+  "typed_offsets": 0,
+  "untyped_offsets": 10,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1045666c",
+   "104e1bf8",
+   "11",
+   "10",
+   "3f800000",
+   "31",
+   "294",
+   "80808080"
+  ]
+ },
+ {
+  "class": "menu_holdtime",
+  "sites": 15,
+  "units": 10,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10664520",
+   "10621838",
+   "1057876c",
+   "10578188",
+   "101d6ab0"
+  ]
+ },
+ {
+  "class": "YkWndCombine",
+  "sites": 14,
+  "units": 2,
+  "distinct_offsets": 7,
+  "typed_offsets": 2,
+  "untyped_offsets": 5,
+  "listed_unknown": 2,
+  "top_untyped": [
+   "10456a28",
+   "10621838",
+   "10663740",
+   "106634bc",
+   "106634c4"
+  ]
+ },
+ {
+  "class": "YkWndFriendMain",
+  "sites": 14,
+  "units": 5,
+  "distinct_offsets": 11,
+  "typed_offsets": 3,
+  "untyped_offsets": 8,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "80808080",
+   "e",
+   "23",
+   "25",
+   "10",
+   "11",
+   "24",
+   "101eb374"
+  ]
+ },
+ {
+  "class": "YmCameraManager",
+  "sites": 14,
+  "units": 10,
+  "distinct_offsets": 8,
+  "typed_offsets": 3,
+  "untyped_offsets": 5,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "103299f0",
+   "1032a37c",
+   "10456db8",
+   "10456dc4",
+   "10456d6c"
+  ]
+ },
+ {
+  "class": "FsWordCategory",
+  "sites": 13,
+  "units": 2,
+  "distinct_offsets": 6,
+  "typed_offsets": 1,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10456a28",
+   "101ba6c4",
+   "40",
+   "41",
+   "101ba6ac"
+  ]
+ },
+ {
+  "class": "menu_query",
+  "sites": 13,
+  "units": 7,
+  "distinct_offsets": 7,
+  "typed_offsets": 2,
+  "untyped_offsets": 5,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10456a28",
+   "ffffffff",
+   "fe",
+   "ffff",
+   "104e1b90"
+  ]
+ },
+ {
+  "class": "YkWndClinkItem",
+  "sites": 13,
+  "units": 5,
+  "distinct_offsets": 11,
+  "typed_offsets": 2,
+  "untyped_offsets": 9,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10663554",
+   "80808080",
+   "10663510",
+   "104e1d4c",
+   "10621838",
+   "20",
+   "27",
+   "10352ff0"
+  ]
+ },
+ {
+  "class": "CXiSchStatus",
+  "sites": 12,
+  "units": 1,
+  "distinct_offsets": 8,
+  "typed_offsets": 0,
+  "untyped_offsets": 8,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "34",
+   "10480af0",
+   "10456a28",
+   "30",
+   "ffffff",
+   "103d3c84",
+   "28",
+   "18"
+  ]
+ },
+ {
+  "class": "KzOSM",
+  "sites": 12,
+  "units": 10,
+  "distinct_offsets": 8,
+  "typed_offsets": 1,
+  "untyped_offsets": 7,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "80",
+   "1045666c",
+   "1032a430",
+   "1032a6e0",
+   "14",
+   "1045b690",
+   "10457554"
+  ]
+ },
+ {
+  "class": "PathDriveActorTask",
+  "sites": 12,
+  "units": 1,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10329d2c",
+   "10329d28",
+   "30",
+   "1032df68",
+   "10330684"
+  ]
+ },
+ {
+  "class": "YkWndItemCtrlEquip",
+  "sites": 12,
+  "units": 4,
+  "distinct_offsets": 10,
+  "typed_offsets": 0,
+  "untyped_offsets": 10,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "105781a8",
+   "80808080",
+   "10621838",
+   "10663740",
+   "105781a0",
+   "10130cbc",
+   "10130ce4",
+   "40"
+  ]
+ },
+ {
+  "class": "YkWndMapMain",
+  "sites": 12,
+  "units": 8,
+  "distinct_offsets": 10,
+  "typed_offsets": 0,
+  "untyped_offsets": 10,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032a22c",
+   "10664520",
+   "ffff",
+   "101f7b40",
+   "101faff0",
+   "104e1d4c",
+   "104dfd98",
+   "1037ce90"
+  ]
+ },
+ {
+  "class": "YkWndTrack",
+  "sites": 12,
+  "units": 5,
+  "distinct_offsets": 5,
+  "typed_offsets": 1,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "18",
+   "48",
+   "10333360"
+  ]
+ },
+ {
+  "class": "YmVuAnmElem",
+  "sites": 12,
+  "units": 2,
+  "distinct_offsets": 6,
+  "typed_offsets": 1,
+  "untyped_offsets": 5,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "30",
+   "1047cf7c",
+   "1032b238",
+   "1032ac10",
+   "231"
+  ]
+ },
+ {
+  "class": "CTkMenuCtrlData",
+  "sites": 11,
+  "units": 8,
+  "distinct_offsets": 6,
+  "typed_offsets": 2,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "f",
+   "1057847c",
+   "80805020"
+  ]
+ },
+ {
+  "class": "YkJpeg",
+  "sites": 11,
+  "units": 5,
+  "distinct_offsets": 8,
+  "typed_offsets": 3,
+  "untyped_offsets": 5,
+  "listed_unknown": 3,
+  "top_untyped": [
+   "1f",
+   "5a",
+   "20",
+   "a00000",
+   "10337e80"
+  ]
+ },
+ {
+  "class": "YkWndMessageList",
+  "sites": 11,
+  "units": 4,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "20",
+   "80808080",
+   "f",
+   "104df908"
+  ]
+ },
+ {
+  "class": "FsChatFilterConfigMenu",
+  "sites": 10,
+  "units": 6,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10379b08",
+   "10333360",
+   "80808080"
+  ]
+ },
+ {
+  "class": "CIwConfirm",
+  "sites": 9,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10456a28",
+   "1023d398",
+   "1023d38c"
+  ]
+ },
+ {
+  "class": "CTkMoneyCtrl",
+  "sites": 9,
+  "units": 2,
+  "distinct_offsets": 9,
+  "typed_offsets": 0,
+  "untyped_offsets": 9,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "3f800000",
+   "80808080",
+   "1034f7e0",
+   "40",
+   "10370084",
+   "80a06040",
+   "1047d128",
+   "3d"
+  ]
+ },
+ {
+  "class": "CTkMyRoom",
+  "sites": 9,
+  "units": 7,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10333360",
+   "b",
+   "fe",
+   "ffff"
+  ]
+ },
+ {
+  "class": "FsCSKButtons",
+  "sites": 9,
+  "units": 2,
+  "distinct_offsets": 8,
+  "typed_offsets": 0,
+  "untyped_offsets": 8,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106626a4",
+   "168",
+   "7f",
+   "67",
+   "ff",
+   "fe",
+   "a",
+   "10621838"
+  ]
+ },
+ {
+  "class": "menu_mp",
+  "sites": 9,
+  "units": 5,
+  "distinct_offsets": 8,
+  "typed_offsets": 1,
+  "untyped_offsets": 7,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "17",
+   "40c4c",
+   "103714e8",
+   "d",
+   "80808080",
+   "ff",
+   "10578294"
+  ]
+ },
+ {
+  "class": "menu_rem4line",
+  "sites": 9,
+  "units": 4,
+  "distinct_offsets": 2,
+  "typed_offsets": 1,
+  "untyped_offsets": 1,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10621838"
+  ]
+ },
+ {
+  "class": "menu_windowps",
+  "sites": 9,
+  "units": 4,
+  "distinct_offsets": 7,
+  "typed_offsets": 2,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "104e1bf8",
+   "19",
+   "1f",
+   "64",
+   "ffffffff"
+  ]
+ },
+ {
+  "class": "XiDoorActor",
+  "sites": 9,
+  "units": 1,
+  "distinct_offsets": 6,
+  "typed_offsets": 2,
+  "untyped_offsets": 4,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "1065cb04",
+   "1035bd98",
+   "10456d58",
+   "10456d50"
+  ]
+ },
+ {
+  "class": "XiSkeletonActor2",
+  "sites": 9,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "a12"
+  ]
+ },
+ {
+  "class": "YkWndConquestMain",
+  "sites": 9,
+  "units": 6,
+  "distinct_offsets": 7,
+  "typed_offsets": 1,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "101e8b00",
+   "fb",
+   "fe",
+   "40",
+   "fa",
+   "104dfd98"
+  ]
+ },
+ {
+  "class": "YkWndMessage",
+  "sites": 9,
+  "units": 5,
+  "distinct_offsets": 6,
+  "typed_offsets": 1,
+  "untyped_offsets": 5,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10578158",
+   "10621838",
+   "ffffff00",
+   "12c",
+   "f"
+  ]
+ },
+ {
+  "class": "YmDamValueProgElem",
+  "sites": 9,
+  "units": 2,
+  "distinct_offsets": 6,
+  "typed_offsets": 0,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047badc",
+   "104e1bf8",
+   "bf000000",
+   "3f800000",
+   "1045666c",
+   "144"
+  ]
+ },
+ {
+  "class": "YmSoundElem",
+  "sites": 9,
+  "units": 3,
+  "distinct_offsets": 7,
+  "typed_offsets": 0,
+  "untyped_offsets": 7,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "103d3cb8",
+   "10462538",
+   "103517ac",
+   "103517d0",
+   "1035176c",
+   "1035178c",
+   "10035b98"
+  ]
+ },
+ {
+  "class": "CIwHnHead",
+  "sites": 8,
+  "units": 1,
+  "distinct_offsets": 4,
+  "typed_offsets": 1,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10669024",
+   "40",
+   "10669030"
+  ]
+ },
+ {
+  "class": "menu_arealist",
+  "sites": 8,
+  "units": 3,
+  "distinct_offsets": 6,
+  "typed_offsets": 1,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "80808080",
+   "300000",
+   "10621838",
+   "48",
+   "104dfd98"
+  ]
+ },
+ {
+  "class": "menu_fep",
+  "sites": 8,
+  "units": 3,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "e",
+   "168"
+  ]
+ },
+ {
+  "class": "YkFurniture",
+  "sites": 8,
+  "units": 4,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10480af0"
+  ]
+ },
+ {
+  "class": "YkWndCombineResult",
+  "sites": 8,
+  "units": 3,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "10578204",
+   "22"
+  ]
+ },
+ {
+  "class": "CTkDelivery",
+  "sites": 7,
+  "units": 2,
+  "distinct_offsets": 5,
+  "typed_offsets": 1,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10480af0",
+   "1057876c",
+   "21",
+   "10578158"
+  ]
+ },
+ {
+  "class": "CTkDrawMessageWindow",
+  "sites": 7,
+  "units": 5,
+  "distinct_offsets": 5,
+  "typed_offsets": 1,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1062193c",
+   "104e1bf8",
+   "80808080",
+   "10621838"
+  ]
+ },
+ {
+  "class": "CTkTitle",
+  "sites": 7,
+  "units": 1,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10456a28",
+   "1025bf48",
+   "1025bf40"
+  ]
+ },
+ {
+  "class": "FsMainConfigMenu",
+  "sites": 7,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "d",
+   "b"
+  ]
+ },
+ {
+  "class": "menu_chatctrl",
+  "sites": 7,
+  "units": 1,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10662d40",
+   "103d3c84",
+   "1057876c",
+   "1036f5c8",
+   "10621838"
+  ]
+ },
+ {
+  "class": "menu_textcol3",
+  "sites": 7,
+  "units": 2,
+  "distinct_offsets": 6,
+  "typed_offsets": 2,
+  "untyped_offsets": 4,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10",
+   "10621838",
+   "10198f88",
+   "c"
+  ]
+ },
+ {
+  "class": "POL",
+  "sites": 7,
+  "units": 5,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "104df770",
+   "fffffffe",
+   "100f14dc",
+   "104dfd94",
+   "104df90c"
+  ]
+ },
+ {
+  "class": "YkWndBazarBuyCtrl",
+  "sites": 7,
+  "units": 2,
+  "distinct_offsets": 6,
+  "typed_offsets": 0,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10662d40",
+   "10338e60",
+   "10333360",
+   "101ddf4c",
+   "101ddf70",
+   "10621838"
+  ]
+ },
+ {
+  "class": "YkWndBlackMain",
+  "sites": 7,
+  "units": 4,
+  "distinct_offsets": 5,
+  "typed_offsets": 1,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "48",
+   "104dfd98",
+   "f",
+   "10621838"
+  ]
+ },
+ {
+  "class": "YmCombineWeather",
+  "sites": 7,
+  "units": 3,
+  "distinct_offsets": 3,
+  "typed_offsets": 1,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1065cb04",
+   "4000000"
+  ]
+ },
+ {
+  "class": "CIwTownMenu",
+  "sites": 6,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838"
+  ]
+ },
+ {
+  "class": "CMoOtTask",
+  "sites": 6,
+  "units": 4,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "54",
+   "1032ae94",
+   "1032ae64",
+   "1047bac4",
+   "1047bad0"
+  ]
+ },
+ {
+  "class": "Create",
+  "sites": 6,
+  "units": 2,
+  "distinct_offsets": 6,
+  "typed_offsets": 0,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "103873dc",
+   "10386c70",
+   "10386c88",
+   "1c",
+   "10386a60",
+   "18"
+  ]
+ },
+ {
+  "class": "CTkHandOver",
+  "sites": 6,
+  "units": 3,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "1057824c",
+   "1057847c",
+   "105781f0",
+   "838"
+  ]
+ },
+ {
+  "class": "FDtDataSet",
+  "sites": 6,
+  "units": 3,
+  "distinct_offsets": 6,
+  "typed_offsets": 6,
+  "untyped_offsets": 0,
+  "listed_unknown": 3,
+  "top_untyped": []
+ },
+ {
+  "class": "FsMiscConfigMenu",
+  "sites": 6,
+  "units": 3,
+  "distinct_offsets": 7,
+  "typed_offsets": 0,
+  "untyped_offsets": 7,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "a",
+   "e",
+   "f",
+   "1019ac30",
+   "10621838",
+   "1019ac6c",
+   "10336e10"
+  ]
+ },
+ {
+  "class": "menu_comyn",
+  "sites": 6,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106634c4",
+   "7f",
+   "80"
+  ]
+ },
+ {
+  "class": "OnDrawCalc",
+  "sites": 6,
+  "units": 2,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "104e1d4c",
+   "ffffff9c",
+   "1057847c",
+   "10578478"
+  ]
+ },
+ {
+  "class": "StDancer",
+  "sites": 6,
+  "units": 3,
+  "distinct_offsets": 6,
+  "typed_offsets": 0,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1099b138",
+   "40",
+   "43",
+   "48",
+   "47",
+   "30"
+  ]
+ },
+ {
+  "class": "XiFileImpl",
+  "sites": 6,
+  "units": 4,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1037cbb4",
+   "1037cbbc",
+   "1034f7e0",
+   "100"
+  ]
+ },
+ {
+  "class": "YkWndList",
+  "sites": 6,
+  "units": 3,
+  "distinct_offsets": 5,
+  "typed_offsets": 2,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "b",
+   "81"
+  ]
+ },
+ {
+  "class": "YmKeyFrame",
+  "sites": 6,
+  "units": 2,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032961c"
+  ]
+ },
+ {
+  "class": "FsPreParser",
+  "sites": 5,
+  "units": 1,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "103d3c84",
+   "f8",
+   "20"
+  ]
+ },
+ {
+  "class": "menu_maplist",
+  "sites": 5,
+  "units": 2,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "fffffffe",
+   "80808080",
+   "ffffffff",
+   "7fffffff"
+  ]
+ },
+ {
+  "class": "menu_mcrselop",
+  "sites": 5,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106627c4",
+   "11",
+   "f"
+  ]
+ },
+ {
+  "class": "menu_miss00",
+  "sites": 5,
+  "units": 3,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10667a7c",
+   "ffffffff",
+   "10578474",
+   "10456a28",
+   "1f"
+  ]
+ },
+ {
+  "class": "YkWndItemCtrlDelivery",
+  "sites": 5,
+  "units": 1,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10578198",
+   "10",
+   "105781a8"
+  ]
+ },
+ {
+  "class": "YkWndMapList",
+  "sites": 5,
+  "units": 2,
+  "distinct_offsets": 4,
+  "typed_offsets": 1,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "106636a0",
+   "1066369c"
+  ]
+ },
+ {
+  "class": "YkWndMyroomBankCtrlMove",
+  "sites": 5,
+  "units": 1,
+  "distinct_offsets": 6,
+  "typed_offsets": 0,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "101dbeac",
+   "101dbeb4",
+   "105781a8",
+   "a",
+   "40",
+   "1fdfe0"
+  ]
+ },
+ {
+  "class": "YkZip",
+  "sites": 5,
+  "units": 2,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1033cb7c",
+   "10669080",
+   "11",
+   "10621838",
+   "10669088"
+  ]
+ },
+ {
+  "class": "YmSpecularVumElem",
+  "sites": 5,
+  "units": 2,
+  "distinct_offsets": 5,
+  "typed_offsets": 0,
+  "untyped_offsets": 5,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047bc0e",
+   "30",
+   "1047bfa8",
+   "400",
+   "100410cc"
+  ]
+ },
+ {
+  "class": "CalcMove",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "ff",
+   "306c7440",
+   "30727440"
+  ]
+ },
+ {
+  "class": "CEnv",
+  "sites": 4,
+  "units": 4,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10456abc",
+   "10329a9c",
+   "104568fc",
+   "104566e8"
+  ]
+ },
+ {
+  "class": "CIwFaceMenu",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "f",
+   "a",
+   "103879d8",
+   "103879dc"
+  ]
+ },
+ {
+  "class": "CIwHairMenu",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "f",
+   "103879d8",
+   "103879dc"
+  ]
+ },
+ {
+  "class": "CIwRaceMenu",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "f",
+   "a",
+   "103879d8",
+   "103879dc"
+  ]
+ },
+ {
+  "class": "CKaTarget",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10480af0",
+   "ffffff00"
+  ]
+ },
+ {
+  "class": "CMoOcclusionMng",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047bfa8",
+   "1045666c"
+  ]
+ },
+ {
+  "class": "CTkEventMsg",
+  "sites": 4,
+  "units": 3,
+  "distinct_offsets": 3,
+  "typed_offsets": 1,
+  "untyped_offsets": 2,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10621838",
+   "104e1d4c"
+  ]
+ },
+ {
+  "class": "FsSkb",
+  "sites": 4,
+  "units": 2,
+  "distinct_offsets": 7,
+  "typed_offsets": 0,
+  "untyped_offsets": 7,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10456a28",
+   "101aeccc",
+   "101aecd4",
+   "172",
+   "101aed14",
+   "101aed1c",
+   "114"
+  ]
+ },
+ {
+  "class": "KaMenuYN",
+  "sites": 4,
+  "units": 2,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "fb",
+   "fffffffe",
+   "1022aa24",
+   "c4"
+  ]
+ },
+ {
+  "class": "menu_levmerit",
+  "sites": 4,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "10578158",
+   "10333360"
+  ]
+ },
+ {
+  "class": "menu_merityn",
+  "sites": 4,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10578408",
+   "10333360",
+   "10621838"
+  ]
+ },
+ {
+  "class": "menu_ut",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10483160",
+   "10483162"
+  ]
+ },
+ {
+  "class": "NT",
+  "sites": 4,
+  "units": 2,
+  "distinct_offsets": 4,
+  "typed_offsets": 0,
+  "untyped_offsets": 4,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "100db5d4",
+   "100db584",
+   "c9",
+   "104dfd98"
+  ]
+ },
+ {
+  "class": "YkWndFriendMenuStat",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10381fc7"
+  ]
+ },
+ {
+  "class": "YkWndPartyList",
+  "sites": 4,
+  "units": 1,
+  "distinct_offsets": 6,
+  "typed_offsets": 0,
+  "untyped_offsets": 6,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "7c",
+   "10663b52",
+   "10663b0c",
+   "10663b0a",
+   "10480af0",
+   "10663af4"
+  ]
+ },
+ {
+  "class": "YkWndSearchList",
+  "sites": 4,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 1,
+  "untyped_offsets": 1,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10664494"
+  ]
+ },
+ {
+  "class": "CYyVbMng",
+  "sites": 3,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047b978",
+   "208"
+  ]
+ },
+ {
+  "class": "FDtSubSlot",
+  "sites": 3,
+  "units": 3,
+  "distinct_offsets": 2,
+  "typed_offsets": 1,
+  "untyped_offsets": 1,
+  "listed_unknown": 1,
+  "top_untyped": [
+   "10332ec4"
+  ]
+ },
+ {
+  "class": "FFwNormalFont",
+  "sites": 3,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "2e"
+  ]
+ },
+ {
+  "class": "FsCSKSelect",
+  "sites": 3,
+  "units": 1,
+  "distinct_offsets": 7,
+  "typed_offsets": 0,
+  "untyped_offsets": 7,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10456a28",
+   "1019228c",
+   "10192294",
+   "172",
+   "101922d4",
+   "101922dc",
+   "114"
+  ]
+ },
+ {
+  "class": "FsTextInputDisplay",
+  "sites": 3,
+  "units": 3,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "101b8d38",
+   "7f",
+   "69"
+  ]
+ },
+ {
+  "class": "KaMenuEvitem",
+  "sites": 3,
+  "units": 3,
+  "distinct_offsets": 2,
+  "typed_offsets": 1,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1e"
+  ]
+ },
+ {
+  "class": "KaMenuMagicSel",
+  "sites": 3,
+  "units": 3,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10333360",
+   "10621838"
+  ]
+ },
+ {
+  "class": "menu_itemyinf",
+  "sites": 3,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "fc"
+  ]
+ },
+ {
+  "class": "menu_rmlo1",
+  "sites": 3,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106631d4",
+   "1033a6d0",
+   "10333360"
+  ]
+ },
+ {
+  "class": "YkWndBazarMessage",
+  "sites": 3,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1037f050",
+   "1037f054",
+   "10338ed4"
+  ]
+ },
+ {
+  "class": "YkWndCombineCtrl",
+  "sites": 3,
+  "units": 1,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106634ac",
+   "10578204",
+   "101e0670"
+  ]
+ },
+ {
+  "class": "YkWndFriendMenuMess",
+  "sites": 3,
+  "units": 2,
+  "distinct_offsets": 3,
+  "typed_offsets": 0,
+  "untyped_offsets": 3,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "48",
+   "54"
+  ]
+ },
+ {
+  "class": "CMoDX",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 1,
+  "untyped_offsets": 0,
+  "listed_unknown": 0,
+  "top_untyped": []
+ },
+ {
+  "class": "CTkMenuPrimitive",
+  "sites": 2,
+  "units": 2,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "3c"
+  ]
+ },
+ {
+  "class": "CTkMyRoom2",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838"
+  ]
+ },
+ {
+  "class": "CXiOpening",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1045666c",
+   "1f4"
+  ]
+ },
+ {
+  "class": "CYyObject",
+  "sites": 2,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10336668",
+   "1ac"
+  ]
+ },
+ {
+  "class": "FsMacroEditMenu",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838",
+   "1057847c"
+  ]
+ },
+ {
+  "class": "KzMOD",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "3f",
+   "40"
+  ]
+ },
+ {
+  "class": "MainFlow",
+  "sites": 2,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10014ab4",
+   "103601bc"
+  ]
+ },
+ {
+  "class": "menu_conf3win",
+  "sites": 2,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "80808080",
+   "104e1bf8"
+  ]
+ },
+ {
+  "class": "menu_sortyn",
+  "sites": 2,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "103860fc",
+   "10621838"
+  ]
+ },
+ {
+  "class": "YkWndClinkList",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10339728",
+   "10333360"
+  ]
+ },
+ {
+  "class": "YkWndFriendMenuMain",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10381fc8"
+  ]
+ },
+ {
+  "class": "YkWndMessageReply2",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838"
+  ]
+ },
+ {
+  "class": "YkWndMogOut",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1037ec30",
+   "10621838"
+  ]
+ },
+ {
+  "class": "YkWndNetStat",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 2,
+  "untyped_offsets": 0,
+  "listed_unknown": 1,
+  "top_untyped": []
+ },
+ {
+  "class": "YkWndShopBuyCtrl",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "30",
+   "ffbfbfc0"
+  ]
+ },
+ {
+  "class": "YmAnmElem",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032ac90",
+   "1c0"
+  ]
+ },
+ {
+  "class": "YmDistProgElem",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032b298",
+   "198"
+  ]
+ },
+ {
+  "class": "YmDistRingElem",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032b4d8",
+   "1ba"
+  ]
+ },
+ {
+  "class": "YmLightMapMmdElem",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032b1d8",
+   "198"
+  ]
+ },
+ {
+  "class": "YmMcb",
+  "sites": 2,
+  "units": 2,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032a5e8",
+   "20"
+  ]
+ },
+ {
+  "class": "YmVuDistProgElem",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032b2f8",
+   "1e0"
+  ]
+ },
+ {
+  "class": "YmVuLineProgElem",
+  "sites": 2,
+  "units": 1,
+  "distinct_offsets": 2,
+  "typed_offsets": 0,
+  "untyped_offsets": 2,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032b178",
+   "1e8"
+  ]
+ },
+ {
+  "class": "CAcc",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 1,
+  "untyped_offsets": 0,
+  "listed_unknown": 1,
+  "top_untyped": []
+ },
+ {
+  "class": "CMoDxStatusMng",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032c10c"
+  ]
+ },
+ {
+  "class": "CMoOT",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032b6f4"
+  ]
+ },
+ {
+  "class": "CodeQUERY",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838"
+  ]
+ },
+ {
+  "class": "CTkItemCtrl",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838"
+  ]
+ },
+ {
+  "class": "CTkSocial",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "fe"
+  ]
+ },
+ {
+  "class": "CXiGeomActor",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "74696e69"
+  ]
+ },
+ {
+  "class": "CYyMoveBlendQue",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032a240"
+  ]
+ },
+ {
+  "class": "CYyTexBase",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1047b970"
+  ]
+ },
+ {
+  "class": "FsCSKLogic",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106626a0"
+  ]
+ },
+ {
+  "class": "FsFepPalette",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10337200"
+  ]
+ },
+ {
+  "class": "FsGameConfigMenu",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10336ac8"
+  ]
+ },
+ {
+  "class": "FsKeyboard",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "f4"
+  ]
+ },
+ {
+  "class": "FsMPaletteOneMenu",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10337364"
+  ]
+ },
+ {
+  "class": "FsMPaletteTwoMenu",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "103373bc"
+  ]
+ },
+ {
+  "class": "GNString",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10332e30"
+  ]
+ },
+ {
+  "class": "KaMenuBuff",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1033c204"
+  ]
+ },
+ {
+  "class": "KzMotionQueList",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "4c"
+  ]
+ },
+ {
+  "class": "menu_album",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "fe"
+  ]
+ },
+ {
+  "class": "menu_conf12wi",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "b"
+  ]
+ },
+ {
+  "class": "menu_conf2win",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "3f800000"
+  ]
+ },
+ {
+  "class": "menu_fulllog",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10480af0"
+  ]
+ },
+ {
+  "class": "menu_itmstora",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1e"
+  ]
+ },
+ {
+  "class": "menu_mcresmn",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "ffffff00"
+  ]
+ },
+ {
+  "class": "menu_money",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "ffff"
+  ]
+ },
+ {
+  "class": "menu_rmlo2",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106631d4"
+  ]
+ },
+ {
+  "class": "menu_rmlo4",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106631d4"
+  ]
+ },
+ {
+  "class": "KzFQuat",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1045f030"
+  ]
+ },
+ {
+  "class": "YkAlbum",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "c"
+  ]
+ },
+ {
+  "class": "YkDiary",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "ffff"
+  ]
+ },
+ {
+  "class": "YkSoldier",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "ffffffff"
+  ]
+ },
+ {
+  "class": "YkWndBazarSellCtrl",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "f"
+  ]
+ },
+ {
+  "class": "YkWndItemCtrlPlnt",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "106631d4"
+  ]
+ },
+ {
+  "class": "YkWndSearchMenuZone",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "10621838"
+  ]
+ },
+ {
+  "class": "YmNullProgElem",
+  "sites": 1,
+  "units": 1,
+  "distinct_offsets": 1,
+  "typed_offsets": 0,
+  "untyped_offsets": 1,
+  "listed_unknown": 0,
+  "top_untyped": [
+   "1032b5f8"
+  ]
+ }
+]
