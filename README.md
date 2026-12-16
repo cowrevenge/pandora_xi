@@ -2,11 +2,11 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 2.9% judged gold on the 32-bit judge (631 gold of 2,269 judged there), pass rate 27.8% (gold / judged). 621 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 2.9% judged gold on the 32-bit judge (631 gold of 2,269 judged there), pass rate 27.8% (gold / judged). 623 of that gold survived the sabotage control on that judge.
 
-Measured at commit 12051d09, 2026-12-17 08:49 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit f99b0e1a, 2026-12-17 08:56 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (29,448 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
+x64 DLL: LINKED (29,462 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,184 / 21,505 functions
@@ -28,9 +28,9 @@ typed    ##################..  89.9%  462 / 514 classes
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
 | 32-bit judge (build/judge/verdicts_x86.json): gold | 631 |
-| of those, survived the sabotage control on THAT judge | 621 |
+| of those, survived the sabotage control on THAT judge | 623 |
 | rows judged on the 32-bit judge so far | 2,269 |
-| gold rows re-proved against the bytes on disk this run | 379 of 631 |
+| gold rows re-proved against the bytes on disk this run | 487 of 631 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 5,188 |
 | not converted (no unit on disk) | 225 |
@@ -63,7 +63,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 223 | class: pass 223: the stale re-ask now covers EVERY row whose bytes moved, not only the gold ones - the goal s third queue clause, run gold-first so the headline cannot quietly drift. The drain is working a 1,920-row stale queue; re-asking can also move a fail to gold because passes 207/219/221/222 changed what the judge compiles. | group taken: the goal s own queue order: keep the 32-bit judge queue draining at all times - x64-gold rows never judged on 32-bit first, then never judged at all, THEN any unit whose bytes changed. Pass 220 implemented the fingerprint and XPOOL=stale for GOLD rows only; this completes the last clause. | rule changed: build/patch_staleall223.py in build/queue32.py: XPOOL=stale returns every row in the store whose recorded fingerprint is missing or no longer matches the unit, its header, the generated shim and the stub arm - ORDERED gold rows first then everything else, so the headline is re-proved before the long tail. Rows already current are skipped, which is what makes the queue shrink. Reversible with --revert, which also proves pass 220 s fp/ts booking survives the revert. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
+Last pass: pass 224 | class: pass 224: the CRT name list is measured off the library, not written from memory. 20 installed units take a name libucrt.lib also DEFINES (wctomb, mbtowc, isalpha, signal, raise, rand, setlocale and the rest of the ctype/wchar/locale/multibyte family the hand-written CRT_NAMES never carried); the station now namespaces them, switch PNX_CRTNAME224. | group taken: Phase 3, the named cause pass 221 left behind: 101c49a0 and 101c49b0 die in the 32-bit link on libucrt.lib(wctomb.obj) LNK2005 _wctomb already defined in wctomb_10323bf7.obj. The station already had _is_crt_name / CRT_NAMES / CRT_PREFIX with a comment explaining the hazard, but the list was written from memory and missed the ctype/wchar/locale/multibyte family, which is how wctomb got in. | rule changed: build/patch_crtname224.py in tools/nativeize.py: CRT_NAMES_MEASURED224, read out of build/crtname224.json by the patch script so the rule and its evidence cannot drift apart, consulted by _is_crt_name() behind PNX_CRTNAME224 (default on). EVIDENCE: dumpbin /linkermember:1 on Windows Kits/10/Lib/10.0.26100.0/ucrt/x86/libucrt.lib (2,382 defined symbols parsed) intersected with the names the registry has given installed units - 20 collisions, one row each. The patch refuses to run at all if the evidence file is missing or implausibly small. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

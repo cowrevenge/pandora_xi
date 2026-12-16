@@ -3132,11 +3132,44 @@ def rebind_int_expr(e, types, depth=0):
     return False
 
 
+# PASS 224: the CRT list measured off the LIBRARY the prover links, not written from memory.
+# EVIDENCE: dumpbin /linkermember:1 <Windows Kits>/Lib/10.0.26100.0/ucrt/x86/libucrt.lib (2,382 defined symbols
+# parsed) intersected with the names the registry has given installed units - build/crtname224.py, and the list
+# below is read out of build/crtname224.json by this patch script, so the rule and its evidence cannot drift apart.
+# It is the ctype / wchar / locale / multibyte family the hand-written CRT_NAMES never carried, and it is why
+# `wctomb` reached the tree and cost two gold rows (notes/BLOCKED.csv, pass 221).
+CRT_NAMES_MEASURED224 = frozenset((
+    'isalnum',
+    'isalpha',
+    'isdigit',
+    'islower',
+    'isprint',
+    'isspace',
+    'iswctype',
+    'iswprint',
+    'iswspace',
+    'mbstowcs',
+    'mbtowc',
+    'raise',
+    'rand',
+    'setlocale',
+    'signal',
+    'srand',
+    'terminate',
+    'tolower',
+    'toupper',
+    'wctomb',
+))
+STUB_CRT224 = (os.environ.get('PNX_CRTNAME224') or '1').strip().lower() not in ('0', 'off', 'no', 'false')
+
+
 def _is_crt_name(nm):
     """Would a free function called this collide with a declaration the headers already give us?"""
     if not nm:
         return False
     if nm in CRT_NAMES:
+        return True
+    if STUB_CRT224 and nm in CRT_NAMES_MEASURED224:      # PASS 224: measured off libucrt.lib, not remembered
         return True
     return nm.startswith(CRT_PREFIX) or nm in ('main', 'wmain')
 

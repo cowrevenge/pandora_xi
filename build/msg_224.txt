@@ -1,0 +1,41 @@
+Pass 224: the CRT name list is measured off the library, not written from memory
+
+Group: Phase 3, the named cause pass 221 left behind (101c49a0 / 101c49b0 die in the 32-bit link on
+libucrt.lib(wctomb.obj) LNK2005 _wctomb already defined in wctomb_10323bf7.obj).
+
+The station already namespaced colliding free-function names via _is_crt_name / CRT_NAMES / CRT_PREFIX, and the
+comment there even explains the hazard (strcspn, fgets). But the list was WRITTEN FROM MEMORY: it carries
+abs/malloc/printf/str*/mem*/wcs* and never the ctype / wchar / locale / multibyte family, which is how `wctomb` got
+in and cost two gold rows - invisible until the prover happened to pull libucrt.lib(wctomb.obj) into the same image.
+
+EVIDENCE (build/crtname224.py): dumpbin /linkermember:1 on
+Windows Kits/10/Lib/10.0.26100.0/ucrt/x86/libucrt.lib -> 2,382 defined symbols parsed; intersected with the names the
+registry has given installed units -> 20 collisions, one row each (isalnum, isalpha, isdigit, islower, isprint,
+isspace, iswctype, iswprint, iswspace, mbstowcs, mbtowc, raise, rand, setlocale, signal, srand, terminate, tolower,
+toupper, wctomb). build/patch_crtname224.py READS that list out of build/crtname224.json and writes it into the
+station as CRT_NAMES_MEASURED224, consulted by _is_crt_name behind PNX_CRTNAME224 (default on), so rule and evidence
+cannot drift apart; the patch refuses to run at all if the evidence file is missing or implausibly small.
+
+ARMS (build/control_crtname224.py, OFF = git show HEAD:tools/nativeize.py as a second module): predicate 20/20
+measured names True, no ordinary name True, and the OLD list (strcspn) still works with the switch off; population 18
+of 20 affected rows change their function name; attributable 0 unexplained; shape 0 renamed rows whose body or header
+differs beyond the name; can-fail 60 outside rows, 0 moved; no-drift 0 renamed rows are judged gold and no product
+file moved; compile 14 ok at both widths. VERDICT PASS. Two of the twenty do not rename because they do not render
+today at all - 10313bb4 (toupper) and 103145e4 (tolower) are station-refused on the machine-register lane; printed,
+not smoothed over.
+
+ARM BUG THAT NEARLY FALSIFIED A GOOD RULE: the first shape arm replaced only the OFF name in the OFF text and only
+the ON name in the ON text, so callee names that EMBED the same word (free_wctomb_lk_10323c50,
+free_mbstowcs_lk_10313714, free_setlocale_get_all_10317c51) stayed unnormalised on one side and the arm reported
+four body changes that did not exist. build/shapediff224.py printed the lines; canon(text, *names) now normalises
+every name that may legitimately differ.
+
+HALF-RELEASE ON PURPOSE: the render rule ships, nothing is re-rendered. A rename is identity (callers #include
+"<name>_<entry>.h" and call <name>) and the release closure does not yet reach a fixed point on header/name changes
+(pass 205's reopen condition; pass 203 withheld a rename for exactly this reason). So the family stops growing now,
+the two rows stay in notes/BLOCKED.csv with the named fix, and harvesting the 20 rows is a release problem, not a
+rule problem - the no-drift arm asserts `product files moved: ""` so that is checked, not claimed.
+
+Board: 98.5% native, 2.9% judged gold on the 32-bit judge (631 of 2,269 judged), pass rate 27.8%, 623
+control-trusted, 478 gold rows re-proved against the bytes on disk (stale drain running gold-first, none lost); x64
+0 errors, x86 0 errors, pointer-width 0; WALL 4 groups.
