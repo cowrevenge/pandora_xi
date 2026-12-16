@@ -2,7 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrixConnect_do_sqmoChannelGetValue_1027e580.h"
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_1027ca10.h"
+#include "SqConnector_forward_indirect_1028d990.h"
 #include "SqMatrixConnect_do_vec4_copy_1027e730.h"
+#include "chnBlendBuild_forward_helper_1028d9a0.h"
+#include "game_in_file_sqmoMixerMotion_b_shared_step_1028d910.h"
 #include "game_in_file_sqmoMixerMotion_b_shared_step_a_1027d0d0.h"
 #include "game_in_file_sqmoMixerMotion_b_shared_step_b_1027d0a0.h"
 #include "sqmoChannelGetValue_10284f70.h"
@@ -304,7 +307,7 @@ L_1027e67c: ;
 E_1027e67c:
                 t28 = xi_ld32(XI_PTR(unsigned char *, ebx) + (48));
                 d29 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, eax + edx)))) * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))) + (double)xi_ldf32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (48)))));
-                xi_stf32(XI_PTR(unsigned char *, esi * 4u + t28), (uint32_t)((float)d29));
+                xi_stf32(XI_PTR(unsigned char *, esi * 4u + t28), (float)((float)d29));
                 if (edi != 1u)
                 {
                     eax = eax + 4u;

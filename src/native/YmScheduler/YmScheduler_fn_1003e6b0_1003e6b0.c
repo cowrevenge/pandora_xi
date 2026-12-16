@@ -270,12 +270,12 @@ L_1003e83c: ;
             t35 = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
             xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(t35));
             d36 = xi_fr(pnx_fcw, d34 * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (12)));
-            xi_stf32(XI_PTR(unsigned char *, eax) + (28), (uint32_t)((float)d36));
+            xi_stf32(XI_PTR(unsigned char *, eax) + (28), (float)((float)d36));
             d37 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-24)) * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (16)));
             xi_st32(XI_PTR(unsigned char *, eax) + (12), (uint32_t)(0u));
             xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(0u));
             xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(0x3f800000u));
-            xi_stf32(XI_PTR(unsigned char *, eax) + (32), (uint32_t)((float)d37));
+            xi_stf32(XI_PTR(unsigned char *, eax) + (32), (float)((float)d37));
             if ((int32_t)(edi + 1u) < (int32_t)(xi_ld8(XI_PTR(unsigned char *, ebp) + (2)) * 6u))
             {
                 eax = eax + 0x24u;

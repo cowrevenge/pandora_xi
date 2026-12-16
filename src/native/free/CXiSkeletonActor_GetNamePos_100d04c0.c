@@ -35,7 +35,7 @@ double d4;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (2240)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
     *out_eax = arg3;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     t5 = (uint32_t)(uintptr_t)(CXiActor_NameCalc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg2, arg3, 0u, 0u, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx));

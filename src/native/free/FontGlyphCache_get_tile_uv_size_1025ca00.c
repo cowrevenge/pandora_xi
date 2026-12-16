@@ -11,10 +11,10 @@ double d2;
 
     t1 = xi_ld32(self + (36));
     d2 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) / (double)(int64_t)cow_i64(t1, 0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d2));
     t3 = xi_ld32(self + (40));
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)) / (double)(int64_t)cow_i64(t3, 0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
     *out_edx = 0u;
     return;
 }

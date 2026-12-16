@@ -203,7 +203,7 @@ L_1030518d: ;
 E_1030518d:
                                 t10 = xi_ld16(XI_PTR(unsigned char *, eax * 2u + loc_18));
                                 d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t10 * xi_ldf64(XI_PTR(unsigned char *, ecx) + (0))) * xi_ldf64(XI_PTR(unsigned char *, loc_c) + (0)));
-                                xi_stf32(XI_PTR(unsigned char *, eax * 4u + edx), (uint32_t)((float)d11));
+                                xi_stf32(XI_PTR(unsigned char *, eax * 4u + edx), (float)((float)d11));
                                 if ((int32_t)(ecx + 8u) < (int32_t)0x10349450u)
                                 {
                                     eax = eax + 1u;

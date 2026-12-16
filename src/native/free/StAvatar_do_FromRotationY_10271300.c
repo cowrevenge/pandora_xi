@@ -211,7 +211,7 @@ double d1;
 ;
     }
     d24 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1099b110u)) - (double)(XI_GLOBAL(float, 0x1099b10cu))) * (double)(XI_GLOBAL(float, 0x1099cdb8u))) + (double)(XI_GLOBAL(float, 0x1099b10cu)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (120), (uint32_t)((float)d24));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (120), (float)((float)d24));
     d25 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)(XI_GLOBAL(float, 0x1099cdb8u))) * (double)(XI_GLOBAL(float, 0x1032cf58u)));
     if ((xi_fsw((double)(XI_GLOBAL(float, 0x1099cdb4u)), d25, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
@@ -249,11 +249,11 @@ double d1;
     xi_st32(pnx_sp0 + (-140), (uint32_t)(esi));
     d33 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)(XI_GLOBAL(float, 0x1099cdb8u))) * (double)(XI_GLOBAL(float, 0x1099b120u)));
     d34 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1099b108u)) - (double)(XI_GLOBAL(float, 0x1099b104u)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (92), (uint32_t)((float)d33));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (92), (float)((float)d33));
     d35 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1099b108u)) - xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1099cdb8u)) * d34));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (96), (uint32_t)((float)d35));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (96), (float)((float)d35));
     d36 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)(XI_GLOBAL(float, 0x1099cdb8u))) * (double)(XI_GLOBAL(float, 0x1099b124u)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (100), (uint32_t)((float)d36));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (100), (float)((float)d36));
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
@@ -263,7 +263,7 @@ double d1;
     t39 = in_edx;
     xi_st32(pnx_sp0 + (-144), (uint32_t)(esi));
     d40 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1099b114u)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1099b114u)) - (double)(XI_GLOBAL(float, 0x1099b118u))) * (double)(XI_GLOBAL(float, 0x1099cdb8u))));
-    xi_stf32(XI_PTR(unsigned char *, ebx) + (20), (uint32_t)((float)d40));
+    xi_stf32(XI_PTR(unsigned char *, ebx) + (20), (float)((float)d40));
     *out_ecx = t38;
     xi_st32(pnx_sp0 + (136), xi_ld32(pnx_sp0 + (-140)));
     t41 = (sqxfXformTD_Update(esi, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);

@@ -103,7 +103,7 @@ L_1001afca: ;
         xi_st8(XI_PTR(unsigned char *, ebx) + (8), (uint8_t)(1u));
         xi_st32(XI_PTR(unsigned char *, ebx) + (12), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, ebx) + (16), (uint32_t)(0u));
-        xi_stf32(XI_PTR(unsigned char *, ebx) + (24), (uint32_t)((float)d12));
+        xi_stf32(XI_PTR(unsigned char *, ebx) + (24), (float)((float)d12));
         if ((int32_t)arg5 <= 0)
         {
             eax = arg5;
@@ -133,9 +133,9 @@ L_1001b033: ;
             }
             t16 = arg_0xc;
             d17 = (double)xi_ldf32(XI_PTR(unsigned char *, eax + esi));
-            xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d17));
+            xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d17));
             d18 = (double)xi_ldf32(XI_PTR(unsigned char *, ecx + esi));
-            xi_stf32(XI_PTR(unsigned char *, edi) + (-52), (uint32_t)((float)d18));
+            xi_stf32(XI_PTR(unsigned char *, edi) + (-52), (float)((float)d18));
             xi_st8(XI_PTR(unsigned char *, ebp + ebx + 0x4cu), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi + t16))));
             if ((int32_t)(ebp + 1u) < (int32_t)arg5)
             {
@@ -157,7 +157,7 @@ L_1001b033: ;
             x0 = d19;
             x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
         }
-        xi_stf32(XI_PTR(unsigned char *, ebx) + (32), (uint32_t)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, ebx) + (32), (float)((float)x0));
         if (edi != 0u)
         {
             t20 = arg_0x18;

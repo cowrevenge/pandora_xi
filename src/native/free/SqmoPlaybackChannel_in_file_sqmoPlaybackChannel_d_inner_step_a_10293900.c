@@ -17,7 +17,7 @@ void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_a(uint32_t par
           fVar2 = xi_ldf32(XI_PTR(unsigned char *, param_2) + (0));
           param_2 = param_2 + 4u * (uint32_t)(1);
           param_3 = param_3 + -1;
-          xi_stf32(XI_PTR(unsigned char *, param_1 + -4 + (int)param_2), (uint32_t)(xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (0)) - fVar2));
+          xi_stf32(XI_PTR(unsigned char *, param_1 + -4 + (int)param_2), (float)(xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (0)) - fVar2));
         } while (param_3 != 0);
       }
       return;

@@ -125,7 +125,7 @@ E_1016f149:
     xi_st32(self + (213296), (uint32_t)(0x4b18967fu));
     xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d7));
     t8 = xi_ld8(self + (213286));
-    xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)d5));
+    xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)d5));
     if ((uint8_t)t8 != 0u)
     {
         loc_10 = xi_ld32(pnx_sp0 + (-16));

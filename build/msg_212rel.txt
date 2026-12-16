@@ -1,0 +1,23 @@
+Pass 212 release: 617 units re-rendered so a float store passes a float (fixed point, 0 refused kept old text)
+
+The rows the pass-212 rule touches: every unit whose vendor lift does wrf32/wrf64 through a pointer / loaded-base
+address now emits xi_stf32(ptr, (float)(v)) / xi_stf64(ptr, (double)(v)) instead of xi_stf32(ptr, (uint32_t)(v)).
+The helper is `static inline void xi_stf32(unsigned char *p, float v) { memcpy(p, &v, sizeof v); }`
+(src/native/include/xi_native.h:191), so the old spelling converted the guest's float to an integer and back
+before the memcpy - a 0.7f value landed as 0x00000000 where the guest wrote 0x3f333333. The compiler is blind to
+it because uint32_t converts to float silently; only the judge sees it.
+
+Asked 619 rows (build/floatstore212.json, the installed units that pass an integer into a float storer), 622
+shipped after the caller closure, 5 refused for reasons unrelated to this rule (the guest-plumbing and
+machine-register lanes, already listed) and those kept their previous text, so nothing regressed. The release
+iterated to a fixed point with the frozen guard active, so the 9 frozen rows stayed frozen.
+
+Cross-unit compile after the release (build/whole188.py, the trusted check because a per-unit gate cannot see a
+cross-unit arity break): x64 ok 21,280 fail 0 unmeasured 0 pointer-width 0 and the same at x86. The tree is
+pushable under the goal's rule, and this commit lands BEFORE the long re-judge so a crash or compaction loses
+nothing.
+
+Drift position, measured rather than assumed: build/mkpool212.py checked the two verdict stores for the 622
+touched rows and found 0 judged gold on the counted 32-bit judge and 0 in the x64 backlog store, 75 fail and 537
+never judged. So this rule cannot turn a gold unit non-gold, and the re-judge run (build/pool212.json under the
+standing 32-bit drain, XREFRESH=1) can only add gold or repeat a failure.

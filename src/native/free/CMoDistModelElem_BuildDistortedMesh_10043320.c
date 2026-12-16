@@ -247,8 +247,8 @@ E_100433ce:
         ebx = t15;
 E_10043402:
         d17 = (double)xi_ldf32(self + (404));
-        xi_stf32(XI_PTR(unsigned char *, ebx) + (52), (uint32_t)((float)d17));
-        xi_stf32(XI_PTR(unsigned char *, ebx) + (48), (uint32_t)((float)d17));
+        xi_stf32(XI_PTR(unsigned char *, ebx) + (52), (float)((float)d17));
+        xi_stf32(XI_PTR(unsigned char *, ebx) + (48), (float)((float)d17));
         t18 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) + 1u;
         t19 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
         t20 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) * 4u + 0xa10u));

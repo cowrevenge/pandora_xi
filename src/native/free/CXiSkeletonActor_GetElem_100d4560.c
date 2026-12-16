@@ -401,7 +401,7 @@ E_100d47d9:
     t59 = xi_ld32(pnx_sp0 + (-100));
     t60 = xi_ld32(pnx_sp0 + (-104));
     d61 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)xi_as_f32(arg_0x4)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, t57) + (4), (uint32_t)((float)d61));
+    xi_stf32(XI_PTR(unsigned char *, t57) + (4), (float)((float)d61));
     *out_ebx = xi_ld32(pnx_sp0 + (-92));
     *out_esi = t59;
     *out_edi = t60;

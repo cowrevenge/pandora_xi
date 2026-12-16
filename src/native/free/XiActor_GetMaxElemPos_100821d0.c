@@ -8,7 +8,7 @@ double d1;
     uint32_t t2;
 
     d1 = (double)(XI_GLOBAL(float, 0x1035825cu));
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d1));
     xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)((XI_GLOBAL(uint32_t, 0x10358260u))));
     t2 = (XI_GLOBAL(uint32_t, 0x10358264u));
     xi_st32(XI_PTR(unsigned char *, arg2) + (8), (uint32_t)(t2));

@@ -152,7 +152,7 @@ E_10295ae0:
 L_10295af9: ;
 E_10295af9:
     d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + edx * ebp * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (48)))) - (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + edx * edi * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (48))))) * (double)arg_0x4) + (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + edx * edi * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (48)))));
-    xi_stf32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (52))), (uint32_t)((float)d11));
+    xi_stf32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (52))), (float)((float)d11));
     if ((int32_t)(eax + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, ebx) + (28)))
     {
         eax = eax + 1u;

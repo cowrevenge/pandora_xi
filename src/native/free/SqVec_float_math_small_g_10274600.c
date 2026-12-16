@@ -10,9 +10,9 @@ void SqVec_float_math_small_g(uint32_t arg4, uint32_t arg1, uint32_t arg2, float
 double d1;
     double d2;
     d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) + xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))) + xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (4))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
     *out_edx = arg1;
     return;
 }

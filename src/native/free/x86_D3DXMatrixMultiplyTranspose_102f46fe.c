@@ -73,7 +73,7 @@ L_102f473c: ;
 E_102f473c:
     pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, edx + esi * 4u + 0x10u)));
     d1 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, x2 * (double)xi_ldf32(XI_PTR(unsigned char *, edx + esi * 4u + 0x30u))), xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, edx + esi * 4u + 0x10u))))), xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, x1 * (double)xi_ldf32(XI_PTR(unsigned char *, edx + esi * 4u + 0x20u))), xi_fr(pnx_fcw, x3 * (double)xi_ldf32(XI_PTR(unsigned char *, edx + esi * 4u + 0x40u)))))));
-    xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (float)((float)d1));
     if (esi + 1u != 0u)
     {
         ebx = ebx + 0x10u;

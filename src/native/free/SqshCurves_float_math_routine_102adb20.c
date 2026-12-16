@@ -55,7 +55,7 @@ L_102adb5b: ;
         arg_0xc = (uint32_t)(0u);
     }
     d2 = xi_fr(pnx_fcw, (double)arg_0x8 - (double)(int32_t)arg_0xc);
-    xi_stf32(XI_PTR(unsigned char *, ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (float)((float)d2));
     if ((int32_t)edi > 0)
     {
         ecx = ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
@@ -71,7 +71,7 @@ L_102adb5b: ;
         arg_0xc = (uint32_t)(0u);
     }
     d3 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc - (double)arg_0x8);
-    xi_stf32(XI_PTR(unsigned char *, ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), (float)((float)d3));
     if ((int32_t)(edi + edx) < 0)
     {
         x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
@@ -85,7 +85,7 @@ L_102adbc4: ;
         d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) / xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) - arg1 - 0x18u)) + (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0))));
         arg_0xc = (float)((float)d4);
         d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) - arg1 - 0x18u))) + x0);
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d5));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d5));
         if (esi != 1u)
         {
             eax = eax + 4u;
@@ -97,7 +97,7 @@ L_102adbc4: ;
         x0 = xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)));
         edx = loc_1c;
     }
-    xi_stf32(XI_PTR(unsigned char *, loc_20) + (0), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, loc_20) + (0), (float)((float)x0));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(loc_24 - 1u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(loc_20 + 4u));
     if ((int32_t)(edi + edx + 1u) < 3)

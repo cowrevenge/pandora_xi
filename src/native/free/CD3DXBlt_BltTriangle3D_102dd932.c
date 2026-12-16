@@ -822,13 +822,13 @@ L_102ddc40: ;
 E_102ddc40:
     d59 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (4)) * (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (4))) * (double)xi_ldf32(XI_PTR(unsigned char *, loc_14) + (4)));
     d60 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d59 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (-8))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u)));
-    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u), (uint32_t)((float)d60));
+    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u), (float)((float)d60));
     d61 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d59 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (-4))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 4u)));
-    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 4u), (uint32_t)((float)d61));
+    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 4u), (float)((float)d61));
     d62 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d59 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (0))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 8u)));
-    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 8u), (uint32_t)((float)d62));
+    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 8u), (float)((float)d62));
     d63 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d59 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (4))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 0xcu)));
-    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 0xcu), (uint32_t)((float)d63));
+    xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) * 0x10u + 0xcu), (float)((float)d63));
     ecx = ecx + 8u;
     loc_38 = xi_ld32(pnx_sp0 + (-56));
     loc_34 = xi_ld32(pnx_sp0 + (-52));

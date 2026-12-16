@@ -144,7 +144,7 @@ double d30;
     t28 = xi_ld32(pnx_sp0 + (-80));
     t29 = xi_ld32(pnx_sp0 + (-84));
     d30 = (double)xi_ldf32(pnx_sp0 + (-88));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d30));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d30));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t28));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t29));
     t31 = xi_ld32(pnx_sp0 + (-100));

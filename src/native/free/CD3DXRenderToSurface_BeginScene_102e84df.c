@@ -258,10 +258,10 @@ E_102e8713:
 L_102e8570: ;
 E_102e8570:
     xi_st32(XI_PTR(unsigned char *, ebx) + (60), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, ebx) + (76), (uint32_t)((float)0.0));
+    xi_stf32(XI_PTR(unsigned char *, ebx) + (76), (float)((float)0.0));
     xi_st32(XI_PTR(unsigned char *, ebx) + (64), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, ebx) + (68), (uint32_t)(edx));
-    xi_stf32(XI_PTR(unsigned char *, ebx) + (80), (uint32_t)((float)1.0));
+    xi_stf32(XI_PTR(unsigned char *, ebx) + (80), (float)((float)1.0));
     xi_st32(XI_PTR(unsigned char *, ebx) + (72), (uint32_t)(ecx));
 L_102e858d: ;
 E_102e858d:

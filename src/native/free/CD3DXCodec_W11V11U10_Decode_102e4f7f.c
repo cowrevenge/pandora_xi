@@ -49,13 +49,13 @@ L_102e4fb4: ;
         arg_0xc = (uint32_t)(t4);
         t6 = arg_0x4;
         d7 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (double)(XI_GLOBAL(float, 0x1032ac88u)));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)d7));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)d7));
         t8 = arg_0xc;
         arg_0xc = (uint32_t)((uint32_t)(int16_t)t6);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)((float)xi_fr(pnx_fcw, (double)(int32_t)t8 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (float)((float)xi_fr(pnx_fcw, (double)(int32_t)t8 * x0)));
         d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)d9));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)1.0));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (float)((float)d9));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (float)((float)1.0));
         if (eax + 4u < ebx)
         {
             eax = eax + 4u;

@@ -14,12 +14,12 @@ double d2;
     uint32_t t3;
     t1 = (XI_GLOBAL(uint32_t, 0x1099aed0u));
     d2 = (double)arg_0xc;
-    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x14u + xi_ld32(XI_PTR(unsigned char *, arg1 * 0xacu + t1 + 0xa4u)) + 4u), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x14u + xi_ld32(XI_PTR(unsigned char *, arg1 * 0xacu + t1 + 0xa4u)) + 4u), (float)((float)d2));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1 * 0xacu + t1 + 0xa4u));
     d4 = (double)arg_0x10;
-    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x14u + t3 + 8u), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x14u + t3 + 8u), (float)((float)d4));
     d5 = (double)arg_0x14;
-    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x14u + xi_ld32(XI_PTR(unsigned char *, arg1 * 0xacu + t1 + 0xa4u)) + 0xcu), (uint32_t)((float)d5));
+    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x14u + xi_ld32(XI_PTR(unsigned char *, arg1 * 0xacu + t1 + 0xa4u)) + 0xcu), (float)((float)d5));
     *out_edx = t3;
     return;
 }

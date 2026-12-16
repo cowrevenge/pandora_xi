@@ -41,11 +41,11 @@ double d6;
             d6 = xi_fpop(pnx_st, pnx_top);
             t7 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u));
             xi_st32(XI_PTR(unsigned char *, t7) + (20), (uint32_t)(0u));
-            xi_stf32(XI_PTR(unsigned char *, t7) + (24), (uint32_t)((float)d6));
+            xi_stf32(XI_PTR(unsigned char *, t7) + (24), (float)((float)d6));
             xi_st32(XI_PTR(unsigned char *, t7) + (28), (uint32_t)(0u));
             t8 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u));
             xi_st32(XI_PTR(unsigned char *, t8) + (52), (uint32_t)(0u));
-            xi_stf32(XI_PTR(unsigned char *, t8) + (56), (uint32_t)((float)d6));
+            xi_stf32(XI_PTR(unsigned char *, t8) + (56), (float)((float)d6));
             xi_st32(XI_PTR(unsigned char *, t8) + (60), (uint32_t)(0u));
         }
     }

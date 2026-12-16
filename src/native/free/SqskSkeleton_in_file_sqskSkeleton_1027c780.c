@@ -221,7 +221,7 @@ E_1027c83b:
 L_1027c863: ;
 E_1027c863:
             t22 = xi_ld32(pnx_sp0 + (-12));
-            xi_stf32(XI_PTR(unsigned char *, edi * 4u + t22), (uint32_t)((float)loc_8_f));
+            xi_stf32(XI_PTR(unsigned char *, edi * 4u + t22), (float)((float)loc_8_f));
             if ((int32_t)(eax + 1u) < (int32_t)xi_ld32(pnx_sp0 + (-16)))
             {
                 eax = eax + 1u;
@@ -276,7 +276,7 @@ E_1027c89b:
     }
 E_1027c8bc:
     d29 = (double)arg_0x8;
-    xi_stf32(XI_PTR(unsigned char *, edi * 4u + loc_c), (uint32_t)((float)d29));
+    xi_stf32(XI_PTR(unsigned char *, edi * 4u + loc_c), (float)((float)d29));
     *out_ebx = xi_ld32(pnx_sp0 + (-24));
     *out_esi = xi_ld32(pnx_sp0 + (-28));
     *out_edi = xi_ld32(pnx_sp0 + (-36));

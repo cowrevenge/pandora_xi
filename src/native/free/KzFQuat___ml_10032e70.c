@@ -111,15 +111,15 @@ E_10032f09:
     t13 = xi_ld32(XI_PTR(unsigned char *, 0x1035168cu + edx * 4u));
     t14 = xi_ld32(XI_PTR(unsigned char *, 0x1035168cu + xi_ld32(XI_PTR(unsigned char *, 0x1035168cu + edx * 4u)) * 4u));
     d15 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329a08u)) * xi_fr(pnx_fcw, sqrt(d12)));
-    xi_stf32(XI_PTRP(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)(self)), (uint32_t)((float)d15));
+    xi_stf32(XI_PTRP(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)(self)), (float)((float)d15));
     d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t13 * 0x10u + t14 * 4u + 4u)) - (double)xi_ldf32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t13 * 4u + t14 * 0x10u + 4u))) * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329a08u)) / xi_fr(pnx_fcw, sqrt(d12))));
     d17 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329a08u)) / xi_fr(pnx_fcw, sqrt(d12)));
     xi_stf32(self + (12), (float)((float)d16));
     t18 = xi_ld32(pnx_sp0 + (-16));
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t13 * 0x10u + 4u)) + (double)xi_ldf32(XI_PTR(unsigned char *, edx * 0x10u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t13 * 4u + 4u))) * d17);
-    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t13 * 4u), (uint32_t)((float)d19));
+    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t13 * 4u), (float)((float)d19));
     d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t14 * 0x10u + 4u)) + (double)xi_ldf32(XI_PTR(unsigned char *, edx * 0x10u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t14 * 4u + 4u))) * d17);
-    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t14 * 4u), (uint32_t)((float)d20));
+    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t14 * 4u), (float)((float)d20));
     t21 = xi_ld32(pnx_sp0 + (-4));
     t22 = xi_ld32(pnx_sp0 + (-8));
     t23 = xi_ld32(pnx_sp0 + (-12));

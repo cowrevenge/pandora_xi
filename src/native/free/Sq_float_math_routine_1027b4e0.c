@@ -29,10 +29,10 @@ double d1;
     }
     d4 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d4));
     d5 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d5));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d5));
     d6 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d6));
     return;
 }

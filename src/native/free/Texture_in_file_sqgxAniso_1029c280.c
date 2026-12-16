@@ -143,7 +143,7 @@ E_1029c2a5:
     edx = t6;
     x0 = d7;
 E_1029c2b8:
-    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1028))), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1028))), (float)((float)x0));
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(esi + 1u));
     if ((int32_t)(esi + 1u) < 256)
     {

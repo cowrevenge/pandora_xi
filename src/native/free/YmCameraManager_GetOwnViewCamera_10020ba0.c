@@ -557,7 +557,7 @@ E_10020f05:
     t119 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg3), t116, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t120 = machine_edx;
     d121 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10456da8u)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg3) + (4), (uint32_t)((float)d121));
+    xi_stf32(XI_PTR(unsigned char *, arg3) + (4), (float)((float)d121));
     t122 = (MathVector_Nop(), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-180));
     *out_esi = xi_ld32(pnx_sp0 + (-176));
@@ -669,7 +669,7 @@ E_10020d4f:
     x0 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t57) + (4)) - (double)xi_ldf32(pnx_sp0 + (-172)));
 L_10020e2f: ;
 E_10020e2f:
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (4), (float)((float)x0));
     goto L_10020e32;
 L_10020d65: ;
 E_10020d65:

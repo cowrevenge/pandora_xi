@@ -32,13 +32,13 @@ double d1;
     d9 = xi_fr(pnx_fcw, d5 - d4);
     d10 = xi_fr(pnx_fcw, d2 - d6);
     d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) + xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)))) + xi_fr(pnx_fcw, d9 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0)))) + xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg5) + (0))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d11));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d11));
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg5) + (4))) + xi_fr(pnx_fcw, d9 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (4)))) + xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)))) + xi_fr(pnx_fcw, d7 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d12));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d12));
     d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg5) + (8))) + xi_fr(pnx_fcw, d9 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (8)))) + xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8)))) + xi_fr(pnx_fcw, d7 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d13));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d13));
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg5) + (12))) + xi_fr(pnx_fcw, d9 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (12)))) + xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (12)))) + xi_fr(pnx_fcw, d7 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)d14));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d14));
     *out_edx = arg3;
     return;
 }

@@ -16,7 +16,7 @@ double d3;
     SqBounds_SumAxis(t1, &pnx_callee_st, &pnx_callee_top, 0u);
     t2 = in_edx;
     d3 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d3));
     *out_edx = t2;
     return;
 }

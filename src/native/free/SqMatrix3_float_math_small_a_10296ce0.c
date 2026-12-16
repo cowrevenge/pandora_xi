@@ -15,9 +15,9 @@ double d1;
     ecx = 2u;
 L_10296cec: ;
     d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))) + xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (12)))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (-12)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (-12), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (-12), (float)((float)d1));
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (12))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d2));
     if (ecx != 1u)
     {
         eax = eax + 4u;

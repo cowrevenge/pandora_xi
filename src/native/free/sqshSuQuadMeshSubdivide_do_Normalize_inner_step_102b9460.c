@@ -53,7 +53,7 @@ double d4;
 L_102b94d3: ;
         d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + esi))) * (double)arg_0xc) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x18 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx))) * (double)arg_0x10)) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, eax + edi))) * (double)arg_0x10));
         d7 = xi_fr(pnx_fcw, d6 + xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))) * (double)arg_0x18));
-        xi_stf32(XI_PTR(unsigned char *, eax + ebx), (uint32_t)((float)d7));
+        xi_stf32(XI_PTR(unsigned char *, eax + ebx), (float)((float)d7));
         if (ecx != 1u)
         {
             eax = eax + 4u;

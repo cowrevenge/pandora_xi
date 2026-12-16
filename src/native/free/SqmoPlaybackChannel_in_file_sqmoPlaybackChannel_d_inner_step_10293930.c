@@ -60,7 +60,7 @@ L_1029394f: ;
         t5 = machine_edx;
         arg_0x4 = (uint32_t)(t3);
         d6 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0xc);
-        xi_stf32(XI_PTR(unsigned char *, esi * 4u + t1), (uint32_t)((float)d6));
+        xi_stf32(XI_PTR(unsigned char *, esi * 4u + t1), (float)((float)d6));
         if ((int32_t)(esi + 1u) < (int32_t)ebx)
         {
             ecx = t4;
@@ -127,7 +127,7 @@ L_10293999: ;
             x1 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0xc);
         }
         d15 = xi_fr(pnx_fcw, x1 + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d15));
+        xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d15));
         if (ebx != 1u)
         {
             ebx = ebx - 1u;

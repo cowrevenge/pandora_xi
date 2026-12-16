@@ -1909,7 +1909,7 @@ E_1009493c:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t391));
     t392 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     d393 = xi_fr(pnx_fcw, (double)(int32_t)t391 * (double)(XI_GLOBAL(float, 0x1032a378u)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (348), (uint32_t)((float)d393));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (348), (float)((float)d393));
     t394 = (t392 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246790));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t394));
     (ZoneSetUp_do_IdleDefMotionReset(XI_CAST(unsigned char *, esi), t394, edx), 0u);

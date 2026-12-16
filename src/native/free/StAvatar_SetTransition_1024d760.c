@@ -24,7 +24,7 @@ L_1024d78a: ;
     d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 - (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (112))) / (double)(int32_t)arg3);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(ecx | 8u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(arg2));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (116), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (116), (float)((float)d1));
     return 0u;
     return 0u;
 }

@@ -1407,7 +1407,7 @@ E_100d52a7:
                             eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
                         }
 E_100d52ad:
-                        xi_stf32(XI_PTR(unsigned char *, eax) + (132), (uint32_t)((float)x0));
+                        xi_stf32(XI_PTR(unsigned char *, eax) + (132), (float)((float)x0));
                         if (xi_ld32(self + (2072)) == 0u)
                         {
 E_100d52c1:
@@ -1420,7 +1420,7 @@ E_100d52bd:
                             eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
                         }
 E_100d52c3:
-                        xi_stf32(XI_PTR(unsigned char *, eax) + (136), (uint32_t)((float)x0));
+                        xi_stf32(XI_PTR(unsigned char *, eax) + (136), (float)((float)x0));
                         if (xi_ld32(self + (2072)) == 0u)
                         {
 E_100d52d7:
@@ -1433,7 +1433,7 @@ E_100d52d3:
                             eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
                         }
 E_100d52d9:
-                        xi_stf32(XI_PTR(unsigned char *, eax) + (140), (uint32_t)((float)x0));
+                        xi_stf32(XI_PTR(unsigned char *, eax) + (140), (float)((float)x0));
                         if (xi_ld32(self + (2072)) == 0u)
                         {
 E_100d52ed:

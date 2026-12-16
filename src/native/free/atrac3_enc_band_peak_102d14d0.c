@@ -56,7 +56,7 @@ L_102d151d: ;
     }
     t9 = xi_ld32(XI_PTR(unsigned char *, edi) + (16));
     d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * x0) + (double)xi_ldf32(XI_PTR(unsigned char *, arg4 + esi * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (16)) * 4u + 0xc80u)));
-    xi_stf32(XI_PTR(unsigned char *, arg4 + esi * 4u + t9 * 4u + 0xc80u), (uint32_t)((float)d10));
+    xi_stf32(XI_PTR(unsigned char *, arg4 + esi * 4u + t9 * 4u + 0xc80u), (float)((float)d10));
     if ((int32_t)(esi - 1u) >= 0)
     {
         cf = esi + t9 < t9;

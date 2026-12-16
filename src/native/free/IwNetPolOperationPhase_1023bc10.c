@@ -168,7 +168,7 @@ E_1023bc90:
     t15 = machine_edx;
     t16 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     d17 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (12)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
-    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066905cu))) + (20), (uint32_t)((float)d17));
+    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066905cu))) + (20), (float)((float)d17));
     *out_eax = t16;
     *out_edx = t15;
     t18 = (XI_GLOBAL(uint32_t, 0x103601bcu));
@@ -194,7 +194,7 @@ E_1023bcd0:
     t22 = (XI_GLOBAL(uint32_t, 0x1066905cu));
     t23 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     d24 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (12)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
-    xi_stf32(XI_PTR(unsigned char *, t22) + (20), (uint32_t)((float)d24));
+    xi_stf32(XI_PTR(unsigned char *, t22) + (20), (float)((float)d24));
     *out_eax = t22;
     *out_edx = t23;
     t25 = (XI_GLOBAL(uint32_t, 0x103601bcu));
@@ -282,7 +282,7 @@ E_1023bd3c:
     t37 = (XI_GLOBAL(uint32_t, 0x1066905cu));
     t38 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     d39 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (12)) * (double)(XI_GLOBAL(float, 0x10329ce4u)));
-    xi_stf32(XI_PTR(unsigned char *, t37) + (20), (uint32_t)((float)d39));
+    xi_stf32(XI_PTR(unsigned char *, t37) + (20), (float)((float)d39));
     *out_eax = t37;
     *out_edx = t38;
     t40 = (XI_GLOBAL(uint32_t, 0x103601bcu));
@@ -308,7 +308,7 @@ E_1023bd74:
     t44 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, 0u), 0u, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx);
     t45 = (XI_GLOBAL(uint32_t, 0x1066905cu));
     d46 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (12)) * (double)(XI_GLOBAL(float, 0x10329ce4u)));
-    xi_stf32(XI_PTR(unsigned char *, t45) + (20), (uint32_t)((float)d46));
+    xi_stf32(XI_PTR(unsigned char *, t45) + (20), (float)((float)d46));
     *out_edx = t45;
     t47 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     t48 = (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, t47), &pnx_callee_eax), 0u);

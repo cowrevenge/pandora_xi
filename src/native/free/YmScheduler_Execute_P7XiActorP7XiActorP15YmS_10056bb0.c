@@ -100,7 +100,7 @@ double d10;
         {
             eax = ((eax | t9) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (322));
             d10 = (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156));
-            xi_stf32(XI_PTR(unsigned char *, edi) + (156), (uint32_t)((float)d10));
+            xi_stf32(XI_PTR(unsigned char *, edi) + (156), (float)((float)d10));
             xi_st8(XI_PTR(unsigned char *, edi) + (322), (uint8_t)(1u));
         }
     }

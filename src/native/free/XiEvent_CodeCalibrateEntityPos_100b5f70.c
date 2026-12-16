@@ -133,25 +133,25 @@ E_100b5fc1:
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(t6));
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(7u));
                 d8 = xi_fr(pnx_fcw, (double)(int32_t)t6 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-                xi_stf32(XI_PTR(unsigned char *, t5) + (320), (uint32_t)((float)d8));
+                xi_stf32(XI_PTR(unsigned char *, t5) + (320), (float)((float)d8));
                 *out_edx = t7;
     t9 = (uint32_t)(uintptr_t)((XiEvent_getwork(7u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
                 t10 = machine_edx;
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(t9));
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(9u));
                 d11 = xi_fr(pnx_fcw, (double)(int32_t)t9 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-                xi_stf32(XI_PTR(unsigned char *, t5) + (328), (uint32_t)((float)d11));
+                xi_stf32(XI_PTR(unsigned char *, t5) + (328), (float)((float)d11));
                 *out_edx = t10;
     t12 = (uint32_t)(uintptr_t)((XiEvent_getwork(9u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
                 t13 = machine_edx;
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(t12));
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(0xbu));
                 d14 = xi_fr(pnx_fcw, (double)(int32_t)t12 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-                xi_stf32(XI_PTR(unsigned char *, t5) + (324), (uint32_t)((float)d14));
+                xi_stf32(XI_PTR(unsigned char *, t5) + (324), (float)((float)d14));
     t15 = (uint32_t)(uintptr_t)((XiEvent_getwork(0xbu, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(t15));
                 d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t15 * (double)(XI_GLOBAL(float, 0x10329d2cu))) * (double)(XI_GLOBAL(float, 0x10330250u)));
-                xi_stf32(XI_PTR(unsigned char *, t5) + (340), (uint32_t)((float)d16));
+                xi_stf32(XI_PTR(unsigned char *, t5) + (340), (float)((float)d16));
                 t17 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + ebp * 4u))) + (288));
                 if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + ebp * 4u))) + (296)) >> 0xeu | t17 >> 0x15u | t17 >> 0x14u) & 1u)
                 {

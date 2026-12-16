@@ -147,8 +147,8 @@ E_1027da1b:
             x0 = (XI_GLOBAL(double, 0x1032a100u));
         }
 E_1027da29:
-        xi_stf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, esi) + (48))), (uint32_t)((float)x0));
-        xi_stf32(XI_PTR(unsigned char *, edx + xi_ld32(XI_PTR(unsigned char *, esi) + (48))), (uint32_t)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, esi) + (48))), (float)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, edx + xi_ld32(XI_PTR(unsigned char *, esi) + (48))), (float)((float)x0));
         if ((int32_t)(eax + 1u) < (int32_t)edi)
         {
             eax = eax + 1u;
@@ -191,9 +191,9 @@ E_1027da77:
         t13 = xi_ld32(XI_PTR(unsigned char *, arg1 + edx * 4u));
         d14 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1 + edx * 4u))) + (32)) + (double)arg_0xc);
         d15 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1 + edx * 4u))) + (32)) + (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1 + edx * 4u))) + (36)));
-        xi_stf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, esi) + (44))), (uint32_t)((float)d14));
+        xi_stf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, esi) + (44))), (float)((float)d14));
         d16 = xi_fr(pnx_fcw, d15 - (double)arg_0xc);
-        xi_stf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, esi) + (44)) + 4u), (uint32_t)((float)d16));
+        xi_stf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, esi) + (44)) + 4u), (float)((float)d16));
         if ((int32_t)(edx + 1u) < (int32_t)edi)
         {
             ecx = ecx + 8u;
@@ -209,7 +209,7 @@ E_1027daa8:
         arg_0x8 = xi_as_u32((float)((float)x0));
     }
 E_1027daac:
-    xi_stf32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (32), (float)((float)x0));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
 

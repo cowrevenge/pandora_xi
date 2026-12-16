@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100acef0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDoorActor_MakeDoorMatrix_100acef0.h"
+#include "XiDoorActor_XiDoorActor_compose_door_matrix_100acf90.h"
 
 void XiDoorActor_MakeDoorMatrix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,10 +41,10 @@ double d10;
     d10 = (double)xi_ldf32(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x628u));
     d11 = (double)xi_ldf32(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x62cu));
     xi_st32(XI_PTR(unsigned char *, t2) + (60), (uint32_t)(0x3f800000u));
-    xi_stf32(XI_PTR(unsigned char *, t2) + (48), (uint32_t)((float)d9));
-    xi_stf32(XI_PTR(unsigned char *, t2) + (52), (uint32_t)((float)d10));
-    xi_stf32(XI_PTR(unsigned char *, t2) + (56), (uint32_t)((float)d11));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100acf90u)(arg1, t2, arg2);
+    xi_stf32(XI_PTR(unsigned char *, t2) + (48), (float)((float)d9));
+    xi_stf32(XI_PTR(unsigned char *, t2) + (52), (float)((float)d10));
+    xi_stf32(XI_PTR(unsigned char *, t2) + (56), (float)((float)d11));
+    (XiDoorActor_XiDoorActor_compose_door_matrix((struct XiDoorActor *)(uintptr_t)(uintptr_t)(self), arg1, t2, arg2, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t12 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
     t13 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     xi_st32(XI_PTR(unsigned char *, t13) + (2704), (uint32_t)(t12));

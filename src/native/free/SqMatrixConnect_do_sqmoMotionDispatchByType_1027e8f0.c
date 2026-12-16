@@ -465,9 +465,9 @@ E_1027ead5:
             ebp = xi_ld32(pnx_sp0 + (-180));
 E_1027eae6:
             d55 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (40)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156)));
-            xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)((float)d55));
+            xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (float)((float)d55));
             d56 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (72)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156)));
-            xi_stf32(XI_PTR(unsigned char *, arg1) + (72), (uint32_t)((float)d56));
+            xi_stf32(XI_PTR(unsigned char *, arg1) + (72), (float)((float)d56));
         }
     }
 E_1027eafe:

@@ -31,7 +31,7 @@ double d3;
     eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (176));
     arg_0x8 = (uint32_t)((uint8_t)arg3);
     d3 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(float, 0x10329e94u)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (308), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (308), (float)((float)d3));
     return eax;
 L_1004484b: ;
     eax = 0u;

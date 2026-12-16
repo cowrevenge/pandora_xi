@@ -24,7 +24,7 @@ double d4;
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(arg1 + 0x138u, arg2, 0xau, in_edi, in_esi);
         t3 = machine_edx;
         d4 = arg_0x14;
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (308), (uint32_t)((float)d4));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (308), (float)((float)d4));
         xi_st8(XI_PTR(unsigned char *, arg1) + (304), (uint8_t)((uint8_t)arg3));
         xi_st32(XI_PTR(unsigned char *, arg1) + (112), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (112)) | (-(arg4 != 0u) & 0x100u)));
         if (arg4 == 0u)

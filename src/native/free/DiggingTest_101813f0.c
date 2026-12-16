@@ -30,7 +30,7 @@ double d1;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     d1 = (double)arg_0x8;
-    xi_stf32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, arg5) + (0), (float)((float)d1));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));
     d2 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 - (double)(XI_GLOBAL(float, 0x10336788u)));

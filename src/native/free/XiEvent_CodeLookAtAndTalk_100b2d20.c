@@ -58,7 +58,7 @@ double d4;
             xi_st32(pnx_sp0 + (-16), (uint32_t)(6u));
             xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
             d4 = xi_fr(pnx_fcw, atan2(-xi_fr(pnx_fcw, x1 - (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (328))), xi_fr(pnx_fcw, x0 - (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (320)))));
-            xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (340), (uint32_t)((float)d4));
+            xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (340), (float)((float)d4));
             *out_edx = edx;
             t5 = xi_ld32(self + (608));
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));

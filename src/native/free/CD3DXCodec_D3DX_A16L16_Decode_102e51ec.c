@@ -63,13 +63,13 @@ E_102e5232:
             x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102e5238:
-        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (float)((float)xi_fr(pnx_fcw, x1 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (float)((float)xi_fr(pnx_fcw, x1 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)xi_fr(pnx_fcw, x1 * x0)));
         t2 = xi_ld16(XI_PTR(unsigned char *, eax) + (2));
         arg_0xc = (uint32_t)(t2);
         d3 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)d3));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (float)((float)d3));
         if (eax + 4u < esi)
         {
             eax = eax + 4u;

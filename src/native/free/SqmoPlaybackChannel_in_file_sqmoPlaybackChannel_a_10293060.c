@@ -40,7 +40,7 @@ double d4;
     edi = t2;
 L_1029308a: ;
     d4 = (double)arg_0x8;
-    xi_stf32(XI_PTR(unsigned char *, eax * 4u + edi), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, eax * 4u + edi), (float)((float)d4));
     if ((int32_t)(eax + 1u) <= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)))
     {
         eax = eax + 1u;

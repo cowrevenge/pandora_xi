@@ -167,9 +167,9 @@ L_1006e9ea: ;
             }
             loc_8 = xi_ld32(pnx_sp0 + (-8));
         }
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)cow_bits2f(loc_c)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)cow_bits2f(loc_c)));
         xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(loc_8));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)x0));
         xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(loc_4));
         t19 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
         t20 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));

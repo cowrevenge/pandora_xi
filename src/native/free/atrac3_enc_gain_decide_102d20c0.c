@@ -83,7 +83,7 @@ L_102d20e8: ;
         goto L_102d20e8;
     }
     ecx = ecx + 1u;
-    xi_stf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), (float)((float)x0));
     if ((int32_t)(ebx + 1u) < 8)
     {
         ebx = ebx + 1u;
@@ -91,7 +91,7 @@ L_102d20e8: ;
     }
     ebx = ebx + 1u;
     t3 = arg_0xc;
-    xi_stf32(XI_PTR(unsigned char *, edx) + (196), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, edx) + (196), (float)((float)x0));
     if ((int32_t)t3 <= 0)
     {
         eax = t3;

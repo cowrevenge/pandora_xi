@@ -150,7 +150,7 @@ E_10053d54:
 L_10053d60: ;
 E_10053d60:
         d18 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax + ecx)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))) * (double)arg_0x4) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d18));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d18));
         if (edx != 1u)
         {
             eax = eax + 4u;
@@ -172,7 +172,7 @@ E_10053d86:
 L_10053d8b: ;
 E_10053d8b:
         d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))) * (double)arg_0x4) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d19));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d19));
         if (ecx != 1u)
         {
             eax = eax + 4u;

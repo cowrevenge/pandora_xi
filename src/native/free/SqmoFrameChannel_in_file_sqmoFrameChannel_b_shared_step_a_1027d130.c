@@ -87,7 +87,7 @@ E_1027d16d:
 E_1027d187:
     arg_0x4 = (uint32_t)(eax);
     d8 = xi_fr(pnx_fcw, x0 - (double)(int32_t)arg_0x4);
-    xi_stf32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)((float)d8));
+    xi_stf32(XI_PTR(unsigned char *, arg4) + (0), (float)((float)d8));
     d9 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - d8);
     if (!(d9 < (XI_GLOBAL(double, 0x10340b40u))))
     {

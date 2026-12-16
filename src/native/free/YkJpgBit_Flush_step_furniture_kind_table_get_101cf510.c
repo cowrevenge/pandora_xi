@@ -100,7 +100,7 @@ L_101cf5c9: ;
     ecx = 3u;
 L_101cf5d0: ;
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d19));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d19));
     if (ecx != 1u)
     {
         eax = eax + 4u;

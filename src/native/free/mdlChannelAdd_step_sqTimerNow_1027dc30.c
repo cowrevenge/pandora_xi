@@ -132,7 +132,7 @@ E_1027dc5a:
     edi = eax;
     x0 = d13;
 E_1027dc62:
-    xi_stf32(XI_PTR(unsigned char *, edi) + (36), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (36), (float)((float)x0));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
     t14 = fn_10312090(arg1 + 4u, esi, 0x7fu, arg1 + 4u, machine_edx, &pnx_callee_edx);
@@ -155,7 +155,7 @@ E_1027dc75:
     edx = t19;
     x0 = d20;
 E_1027dc84:
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (168), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (168), (float)((float)x0));
     xi_st32(XI_PTR(unsigned char *, arg1) + (180), (uint32_t)(ebx));
     xi_st32(XI_PTR(unsigned char *, arg1) + (184), (uint32_t)(edi));
     *out_ecx = ecx;
@@ -173,7 +173,7 @@ E_1027dc9c:
 E_1027dcb1:
         arg_0x8 = (uint32_t)(eax - 1u);
         d24 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (168)) / (double)(int32_t)arg_0x8);
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (176), (uint32_t)((float)d24));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (176), (float)((float)d24));
         eax = eax - 1u;
     }
     else

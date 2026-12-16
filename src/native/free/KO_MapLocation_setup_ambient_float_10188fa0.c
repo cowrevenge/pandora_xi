@@ -162,10 +162,10 @@ E_101890d8:
 E_101890e0:
     d8 = xi_fr(pnx_fcw, cow_bits2f(loc_20) * (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d8));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d8));
     d9 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d9));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d9));
     d10 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x10329a08u)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d10));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d10));
     return;
 }

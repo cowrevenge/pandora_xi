@@ -22,12 +22,12 @@ double d1;
 L_100fc0fc: ;
     d1 = (double)arg_0x8;
     xi_st32(XI_PTR(unsigned char *, eax) + (246624), (uint32_t)(arg1));
-    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246628), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246628), (float)((float)d1));
     t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     d3 = (double)arg_0xc;
-    xi_stf32(XI_PTR(unsigned char *, t2) + (246632), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, t2) + (246632), (float)((float)d3));
     d4 = (double)arg_0x10;
-    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246636), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246636), (float)((float)d4));
     return (t2 & 0xffffff00u) | 1u;
     return eax;
 }

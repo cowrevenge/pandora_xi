@@ -90,9 +90,9 @@ L_1029c9bc: ;
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-108)));
         t14 = (SqMatrixConnect_TransformVec3((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-76)) * (double)xi_ldf32(pnx_sp0 + (-92))) + (double)(XI_GLOBAL(float, 0x1032961cu))) * (double)(XI_GLOBAL(float, 0x10329a08u)));
-        xi_stf32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)((float)d15));
+        xi_stf32(XI_PTR(unsigned char *, ebp) + (0), (float)((float)d15));
         d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-72)) * (double)xi_ldf32(pnx_sp0 + (-92))) + (double)(XI_GLOBAL(float, 0x1032961cu))) * (double)(XI_GLOBAL(float, 0x10329a08u)));
-        xi_stf32(XI_PTR(unsigned char *, ebp) + (4), (uint32_t)((float)d16));
+        xi_stf32(XI_PTR(unsigned char *, ebp) + (4), (float)((float)d16));
         d17 = (double)xi_ldf32(pnx_sp0 + (-68));
         if (!(d17 < (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
@@ -104,11 +104,11 @@ L_1029c9bc: ;
         }
         if (arg2 != 0u)
         {
-            xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)((float)x0));
-            xi_stf32(XI_PTR(unsigned char *, ebx) + (4), (uint32_t)((float)x0));
-            xi_stf32(XI_PTR(unsigned char *, ebx) + (8), (uint32_t)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (float)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, ebx) + (4), (float)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, ebx) + (8), (float)((float)x0));
         }
-        xi_stf32(XI_PTR(unsigned char *, ebx) + (12), (uint32_t)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, ebx) + (12), (float)((float)x0));
         t18 = arg_0x4 - 1u;
         t19 = arg_0x4;
         arg_0x4 = (uint32_t)(t18);

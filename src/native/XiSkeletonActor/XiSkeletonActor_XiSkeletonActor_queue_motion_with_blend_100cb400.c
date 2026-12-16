@@ -142,7 +142,7 @@ L_100cb423: ;
                                 ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (48))))(edi);
                                 t22 = machine_edx;
                                 d23 = xi_fpop(pnx_st, pnx_top);
-                                xi_stf32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)((float)d23));
+                                xi_stf32(XI_PTR(unsigned char *, esi) + (36), (float)((float)d23));
                                 edx = t22;
                             }
                         }

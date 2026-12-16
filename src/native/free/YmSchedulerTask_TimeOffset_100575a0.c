@@ -900,7 +900,7 @@ E_1005798a:
             t101 = eax + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (136))) + (6));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t101));
             t102 = xi_ld32(self + (136));
-            xi_stf32(XI_PTR(unsigned char *, edi) + (208), (uint32_t)((float)(double)(int32_t)t101));
+            xi_stf32(XI_PTR(unsigned char *, edi) + (208), (float)((float)(double)(int32_t)t101));
             d103 = (double)xi_ldf32(pnx_sp0 + (-28));
             xi_fpush(pnx_st, pnx_top, d103);
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));

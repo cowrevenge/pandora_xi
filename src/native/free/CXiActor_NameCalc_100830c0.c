@@ -61,7 +61,7 @@ L_10083108: ;
     if (ecx >= (XI_GLOBAL(uint32_t, 0x103581d4u)))
     {
         edx = (XI_GLOBAL(uint32_t, 0x103581d4u));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)xi_fr(pnx_fcw, (double)(int64_t)cow_i64(eax - ecx, 0u) / (double)(int32_t)(eax - edx))));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)xi_fr(pnx_fcw, (double)(int64_t)cow_i64(eax - ecx, 0u) / (double)(int32_t)(eax - edx))));
         eax = eax - edx;
     }
     else

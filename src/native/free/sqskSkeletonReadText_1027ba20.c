@@ -11,6 +11,9 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqskBone_set_max_angle_102917b0.h"
 #include "sqskBone_set_min_angle_102917a0.h"
+#include "sqskBone_set_rotation_10291600.h"
+#include "sqskBone_set_scale_10291610.h"
+#include "sqskBone_set_translation_102915d0.h"
 #include "sqskBuildBinary_shared_step_102916f0.h"
 #include "sqskSkeletonNew_1027b5a0.h"
 
@@ -706,7 +709,7 @@ E_1027bc3e:
     edx = t47;
     x0 = d48;
 E_1027bc44:
-    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-376))), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-376))), (float)((float)x0));
     if ((int32_t)(esi + 1u) < 3)
     {
         esi = esi + 1u;
@@ -744,7 +747,7 @@ E_1027bc5f:
     edx = t54;
     x0 = d55;
 E_1027bc65:
-    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-352))), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-352))), (float)((float)x0));
     if ((int32_t)(esi + 1u) < 4)
     {
         esi = esi + 1u;
@@ -782,7 +785,7 @@ E_1027bc80:
     edx = t61;
     x0 = d62;
 E_1027bc86:
-    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-364))), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-364))), (float)((float)x0));
     if ((int32_t)(esi + 1u) < 3)
     {
         esi = esi + 1u;

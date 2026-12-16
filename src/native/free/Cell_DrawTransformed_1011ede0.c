@@ -189,18 +189,18 @@ E_1011ee83:
     t21 = arg_0x4;
     arg_0x4 = (uint32_t)((uint32_t)(int16_t)t19);
     xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0x3f800000u));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)(double)(int32_t)t21));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)(double)(int32_t)t21));
     t22 = arg_0x4;
-    xi_stf32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)((float)(double)(int32_t)t22));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)(double)(int32_t)t22));
     *out_edx = t18;
     (Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))), esi, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     d25 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));
     xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d25));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)d25));
     d26 = xi_fr(pnx_fcw, (double)arg_0x8 + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)((float)d26));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)d26));
     if ((int32_t)(edi + 1u) < 4)
     {
         ecx = t23;

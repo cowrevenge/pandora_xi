@@ -136,7 +136,7 @@ double d20;
                     XiActor_XiActor_forward(XI_PTRP(struct XiActor *, self), eax, edx, &pnx_callee_st, &pnx_callee_top, 0u);
                     t8 = in_edx;
                     d9 = xi_fpop(pnx_st, pnx_top);
-                    xi_stf32(XI_PTR(unsigned char *, ebx) + (1876), (uint32_t)((float)d9));
+                    xi_stf32(XI_PTR(unsigned char *, ebx) + (1876), (float)((float)d9));
                     xi_st32(XI_PTR(unsigned char *, ebx) + (1884), (uint32_t)(0x3f800000u));
                     *out_eax = (self->sema);
                     *out_edx = t8;

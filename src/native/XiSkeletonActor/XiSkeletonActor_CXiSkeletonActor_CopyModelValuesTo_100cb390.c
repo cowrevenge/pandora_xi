@@ -80,7 +80,7 @@ L_100cb3a4: ;
                         ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (48))))(ebx);
                         t10 = machine_edx;
                         d11 = xi_fpop(pnx_st, pnx_top);
-                        xi_stf32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)((float)d11));
+                        xi_stf32(XI_PTR(unsigned char *, esi) + (36), (float)((float)d11));
                         edx = t10;
                     }
                 }

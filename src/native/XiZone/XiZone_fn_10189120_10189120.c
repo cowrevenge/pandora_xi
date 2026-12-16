@@ -143,7 +143,7 @@ L_10189151: ;
         t24 = machine_edx;
         d25 = xi_fpop(pnx_st, pnx_top);
         d26 = xi_fr(pnx_fcw, d25 * (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d26));
+        xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d26));
         *out_edx = t24;
         t27 = (ZoneMap_GetAddrRef18Plus20(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
         t28 = machine_edx;
@@ -158,13 +158,13 @@ L_10189275: ;
         t54 = Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), loc_10, 0u, edx, loc_10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         d55 = xi_fpop(pnx_st, pnx_top);
         d56 = xi_fr(pnx_fcw, d55 * (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)((float)d56));
+        xi_stf32(XI_PTR(unsigned char *, ebp) + (0), (float)((float)d56));
         eax = t54;
 L_10189287: ;
         if ((double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)) <= (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (0)))
         {
             d57 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (0)) + (double)(XI_GLOBAL(float, 0x1032961cu)));
-            xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d57));
+            xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d57));
         }
     }
     return;
@@ -209,7 +209,7 @@ L_101891ff: ;
     t48 = machine_edx;
     d49 = xi_fpop(pnx_st, pnx_top);
     d50 = xi_fr(pnx_fcw, d49 * (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d50));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d50));
     *out_edx = t48;
     t51 = (ZoneMap_GetAddrRef18Plus40(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
     t52 = machine_edx;

@@ -83,10 +83,10 @@ L_102c9ee9: ;
 L_102c9f23: ;
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8204), (uint32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (0))));
     t7 = xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
-    xi_stf32(XI_PTR(unsigned char *, ecx + edx), (uint32_t)((float)(double)(int32_t)(uint32_t)(int16_t)t7));
+    xi_stf32(XI_PTR(unsigned char *, ecx + edx), (float)((float)(double)(int32_t)(uint32_t)(int16_t)t7));
     t8 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (2));
     xi_st32(pnx_sp0 + (-8204), (uint32_t)(t8));
-    xi_stf32(XI_PTR(unsigned char *, ebx + ecx), (uint32_t)((float)(double)(int32_t)t8));
+    xi_stf32(XI_PTR(unsigned char *, ebx + ecx), (float)((float)(double)(int32_t)t8));
     if (eax != 1u)
     {
         eax = eax - 1u;

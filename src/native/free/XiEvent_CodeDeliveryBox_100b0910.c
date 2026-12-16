@@ -72,7 +72,7 @@ L_100b0962: ;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         t5 = xi_ld16(self + (600));
-        xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t5 * 0x20u + 0x3cu), (uint32_t)((float)(double)(int32_t)t4));
+        xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t5 * 0x20u + 0x3cu), (float)((float)(double)(int32_t)t4));
         eax = t4;
         ecx = t5 << 5u;
     }
@@ -82,7 +82,7 @@ L_100b0962: ;
     t7 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
     t8 = xi_ld16(self + (600));
     d9 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t6 * 0x20u + 0x3cu)) - (double)(int32_t)t7);
-    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t8 * 0x20u + 0x3cu), (uint32_t)((float)d9));
+    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t8 * 0x20u + 0x3cu), (float)((float)d9));
     d10 = (double)xi_ldf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x3cu));
     if (!(d10 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {

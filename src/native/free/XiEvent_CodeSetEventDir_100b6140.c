@@ -13,7 +13,7 @@ double d2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(float, 0x10329d2cu))) * (double)(XI_GLOBAL(float, 0x10330250u)));
-    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (340), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (340), (float)((float)d2));
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 }

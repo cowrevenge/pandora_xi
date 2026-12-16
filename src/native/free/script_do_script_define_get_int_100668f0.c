@@ -139,7 +139,7 @@ L_10066997: ;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
     fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, ecx, 0u, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     d17 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d17));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d17));
     xi_st8(XI_PTR(unsigned char *, arg1) + (4), (uint8_t)(2u));
     *out_esi = xi_ld32(pnx_sp0 + (-36));
     return (arg1 & 0xffffff00u) | 1u;

@@ -189,7 +189,7 @@ E_102a36d3:
         xi_stf32(pnx_sp0 + (-416), (float)((float)(double)(float)d26));
         d27 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-412)) + (XI_GLOBAL(double, 0x1032ab90u)));
         xi_stf32(pnx_sp0 + (-412), (float)((float)(double)(float)d27));
-        xi_stf32(XI_PTR(unsigned char *, ebx) + (4), (uint32_t)((float)d26));
+        xi_stf32(XI_PTR(unsigned char *, ebx) + (4), (float)((float)d26));
         if (t16 != 1u)
         {
             ebx = ebx + 8u;

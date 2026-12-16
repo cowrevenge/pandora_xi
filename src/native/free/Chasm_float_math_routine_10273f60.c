@@ -50,7 +50,7 @@ E_10273f8d:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
         t2 = arg_0x8;
         d3 = (double)arg_0xc;
-        xi_stf32(XI_PTR(unsigned char *, t2) + (0), (uint32_t)((float)d3));
+        xi_stf32(XI_PTR(unsigned char *, t2) + (0), (float)((float)d3));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
         t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
@@ -59,7 +59,7 @@ E_10273f8d:
         (Mdl_global_state_routine_b(t4, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u)), 0u);
 E_10273fab:
         d5 = (double)arg_0xc;
-        xi_stf32(XI_PTR(unsigned char *, arg_0x8) + (0), (uint32_t)((float)d5));
+        xi_stf32(XI_PTR(unsigned char *, arg_0x8) + (0), (float)((float)d5));
         loc_4 = xi_ld32(pnx_sp0 + (-4));
     }
 E_10273fb8:

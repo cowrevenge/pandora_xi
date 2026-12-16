@@ -3,6 +3,7 @@
 #include "XiSkeletonActor_DefaultMove_100c83c0.h"
 #include "CXiActor_GetModelByteEE_10084400.h"
 #include "CXiActor_IsInModelSlotTable_10085490.h"
+#include "CXiSkeletonActor_GetElem_shared_step_10022340.h"
 #include "CXiSkeletonActor_IsReadCompleteBody_100d12d0.h"
 #include "CXiSkeletonActor_SetMotionFromSources_100cd920.h"
 #include "KzMotionQueList_GetTail_1001b1a0.h"
@@ -356,7 +357,7 @@ E_100c841f:
             t14 = machine_edx;
             xi_st32(pnx_sp0 + (-36), (uint32_t)(t13));
             *out_edx = t14;
-            t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10022340u)(t13);
+            t15 = (CXiSkeletonActor_GetElem_shared_step(t13, t13, eax, ecx, edx, &pnx_callee_eax), 0u);
             t16 = machine_edx;
             if (t15 == 0u)
             {
@@ -676,7 +677,7 @@ E_100c85cd:
                     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (48))))(esi);
                     d66 = xi_fpop(pnx_st, pnx_top);
                     t67 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
-                    xi_stf32(XI_PTR(unsigned char *, edi) + (36), (uint32_t)((float)d66));
+                    xi_stf32(XI_PTR(unsigned char *, edi) + (36), (float)((float)d66));
                     t68 = xi_ld32(pnx_sp0 + (-12));
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(t68));
                     *out_eax = t68;

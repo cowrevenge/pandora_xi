@@ -283,10 +283,10 @@ E_1006ef27:
         }
     }
 E_1006ef31:
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)cow_bits2f(loc_10)));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)cow_bits2f(loc_10)));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(loc_c));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(loc_8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)x0));
     t27 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
     t28 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     xi_st32(XI_PTR(unsigned char *, t28) + (2704), (uint32_t)(t27));

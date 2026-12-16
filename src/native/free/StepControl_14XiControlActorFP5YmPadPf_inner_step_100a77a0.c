@@ -80,9 +80,9 @@ L_100a786c: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(t5 & 0xfu) * (double)(XI_GLOBAL(float, 0x1032a9f0u))) * (double)(XI_GLOBAL(float, 0x1032df90u))) - (double)(XI_GLOBAL(float, 0x1032df98u)));
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)xi_fr(pnx_fcw, cos(d6))));
-    xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)((float)xi_fr(pnx_fcw, sin(d6))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)xi_fr(pnx_fcw, cos(d6))));
+    xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (float)((float)xi_fr(pnx_fcw, sin(d6))));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d6));
     return (arg1 & 0xffffff00u) | 1u;
     return eax;
 }

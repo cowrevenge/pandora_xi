@@ -180,7 +180,7 @@ L_10181602: ;
     *out_eax = t23;
     *out_edx = t21;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t24 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t23, cow_f2bits(d22), t21, 0x42c80000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0x42c80000u, &pnx_callee_st, &pnx_callee_top, 0u));
+    t24 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t23, cow_f2bits(d22), t21, 0x42c80000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0u, 0u, edx, esi, 0u, cow_f2bits(d22), 0x42c80000u, &pnx_callee_st, &pnx_callee_top, 0u));
     t25 = machine_edx;
     if ((uint8_t)t24 == 0u)
     {

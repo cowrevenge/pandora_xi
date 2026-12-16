@@ -185,7 +185,7 @@ E_1004e8a8:
 L_1004e799: ;
 E_1004e799:
     d22 = (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (276));
-    xi_stf32(XI_PTR(unsigned char *, ebx) + (272), (uint32_t)((float)d22));
+    xi_stf32(XI_PTR(unsigned char *, ebx) + (272), (float)((float)d22));
     loc_c = xi_ld32(pnx_sp0 + (-12));
     loc_10 = xi_ld32(pnx_sp0 + (-16));
     loc_14 = xi_ld32(pnx_sp0 + (-20));

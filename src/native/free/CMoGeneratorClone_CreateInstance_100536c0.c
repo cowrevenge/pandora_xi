@@ -190,7 +190,7 @@ E_100537fc:
         t21 = xi_ld32(self + (216)) & 0x1ffu;
         arg_0xc = (uint32_t)(t21);
         t22 = arg_0xc;
-        xi_stf32(XI_PTR(unsigned char *, edi) + (16), (uint32_t)((float)(double)(int32_t)t22));
+        xi_stf32(XI_PTR(unsigned char *, edi) + (16), (float)((float)(double)(int32_t)t22));
         edx = t21;
     }
 E_10053813:

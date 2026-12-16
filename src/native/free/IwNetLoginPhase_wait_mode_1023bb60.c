@@ -82,7 +82,7 @@ L_1023bbaf: ;
     t14 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     arg_0x8 = (uint32_t)(t12);
     d15 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 / (double)arg_0x4);
-    xi_stf32(XI_PTR(unsigned char *, t13) + (20), (uint32_t)((float)d15));
+    xi_stf32(XI_PTR(unsigned char *, t13) + (20), (float)((float)d15));
     *out_eax = t12;
     *out_edx = t14;
     t16 = (XI_GLOBAL(uint32_t, 0x103601bcu));

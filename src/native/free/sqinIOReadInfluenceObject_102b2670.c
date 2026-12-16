@@ -695,7 +695,7 @@ E_102b291b:
     x0 = d58;
 E_102b2921:
     t59 = xi_ld32(pnx_sp0 + (-604));
-    xi_stf32(XI_PTR(unsigned char *, t59) + (0), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, t59) + (0), (float)((float)x0));
     if ((int32_t)ebx <= 1)
     {
         edi = t59;
@@ -733,7 +733,7 @@ E_102b293f:
     edx = t65;
     x0 = d66;
 E_102b2945:
-    xi_stf32(XI_PTR(unsigned char *, edi + esi * 4u), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, edi + esi * 4u), (float)((float)x0));
     if ((int32_t)(esi + 1u) < (int32_t)ebx)
     {
         esi = esi + 1u;

@@ -534,9 +534,9 @@ E_10040863:
         esi = t52;
 E_10040883:
         d54 = (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (288));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)((float)d54));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (32), (float)((float)d54));
         d55 = (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (292));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)((float)d55));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (36), (float)((float)d55));
         t56 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
         t57 = xi_ld32(XI_PTR(unsigned char *, t56) + (0));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));

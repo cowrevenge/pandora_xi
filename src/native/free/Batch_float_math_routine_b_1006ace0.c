@@ -10,13 +10,13 @@ void Batch_float_math_routine_b(uint32_t arg1, float arg_0x8, double *pnx_st, un
 double d1;
     double d2;
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)((float)-d2));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)-d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (float)((float)d1));
     xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));

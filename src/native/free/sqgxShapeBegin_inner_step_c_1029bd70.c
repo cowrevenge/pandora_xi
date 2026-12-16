@@ -233,7 +233,7 @@ E_1029bf2e:
         t18 = arg_0x10;
         xi_st32(XI_PTR(unsigned char *, t18) + (0), (uint32_t)(loc_10));
         xi_st32(XI_PTR(unsigned char *, t18) + (4), (uint32_t)(loc_c));
-        xi_stf32(XI_PTR(unsigned char *, t18) + (8), (uint32_t)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, t18) + (8), (float)((float)x0));
         t19 = arg_0xc;
         arg_0x10 = (uint32_t)(t18 + 0x10u);
         arg_0xc = (uint32_t)(t19 + 0xcu);

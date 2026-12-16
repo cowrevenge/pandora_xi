@@ -220,7 +220,7 @@ E_102d745b:
         loc_40_f = d32;
         x0 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, d48 * cow_bits2f(t39)), xi_fr(pnx_fcw, d49 * cow_bits2f(t37)))), xi_fr(pnx_fcw, d50 * cow_bits2f(t36)))), xi_fr(pnx_fcw, d51 * cow_bits2f(t41))));
 E_102d773b:
-        xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)x0));
     }
 E_102d773d:
     d55 = (double)(float)xi_fr(pnx_fcw, 1.0 / x0);
@@ -238,23 +238,23 @@ E_102d7753:
     if (eax != 0u)
     {
 E_102d775d:
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)xi_fr(pnx_fcw, loc_38_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)xi_fr(pnx_fcw, loc_2c_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)xi_fr(pnx_fcw, loc_28_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)xi_fr(pnx_fcw, loc_14_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)((float)xi_fr(pnx_fcw, loc_34_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)((float)xi_fr(pnx_fcw, loc_24_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)((float)xi_fr(pnx_fcw, loc_8_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)xi_fr(pnx_fcw, loc_38_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)xi_fr(pnx_fcw, loc_2c_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)xi_fr(pnx_fcw, loc_28_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)xi_fr(pnx_fcw, loc_14_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)xi_fr(pnx_fcw, loc_34_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (float)((float)xi_fr(pnx_fcw, loc_24_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (24), (float)((float)xi_fr(pnx_fcw, loc_8_f * loc_c_f)));
         d58 = xi_fr(pnx_fcw, (double)arg_0xc * loc_c_f);
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)((float)d58));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)((float)xi_fr(pnx_fcw, loc_30_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)((float)xi_fr(pnx_fcw, loc_40_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)((float)xi_fr(pnx_fcw, loc_44_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)((float)xi_fr(pnx_fcw, loc_48_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)((float)xi_fr(pnx_fcw, loc_4c_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)((float)xi_fr(pnx_fcw, loc_50_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (uint32_t)((float)xi_fr(pnx_fcw, loc_54_f * loc_c_f)));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)((float)xi_fr(pnx_fcw, loc_58_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (28), (float)((float)d58));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (32), (float)((float)xi_fr(pnx_fcw, loc_30_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (36), (float)((float)xi_fr(pnx_fcw, loc_40_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (float)((float)xi_fr(pnx_fcw, loc_44_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (44), (float)((float)xi_fr(pnx_fcw, loc_48_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (48), (float)((float)xi_fr(pnx_fcw, loc_4c_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (52), (float)((float)xi_fr(pnx_fcw, loc_50_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (float)((float)xi_fr(pnx_fcw, loc_54_f * loc_c_f)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (60), (float)((float)xi_fr(pnx_fcw, loc_58_f * loc_c_f)));
         eax = arg1;
     }
 E_102d77e4:

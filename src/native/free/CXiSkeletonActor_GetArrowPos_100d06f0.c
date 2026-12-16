@@ -21,7 +21,7 @@ double d4;
     t3 = machine_edx;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (452))))((uint32_t)(uintptr_t)(self), (uint8_t)t2);
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (2240)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
     *out_eax = xi_ld32(self + (0));
     *out_edx = arg2;
     t5 = xi_ld32(self + (0));

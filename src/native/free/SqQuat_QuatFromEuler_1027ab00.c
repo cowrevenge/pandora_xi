@@ -24,13 +24,13 @@ double d1;
     arg_0x10 = (float)((float)xi_fr(pnx_fcw, cos(d1)));
     d4 = (double)(float)xi_fr(pnx_fcw, sin(d2));
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * xi_fr(pnx_fcw, sin(d1))) * (double)arg_0x8) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(d3)) * d4) * (double)arg_0x10));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d5));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d5));
     d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * xi_fr(pnx_fcw, sin(d1))) * (double)arg_0xc) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(d3)) * (double)arg_0x10) * (double)arg_0x8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d6));
     d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(d3)) * xi_fr(pnx_fcw, sin(d1)));
     d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * (double)arg_0x10) * (double)arg_0xc) - xi_fr(pnx_fcw, d7 * (double)arg_0x8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d8));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d8));
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x10 * (double)arg_0xc) * (double)arg_0x8) + xi_fr(pnx_fcw, d7 * d4));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)d9));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d9));
     return;
 }

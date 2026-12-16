@@ -23,9 +23,9 @@ void KzObject_SetRot(uint32_t *param_1, uint32_t *param_2, uint32_t param_3, uin
           iVar1 = 0;
           do {
             param_3 = param_3 + -1;
-            xi_stf32(XI_PTR(unsigned char *, iVar1 + 0x30 + (XI_GLOBAL(uint32_t, 0x1045ec20u))), (uint32_t)((*(float *)((char *)(param_2) + 0u)) + xi_ldf32(XI_PTR(unsigned char *, iVar1 + 0x30 + (XI_GLOBAL(uint32_t, 0x1045ec20u))))));
-            xi_stf32(XI_PTR(unsigned char *, iVar1 + 0x34 + (XI_GLOBAL(uint32_t, 0x1045ec20u))), (uint32_t)(xi_ldf32(XI_PTR(unsigned char *, iVar1 + 0x34 + (XI_GLOBAL(uint32_t, 0x1045ec20u)))) + (*(float *)((char *)(param_2) + 4u))));
-            xi_stf32(XI_PTR(unsigned char *, iVar1 + 0x38 + (XI_GLOBAL(uint32_t, 0x1045ec20u))), (uint32_t)((*(float *)((char *)(param_2) + 8u)) + xi_ldf32(XI_PTR(unsigned char *, iVar1 + 0x38 + (XI_GLOBAL(uint32_t, 0x1045ec20u))))));
+            xi_stf32(XI_PTR(unsigned char *, iVar1 + 0x30 + (XI_GLOBAL(uint32_t, 0x1045ec20u))), (float)((*(float *)((char *)(param_2) + 0u)) + xi_ldf32(XI_PTR(unsigned char *, iVar1 + 0x30 + (XI_GLOBAL(uint32_t, 0x1045ec20u))))));
+            xi_stf32(XI_PTR(unsigned char *, iVar1 + 0x34 + (XI_GLOBAL(uint32_t, 0x1045ec20u))), (float)(xi_ldf32(XI_PTR(unsigned char *, iVar1 + 0x34 + (XI_GLOBAL(uint32_t, 0x1045ec20u)))) + (*(float *)((char *)(param_2) + 4u))));
+            xi_stf32(XI_PTR(unsigned char *, iVar1 + 0x38 + (XI_GLOBAL(uint32_t, 0x1045ec20u))), (float)((*(float *)((char *)(param_2) + 8u)) + xi_ldf32(XI_PTR(unsigned char *, iVar1 + 0x38 + (XI_GLOBAL(uint32_t, 0x1045ec20u))))));
             iVar1 = iVar1 + 0x40;
           } while (param_3 != 0);
         }

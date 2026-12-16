@@ -14,7 +14,7 @@ double d1;
     uint32_t t2;
     d1 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 - (double)xi_ldf32(self + (368)));
     *out_eax = arg1;
-    t2 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, cow_f2bits(d1), arg3, 0x41980000u, arg4, 0x41980000u, &pnx_callee_st, &pnx_callee_top, 0u));
+    t2 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, cow_f2bits(d1), arg3, 0x41980000u, arg4, 0u, 0u, 0u, 0u, 0u, cow_f2bits(d1), 0x41980000u, &pnx_callee_st, &pnx_callee_top, 0u));
     return (t2 & 0xffffff00u) | (uint8_t)t2 != 0u;
     return 0u;
 }

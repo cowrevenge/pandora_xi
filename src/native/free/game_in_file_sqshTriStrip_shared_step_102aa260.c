@@ -32,11 +32,11 @@ L_102aa27a: ;
             x0 = d3;
             d4 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x0);
             d5 = xi_fr(pnx_fcw, d4 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (-8)));
-            xi_stf32(XI_PTR(unsigned char *, edx) + (-8), (uint32_t)((float)d5));
+            xi_stf32(XI_PTR(unsigned char *, edx) + (-8), (float)((float)d5));
             d6 = xi_fr(pnx_fcw, d4 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (-4)));
-            xi_stf32(XI_PTR(unsigned char *, edx) + (-4), (uint32_t)((float)d6));
+            xi_stf32(XI_PTR(unsigned char *, edx) + (-4), (float)((float)d6));
             d7 = xi_fr(pnx_fcw, d4 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (0)));
-            xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)d7));
+            xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)d7));
         }
         else
         {

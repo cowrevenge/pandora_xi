@@ -11,7 +11,7 @@ double d1;
     d1 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)xi_fr(pnx_fcw, sin(d1))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)xi_fr(pnx_fcw, cos(d1))));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)xi_fr(pnx_fcw, sin(d1))));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)xi_fr(pnx_fcw, cos(d1))));
     return;
 }

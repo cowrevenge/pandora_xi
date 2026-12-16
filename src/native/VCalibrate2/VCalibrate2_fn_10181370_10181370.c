@@ -48,7 +48,7 @@ double d1;
         goto L_101813db;
     }
     d7 = (double)xi_ldf32(pnx_sp0 + (-8));
-    xi_stf32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)((float)d7));
+    xi_stf32(XI_PTR(unsigned char *, arg5) + (0), (float)((float)d7));
     return (arg5 & 0xffffff00u) | 1u;
 L_101813db: ;
     return eax & 0xffffff00u;

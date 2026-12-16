@@ -67,12 +67,12 @@ E_102e5072:
         t5 = arg_0xc;
         arg_0xc = (uint32_t)(t4);
         t6 = arg_0x4;
-        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)xi_fr(pnx_fcw, (double)(int32_t)t5 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)xi_fr(pnx_fcw, (double)(int32_t)t5 * x0)));
         t7 = arg_0xc;
         arg_0xc = (uint32_t)((uint32_t)(int16_t)t6);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)((float)xi_fr(pnx_fcw, (double)(int32_t)t7 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (float)((float)xi_fr(pnx_fcw, (double)(int32_t)t7 * x0)));
         d8 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)d8));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (float)((float)d8));
         t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) >> 0x1eu;
         t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         arg_0xc = (uint32_t)(t9);
@@ -88,7 +88,7 @@ E_102e50d3:
         }
 E_102e50d9:
         d11 = xi_fr(pnx_fcw, x1 * (double)(XI_GLOBAL(float, 0x1032a84cu)));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)d11));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (float)((float)d11));
         if (eax + 4u < ebx)
         {
             eax = eax + 4u;

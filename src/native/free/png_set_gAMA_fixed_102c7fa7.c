@@ -85,7 +85,7 @@ E_102c7fee:
             t5 = arg_0xc;
             xi_st32(XI_PTR(unsigned char *, arg2) + (252), (uint32_t)(edi));
             d6 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (XI_GLOBAL(double, 0x10340b28u)));
-            xi_stf32(XI_PTR(unsigned char *, arg2) + (40), (uint32_t)((float)d6));
+            xi_stf32(XI_PTR(unsigned char *, arg2) + (40), (float)((float)d6));
             if (edi == 0u)
             {
 E_102c800c:

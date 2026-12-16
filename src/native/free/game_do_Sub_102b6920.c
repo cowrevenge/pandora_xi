@@ -351,11 +351,11 @@ E_102b6ae7:
 L_102b6b50: ;
 E_102b6b50:
         d36 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-116)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax + ecx - 0x18u))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d36));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d36));
         d37 = xi_fr(pnx_fcw, d36 + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-112)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax + ecx - 0xcu))));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d37));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d37));
         d38 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-108)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax + ecx))) + d37);
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d38));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d38));
         if (edx != 1u)
         {
             eax = eax + 4u;

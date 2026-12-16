@@ -16,8 +16,8 @@ double d1;
     d2 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (0)));
     d3 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (4)));
     d4 = xi_fr(pnx_fcw, d1 * (double)xi_ldf32(self + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d2));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d3));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d4));
     return;
 }

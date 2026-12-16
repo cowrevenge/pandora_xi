@@ -40,7 +40,7 @@ L_102b2ac8: ;
     xi_st32(XI_PTR(unsigned char *, arg1 + arg2 * 0xcu + 0x54u), (uint32_t)(t7));
     t8 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
     xi_st32(XI_PTR(unsigned char *, arg1 + arg2 * 0xcu + 0x58u), (uint32_t)(t8));
-    xi_stf32(XI_PTR(unsigned char *, arg1 + arg2 * 4u + 0xc8u), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, arg1 + arg2 * 4u + 0xc8u), (float)((float)d6));
     xi_st32(XI_PTR(unsigned char *, arg1 + arg2 * 4u + 0xf0u), (uint32_t)(arg5));
     *out_edx = arg5;
     return;

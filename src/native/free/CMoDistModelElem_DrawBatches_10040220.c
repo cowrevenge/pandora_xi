@@ -481,9 +481,9 @@ E_100403d1:
         esi = t45;
 E_100403f1:
         d47 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (288));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)((float)d47));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (32), (float)((float)d47));
         d48 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (292));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)((float)d48));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (36), (float)((float)d48));
         t49 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
         *out_eax = t49;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));

@@ -439,7 +439,7 @@ E_10036ea8:
     d54 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (0))) + (double)(XI_GLOBAL(float, 0x1032a98cu)));
     t55 = arg_0x4;
     d56 = (double)(XI_GLOBAL(float, 0x1032a34cu));
-    xi_stf32(XI_PTR(unsigned char *, t55) + (0), (uint32_t)((float)d54));
+    xi_stf32(XI_PTR(unsigned char *, t55) + (0), (float)((float)d54));
     if ((xi_fsw(d54, d56, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
         eax = xi_fsw(d54, d56, (*pnx_top), 1u, in_fswx) & 0x4100u;

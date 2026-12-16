@@ -472,9 +472,9 @@ E_1003f7a7:
             (BeginEffectOffscreenPass_shared_step(eax, t84, edx), 0u);
             t85 = in_ecx;
             d86 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (288));
-            xi_stf32(XI_PTR(unsigned char *, t84) + (32), (uint32_t)((float)d86));
+            xi_stf32(XI_PTR(unsigned char *, t84) + (32), (float)((float)d86));
             d87 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (292));
-            xi_stf32(XI_PTR(unsigned char *, t84) + (36), (uint32_t)((float)d87));
+            xi_stf32(XI_PTR(unsigned char *, t84) + (36), (float)((float)d87));
             t88 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t88) + (0));
             t89 = xi_ld32(XI_PTR(unsigned char *, t88) + (0));

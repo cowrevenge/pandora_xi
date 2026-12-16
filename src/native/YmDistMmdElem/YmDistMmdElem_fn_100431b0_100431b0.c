@@ -103,9 +103,9 @@ E_100431bc:
         (BeginEffectOffscreenPass_shared_step(eax, t3, edx), 0u);
         t4 = machine_edx;
         d5 = (double)(self->field_0x120);
-        xi_stf32(XI_PTR(unsigned char *, t3) + (32), (uint32_t)((float)d5));
+        xi_stf32(XI_PTR(unsigned char *, t3) + (32), (float)((float)d5));
         d6 = (double)(self->field_0x124);
-        xi_stf32(XI_PTR(unsigned char *, t3) + (36), (uint32_t)((float)d6));
+        xi_stf32(XI_PTR(unsigned char *, t3) + (36), (float)((float)d6));
         t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
         *out_eax = t7;
         t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, t7) + (0)), t7, 0u, 0x18u, 2u);

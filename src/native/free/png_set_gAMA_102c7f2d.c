@@ -50,7 +50,7 @@ double d1;
                 edx = t3;
                 x0 = (XI_GLOBAL(double, 0x103433d8u));
             }
-            xi_stf32(XI_PTR(unsigned char *, arg2) + (40), (uint32_t)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, arg2) + (40), (float)((float)x0));
             *out_ecx = ecx;
             *out_edx = edx;
             d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x10342dc0u)) * x0) + (XI_GLOBAL(double, 0x1032ab90u)));

@@ -24,7 +24,7 @@ double d1;
         x0 = d1;
         xi_st8(XI_PTR(unsigned char *, arg1) + (97), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (97)) | 0x20u));
     }
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (304), (uint32_t)((float)x1));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (308), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (304), (float)((float)x1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (308), (float)((float)x0));
     return;
 }

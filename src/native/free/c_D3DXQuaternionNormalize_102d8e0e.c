@@ -81,9 +81,9 @@ L_102d8e6e: ;
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     goto L_102d8e66;
 L_102d8eae: ;
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)0.0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)0.0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)0.0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)0.0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)0.0));
     goto L_102d8ec1;
 }

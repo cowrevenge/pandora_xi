@@ -739,9 +739,9 @@ E_100416bd:
                 esi = t83;
 E_100416dd:
                 d84 = (double)xi_ldf32(self + (288));
-                xi_stf32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)((float)d84));
+                xi_stf32(XI_PTR(unsigned char *, esi) + (32), (float)((float)d84));
                 d85 = (double)xi_ldf32(self + (292));
-                xi_stf32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)((float)d85));
+                xi_stf32(XI_PTR(unsigned char *, esi) + (36), (float)((float)d85));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(0xdu));
                 t86 = (uint32_t)(int8_t)xi_ld8(self + (444));

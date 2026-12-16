@@ -9,10 +9,10 @@ double d1;
     double d3;
 
     d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)-d1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)-d1));
     d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)-d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)-d2));
     d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)-d3));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)-d3));
     return;
 }

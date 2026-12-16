@@ -208,11 +208,11 @@ E_1024f979:
 L_1024fa4e: ;
 E_1024fa4e:
         d15 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (-4)));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (-4), (uint32_t)((float)d15));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (-4), (float)((float)d15));
         d16 = xi_fr(pnx_fcw, x1 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d16));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d16));
         d17 = xi_fr(pnx_fcw, x2 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (4)));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)((float)d17));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (4), (float)((float)d17));
         if (ecx != 1u)
         {
             eax = eax + 0x10u;

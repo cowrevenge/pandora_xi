@@ -65,7 +65,7 @@ E_10084e96:
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032d400u));
         xi_st32(XI_PTR(unsigned char *, esi) + (120), (uint32_t)(arg2));
         xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(0x1032d3e4u));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (116), (uint32_t)((float)(double)(int64_t)cow_i64(arg1, 0u)));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (116), (float)((float)(double)(int64_t)cow_i64(arg1, 0u)));
         *out_eax = arg1;
         *out_edx = t7;
         t8 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);

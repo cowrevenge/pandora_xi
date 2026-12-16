@@ -105,7 +105,7 @@ E_102904b1:
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (72));
         t8 = xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 4u));
         d9 = (double)xi_ldf32(pnx_sp0 + (-2144));
-        xi_stf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2000))), (uint32_t)((float)-d9));
+        xi_stf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2000))), (float)((float)-d9));
         if ((int32_t)(ebx + 1u) < (int32_t)t8)
         {
             eax = arg2 * 0x2cu + t7;

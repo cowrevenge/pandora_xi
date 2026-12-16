@@ -73,7 +73,7 @@ E_1027e4c7:
 E_1027e4db:
             d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4))) * (double)(XI_GLOBAL(float, 0x1032a42cu))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (16)));
             d7 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
-            xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)((float)d6));
+            xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)d6));
             if ((xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
             {
                 eax = xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx) & 0x4100u;

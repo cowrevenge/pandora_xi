@@ -410,7 +410,7 @@ E_1028ebc5:
     }
 E_1028ebc7:
     xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(loc_20));
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)cow_bits2f(loc_24)));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)cow_bits2f(loc_24)));
     xi_st32(XI_PTR(unsigned char *, arg2) + (8), (uint32_t)(loc_1c));
     xi_st32(XI_PTR(unsigned char *, arg2) + (12), (uint32_t)(loc_18));
     xi_st32(XI_PTR(unsigned char *, arg2) + (16), (uint32_t)(loc_14));

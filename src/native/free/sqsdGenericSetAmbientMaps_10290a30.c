@@ -40,7 +40,7 @@ L_10290a5b: ;
     xi_st32(XI_PTR(unsigned char *, arg1 + arg2 * 0xcu + 0xbcu), (uint32_t)(t7));
     t8 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
     xi_st32(XI_PTR(unsigned char *, arg1 + arg2 * 0xcu + 0xc0u), (uint32_t)(t8));
-    xi_stf32(XI_PTR(unsigned char *, arg1 + arg2 * 4u + 0x130u), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, arg1 + arg2 * 4u + 0x130u), (float)((float)d6));
     xi_st32(XI_PTR(unsigned char *, arg1 + arg2 * 4u + 0x158u), (uint32_t)(arg5));
     *out_edx = arg5;
     return;

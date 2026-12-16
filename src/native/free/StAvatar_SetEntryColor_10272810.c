@@ -34,7 +34,7 @@ double d10;
         t9 = xi_ld32(XI_PTR(unsigned char *, 0x1099bbb8u + arg1 * 0x38u));
         xi_st32(XI_PTR(unsigned char *, t6) + (48), (uint32_t)(t9));
         d10 = xi_fr(pnx_fcw, d7 - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)));
-        xi_stf32(XI_PTR(unsigned char *, t6) + (68), (uint32_t)((float)d10));
+        xi_stf32(XI_PTR(unsigned char *, t6) + (68), (float)((float)d10));
     }
     return;
 }

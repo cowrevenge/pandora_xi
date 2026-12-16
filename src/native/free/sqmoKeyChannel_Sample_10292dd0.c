@@ -222,7 +222,7 @@ E_10292ec4:
             t11 = machine_edx;
             d12 = xi_fpop(pnx_st, pnx_top);
             d13 = xi_fr(pnx_fcw, d12 + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));
-            xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d13));
+            xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)d13));
             t14 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
             *out_edx = t11;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
@@ -231,7 +231,7 @@ E_10292ec4:
             t16 = machine_edx;
             d17 = xi_fpop(pnx_st, pnx_top);
             d18 = xi_fr(pnx_fcw, d17 + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (4)));
-            xi_stf32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)((float)d18));
+            xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)d18));
             t19 = xi_ld32(XI_PTR(unsigned char *, edi) + (8));
             *out_edx = t16;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
@@ -240,7 +240,7 @@ E_10292ec4:
             t21 = machine_edx;
             d22 = xi_fpop(pnx_st, pnx_top);
             d23 = xi_fr(pnx_fcw, d22 + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (8)));
-            xi_stf32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)((float)d23));
+            xi_stf32(XI_PTR(unsigned char *, esi) + (8), (float)((float)d23));
             t24 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
             *out_edx = t21;
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-52)));
@@ -249,7 +249,7 @@ E_10292ec4:
             t26 = machine_edx;
             d27 = xi_fpop(pnx_st, pnx_top);
             d28 = xi_fr(pnx_fcw, d27 + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (12)));
-            xi_stf32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)((float)d28));
+            xi_stf32(XI_PTR(unsigned char *, esi) + (12), (float)((float)d28));
             if (loc_4 != 1u)
             {
                 ecx = t25;
@@ -277,7 +277,7 @@ E_10292f29:
             t32 = arg_0x4 + 1u;
             d33 = xi_fr(pnx_fcw, d31 + (double)xi_ldf32(XI_PTR(unsigned char *, ecx * 4u + t30)));
             arg_0x4 = (uint32_t)(t32);
-            xi_stf32(XI_PTR(unsigned char *, ecx * 4u + t30), (uint32_t)((float)d33));
+            xi_stf32(XI_PTR(unsigned char *, ecx * 4u + t30), (float)((float)d33));
             if ((int32_t)t32 < (int32_t)xi_ld32(XI_PTR(unsigned char *, ebx) + (28))) goto L_10292f25;
         }
 E_10292f4f:

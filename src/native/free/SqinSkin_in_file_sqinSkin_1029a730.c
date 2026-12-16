@@ -289,13 +289,13 @@ E_1029a9b4: ;
 E_1029a990:
                         d27 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x0);
                         d28 = xi_fr(pnx_fcw, d27 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (-8)));
-                        xi_stf32(XI_PTR(unsigned char *, esi) + (-8), (uint32_t)((float)d28));
+                        xi_stf32(XI_PTR(unsigned char *, esi) + (-8), (float)((float)d28));
                         d29 = xi_fr(pnx_fcw, d27 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (-4)));
-                        xi_stf32(XI_PTR(unsigned char *, esi) + (-4), (uint32_t)((float)d29));
+                        xi_stf32(XI_PTR(unsigned char *, esi) + (-4), (float)((float)d29));
                         d30 = xi_fr(pnx_fcw, d27 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));
-                        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d30));
+                        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)d30));
                         d31 = xi_fr(pnx_fcw, d27 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (4)));
-                        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)((float)d31));
+                        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)d31));
                     }
 E_1029a9b6:
                     if ((int32_t)(ecx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, ebx) + (20)))

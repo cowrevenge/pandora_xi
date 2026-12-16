@@ -287,7 +287,7 @@ E_100d4964:
 E_100d498a:
     t51 = xi_ld8(pnx_sp0 + (-17));
     d52 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)xi_as_f32(arg_0x8)) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (uint32_t)((float)d52));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (float)((float)d52));
     *out_ebx = xi_ld32(pnx_sp0 + (-24));
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-36));

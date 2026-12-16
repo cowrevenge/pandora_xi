@@ -125,7 +125,7 @@ E_1021f0f8:
                             loc_14_f = (double)(float)x3;
 E_1021f102:
                             xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
-                            xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)x2));
+                            xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)x2));
                             xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(cow_f2bits(loc_10_f)));
                             xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0x3f800000u));
                         }

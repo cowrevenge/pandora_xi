@@ -42,7 +42,7 @@ L_1006d1b7: ;
     x0 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x0);
 L_1006d1db: ;
     d1 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)d1));
     if (eax != 1u)
     {
         eax = eax - 1u;
@@ -51,7 +51,7 @@ L_1006d1db: ;
     }
     eax = eax - 1u;
     edx = edx + 4u;
-    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)x0));
     ebx = 0u;
     esi = loc_8;
     edi = arg1;
@@ -74,7 +74,7 @@ L_1006d200: ;
             x2 = x1;
             x2 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) - xi_fr(pnx_fcw, x2 * (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (0))));
         }
-        xi_stf32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)((float)x2));
+        xi_stf32(XI_PTR(unsigned char *, ecx) + (0), (float)((float)x2));
         if ((int32_t)(eax + 1u) < 4)
         {
             eax = eax + 1u;

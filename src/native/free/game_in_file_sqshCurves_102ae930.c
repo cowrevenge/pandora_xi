@@ -110,7 +110,7 @@ L_102ae9a1: ;
         esi = 0u;
 L_102ae9dd: ;
         d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0))) * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0))) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8))) * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (8)))) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (4)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4))) * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (4))));
-        xi_stf32(XI_PTR(unsigned char *, ebp + esi * 4u), (uint32_t)((float)d8));
+        xi_stf32(XI_PTR(unsigned char *, ebp + esi * 4u), (float)((float)d8));
         if ((int32_t)(esi + 1u) < (int32_t)edi)
         {
             eax = eax + ebx;

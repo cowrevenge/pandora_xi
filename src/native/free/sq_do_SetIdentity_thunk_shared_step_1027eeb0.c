@@ -54,9 +54,9 @@ double d1;
         x3 = d6;
         x2 = d7;
     }
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)xi_fr(pnx_fcw, atan2(x2, x3))));
-    xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)((float)xi_fr(pnx_fcw, atan2(x0, x1))));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)xi_fr(pnx_fcw, atan2(x2, x3))));
+    xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (float)((float)xi_fr(pnx_fcw, atan2(x0, x1))));
     d10 = xi_fr(pnx_fcw, atan2((double)xi_ldf32(pnx_sp0 + (-4)), (double)arg_0x4));
-    xi_stf32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)((float)d10));
+    xi_stf32(XI_PTR(unsigned char *, arg4) + (0), (float)((float)d10));
     return;
 }

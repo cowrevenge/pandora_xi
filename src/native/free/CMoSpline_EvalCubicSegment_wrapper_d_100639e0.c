@@ -21,13 +21,13 @@ double d3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t1, 0u, 0u, 0u, in_edx, 0u, 0u, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
     d3 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d3));
     t4 = xi_ld32(self + (20));
     *out_edx = t4;
     CMoSpline_EvalCubicSegment((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, t4, 0u, 0u, 0u, in_edx, 0u, 0u, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     t5 = in_edx;
     d6 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (float)((float)d6));
     *out_edx = t5;
     return;
 }

@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_XiEventInit_100bcdd0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
+#include "XiAtelBuff_fn_10095790_10095790.h"
+#include "XiEvent_XiEvent_exec_prog_if_running_100bccd0.h"
 
 void XiEvent_XiEventInit(unsigned char *self, uint32_t in_ecx, uint32_t *out_eax)
 {
@@ -75,7 +77,7 @@ double d11;
         xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (348), (uint32_t)(t9));
         t10 = xi_ld32(self + (608));
         d11 = (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u))) + (156));
-        xi_stf32(XI_PTR(unsigned char *, t10) + (364), (uint32_t)((float)d11));
+        xi_stf32(XI_PTR(unsigned char *, t10) + (364), (float)((float)d11));
         if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u))) + (160)) == 0u)
         {
             eax = xi_ld16(self + (2));
@@ -138,7 +140,7 @@ L_100bcfe2: ;
     xi_st16(XI_PTRP(unsigned char *, self) + (598), (uint16_t)(xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t23 * 0x20u + 0x26u))));
     *out_eax = t23 << 5u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100bccd0u)(0x80u);
+    t25 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_exec_prog_if_running((struct XiEvent *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, t22, &pnx_callee_eax, &pnx_callee_edx), 0u));
     xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x26u), (uint16_t)(xi_ld16(self + (598))));
     if ((int16_t)xi_ld16(self + (12)) <= 0)
     {
@@ -175,7 +177,7 @@ L_100bcf2f: ;
     if (xi_ld32(XI_PTR(unsigned char *, ecx) + (368)) == 0x2fu) goto L_100bcf5c;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095790u)(0xffu);
+    t16 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), 0xffu);
     t17 = in_ecx;
     if ((uint8_t)t16 != 0u)
     {

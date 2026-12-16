@@ -238,9 +238,9 @@ E_1011ea4f:
     d18 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0xc);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ebp) + (0))));
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d18 + (double)xi_ldf32(pnx_sp0 + (-68))) - (double)(XI_GLOBAL(float, 0x10329a08u)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (-16), (uint32_t)((float)d19));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (-16), (float)((float)d19));
     d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0x10) + (double)xi_as_f32(arg_0x8)) - (double)(XI_GLOBAL(float, 0x10329a08u)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (-12), (uint32_t)((float)d20));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (-12), (float)((float)d20));
     if ((int32_t)(ebx + 4u) < 16)
     {
         ebx = ebx + 4u;

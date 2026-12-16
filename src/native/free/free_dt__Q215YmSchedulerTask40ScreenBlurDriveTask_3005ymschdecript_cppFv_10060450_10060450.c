@@ -40,7 +40,7 @@ E_1006046c:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (812), (uint32_t)(t1));
     t2 = (XI_GLOBAL(uint32_t, 0x104568fcu));
     d3 = (double)xi_ldf32(self + (76));
-    xi_stf32(XI_PTR(unsigned char *, t2) + (816), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, t2) + (816), (float)((float)d3));
     *out_eax = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t4 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, t2), 0u));

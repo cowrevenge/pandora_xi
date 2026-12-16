@@ -19,7 +19,7 @@ double d3;
     t1 = (project_world_to_screen(arg1, arg2, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)-d3));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)-d3));
     *out_edx = t2;
     return;
 }

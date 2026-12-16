@@ -13,11 +13,11 @@ double d1;
     ;
 
     d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (16))), xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (32))))), xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (48)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))), xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (20))))), xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (36))))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (52)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
     d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))), xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (24))))), xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (40))))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (56)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))), xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (28))))), xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (44))))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (60))));
     return 0u;
     return 0u;

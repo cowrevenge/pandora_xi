@@ -480,7 +480,7 @@ E_101cdc3e:
                                 edi = t63;
 E_101cdcb1:
                                 d69 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (0)) - (double)(XI_GLOBAL(float, 0x10331818u)));
-                                xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)((float)d69));
+                                xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (float)((float)d69));
                             }
 E_101cdcbb:
                             if (!((double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (0)) < (double)(XI_GLOBAL(float, 0x10337e20u))))
@@ -492,7 +492,7 @@ E_101cdcbb:
                                 eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (0)), (double)(XI_GLOBAL(float, 0x10337e20u)), (*pnx_top), 0u, in_fswx);
 E_101cdcca:
                                 d70 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (0)) + (double)(XI_GLOBAL(float, 0x10331818u)));
-                                xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)((float)d70));
+                                xi_stf32(XI_PTR(unsigned char *, ebx) + (0), (float)((float)d70));
                             }
 E_101cdcd4:
                             d71 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (72));
@@ -505,7 +505,7 @@ E_101cdcd4:
                                 eax = xi_fsw(d71, (double)(XI_GLOBAL(float, 0x10337e24u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_101cdce6:
                                 d72 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (72)) - (double)(XI_GLOBAL(float, 0x10331818u)));
-                                xi_stf32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)((float)d72));
+                                xi_stf32(XI_PTR(unsigned char *, edi) + (72), (float)((float)d72));
                             }
 E_101cdcf2:
                             d73 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (72));
@@ -518,7 +518,7 @@ E_101cdcf2:
                                 eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d73, (double)(XI_GLOBAL(float, 0x10337e20u)), (*pnx_top), 0u, in_fswx);
 E_101cdd02:
                                 d74 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (72)) + (double)(XI_GLOBAL(float, 0x10331818u)));
-                                xi_stf32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)((float)d74));
+                                xi_stf32(XI_PTR(unsigned char *, edi) + (72), (float)((float)d74));
                             }
 E_101cdd0e:
                             d75 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (76));
@@ -531,7 +531,7 @@ E_101cdd0e:
                                 eax = xi_fsw(d75, (double)(XI_GLOBAL(float, 0x10337e24u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
 E_101cdd20:
                                 d76 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (76)) - (double)(XI_GLOBAL(float, 0x10331818u)));
-                                xi_stf32(XI_PTR(unsigned char *, edi) + (76), (uint32_t)((float)d76));
+                                xi_stf32(XI_PTR(unsigned char *, edi) + (76), (float)((float)d76));
                             }
 E_101cdd2c:
                             d77 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (76));
@@ -547,7 +547,7 @@ E_101cdd2c:
                                 eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d77, (double)(XI_GLOBAL(float, 0x10337e20u)), (*pnx_top), 0u, in_fswx);
 E_101cdd3c:
                                 d78 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (76)) + (double)(XI_GLOBAL(float, 0x10331818u)));
-                                xi_stf32(XI_PTR(unsigned char *, edi) + (76), (uint32_t)((float)d78));
+                                xi_stf32(XI_PTR(unsigned char *, edi) + (76), (float)((float)d78));
                                 loc_18 = xi_ld32(pnx_sp0 + (-24));
                                 loc_1c = xi_ld32(pnx_sp0 + (-28));
                                 loc_20 = xi_ld32(pnx_sp0 + (-32));

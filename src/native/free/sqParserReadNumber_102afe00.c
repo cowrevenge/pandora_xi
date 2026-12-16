@@ -35,7 +35,7 @@ double d4;
     t2 = in_ecx;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d4));
     if (d4 != (double)(XI_GLOBAL(float, 0x103295d8u)))
     {
         eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d4, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);

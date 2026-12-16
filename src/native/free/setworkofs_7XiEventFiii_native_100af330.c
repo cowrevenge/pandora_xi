@@ -164,25 +164,25 @@ E_100af42b:
 L_100af432: ;
 E_100af432:
     d8 = xi_fr(pnx_fcw, (double)(int32_t)arg2 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (320), (uint32_t)((float)d8));
+    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (320), (float)((float)d8));
     *out_esi = in_esi;
     return;
 L_100af44c: ;
 E_100af44c:
     d7 = xi_fr(pnx_fcw, (double)(int32_t)arg2 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (324), (uint32_t)((float)d7));
+    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (324), (float)((float)d7));
     *out_esi = in_esi;
     return;
 L_100af466: ;
 E_100af466:
     d6 = xi_fr(pnx_fcw, (double)(int32_t)arg2 * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (328), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (328), (float)((float)d6));
     *out_esi = in_esi;
     return;
 L_100af480: ;
 E_100af480:
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg2 * (double)(XI_GLOBAL(float, 0x10329d2cu))) * (double)(XI_GLOBAL(float, 0x10330250u)));
-    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (340), (uint32_t)((float)d5));
+    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (340), (float)((float)d5));
 L_100af49c: ;
 E_100af49c:
     *out_esi = in_esi;

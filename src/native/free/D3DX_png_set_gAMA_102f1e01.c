@@ -10,7 +10,7 @@ void D3DX_png_set_gAMA(uint32_t param_1, uint32_t param_2, uint32_t param_3)
 
     if ((param_1 != 0) && (param_2 != 0)) {
         xi_st32(XI_PTR(unsigned char *, param_2) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (8)) | 1));
-        xi_stf32(XI_PTR(unsigned char *, param_2) + (40), (uint32_t)((float)param_3));
+        xi_stf32(XI_PTR(unsigned char *, param_2) + (40), (float)((float)param_3));
       }
       return;
 /* COW_LIFTED END */

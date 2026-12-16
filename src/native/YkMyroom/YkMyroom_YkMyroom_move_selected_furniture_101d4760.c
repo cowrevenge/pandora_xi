@@ -170,7 +170,7 @@ E_101d47fd:
     {
 E_101d4801:
         d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) - (double)xi_ldf32(pnx_sp0 + (-44))) * (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)xi_ldf32(pnx_sp0 + (-44)));
-        xi_stf32(XI_PTR(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self) + xi_ld8(XI_PTR(unsigned char *, arg1) + (2)) * 4u + 0x2d4u), (uint32_t)((float)d9));
+        xi_stf32(XI_PTR(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self) + xi_ld8(XI_PTR(unsigned char *, arg1) + (2)) * 4u + 0x2d4u), (float)((float)d9));
     }
 E_101d4825:
     d10 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self) + xi_ld8(XI_PTR(unsigned char *, arg1) + (2)) * 4u + 0x2d4u));

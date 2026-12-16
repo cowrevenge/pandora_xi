@@ -204,7 +204,7 @@ E_1028384e:
         t10 = arg_0x8;
         xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(loc_c));
         xi_st32(XI_PTR(unsigned char *, ebp) + (4), (uint32_t)(loc_8));
-        xi_stf32(XI_PTR(unsigned char *, ebp) + (8), (uint32_t)((float)x0));
+        xi_stf32(XI_PTR(unsigned char *, ebp) + (8), (float)((float)x0));
         xi_st32(XI_PTR(unsigned char *, ebp) + (12), (uint32_t)(0x3f800000u));
         arg_0x8 = (uint32_t)(t10 + 0xcu);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(loc_10 - 1u));

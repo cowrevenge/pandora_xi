@@ -194,11 +194,11 @@ double d37;
         t35 = in_ecx;
         t36 = machine_edx;
         d37 = xi_fpop(pnx_st, pnx_top);
-        xi_stf32(XI_PTR(unsigned char *, loc_18) + (0), (uint32_t)((float)d37));
+        xi_stf32(XI_PTR(unsigned char *, loc_18) + (0), (float)((float)d37));
         *out_eax = loc_18 + 4u;
         t38 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         d39 = (double)xi_ldf32(XI_PTR(unsigned char *, t38) + (92));
-        xi_stf32(XI_PTR(unsigned char *, loc_14) + (0), (uint32_t)((float)d39));
+        xi_stf32(XI_PTR(unsigned char *, loc_14) + (0), (float)((float)d39));
         xi_st32(XI_PTR(unsigned char *, loc_10) + (0), (uint32_t)(0u));
         ecx = loc_24 + 4u;
         ebx = ebx + 4u;
@@ -235,10 +235,10 @@ L_10055979: ;
         t44 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
         xi_st32(XI_PTR(unsigned char *, loc_1c) + (0), (uint32_t)(t44));
         d45 = (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8));
-        xi_stf32(XI_PTR(unsigned char *, loc_18) + (0), (uint32_t)((float)d45));
+        xi_stf32(XI_PTR(unsigned char *, loc_18) + (0), (float)((float)d45));
         d46 = (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (24));
-        xi_stf32(XI_PTR(unsigned char *, loc_14) + (0), (uint32_t)((float)d46));
-        xi_stf32(XI_PTR(unsigned char *, loc_10) + (0), (uint32_t)((float)(double)(int32_t)loc_c));
+        xi_stf32(XI_PTR(unsigned char *, loc_14) + (0), (float)((float)d46));
+        xi_stf32(XI_PTR(unsigned char *, loc_10) + (0), (float)((float)(double)(int32_t)loc_c));
         if ((int32_t)(loc_4 + 1u) < (int32_t)(uint8_t)xi_ld32(self + (0)))
         {
             eax = eax + 0x30u;

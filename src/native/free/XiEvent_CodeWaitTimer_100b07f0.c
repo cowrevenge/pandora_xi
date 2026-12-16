@@ -35,7 +35,7 @@ double d1;
     CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     d3 = xi_fpop(pnx_st, pnx_top);
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t2 * 0x20u + 0x3cu)) - d3);
-    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x3cu), (uint32_t)((float)d4));
+    xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x3cu), (float)((float)d4));
     d5 = (double)xi_ldf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x3cu));
     t6 = xi_ld16(self + (600));
     d7 = (double)(XI_GLOBAL(float, 0x103295d8u));

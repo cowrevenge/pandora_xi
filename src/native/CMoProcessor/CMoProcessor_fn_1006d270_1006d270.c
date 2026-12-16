@@ -84,7 +84,7 @@ E_1006d2b7:
     edx = edx - 1u;
     x0 = xi_fr(pnx_fcw, xi_faddp(x0, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)))));
 E_1006d2c6:
-    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)x0));
     if (ebp != 1u)
     {
         ebp = ebp - 1u;

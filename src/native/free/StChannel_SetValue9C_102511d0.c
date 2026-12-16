@@ -59,7 +59,7 @@ E_102511f4:
             {
 E_102511fa:
                 d1 = (double)arg_0x8;
-                xi_stf32(XI_PTR(unsigned char *, eax * 0xc0u + xi_ld32(pnx_sp0 + (-4)) + 0x9cu), (uint32_t)((float)d1));
+                xi_stf32(XI_PTR(unsigned char *, eax * 0xc0u + xi_ld32(pnx_sp0 + (-4)) + 0x9cu), (float)((float)d1));
                 loc_4 = xi_ld32(pnx_sp0 + (-4));
                 loc_8 = xi_ld32(pnx_sp0 + (-8));
             }

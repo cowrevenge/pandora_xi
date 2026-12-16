@@ -170,11 +170,11 @@ L_102a4ce2: ;
     }
     x0 = d27;
     d28 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x10340ba0u)) * loc_4_f) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (uint32_t)((float)d28));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (float)((float)d28));
     return esi + 0x70u;
 L_102a4d0e: ;
     d29 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (36)) / x0) * loc_4_f) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (uint32_t)((float)d29));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (float)((float)d29));
     return esi + 0x70u;
 L_102a4d25: ;
     *out_ecx = ecx;
@@ -306,7 +306,7 @@ L_102a4e0c: ;
         x0 = (XI_GLOBAL(double, 0x10340ba0u));
     }
     d51 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) - cow_bits2f(loc_c)) * x0) + (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (-44)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (uint32_t)((float)d51));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (float)((float)d51));
     return esi + 0x70u;
 L_102a4e45: ;
     *out_ecx = ecx;
@@ -392,7 +392,7 @@ L_102a4efb: ;
     sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step(t60 - 0x30u, t60, t56, ecx, edx, 0u, t56, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp);
     d61 = xi_fpop(pnx_st, pnx_top);
     d62 = xi_fr(pnx_fcw, d61 + (double)xi_ldf32(pnx_sp0 + (-8)));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (uint32_t)((float)d62));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (112), (float)((float)d62));
     return esi + 0x70u;
     return eax;
 }

@@ -49,7 +49,7 @@ L_1006d33c: ;
     }
     x0 = xi_fr(pnx_fcw, x0 + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0))));
     eax = eax + 4u;
-    xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)x0));
     if (ebx != 1u)
     {
         edx = edx + 4u;

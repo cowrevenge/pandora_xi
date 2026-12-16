@@ -16,11 +16,11 @@ double d1;
     ecx = 3u;
 L_10296c7c: ;
     d1 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (-8)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (-8), (uint32_t)((float)d1));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (-8), (float)((float)d1));
     d2 = xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (-4)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (-4), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (-4), (float)((float)d2));
     d3 = xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d3));
     if (ecx != 1u)
     {
         eax = eax + 0xcu;

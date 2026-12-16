@@ -172,7 +172,7 @@ E_1027183a:
         x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
     }
 E_10271848:
-    xi_stf32(XI_PTR(unsigned char *, ecx) + (-4), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, ecx) + (-4), (float)((float)x0));
     if (edx != 1u)
     {
 E_10271858:
@@ -184,7 +184,7 @@ E_10271850:
         x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
     }
 E_1027185e:
-    xi_stf32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, ecx) + (0), (float)((float)x0));
     if (edx != 2u)
     {
 E_1027186d:
@@ -196,7 +196,7 @@ E_10271865:
         x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
     }
 E_10271873:
-    xi_stf32(XI_PTR(unsigned char *, ecx) + (4), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, ecx) + (4), (float)((float)x0));
     if ((int32_t)(ecx + 0xcu) < (int32_t)0x1099cee4u)
     {
         ecx = ecx + 0xcu;

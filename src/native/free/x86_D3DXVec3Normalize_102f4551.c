@@ -63,9 +63,9 @@ E_102f45b8:
             d10 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)) * xi_fr(pnx_fcw, d9 * cow_bits2f(t8)));
             d11 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)) * xi_fr(pnx_fcw, d9 * cow_bits2f(t8)));
             d12 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * xi_fr(pnx_fcw, d9 * cow_bits2f(t8)));
-            xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d10));
-            xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d11));
-            xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d12));
+            xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d10));
+            xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d11));
+            xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d12));
             loc_4 = xi_ld32(pnx_sp0 + (-4));
             loc_10 = xi_ld32(pnx_sp0 + (-16));
         }

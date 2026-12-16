@@ -304,12 +304,12 @@ E_100ae4b9:
 L_100ae531: ;
 E_100ae531:
             t16 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            xi_stf32(XI_PTR(unsigned char *, t16) + (40), (uint32_t)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, t16) + (40), (float)((float)x0));
             xi_st32(XI_PTR(unsigned char *, t16) + (36), (uint32_t)(loc_10));
             xi_st32(XI_PTR(unsigned char *, t16) + (44), (uint32_t)(loc_8));
             t17 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(XI_PTR(unsigned char *, t17) + (4), (uint32_t)(loc_10));
-            xi_stf32(XI_PTR(unsigned char *, t17) + (8), (uint32_t)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, t17) + (8), (float)((float)x0));
             xi_st32(XI_PTR(unsigned char *, t17) + (12), (uint32_t)(loc_8));
             edx = loc_8;
         }

@@ -280,10 +280,10 @@ E_1003cdea:
                 t36 = in_ecx;
                 t37 = xi_ld32(self + (196));
                 d38 = (double)xi_ldf32(XI_PTR(unsigned char *, t35) + (164));
-                xi_stf32(XI_PTR(unsigned char *, t37) + (32), (uint32_t)((float)d38));
+                xi_stf32(XI_PTR(unsigned char *, t37) + (32), (float)((float)d38));
                 camera_manager_get_fov(&pnx_callee_st, &pnx_callee_top, 0u);
                 d39 = xi_fpop(pnx_st, pnx_top);
-                xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (196))) + (36), (uint32_t)((float)d39));
+                xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (196))) + (36), (float)((float)d39));
                 esi = 3u;
             }
 E_1003ce50:
@@ -315,11 +315,11 @@ E_1003ce6f:
                 xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(self + (196)) + 0x1cu), (uint32_t)(t48));
                 t49 = arg_0x8;
                 d50 = (double)xi_ldf32(XI_PTR(unsigned char *, ecx + xi_ld32(self + (116)) + 0x9cu));
-                xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(self + (196)) + 0x20u), (uint32_t)((float)d50));
+                xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(self + (196)) + 0x20u), (float)((float)d50));
                 t51 = xi_ld32(self + (116));
                 arg_0x8 = (uint32_t)(t49 + 1u);
                 d52 = (double)xi_ldf32(XI_PTR(unsigned char *, ecx + t51 + 0x8cu));
-                xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(self + (196)) + 0x24u), (uint32_t)((float)d52));
+                xi_stf32(XI_PTR(unsigned char *, eax + xi_ld32(self + (196)) + 0x24u), (float)((float)d52));
                 if ((int32_t)arg_0x8 < (int32_t)(uint8_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (116))) + (112)))
                 {
                     eax = eax + 0x30u;
@@ -359,7 +359,7 @@ E_1003cf58:
                     esi = esi * 0x10u + 0x20u;
 E_1003cfc3:
                     d57 = (double)(XI_GLOBAL(float, 0x1032a3dcu));
-                    xi_stf32(XI_PTR(unsigned char *, esi + xi_ld32(self + (196)) + 4u), (uint32_t)((float)d57));
+                    xi_stf32(XI_PTR(unsigned char *, esi + xi_ld32(self + (196)) + 4u), (float)((float)d57));
                     loc_24 = xi_ld32(pnx_sp0 + (-36));
                     loc_28 = xi_ld32(pnx_sp0 + (-40));
                     loc_2c = xi_ld32(pnx_sp0 + (-44));
@@ -370,7 +370,7 @@ E_1003cfc3:
                     esi = esi * 0x10u + 0x20u;
 E_1003cfb1:
                     d56 = (double)(XI_GLOBAL(float, 0x1032ab40u));
-                    xi_stf32(XI_PTR(unsigned char *, esi + xi_ld32(self + (196)) + 4u), (uint32_t)((float)d56));
+                    xi_stf32(XI_PTR(unsigned char *, esi + xi_ld32(self + (196)) + 4u), (float)((float)d56));
                     loc_24 = xi_ld32(pnx_sp0 + (-36));
                     loc_28 = xi_ld32(pnx_sp0 + (-40));
                     loc_2c = xi_ld32(pnx_sp0 + (-44));

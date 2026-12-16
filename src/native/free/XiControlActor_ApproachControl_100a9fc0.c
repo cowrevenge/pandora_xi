@@ -192,11 +192,11 @@ E_100aa04a:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u));
     d19 = xi_fr(pnx_fcw, d18 + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d19));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d19));
     d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) * (double)xi_as_f32(arg_0x4)) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (uint32_t)((float)d20));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (float)((float)d20));
     d21 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-32)) * (double)xi_as_f32(arg_0x4)) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)((float)d21));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (8), (float)((float)d21));
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u);
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
@@ -321,11 +321,11 @@ E_100aa169:
     }
 E_100aa179:
     d45 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-40)) * x0) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d45));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d45));
     d46 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) * x0) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (uint32_t)((float)d46));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (float)((float)d46));
     d47 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)xi_ldf32(pnx_sp0 + (-32))) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)((float)d47));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (8), (float)((float)d47));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe4u));
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));

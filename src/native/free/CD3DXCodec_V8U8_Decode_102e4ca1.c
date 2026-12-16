@@ -35,13 +35,13 @@ double d1;
 L_102e4cd5: ;
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (12), (uint32_t)((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (0))));
         d1 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)d1));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)d1));
         t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (1));
         arg_0xc = (uint32_t)(t2);
         d3 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)((float)d3));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)0.0));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)1.0));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (float)((float)d3));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (float)((float)0.0));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (float)((float)1.0));
         if (eax + 2u < esi)
         {
             eax = eax + 2u;

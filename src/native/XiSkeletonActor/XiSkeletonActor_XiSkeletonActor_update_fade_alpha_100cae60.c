@@ -113,7 +113,7 @@ E_100caee0:
     t9 = in_edx;
     d10 = xi_fpop(pnx_st, pnx_top);
     d11 = xi_fr(pnx_fcw, (double)arg_0x4 - d10);
-    xi_stf32(XI_PTR(unsigned char *, esi) + (2080), (uint32_t)((float)d11));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (2080), (float)((float)d11));
     if (!(d11 <= (double)(XI_GLOBAL(float, 0x103295d8u)))) goto L_100caf26;
     edx = t9;
 E_100caf06:

@@ -12,8 +12,8 @@ double d2;
     uint32_t t1;
     t1 = (XI_GLOBAL(uint32_t, 0x1099d200u));
     d2 = (double)arg_0x4;
-    xi_stf32(XI_PTR(unsigned char *, t1) + (2512), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, t1) + (2512), (float)((float)d2));
     d3 = (double)arg_0x8;
-    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2516), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2516), (float)((float)d3));
     return;
 }

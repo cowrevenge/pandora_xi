@@ -62,7 +62,7 @@ L_102d127e: ;
         t12 = (uint32_t)(int16_t)arg_0x4;
         arg_0xc = (uint32_t)(t12);
         d13 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) - xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)arg_0x8));
-        xi_stf32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)((float)d13));
+        xi_stf32(XI_PTR(unsigned char *, ecx) + (0), (float)((float)d13));
         xi_st32(XI_PTR(unsigned char *, ebx + ecx), (uint32_t)(t12 & ebp));
         if (edi != 1u)
         {

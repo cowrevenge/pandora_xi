@@ -81,7 +81,7 @@ double d10;
     t11 = xi_ld32(pnx_sp0 + (-12));
     t12 = xi_ld32(pnx_sp0 + (-8));
     t13 = xi_ld32(pnx_sp0 + (-4));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (120), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (120), (float)((float)x0));
     xi_st32(XI_PTR(unsigned char *, edi) + (92), (uint32_t)(t11));
     xi_st32(XI_PTR(unsigned char *, edi) + (96), (uint32_t)(t12));
     xi_st32(XI_PTR(unsigned char *, edi) + (100), (uint32_t)(t13));

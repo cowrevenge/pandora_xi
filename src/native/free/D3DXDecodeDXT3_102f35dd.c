@@ -67,7 +67,7 @@ E_102f3616:
             x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102f361c:
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)xi_fr(pnx_fcw, x1 * x0)));
         if (edx != 1u)
         {
             eax = eax + 0x10u;
@@ -93,7 +93,7 @@ E_102f3645:
             x1 = xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x10345da4u)));
         }
 E_102f364b:
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)xi_fr(pnx_fcw, x1 * x0)));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)xi_fr(pnx_fcw, x1 * x0)));
         if (ecx != 1u)
         {
             eax = eax + 0x10u;

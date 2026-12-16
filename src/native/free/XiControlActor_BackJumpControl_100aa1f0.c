@@ -200,11 +200,11 @@ E_100aa348:
     }
 E_100aa358:
     d27 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-32)) * x0) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((float)d27));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (0), (float)((float)d27));
     d28 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) * x0) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (uint32_t)((float)d28));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (4), (float)((float)d28));
     d29 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (double)xi_ldf32(pnx_sp0 + (-24))) + (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)((float)d29));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (8), (float)((float)d29));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));
     return;

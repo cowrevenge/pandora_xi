@@ -24,7 +24,7 @@ double d2;
     uint32_t t5;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     d2 = (double)arg_0x8;
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d2));
     if (t1 == 0u)
     {
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

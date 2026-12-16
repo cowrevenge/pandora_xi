@@ -138,7 +138,7 @@ L_1028da98: ;
             loc_4 = xi_ld32(pnx_sp0 + (-4));
         }
         xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(loc_8));
-        xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)cow_bits2f(loc_c)));
+        xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)cow_bits2f(loc_c)));
         xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(loc_4));
         xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(loc_18));
         xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(loc_14));

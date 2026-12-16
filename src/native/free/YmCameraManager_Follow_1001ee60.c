@@ -3918,9 +3918,9 @@ E_1001fcb1:
                                                 edx = t445;
 E_1001fcd8:
                                                 d446 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-420)) + (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (0)));
-                                                xi_stf32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)((float)d446));
+                                                xi_stf32(XI_PTR(unsigned char *, ebp) + (0), (float)((float)d446));
                                                 d447 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-412)) + (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (8)));
-                                                xi_stf32(XI_PTR(unsigned char *, ebp) + (8), (uint32_t)((float)d447));
+                                                xi_stf32(XI_PTR(unsigned char *, ebp) + (8), (float)((float)d447));
                                             }
                                         }
 E_1001fcf3:
@@ -4174,7 +4174,7 @@ E_1001fecd:
                                     {
 E_1001feda:
                                         d496 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (72)) - xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10456d78u)) - x0));
-                                        xi_stf32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)((float)d496));
+                                        xi_stf32(XI_PTR(unsigned char *, edi) + (72), (float)((float)d496));
                                     }
                                 }
 E_1001fee8: ;
@@ -4756,7 +4756,7 @@ E_100207b6:
                 *out_edx = t736;
                 t737 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                 xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-492)));
-                t738 = VCalibrate2_fn_10181210(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t737, t736, t735, 0x41200000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-472)), 0x41200000u, &pnx_callee_st, &pnx_callee_top, 0u);
+                t738 = VCalibrate2_fn_10181210(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t737, t736, t735, 0x41200000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-472)), ebx, edi, edx, esi, 0u, t736, 0x41200000u, &pnx_callee_st, &pnx_callee_top, 0u);
                 t739 = machine_edx;
                 eax = t738;
                 edx = t739;
@@ -4773,7 +4773,7 @@ E_100207da:
                 eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d740, d741, (*pnx_top), 1u, in_fswx);
                 x0 = d740;
 E_100207ee:
-                xi_stf32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)((float)x0));
+                xi_stf32(XI_PTR(unsigned char *, edi) + (72), (float)((float)x0));
                 xi_st32(pnx_sp0 + (-496), (uint32_t)(esi));
                 *out_eax = eax;
                 *out_edx = edx;
@@ -5898,7 +5898,7 @@ E_10020844: ;
             eax = xi_fsw(d748, d749, (*pnx_top), 1u, in_fswx) & 0x4100u;
             x0 = d748;
 E_10020837:
-            xi_stf32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, edi) + (72), (float)((float)x0));
             xi_st32(pnx_sp0 + (-496), (uint32_t)(esi));
             *out_eax = eax;
             *out_edx = edx;

@@ -297,7 +297,7 @@ E_1002376c:
 E_10023773:
         t12 = arg_0x4;
         d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (116)) * (double)(XI_GLOBAL(float, 0x1032a378u))) + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (-20)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (-20), (uint32_t)((float)d13));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (-20), (float)((float)d13));
         if (xi_ld8(XI_PTR(unsigned char *, t12) + (380)) != 0u)
         {
             ecx = t12;
@@ -448,7 +448,7 @@ E_1002387f:
 E_10023886:
         t38 = arg_0x4;
         d39 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (116)) * (double)(XI_GLOBAL(float, 0x1032a378u))) + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (-20)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (-20), (uint32_t)((float)d39));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (-20), (float)((float)d39));
         if (xi_ld8(XI_PTR(unsigned char *, t38) + (380)) == 0u)
         {
             eax = t38;

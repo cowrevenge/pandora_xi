@@ -44,7 +44,7 @@ L_1027d20d: ;
         if (eax != 1u) goto L_1027d230;
 L_1027d21f: ;
         d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3 + esi * 4u)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2 + esi * 4u))) * (double)arg_0x10) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2 + esi * 4u)));
-        xi_stf32(XI_PTR(unsigned char *, arg1 + esi * 4u), (uint32_t)((float)d6));
+        xi_stf32(XI_PTR(unsigned char *, arg1 + esi * 4u), (float)((float)d6));
 L_1027d230: ;
         esi = esi + 1u;
 L_1027d231: ;

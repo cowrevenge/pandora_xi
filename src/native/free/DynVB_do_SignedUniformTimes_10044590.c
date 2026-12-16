@@ -56,7 +56,7 @@ E_10044590:
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
     t5 = arg_0x4;
-    xi_stf32(XI_PTR(unsigned char *, t5) + (0), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, t5) + (0), (float)((float)d4));
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
@@ -64,13 +64,13 @@ E_10044590:
     t7 = in_ecx;
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, t5) + (4), (uint32_t)((float)d9));
+    xi_stf32(XI_PTR(unsigned char *, t5) + (4), (float)((float)d9));
     *out_edx = t8;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     t10 = machine_edx;
     d11 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, t5) + (8), (uint32_t)((float)d11));
+    xi_stf32(XI_PTR(unsigned char *, t5) + (8), (float)((float)d11));
     *out_eax = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     *out_edx = t10;
     t12 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
@@ -99,11 +99,11 @@ E_100445dc:
         d21 = xi_fpop(pnx_st, pnx_top);
         d22 = xi_fr(pnx_fcw, (double)arg_0x4 / d21);
         d23 = xi_fr(pnx_fcw, d22 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d23));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)d23));
         d24 = xi_fr(pnx_fcw, d22 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (4)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)((float)d24));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)d24));
         d25 = xi_fr(pnx_fcw, d22 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (8)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)((float)d25));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (8), (float)((float)d25));
     }
 E_10044618:
     *out_esi = in_esi;

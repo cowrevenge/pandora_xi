@@ -196,12 +196,12 @@ E_10042214:
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     d13 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-272)) + (double)xi_ldf32(XI_PTR(unsigned char *, t12) + (48)));
-    xi_stf32(XI_PTR(unsigned char *, t12) + (48), (uint32_t)((float)d13));
+    xi_stf32(XI_PTR(unsigned char *, t12) + (48), (float)((float)d13));
     d14 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-268)) + (double)xi_ldf32(XI_PTR(unsigned char *, t12) + (52)));
-    xi_stf32(XI_PTR(unsigned char *, t12) + (52), (uint32_t)((float)d14));
+    xi_stf32(XI_PTR(unsigned char *, t12) + (52), (float)((float)d14));
     d15 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-264)) + (double)xi_ldf32(XI_PTR(unsigned char *, t12) + (56)));
     xi_st32(pnx_sp0 + (-316), (uint32_t)(ebp));
-    xi_stf32(XI_PTR(unsigned char *, t12) + (56), (uint32_t)((float)d15));
+    xi_stf32(XI_PTR(unsigned char *, t12) + (56), (float)((float)d15));
     *out_eax = t11;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     t16 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));

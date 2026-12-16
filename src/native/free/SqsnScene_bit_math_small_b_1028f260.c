@@ -11,7 +11,7 @@ double d2;
     uint32_t t1;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (64));
     d2 = (double)arg_0xc;
-    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x30u + t1 + 0x1cu), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x30u + t1 + 0x1cu), (float)((float)d2));
     *out_edx = t1;
     return;
 }

@@ -212,7 +212,7 @@ E_1003d2ab:
 L_1003d2b0: ;
 E_1003d2b0:
         d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))) * (double)xi_ldf32(pnx_sp0 + (-48))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)d9));
+        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d9));
         if (edx != 1u)
         {
             eax = eax + 4u;

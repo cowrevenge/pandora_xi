@@ -288,7 +288,7 @@ E_102c4d45:
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     d20 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032c140u)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (348), (uint32_t)((float)d20));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (348), (float)((float)d20));
     xi_stf64(pnx_sp0 + (-24), (double)(d20));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));

@@ -155,15 +155,15 @@ L_1027d373: ;
         {
             t14 = arg_0x4;
             d15 = (double)xi_ldf32(pnx_sp0 + (-32));
-            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-44))) + (0), (uint32_t)((float)-d15));
+            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-44))) + (0), (float)((float)-d15));
             t16 = xi_ld32(pnx_sp0 + (-36));
             t17 = xi_ld32(pnx_sp0 + (-40));
             d18 = (double)xi_ldf32(pnx_sp0 + (-28));
-            xi_stf32(XI_PTR(unsigned char *, t14) + (0), (uint32_t)((float)-d18));
+            xi_stf32(XI_PTR(unsigned char *, t14) + (0), (float)((float)-d18));
             d19 = (double)xi_ldf32(pnx_sp0 + (-24));
-            xi_stf32(XI_PTR(unsigned char *, t17) + (0), (uint32_t)((float)-d19));
+            xi_stf32(XI_PTR(unsigned char *, t17) + (0), (float)((float)-d19));
             d20 = (double)xi_ldf32(pnx_sp0 + (-20));
-            xi_stf32(XI_PTR(unsigned char *, t16) + (0), (uint32_t)((float)-d20));
+            xi_stf32(XI_PTR(unsigned char *, t16) + (0), (float)((float)-d20));
         }
         esi = esi + 4u;
     }

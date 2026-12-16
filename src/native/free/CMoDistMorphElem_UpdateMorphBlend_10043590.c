@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043590.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDistMorphElem_UpdateMorphBlend_10043590.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "CMoDX_SetWorldMatrix_1006a480.h"
+#include "CMoDistMorphElem_ValidateMorphData_10042d00.h"
 #include "RegisterWithProcessor_10045d40.h"
 #include "YmDistVumElem_fn_1003f440_1003f440.h"
 #include "YmDistVumElem_fn_1003f8a0_1003f8a0.h"
@@ -111,7 +113,7 @@ E_100435e2:
         t5 = xi_ld32(self + (444));
         *out_eax = t4;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u);
-    t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10042d00u)(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u));
+    t6 = (uint32_t)(uintptr_t)(CMoDistMorphElem_ValidateMorphData(0u, t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u, in_ebx, ecx, edi, edx, esi, in_fswx, in_ebx, esi, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         t7 = machine_edx;
         if ((uint8_t)t6 == 0u)
         {
@@ -128,11 +130,11 @@ E_10043616:
             xi_st32(XI_PTR(unsigned char *, t9) + (2704), (uint32_t)(t8));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-            ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+            (BeginEffectOffscreenPass_shared_step(eax, t10, edx), 0u);
             t11 = machine_edx;
             d12 = (double)xi_ldf32(self + (448));
-            xi_stf32(XI_PTR(unsigned char *, t10) + (52), (uint32_t)((float)d12));
-            xi_stf32(XI_PTR(unsigned char *, t10) + (48), (uint32_t)((float)d12));
+            xi_stf32(XI_PTR(unsigned char *, t10) + (52), (float)((float)d12));
+            xi_stf32(XI_PTR(unsigned char *, t10) + (48), (float)((float)d12));
             t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) + 1u;
             t14 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
             t15 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) * 4u + 0xa10u));

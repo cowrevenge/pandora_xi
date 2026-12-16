@@ -81,7 +81,7 @@ L_100acb0a: ;
     xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t13));
     t16 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (8), (uint32_t)(t14));
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d15));
+    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d15));
     xi_st32(XI_PTR(unsigned char *, arg2) + (12), (uint32_t)(t16));
     *out_esi = xi_ld32(pnx_sp0 + (-68));
     *out_edi = xi_ld32(pnx_sp0 + (-72));

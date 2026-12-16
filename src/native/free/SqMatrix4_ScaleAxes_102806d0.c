@@ -13,9 +13,9 @@ void SqMatrix4_ScaleAxes(uint32_t param_1, uint32_t param_2, uint32_t param_3, u
       pfVar1 = (uint32_t)(param_1 + 8);
       do {
         iVar2 = iVar2 + -1;
-        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (-8), (uint32_t)(param_2 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (-8))));
-        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (-4), (uint32_t)(param_3 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (-4))));
-        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (0), (uint32_t)(param_4 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (0))));
+        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (-8), (float)(param_2 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (-8))));
+        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (-4), (float)(param_3 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (-4))));
+        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (0), (float)(param_4 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (0))));
         pfVar1 = pfVar1 + 4u * (uint32_t)(4);
       } while (iVar2 != 0);
       return;

@@ -62,7 +62,7 @@ L_10055371: ;
         t13 = arg_0xc;
         arg_0xc = (uint32_t)(ecx + 1u);
         d14 = xi_fr(pnx_fcw, (double)(int32_t)t13 * (double)arg_0x8);
-        xi_stf32(XI_PTR(unsigned char *, eax + t12), (uint32_t)((float)d14));
+        xi_stf32(XI_PTR(unsigned char *, eax + t12), (float)((float)d14));
         xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(self + (4)) + 8u), (uint32_t)(0x100554a0u));
         if ((int32_t)(ecx + 1u) <= (int32_t)xi_ld32(self + (8)))
         {

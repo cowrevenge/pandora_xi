@@ -14,10 +14,10 @@ double d2;
     t1 = (uint32_t)((int32_t)(arg3 - arg_0x8 - (uint32_t)((int32_t)(arg3 - arg_0x8) >> 0x1fu)) >> 1u);
     d2 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 / (double)(int32_t)arg4);
     arg_0x8 = (uint32_t)(t1);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
     d3 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 / (double)(int32_t)arg4);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
     d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - d2) - d3);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d4));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d4));
     return;
 }

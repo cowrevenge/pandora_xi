@@ -248,11 +248,11 @@ E_1003bad8:
     x0 = (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (1596));
 L_1003bd39: ;
 E_1003bd39:
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)x0));
     t59 = xi_ld32(pnx_sp0 + (-80));
     t60 = xi_ld32(pnx_sp0 + (-84));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)x1));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)x2));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)x1));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)x2));
     *out_ebx = t59;
     *out_esi = t60;
     *out_edi = loc_58;

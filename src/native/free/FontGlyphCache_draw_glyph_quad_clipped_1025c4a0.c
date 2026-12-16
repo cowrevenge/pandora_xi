@@ -132,8 +132,8 @@ L_1025c54d: ;
 E_1025c54d:
     d5 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (-4)) - loc_74_f);
     d6 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) - x0);
-    xi_stf32(XI_PTR(unsigned char *, eax) + (-4), (uint32_t)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * x2) - xi_fr(pnx_fcw, d6 * x1)) + loc_74_f)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d6 * x2) + xi_fr(pnx_fcw, d5 * x1)) + x0)));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (-4), (float)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * x2) - xi_fr(pnx_fcw, d6 * x1)) + loc_74_f)));
+    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d6 * x2) + xi_fr(pnx_fcw, d5 * x1)) + x0)));
     if (ecx != 1u)
     {
         eax = eax + 0x1cu;

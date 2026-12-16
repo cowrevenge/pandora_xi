@@ -690,10 +690,10 @@ E_102e9d8d:
 E_102e9da5:
                             d103 = xi_fr(pnx_fcw, 1.0 - (double)xi_ldf32(pnx_sp0 + (-264)));
                             xi_st32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (12), (uint32_t)(0xffffffffu));
-                            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (16), (uint32_t)((float)d103));
+                            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (16), (float)((float)d103));
                             t104 = xi_ld32(pnx_sp0 + (-16));
                             d105 = (double)xi_ldf32(pnx_sp0 + (-76));
-                            xi_stf32(XI_PTR(unsigned char *, t104) + (20), (uint32_t)((float)d105));
+                            xi_stf32(XI_PTR(unsigned char *, t104) + (20), (float)((float)d105));
                             d106 = (double)xi_ldf32(pnx_sp0 + (-680));
                             if (!(d106 < (double)(XI_GLOBAL(float, 0x103295d8u))))
                             {
@@ -723,11 +723,11 @@ E_102e9e0b:
                                 t108 = xi_ld32(pnx_sp0 + (-16));
                                 d109 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (0)) * (double)(XI_GLOBAL(float, 0x10329990u)));
                                 d110 = (double)(XI_GLOBAL(float, 0x10329990u));
-                                xi_stf32(XI_PTR(unsigned char *, t108) + (0), (uint32_t)((float)d109));
+                                xi_stf32(XI_PTR(unsigned char *, t108) + (0), (float)((float)d109));
                                 d111 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t108) + (4)) * d110);
-                                xi_stf32(XI_PTR(unsigned char *, t108) + (4), (uint32_t)((float)d111));
+                                xi_stf32(XI_PTR(unsigned char *, t108) + (4), (float)((float)d111));
                                 d112 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t108) + (8)) * d110);
-                                xi_stf32(XI_PTR(unsigned char *, t108) + (8), (uint32_t)((float)d112));
+                                xi_stf32(XI_PTR(unsigned char *, t108) + (8), (float)((float)d112));
                             }
 L_102e9e2c: ;
 E_102e9e2c:
@@ -1048,9 +1048,9 @@ E_102e9a90:
 E_102e9aa8:
                             d54 = xi_fr(pnx_fcw, 1.0 - (double)xi_ldf32(pnx_sp0 + (-304)));
                             xi_st32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (12), (uint32_t)(0xffffffffu));
-                            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (16), (uint32_t)((float)d54));
+                            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (16), (float)((float)d54));
                             d55 = xi_fr(pnx_fcw, 1.0 - (double)xi_ldf32(pnx_sp0 + (-300)));
-                            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (20), (uint32_t)((float)d55));
+                            xi_stf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-16))) + (20), (float)((float)d55));
                             t56 = xi_ld32(pnx_sp0 + (-16)) + 0x18u;
                             xi_st32(pnx_sp0 + (-16), (uint32_t)(t56));
                             if (esi + 1u < xi_ld32(pnx_sp0 + (-8)))
@@ -1158,9 +1158,9 @@ E_102e9ae1:
                         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
                         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
                         xi_st32(XI_PTR(unsigned char *, loc_10) + (12), (uint32_t)(0xffffffffu));
-                        xi_stf32(XI_PTR(unsigned char *, loc_10) + (16), (uint32_t)((float)d68));
+                        xi_stf32(XI_PTR(unsigned char *, loc_10) + (16), (float)((float)d68));
                         d69 = (double)(XI_GLOBAL(float, 0x10329a08u));
-                        xi_stf32(XI_PTR(unsigned char *, loc_10) + (20), (uint32_t)((float)d69));
+                        xi_stf32(XI_PTR(unsigned char *, loc_10) + (20), (float)((float)d69));
                         xi_st32(pnx_sp0 + (-16), (uint32_t)(loc_10 + 0x18u));
                         if (ebx + 1u <= loc_c)
                         {

@@ -151,9 +151,9 @@ E_1006406d:
     d31 = xi_fr(pnx_fcw, (double)(float)d28 + (double)xi_ldf32(self + (28)));
     d32 = xi_fr(pnx_fcw, (double)(float)d29 + (double)xi_ldf32(self + (32)));
     xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d30));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (24), (uint32_t)((float)d31));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (24), (float)((float)d31));
     xi_st32(XI_PTR(unsigned char *, edi) + (32), (uint32_t)(cow_f2bits((double)(float)d30)));
-    xi_stf32(XI_PTR(unsigned char *, edi) + (28), (uint32_t)((float)d32));
+    xi_stf32(XI_PTR(unsigned char *, edi) + (28), (float)((float)d32));
     if ((int32_t)(ebx + 1u) < (int16_t)xi_ld16(self + (68)))
     {
         eax = t27;

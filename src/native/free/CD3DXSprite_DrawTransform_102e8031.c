@@ -551,11 +551,11 @@ E_102e82bd:
         }
 E_102e82c7:
         d33 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)) - (double)(XI_GLOBAL(float, 0x10329a08u)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d33));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)d33));
         d34 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (4)) - (double)(XI_GLOBAL(float, 0x10329a08u)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)((float)d34));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)((float)0.0));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)((float)1.0));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)d34));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (8), (float)((float)0.0));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (12), (float)((float)1.0));
         if (edi != 1u)
         {
             esi = esi + 0x1cu;

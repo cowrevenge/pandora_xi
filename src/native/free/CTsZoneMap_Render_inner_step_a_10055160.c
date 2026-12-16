@@ -73,10 +73,10 @@ E_100551cb:
     d6 = (double)xi_ldf32(pnx_sp0 + (-36));
     d7 = (double)xi_ldf32(pnx_sp0 + (-32));
     d8 = (double)xi_ldf32(pnx_sp0 + (-28));
-    xi_stf32(XI_PTR(unsigned char *, t4) + (48), (uint32_t)((float)d6));
+    xi_stf32(XI_PTR(unsigned char *, t4) + (48), (float)((float)d6));
     xi_st32(XI_PTR(unsigned char *, t4) + (60), (uint32_t)(0x3f800000u));
-    xi_stf32(XI_PTR(unsigned char *, t4) + (52), (uint32_t)((float)d7));
-    xi_stf32(XI_PTR(unsigned char *, t4) + (56), (uint32_t)((float)d8));
+    xi_stf32(XI_PTR(unsigned char *, t4) + (52), (float)((float)d7));
+    xi_stf32(XI_PTR(unsigned char *, t4) + (56), (float)((float)d8));
     t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
     t10 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     xi_st32(XI_PTR(unsigned char *, t10) + (2704), (uint32_t)(t9));

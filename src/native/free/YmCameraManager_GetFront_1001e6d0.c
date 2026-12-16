@@ -51,10 +51,10 @@ double d1;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
     VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), (uint32_t)(uintptr_t)(self + 0x44u), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     d10 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d10));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d10));
     d11 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d11));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d11));
     d12 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d12));
+    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d12));
     return;
 }

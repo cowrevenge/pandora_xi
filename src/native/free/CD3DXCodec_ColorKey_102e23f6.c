@@ -59,10 +59,10 @@ L_102e2416: ;
                     else
                     {
                         eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d7, d8, (*pnx_top), 0u, in_fswx);
-                        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)((float)0.0));
-                        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)0.0));
-                        xi_stf32(XI_PTR(unsigned char *, edx) + (-4), (uint32_t)((float)0.0));
-                        xi_stf32(XI_PTR(unsigned char *, edx) + (-8), (uint32_t)((float)0.0));
+                        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (float)((float)0.0));
+                        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)0.0));
+                        xi_stf32(XI_PTR(unsigned char *, edx) + (-4), (float)((float)0.0));
+                        xi_stf32(XI_PTR(unsigned char *, edx) + (-8), (float)((float)0.0));
                     }
                 }
             }

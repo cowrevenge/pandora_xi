@@ -90,7 +90,7 @@ E_1017a403:
         t3 = xi_mods(t1, 0x12cu);
         arg_0x4 = (uint32_t)(t3);
         t4 = arg_0x4;
-        xi_stf32(XI_PTR(unsigned char *, esi) + (344), (uint32_t)((float)(double)(int32_t)t4));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (344), (float)((float)(double)(int32_t)t4));
         *out_eax = t2;
         t5 = (XiArea_GetCurrentWeatherID((XI_GLOBAL(uint32_t, 0x1065cb04u)), &pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t5));
@@ -140,7 +140,7 @@ E_1017a47c:
     d14 = xi_fpop(pnx_st, pnx_top);
     d15 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - d14);
     d16 = (double)(XI_GLOBAL(float, 0x103295d8u));
-    xi_stf32(XI_PTR(unsigned char *, esi) + (348), (uint32_t)((float)d15));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (348), (float)((float)d15));
     if (!(d15 < d16))
     {
         eax = (t11 & 0xffff0000u) | (uint16_t)xi_fsw(d15, d16, (*pnx_top), 1u, in_fswx);
@@ -158,7 +158,7 @@ E_1017a4a1:
         x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
 E_1017a4a9:
-    xi_stf32(XI_PTR(unsigned char *, esi) + (348), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (348), (float)((float)x0));
     loc_4_f = (double)xi_ldf32(pnx_sp0 + (-4));
     loc_8 = xi_ld32(pnx_sp0 + (-8));
     loc_c = xi_ld32(pnx_sp0 + (-12));
@@ -205,7 +205,7 @@ E_1017a4b1:
     goto L_1017a4bb;
 L_1017a511: ;
 E_1017a511:
-    xi_stf32(XI_PTR(unsigned char *, esi) + (344), (uint32_t)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, esi) + (344), (float)((float)x0));
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     return;

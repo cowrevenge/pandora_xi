@@ -105,7 +105,7 @@ E_102acab7:
             }
 L_102acaf2: ;
 E_102acaf2:
-            xi_stf32(XI_PTR(unsigned char *, edx * 4u + esi + 4u), (uint32_t)((float)x0));
+            xi_stf32(XI_PTR(unsigned char *, edx * 4u + esi + 4u), (float)((float)x0));
             xi_st32(XI_PTR(unsigned char *, edx * 0xcu + (XI_GLOBAL(uint32_t, 0x109aaab8u)) + 0xcu), (uint32_t)(loc_c));
             xi_st32(XI_PTR(unsigned char *, edx * 0xcu + (XI_GLOBAL(uint32_t, 0x109aaab8u)) + 0x10u), (uint32_t)(loc_8));
             xi_st32(XI_PTR(unsigned char *, edx * 0xcu + (XI_GLOBAL(uint32_t, 0x109aaab8u)) + 0x14u), (uint32_t)(loc_4));

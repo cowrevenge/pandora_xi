@@ -42,9 +42,9 @@ L_1029c64d: ;
         d9 = (double)(float)xi_fr(pnx_fcw, d5 - xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))));
         d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 + (double)(XI_GLOBAL(float, 0x1032961cu))) * (double)(XI_GLOBAL(float, 0x10329a08u)));
         d11 = xi_fr(pnx_fcw, d6 - xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (4))));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d10));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)d10));
         d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d11 + (double)(XI_GLOBAL(float, 0x1032961cu))) * (double)(XI_GLOBAL(float, 0x10329a08u)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)((float)d12));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)d12));
         if (edi != 1u)
         {
             eax = eax + 0xcu;
