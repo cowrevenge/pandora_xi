@@ -109,6 +109,23 @@ def header_names_present():
     return have
 
 
+# PASS 207: rows the tree cannot afford to move. A frozen row's installed text is load-bearing for a
+# station-REFUSED caller, so re-rendering it (which re-derives its signature) breaks a row that cannot
+# be repaired by rendering. The release's caller closure decides for itself who to re-render, so the
+# guard has to live HERE and not in the list I hand the script.
+FROZEN207 = set()
+for _f207 in (os.environ.get('PNX_FROZEN_FILE') or os.path.join(HERE, 'ent207withheld.json'),):
+    if _f207 and os.path.isfile(_f207):
+        try:
+            FROZEN207 |= {x for x in json.load(open(_f207, encoding='utf-8')) if x}
+        except Exception:
+            pass
+if os.environ.get('PNX_FROZEN', '').strip():
+    FROZEN207 |= {x.strip() for x in os.environ['PNX_FROZEN'].split(',') if x.strip()}
+if os.environ.get('PNX_FROZEN207_DEBUG', '').strip().lower() in ('1', 'on', 'yes', 'true'):
+    print('frozen: %d entries %s' % (len(FROZEN207), sorted(FROZEN207)), flush=True)
+
+
 def dangling_entries():
     """installed rows that still #include a header which no longer exists on disk.
 
@@ -189,7 +206,10 @@ CHANGED = set()
 # Bounded, so a cycle cannot make this run forever.
 RENDER_MAX = int(os.environ.get('RENDER_MAX', '3'))
 RENDER_COUNT = {}
-QUEUE = list(ENTRIES)
+QUEUE = [e for e in ENTRIES if e not in FROZEN207]
+if len(QUEUE) != len(ENTRIES):
+    print('  frozen: dropped %d asked row(s) the tree cannot afford to re-render' % (len(ENTRIES) - len(QUEUE)),
+          flush=True)
 ROUNDS = 0
 FILES = installed_files()
 
@@ -273,6 +293,12 @@ while QUEUE and ROUNDS < 20:
         # PASS 206: the rounds must also fix rows whose #include no longer resolves - the exact
         # error the compiler raises, and the reason pass 205's release was reverted.
         _dang206 = [x for x in dangling_entries() if RENDER_COUNT.get(x, 0) < RENDER_MAX]
+        nxt = [x for x in nxt if x not in FROZEN207]        # PASS 207: never move a frozen row
+        _pre207 = len(_dang206)
+        _dang206 = [x for x in _dang206 if x not in FROZEN207]   # ...and not through the dangling queue either
+        if _pre207 != len(_dang206):
+            print('  frozen: dropped %d dangling row(s) the tree cannot afford to re-render'
+                  % (_pre207 - len(_dang206)), flush=True)
         if _dang206:
             print('  dangling includes: %d row(s) reference a header that no longer exists; queued'
                   % len(_dang206), flush=True)
