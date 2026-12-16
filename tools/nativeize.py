@@ -49,6 +49,12 @@ OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rd64': 8, 'rdf32': 4, 'rdf64': 8, 'rdf80
 WRITE_OPS = {'wr8', 'wr16', 'wr32', 'wr64', 'wrf32', 'wrf64', 'wrf80'}
 READ_OPS = {'rd8', 'rd16', 'rd32', 'rd64', 'rdf32', 'rdf64', 'rdf80'}
 ACCESS_OPS = tuple(sorted(WRITE_OPS | READ_OPS))
+
+# PASS 207: the widths an image global may be touched at. Anything outside this map keeps the uint32_t
+# the station has always used, so the rule can only change a unit that read or wrote a byte or a half
+# word. Module level, next to OPW/READ_OPS, so the control asks the station's own pattern.
+NARROW_GLOBAL_OPS207 = {'rd8': 'uint8_t', 'rd16': 'uint16_t',
+                       'wr8': 'uint8_t', 'wr16': 'uint16_t'}
 CAST = re.compile(r'^\(\s*(?:(?:const|unsigned|signed|volatile)\s+)*'
                   r'(?:uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t|'
                   r'CowU8|CowU16|CowU32|CowU64|CowS32|CowAddr|size_t|uintptr_t|'
@@ -6183,13 +6189,24 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         m = re.fullmatch(r'COW_IMG\(\s*(0x[0-9a-fA-F]+u?|COW_ADDR_LIFT_\w+|[A-Za-z_]\w*)\s*\)',
                          expr)
         if m:
-            t = 'uint32_t'
+            # PASS 207: touch an image global at the WIDTH the guest used. `op` is already in scope (the
+            # callers pass it) and the negative-offset-on-self branch above takes its type from it -
+            # 'Type comes from the access width, never wider'. This branch never got that treatment, so
+            # 1,062 installed units read 4 bytes where the machine read 1 or 2 and 488 wrote 4 bytes
+            # where the guest wrote 1. Fail closed: only the four integer spellings narrow.
+            if (os.environ.get('PNX_NARROWGLOBAL207', '1').strip().lower()
+                    not in ('0', 'off', 'no', 'false') and op in NARROW_GLOBAL_OPS207):
+                t = NARROW_GLOBAL_OPS207[op]
+            else:
+                t = 'uint32_t'
             arg = m.group(1)
             if arg.startswith('COW_ADDR_LIFT_'):
                 lit = lift_addr(arg)
                 if lit:
                     return 'XI_GLOBAL(%s, %s)' % (t, lit), 'image global %s' % arg
-            return 'XI_GLOBAL(%s, %s)' % (t, arg), 'image global %s' % arg
+            return ('XI_GLOBAL(%s, %s)' % (t, arg),
+                    'image global %s %s as %s (guest width)'
+                    % (arg, 'written' if want_write else 'read', t))
         if re.fullmatch(r'\w+', expr) and expr in types and types[expr].startswith('struct '):
             return '%s->field_0x0' % expr, ''
         # LAST RESORT, and it is a real one: the body put this expression in the address position

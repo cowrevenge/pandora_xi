@@ -1,0 +1,46 @@
+Pass 207 rule: an image global is read and written at the WIDTH the guest used
+
+Phase 3, group = `eax` as the first mismatch (102 units across kinds, the largest group left outside the walled
+fault family). Its smallest clean row is 0x100059c0 Input_MapAxisLow, 706 bytes, blocks=21/21, clean=1989/2000,
+failing on eax in ONE state - and the reason is a width. The vendor lift says
+
+    if (rd8(COW_IMG(0x10455c35u)) == 0u) goto L_100059f9;
+
+and our unit said
+
+    if ((XI_GLOBAL(uint32_t, 0x10455c35u)) == 0u)
+
+Those two branches disagree exactly when the low byte is 0 and some higher byte of the same word is not, which
+is why it presented as a one-in-2000 state rather than an obvious failure. The station's `deref()` COW_IMG branch
+hardcoded `t = 'uint32_t'` even though `op` is right there in scope, so every narrow image-global access became a
+4-byte access.
+
+CENSUS (build/mkpool207.py, read off the 21,505 vendor lifts, not from memory): image-global accesses by width
+are rd32 37,026 / rdf32 10,547 / wr32 5,394 / rd8 3,015 / rd16 1,060 / wr8 1,121 / rdf64 704 / wr16 314 / wrf32
+357 / rdf80 17. So **1,093 rows read a byte or half word at the image and 501 wrote one, all of them done as
+4-byte accesses today**; 1,294 of those rows are installed. This is not one row's bug - it is 4,510 guest
+accesses whose width the station dropped.
+
+PRECEDENT IN THE SAME FUNCTION: the negative-offset-on-self branch (pass 161) already does `_t161 = OPC.get(op,
+'uint32_t')` with the comment 'Type comes from the access width, never wider'. This branch simply never got the
+same treatment.
+
+FAIL CLOSED: NARROW_GLOBAL_OPS207 holds only rd8/rd16/wr8/wr16, so rd32/wr32 and every float op keep today's
+uint32_t byte for byte (float globals stay alone with docs/FLOAT_RULE.md). PNX_NARROWGLOBAL207=0 restores the
+old text word for word. The emitted claim now names the width: 'image global X read as uint8_t (guest width)'.
+
+SEVEN ARMS PASS (build/control_narrowglobal207.py, gated IN PROCESS): population 34/40 family rows narrowed and
+39/40 show only uint32_t without the rule; attributable 0 of 200 outside rows moved; shape 12 converted rows
+checked - only XI_GLOBAL lines moved and every one is still classify()-clean; predicate 12 rows whose
+image-global accesses are all rd32 moved 0 times (the rule can say NO) and the known-answer row gives
+`XI_GLOBAL(uint8_t, 0x10455c35u)`; no-drift 80 judged-gold rows outside the family moved 0 times, and the 6
+judged-gold rows INSIDE the family are listed for mandatory re-judging (10008aa0, 10015340, 100163a0, 100163c0,
+100163e0, 1001d390); compile 25/25 ok at x64 and x86 on the release gate shape.
+
+TWO LESSONS KEPT. (1) deref() is NESTED at indent 4 inside transpile, so a 'module level' constant inserted
+above it landed inside a function body and broke the import - the map now sits at real module level beside
+OPW/READ_OPS, which is also what lets the control ask the station's own pattern (build/wherederef207.py is the
+instrument that showed this). (2) My patch script's py_compile gate ran on the file BEFORE the write, so it
+reported 'clean' on a broken file; it now writes first, compiles what is on disk, and restores on failure, and
+it also imports the station and asserts the new constant - that gate immediately caught a `return a, b` split
+across lines with no open bracket.
