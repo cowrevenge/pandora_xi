@@ -14391,6 +14391,86 @@ trusted 576, 2,091 rows judged on that judge, pass rate 28.2%; native 21,184 / 2
 
 <!-- PANDORA-PASS-213:END -->
 
+<!-- PANDORA-PASS-214:BEGIN -->
+## Pass 214 - Phase 4, pass 2: the offsets nobody could see (object variables), shipped as a LISTING
+
+**Group taken:** Phase 4, class VCalibrate2 (the class with the most fixed-offset accesses, 572 sites in 21 units).
+**Rule changed:** `tools/mine_fields.py` (new `object_variables()` + a `--objectvars` writer). **No station change,
+no unit re-rendered, +0 judged gold** - this pass buys visibility, not gold, and says so.
+
+### Why
+Pass 213 measured that VCalibrate2's busiest offsets are **INVISIBLE**: `tools/mine_fields.py` mines accesses on the
+literal name `self` (`SELF_ACC`), while the vendor lifts keep the object in a **register local**
+(`vendor/.../src/lifted/cow_1017ac40.c`: `t1 = cow_stdcall(g, COW_IMG(0x101747f0u), 1, arg1); edi = t1;
+if (rd32(edi + 0xd8u) != 0u) ...; wr8(edi + 0xf0u, ...)`). Offsets 0x0 (19 units, 300 sites) and 0xc (10 units, 212
+sites) were never even proposed, so they were not listed unknowns either. Phase 4 step 1 needs them visible before
+any of them can be typed with evidence.
+
+### What shipped
+A row is emitted with `kind=objectvar` when the text **proves** a variable is an object of the unit's class, by at
+least one of:
+- **A** bound from `self`, or from a load whose base is `self`;
+- **B** the first argument handed to a `cow_thiscall` / `cow_bridge` / `cow_call_regs` / `cow_fastcall` whose target
+  is a function of **this** class (that slot is the callee's object);
+- **C** assigned the result of a call to a function of this class.
+
+The callee's class is asked of the file's **own** authority (`class_of`) and memoised, never re-implemented. An
+offset is listed only when **>=2 distinct units** of the class reach it that way and the class does not already
+declare it. Fail closed: no evidence, no variable, no row.
+
+**Output: 278 listed offsets across 101 classes**, including VCalibrate2 0x0 and 0x4.
+
+### The decision that mattered (recorded per "never ask and wait")
+The first draft wrote these rows into `types/fields.csv`. The control - which runs the **real** `tools/gen_classes.py`
+on both versions, not a re-implementation - caught `types/classes.h` and `types/check32.c` **moving**. `build/ctk214.py`
+named the mechanism: the generator does not read `fields.csv` only to emit members; it also feeds the pass-178/139
+**recovered-union** machinery, and three new `CTkMenuMng` rows (0x6e, 0x6f, 0x70) made it re-emit
+`uint32_t field_0x6c` as `uint16_t field_0x6c` with different padding. A listing must not change struct layout - the
+goal says so in Phase 4 - so the rows now go to their **own file, `types/OBJECTVARS.csv`, which the generator never
+opens**. The safety claim became structural (the generator's input does not change at all) instead of something to
+hope the generator ignores. `types/fields.csv` is untouched by this pass; the miner at HEAD differs from it by 25
+rows of drift that belongs to a supervised re-type, not to a listing.
+
+### Control (`build/control_objvar214.py`, seven arms, **VERDICT PASS**)
+- population: VCalibrate2 gains `0x0`, `0x4`; 278 rows on 101 classes.
+- attributable: with the rule's own switch `PNX_OBJVAR_UNKNOWN=0` the listing is **empty**.
+- shape: 0 malformed of 278 (kind, hex offset, example_fn, `objectvar:` provenance, numeric widths_seen, units>=2).
+- predicate (must be able to say NO): with the callee-class oracle removed, `cow_1017ac40` proves **no** object
+  variable - `edi` is correctly **not** called an object (that thiscall passes `self`, not `edi`); with
+  `PNX_OBJVAR_MIN_UNITS=999` the listing is **0** rows, so the corroboration bar is the thing doing the work; 0
+  listed rows duplicate a decided row.
+- **no-drift (the hard claim): `types/fields.csv` is IDENTICAL on and off across 5,969 rows**, and `gen_classes` run
+  on both inputs produced **0 artefacts that moved** with `git status types/` CLEAN afterwards.
+- Two earlier control bugs were mine, not the rule's: `shutil.crc32` does not exist (now `zlib.crc32`), and the
+  summary referenced a variable `same` left over from the arm I rewrote (NameError after the arms printed). The
+  first version of arm 7 also compared the artefacts against the **committed** `types/`, which would have blamed
+  this rule for the 25-row fields.csv drift; it now compares the two generator runs to each other.
+
+### Traps re-earned
+- `types/fields.csv` has **numeric** columns (`width`, `evidence`, and `widths_seen` which the generator splits on
+  `.`); the first row shape put a sentence in `evidence` and a comma list in `width`, so `gen_classes` raised
+  `ValueError` **before writing anything** - which is why every digest still matched while rc was 1. Print both
+  streams when a tool you are using fails.
+- `mine_fields.py` is **CRLF**; a multi-line `\n` anchor is "found 0 time(s)" and looks like the code moved.
+- `class_of` is defined **inside** `main()`, so an apply gate cannot call `MF.class_of`; the gate now runs the
+  shipped miner end to end and requires `VCalibrate2 0x0` in the file it writes.
+- Patch-script string delimiters: the inserted blocks contain docstrings, so they live in triple-**single**-quoted
+  raw strings. Nested `"""` inside `"""` died at import.
+
+### Board / state
+`python tools\status.py --no-build` because no unit file or station file moved (the provenance line says so). Judge
+stores copied with the commit. The 32-bit drain is restarted at the end of this pass and left running.
+
+### Next
+The listed rows are the raw material: name them from PS2 DWARF / Ashita / vana-client where class, offset, width and
+kind all agree (else keep code names), then type them in `fields.csv` as a supervised change with a re-judge (that is
+where the 25-row drift belongs), then apply the kept `build/patch_classpointer214.py` to type the object-carrying
+local/parameter as `struct C *` instead of `uint32_t`, and re-render + rejudge VCalibrate2's 23 affected units (0 gold
+exposure, measured in pass 213). In parallel: fix 101cc4c0 so `PNX_REF_STUBS` can default on (Phase 1), and keep the
+drain running.
+
+<!-- PANDORA-PASS-214:END -->
+
 
 ## Pass 208 follow-up (measured, not yet fixed): a by-name call passes 32 bits where the callee reads 16
 
