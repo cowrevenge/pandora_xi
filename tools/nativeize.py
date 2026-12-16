@@ -6991,7 +6991,25 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                # this delegation: the site CANNOT carry the words, and the callee's own
                                # header is the only place they can be named from. The filler still refuses
                                # the call when a position is unnameable.
-                               and (helper in OVERSUPPLY_HELPERS or helper == 'cow_tailcall'))
+                               and (helper in OVERSUPPLY_HELPERS or helper == 'cow_tailcall'
+                                      # PASS 205: the same call convention arrives under two spellings. The
+                                      # registry/helpers use cow_cdecl / cow_stdcall, but a lift that states the
+                                      # convention in its banner reaches this guard as the BARE word, so the
+                                      # under-supply delegation - which is exactly the machinery that can name
+                                      # the missing positions - never ran, the site fell back to a raw call, and
+                                      # the row faulted under the judge because a guest VA is not a host code
+                                      # pointer. Observed helper names that decline here: cdecl (40 rows) and
+                                      # stdcall (18). fill_reg_tail still refuses a position it cannot name, so
+                                      # this admits no weaker call; PNX_UNDERCALL205=0 restores the old set.
+                                      or (helper in ('cdecl', 'stdcall')
+                                          # Bound it: the two rows that broke the compile arm call callees whose
+                                          # headers declare 19 and 17 inputs while the site hands 3 and 2 - the
+                                          # filler cannot name that many positions and the emitted call stops
+                                          # matching the header. Those keep declining (as they do today); only a
+                                          # callee whose declared inputs fit the site's own disagreement is admitted.
+                                          and _hdr is not None and len(_hdr) <= OVERSUPPLY_MAX
+                                          and os.environ.get('PNX_UNDERCALL205', '1').strip().lower()
+                                          not in ('0', 'off', 'no', 'false'))))
                 if _osplit is None:
                     if not _delegate91:
                         problems.append(

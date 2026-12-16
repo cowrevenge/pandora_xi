@@ -1,0 +1,25 @@
+Pass 205 rule (re-applied in pass 206): bare cdecl/stdcall admitted to the under-supply delegation
+
+Re-applied with build/patch_undercall205.py after its reopen condition (the release fixed point) landed. One
+hunk at the pass-91 delegation guard in transpile(): the under-supply delegation ran only for
+OVERSUPPLY_HELPERS or cow_tailcall, so a site whose convention is spelled the BARE word 'cdecl' or 'stdcall'
+never reached fill_reg_tail - the machinery that can name the missing positions from the callee's own header.
+The site then fell back to a raw host call ((uint32_t (*)(...))(uintptr_t)0xX)(...), and under the 32-bit
+judge a guest VA is not a host code pointer: the harness raises '[recomp] FATAL at 00000000: indirect call/jump
+to an address with no translation' and books fault 0/-1073741819 @00000000 with side A clean. That is 180 of
+the 838 failed rows in the fault cells (21%), and for 129 of them every target is already a native unit.
+
+Bounded: only a callee whose declared inputs fit OVERSUPPLY_MAX (8) is admitted, because the two rows that
+broke the compile arm call callees declaring 19 and 17 inputs while the site hands 3 and 2 - fill_reg_tail
+cannot name that many positions and the emitted call would stop matching the header. Those keep declining, as
+they do today. PNX_UNDERCALL205=0 restores the old set word for word.
+
+Seven arms PASS (build/control_undercall205.py, gated IN PROCESS): population 8/90 converted, attributable 0
+unexplained, shape 0 rows stopped being native, predicate the diagnosed row converts and switch-off equals
+HEAD while 36 rows still keep a raw call (the filler can say NO), can-fail 0/150, no-drift 0 gold in the
+population and 0 of 140 gold moved, compile 40/40 at x64 and x86. The compile arm first failed for a reason
+that was mine: it wrote the header as <fn>.h while the unit includes <fn>_<entry>.h, so clang compared a new
+definition against the INSTALLED prototype (build/hdrdiff205.py: header and definition MATCH 8/8, 24/24).
+
+Verified after applying that the later rules survived: PNX_SHIMORDER202, PNX_NAMECOLLIDE203 (+_WITHHOLD),
+PNX_FRAMEIN197, PNX_SEAMPOP198, PNX_TAILSEAM189 all present, PNX_CALLSEAM201 absent (pass 201 stays reverted).
