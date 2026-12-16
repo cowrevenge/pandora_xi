@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 2.5% judged gold on the 32-bit judge (534 gold of 1,867 judged there), pass rate 28.6% (gold / judged). 521 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 2.7% judged gold on the 32-bit judge (582 gold of 2,047 judged there), pass rate 28.4% (gold / judged). 569 of that gold survived the sabotage control on that judge.
 
-Measured at commit e138f840, 2026-12-16 19:18 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit b270bb88, 2026-12-17 03:24 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (28,575 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
+x64 DLL: LINKED (29,052 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,184 / 21,505 functions
-judged   #...................   2.5%  534 / 21,505  (32-bit judge; 1,867 rows judged there)
+judged   #...................   2.7%  582 / 21,505  (32-bit judge; 2,047 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,23 +27,23 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 534 |
-| of those, survived the sabotage control on THAT judge | 521 |
-| rows judged on the 32-bit judge so far | 1,867 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 582 |
+| of those, survived the sabotage control on THAT judge | 569 |
+| rows judged on the 32-bit judge so far | 2,047 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
-| raw call (a unit that still calls a constant address is not native) | 5,216 |
+| raw call (a unit that still calls a constant address is not native) | 5,198 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 1,867 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,020 units     443 gold     528 judged there   83.9%
-  makes calls to another unit by name         8,587 units      73 gold     996 judged there    7.3%
-  calls through a raw address                 5,216 units       0 gold     172 judged there    0.0%
-  has pnx_frame                               9,962 units       2 gold     688 judged there    0.3%
-  x87                                         1,790 units      18 gold     213 judged there    8.5%
+unit texts on disk this run; gold and judged are the 32-bit judge, 2,047 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,020 units     486 gold     577 judged there   84.2%
+  makes calls to another unit by name         8,605 units      73 gold   1,070 judged there    6.8%
+  calls through a raw address                 5,198 units       0 gold     218 judged there    0.0%
+  has pnx_frame                               9,962 units       3 gold     780 judged there    0.4%
+  x87                                         1,790 units      23 gold     246 judged there    9.3%
 
-Raw-address call sites left: 11,995 (in 5,216 units, 3,166 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
-Fixed-offset accesses left: 43,081 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,375 units) - counted this run
+Raw-address call sites left: 11,956 (in 5,198 units, 3,157 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
+Fixed-offset accesses left: 43,085 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,376 units) - counted this run
 Classes offset-free / total: 0 / 514
 
 
@@ -56,13 +56,13 @@ Classes offset-free / total: 0 / 514
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 439,766 |
+| HAZARDS.csv rows | 439,177 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 208 (recorded at 6155a9a9; this board at e138f840) | class: pass 208: finished pass 207 so the tree builds with 0 x64 and 0 x86 errors, and rebuilt the status board to recount every number from the tree this run. | group taken: not a Phase-3 group. Two blocking items from the goal: (1) the last x64/x86 compile error, free/D3DX_png_read_row_102ef619.c, a station-refused row whose callee had legitimately widened; (2) the status board, which was still printing the pass-185 sidecar for raw-address sites, raw-call units, fixed-offset sites and the whole pass-rate-by-kind block. | rule changed: no station rule. Two instruments: build/freeclose208.py computes the frozen closure to a fixed point (the text that must compile is the text on disk; the test is the one clang asks, supplied < declared; to freeze means restoring files AND registry record from the newest commit whose published header declared the arity the caller needs, never a hand-edit), and tools/status.py now recounts everything - _sidecar() reads the tree and the verdict stores instead of build/board185.json, unmeasurable numbers print NOT MEASURED, the WALL count is stated as level-2 headings, and Last pass names the pass number and the commit it was recorded at. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 3 (level-2 headings)
+Last pass: pass 210 (recorded at e138f840; this board at b270bb88) | class: pass 210: the narrow-parameter rule - a call by name must hand the callee the word width its own vendor adapter reads - then the eax group walled under the wall rule. | group taken: Phase 3, group = `eax` as the first mismatch (all kinds), 110 rows: calls|eax 39, pnx_frame|calls|eax 21, leaf|eax 15, pnx_frame|x87|eax 11, pnx_frame|eax 10. Second consecutive fix on this group under 20 gold (pass 207 added 1, this added 0), so it is now in notes/WALL.md with three reopen conditions. The table is notes/GROUPS.csv, written by build/groups210.py. | rule changed: tools/nativeize.py: callee_param_word_forms(callee) reads the vendor lift COW_ADAPTER - the const uint32_t definitions it makes and its own call cow_fn_<e>(g, A0, A1, ...) - and returns the shape of each declared parameter (sext8/sext16 from a mask-and-or sign extension over rd8/rd16 of a stack word, zext8/zext16 from a masked narrow read). narrow_word_wrap emits what the adapter would have passed, as C conversions, one evaluation. Wired at the two plain-append sites of conv_args positional loop, NOT at fill_reg_tail, which only receives parameters the site did not supply (the reason pass 209 was inert). Fail closed; PNX_NARROWWORD209=0 restores the old text; PNX_NARROWWORD209_DEBUG=1 names every decline with both counts. | +0 native, +37 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 3 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

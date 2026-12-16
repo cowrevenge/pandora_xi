@@ -1,0 +1,20 @@
+Pass 211 board + records + stores (float image-global release measured)
+
+Board, recounted this run at b270bb88: Pandora XI 98.5% native, 2.7% judged gold on the 32-bit judge (582 gold
+of 2,047 judged there), pass rate 28.4%, 569 of that gold survived the sabotage control on that judge. x64 DLL
+LINKED (29,052 objects) | x64 errors 0 | pointer-width 0 | x86 errors 0, measured by full build over all 21,280
+units on disk. Native is unchanged at 21,184 / 21,505 - this pass moved judged gold, not conversions, which is
+what the goal counts.
+
+Gold went 534 -> 582 across passes 210 and 211. Pass 211's own rows are separated in build/goldbefore211.json:
+5 of the 1,177 touched rows went gold (10002db0, 10002dd0, 10002df0, 10002e10, 1000add0) and every one carries
+verified=True, i.e. it failed the poisoned shim on the 32-bit judge as well as passing the clean one. The rest
+of the movement is the standing 32-bit drain, which is running continuously on the touched rows now.
+
+notes/last_pass.json names pass 211, the group taken (memory, 61 failed rows), the rule changed
+(FLOAT_GLOBAL_OPS211 in the COW_IMG branch of deref) and the measured evidence. notes/WALL.md still holds 3
+groups; the memory group is NOT walled because this is its first fix, and build/memrest211.py says what the 51
+rows the rule does not reach depend on (22 with no callee at all, 9 whose callees are not gold yet, 6 whose
+callees are all gold).
+
+docs/WORKLOG.md carries the pass 211 section (14,261 lines). Verdict stores copied to notes/.

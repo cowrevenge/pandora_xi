@@ -1,0 +1,8 @@
+  tree: 3 entries, 15 files
+  link_closure: registry candidates: 21280
+   TIERS  gold 3
+   LIFT PROOF  3/3 pass (100.0%)  in 7s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7262, 'gold': 4882, 'weak': 12, 'noisy': 2, 'timeout': 40, 'error': 155, 'nocompile': 36, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 3 entries, 15 files
+  poison control: 0 of 3 still gold after sabotage
+judged gold: 4882   TRUSTED (survived the poison control): 4859
