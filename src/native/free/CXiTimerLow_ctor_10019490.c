@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10019490.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiTimerLow_ctor_10019490.h"
+#include "CXiTimerLow_fn_100194f0_100194f0.h"
 #include "CXiTimer_CXiTimer_ctor_10019210.h"
 
 uint32_t CXiTimerLow_ctor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -26,7 +27,7 @@ uint32_t t1;
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st32(self + (24), (uint32_t)(0u));
     xi_st32(self + (28), (uint32_t)(0u));
-    ((uint32_t (*)(void))(uintptr_t)0x100194f0u)();
+    (CXiTimerLow_fn_100194f0((struct CXiTimerLow *)(uintptr_t)(uintptr_t)(self)), 0u);
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

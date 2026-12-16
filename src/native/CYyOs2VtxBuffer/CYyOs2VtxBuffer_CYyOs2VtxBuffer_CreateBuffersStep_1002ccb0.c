@@ -4,6 +4,7 @@
 #include "CYyVbMng_AcquireVertexBuffer_1003b210.h"
 #include "CYyVbMng_ReleaseVertexBuffer_1003b3c0.h"
 #include "Mem_AllocObject_10028640.h"
+#include "YmFreeMem_prefixed_10028700.h"
 
 uint32_t CYyOs2VtxBuffer_CYyOs2VtxBuffer_CreateBuffersStep(uint32_t pnx_entry, struct CYyOs2VtxBuffer *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -194,7 +195,7 @@ E_1002cd93:
 E_1002cd9a:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(eax);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
         t17 = machine_edx;
         self->field_0x5c = (void *)(uintptr_t)(0u);
 ;

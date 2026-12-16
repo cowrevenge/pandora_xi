@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100157e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_100157e0_100157e0.h"
+#include "App_RunWithCOM_10015ab0.h"
 #include "App_SetErrorCode_100164c0.h"
 #include "Gfx_CreateD3DHolder_10002f20.h"
 #include "Gfx_DestroyD3DHolder_10003040.h"
 #include "XiExit_10015f50.h"
 #include "YmSoundElem_init_globals_wrapper_10016150.h"
+#include "fsInitFileSystem_10015cb0.h"
 #include "imeui_load_functions_10016e40.h"
 #include "keyinput_load_library_10016f60.h"
 #include "main_forward_helper_10001e00.h"
@@ -14,9 +16,12 @@
 #include "main_inner_step_b_10016f10.h"
 #include "main_inner_step_c_10016820.h"
 #include "main_inner_step_d_100165b0.h"
+#include "main_inner_step_e_10002bc0.h"
 #include "main_inner_step_f_10002460.h"
 #include "main_inner_step_g_10001e10.h"
 #include "main_set_global_helper_10016490.h"
+#include "main_step_os_version_service_pack_string_10015f80.h"
+#include "pol_viewer_api_slot_694_103107be.h"
 #include "registry_read_region_code_100160c0.h"
 
 uint32_t fn_100157e0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -28,6 +33,8 @@ uint32_t fn_100157e0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -290,7 +297,7 @@ E_100158bb:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t25 = ((uint32_t (*)(void))(uintptr_t)0x10015cb0u)();
+            t25 = fsInitFileSystem(0u, XI_CAST(unsigned char *, ecx), in_af, in_cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t26 = in_ecx;
             t27 = machine_edx;
             eax = t25;
@@ -307,7 +314,7 @@ E_100158cb:
                 *out_eax = eax;
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t28 = ((uint32_t (*)(void))(uintptr_t)0x10015f80u)();
+                t28 = (main_step_os_version_service_pack_string(in_eax, in_ecx, edi, edx, 0u, &pnx_callee_eax), 0u);
                 t29 = in_ecx;
                 t30 = machine_edx;
                 eax = t28;
@@ -487,7 +494,7 @@ E_10015a03:
 E_10015a0c:
                         *out_eax = eax;
                         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-                        t69 = YmSoundElem_init_globals_wrapper(0u, XI_CAST(unsigned char *, ecx), eax, ebx, ecx, edi, edx, esi, ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                        t69 = YmSoundElem_init_globals_wrapper(0u, XI_CAST(unsigned char *, ecx), in_df, eax, ebx, ecx, edi, edx, esi, ebx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                         t70 = in_ecx;
                         t71 = machine_edx;
                         eax = t69;
@@ -510,7 +517,7 @@ E_10015a15:
 E_10015a1a:
                         *out_eax = arg1;
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                        t73 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10015ab0u)(arg1, arg2);
+                        t73 = App_RunWithCOM(0u, XI_CAST(unsigned char *, ecx), arg1, arg2, ebp, ebx, ecx, edi, arg2, esi, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                         t74 = in_ecx;
                         t75 = machine_edx;
                         eax = t73;
@@ -600,7 +607,7 @@ E_10015a83:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t94 = ((uint32_t (*)(void))(uintptr_t)0x10002bc0u)();
+    t94 = (main_inner_step_e(), 0u);
     t95 = in_ecx;
     t96 = machine_edx;
     eax = t94;

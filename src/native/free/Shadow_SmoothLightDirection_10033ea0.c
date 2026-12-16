@@ -6,13 +6,10 @@
 #include "Vec3_SubInPlace_100270a0.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "vec3_add_inplace_10026f20.h"
-#include "vec3_normalize_copy_10027510.h"
 #include "vec3_scale_inplace_100272b0.h"
 
 void Shadow_SmoothLightDirection(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[128];
@@ -134,7 +131,7 @@ double d1;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = t14;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-    t15 = (uint32_t)(uintptr_t)(vec3_normalize_copy((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), eax, esi, eax, esi, esi, &pnx_callee_eax, &pnx_callee_esi));
+    t15 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u)));
     t16 = in_ecx;
     t17 = machine_edx;
     d18 = (double)xi_ldf32(pnx_sp0 + (-4));

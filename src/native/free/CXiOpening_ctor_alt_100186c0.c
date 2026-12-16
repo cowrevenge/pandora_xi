@@ -90,7 +90,7 @@ L_10018771: ;
 L_10018776: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        t8 = load_screens_subtitles_menu(XI_CAST(unsigned char *, eax), edx, edx, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        t8 = load_screens_subtitles_menu(XI_CAST(unsigned char *, eax), edx, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t9 = machine_edx;
         eax = t8;
         edx = t9;

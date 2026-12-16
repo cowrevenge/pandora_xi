@@ -18,14 +18,12 @@
 #include "matrix44_set_identity_100279b0.h"
 #include "sceVu0InnerProduct_10027530.h"
 #include "sceVu0OuterProduct_10027550.h"
-#include "vec3_normalize_copy_10027510.h"
 #include "vec3_scale_inplace_100272b0.h"
 
 void GetStanceMatrix_15XiSkeletonActorFPA4_ff_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[332];
@@ -481,7 +479,7 @@ E_100d5747:
     xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))));
     xi_st32(pnx_sp0 + (-240), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))));
     xi_st32(pnx_sp0 + (220), xi_ld32(pnx_sp0 + (-228)));
-    vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-124)), (uint32_t)(uintptr_t)(pnx_sp0 + (-124)), (uint32_t)(uintptr_t)(pnx_sp0 + (-124)), eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)(pnx_sp0 + (-124)), (uint32_t)(uintptr_t)(pnx_sp0 + (-124)), (uint32_t)(uintptr_t)(pnx_sp0 + (-124)));
 E_100d5756:
     xi_st32(pnx_sp0 + (-244), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-200))));
     xi_st32(pnx_sp0 + (-248), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))));
@@ -495,7 +493,7 @@ E_100d576a:
     xi_st32(pnx_sp0 + (-256), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-184))));
     xi_st32(pnx_sp0 + (-260), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-184))));
     xi_st32(pnx_sp0 + (240), xi_ld32(pnx_sp0 + (-248)));
-    vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-184)), (uint32_t)(uintptr_t)(pnx_sp0 + (-184)), (uint32_t)(uintptr_t)(pnx_sp0 + (-184)), eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)(pnx_sp0 + (-184)), (uint32_t)(uintptr_t)(pnx_sp0 + (-184)), (uint32_t)(uintptr_t)(pnx_sp0 + (-184)));
 E_100d5779:
     t69 = xi_ld32(pnx_sp0 + (-124));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t69));

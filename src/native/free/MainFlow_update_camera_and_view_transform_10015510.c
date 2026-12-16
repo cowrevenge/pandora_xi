@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10015510.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MainFlow_update_camera_and_view_transform_10015510.h"
+#include "Camera_BuildProjection_10015480.h"
 #include "Camera_DiffersFromSaved_10021ae0.h"
 #include "Camera_UpdateController_10021900.h"
 #include "KO_MapLocation_fn_1000bd50_1000bd50.h"
@@ -215,7 +216,7 @@ E_1001556e:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-72)));
-        ((uint32_t (*)(void))(uintptr_t)0x100150d0u)();
+        (YmDB_set_camera_from_manager(0u, edi, edx, esi, edx, &pnx_callee_edx), 0u);
         t26 = in_ecx;
         t27 = machine_edx;
         ecx = t26;
@@ -243,7 +244,7 @@ E_10015597:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-8)));
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x10015480u)();
+    t29 = (Camera_BuildProjection(eax, edx), 0u);
     t30 = in_ecx;
     t31 = machine_edx;
     eax = t29;

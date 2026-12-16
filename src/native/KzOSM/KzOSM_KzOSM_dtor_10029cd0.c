@@ -3,6 +3,7 @@
 #include "KzOSM_KzOSM_dtor_10029cd0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "KzKickSourceChannel_10029c00.h"
+#include "YmResource_fn_10071050_10071050.h"
 
 void KzOSM_KzOSM_dtor(struct KzOSM *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -48,7 +49,7 @@ uint32_t eax;
     *out_eax = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10071050u)();
+    t4 = (YmResource_fn_10071050(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0u, edx, 0u), 0u);
     t5 = machine_edx;
     if ((self->field_0x4) == 0u)
     {

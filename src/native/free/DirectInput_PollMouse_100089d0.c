@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100089d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DirectInput_PollMouse_100089d0.h"
+#include "DirectInput_InstallMouse_10007ef0.h"
 
-void DirectInput_PollMouse(unsigned char *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void DirectInput_PollMouse(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -53,7 +58,7 @@ L_10008a26: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (8))))(ecx, t5);
     t7 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x10007ef0u)();
+    DirectInput_InstallMouse(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_ebx, (uint32_t)(uintptr_t)(self), t7, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(self + (2608), (uint32_t)(0u));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8f0u);
     eax = 0u;

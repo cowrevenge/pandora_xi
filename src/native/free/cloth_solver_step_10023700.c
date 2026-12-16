@@ -5,6 +5,7 @@
 #include "SkinVerticesFinish_Commit_10023bd0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "Vec3_SubInPlace_100270a0.h"
+#include "YmFreeMem_prefixed_10028700.h"
 #include "sceVu0InnerProduct_10027530.h"
 #include "vec3_add_10026fa0.h"
 #include "vec3_add_inplace_10026f20.h"
@@ -812,7 +813,7 @@ E_10023b97:
 E_10023bb2:
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-80), (uint32_t)((XI_GLOBAL(uint32_t, 0x10456e38u))));
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)((XI_GLOBAL(uint32_t, 0x10456e38u)));
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456e38u))), edx, (XI_GLOBAL(uint32_t, 0x10456e38u))), 0u);
 E_10023bbd: ;
     }
 E_10023bc0:

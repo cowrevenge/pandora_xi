@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "debug_draw_error_overlay_10003d70.h"
 #include "Gfx_NdcToScreen_100278e0.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
+#include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -15,6 +17,7 @@
 void debug_draw_error_overlay(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -153,7 +156,7 @@ E_10003dd9:
         xi_st32(pnx_sp0 + (-37108), (uint32_t)(0x100u));
         t8 = (XI_GLOBAL(uint32_t, 0x1045666cu));
         xi_st32(pnx_sp0 + (37100), xi_ld32(pnx_sp0 + (-37100)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-37040)));
+        (KO_MapLocation_fn_1000bd50(t8, 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-37040)), t8, edx), 0u);
         t9 = in_ecx;
         ecx = t9;
 E_10003dee:
@@ -366,7 +369,7 @@ E_10003fa5:
                 *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36976));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (37100), xi_ld32(pnx_sp0 + (-37100)));
-                t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36976)), 0x1cu);
+                t27 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36976)), 0x1cu, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
                 t28 = machine_edx;
                 eax = t27;
                 edx = t28;

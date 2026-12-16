@@ -4,7 +4,7 @@
 #include "D3DXLoadSurfaceFromSurface_102d4535.h"
 #include "KO_MapLocation_fn_1000a6e0_1000a6e0.h"
 
-uint32_t Gfx_CopySurfaceRectToTexture(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Gfx_CopySurfaceRectToTexture(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -149,7 +149,7 @@ E_100020a7:
     *out_ecx = arg2;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d4535u)(t15, 0u, arg4, arg1, 0u, arg2, 3u, 0u);
+    t16 = D3DXLoadSurfaceFromSurface(0u, t15, 0u, arg4, arg1, 0u, arg2, 3u, 0u, in_ebx, ecx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, edx, esi, arg1, 0u, arg2, 3u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t17 = in_ecx;
     t18 = machine_edx;
     if ((int32_t)t16 < 0)

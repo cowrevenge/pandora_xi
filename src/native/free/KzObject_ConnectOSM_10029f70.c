@@ -4,6 +4,7 @@
 #include "KzOSM_fn_10025010_10025010.h"
 #include "KzOSM_fn_10029c90_10029c90.h"
 #include "KzOSM_fn_10029f00_10029f00.h"
+#include "KzOSM_fn_1002a0c0_1002a0c0.h"
 #include "KzObject_fn_100250f0_100250f0.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
@@ -92,7 +93,7 @@ L_10029fbd: ;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t15 = (uint32_t)(uintptr_t)((KzOSM_fn_10029f00(esi, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t16 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x1002a0c0u)();
+    (KzOSM_fn_1002a0c0((struct KzOSM *)(uintptr_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u);
     return esi;
 L_10029fd8: ;
     *out_eax = eax;

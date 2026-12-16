@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001dc30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_fn_1001dc30_1001dc30.h"
+#include "CMoBpRes_find_texture_by_name_shared_step_1001d8e0.h"
 #include "TexMgr_FindByName_1003aea0.h"
 #include "Util_Copy16Bytes_10039810.h"
 
@@ -42,7 +43,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001d8e0u)(eax);
+        t3 = (CMoBpRes_find_texture_by_name_shared_step(XI_PTRP(unsigned char *, self), eax, eax, (uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
         t4 = machine_edx;
         eax = t3;
         edx = t4;

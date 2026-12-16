@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001d800.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzBm2_check_version_1001d800.h"
+#include "CMoBpRes_find_texture_by_name_shared_step_1001d8e0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "Kz_check_version_noop_10017d50.h"
 #include "Mem_AllocDefault_1002c890.h"
@@ -173,7 +174,7 @@ E_1001d88c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001d8e0u)(edi);
+    t21 = (uint32_t)(uintptr_t)((CMoBpRes_find_texture_by_name_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, (uint32_t)(uintptr_t)(self), edi, 0u), 0u));
     t22 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_edx = t22;

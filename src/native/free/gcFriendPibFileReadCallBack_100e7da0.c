@@ -6,6 +6,8 @@
 #include "XiErrDispose_100182e0.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "gcFriendPolDbTableRelease_100e7ea0.h"
+#include "pol_viewer_api_slot_494_10310485.h"
+#include "pol_viewer_api_slot_e6c_10310ed5.h"
 
 uint32_t gcFriendPibFileReadCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {

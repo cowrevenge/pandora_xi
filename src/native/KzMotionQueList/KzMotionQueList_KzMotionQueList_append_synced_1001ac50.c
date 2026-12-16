@@ -70,7 +70,7 @@ E_1001ac72:
         *out_eax = eax;
         *out_edx = t9;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t10 = (CYyMotionQue_AppendSync(XI_PTRP(unsigned char *, self), eax, t9, t8, t7, t6, t5, t4, t3, edx, &pnx_callee_edx), 0u);
+        t10 = (CYyMotionQue_AppendSync(XI_PTRP(unsigned char *, self), eax, t9, t8, t7, t6, t5, t4, t3, 0u, 0u, 0u, edx, 0u, &pnx_callee_edx), 0u);
         t11 = machine_edx;
         eax = t10;
         edx = t11;

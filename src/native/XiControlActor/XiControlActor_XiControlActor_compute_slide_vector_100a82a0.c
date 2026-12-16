@@ -8,13 +8,11 @@
 #include "matrix44_rotate_y_10027bd0.h"
 #include "matrix44_set_identity_100279b0.h"
 #include "sceVu0InnerProduct_10027530.h"
-#include "vec3_normalize_copy_10027510.h"
 
 uint32_t XiControlActor_XiControlActor_compute_slide_vector(struct XiControlActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[228];
@@ -91,7 +89,7 @@ L_100a832c: ;
     xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-136)));
-    vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), in_esi, eax, esi, eax, esi, esi, &pnx_callee_eax, &pnx_callee_esi);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), in_esi);
     t9 = in_edx;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (136), xi_ld32(pnx_sp0 + (-140)));

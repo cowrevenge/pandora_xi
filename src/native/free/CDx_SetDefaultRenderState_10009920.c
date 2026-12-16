@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10009920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CDx_SetDefaultRenderState_10009920.h"
+#include "CDx_EndAndApplyStateBlock_100098e0.h"
 #include "KO_MapLocation_fn_10009870_10009870.h"
 
 void CDx_SetDefaultRenderState(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -282,7 +283,7 @@ L_100099de: ;
         eax = t68;
     }
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t69 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100098e0u)(3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1f0u), loc_4));
+    t69 = (uint32_t)(uintptr_t)((CDx_EndAndApplyStateBlock((uint32_t)(uintptr_t)(self), 3u, (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1f0u), loc_4, eax, (uint32_t)(uintptr_t)(self), loc_4), 0u));
     t70 = machine_edx;
     *out_edx = t70;
     t71 = (uint32_t)(uintptr_t)(KO_MapLocation_fn_10009870((struct KO_MapLocation *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ecu), t69, (uint32_t)(uintptr_t)(self), machine_edx, &pnx_callee_edx));
@@ -431,7 +432,7 @@ L_100099de: ;
         edx = t148;
     }
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t149 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100098e0u)(2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ecu), loc_4));
+    t149 = (uint32_t)(uintptr_t)((CDx_EndAndApplyStateBlock((uint32_t)(uintptr_t)(self), 2u, (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ecu), loc_4, loc_4, (uint32_t)(uintptr_t)(self), edx), 0u));
     t150 = machine_edx;
     t151 = xi_ld32(self + (12));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t151) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, t151) + (0)), t151, 0xabu, 1u);

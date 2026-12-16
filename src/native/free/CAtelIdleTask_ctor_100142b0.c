@@ -5,6 +5,8 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FsGameIn_101ab730.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "glow_tasks_walk_100749b0.h"
 
 uint32_t CAtelIdleTask_ctor(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -57,7 +59,7 @@ E_100142b0:
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x34u, 4u);
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -77,7 +79,7 @@ E_100142f2:
     XI_GLOBAL(uint32_t, 0x1045690cu) = (uint32_t)(esi);
 ;
     *out_edx = t12;
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(0xdu);
+    t13 = (glow_tasks_walk(esi, 0xdu, eax, esi, 0u, edx, esi), 0u);
     t14 = machine_edx;
     t15 = (App_AdvanceSeqStep(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x104568fcu)))), 0u);
     *out_esi = in_esi;

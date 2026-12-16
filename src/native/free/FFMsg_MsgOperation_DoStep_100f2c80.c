@@ -3,6 +3,10 @@
 #include "FFMsg_MsgOperation_DoStep_100f2c80.h"
 #include "FFMsg_MsgOperation_Clear_100f2a70.h"
 #include "XiErrDispose_100182e0.h"
+#include "sqPlayOnlineGetBlackInfo_1030ff89.h"
+#include "sqPlayOnlineGetFriendInfo_1030ff73.h"
+#include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
+#include "sqPlayOnlineMessageGetBodyInfo_10310393.h"
 
 uint32_t FFMsg_MsgOperation_DoStep(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {

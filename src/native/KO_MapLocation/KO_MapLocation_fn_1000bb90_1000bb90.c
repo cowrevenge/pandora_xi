@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000bb90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_fn_1000bb90_1000bb90.h"
+#include "CEnv_CEnv_IsStereoMode_1000d660.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
 void KO_MapLocation_fn_1000bb90(struct KO_MapLocation *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
@@ -113,7 +114,7 @@ uint32_t eax;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x104566e8u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x1000d660u)();
+        t9 = CEnv_CEnv_IsStereoMode(XI_CAST(struct CEnv *, ecx));
         if ((uint8_t)t9 != 0u)
         {
             if ((self->field_0x82c) != 0u)

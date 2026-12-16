@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100165a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "faq_system_restart_wrapper_100165a0.h"
+#include "faq_system_restart_10017700.h"
 
 void faq_system_restart_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -8,7 +9,7 @@ void faq_system_restart_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x10017700u)();
+    (faq_system_restart(0u, 0u), 0u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

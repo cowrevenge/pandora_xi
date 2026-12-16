@@ -449,7 +449,7 @@ E_100a7cc3:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-148)));
-    t44 = vec3_normalize_copy((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), xi_ld32(pnx_sp0 + (-152)), eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+    t44 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), xi_ld32(pnx_sp0 + (-152)));
     t45 = in_ecx;
     eax = t44;
     ecx = t45;
@@ -458,7 +458,7 @@ E_100a7cd2:
     xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-92))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-92));
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-156)));
-    vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-92)), 0x10487f64u, (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+    vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-92)), 0x10487f64u, (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
     t46 = machine_edx;
     edx = t46;
 E_100a7ce1:
@@ -521,7 +521,7 @@ E_100a7d21:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136));
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-156)));
-    t58 = vec3_normalize_copy((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136)), 0x10487f64u, eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+    t58 = vec3_normalize_copy((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136)), 0x10487f64u, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
     t59 = machine_edx;
     eax = t58;
     edx = t59;
@@ -749,7 +749,7 @@ E_100a7e40:
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108));
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-148)));
-    t83 = vec3_normalize_copy((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136)), xi_ld32(pnx_sp0 + (-152)), eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+    t83 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136)), xi_ld32(pnx_sp0 + (-152)));
     eax = t83;
 E_100a7e4f:
     d84 = (double)xi_ldf32(pnx_sp0 + (-128));

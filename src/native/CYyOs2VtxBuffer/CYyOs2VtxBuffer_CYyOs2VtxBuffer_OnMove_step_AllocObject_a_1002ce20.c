@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject_a_1002ce20.h"
 #include "Mem_AllocObject_10028640.h"
+#include "YmFreeMem_prefixed_10028700.h"
 
 uint32_t CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject_a(uint32_t pnx_entry, struct CYyOs2VtxBuffer *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -550,7 +551,7 @@ E_1002d258:
         xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(eax);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
         t69 = in_ecx;
         ecx = t69;
 E_1002d25e:

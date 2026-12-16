@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmCameraManager_YmCameraManager_set_position_xyz_1001edf0.h"
 #include "Vec3_Set_10026e50.h"
+#include "YmCameraManager_YmCameraManager_rotate_view_x_1001ed40.h"
 
 void YmCameraManager_YmCameraManager_set_position_xyz(struct YmCameraManager *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -22,6 +27,6 @@ uint32_t t1;
     t1 = (Vec3_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), arg1, arg2, arg3), 0u);
     t2 = in_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1001ed40u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
+    (YmCameraManager_YmCameraManager_rotate_view_x(XI_PTRP(struct YmCameraManager *, self), (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return;
 }

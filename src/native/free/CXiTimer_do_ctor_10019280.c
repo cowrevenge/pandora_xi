@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiTimer_do_ctor_10019280.h"
 #include "CXiTimer_CXiTimer_ctor_10019210.h"
+#include "CXiTimer_CXiTimer_start_high_resolution_10019300.h"
 
-uint32_t CXiTimer_do_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiTimer_do_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -61,7 +65,7 @@ E_1001929c:
     edx = t6;
 E_100192c2:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10019300u)();
+    (CXiTimer_CXiTimer_start_high_resolution(0u, (struct CXiTimer *)(uintptr_t)(uintptr_t)(self), in_ebx, in_edi, in_esi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t7 = machine_edx;
     edx = t7;
 E_100192c9:

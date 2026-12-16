@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000a550.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_fn_1000a550_1000a550.h"
+#include "KO_MapLocation_fn_1000a5a0_1000a5a0.h"
 
 void KO_MapLocation_fn_1000a550(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -18,6 +23,6 @@ void KO_MapLocation_fn_1000a550(struct KO_MapLocation *self, uint32_t arg1, uint
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000a5a0u)(arg1, arg2, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0xffffffffu);
+    (KO_MapLocation_fn_1000a5a0(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0xffffffffu, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return;
 }

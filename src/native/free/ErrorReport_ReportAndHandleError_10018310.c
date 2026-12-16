@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10018310.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ErrorReport_ReportAndHandleError_10018310.h"
+#include "ErrorReport_RegisterCallback_10018180.h"
+#include "FDtXiReportXiError_10114f10.h"
 
-void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -37,7 +46,7 @@ E_1001831a:
     *out_eax = arg3;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10114f10u)(arg1, arg2, arg3);
+    t1 = (FDtXiReportXiError(0u, XI_CAST(unsigned char *, arg2), arg1, arg2, arg3, in_df, eax, in_ebp, in_ebx, arg2, in_edi, edx, in_esi, eax, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -48,7 +57,7 @@ E_1001832e:
 E_10018336:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10018180u)();
+    (ErrorReport_RegisterCallback(in_ecx, 0u, 0u, eax, 0u, in_ecx, 0u, machine_edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t4 = machine_edx;
     edx = t4;
 E_1001833b:

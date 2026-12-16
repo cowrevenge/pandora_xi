@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CreateSharedVertexBuffers_10029a50.h"
+#include "BoneShadow_InitTargets_100336b0.h"
+#include "CreateSharedVertexBuffers_inner_step_10025200.h"
 #include "CreateSharedVertexBuffers_noop_helper_10025bd0.h"
+#include "Model_CreateTranslucentTargets_1001d0a0.h"
 #include "Post_CreateScreenEffectTargets_10038930.h"
 #include "matrix44_set_identity_100279b0.h"
 
@@ -115,7 +118,7 @@ L_10029b3e: ;
     t16 = in_ecx;
     t17 = machine_edx;
     *out_ecx = t16;
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x100336b0u)();
+    t18 = (BoneShadow_InitTargets(in_eax, in_ecx, t17), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     *out_ecx = t19;
@@ -129,7 +132,7 @@ L_10029b3e: ;
     t25 = in_ecx;
     t26 = machine_edx;
     *out_edx = t26;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10025200u)(t24, t25, t26); return;
+    CreateSharedVertexBuffers_inner_step(t24, t25, t26); return;
 L_10029b57: ;
     return;
 }

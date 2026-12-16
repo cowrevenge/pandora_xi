@@ -3,12 +3,15 @@
 #include "DebugOverlay_Update_10003710.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "Debug_DrawTextTable_10003b60.h"
+#include "InputDevices_DrawActorAxes_10003890.h"
 #include "debug_report_error_100037d0.h"
 
 void DebugOverlay_Update(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -65,7 +68,7 @@ uint32_t eax;
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10003890u)();
+    t1 = (uint32_t)(uintptr_t)((InputDevices_DrawActorAxes(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_ebp, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t2 = machine_edx;
     (Debug_DrawTextTable(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, edi, t2, esi, in_ebp, in_ebx, edi, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;

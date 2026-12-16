@@ -84,7 +84,7 @@ L_100d612b: ;
         *out_eax = arg2;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t8 = (uint32_t)(uintptr_t)(XiSkeletonActor_set_weapon_visible((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), esi, 1u, arg2, arg2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t8 = (uint32_t)(uintptr_t)(XiSkeletonActor_set_weapon_visible((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), esi, 1u, arg2, 1u, arg2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
         t9 = machine_edx;
         eax = t8;
         edx = t9;

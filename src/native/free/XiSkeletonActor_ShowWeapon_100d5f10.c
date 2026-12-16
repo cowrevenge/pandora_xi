@@ -86,7 +86,7 @@ L_100d5f5f: ;
         edx = t7;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        XiSkeletonActor_set_weapon_visible((uint32_t)(uintptr_t)(self + 0x674u), esi, 0u, arg2, arg2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        XiSkeletonActor_set_weapon_visible((uint32_t)(uintptr_t)(self + 0x674u), esi, 0u, arg2, 0u, arg2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t8 = machine_edx;
         edx = t8;
     }

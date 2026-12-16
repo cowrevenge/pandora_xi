@@ -16,7 +16,7 @@ void CDx_init_defaults(uint32_t param_1, uint32_t in_edx, uint32_t *out_eax)
       xi_st32(XI_PTR(unsigned char *, param_1) + (1552), (uint32_t)(0x3f800000));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1556), (uint32_t)(0x3f800000));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1560), (uint32_t)(0x3f800000));
-      (GammaRamp_BuildRamps(param_1, 0u, 0u, 0u, 0u), 0u);
+      (GammaRamp_BuildRamps(param_1, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

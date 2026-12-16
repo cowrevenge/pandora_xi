@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100083d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DirectInput_InstallJoystick_100083d0.h"
+#include "DirectInput_ReleaseDevice_10008770.h"
+#include "XInput_ProbeDll_10008d90.h"
+#include "xinput_load_functions_10008e10.h"
 
 uint32_t DirectInput_InstallJoystick(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[232];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 192;
@@ -100,7 +107,7 @@ E_100083d0:
     xi_st32(pnx_sp0 + (-140), (uint32_t)(in_edi));
     if ((XI_GLOBAL(uint32_t, 0x10455c38u)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_80 = in_ebx;
         loc_84 = in_ebp;
@@ -113,7 +120,7 @@ E_100083e4:
     *out_ebx = 0u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-164), xi_ld32(pnx_sp0 + (-140)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10008d90u)();
+    t1 = (uint32_t)(uintptr_t)(XInput_ProbeDll((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, (uint32_t)(uintptr_t)(self), machine_edx, &pnx_callee_eax, &pnx_callee_edx));
     t2 = machine_edx;
     xi_st8(self + (3226), (uint8_t)((uint8_t)t1));
     if ((uint8_t)t1 == 0u)
@@ -129,7 +136,7 @@ E_100083e4:
     edx = t2;
 E_100083f7:
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-    ((uint32_t (*)(void))(uintptr_t)0x10008e10u)();
+    xinput_load_functions(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx, in_esi, eax, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t3 = in_ecx;
     t4 = machine_edx;
     ecx = t3;
@@ -258,7 +265,7 @@ E_100084e8:
     xi_st32(pnx_sp0 + (-144), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008770u)(eax);
+    t19 = (uint32_t)(uintptr_t)(DirectInput_ReleaseDevice(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
     *out_ebx = xi_ld32(pnx_sp0 + (-128));
     *out_esi = xi_ld32(pnx_sp0 + (-136));
     *out_edi = xi_ld32(pnx_sp0 + (-140));
@@ -286,7 +293,7 @@ E_1000850d:
     xi_st32(pnx_sp0 + (-144), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008770u)(eax);
+    t24 = (uint32_t)(uintptr_t)(DirectInput_ReleaseDevice(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
     *out_ebx = xi_ld32(pnx_sp0 + (-128));
     *out_esi = xi_ld32(pnx_sp0 + (-136));
     *out_edi = xi_ld32(pnx_sp0 + (-140));
@@ -313,7 +320,7 @@ E_1000854f:
     xi_st32(pnx_sp0 + (-144), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-    t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008770u)(eax);
+    t31 = (uint32_t)(uintptr_t)(DirectInput_ReleaseDevice(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
     *out_ebx = xi_ld32(pnx_sp0 + (-128));
     *out_esi = xi_ld32(pnx_sp0 + (-136));
     *out_edi = xi_ld32(pnx_sp0 + (-140));

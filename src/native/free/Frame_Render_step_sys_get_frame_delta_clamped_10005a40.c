@@ -1625,7 +1625,7 @@ E_10005f7d:
 L_10005fa5: ;
 E_10005fa5:
             xi_st32(pnx_sp0 + (416), xi_ld32(pnx_sp0 + (-416)));
-            (DirectInput_PollMouse(XI_CAST(unsigned char *, ebx), 0u, ebx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (DirectInput_PollMouse(XI_CAST(unsigned char *, ebx), 0u, ebx, ebx, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
             loc_160_f = (double)xi_ldf32(pnx_sp0 + (-352));
         }
     }

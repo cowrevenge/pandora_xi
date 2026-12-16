@@ -1,7 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029b60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ModelDtInit_ReleaseAll_10029b60.h"
+#include "BoneShadow_ReleaseTargets_100336d0.h"
 #include "ModelDtInit_ReleaseAll_noop_helper_10025be0.h"
+#include "ModelDt_release_shared_buffers_1001d110.h"
+#include "PostCapture_ReleaseTextures_100389c0.h"
+#include "ProjTexTarget_Release_10025220.h"
 
 void ModelDtInit_ReleaseAll(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -60,7 +64,7 @@ L_10029b66: ;
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10025220u)();
+    t5 = (ProjTexTarget_Release(eax, ecx, edx), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     *out_ecx = t6;
@@ -68,14 +72,14 @@ L_10029b66: ;
     t8 = (ModelDtInit_ReleaseAll_noop_helper(), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x100389c0u)();
+    t11 = (PostCapture_ReleaseTextures(eax, t9, t10), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100336d0u)();
+    t14 = (BoneShadow_ReleaseTargets(eax, t12, t13), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t16;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001d110u)(t14, t15, t16); return;
+    ModelDt_release_shared_buffers(t14, t15, t16); return;
     return;
 }

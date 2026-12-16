@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzObject_fn_1002a3b0_1002a3b0.h"
 #include "CYyTexMng_FindByNameInResource_1003af10.h"
+#include "CYyVbMng_AcquireVertexBuffer_1003b210.h"
+#include "CYyVbMng_ReleaseVertexBuffer_1003b3c0.h"
+#include "KO_MapLocation_fn_1000bf30_1000bf30.h"
 #include "KzObject_GetOsmResFile_10029e70.h"
 
-void KzObject_fn_1002a3b0(uint32_t pnx_entry, struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void KzObject_fn_1002a3b0(uint32_t pnx_entry, struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -12,6 +15,8 @@ void KzObject_fn_1002a3b0(uint32_t pnx_entry, struct KzObject *self, uint32_t ar
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -230,7 +235,7 @@ E_1002a420:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bf30u)(esi, edi);
+        KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), esi, edi, 0u, ebp, ebx, edi, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx);
         t7 = in_edx;
         edx = t7;
 E_1002a42d:
@@ -319,7 +324,7 @@ E_1002a4be:
                 *out_edx = t19;
                 t20 = (XI_GLOBAL(uint32_t, 0x10457540u));
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1003b210u)(t19, 0x208u, 0u, t20, eax, 0u);
+                t21 = CYyVbMng_AcquireVertexBuffer(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b974u))), t19, 0x208u, 0u, t20, eax, 0u, in_cf, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047b974u)), edi, edx, esi, ebp, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t22 = in_edx;
                 eax = t21;
                 edx = t22;
@@ -341,7 +346,7 @@ E_1002a4f6:
                 *out_edx = t23;
                 t24 = (XI_GLOBAL(uint32_t, 0x10457540u));
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                t25 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1003b210u)(t23, 0x208u, 0u, t24, eax, 0u);
+                t25 = CYyVbMng_AcquireVertexBuffer(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b974u))), t23, 0x208u, 0u, t24, eax, 0u, in_cf, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047b974u)), edi, edx, esi, ebp, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t26 = in_edx;
                 eax = t25;
                 edx = t26;
@@ -378,7 +383,7 @@ E_1002a545:
                 *out_edx = t28;
                 t29 = (XI_GLOBAL(uint32_t, 0x10457540u));
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                t30 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1003b210u)(t28, 0x208u, 0u, t29, eax, 0u);
+                t30 = CYyVbMng_AcquireVertexBuffer(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b974u))), t28, 0x208u, 0u, t29, eax, 0u, in_cf, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047b974u)), edi, edx, esi, ebp, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t31 = in_edx;
                 eax = t30;
                 edx = t31;
@@ -400,7 +405,7 @@ E_1002a57d:
                 *out_edx = t32;
                 t33 = (XI_GLOBAL(uint32_t, 0x10457540u));
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                t34 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1003b210u)(t32, 0x208u, 0u, t33, eax, 0u);
+                t34 = CYyVbMng_AcquireVertexBuffer(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b974u))), t32, 0x208u, 0u, t33, eax, 0u, in_cf, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047b974u)), edi, edx, esi, ebp, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t35 = in_edx;
                 eax = t34;
                 edx = t35;
@@ -426,7 +431,7 @@ E_1002a5c0:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                    t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b3c0u)(edi);
+                    t36 = CYyVbMng_ReleaseVertexBuffer(edi);
                     t37 = in_edx;
                     eax = t36;
                     edx = t37;
@@ -442,7 +447,7 @@ E_1002a5d7:
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b3c0u)(esi);
+                    CYyVbMng_ReleaseVertexBuffer(esi);
                     t39 = in_edx;
                     edx = t39;
 E_1002a5e3:
@@ -458,7 +463,7 @@ E_1002a5f3:
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b3c0u)(edi);
+                    CYyVbMng_ReleaseVertexBuffer(edi);
                     t40 = in_edx;
                     edx = t40;
 E_1002a5ff:
@@ -474,7 +479,7 @@ E_1002a60f:
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b3c0u)(edi);
+                    CYyVbMng_ReleaseVertexBuffer(edi);
                     t41 = in_edx;
                     edx = t41;
 E_1002a61b:

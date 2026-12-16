@@ -1,13 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100088f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MainFlow_mouse_button_up_dispatch_100088f0.h"
+#include "CTkMouse_CTkMouse_OnLButtonDown_10124930.h"
 #include "CTkMouse_CTkMouse_OnMButtonDown_10124ad0.h"
+#include "CTkMouse_CTkMouse_OnRButtonDown_10124a00.h"
 #include "CTkMouse_OnMButtonUp_10124b50.h"
 #include "CTkMouse_OnRButtonUp_10124ab0.h"
 #include "CTkMouse_fn_101249e0_101249e0.h"
 
 void MainFlow_mouse_button_up_dispatch(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -96,7 +100,7 @@ L_1000892d: ;
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x10124930u)();
+    (CTkMouse_CTkMouse_OnLButtonDown(XI_CAST(struct CTkMouse *, ecx), ecx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     edx = t2;
     goto L_1000895e;
@@ -111,14 +115,14 @@ L_10008943: ;
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x10124930u)();
+    (CTkMouse_CTkMouse_OnLButtonDown(XI_CAST(struct CTkMouse *, ecx), ecx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     edx = t3;
     goto L_1000895e;
 L_10008959: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x10124a00u)();
+    (CTkMouse_CTkMouse_OnRButtonDown(XI_CAST(struct CTkMouse *, ecx), ecx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     edx = t4;
     goto L_1000895e;

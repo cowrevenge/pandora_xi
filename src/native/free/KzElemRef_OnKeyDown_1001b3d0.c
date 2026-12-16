@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001b3d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzElemRef_OnKeyDown_1001b3d0.h"
+#include "KzQue_ctor_thunk_1001b3f0.h"
 
 void KzElemRef_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
@@ -8,7 +9,7 @@ void KzElemRef_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t in_eax, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x1001b3f0u)();
+    (KzQue_ctor_thunk(XI_CAST(uint32_t *, param_1), 0u, 0u, 0u), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
       }

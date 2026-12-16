@@ -1,14 +1,25 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002c990.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOs2VtxBuffer_OnMove_1002c990.h"
+#include "CYyOs2VtxBuffer_CYyOs2VtxBuffer_CreateBuffersStep_1002ccb0.h"
+#include "CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_inner_step_1002d310.h"
+#include "CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject_1002d340.h"
+#include "CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject_a_1002ce20.h"
 #include "KzElemRef_MultiInvGlobalMatrix_1002cb80.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "YmResource_YmResource_release_root_ref_10071f60.h"
 
-uint32_t CYyOs2VtxBuffer_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CYyOs2VtxBuffer_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -123,7 +134,7 @@ E_1002c9c8:
     if (xi_ld32(self + (52)) == 0u)
     {
         eax = xi_ld32(self + (52));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1002cb2c;
     }
     eax = xi_ld32(self + (52));
@@ -218,7 +229,7 @@ E_1002ca5c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002ccb0u)(t9);
+    t10 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_CreateBuffersStep((uint32_t)(uintptr_t)(self), XI_CAST(struct CYyOs2VtxBuffer *, t9), 0u, eax, 0u, ebx, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t11 = machine_edx;
     if ((uint8_t)t10 == 0u)
     {
@@ -240,7 +251,7 @@ E_1002ca86:
     *out_eax = eax;
     *out_edx = t12;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002ce20u)(t12);
+    t13 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject_a(0u, (struct CYyOs2VtxBuffer *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t12, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_zf, in_ebp, ebx, in_edi, in_esi, t12, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t14 = machine_edx;
     if ((uint8_t)t13 == 0u)
     {
@@ -259,7 +270,7 @@ E_1002caac:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002d310u)(0u);
+    t15 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_inner_step((uint32_t)(uintptr_t)(self), XI_CAST(struct CYyOs2VtxBuffer *, 0u), eax, (uint32_t)(uintptr_t)(self)));
     t16 = machine_edx;
     if ((uint8_t)t15 == 0u)
     {
@@ -283,7 +294,7 @@ E_1002cad7:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002d340u)(0u);
+    t17 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject((uint32_t)(uintptr_t)(self), XI_CAST(struct CYyOs2VtxBuffer *, 0u), eax, 0u, ebx, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, ebx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
     t18 = machine_edx;
     if ((uint8_t)t17 == 0u)
     {

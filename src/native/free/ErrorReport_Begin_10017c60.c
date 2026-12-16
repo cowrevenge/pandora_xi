@@ -105,7 +105,7 @@ E_10017cdf:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t12));
         *out_edx = t12;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        (ErrorReport_Step((uint32_t *)(uintptr_t)(uintptr_t)(self), t12, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
+        (ErrorReport_Step((uint32_t *)(uintptr_t)(uintptr_t)(self), t12, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), eax, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t13 = in_ecx;
         t14 = in_edx;
         ecx = t13;

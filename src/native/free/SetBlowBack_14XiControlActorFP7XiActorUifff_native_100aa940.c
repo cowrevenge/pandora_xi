@@ -5,13 +5,11 @@
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_fn_10084350_10084350.h"
 #include "XiActor_fn_10084370_10084370.h"
-#include "vec3_normalize_copy_10027510.h"
 #include "vec3_scale_to_100272e0.h"
 
 void SetBlowBack_14XiControlActorFP7XiActorUifff_native(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -154,7 +152,7 @@ L_100aa96f: ;
             d36 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t32) + (8)) - (double)xi_ldf32(XI_PTR(unsigned char *, t35) + (8)));
             xi_stf32(pnx_sp0 + (-8), (float)((float)d36));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-            vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), in_ebx, eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), in_ebx);
             xi_st32(pnx_sp0 + (-40), (uint32_t)(arg3));
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u));

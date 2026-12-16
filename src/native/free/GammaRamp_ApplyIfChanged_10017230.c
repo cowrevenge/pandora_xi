@@ -63,7 +63,7 @@ double d1;
 L_1001729d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (GammaRamp_BuildRamps((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
+    (GammaRamp_BuildRamps((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u), 0u);
     t10 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12)) == 0u)
     {

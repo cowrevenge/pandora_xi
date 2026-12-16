@@ -86,7 +86,7 @@ L_10029e15: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (KzMotionQueList_DeleteAll(edi, eax, edx), 0u);
+    t10 = (KzMotionQueList_DeleteAll(edi, eax, edi, edx, 0u), 0u);
     t11 = machine_edx;
     if (ebx != 1u)
     {

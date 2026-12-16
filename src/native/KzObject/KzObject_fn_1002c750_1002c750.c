@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002c750.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzObject_fn_1002c750_1002c750.h"
+#include "KzObject_KzObject_set_parts_flag_off_1002b470.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
 uint32_t KzObject_fn_1002c750(uint32_t in_ecx, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +34,7 @@ uint32_t eax;
          * set to [eax], as the original does before the jmp.
          */
         *out_ecx = ecx;
-        return ((uint32_t (*)(uint32_t))(uintptr_t)0x1002b470u)(arg_0x4);
+        return KzObject_KzObject_set_parts_flag_off(XI_CAST(struct KzObject *, arg_0x4), arg_0x4, 0u, 0u, &pnx_callee_edx);
     }
 
     /* 1002c75b: xor al, al */

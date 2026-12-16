@@ -544,7 +544,7 @@ E_100cdd01:
 E_100cdd05:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            (KzMotionQueList_DeleteAll(ebx, eax, edx), 0u);
+            (KzMotionQueList_DeleteAll(ebx, eax, ebx, edx, esi), 0u);
             t89 = machine_edx;
             edx = t89;
         }

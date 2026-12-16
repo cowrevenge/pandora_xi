@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000df80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_1000df80_1000df80.h"
+#include "free_alloca_probe_10312190_10312190.h"
 
 uint32_t fn_1000df80(unsigned char *self, uint32_t param2, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t *out_eax)
 {

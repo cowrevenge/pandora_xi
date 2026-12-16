@@ -1,17 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002c730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_set_weapon_visible_1002c730.h"
+#include "KzObject_fn_1002b430_1002b430.h"
+#include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-uint32_t XiSkeletonActor_set_weapon_visible(uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiSkeletonActor_set_weapon_visible(uint32_t edx, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-/* 1002c730: call 0x1002b5a0 */
-    const uint32_t eax = ((uint32_t (*)(void))(uintptr_t)0x1002b5a0u)();
+uint32_t ecx = in_ecx;
+    /* 1002c730: call 0x1002b5a0 */
+    const uint32_t eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(ecx, &pnx_callee_eax), 0u);
 
     /* 1002c735: mov ecx, dword ptr [eax] */
-    const uint32_t ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+    ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
 
     /* 1002c737: test ecx, ecx / 1002c739: je 0x1002c748 */
     if (ecx == 0u)
@@ -35,7 +40,7 @@ uint32_t XiSkeletonActor_set_weapon_visible(uint32_t edx, uint32_t in_edx, uint3
     *out_edx = arg1;
 
     /* 1002c743: jmp 0x1002b430  (tail call, stdcall ret 12) */
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1002b430u)(arg0, arg1, arg2);
+    const uint32_t result = (KzObject_fn_1002b430(XI_CAST(struct KzObject *, arg0), arg1, arg2, arg2, 0u, 0u, &pnx_callee_edx), 0u);
 
     /* The target's ret 12 returns to our caller; expose its final edx. */
     *out_edx = in_edx;

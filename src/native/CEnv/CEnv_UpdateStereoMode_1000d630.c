@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000d630.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CEnv_UpdateStereoMode_1000d630.h"
+#include "CEnv_CEnv_IsStereoMode_1000d660.h"
 
 void CEnv_UpdateStereoMode(uint32_t param_1, uint32_t in_edx)
 {
@@ -10,7 +11,7 @@ void CEnv_UpdateStereoMode(uint32_t param_1, uint32_t in_edx)
     char cVar1;
     short sVar2;
     xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)((XI_GLOBAL(uint32_t, 0x10456abcu))));
-      cVar1 = ((uint32_t (*)(void))(uintptr_t)0x1000d660u)();
+      cVar1 = CEnv_CEnv_IsStereoMode(XI_CAST(struct CEnv *, param_1));
       if (cVar1 != '\0') {
         sVar2 = xi_ld16(XI_PTR(unsigned char *, param_1) + (28)) + 1;
         if (3 < sVar2) {

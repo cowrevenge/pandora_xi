@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyModel_CreateModelBase_1002b6a0.h"
 #include "CYyModel_AppendBase_1002b630.h"
+#include "KzOSM_fn_10029d30_10029d30.h"
 #include "Mem_AllocDefault_1002c890.h"
 
 uint32_t CYyModel_CreateModelBase(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +27,7 @@ uint32_t eax;
     edx = t2;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10029d30u)();
+    t3 = KzOSM_fn_10029d30(XI_CAST(struct KzOSM *, eax), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     if (t3 != 0u)
     {
         eax = t3;

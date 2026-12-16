@@ -5,6 +5,8 @@
 #include "NetCellFont_InitEntry_100f1340.h"
 #include "XiErrDispose_100182e0.h"
 #include "gcFriendPolDbFormRelease_100e8160.h"
+#include "pol_viewer_api_slot_498_10310490.h"
+#include "pol_viewer_api_slot_e6c_10310ed5.h"
 
 uint32_t gcFriendPfbFileReadCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {

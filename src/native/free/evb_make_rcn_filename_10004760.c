@@ -5,6 +5,7 @@
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
 #include "fn_10312031_10312031.h"
+#include "fn_103122d6_103122d6.h"
 
 uint32_t evb_make_rcn_filename(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -99,7 +100,7 @@ L_10004784: ;
             xi_st32(pnx_sp0 + (-280), (uint32_t)(0x40e38u));
             xi_st32(pnx_sp0 + (-284), (uint32_t)(arg1));
             xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-260)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103122d6u)(arg1, 0x40e38u, 1u, esi, xi_ld32(pnx_sp0 + (-268)), xi_ld32(pnx_sp0 + (-264)));
+            (fn_103122d6(arg1, 0x40e38u, 1u, esi, in_eax, 0u, in_ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
             t11 = machine_edx;
             xi_st32(pnx_sp0 + (-288), (uint32_t)(esi));
             xi_st32(pnx_sp0 + (-292), (uint32_t)(1u));
@@ -107,7 +108,7 @@ L_10004784: ;
             xi_st32(pnx_sp0 + (-300), (uint32_t)(arg2));
             *out_ecx = arg2;
             xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-276)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103122d6u)(arg2, 0x1cu, 1u, esi, arg1, 0x40e38u);
+            (fn_103122d6(arg2, 0x1cu, 1u, esi, in_eax, 0u, in_ecx, 0u, t11, esi, &pnx_callee_eax), 0u);
             t12 = in_ecx;
             t13 = machine_edx;
             xi_st32(pnx_sp0 + (-304), (uint32_t)(esi));
@@ -116,7 +117,7 @@ L_10004784: ;
             xi_st32(pnx_sp0 + (-316), (uint32_t)(arg3));
             *out_ecx = t12;
             xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-292)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103122d6u)(arg3, 0x48u, 1u, esi, arg2, 0x1cu);
+            (fn_103122d6(arg3, 0x48u, 1u, esi, in_eax, 0u, in_ecx, 0u, t13, esi, &pnx_callee_eax), 0u);
             t14 = in_ecx;
             t15 = machine_edx;
             xi_st32(pnx_sp0 + (-320), (uint32_t)(esi));

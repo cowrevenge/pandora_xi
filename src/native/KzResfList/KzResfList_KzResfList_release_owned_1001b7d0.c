@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzResfList_KzResfList_release_owned_1001b7d0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
+#include "YmResource_fn_10071050_10071050.h"
 
 void KzResfList_KzResfList_release_owned(struct KzResfList *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -25,7 +26,7 @@ uint32_t eax;
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t2;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10071050u)(t1, (uint32_t)(uintptr_t)(self + 0x1cu), t2); return;
+    YmResource_fn_10071050(t1, (uint32_t)(uintptr_t)(self + 0x1cu), 0u, t2, 0u); return;
     return;
 L_1001b7f1: ;
     return;

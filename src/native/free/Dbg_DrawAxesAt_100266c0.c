@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100266c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Dbg_DrawAxesAt_100266c0.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
+#include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -10,6 +12,8 @@
 void Dbg_DrawAxesAt(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[312];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 272;
@@ -66,7 +70,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-228), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))));
     xi_st32(pnx_sp0 + (-232), (uint32_t)(0x100u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-192)));
+    (KO_MapLocation_fn_1000bd50((XI_GLOBAL(uint32_t, 0x1045666cu)), 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-192)), (XI_GLOBAL(uint32_t, 0x1045666cu)), 0u), 0u);
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-224), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-212), (uint32_t)(0x80800000u));
@@ -86,7 +90,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-236), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-240), (uint32_t)(2u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-224));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(2u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-224)), 0x10u);
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-224)), 0x10u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     t14 = machine_edx;
     xi_st32(pnx_sp0 + (-208), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-212), (uint32_t)(0x80008000u));
@@ -103,7 +107,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-236), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-240), (uint32_t)(2u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-224));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(2u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-224)), 0x10u);
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-224)), 0x10u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     t17 = machine_edx;
     xi_st32(pnx_sp0 + (-208), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-212), (uint32_t)(0x80000080u));
@@ -120,13 +124,13 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-236), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-240), (uint32_t)(2u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-224));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(2u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-224)), 0x10u);
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-224)), 0x10u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     t20 = machine_edx;
     xi_st32(pnx_sp0 + (-228), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-232), (uint32_t)(0x100u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     *out_edx = t20;
-    t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)));
+    t21 = (KO_MapLocation_fn_1000bd50((XI_GLOBAL(uint32_t, 0x1045666cu)), 0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), (XI_GLOBAL(uint32_t, 0x1045666cu)), 0u), 0u);
     t22 = machine_edx;
     *out_edx = t22;
     t23 = (MathVector_Nop(), 0u);

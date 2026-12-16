@@ -5,6 +5,7 @@
 #include "App_SubStateInitCamera_10014200.h"
 #include "CAtelIdleTask_ctor_100142b0.h"
 #include "Game_InGameSubState0_100141c0.h"
+#include "WinMain_RunStepThenLoadAll_10014350.h"
 
 uint32_t App_DispatchSubState(unsigned char *self, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -63,7 +64,7 @@ L_10014198: ;
 L_100141a0: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10014350u)();
+    t2 = (uint32_t)(uintptr_t)((WinMain_RunStepThenLoadAll(eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u));
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;

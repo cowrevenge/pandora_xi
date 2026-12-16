@@ -5287,7 +5287,7 @@ E_100c8194:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (644), xi_ld32(pnx_sp0 + (-644)));
-    t757 = (uint32_t)(uintptr_t)((KzObject_fn_1002c270((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), 0u, edx), 0u));
+    t757 = (uint32_t)(uintptr_t)((KzObject_fn_1002c270((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), 0u, ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), edi, edx, 0u), 0u));
         t758 = machine_edx;
         eax = t757;
         edx = t758;

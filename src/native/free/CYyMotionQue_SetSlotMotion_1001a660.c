@@ -36,7 +36,7 @@ L_1001a682: ;
         {
             *out_eax = arg8 * 5u;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (uint32_t)(uintptr_t)((CYyMotionQue_AppendSync((unsigned char *)(uintptr_t)(uintptr_t)(arg8 * 0x14u + (uint32_t)(uintptr_t)(self)), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, edx, &pnx_callee_edx), 0u));
+    t5 = (uint32_t)(uintptr_t)((CYyMotionQue_AppendSync((unsigned char *)(uintptr_t)(uintptr_t)(arg8 * 0x14u + (uint32_t)(uintptr_t)(self)), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, 0u, 0u, 0u, edx, 0u, &pnx_callee_edx), 0u));
             if (arg8 == 0u)
             {
                 eax = t5;

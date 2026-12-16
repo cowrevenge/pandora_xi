@@ -4,6 +4,7 @@
 #include "CDx_GetStereoSecondEyeTarget_1000ca00.h"
 #include "KO_MapLocation_fn_10009e20_10009e20.h"
 #include "KO_MapLocation_fn_1000a290_1000a290.h"
+#include "KO_MapLocation_fn_1000cf20_1000cf20.h"
 #include "KO_MapLocation_fn_1000cf90_1000cf90.h"
 
 uint32_t KO_MapLocation_fn_1000cb20(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
@@ -56,7 +57,7 @@ uint32_t eax;
     self->field_0x810 = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(void))(uintptr_t)0x1000cf20u)();
+    (KO_MapLocation_fn_1000cf20(0u, XI_PTRP(struct KO_MapLocation *, self), eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
@@ -72,7 +73,7 @@ uint32_t eax;
     t9 = machine_edx;
     self->field_0x810 = (uint32_t)(1u);
 ;
-    ((uint32_t (*)(void))(uintptr_t)0x1000cf20u)();
+    (KO_MapLocation_fn_1000cf20(0u, XI_PTRP(struct KO_MapLocation *, self), eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t10 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));

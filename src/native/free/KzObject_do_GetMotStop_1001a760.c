@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001a760.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzObject_do_GetMotStop_1001a760.h"
+#include "KzMotionQueList_KzMotionQueList_insert_blend_queue_1001af60.h"
 #include "XiActor_GetMotStop_10084620.h"
 
 void KzObject_do_GetMotStop(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,7 +37,7 @@ L_1001a782: ;
         {
             *out_edx = arg9 * 5u;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001af60u)(arg2, arg3, arg4, arg5, arg6, arg7, arg8);
+            (KzMotionQueList_KzMotionQueList_insert_blend_queue((struct KzMotionQueList *)(uintptr_t)(uintptr_t)(arg9 * 0x14u + self), arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg3, arg4, arg7, arg8, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t5 = machine_edx;
             if (arg9 == 0u)
             {

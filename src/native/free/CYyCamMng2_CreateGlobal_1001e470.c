@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001e470.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyCamMng2_CreateGlobal_1001e470.h"
+#include "CYyCamMng2_SetDefaultDistances_1001e590.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "YmCameraManager_YmCameraManager_ctor_1001e600.h"
 #include "camera_manager_set_camera_10015100.h"
@@ -45,7 +46,7 @@ uint32_t eax;
 ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x1001e590u)();
+    (CYyCamMng2_SetDefaultDistances(eax, eax, edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     t7 = (XI_GLOBAL(uint32_t, 0x10456d6cu));

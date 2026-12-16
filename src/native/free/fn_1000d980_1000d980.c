@@ -2,11 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_1000d980_1000d980.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "fn_10313110_10313110.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t fn_1000d980(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -156,7 +163,7 @@ E_1000da1b:
         xi_st32(self + (8), (uint32_t)(eax * 2u));
         *out_eax = eax * 2u;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-        t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313110u)(t20, eax * 8u, in_edi);
+        t21 = fn_10313110(eax * 8u, XI_CAST(unsigned char *, t20), eax * 8u, in_edi, in_eax, 0u, ebx, eax * 8u, edi, t20, esi, 0u, 0u, 0u, 0u, 0u, ebx, edi, t20, esi, eax * 8u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         eax = t21;
 E_1000da31:
         xi_st32(self + (0), (uint32_t)(eax));

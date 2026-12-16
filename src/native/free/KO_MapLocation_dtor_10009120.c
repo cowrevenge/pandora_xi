@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_dtor_10009120.h"
 #include "CAcc_ctor_alt_1000cff0.h"
+#include "CAcc_fn_1000d080_1000d080.h"
 #include "KO_MapLocation_dtor_reset_member_helper_10017090.h"
+#include "KO_MapLocation_fn_1000c7c0_1000c7c0.h"
 
 void KO_MapLocation_dtor(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -76,7 +79,7 @@ uint32_t eax;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x1000c7c0u)();
+    t9 = (uint32_t)(uintptr_t)((KO_MapLocation_fn_1000c7c0((struct KO_MapLocation *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t10 = machine_edx;
     *out_edx = t10;
     t11 = (uint32_t)(uintptr_t)((KO_MapLocation_dtor_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1f4u)), 0u));
@@ -104,6 +107,6 @@ L_1000918b: ;
     edx = t16;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000d080u)(eax, (uint32_t)(uintptr_t)(self + 0x190u), edx); return;
+    CAcc_fn_1000d080((struct CAcc *)(uintptr_t)(uintptr_t)(self + 0x190u), (uint32_t)(uintptr_t)(self + 0x190u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }
