@@ -14538,6 +14538,87 @@ from PS2 DWARF / Ashita / vana-client where class, offset, width and kind all ag
 
 <!-- PANDORA-PASS-215:END -->
 
+<!-- PANDORA-PASS-216:BEGIN -->
+## Pass 216 - Phase 4 measured the typing bar and took the promotion back out
+
+**Group taken:** Phase 4, one class per pass, ranked by fixed-offset accesses (`build/rank216.py`: XiAtelMess 354
+sites, XiSkeletonActor 313, YmElem 172, CTkMenuMng 138, FsTextInput 132 ...). **Rule written and then reverted**
+(`build/patch_promote216.py`); **no station change, no unit re-rendered, +0 judged gold**. The drain did the only
+moving: judged gold 589 -> 591.
+
+### What was tried
+Pass 214 made the invisible object-variable offsets visible. This pass tried to promote some of them to decided
+**fields**, and did it without inventing a second heuristic: for each variable `object_variables()` proves is an
+object of the unit's class, the body is copied with the unit's own `self` parked and that variable renamed to
+`self`, and the file's **own** `mine_unit()` + `kind_of()` describe it. Promotion also required >= 2 corroborating
+units, one kind, one width, an address signal for a pointer claim, and - because Phase 4 runs **one class per pass** -
+a class list (`types/PROMOTE_CLASSES.txt` / `PNX_OBJVAR_PROMOTE_CLASSES`), so 84 structs were not rewritten at once.
+
+`build/control_promote216.py`, seven arms: **six passed** (43 promoted rows for XiSkeletonActor; 0 with the switch
+off; 0 malformed; the class list really is the guard - pointing it at `XiAtelMess` stopped `XiSkeletonActor`
+promoting; 0 of 160 outside renders moved; 0 of 130 **gold** renders moved) and the seventh failed for a reason that
+is the whole finding of this pass.
+
+### The finding: typing part of a class is a REGRESSION
+With the 43 fields promoted, `XiSkeletonActor`'s units stopped rendering:
+
+    offset 0x4 not typed on XiSkeletonActor ; offset 0x17c not typed on XiSkeletonActor
+
+Once the station believes a variable is a `struct C *`, it demands that **every** constant displacement the unit
+takes off that object be a declared field. A partial promotion therefore converts units that render today into
+units that refuse - the opposite of progress, and it would have taken 38 of 137 of that class's units out of the
+product.
+
+`build/sweep_promote216.py` then measured the bar instead of arguing about it. Promoting per class, regenerating
+`types/`, and re-rendering **every installed unit of that class**, **0 of 14 candidate classes are winnable today**,
+and each one reports the offsets it still owes:
+
+| class | sites | new fields | units | units regressed | offsets still owed |
+| :-- | --: | --: | --: | --: | :-- |
+| XiAtelMess | 354 | 2 | 53 | 6 | 0x10, 0x110, ... |
+| XiSkeletonActor | 313 | 43 | 137 | 38 | 0x879, 0x87a, ... |
+| YmElem | 172 | 6 | 37 | 6 | 0x108, 0x187, ... |
+| CTkMenuMng | 138 | 2 | 64 | 26 | 0x58 |
+| FsTextInput | 132 | 11 | 36 | 10 | 0xef22, 0xf123, ... |
+| XiActor | 54 | 10 | 160 | 32 | 0x0, 0x68, 0x6c, 0x70, 0x74 (+2) |
+| YkWndItem | 31 | 1 | 4 | 3 | 0x50, 0x52, 0x88 |
+
+No gold regressed in any of them (the exposure was 0 or already listed), but a class is not typable until the last
+offset is named. That is the Phase-4 work queue, in the station's own words, per class.
+
+### Decision (recorded per "never ask and wait")
+`build/patch_promote216.py --revert` - `tools/mine_fields.py` is back to pass 214's committed state, and the
+promotion is kept as a written, controlled rule to be landed **class by class** once the class's full offset set can
+be named. The ordering changes accordingly: the cheapest classes are now the ones with the fewest offsets owed
+(`YkWndItem` needs 3, `XiEvent` 4, `CTkInspect` 5), and the sanctioned way to name them is the goal's own - PS2
+DWARF, Ashita or vana-client, only when class, offset, width and kind all agree, otherwise code names from
+corroborating units. Typing a class with a hole in it is not allowed, so the sweep's `missing_typed` list is the
+gate, not a suggestion.
+
+### Traps this pass caught in my own instruments (each would have produced a wrong number)
+- The first promotion draft hand-built a `{addr: .., arith: ..}` dict and fed it to `kind_of()`. That is the
+  "probe re-implemented the solver" mistake this project has paid for five times; the rename-and-mine form is the
+  fix and it is what produced the 43 rows.
+- The first sweep ranked classes with `os.walk()` inside a loop over 21,280 registry entries - an instrument that
+  never finishes is not an instrument. One walk, then index.
+- The station's refusal text (`offset 0xNN not typed on C`) turned out to be the most useful measurement in the
+  pass; the control only surfaced it because arm 7 printed the refusal of the first regressed unit rather than just
+  a count. **Print the reason, not just the number.**
+- `run160.py` still has no `--stop`; the drain is stopped by PID and verified with `Get-Process`.
+
+### State
+Native 21,184 / 21,505 = 98.5%; judged gold **591** of 2,099 judged on the 32-bit judge (578 control-trusted); x64
+0 errors, x86 0 errors, pointer-width 0; `notes/WALL.md` 4 groups; classes offset-free 0 / 514. The drain is running
+on `pool195.json` (19,183 rows queued) with `XCHUNK=2`.
+
+### Next
+(1) Land the smallest class properly: name every offset owed (`YkWndItem` 0x50/0x52/0x88 first) from PS2 DWARF /
+Ashita / vana-client where class+offset+width+kind agree, promote the object-variable rows for that class only,
+re-render its units, rejudge, and only then push. (2) Keep the drain running. (3) The Phase-1 stub reopen condition
+(the stubbed callee's link dependency) is still open and named.
+
+<!-- PANDORA-PASS-216:END -->
+
 
 ## Pass 208 follow-up (measured, not yet fixed): a by-name call passes 32 bits where the callee reads 16
 
