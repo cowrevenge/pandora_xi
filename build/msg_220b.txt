@@ -1,0 +1,32 @@
+Pass 220 step 2: the composition check, run for the first time - today's gold is not stub-dependent, and the stub is refused on all 21 rows
+
+Group: Phase 3's every-10-passes composition check (it had never been run).
+
+build/comp_select220.py took the sample. Its known-answer control against tools/status.py's own counter reads
+73 = 73 (my first draft matched call-shaped identifiers and found 1); of the 73 gold rows that call another
+installed unit, 21 have every callee ALSO gold on the counted judge - the whole population today, so the sample is
+capped by the data and not by the 200 ceiling.
+
+build/composition220.py judged each of those 21 TWICE, one row per judge_x86 call, in its own prover scratch:
+ - 20 of 21 are gold in BOTH arms with identical coverage -> no gold on the board depends on a stub hiding a
+   broken callee (tested for the first time, not assumed);
+ - 1 is not gold in either arm: 10002c00, which is the stale gold the fingerprint work is re-proving, not a
+   composition break;
+ - THE STUB ARM REPLACED A CALLEE IN 0 OF 21 ROWS. notes/COMPOSITION.csv records stub_arm_replaced=NONE per row
+   instead of smoothing it to ok.
+
+build/stubwhy220.py asked the authority - tools/judge_stubs.stub_for, the function the judge itself calls - rather
+than trusting my label, and all 21 refusals are ONE mechanism: original reads g->eax / g->eax,ecx /
+g->eax,ecx,edx which the signature does not supply. The callees are register-argument helpers (MathVector_ReturnThis
+10027990, MathVector_Nop 100279a0, CXiTimer_ctor_alt 10019270, KzFQuat_fn_10032a70). So Phase 1's promise - a unit
+judged on its own body, a failing callee unable to fail its callers - is still not delivered for exactly the rows
+that need it. Named next rule: the station must declare in_<reg> parameters for a callee whose VENDOR LIFT reads
+that register, giving the stub a channel to carry it. That is the gate on the 8,615-unit makes-calls lens (6.5
+percent) and on the calls x fault group (447 rows).
+
+Fresh Phase 3 grouping this run (build/groups220.py, kind lenses from tools/status.py's own regexes): frame x fault
+453, calls x fault 447, raw x fault 197, frame x eax 70, calls x eax 49, frame x no_row_output 37.
+
+Board: 98.5% native, 2.9% judged gold on the 32-bit judge (631 of 2,269 judged), pass rate 27.8%, 618
+control-trusted, and 102 of 631 gold rows now re-proved against the bytes on disk with the drain still working the
+rest. x64 0 errors, x86 0 errors, pointer-width 0. Groups in notes/WALL.md: 4.

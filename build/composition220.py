@@ -80,8 +80,18 @@ def run_arm(entry, stubs):
         r = J.judge_x86([entry]) or {}
     except Exception as exc:
         return {'tier': 'probe_exception', 'why': repr(exc)[:120], 'blocks': None, 'clean': None,
-                'secs': round(time.time() - t0)}
-    return dict(brief(r.get(entry)), secs=round(time.time() - t0))
+                'secs': round(time.time() - t0), 'stubbed': []}
+    # EVIDENCE THAT THE ARM FIRED. tools/judge_stubs.py fails CLOSED (pass 187's original_needs guard refuses a
+    # callee whose vendor lift reads g-><reg> or [esp+N] the signature cannot supply), so 'stubs on' does not
+    # mean 'this row was judged under a stub'. LAST_STUBBED is what assemble actually replaced; intersect it with
+    # this row's own callees, because an arm that quietly fell back to the real body is an arm that did not run.
+    stubbed = []
+    try:
+        ls = set(getattr(J, 'LAST_STUBBED', set()) or ())
+        stubbed = sorted(ls & set(rows[entry]['callees']))
+    except Exception:                                          # noqa: BLE001 - evidence, not a gate
+        stubbed = []
+    return dict(brief(r.get(entry)), secs=round(time.time() - t0), stubbed=stubbed)
 
 
 print('composition check: %d rows, both arms, one row per call' % len(entries), flush=True)
@@ -100,35 +110,45 @@ for e in entries:
                      'why': rows[e]['why']}
     res[e] = rec
     json.dump(res, open(RESULTS, 'w', encoding='utf-8'), indent=1)
-    print('  %s callees=%d stub=%s/%s real=%s/%s' % (
+    print('  %s callees=%d stub=%s/%s(stubbed %d) real=%s/%s' % (
         e, len(rec['callees']), rec['stub']['tier'], rec['stub']['blocks'],
-        rec['real']['tier'], rec['real']['blocks']), flush=True)
+        len(rec['stub'].get('stubbed') or []), rec['real']['tier'], rec['real']['blocks']), flush=True)
 
 fails = []
+stubbed_any = 0
 with open(OUT, 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f)
     w.writerow(['entry', 'callees', 'stub_tier', 'stub_why', 'stub_blocks', 'stub_clean',
                 'real_tier', 'real_why', 'real_blocks', 'real_clean', 'stored_blocks', 'stored_clean',
-                'verdict', 'trusted'])
+                'stub_arm_replaced', 'verdict', 'trusted'])
     for e in entries:
         r = res.get(e) or {}
         s, rl = r.get('stub') or {}, r.get('real') or {}
+        got = s.get('stubbed') or []
+        if got:
+            stubbed_any += 1
         bad = []
         if s.get('tier') != 'gold':
             bad.append('not gold under a stub (drift from the store)')
         if rl.get('tier') != 'gold':
             bad.append('not gold with the real callee (gold depends on the stub)')
+        if not got and s.get('tier') == 'gold':
+            # the arm did not fire: the stub was REFUSED, so both arms linked the same body and this row proves
+            # nothing about stub fidelity - say so in the row instead of quietly calling it ok.
+            bad.append('stub arm did not fire (stub refused, real body linked)')
         w.writerow([e, ','.join(r.get('callees', [])), s.get('tier'), s.get('why'), s.get('blocks'),
                     s.get('clean'), rl.get('tier'), rl.get('why'), rl.get('blocks'), rl.get('clean'),
                     (r.get('stored') or {}).get('blocks'), (r.get('stored') or {}).get('clean'),
-                    '; '.join(bad) or 'ok', r.get('trusted')])
+                    ','.join(got) or 'NONE', '; '.join(bad) or 'ok', r.get('trusted')])
         if bad:
             fails.append((e, bad, s, rl))
 
 n = len(entries)
-print('COMPOSITION: %d rows checked; %d gold in BOTH arms; %d disagreement(s)'
+print('COMPOSITION: %d rows checked; %d gold in BOTH arms; %d flagged'
       % (n, sum(1 for e in entries if res.get(e, {}).get('stub', {}).get('tier') == 'gold'
                 and res.get(e, {}).get('real', {}).get('tier') == 'gold'), len(fails)), flush=True)
+print('  the stub arm actually replaced a callee in %d of %d rows (the rest had their stub REFUSED by'
+      ' tools/judge_stubs.py, so those rows test nothing about stub fidelity)' % (stubbed_any, n), flush=True)
 for e, bad, s, rl in fails[:20]:
     print('   %s  %s   stub=%s/%s real=%s/%s' % (e, '; '.join(bad), s.get('tier'), s.get('blocks'),
                                                  rl.get('tier'), rl.get('blocks')), flush=True)
