@@ -1,0 +1,2391 @@
+[
+ {
+  "entry": "10001b50",
+  "declared": 10,
+  "called": 24,
+  "missing_from_call": [],
+  "extra_in_call": [
+   "in_af",
+   "in_cf",
+   "in_df",
+   "in_ebp",
+   "in_ebx",
+   "in_edi",
+   "in_fswx",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw"
+  ],
+  "tier": "nocompile",
+  "why": "compile:C2197"
+ },
+ {
+  "entry": "10002460",
+  "declared": 3,
+  "called": 12,
+  "missing_from_call": [],
+  "extra_in_call": [
+   "in_cf",
+   "in_df",
+   "in_ebx",
+   "in_edi",
+   "in_esi",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf"
+  ],
+  "tier": "nocompile",
+  "why": "compile:C2197"
+ },
+ {
+  "entry": "10003110",
+  "declared": 21,
+  "called": 22,
+  "missing_from_call": [],
+  "extra_in_call": [
+   "in_ebp"
+  ],
+  "tier": "nocompile",
+  "why": "compile:C2197"
+ },
+ {
+  "entry": "10003b60",
+  "declared": 16,
+  "called": 24,
+  "missing_from_call": [],
+  "extra_in_call": [
+   "in_af",
+   "in_cf",
+   "in_df",
+   "in_eax",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf"
+  ],
+  "tier": "nocompile",
+  "why": "compile:C2197"
+ },
+ {
+  "entry": "1001c260",
+  "declared": 19,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_edx",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": "nocompile",
+  "why": "compile:C2084"
+ },
+ {
+  "entry": "1002ac60",
+  "declared": 28,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10035940",
+  "declared": 16,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_eax",
+   "machine_edx",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ecx",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10037400",
+  "declared": 14,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_edx",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10045190",
+  "declared": 29,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x0",
+   "arg_0x4",
+   "arg_0x8",
+   "arg_0xc",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100496f0",
+  "declared": 28,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_eax",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x4",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1004e8d0",
+  "declared": 26,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100669d0",
+  "declared": 29,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "in_af",
+   "in_cf",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1008cd90",
+  "declared": 22,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_edi",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100a57f0",
+  "declared": 20,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_eax",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100a6240",
+  "declared": 25,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "in_zf",
+   "machine_eax",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100aa940",
+  "declared": 17,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "arg4",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_ebx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_edx",
+   "arg_0x14",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100abbd0",
+  "declared": 15,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100aecc0",
+  "declared": 10,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "machine_edx",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_ecx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100aeea0",
+  "declared": 19,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100af180",
+  "declared": 8,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_eax",
+   "in_edx",
+   "out_eax",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100af330",
+  "declared": 17,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_edx",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100af4c0",
+  "declared": 17,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg2",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x4",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ecx",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b25f0",
+  "declared": 21,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_eax",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b2ea0",
+  "declared": 17,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_edi",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b3ff0",
+  "declared": 10,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b4590",
+  "declared": 20,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_ebp",
+   "machine_edi",
+   "machine_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b5630",
+  "declared": 18,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_edi",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b6440",
+  "declared": 14,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ecx",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b7e10",
+  "declared": 24,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_eax",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100b8b80",
+  "declared": 18,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_ebp",
+   "machine_edi",
+   "machine_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100c8bb0",
+  "declared": 22,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_esi",
+   "arg_0x4",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100ca8c0",
+  "declared": 8,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_edx",
+   "in_fswx",
+   "machine_edx",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100cd540",
+  "declared": 39,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg5",
+   "arg6",
+   "arg7",
+   "arg9",
+   "arg10",
+   "arg11",
+   "arg3",
+   "in_cf",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x4",
+   "arg_0x8",
+   "arg_0x10",
+   "arg_0x20",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100d4bc0",
+  "declared": 26,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100d54c0",
+  "declared": 23,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_ebx",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x8",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100dc040",
+  "declared": 1,
+  "called": 0,
+  "missing_from_call": [
+   ""
+  ],
+  "extra_in_call": [],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100dc080",
+  "declared": 1,
+  "called": 0,
+  "missing_from_call": [
+   ""
+  ],
+  "extra_in_call": [],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100dc090",
+  "declared": 1,
+  "called": 0,
+  "missing_from_call": [
+   ""
+  ],
+  "extra_in_call": [],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "100ed7e0",
+  "declared": 28,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "in_cf",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "machine_edx",
+   "machine_esi",
+   "out_af",
+   "out_cf",
+   "out_eax",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi",
+   "out_of",
+   "out_pf",
+   "out_sf",
+   "out_zf"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10102340",
+  "declared": 18,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "out_eax",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10140400",
+  "declared": 25,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10162f00",
+  "declared": 6,
+  "called": 7,
+  "missing_from_call": [],
+  "extra_in_call": [
+   "in_ebx"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1016f320",
+  "declared": 17,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "arg_0x4",
+   "arg_0x8",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1018a7a0",
+  "declared": 17,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "arg1",
+   "arg3",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_edx",
+   "arg_0x8",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1018b010",
+  "declared": 8,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_ecx",
+   "in_edx",
+   "machine_edx",
+   "arg_0x4",
+   "out_eax",
+   "out_ecx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1018b500",
+  "declared": 11,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1018c2b0",
+  "declared": 10,
+  "called": 1,
+  "missing_from_call": [
+   "in_ebx",
+   "in_ecx",
+   "in_edx",
+   "machine_edx",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ecx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1018c4d0",
+  "declared": 0,
+  "called": 1,
+  "missing_from_call": [],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10196770",
+  "declared": 12,
+  "called": 1,
+  "missing_from_call": [
+   "arg1",
+   "arg2",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_zf",
+   "machine_eax",
+   "machine_edx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101adc30",
+  "declared": 3,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "arg1",
+   "arg2"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101b5370",
+  "declared": 6,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "arg1",
+   "in_edx",
+   "machine_edx",
+   "out_eax",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101b7fd0",
+  "declared": 13,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101c3400",
+  "declared": 28,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_af",
+   "in_cf",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101d22d0",
+  "declared": 5,
+  "called": 2,
+  "missing_from_call": [
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "out_eax"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101dc880",
+  "declared": 10,
+  "called": 4,
+  "missing_from_call": [
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_zf"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "101ef0a0",
+  "declared": 27,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "machine_eax",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x4",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10200de0",
+  "declared": 33,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg5",
+   "arg2",
+   "arg3",
+   "in_af",
+   "in_cf",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "machine_ebp",
+   "machine_edi",
+   "machine_edx",
+   "out_af",
+   "out_cf",
+   "out_eax",
+   "out_ebp",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi",
+   "out_of",
+   "out_pf",
+   "out_sf",
+   "out_zf"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102203b0",
+  "declared": 27,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_fswx",
+   "in_zf",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1022aaa0",
+  "declared": 19,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_zf",
+   "machine_eax",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102364e0",
+  "declared": 29,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg2",
+   "in_af",
+   "in_cf",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x4",
+   "arg_0xc",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1024c730",
+  "declared": 22,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "in_zf",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "arg_0x4",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw",
+   "out_eax",
+   "out_ebx",
+   "out_ecx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102be224",
+  "declared": 11,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_edx",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c27b4",
+  "declared": 3,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c290f",
+  "declared": 3,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c2b2a",
+  "declared": 4,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "arg3"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c2c09",
+  "declared": 7,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_edx",
+   "machine_edx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c302d",
+  "declared": 7,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_edx",
+   "machine_edx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c3162",
+  "declared": 6,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_ecx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c36dc",
+  "declared": 19,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_eax",
+   "machine_ebx",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c8b4d",
+  "declared": 10,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg4",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_eax",
+   "in_edx",
+   "machine_eax",
+   "machine_edx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102c8c9a",
+  "declared": 3,
+  "called": 1,
+  "missing_from_call": [
+   "arg1",
+   "arg2",
+   "arg3"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102d602f",
+  "declared": 10,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "machine_edx",
+   "out_eax",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102d8765",
+  "declared": 2,
+  "called": 1,
+  "missing_from_call": [
+   "arg1",
+   "arg2"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102def93",
+  "declared": 3,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "in_fcw",
+   "out_fcw"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102e8fbc",
+  "declared": 5,
+  "called": 1,
+  "missing_from_call": [
+   "self",
+   "arg_0x4",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f00f4",
+  "declared": 11,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "arg3",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_edx",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f450c",
+  "declared": 4,
+  "called": 1,
+  "missing_from_call": [
+   "arg1",
+   "pnx_st",
+   "pnx_top",
+   "pnx_fcw"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f5574",
+  "declared": 22,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "in_df",
+   "in_eax",
+   "in_ebp",
+   "in_ebx",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_ebp",
+   "machine_ebx",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_ebp",
+   "out_ebx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f5825",
+  "declared": 15,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "in_eax",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_edi",
+   "machine_edx",
+   "machine_esi",
+   "out_eax",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f9228",
+  "declared": 13,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "eax",
+   "edx",
+   "in_af",
+   "in_cf",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "out_ebx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f983c",
+  "declared": 13,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "eax",
+   "ebx",
+   "in_ebp",
+   "in_ebx",
+   "in_edx",
+   "machine_ebp",
+   "machine_edx",
+   "arg_0x0",
+   "out_ebp",
+   "out_ebx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102f9f0e",
+  "declared": 13,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "in_ebp",
+   "in_ebx",
+   "machine_ebp",
+   "arg_0x0",
+   "out_ebp",
+   "out_ebx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102fad98",
+  "declared": 13,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "eax",
+   "edx",
+   "in_af",
+   "in_cf",
+   "in_of",
+   "in_pf",
+   "in_sf",
+   "in_zf",
+   "out_ebx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102fb844",
+  "declared": 7,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg1",
+   "arg2",
+   "eax",
+   "edx",
+   "out_ebx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102fc711",
+  "declared": 13,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "arg2",
+   "eax",
+   "edx",
+   "in_ebx",
+   "in_ecx",
+   "in_esi",
+   "out_ebx",
+   "out_ecx",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "102ff43e",
+  "declared": 8,
+  "called": 1,
+  "missing_from_call": [
+   "arg4",
+   "arg1",
+   "arg2",
+   "arg3",
+   "eax",
+   "ecx",
+   "edx",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1030280a",
+  "declared": 4,
+  "called": 1,
+  "missing_from_call": [
+   "arg1",
+   "arg2",
+   "eax",
+   "ecx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10306a51",
+  "declared": 12,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "in_esi",
+   "machine_eax",
+   "machine_edx",
+   "out_edi",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "103090db",
+  "declared": 9,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "arg2",
+   "eax",
+   "ebp",
+   "in_ebp",
+   "in_ebx",
+   "machine_ebx",
+   "out_ebp",
+   "out_ebx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1030a81b",
+  "declared": 12,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "in_eax",
+   "in_ebx",
+   "in_ecx",
+   "in_edx",
+   "in_esi",
+   "machine_eax",
+   "machine_esi",
+   "out_ebx",
+   "out_edx",
+   "out_esi"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "1031489d",
+  "declared": 10,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "in_eax",
+   "in_ecx",
+   "in_edx",
+   "machine_eax",
+   "machine_edx",
+   "out_eax",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ },
+ {
+  "entry": "10315a44",
+  "declared": 11,
+  "called": 1,
+  "missing_from_call": [
+   "pnx_entry",
+   "self",
+   "arg1",
+   "in_cf",
+   "in_eax",
+   "in_ecx",
+   "in_edi",
+   "in_edx",
+   "machine_edx",
+   "out_edi",
+   "out_edx"
+  ],
+  "extra_in_call": [
+   "g"
+  ],
+  "tier": null,
+  "why": null
+ }
+]

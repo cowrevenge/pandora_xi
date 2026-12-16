@@ -1,0 +1,26 @@
+Pass 203 rule: our unit must not take the name the shim's entry needs (84 rows cannot be judged)
+
+The pass-202 instrument reported 92 rows whose shim call and unit declaration differ in LENGTH (a different
+question from the order bug, deliberately not mixed with it). build/arity203.py and build/aritycause203.py show
+84 of them are one cause: the shim defines the vendor lift's own function name (`orig_fn`) as its `Guest*` entry,
+because the vendor adapter block we emit into the shim calls it by exactly that name - and when our unit is named
+from that same symbol, the judge's translation unit holds two definitions of one name with two signatures. That
+is C2084 / C2197 'too many arguments': 4 of the rows are filed nocompile and 87 of the 92 have never reached a
+verdict on the counted judge. None of them is gold, so it is a pure-upside lane.
+
+Example, 1002ac60:
+    unit defines  LookAt_8KzObjectFPfP6KzElemi(pnx_entry, self, arg1, ... 28 params)
+    shim  defines void LookAt_8KzObjectFPfP6KzElemi(Guest* g)     <- the adapter calls THIS one
+
+The rule renames OUR function (suffix `_native`) and leaves the vendor's entry alone, so the adapter text stays
+byte-identical and the shim's `Guest*` function is the only definition of `orig_fn`. Fail closed by shape: it
+fires only when the two names are equal, and PNX_NAMECOLLIDE203=0 restores today's naming word for word. The
+header, stem, registry record and every caller follow through the release's caller closure.
+
+Seven arms, gated in process with OFF from `git show HEAD:tools/nativeize.py` as a second module: population 60/60
+collisions removed; attributable 40/40 reproduce the collision with the rule off; shape 0 bodies changed (the
+rule renames, it does not rewrite); predicate a non-colliding row keeps its name and the switch-off text equals
+HEAD; can-fail 0 of 150 outside rows moved; no-drift 0 gold rows in the collision set and 0 of 120 gold rows
+moved; compile 30/30 at x64 and x86.
+
+Not yet released: the 84 rows must be re-rendered so the renamed units and their callers agree.

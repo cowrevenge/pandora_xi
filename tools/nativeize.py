@@ -8713,6 +8713,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         fname = '%s_%s' % (cls_name, tail_name)
     if not fname or fname[0].isdigit():
         fname = 'fn_' + fname
+    # PASS 203: the shim defines the vendor lift's own function name (`orig_fn`) as its Guest* entry, because
+    # the vendor adapter block we emit into the shim calls it by exactly that name. When our unit ends up with
+    # the SAME name - which happens when the lift names its function after the symbol rather than
+    # cow_lift_<entry> and no oracle name is available - the judge's translation unit gets two definitions of
+    # one name with different signatures (C2084 / C2197 'too many arguments'), and 84 of the 92 `arity` rows
+    # have never reached a verdict for it. Namespace OUR function and leave the vendor's entry alone, so the
+    # adapter text stays byte-identical and the shim's Guest* function is the only definition of orig_fn.
+    if (os.environ.get('PNX_NAMECOLLIDE203', '1').strip().lower()
+            not in ('0', 'off', 'no', 'false')
+            and orig_fn and fname == orig_fn):
+        fname = '%s_native' % fname
     # --- a pointer that lands in an integer context is the pointer-width hazard itself: cast at
     # the point of the mix and record it, rather than letting the compiler be the one to notice.
     ptr_names = set(ptr_locals) | set(ptr_params)
