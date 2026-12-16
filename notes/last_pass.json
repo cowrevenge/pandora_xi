@@ -7,31 +7,29 @@
   "dll": "LINKED (28,516 objects)",
   "x64_errors": 1,
   "ptrw_warnings": 0,
-  "x86_errors": 1,
-  "units_on_disk": 21280
+  "x86_errors": 1
  },
- "class": "pass 207: Phase 3 on the `eax` first-mismatch group found a width bug in the station - an image global was read and written 4 bytes wide whatever the guest used - and fixed it as a generator rule with the seven-arm control. 1,294 installed units released.",
+ "class": "pass 208: finished pass 207 so the tree builds with 0 x64 and 0 x86 errors, and rebuilt the status board to recount every number from the tree this run.",
  "commit": "a02cab4f",
  "gold_delta": 0,
- "group": "Phase 3 group = `eax` as the first mismatch: 102 failed units (makes_calls 51, pnx_frame 28, x87 23), the largest group left after the fault family was walled in pass 206. Its smallest clean row 0x100059c0 (706 bytes, blocks=21/21, clean=1989/2000) named the mechanism.",
+ "group": "not a Phase-3 group. Two blocking items from the goal: (1) the last x64/x86 compile error, free/D3DX_png_read_row_102ef619.c, a station-refused row whose callee had legitimately widened; (2) the status board, which was still printing the pass-185 sidecar for raw-address sites, raw-call units, fixed-offset sites and the whole pass-rate-by-kind block.",
  "measured": {
-  "pass207_census": "build/mkpool207.py over the 21,505 vendor lifts: image-global accesses by width are rd32 37,026 / rdf32 10,547 / wr32 5,394 / rd8 3,015 / rd16 1,060 / wr8 1,121 / rdf64 704 / wr16 314 / wrf32 357 / rdf80 17. 1,093 rows read a byte or half word at the image and 501 wrote one, all done as 4-byte accesses today; 1,294 installed. A narrow WRITE is the worse half: four bytes stored where the guest stored one. Verified against the tree: 0 installed units spell a narrow XI_GLOBAL, so this was not partly fixed already.",
-  "pass207_arms": "Seven arms PASS (build/control_narrowglobal207.py, both ways in one process): population 34/40 narrowed with the rule and 39/40 only uint32_t without it; attributable 0/200 outside rows moved; shape 12 converted rows, only XI_GLOBAL lines moved, all classify-clean; predicate 12 rd32-only rows moved 0 times and the known-answer row gives XI_GLOBAL(uint8_t, 0x10455c35u); no-drift 80 judged-gold rows outside the family 0 moved, 6 judged-gold rows inside listed for mandatory re-judging; compile 25/25 ok at x64 AND x86 on the release gate shape.",
-  "pass207_instrument_lessons": "Two instruments were wrong before they were right. (1) deref() is NESTED at indent 4 inside transpile, so \"module level\" insertion above it landed inside a function body and broke the import - build/wherederef207.py now answers the indentation question first, and the map sits beside OPW/READ_OPS so the control asks the station's own pattern. (2) The patch script ran py_compile BEFORE the write and reported clean on a broken file; it now writes, compiles what is on disk, imports the station and asserts the new constant - which immediately caught a `return a, b` split across lines with no open bracket and restored the file.",
-  "pass207_release": "1,294 installed family rows released via build/ent207.json through the pass-206 release path. The rule changes bodies, not signatures, so callers cannot be affected; the proof is the trusted cross-unit build and the re-judge, where the 6 gold rows must stay gold."
+  "pass208_tree": "build/whole188.py: x64 ok 21,280 fail 0, x86 ok 21,280 fail 0, unmeasured 0, pointer-width 0 - the first time this tree has had no compile error at either width. Nine rows are pinned to older commits (100731b0, 10073430, 10118260, 10125360, 10129d90, 1015ef60, 1015fa00, 102f1b36, 102f7e44); none of them has a verdict in either store, so the judged-gold number is untouched.",
+  "pass208_closure": "Freezing 102f7e44 fixed 102ef619 and immediately made 102f7e44 fail against its own callee D3DX_png_init_read_transformations (supplies 22, header declares 23) - a frozen row makes its HEAD text load-bearing, so the closure has to be computed. One further link closed it: 1 edge, frozen set 9, then no more edges. 51 callers re-rendered against the restored headers with the frozen set excluded by construction.",
+  "pass208_board": "The board was printing 16,515 raw-address sites from build/board185.json (a pass-185 snapshot) while the tree had moved on by two releases. It now walks the unit texts each run and prints the definition beside the number. Two of my own instruments were wrong before they were right: the WALL count (counting only \"GROUP\" headings reported 1 where notes/WALL.md holds 2) and the last-pass number (the record said 205 under a class string describing pass 207), both fixed with the definition written next to the code."
  },
  "native_delta": 0,
  "next": "(1) Make the release caller closure iterate to a fixed point for HEADER changes (the reopen condition), then land the pass-205 rule (already written and controlled). (2) Keep the standing drain running - the biggest lever on judged gold. (3) pnx_frame x fault fix 2 is the seam-answered esp/return discipline named in pass 204. (4) Phase 2 raw-call targets, 0x10152ef0 (1,129) first. (5) Phase 1 stub fidelity 101cc4c0. (6) Phase 4 after Phase 3.",
- "pass": 205,
+ "pass": 208,
  "recorded_at": "2026-12-15 14:59 JST",
  "recorded_at_commit": "7ad6c22d",
  "rows_asked": 64,
- "rule": "tools/nativeize.py build/patch_narrowglobal207.py: deref() COW_IMG branch hardcoded t = uint32_t while `op` was in scope. Now NARROW_GLOBAL_OPS207 = {rd8,rd16,wr8,wr16} picks uint8_t/uint16_t; rd32/wr32 and every float op keep uint32_t byte for byte (fail closed), and PNX_NARROWGLOBAL207=0 restores the old text. The emitted claim names the width. Precedent in the same function: the pass-161 negative-offset branch already takes its type from the access width.",
+ "rule": "no station rule. Two instruments: build/freeclose208.py computes the frozen closure to a fixed point (the text that must compile is the text on disk; the test is the one clang asks, supplied < declared; to freeze means restoring files AND registry record from the newest commit whose published header declared the arity the caller needs, never a hand-edit), and tools/status.py now recounts everything - _sidecar() reads the tree and the verdict stores instead of build/board185.json, unmeasurable numbers print NOT MEASURED, the WALL count is stated as level-2 headings, and Last pass names the pass number and the commit it was recorded at.",
  "units_released": 0,
  "withdrawn": 0,
  "x64_after": 0,
  "x64_before": 0,
  "base_commit": "7065fc50",
- "sha": "16fc17ef",
+ "sha": "b3d740d9",
  "wall_groups": 1
 }

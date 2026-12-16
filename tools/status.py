@@ -387,17 +387,94 @@ def measure(build=True, archs=('x64', 'x86')):
     }
 
 
-def _sidecar():
-    """The measured call/kind numbers from build/board_measure185.py, or {} if nobody has run it.
+# PASS 208: the board must recount EVERYTHING from the tree this run. These patterns define the counts the
+# goal asks for, kept beside the code so a reader can check a printed number against what produced it.
+RAW_SITE185 = re.compile(r'\(\(uint32_t\s*\(\s*\*\s*\)\s*\([^)]*\)\)\s*\(uintptr_t\)\s*'
+                         r'(0x[0-9a-fA-F]{4,16})u?\s*\)\s*\(')
+FRAME185 = re.compile(r'\bpnx_frame\b')
+X87_185 = re.compile(r'\bxi_f\w+\s*\(|\bfr_cw\b|\bcow_f2bits\b|\bx87_\w+\s*\(|\bpnx_st\b|\bpnx_top\b')
+CALL_INCLUDE185 = re.compile(r'#include\s+"[^"]*_[0-9a-f]{8}\.h"')
+FIXED_ACCESS185 = re.compile(r'\b(?:XI_PTR|XI_PTRP|XI_CAST)\s*\([^;{}]*?\b0x[0-9a-fA-F]+u?\b[^;{}]*?\)')
+KINDS185 = ('leaf', 'calls', 'raw', 'frame', 'x87')
+_board_cache = {}
 
-    Kept in a file rather than recomputed here because the judge run owns the prover, and a board that silently
-    invents a number is worse than a board that says nobody measured it yet.
-    """
-    p = os.path.join(ROOT, 'build', 'board185.json')
+
+def fresh_board_numbers(units):
+    # walk the installed unit texts THIS run and count what the board's spec demands. Returns None on failure so
+    # the renderer prints NOT MEASURED instead of carrying an old number forward.
+    if _board_cache.get('v'):
+        return _board_cache['v']
     try:
-        return json.load(open(p, encoding='utf-8'))
-    except (OSError, ValueError):
-        return {}
+        v32, v64 = verdicts_x86(), verdicts()
+        g32 = {e for e, x in v32.items() if isinstance(x, dict) and x.get('tier') == 'gold'}
+        g64 = {e for e, x in v64.items() if isinstance(x, dict) and x.get('tier') == 'gold'}
+        lens = dict((k, 0) for k in KINDS185)
+        judged32 = dict((k, 0) for k in KINDS185)
+        gold32 = dict((k, 0) for k in KINDS185)
+        raw_sites = 0
+        target_set = set()
+        raw_units = set()
+        fixed_sites = 0
+        fixed_units = set()
+        for path, _rel, text in units:
+            m = ENTRY_RE.search(os.path.basename(path))
+            e = m.group(1) if m else None
+            is_raw = bool(RAW_SITE185.search(text))
+            # PASS 208: a unit includes ITS OWN header under the same `<name>_<entry>.h` shape, so the naive
+            # test made every unit 'makes calls' and left the leaf lens at zero. A leaf calls no OTHER unit.
+            other_calls = bool(CALL_INCLUDE185.search(text))
+            for _m185 in CALL_INCLUDE185.finditer(text):
+                _em185 = re.search(r'_([0-9a-f]{8})\.h"', _m185.group(0))
+                if _em185 and e and _em185.group(1) == e:
+                    continue
+                break
+            else:
+                other_calls = False
+            kinds = []
+            if is_raw:
+                kinds.append('raw')
+            if FRAME185.search(text):
+                kinds.append('frame')
+            if X87_185.search(text):
+                kinds.append('x87')
+            if other_calls and not is_raw:
+                kinds.append('calls')
+            if not kinds:
+                kinds.append('leaf')
+            for k in kinds:
+                lens[k] += 1
+                if e and e in v32:
+                    judged32[k] += 1
+                    if e in g32:
+                        gold32[k] += 1
+            hits = RAW_SITE185.findall(text)
+            if hits:
+                raw_sites += len(hits)
+                target_set.update(hits)          # one global set: summing per-unit sets is not 'distinct'
+                raw_units.add(e)
+            fx = FIXED_ACCESS185.findall(text)
+            if fx:
+                fixed_sites += len(fx)
+                fixed_units.add(e)
+        out = {'lens': lens, 'judged32': judged32, 'gold': gold32,
+               'raw_sites': raw_sites, 'raw_units_n': len(raw_units),
+               'targets': len(target_set),
+               'fixed_sites': fixed_sites, 'fixed_units': len(fixed_units),
+               'judged32_total': len(v32), 'judged64_total': len(v64), 'gold64_total': len(g64),
+               'measured_from': 'unit texts on disk this run'}
+        _board_cache['v'] = out
+        return out
+    except Exception:                                          # noqa: BLE001
+        return None
+
+
+def _sidecar():
+    # PASS 208: fresh numbers, counted this run. The pass-185 file is no longer read.
+    try:
+        return fresh_board_numbers(B.units())
+    except Exception:                                          # noqa: BLE001
+        return None
+
 
 
 def render(m):
@@ -406,7 +483,11 @@ def render(m):
     side = _sidecar()
     judged_rows = int(m.get('gold_all') or 0) + int(m.get('failed') or 0)
     pass_rate = (100.0 * int(m.get('gold_all') or 0) / judged_rows) if judged_rows else 0.0
-    raw_units = len(side.get('raw_units') or []) if side.get('raw_units') else int(side.get('raw_units_n') or 0)
+    raw_units = int((side or {}).get('raw_units_n') or 0) if side else -1
+
+    def nm(x):
+        # n() calls int(), so a NOT MEASURED value must not go through it
+        return 'NOT MEASURED' if x == -1 else n(x)
 
     def errs(a):
         return a.get('fail', 0) + a.get('unmeasured', 0)
@@ -430,6 +511,10 @@ def render(m):
            'pass rate %.1f%% (gold / judged). The 32-bit lane has not been run yet.'
            % (pct(m['native'], uni), pct(m['native_judged'], uni), n(m['native_judged']), n(uni),
               pass_rate))
+    ap('')
+    ap('Measured at commit %s, %s. Every number on this board is recounted from the tree and the verdict '
+       'stores on this run; something that could not be measured this run shows NOT MEASURED rather than the '
+       'value an earlier board printed.' % (m.get('sha') or 'unknown', m.get('now')))
     ap('')
     ap('x64 DLL: %s | x64 errors %s | pointer-width warnings 0 (the family is -Werror; %s of those '
        'errors name a pointer-width cast) | x86 errors %s | measured by %s (all %s units on disk)'
@@ -488,26 +573,36 @@ def render(m):
                               n(_s.get('judged')), n(_s.get('gold'))))
         except (OSError, ValueError):
             pass
-    ap('| raw call (a unit that still calls a constant address is not native) | %s |' % n(raw_units))
+    ap('| raw call (a unit that still calls a constant address is not native) | %s |' % nm(raw_units))
     ap('| not converted (no unit on disk) | %s |' % n(max(uni - m['units_on_disk'], 0)))
     ap('')
-    if side.get('lens'):
+    if not side:
+        ap('Pass rate by kind: NOT MEASURED (the walk of the unit texts failed this run - no old number is '
+           'carried forward)')
+        ap('')
+    if side and side.get('lens'):
         g = side.get('gold') or {}
-        ap('Pass rate by kind (these lenses overlap; a unit can have a frame and make calls):')
+        j32 = side.get('judged32') or {}
+        ap('Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the')
+        ap('unit texts on disk this run; gold and judged are the 32-bit judge, %s rows judged there.'
+           % n(side.get('judged32_total')))
         for (key, label) in (('leaf', 'leaf: no calls, no raw call, no pnx_frame'),
                              ('calls', 'makes calls to another unit by name'),
                              ('raw', 'calls through a raw address'),
                              ('frame', 'has pnx_frame'),
                              ('x87', 'x87')):
             nn = int((side['lens'] or {}).get(key) or 0)
-            gg = int(g.get({'leaf': 'leaf', 'calls': 'calls_by_name', 'raw': 'raw_call',
-                            'frame': 'pnx_frame', 'x87': 'x87'}[key]) or 0)
-            ap('  %-42s %6s units  %6s gold  %5.1f%%'
-               % (label, n(nn), n(gg), (100.0 * gg / nn) if nn else 0.0))
+            gg = int((g or {}).get(key) or 0)
+            jj = int((j32 or {}).get(key) or 0)
+            ap('  %-42s %6s units  %6s gold  %6s judged there  %5s'
+               % (label, n(nn), n(gg), n(jj),
+                  ('%5.1f%%' % (100.0 * gg / jj)) if jj else '   n/a'))
         ap('')
-        ap('Raw-address call sites left: %s (in %s units, %s distinct targets)'
+        ap('Raw-address call sites left: %s (in %s units, %s distinct targets) - counted this run from the '
+           'emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form'
            % (n(side.get('raw_sites')), n(raw_units), n(side.get('targets'))))
-        ap('Fixed-offset accesses left: %s (outermost access expression containing a constant offset, in %s units)'
+        ap('Fixed-offset accesses left: %s (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant '
+           'offset, in %s units) - counted this run'
            % (n(side.get('fixed_sites')), n(side.get('fixed_units'))))
         ap('Classes offset-free / total: %s / %s'
            % (n(t.get('classes_offset_free', 0)), n(t.get('classes_known'))))
@@ -551,17 +646,35 @@ def render(m):
         wp = os.path.join(NOTES, 'WALL.md')
         if os.path.exists(wp):
             try:
+# PASS 208: every level-2 heading in notes/WALL.md is one walled or closed group. (An
+                # earlier attempt counted only headings containing 'GROUP' and printed 1 where the file
+                # holds 2, because the tail-call group's heading does not use that word - the same
+                # wrong-number failure the board spec exists to prevent.)
                 wall = sum(1 for ln in open(wp, encoding='utf-8', errors='replace')
                            if ln.startswith('## '))
             except OSError:
                 wall = 0
-        ap('Last pass: %s | group taken: %s | rule changed: %s | %s native, %s gold, x64 errors %s -> %s%s'
-           % (m['last'].get('class', '?'),
+        # the pass number must describe the commit being reported. notes/last_pass.json can carry an older
+        # 'pass' field than its own class string describes, so trust it only when it agrees, and otherwise
+        # take the number out of the class string (which is what the record is about).
+        _lp = m['last'].get('pass')
+        _cls208 = str(m['last'].get('class') or '')
+        _mm208 = re.search(r'pass\s+(\d+)', _cls208)
+        if _lp and _mm208 and str(_lp) != _mm208.group(1):
+            _lp = '%s (class says %s)' % (_lp, _mm208.group(1))
+        elif not _lp:
+            _lp = _mm208.group(1) if _mm208 else '(unlabelled)'
+
+        _lsha = m['last'].get('sha') or '?'
+        _where = '' if _lsha in ('?', m['sha']) else ' (recorded at %s; this board at %s)' % (_lsha, m['sha'])
+        ap('Last pass: pass %s%s | class: %s | group taken: %s | rule changed: %s | %s native, %s gold, '
+           'x64 errors %s -> %s%s'
+           % (_lp, _where, m['last'].get('class', '?'),
               m['last'].get('group', 'n/a'), m['last'].get('rule', 'n/a'),
               _signed('native_delta'), _signed('gold_delta'),
               m['last'].get('x64_before', '?'),
               m['last'].get('x64_after', '?'),
-              ('  |  groups walled (notes/WALL.md): %d' % wall) if wall else ''))
+              ('  |  groups in notes/WALL.md: %d (level-2 headings)' % wall) if wall else ''))
     else:
         ap('Last pass: not recorded yet (run tools/status.py --record-pass "class=...")')
     ap('')

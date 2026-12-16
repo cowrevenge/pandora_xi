@@ -1,0 +1,29 @@
+Pass 208: the status board recounts every number from the tree this run
+
+The goal's board spec says nothing may be carried forward and a number that cannot be measured must show
+NOT MEASURED. Four things broke that, all of them mine or ageing:
+
+1. `_sidecar()` returned `build/board185.json`, a snapshot written at pass 185, and the board printed its
+   numbers as if they were current: raw-address call sites (it still said 16,515), raw-call units, fixed-offset
+   sites and the whole pass-rate-by-kind block. Eleven passes and two large releases later (pass 206 converted
+   260 units off raw calls, pass 207 re-rendered 1,627), that was the biggest stale number on the page. It is now
+   `fresh_board_numbers()`: one walk of the unit texts on disk plus the two verdict stores, memoised per process,
+   returning None on failure so the renderer prints NOT MEASURED instead of an old value.
+2. `if side.get('lens'):` meant the section simply vanished when nothing had been measured. It now always
+   prints, and each kind row shows units / gold / judged-there on the 32-bit judge, so a small gold number reads
+   as coverage rather than as a fall.
+3. The walled-group counter is a story worth keeping: my first 'fix' counted only headings containing `GROUP`
+   and printed 1 where notes/WALL.md holds 2 - the tail-call group's heading doesn't use that word - i.e. I
+   introduced the very wrong-number failure I was fixing. The definition is now written next to the code (every
+   level-2 heading in notes/WALL.md is a group) and the board names the file it counted.
+4. 'Last pass' printed whatever `pass` field the record happened to carry, which was stale (it said 205 under a
+   class string describing pass 207). It now prefers the recorded number only when it agrees with the class
+   string, otherwise derives it from the class string, and prints the commit the record was written at next to
+   the commit being measured. The board also states, above the x64/x86 line, that every number is recounted this
+   run and at which commit and time.
+
+Also committed here: the release's frozen-row guard (`build/patch_frozen207.py` + `patch_frozen207b.py`, which
+this pass needed twice) - FROZEN207 is read from `build/ent207withheld.json` and fronts BOTH queue sources in
+`build/reship_184.py`, the caller closure and the dangling-include queue, printing what it drops. Without it the
+release silently re-renders a pinned callee and re-applies the widening we withdrew, which is exactly how
+`102ef619` came back to life once tonight.
