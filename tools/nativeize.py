@@ -8731,6 +8731,24 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         fname = '%s_%s' % (cls_name, tail_name)
     if not fname or fname[0].isdigit():
         fname = 'fn_' + fname
+    # PASS 206: a RE-RENDER must not rename an installed unit. The name is identity here: callers
+    # `#include "<name>_<entry>.h"` and call `<name>`, and the release cannot re-render a row the station
+    # REFUSES, so a callee that renames under a refused caller breaks the whole-tree build (measured this
+    # pass: converting 0x1000d380 / 0x1000d630 off raw calls re-derived their names through the class-prefix
+    # rule into CEnv_CEnv_ctor / CEnv_CEnv_UpdateStereoMode and left three refused callers with
+    # 'CEnv_ctor_1000d380.h' file not found). The name the entry ALREADY publishes is the answer - this same
+    # station produced it and it was compile-gated when written. Require the record to be self-consistent
+    # (header == '<name>_<entry>.h') and fail closed to the derivation above whenever it is unusable.
+    if os.environ.get('PNX_NAMESTABLE206', '1').strip().lower() not in ('0', 'off', 'no', 'false'):
+        _rec206 = ((registry or {}).get(entry) or {}) if isinstance(registry, dict) else {}
+        _sticky206 = (_rec206.get('name') or '').strip() if isinstance(_rec206, dict) else ''
+        if (_sticky206 and _sticky206 != orig_fn
+                and re.match(r'^[A-Za-z_][A-Za-z0-9_]*$', _sticky206)
+                and _sticky206 not in C_KEYWORDS
+                and not _sticky206.startswith('_')
+                and not _is_crt_name(_sticky206)
+                and _rec206.get('header') == '%s_%s.h' % (_sticky206, entry)):
+            fname = _sticky206
     # PASS 203: the shim defines the vendor lift's own function name (`orig_fn`) as its Guest* entry, because
     # the vendor adapter block we emit into the shim calls it by exactly that name. When our unit ends up with
     # the SAME name - which happens when the lift names its function after the symbol rather than

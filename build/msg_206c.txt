@@ -1,0 +1,36 @@
+Pass 206 rule: a re-render must not rename an installed unit (sticky naming)
+
+The release broke the whole-tree build in five rows, and the mechanism was not the raw-call rule - it was NAME
+CHURN. The name is identity here: callers `#include "<name>_<entry>.h"` and call `<name>`. Converting
+0x1000d380 / 0x1000d630 off their raw calls re-derived their names through the class-prefix rule at the naming
+site into CEnv_CEnv_ctor / CEnv_CEnv_UpdateStereoMode, deleting the headers their callers include - and those
+callers are station-REFUSED, so the release's caller closure could not re-render them. Two of the five failures
+were exactly that ('CEnv_ctor_1000d380.h' file not found, 'CEnv_UpdateStereoMode_1000d630.h' file not found).
+
+The derivation is not wrong in general (the tree already carries doubled names such as
+CEnv_CEnv_IsStereoMode_1000d660); what is wrong is that it is not STABLE. RULE: if the entry already publishes a
+name in the registry and that record is self-consistent (`header == '<name>_<entry>.h'`), reuse it instead of
+re-deriving. Fail closed to today's derivation whenever the sticky name is unusable - not an identifier, a C
+keyword, CRT-reserved, leading underscore, or equal to `orig_fn` (so pass 203's collision rename can still act).
+PNX_NAMESTABLE206=0 restores the previous behaviour word for word.
+
+CONTROL build/control_namestable206.py, VERDICT PASS, all arms ask the station (never a re-implementation):
+  1 population  1000d380: ON -> 'CEnv_ctor' (the published name), OFF -> 'CEnv_CEnv_ctor' (reproduces the
+                  churn, so the rule is what fixes it); 1000d630 the same way
+  2 predicate   with NO registry record both rows fall through to the derivation (the rule can say NO), and a
+                  record whose header disagrees with its name is refused
+  4 can-fail    150 rows outside the family render with identical names OFF vs ON
+  5 no-drift    120 installed rows whose record is consistent: 0 move with the rule, 0 lose the published name
+
+OUTCOME after restoring the three broken callees to HEAD (build/restore206.py: it deletes what the release
+wrote, `git checkout HEAD` the HEAD files, and copies the HEAD registry record verbatim - no hand-edited unit)
+and re-rendering 19 rows: both CEnv callees keep their raw-call CONVERSION (no `(uintptr_t)0x...` left) under
+their original names, and the restoration also UNBLOCKED three rows that had refused ('callee 0x1000d380
+reads/writes machine registers') because they were reading the release's new registry record - they now render
+and ship. build/whole188.py: x64 ok 21,279 fail 1, x86 ok 21,279 fail 1, pointer-width 0 - back to the single
+known error (free/D3DX_png_read_row_102ef619.c, recorded).
+
+notes/BLOCKED.csv gains three rows with their exact station refusals: 100182e0 (XiErrDispose kept at HEAD - the
+correct Phase-2 form widens it 4 -> 8 declared inputs, but its caller 100fa180 is refused by the guest-plumbing
+lane, so the callee cannot widen), 100fa180 and 10011a00 (both 'guest plumbing left after rewrite: vendor helper
+call (not modelled)').
