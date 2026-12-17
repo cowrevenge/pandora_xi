@@ -10,8 +10,8 @@ void static_init_MathVector_ReturnThis_stub(uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (MathVector_ReturnThis_on_static_object_a(0u, 0u), 0u);
-    pnx_tail_10010350_10010330((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (MathVector_ReturnThis_on_static_object_a(in_eax, in_edx), 0u);
+    pnx_tail_10010350_10010330((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

@@ -13,13 +13,13 @@ void game_in_file_sqimImage(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx,
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((*(uint32_t *)((char *)(param_1) + 40u)) != 0) && (((*(uint8_t *)((char *)(param_1) + 20u)) & 1) == 0)) {
-        sqMemFree(in_eax, 272350320u, 40u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree(in_eax, 272350320u, 40u, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((*(uint32_t *)((char *)(param_1) + 56u)) != 0) {
-        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 56u))), 0x103bbc70u, 0x2a, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 56u))), 0x103bbc70u, 0x2a, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((*(uint32_t *)((char *)(param_1) + 24u)) != 0) {
-        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 24u))), 0x103bbc70u, 0x2c, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 24u))), 0x103bbc70u, 0x2c, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

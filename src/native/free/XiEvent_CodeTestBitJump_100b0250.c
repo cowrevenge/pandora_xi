@@ -3,18 +3,24 @@
 #include "XiEvent_CodeTestBitJump_100b0250.h"
 #include "XiEvent_eventgetcode_100afa90.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "getworkofs_7XiEventFii_native_100af4c0.h"
 
-void XiEvent_CodeTestBitJump(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void XiEvent_CodeTestBitJump(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
     int iVar2;
     uint32_t uVar3;
-    iVar2 = (XiEvent_getwork(3u, 0u, 0u, 0u), 0u);
-      uVar3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af4c0u)(1, iVar2 >> 5);
+    iVar2 = (XiEvent_getwork(3u, in_eax, param_1, in_edx), 0u);
+      uVar3 = getworkofs_7XiEventFii_native(0u, XI_CAST(unsigned char *, 0u), param_1, 1, iVar2 >> 5, in_edx, in_esi, in_edx, in_esi, 1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       if ((1 << ((uint8_t)iVar2 & 0x1f) & uVar3) == 0) {
         uVar1 = (XiEvent_eventgetcode(XI_CAST(uint32_t *, param_1), 5u, &pnx_callee_eax), 0u);
         xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(uVar1));

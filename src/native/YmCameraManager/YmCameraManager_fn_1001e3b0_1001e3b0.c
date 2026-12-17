@@ -11,7 +11,7 @@ void YmCameraManager_fn_1001e3b0(uint32_t param_1, uint32_t param_2, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, in_eax), in_ecx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, in_eax), in_ecx, param_2, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

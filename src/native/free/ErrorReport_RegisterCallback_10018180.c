@@ -22,7 +22,7 @@ void ErrorReport_RegisterCallback(uint32_t param_1, uint32_t in_cf, uint32_t in_
         XI_GLOBAL(uint32_t, 0x10456c14u) = (uint32_t)(param_1);
 ;
       }
-      iVar1 = ErrorReport_alloc_callback_node(XI_CAST(unsigned char *, in_ecx), param_1, 0x10018280u, (XI_GLOBAL(uint32_t, 0x10456c14u)), 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      iVar1 = ErrorReport_alloc_callback_node(XI_CAST(unsigned char *, in_ecx), param_1, 0x10018280u, (XI_GLOBAL(uint32_t, 0x10456c14u)), in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 < 1) {
         (pol_error_message_show_ok_menu(0u, XI_CAST(unsigned char *, 0u), in_ecx, param_1, 0, in_cf, in_df, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         return;

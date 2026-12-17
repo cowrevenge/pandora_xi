@@ -10,7 +10,7 @@ void XiSkeletonActor_CXiSkeletonActor_GetTableOrDefault(uint32_t param_1, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
-    puVar1 = (uint32_t)CXiSkeletonActor_GetTableEntryByModelKind(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_edx);
+    puVar1 = (uint32_t)CXiSkeletonActor_GetTableEntryByModelKind(XI_CAST(unsigned char *, in_ecx), in_edx, in_edx, &pnx_callee_edx);
       if (puVar1 == (uint32_t)0x0) {
         if ((param_1 != 0) && (param_1 == 1)) {
           *out_eax = (uint32_t)((uint32_t)0x0); return;

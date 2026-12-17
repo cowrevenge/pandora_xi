@@ -14,8 +14,8 @@ void XiBootInitialize_create_acquaintance_container_step_ClearBufferA(uint32_t p
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      (TextInputFiles_ClearBufferA(param_1, 0u, 0u), 0u);
-      (TextInputFiles_ClearBufferB(in_esi, 0u, 0u), 0u);
+      (TextInputFiles_ClearBufferA(param_1, 0u, in_edx), 0u);
+      (TextInputFiles_ClearBufferB(in_esi, 0u, in_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

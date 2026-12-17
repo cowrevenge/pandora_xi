@@ -17,26 +17,26 @@ void XiZone_Open_inner_step_inner_step(uint32_t param_1, uint32_t param_2, uint3
         xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
         puVar2 = puVar2 + 4u * (uint32_t)(1);
       }
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x656e6966, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x796e7573, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x646f6c63, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x7473696d, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x77797264, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x74616568, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6e696172, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6c617173, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x74737564, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x646e6173, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x646e6977, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6d6f7473, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x776f6e73, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x7a696c62, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x72646874, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x746c6f62, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x61727561, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x7467696c, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x64676f66, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6b726164, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x656e6966, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x796e7573, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x646f6c63, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x7473696d, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x77797264, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x74616568, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6e696172, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6c617173, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x74737564, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x646e6173, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x646e6977, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6d6f7473, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x776f6e73, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x7a696c62, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x72646874, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x746c6f62, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x61727561, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x7467696c, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x64676f66, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (DmsgTextSubA_do_SqsSePlay(XI_CAST(unsigned char *, param_1), 0x6b726164, param_2, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

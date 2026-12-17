@@ -13,7 +13,7 @@ void KzObject_KzObject_call_helper_for_XiSkeletonActor_SetAttack(uint32_t param_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KzMotionQueList_KzMotionQueList_remove_by_id(XI_CAST(struct KzMotionQueList *, in_ecx), in_eax, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    (KzMotionQueList_KzMotionQueList_remove_by_id(XI_CAST(struct KzMotionQueList *, in_ecx), in_eax, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

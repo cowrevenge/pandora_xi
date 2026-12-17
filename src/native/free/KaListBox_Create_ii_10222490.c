@@ -11,7 +11,7 @@ void KaListBox_Create_ii(uint32_t *param_1, uint32_t param_2, uint32_t param_3, 
 
     if (((-1 < param_5) && (((int32_t)(param_5) < (int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 68u)))))) &&
          ((int32_t)(*(uint32_t *)((char *)(param_1) + 32u)) + param_5 * 8 != 0)) {
-        (KaLBoxItem_Draw(XI_CAST(uint32_t *, in_ecx), param_3, param_4, param_6, 0u, 0u), 0u);
+        (KaLBoxItem_Draw(XI_CAST(uint32_t *, in_ecx), param_3, param_4, param_6, in_ecx, in_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

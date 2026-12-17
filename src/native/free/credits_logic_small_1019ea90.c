@@ -13,7 +13,7 @@ void credits_logic_small(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, ui
 
     (credits_store_members_indirect(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
       if ((*(uint32_t *)((char *)(param_1) + 44u)) != 0) {
-        operator_delete((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 44u))), 0u);
+        operator_delete((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 44u))), in_eax);
         *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(0);
 ;
         *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0);

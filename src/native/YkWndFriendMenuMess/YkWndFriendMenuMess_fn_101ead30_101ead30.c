@@ -10,11 +10,11 @@ void YkWndFriendMenuMess_fn_101ead30(uint32_t param_1, uint32_t in_eax, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (96)) != 0) {
-        operator_delete(in_eax, 0u);
+        operator_delete(in_eax, in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (92)) != 0) {
-        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (92)), 0u);
+        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (92)), in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
       }
       return;

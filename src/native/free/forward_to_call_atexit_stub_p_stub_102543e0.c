@@ -10,8 +10,8 @@ void forward_to_call_atexit_stub_p_stub(uint32_t in_eax, uint32_t in_ecx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (png_invalid_dmsg(in_ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
-    pnx_tail_10254420_102543e0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (png_invalid_dmsg(in_ecx, 0u, 0u, in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u, 0u, 0u, 0u, 0u), 0u);
+    pnx_tail_10254420_102543e0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

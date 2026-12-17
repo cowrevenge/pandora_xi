@@ -13,8 +13,8 @@ void SqskSkeleton_in_file_sqskSkeleton_d(uint32_t *param_1, uint32_t in_eax, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (SqskSkeleton_SetNodeCount_wrapper(in_eax, 0u, 0u, 0u), 0u);
-      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103b40ecu, 0x55, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    (SqskSkeleton_SetNodeCount_wrapper(in_eax, in_eax, in_ecx, in_edx), 0u);
+      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103b40ecu, 0x55, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

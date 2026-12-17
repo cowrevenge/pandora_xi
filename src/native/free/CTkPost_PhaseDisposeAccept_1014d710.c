@@ -12,7 +12,7 @@ void CTkPost_PhaseDisposeAccept(uint32_t param_1, uint32_t in_eax, uint32_t in_e
     char cVar1;
     int iVar2;
     iVar2 = (int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (76)) + -1;
-      cVar1 = (SendReqPost_accept(1u, in_edi, 0u, 0u, &pnx_callee_eax), 0u);
+      cVar1 = (SendReqPost_accept(1u, in_edi, param_1, in_edx, &pnx_callee_eax), 0u);
       if (cVar1 == '\0') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x13));
         return;

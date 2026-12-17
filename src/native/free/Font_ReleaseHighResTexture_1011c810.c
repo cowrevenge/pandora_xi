@@ -14,7 +14,7 @@ void Font_ReleaseHighResTexture(uint32_t param_1, uint32_t in_eax, uint32_t in_e
         xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
       }
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (124)) != 0) {
-        operator_delete((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (124)), 0u);
+        operator_delete((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (124)), in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(0));
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (128), (uint8_t)(0));

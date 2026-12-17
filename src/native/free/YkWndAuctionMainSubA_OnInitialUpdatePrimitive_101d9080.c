@@ -124,7 +124,7 @@ E_101d90e5:
         t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, loc_8);
         t15 = machine_edx;
         *out_edx = t15;
-        t16 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t14, eax, edx), 0u);
+        t16 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t14, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t17 = machine_edx;
         eax = t16;
         edx = t17;

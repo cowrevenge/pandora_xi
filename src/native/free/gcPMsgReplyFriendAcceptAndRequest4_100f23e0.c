@@ -26,7 +26,7 @@ L_100f23f1: ;
     }
     t1 = (arg1 & 0xffff0000u) | xi_ld16(self + (8));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)((FFMsg_MsgOperation_InitReplyAndRequestOperation(ecx, (uint32_t)(uintptr_t)(self), t1, XI_CAST(uint32_t *, arg1), arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, 0u, ecx, 0u, &pnx_callee_eax), 0u));
+    t2 = (uint32_t)(uintptr_t)((FFMsg_MsgOperation_InitReplyAndRequestOperation(ecx, (uint32_t)(uintptr_t)(self), t1, XI_CAST(uint32_t *, arg1), arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, 0u, 0u, 0u, 0u, 0u, ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u));
     return t2;
     return 0u;
 }

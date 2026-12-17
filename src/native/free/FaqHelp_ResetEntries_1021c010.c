@@ -14,7 +14,7 @@ void FaqHelp_ResetEntries(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, ui
     iVar1 = 0x51;
       this_00 = (uint32_t)((int)param_1 + 0x6c);
       do {
-        (FaqHelp_ResetEntryCtor(this_00, 0u, 0u, &pnx_callee_eax), 0u);
+        (FaqHelp_ResetEntryCtor(this_00, in_eax, in_edx, &pnx_callee_eax), 0u);
         this_00 = (uint32_t)((int)this_00 + 0x18);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

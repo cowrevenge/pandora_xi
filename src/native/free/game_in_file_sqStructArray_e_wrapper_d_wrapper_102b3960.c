@@ -13,7 +13,7 @@ void game_in_file_sqStructArray_e_wrapper_d_wrapper(uint32_t param_1, uint32_t i
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x102b39a0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x102b39b0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x102b3a70u));
-      (game_in_file_sqStructArray_e_wrapper_d(in_eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+      (game_in_file_sqStructArray_e_wrapper_d(in_eax, 0u, 0u, 0u, 0u, 0u, in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -12,11 +12,11 @@ void item_info_format_imbue_puzzle_line_shared_step_inner_step(uint32_t param_1,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint32_t uVar2;
-    cVar1 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step(in_ecx, in_eax, 0u);
+    cVar1 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step(in_ecx, in_eax, param_2);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar2 = item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(in_ecx, param_3, 0u, 0u, &pnx_callee_ecx);
+      uVar2 = item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(in_ecx, param_3, param_2, in_ecx, &pnx_callee_ecx);
       *out_eax = (uint32_t)(uVar2); return;
 /* COW_LIFTED END */
 }

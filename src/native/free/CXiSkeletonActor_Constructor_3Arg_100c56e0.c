@@ -34,8 +34,8 @@ void CXiSkeletonActor_Constructor_3Arg(uint32_t param_1, uint32_t param_2, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    CXiCollisionActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
-      (CYyModel_Constructor((uint32_t)((int)param_1 + 0x674), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    CXiCollisionActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+      (CYyModel_Constructor((uint32_t)((int)param_1 + 0x674), in_eax, (uint32_t)((int)param_1 + 0x674), in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (1844), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1872), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1860), (uint32_t)(0x3dcccccd));
@@ -45,7 +45,7 @@ void CXiSkeletonActor_Constructor_3Arg(uint32_t param_1, uint32_t param_2, uint3
       xi_st32(XI_PTR(unsigned char *, param_1) + (1840), (uint32_t)(0x48));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1848), (uint32_t)(0));
       (ActorHandle_Constructor(XI_CAST(uint32_t *, (in_esi + 1960u))), 0u);
-      Actor_InitIndexTable(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x878)), 0u, 0u, &pnx_callee_edx);
+      Actor_InitIndexTable(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x878)), in_edx, in_edx, &pnx_callee_edx);
       (LinkNode_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x8c8))), 0u);
       (OcclusionQuery_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x8f0))), 0u);
       (MathVector_ReturnThis((in_esi + 2456u), &pnx_callee_eax), 0u);
@@ -64,9 +64,9 @@ void CXiSkeletonActor_Constructor_3Arg(uint32_t param_1, uint32_t param_2, uint3
       fn_10026e90((int)param_1 + 0x678, (int)param_1 + 0x5fc, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (112), (uint32_t)(uintptr_t)(param_3));
       XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      CTkInputCtrl_KeyEventRecvCallBack(1u, 269243408u, 0u, 269243408u, &pnx_callee_ecx);
-      CTkInputCtrl_KeyEventRecvCallBack(0u, 269243456u, 0u, 269243456u, &pnx_callee_ecx);
-      CTkInputCtrl_KeyEventRecvCallBack(4u, 269243584u, 0u, 269243584u, &pnx_callee_ecx);
+      CTkInputCtrl_KeyEventRecvCallBack(1u, 269243408u, in_ecx, 269243408u, &pnx_callee_ecx);
+      CTkInputCtrl_KeyEventRecvCallBack(0u, 269243456u, in_ecx, 269243456u, &pnx_callee_ecx);
+      CTkInputCtrl_KeyEventRecvCallBack(4u, 269243584u, in_ecx, 269243584u, &pnx_callee_ecx);
       iVar2 = (XiActor_GetGameStatus(in_ecx, &pnx_callee_eax), 0u);
       if (iVar2 == 1) {
         iVar2 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, in_ecx));
@@ -87,8 +87,8 @@ void CXiSkeletonActor_Constructor_3Arg(uint32_t param_1, uint32_t param_2, uint3
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (2108), (uint8_t)(1));
     L_100c5865:
-      (glow_tasks_walk(param_1, 4u, 0u, 0u, 0u, 0u, 0u), 0u);
-      send_0x00C_gameok(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      (glow_tasks_walk(param_1, 4u, in_eax, param_1, 0u, in_edx, 0u), 0u);
+      send_0x00C_gameok(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

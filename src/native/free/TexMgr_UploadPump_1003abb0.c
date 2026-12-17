@@ -83,7 +83,7 @@ E_1003abd5:
 E_1003abdd:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (TexObj_CreateAndUpload(ecx, eax, ecx, edx, &pnx_callee_eax), 0u);
+    (TexObj_CreateAndUpload(ecx, eax, ebp, 0u, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(self + (12), (uint32_t)(t4));

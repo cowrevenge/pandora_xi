@@ -7,11 +7,17 @@
 #include "Scene_GetTableValue_1025b580.h"
 #include "TargetMenu_LoadMessageSetByState_shared_step_a_10155370.h"
 #include "TargetMenu_LoadMessageSetByState_shared_step_c_10155160.h"
+#include "YkCommon_Init_101c8260.h"
+#include "file_read_whole_now_101c8380.h"
 
-void XiEvent_GetSingleton_step_ClearListHeader(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void XiEvent_GetSingleton_step_ClearListHeader(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -20,19 +26,19 @@ void XiEvent_GetSingleton_step_ClearListHeader(uint32_t param_1, uint32_t in_eax
       (DmsgCodeNode_compute_indirect(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x708))), 0u);
       (DmsgText_ClearListHeader(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x714))), 0u);
       (DmsgText_ClearHead(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x720))), 0u);
-      (TargetMenu_LoadMessageSetByState_shared_step_c((uint32_t)((int)param_1 + 0x72c), 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (TargetMenu_LoadMessageSetByState_shared_step_a((uint32_t)((int)param_1 + 0x754), 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
-      ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
-      ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
-      ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8380u)(55474u);
-      uVar1 = Scene_GetTableValue(28u, 0u, 0u, &pnx_callee_edx);
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8380u)(uVar1);
-      uVar1 = Scene_GetTableValue(34u, 0u, 0u, &pnx_callee_edx);
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8380u)(uVar1);
-      uVar1 = Scene_GetTableValue(27u, 0u, 0u, &pnx_callee_edx);
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8380u)(uVar1);
+      (TargetMenu_LoadMessageSetByState_shared_step_c((uint32_t)((int)param_1 + 0x72c), in_eax, (uint32_t)((int)param_1 + 0x72c), in_edx, &pnx_callee_eax), 0u);
+      (TargetMenu_LoadMessageSetByState_shared_step_a((uint32_t)((int)param_1 + 0x754), in_eax, (uint32_t)((int)param_1 + 0x754), in_edx, &pnx_callee_eax), 0u);
+      (YkCommon_Init((uint32_t)((int)param_1 + 0x788), in_eax, 0u, 0u, (uint32_t)((int)param_1 + 0x788), 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+      (YkCommon_Init((uint32_t)((int)param_1 + 0x7f0), in_eax, 0u, 0u, (uint32_t)((int)param_1 + 0x7f0), 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+      (YkCommon_Init((uint32_t)((int)param_1 + 0x858), in_eax, 0u, 0u, (uint32_t)((int)param_1 + 0x858), 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+      (YkCommon_Init((uint32_t)((int)param_1 + 0x8c0), in_eax, 0u, 0u, (uint32_t)((int)param_1 + 0x8c0), 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+      file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x7f0), 55474u, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edx, in_esi, 55474u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = Scene_GetTableValue(28u, in_edx, in_edx, &pnx_callee_edx);
+      file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x788), uVar1, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edx, in_esi, uVar1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = Scene_GetTableValue(34u, in_edx, in_edx, &pnx_callee_edx);
+      file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x858), uVar1, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edx, in_esi, uVar1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = Scene_GetTableValue(27u, in_edx, in_edx, &pnx_callee_edx);
+      file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x8c0), uVar1, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edx, in_esi, uVar1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

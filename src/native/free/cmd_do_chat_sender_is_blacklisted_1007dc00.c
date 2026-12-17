@@ -4,6 +4,7 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "ChatLog_AddMessage_10127c00.h"
 #include "chat_sender_is_blacklisted_100e0a50.h"
+#include "gcGroupGetComlinkPubMessage_100e9590.h"
 
 void cmd_do_chat_sender_is_blacklisted(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -153,7 +154,7 @@ E_1007dc77:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-204), xi_ld32(pnx_sp0 + (-164)));
-    t2 = (chat_sender_is_blacklisted(edi, eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
+    t2 = (chat_sender_is_blacklisted(edi, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 != 1u)
@@ -208,7 +209,7 @@ E_1007dcbb:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e9590u)(0u, t9, 0u);
+    t10 = gcGroupGetComlinkPubMessage(XI_CAST(unsigned char *, 0u), t9, 0u, 0u, ecx, &pnx_callee_eax, &pnx_callee_ecx);
     t11 = in_ecx;
     t12 = machine_edx;
     if ((uint8_t)t10 != 0u)

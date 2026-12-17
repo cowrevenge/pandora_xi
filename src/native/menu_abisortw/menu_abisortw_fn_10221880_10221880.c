@@ -14,7 +14,7 @@ uint32_t menu_abisortw_fn_10221880(uint32_t param_1, uint32_t in_eax, uint32_t i
     if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) == 0) || (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (16)) == 0xe)) {
         return 0;
       }
-      return menu_abisortw_fn_10221ed0(XI_CAST(struct menu_abisortw *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      return menu_abisortw_fn_10221ed0(XI_CAST(struct menu_abisortw *, in_ecx), in_eax, 0u, in_edx, 0u, 0u, 0u, in_eax, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

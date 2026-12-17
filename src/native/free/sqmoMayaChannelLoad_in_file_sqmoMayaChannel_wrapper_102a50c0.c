@@ -11,9 +11,9 @@ void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(uint32_t param_1, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (sqmoMayaChannelLoad_in_file_sqmoMayaChannel(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (sqmoMayaChannelLoad_in_file_sqmoMayaChannel(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (iVar1 != 0) {
-        (game_in_file_sqStructArray_e_wrapper_c(iVar1, param_1, param_2, 0u, 0u, 0u), 0u);
+        (game_in_file_sqStructArray_e_wrapper_c(iVar1, param_1, param_2, in_eax, in_ecx, in_edx), 0u);
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

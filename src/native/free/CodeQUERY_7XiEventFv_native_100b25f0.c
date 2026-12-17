@@ -153,7 +153,7 @@ E_100b2668:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (1540), xi_ld32(pnx_sp0 + (-1532)));
-    t9 = (CTkMenuMng_CreateQueryWindow(0x10621838u, eax, edx, esi, &pnx_callee_eax), 0u);
+    t9 = (CTkMenuMng_CreateQueryWindow(0x10621838u, eax, ebx, 0x10621838u, edi, edx, esi, 0u, &pnx_callee_eax), 0u);
     t10 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d3e8u) = (uint32_t)(t9);
 ;

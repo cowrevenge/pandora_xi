@@ -14,7 +14,7 @@ void Chn_do_sqmoMotionDispatchByType_shared_step(uint32_t *param_1, uint32_t par
     uVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 112u)));
       *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(0);
 ;
-      (sqskBone_do_SetIdentity_a_wrapper(XI_CAST(unsigned char *, in_ecx), in_esi, in_eax, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (sqskBone_do_SetIdentity_a_wrapper(XI_CAST(unsigned char *, in_ecx), in_esi, in_eax, 0u, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(uVar1);
 ;
       return;

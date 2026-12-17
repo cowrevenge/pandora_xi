@@ -381,7 +381,7 @@ E_102b226b:
 E_102b228e:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-        t39 = (sqinClusterNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+        t39 = (sqinClusterNew(eax, ebp, ebx, ecx, edi, edx, 0u, &pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t39));
         t40 = xi_ld32(pnx_sp0 + (-52));
         xi_st32(XI_PTR(unsigned char *, t39) + (80), (uint32_t)(arg2));

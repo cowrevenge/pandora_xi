@@ -12,7 +12,7 @@ void FsTextInput_fn_101b98f0(uint32_t param_1, uint32_t param_2, uint32_t in_eax
 
     (FsUserData_dtor(XI_CAST(uint32_t *, param_1)), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

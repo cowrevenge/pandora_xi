@@ -21,8 +21,8 @@ void YkWndMapMenu_OnInitialUpdatePrimitive(uint32_t *param_1, uint32_t in_eax, u
         else {
           bVar1 = 0;
         }
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), (-(uint32_t)bVar1 & 0xfffffffa) + 0xb, 2, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        gcConfGmLevelGet(1u, 1u, 0u, 0u, 0u);
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), (-(uint32_t)bVar1 & 0xfffffffa) + 0xb, 2, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        gcConfGmLevelGet(1u, 1u, in_eax, in_ecx, in_edx);
       }
       return;
 /* COW_LIFTED END */

@@ -15,7 +15,7 @@ void SendReqPost_accept(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uin
     if ((param_2 < 0) || (7 < param_2)) {
         *out_eax = (uint32_t)(0); return;
       }
-      iVar1 = wng_print(XI_CAST(unsigned char *, in_ecx), 8, 1, param_2, 0xffffffff, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      iVar1 = wng_print(XI_CAST(unsigned char *, in_ecx), 8, 1, param_2, 0xffffffff, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(iVar1 != 0); return;
 /* COW_LIFTED END */
 }

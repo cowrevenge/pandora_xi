@@ -196,7 +196,7 @@ E_1001d8b2:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t26 = (TexObj_CreateAndUpload(edi, eax, edi, edx, &pnx_callee_eax), 0u);
+        t26 = (TexObj_CreateAndUpload(edi, eax, 0u, 0u, edi, edi, edx, 0u, &pnx_callee_eax), 0u);
         t27 = machine_edx;
         eax = t26;
         edx = t27;

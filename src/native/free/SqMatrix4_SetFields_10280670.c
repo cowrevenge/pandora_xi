@@ -9,7 +9,7 @@ void SqMatrix4_SetFields(uint32_t param_1, uint32_t param_2, uint32_t param_3, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (SqMatrixConnect_SetIdentity(param_1, 0u, 0u, 0u), 0u);
+    (SqMatrixConnect_SetIdentity(param_1, in_eax, in_ecx, in_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(param_3));
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(param_4));

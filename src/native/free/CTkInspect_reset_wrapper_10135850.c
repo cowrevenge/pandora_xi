@@ -10,7 +10,7 @@ void CTkInspect_reset_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkInspect_CTkInspect_reset(param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (CTkInspect_CTkInspect_reset(param_1, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333898u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (184), (uint32_t)(0));

@@ -14,7 +14,7 @@ void ChimeTask_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_
         XI_GLOBAL(uint32_t, 0x10463938u) = (uint32_t)((uint32_t)0x0);
 ;
       }
-      (CMoTask_Destructor(in_ecx, 0u, 0u), 0u);
+      (CMoTask_Destructor(in_ecx, in_eax, in_edx), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(param_1);
       }

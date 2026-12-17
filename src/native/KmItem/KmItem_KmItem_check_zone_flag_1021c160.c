@@ -15,7 +15,7 @@ void KmItem_KmItem_check_zone_flag(uint32_t param_1, uint32_t in_eax, uint32_t i
     char cVar1;
     uint32_t uVar2;
     uVar2 = KmItem_fn_100fc160();
-      if (((uVar2 & 0x200000) != 0) && (cVar1 = (KmItem_fn_1021c1b0(in_esi, 0u, &pnx_callee_eax), 0u), cVar1 != '\0')) {
+      if (((uVar2 & 0x200000) != 0) && (cVar1 = (KmItem_fn_1021c1b0(in_esi, in_eax, &pnx_callee_eax), 0u), cVar1 != '\0')) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
       }
       uVar2 = KmItem_fn_100fc160();
@@ -25,7 +25,7 @@ void KmItem_KmItem_check_zone_flag(uint32_t param_1, uint32_t in_eax, uint32_t i
       }
       uVar2 = KmItem_fn_100fc160();
       if ((uVar2 & 0x1000) == 0) {
-        gcZoneFlgOrSet(4096u, 0u, 0u, 0u, &pnx_callee_edx);
+        gcZoneFlgOrSet(4096u, in_eax, in_ecx, in_edx, &pnx_callee_edx);
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;

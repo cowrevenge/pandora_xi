@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3800.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkChat_draw_chat_mode_label_100a3800.h"
+#include "CTkChat_OnDrawPrimitive_shared_step_c_101c8fb0.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "player_get_linkshell_id_100e3730.h"
@@ -38,7 +39,7 @@ void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t p
 ;
         *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1035ba98u + 4u * (uint32_t)(iVar5)))); return;
       }
-      cVar1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, in_ecx), param_2, param_3, param_4, param_1, 0u, &pnx_callee_edx);
+      cVar1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, in_ecx), param_2, param_3, param_4, param_1, in_eax, &pnx_callee_edx);
       if (cVar1 == '\0') {
         *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80808080);
 ;
@@ -47,7 +48,7 @@ void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t p
       }
       *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80806060);
 ;
-      puVar4 = (uint32_t)((uint32_t (*)(uint32_t))(uintptr_t)0x101c8fb0u)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) + 9);
+      puVar4 = (uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c(xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) + 9, in_eax, 0u, in_ecx, in_edx, 0u, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(puVar4); return;
 /* COW_LIFTED END */
 }

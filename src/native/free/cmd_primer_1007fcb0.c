@@ -9,7 +9,7 @@ void cmd_primer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (HelpGuideMenu_open(0u, 0u), 0u);
+    (HelpGuideMenu_open(in_eax, in_edx), 0u);
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */
 }

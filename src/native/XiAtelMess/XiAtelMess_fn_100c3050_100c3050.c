@@ -10,7 +10,7 @@ void XiAtelMess_fn_100c3050(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (64)) != 0) {
-        operator_delete(in_eax, 0u);
+        operator_delete(in_eax, in_eax);
       }
       return;
 /* COW_LIFTED END */

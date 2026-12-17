@@ -12,7 +12,7 @@ void XiEvent_GetGlobalDword_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t i
     int iVar1;
     iVar1 = XiEvent_GetGlobalDword();
       if (iVar1 != 2) {
-        operator_delete((XI_GLOBAL(uint32_t, 0x10489908u)), 0u);
+        operator_delete((XI_GLOBAL(uint32_t, 0x10489908u)), in_eax);
       }
       XI_GLOBAL(uint32_t, 0x10489908u) = (uint32_t)(0);
 ;

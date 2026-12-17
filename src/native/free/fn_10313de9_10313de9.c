@@ -17,7 +17,7 @@ void fn_10313de9(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    (free_lock_file_103171ad(in_esi, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (free_lock_file_103171ad(in_esi, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       uVar1 = free_ftell_lk_10313e0b(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_esi, in_ecx, in_edi, in_edx, in_esi, in_zf, in_eax, in_ebx, in_edi, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       (free_unlock_file_103171ff(0u, 0u, in_esi, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;

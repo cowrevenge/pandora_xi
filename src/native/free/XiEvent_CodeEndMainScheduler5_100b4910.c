@@ -12,7 +12,7 @@ void XiEvent_CodeEndMainScheduler5(uint32_t in_eax, uint32_t in_ecx, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiEvent_CodeENDLOADSCHEDULER_Main(XI_CAST(unsigned char *, in_ecx), 67355u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiEvent_CodeENDLOADSCHEDULER_Main(XI_CAST(unsigned char *, in_ecx), 67355u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

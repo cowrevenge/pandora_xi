@@ -243,7 +243,7 @@ E_10112b1e:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
 
-        t17 = (GNString_Encode(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104)), 0u, eax, edx), 0u);
+        t17 = (GNString_Encode(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104)), 0u, eax, edx, esi), 0u);
         t18 = machine_edx;
         eax = t17;
         edx = t18;

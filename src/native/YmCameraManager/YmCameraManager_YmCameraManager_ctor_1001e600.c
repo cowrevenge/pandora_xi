@@ -16,7 +16,7 @@ void YmCameraManager_YmCameraManager_ctor(uint32_t param_1, uint32_t in_eax, uin
       (MathVector_ReturnThis(in_ecx, &pnx_callee_eax), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (240), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a37cu));
-      (CYyCamMng2_SetDefaultDistances(param_1, 0u, 0u), 0u);
+      (CYyCamMng2_SetDefaultDistances(param_1, in_eax, in_edx), 0u);
       XI_GLOBAL(uint32_t, 0x10456d70u) = (uint32_t)(0);
 ;
       XI_GLOBAL(uint32_t, 0x10456d74u) = (uint32_t)(0);
@@ -47,7 +47,7 @@ void YmCameraManager_YmCameraManager_ctor(uint32_t param_1, uint32_t in_eax, uin
 ;
       XI_GLOBAL(uint32_t, 0x10456da8u) = (uint32_t)(0);
 ;
-      (YmCameraManager_fn_1001e2f0(0u, 1u, 0u, 0u), 0u);
+      (YmCameraManager_fn_1001e2f0(0u, 1u, 0u, in_eax), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

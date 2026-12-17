@@ -217,7 +217,7 @@ E_101129c4:
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104));
         xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
 
-        t15 = (GNString_Encode(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104)), 0u, eax, edx), 0u);
+        t15 = (GNString_Encode(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104)), 0u, eax, edx, esi), 0u);
         t16 = in_ecx;
         t17 = machine_edx;
         eax = t15;

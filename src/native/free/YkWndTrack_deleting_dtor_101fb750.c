@@ -12,7 +12,7 @@ void YkWndTrack_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_ea
 
     (YkWndTrack_dtor(XI_CAST(unsigned char *, param_1)), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

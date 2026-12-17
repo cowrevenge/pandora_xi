@@ -83,7 +83,7 @@ E_10205e31:
         t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xc2u);
         t16 = machine_edx;
         *out_edx = t16;
-        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), 3u, t15, eax, edx), 0u);
+        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), 3u, t15, 0u, 0u, eax, 0u, 0u, ((uint32_t)(uintptr_t)self->field_0x8), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t18 = machine_edx;
         eax = t17;
         edx = t18;

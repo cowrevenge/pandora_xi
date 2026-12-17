@@ -14,7 +14,7 @@ void EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_wrapper
     iVar1 = 0x10;
       iVar2 = param_1 - param_2;
       do {
-        (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(param_2, iVar2 + param_2, 0u, 0u, &pnx_callee_edx), 0u);
+        (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(param_2, iVar2 + param_2, in_eax, in_edx, &pnx_callee_edx), 0u);
         param_2 = param_2 + 4;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

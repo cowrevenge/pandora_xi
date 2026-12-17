@@ -11,7 +11,7 @@ void send_0x033_trade_res_d_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = gcItemTradeMakeSet(0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    cVar1 = gcItemTradeMakeSet(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }

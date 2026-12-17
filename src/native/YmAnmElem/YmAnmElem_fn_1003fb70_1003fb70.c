@@ -11,7 +11,7 @@ void YmAnmElem_fn_1003fb70(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     int iVar2;
-    (CMoElem_Constructor(param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (CMoElem_Constructor(param_1, in_eax, in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032ac90u));
       xi_st16(XI_PTR(unsigned char *, param_1) + (374), (uint16_t)(0x1c0));
       puVar1 = param_1 + 4u * (uint32_t)(0x6a);

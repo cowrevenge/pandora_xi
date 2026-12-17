@@ -16,7 +16,7 @@ void sqmdModel_ptr_list_find(uint32_t param_1, uint32_t param_2, uint32_t param_
       if (0 < (int)uVar2) {
         do {
           if (((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (116)) + iVar3 * 4)) == param_3) &&
-             (iVar1 = sqScript_TokenEquals(XI_CAST(unsigned char *, in_ecx), param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (112)) + iVar3 * 4)), 0u, 0u, 0u, 0u, param_2),
+             (iVar1 = sqScript_TokenEquals(XI_CAST(unsigned char *, in_ecx), param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (112)) + iVar3 * 4)), 0u, 0u, in_edx, in_edx, param_2),
              iVar1 == 0)) {
             *out_eax = (uint32_t)(0xff); return;
           }

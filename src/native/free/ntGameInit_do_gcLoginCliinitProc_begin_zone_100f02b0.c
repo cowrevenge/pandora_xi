@@ -5,9 +5,16 @@
 #include "NetCellFont_TickSecondCounters_shared_step_100f04f0.h"
 #include "NetCellFont_UpdateSession_100f9d50.h"
 #include "gcLoginCliinitProcStart_shared_step_10103970.h"
+#include "gcLoginCliinitProc_begin_zone_100f9a30.h"
+#include "gcZoneEnd_100f9db0.h"
 
-uint32_t ntGameInit_do_gcLoginCliinitProc_begin_zone(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ntGameInit_do_gcLoginCliinitProc_begin_zone(uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -112,7 +119,7 @@ L_100f034b: ;
     t21 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104df770u)) + (0));
     *out_eax = t21;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f9a30u)(t21, t20, t19, t18, t17, t16, t15, t14);
+    t22 = gcLoginCliinitProc_begin_zone(0u, XI_CAST(unsigned char *, t20), t19, t21, t20, t19, t18, t17, t16, t15, t14, in_df, in_eax, in_ebp, in_ebx, t19, in_edi, t20, in_esi, t20, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t23 = machine_edx;
     if ((uint8_t)t22 == 1u)
     {
@@ -153,7 +160,7 @@ L_100f03b0: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = (NetCellFont_UpdateSession(in_eax, in_ecx, edx), 0u);
+    t9 = (NetCellFont_UpdateSession(in_eax, 0u, 0u, in_ecx, 0u, edx, 0u), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     eax = t9;
@@ -165,7 +172,7 @@ L_100f03d5: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100f9db0u)();
+    gcZoneEnd(eax, ecx, edx, edx, &pnx_callee_eax);
     t2 = in_ecx;
     t3 = machine_edx;
     t4 = (XI_GLOBAL(uint32_t, 0x104df770u));

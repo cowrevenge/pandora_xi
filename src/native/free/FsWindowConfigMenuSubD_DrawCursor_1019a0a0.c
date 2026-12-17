@@ -13,12 +13,12 @@ void FsWindowConfigMenuSubD_DrawCursor(uint32_t param_1, uint32_t in_ecx, uint32
     uVar1 = 0;
       do {
         if (xi_ld32(XI_PTR(unsigned char *, 0x10379ed0u + 4u * (uint32_t)(uVar1 * 2))) == param_1) {
-          (config_get_value(xi_ld32(XI_PTR(unsigned char *, 0x10379ed4u + 4u * (uint32_t)(uVar1 * 2))), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+          (config_get_value(xi_ld32(XI_PTR(unsigned char *, 0x10379ed4u + 4u * (uint32_t)(uVar1 * 2))), 0u, in_ecx, in_edx, &pnx_callee_eax), 0u);
           return;
         }
         uVar1 = uVar1 + 1;
       } while (uVar1 < 5);
-      (config_get_value(param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (config_get_value(param_1, 0u, in_ecx, in_edx, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -18,12 +18,12 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t in_eax, uint32_t 
     iVar4 = 0;
       iVar3 = 0;
       do {
-        uVar1 = menu_mp_fn_10141c20(iVar3, 0u, &pnx_callee_eax);
+        uVar1 = menu_mp_fn_10141c20(iVar3, in_eax, &pnx_callee_eax);
         if ((uVar1 == 0) || (uVar1 == 0xffff)) {
           iVar2 = 0;
         }
         else {
-          iVar2 = YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, 0u, 0u, &pnx_callee_edx);
+          iVar2 = YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, in_edx, in_edx, &pnx_callee_edx);
         }
         iVar4 = iVar4 + iVar2;
         iVar3 = iVar3 + 1;

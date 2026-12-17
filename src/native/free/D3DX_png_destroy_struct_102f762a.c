@@ -15,7 +15,7 @@ uint32_t D3DX_png_destroy_struct(uint32_t param_1, uint32_t in_eax, uint32_t in_
     if (param_1 == 0) {
         return 0;
       }
-      return (fn_10312eed(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      return (fn_10312eed(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

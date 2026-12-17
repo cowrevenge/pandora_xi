@@ -9,7 +9,7 @@ void faq_system_restart_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (faq_system_restart(0u, 0u), 0u);
+    (faq_system_restart(in_ecx, in_edx), 0u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

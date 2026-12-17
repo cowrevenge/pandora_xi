@@ -13,7 +13,7 @@ void CKaTarget_IsTargetMonster(uint32_t param_1, uint32_t param_2, uint32_t in_e
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (288)) >> 0xd & 1) == 0) {
-        cVar1 = Acter_IsBytes1FFBothIn89NotEqual(XI_CAST(unsigned char *, in_ecx), param_2, 0u);
+        cVar1 = Acter_IsBytes1FFBothIn89NotEqual(XI_CAST(unsigned char *, in_ecx), param_2, in_eax);
         *out_eax = (uint32_t)(cVar1 != '\0'); return;
       }
       *out_eax = (uint32_t)(1); return;

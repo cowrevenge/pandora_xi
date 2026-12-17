@@ -11,7 +11,7 @@ void fn_103149d3(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = free_getptd_1031a04d(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    iVar1 = free_getptd_1031a04d(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, iVar1) + (20), (uint32_t)(param_1));
       return;
 /* COW_LIFTED END */

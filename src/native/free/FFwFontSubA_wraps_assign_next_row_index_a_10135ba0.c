@@ -13,10 +13,10 @@ uint32_t FFwFontSubA_wraps_assign_next_row_index_a(uint32_t *param_1, uint32_t i
 
     if ((int32_t)(*(uint32_t *)((char *)(param_1) + 28u)) == 1) {
         xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781c8u))) + (4), (uint8_t)(0));
-        (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (8)), 0, 0u, &pnx_callee_edx), 0u);
+        (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (8)), 0, in_edx, &pnx_callee_edx), 0u);
         return 0;
       }
-      return (FFwFont_menu_mcresed(0u, 0u, 0u), 0u);
+      return (FFwFont_menu_mcresed(in_eax, in_ecx, in_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

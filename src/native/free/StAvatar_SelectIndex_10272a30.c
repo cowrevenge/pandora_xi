@@ -15,7 +15,7 @@ void StAvatar_SelectIndex(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
         param_1 = (XI_GLOBAL(uint32_t, 0x1099b0f8u));
       }
       if ((XI_GLOBAL(uint32_t, 0x1099b170u)) == 0) {
-        XI_GLOBAL(uint32_t, 0x1099b100u) = (uint32_t)(SqsnScene_AddShadow(0x1099b13cu, xi_ld32(XI_PTR(unsigned char *, 0x1099bb74u + 4u * (uint32_t)(param_1))), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax));
+        XI_GLOBAL(uint32_t, 0x1099b100u) = (uint32_t)(SqsnScene_AddShadow(0x1099b13cu, xi_ld32(XI_PTR(unsigned char *, 0x1099bb74u + 4u * (uint32_t)(param_1))), in_eax, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax));
 ;
       }
       else {

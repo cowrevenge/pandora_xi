@@ -12,7 +12,7 @@ void SendReqPost_confirm(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = wng_print(XI_CAST(unsigned char *, in_ecx), 7, 0xffffffff, 0xffffffff, 0xffffffff, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = wng_print(XI_CAST(unsigned char *, in_ecx), 7, 0xffffffff, 0xffffffff, 0xffffffff, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(iVar1 != 0); return;
 /* COW_LIFTED END */
 }

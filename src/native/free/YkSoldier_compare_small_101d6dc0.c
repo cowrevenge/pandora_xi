@@ -22,7 +22,7 @@ void YkSoldier_compare_small(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
           piVar2 = piVar2 + 4u * (uint32_t)(2);
         } while (iVar1 < 100);
       }
-      soldier_copy_block_routine(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_edx);
+      soldier_copy_block_routine(XI_CAST(unsigned char *, in_ecx), 0u, 0u, in_edx, &pnx_callee_edx);
       *out_eax = (uint32_t)(param_1 + 800); return;
 /* COW_LIFTED END */
 }

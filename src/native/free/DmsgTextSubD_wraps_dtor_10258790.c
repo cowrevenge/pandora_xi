@@ -11,7 +11,7 @@ void DmsgTextSubD_wraps_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033ce8cu);
 ;
-      (XiString_dtor(in_ecx, 0u, 0u), 0u);
+      (XiString_dtor(in_ecx, in_eax, in_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033ce88u);
 ;
       return;

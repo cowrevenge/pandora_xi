@@ -10,7 +10,7 @@ void CTkFullLog_CTkFullLog_wraps_IsActiveBlink(uint32_t in_eax, uint32_t in_ecx,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = CTkMenuMng_IsActiveBlink(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, &pnx_callee_edx);
+    cVar1 = CTkMenuMng_IsActiveBlink(XI_CAST(unsigned char *, in_ecx), in_eax, in_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)(cVar1 != '\0'); return;
 /* COW_LIFTED END */
 }

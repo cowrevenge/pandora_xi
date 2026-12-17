@@ -10,9 +10,9 @@ void YmTask_dtor_forward_helper_inner_step_b(uint32_t in_eax, uint32_t in_ecx, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CTkMenuMng_OnCalc_shared_step(0u, 0u);
+    CTkMenuMng_OnCalc_shared_step(in_eax, in_edx);
       if ((XI_GLOBAL(uint32_t, 0x10666e84u)) != 0) {
-        operator_delete((XI_GLOBAL(uint32_t, 0x10666e84u)), 0u);
+        operator_delete((XI_GLOBAL(uint32_t, 0x10666e84u)), in_eax);
         XI_GLOBAL(uint32_t, 0x10666e84u) = (uint32_t)(0);
 ;
       }

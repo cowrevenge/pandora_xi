@@ -12,11 +12,11 @@ void FDtHistIter_do_Prev(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint8_t uVar2;
-    cVar1 = FDtNodeSlotIter_Prev(XI_CAST(unsigned char *, in_ecx), 0u, 0u);
+    cVar1 = FDtNodeSlotIter_Prev(XI_CAST(unsigned char *, in_ecx), in_eax, in_edx);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      uVar2 = FDtHistIter__fixCurrentPos(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, 0u, &pnx_callee_edx);
+      uVar2 = FDtHistIter__fixCurrentPos(XI_CAST(unsigned char *, in_esi), 1u, in_eax, in_edx, in_edx, &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar2) & 0xffu)); return;
 /* COW_LIFTED END */
 }

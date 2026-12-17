@@ -114,7 +114,7 @@ L_101034a2: ;
     return eax & 0xffffff00u;
 L_101034a6: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ntGameInit_do_gcLoginCliinitProc_begin_zone(in_eax, in_ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    ntGameInit_do_gcLoginCliinitProc_begin_zone(0u, in_eax, 0u, 0u, in_ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t13 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104e0af0u)) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104e0af0u)) + (0), (uint32_t)(t13));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af0u))) + (172), (uint32_t)(0u));

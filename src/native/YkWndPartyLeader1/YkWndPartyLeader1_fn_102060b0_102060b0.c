@@ -19,12 +19,12 @@ void YkWndPartyLeader1_fn_102060b0(uint32_t param_1, uint32_t in_eax, uint32_t i
       if (cVar2 == '\0') {
         uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar3) + (0))) + (3112));
         xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(0));
-        (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, 0u, 0u, 0u), 0u);
+        (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, in_eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), in_edx), 0u);
         return;
       }
       uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar3) + (0))) + (3120));
       xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(1));
-      (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, 0u, 0u, 0u), 0u);
+      (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, in_eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

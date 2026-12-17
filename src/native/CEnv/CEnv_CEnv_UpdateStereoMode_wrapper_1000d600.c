@@ -14,7 +14,7 @@ void CEnv_CEnv_UpdateStereoMode_wrapper(uint32_t param_1, uint32_t in_eax, uint3
       xi_st16(XI_PTR(unsigned char *, param_1) + (30), (uint16_t)(1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (20), (uint8_t)(1));
-      (CEnv_UpdateStereoMode(in_eax, 0u), 0u);
+      (CEnv_UpdateStereoMode(in_eax, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

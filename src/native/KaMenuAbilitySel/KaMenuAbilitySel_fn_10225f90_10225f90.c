@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225f90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbilitySel_fn_10225f90_10225f90.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
 #include "menu_abisortw_fn_102255b0_102255b0.h"
 
 void KaMenuAbilitySel_fn_10225f90(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -60,7 +62,7 @@ uint32_t eax;
 L_10225ffc: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(eax, 2u);
+        (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
 L_10226008: ;
         if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667144u))) + (8)) == 0u)
         {
@@ -73,7 +75,7 @@ L_10226008: ;
             edx = (XI_GLOBAL(uint32_t, 0x10667144u));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t8 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
+            t8 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), eax, machine_edx, &pnx_callee_eax), 0u);
             t9 = machine_edx;
             if ((uint8_t)t8 == 0u)
             {
@@ -145,7 +147,7 @@ L_10225fd6: ;
     *out_edx = in_edx;
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (menu_abisortw_fn_102255b0((uint32_t)(uintptr_t)(self), t5, eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u);
+    t6 = (menu_abisortw_fn_102255b0((uint32_t)(uintptr_t)(self), t5, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, &pnx_callee_eax), 0u);
     t7 = machine_edx;
     if (t6 == 0u) goto L_10226008;
     eax = t6;

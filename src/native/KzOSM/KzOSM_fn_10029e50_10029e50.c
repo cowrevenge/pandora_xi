@@ -15,8 +15,8 @@ void KzOSM_fn_10029e50(uint32_t *param_1, uint32_t param_2, uint32_t in_ecx, uin
 
     *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(param_2);
 ;
-      (KzObject_GetColliObjPos(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (KzOSM_fn_1002a0c0(XI_CAST(struct KzOSM *, in_esi), 0u, 0u, &pnx_callee_edx), 0u);
+      (KzObject_GetColliObjPos(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (KzOSM_fn_1002a0c0(XI_CAST(struct KzOSM *, in_esi), in_edx, in_edx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

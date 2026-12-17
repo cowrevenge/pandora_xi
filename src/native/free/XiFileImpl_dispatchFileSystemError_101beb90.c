@@ -12,7 +12,7 @@ uint32_t XiFileImpl_dispatchFileSystemError(uint32_t *param_1, uint32_t in_eax, 
     if ((*(uint32_t *)((char *)(param_1) + 496u)) == 0) {
         return 0;
       }
-      return (FsFileThreadManager_FsFileThreadManager_handleErrors(XI_CAST(struct FsFileThreadManager *, in_ecx), 0u, 0u, 0u), 0u);
+      return (FsFileThreadManager_FsFileThreadManager_handleErrors(XI_CAST(struct FsFileThreadManager *, in_ecx), 0u, in_edx, in_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

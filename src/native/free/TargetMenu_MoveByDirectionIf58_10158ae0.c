@@ -13,7 +13,7 @@ uint32_t TargetMenu_MoveByDirectionIf58(uint32_t *param_1, uint32_t in_eax, uint
          ((int8_t)(*(uint8_t *)((char *)(param_1) + 88u)) == '\0')) {
         return 0;
       }
-      return (BINDATAtoMenber(XI_CAST(unsigned char *, in_ecx), in_edx, 0u), 0u);
+      return (BINDATAtoMenber(XI_CAST(unsigned char *, in_ecx), in_edx, in_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

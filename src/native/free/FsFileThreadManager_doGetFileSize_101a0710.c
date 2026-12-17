@@ -14,7 +14,7 @@ void FsFileThreadManager_doGetFileSize(uint32_t param_1, uint32_t param_2, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if (param_2 == 4) {
-        uVar1 = XiFileBase_getFileSize(((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))), 0u, 0u, &pnx_callee_edx);
+        uVar1 = XiFileBase_getFileSize(((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))), in_edx, in_edx, &pnx_callee_edx);
         *out_eax = (uint32_t)(uVar1); return;
       }
       *out_eax = (uint32_t)(0xffffffff); return;

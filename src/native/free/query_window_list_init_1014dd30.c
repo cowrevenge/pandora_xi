@@ -29,12 +29,12 @@ void query_window_list_init(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, 
       xi_st16(XI_PTR(unsigned char *, param_1) + (1348), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (1350), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10334dc0u));
-      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x14)), 0u, 0u, 0u), 0u);
+      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x14)), in_eax, (uint32_t)((int)param_1 + 0x14), in_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (48), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (50), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (1352), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (1354), (uint16_t)(0));
-      (menu_query_fn_1014e020(param_1, 0u, 0u, 0u), 0u);
+      (menu_query_fn_1014e020(param_1, in_eax, param_1, in_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

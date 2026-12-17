@@ -270,7 +270,7 @@ E_10145418:
     *out_edi = edi;
     *out_edx = t79;
     t80 = (self->field_0x8);
-    t81 = (CTkMenuCtrlData_SetButtonTitleString(t80, 6u, t78, eax, edx), 0u);
+    t81 = (CTkMenuCtrlData_SetButtonTitleString(t80, 6u, t78, 0u, 0u, eax, 0u, ebx, t80, edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t82 = in_ecx;
     t83 = machine_edx;
     *out_edx = t83;
@@ -278,7 +278,7 @@ E_10145418:
     t85 = machine_edx;
     *out_edi = edi;
     *out_edx = t85;
-    t86 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t84, eax, edx), 0u);
+    t86 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t84, 0u, 0u, eax, 0u, ebx, (uint32_t)(uintptr_t)((self->field_0x8)), edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t87 = machine_edx;
     eax = t86;
     edx = t87;
@@ -359,7 +359,7 @@ E_10145336:
     *out_edi = edi;
     *out_edx = t41;
     t42 = (self->field_0x8);
-    t43 = (CTkMenuCtrlData_SetButtonTitleString(t42, 6u, t40, eax, edx), 0u);
+    t43 = (CTkMenuCtrlData_SetButtonTitleString(t42, 6u, t40, 0u, 0u, eax, 0u, ebx, t42, edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t44 = in_ecx;
     t45 = machine_edx;
     *out_edx = t45;
@@ -367,7 +367,7 @@ E_10145336:
     t47 = machine_edx;
     *out_edi = edi;
     *out_edx = t47;
-    t48 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t46, eax, edx), 0u);
+    t48 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t46, 0u, 0u, eax, 0u, ebx, (uint32_t)(uintptr_t)((self->field_0x8)), edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t49 = machine_edx;
     self->field_0x16 = (uint8_t)(0u);
 ;

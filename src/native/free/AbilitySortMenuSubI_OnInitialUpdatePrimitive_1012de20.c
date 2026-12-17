@@ -129,7 +129,7 @@ E_1012de5c:
         *out_edx = t15;
         t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0xf0u);
         t17 = machine_edx;
-        t18 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t16, eax, edx), 0u);
+        t18 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t16, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         xi_st8(self + (37), (uint8_t)(1u));
         eax = t18;
     }

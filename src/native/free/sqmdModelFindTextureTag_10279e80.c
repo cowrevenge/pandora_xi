@@ -23,7 +23,7 @@ void sqmdModelFindTextureTag(uint32_t param_1, uint32_t param_2, uint32_t in_eax
     iVar3 = 0;
       if (((int32_t)(0) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36))))) {
         do {
-          iVar1 = (SqmdModel_GetItemKind0(param_1, iVar3, 0u, 0u, 0u), 0u);
+          iVar1 = (SqmdModel_GetItemKind0(param_1, iVar3, in_eax, in_ecx, in_edx), 0u);
           if (iVar1 == param_2) {
             uVar2 = sqmdModel_GetItemName(0u, 0u, param_1, 0, iVar3, in_edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             *out_eax = (uint32_t)(uVar2); return;
@@ -31,8 +31,8 @@ void sqmdModelFindTextureTag(uint32_t param_1, uint32_t param_2, uint32_t in_eax
           iVar3 = iVar3 + 1;
         } while (((int32_t)(iVar3) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)))));
       }
-      sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103b3df8u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103b3df8u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

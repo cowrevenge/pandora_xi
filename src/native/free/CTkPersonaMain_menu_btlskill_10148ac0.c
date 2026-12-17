@@ -10,12 +10,12 @@ void CTkPersonaMain_menu_btlskill(uint32_t in_eax, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046376u, 0u, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046356u, 0u, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046336u, 0u, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046316u, 0u, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046296u, 0u, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046276u, 0u, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046376u, in_edx, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046356u, in_edx, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046336u, in_edx, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046316u, in_edx, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046296u, in_edx, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046276u, in_edx, 0u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -10,9 +10,9 @@ void FsChatFilterServerCallback(uint32_t param_1, uint32_t param_2, uint32_t *pa
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FsConfig_setConfigValue(50u, in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (FsConfig_setConfigValue(0x33, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_3) + 12u))), 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (FsConfig_setConfigValue(0x35, (uint32_t)(uintptr_t)(((*(uint8_t *)((char *)(param_3) + 5u)) & 0x18) >> 3), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (FsConfig_setConfigValue(50u, in_eax, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+      (FsConfig_setConfigValue(0x33, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_3) + 12u))), in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+      (FsConfig_setConfigValue(0x35, (uint32_t)(uintptr_t)(((*(uint8_t *)((char *)(param_3) + 5u)) & 0x18) >> 3), in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

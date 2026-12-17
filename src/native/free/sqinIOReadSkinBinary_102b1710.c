@@ -298,7 +298,7 @@ L_102b184a: ;
         edx = t35;
         edi = t33;
         xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-108)));
-        t36 = (sqinClusterNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+        t36 = (sqinClusterNew(eax, 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
         t37 = xi_ld32(pnx_sp0 + (-84));
         xi_st32(XI_PTR(unsigned char *, t36) + (156), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-112), (uint32_t)(t36));

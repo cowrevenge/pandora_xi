@@ -11,8 +11,8 @@ void sqshQuadMeshLoad_in_file_sqshQuadMesh_a(uint32_t in_eax, uint32_t in_ecx, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (SqMem_AllocZeroed(1u, 84u, 272375924u, 32u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (sqshQuadMeshLoad_in_file_sqshQuadMesh_a_step_Reset(uVar1, 0u, 0u, 0u), 0u);
+    uVar1 = (SqMem_AllocZeroed(1u, 84u, 272375924u, 32u, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+      (sqshQuadMeshLoad_in_file_sqshQuadMesh_a_step_Reset(uVar1, in_eax, in_ecx, in_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

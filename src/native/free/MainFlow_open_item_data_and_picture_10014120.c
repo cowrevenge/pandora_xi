@@ -19,7 +19,7 @@ void MainFlow_open_item_data_and_picture(uint32_t in_eax, uint32_t in_ebx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    (item_data_files_open(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (item_data_files_open(in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       (menu_keytops3_fn_10239480(XI_CAST(uint32_t *, in_ecx), 2u), 0u);
       CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 271909608u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 271909608u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       (KO_MapLocation_fn_10009640(XI_CAST(uint32_t *, in_ecx), 3u, 2147483648u, 1065353216u, 0u), 0u);

@@ -5,6 +5,7 @@
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YkMyroom_fn_100f0c50_100f0c50.h"
+#include "YkWndCombine_fn_101e15c0_101e15c0.h"
 #include "YkWndSearchMain_fn_10201f00_10201f00.h"
 #include "gcConfInvisGet_101cc0a0.h"
 #include "gm_debug_prefix_wrapper_10097b40.h"
@@ -13,6 +14,7 @@
 void OnKeyDown_fn_10140270(uint32_t pnx_entry, struct OnKeyDown *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -201,7 +203,7 @@ E_101402b2:
         t21 = machine_edx;
         *out_edx = t21;
         t22 = (self->field_0x8);
-        t23 = (CTkMenuCtrlData_SetButtonHelpString(t22, 0xcu, t20, eax, edx), 0u);
+        t23 = (CTkMenuCtrlData_SetButtonHelpString(t22, 0xcu, t20, 0u, 0u, eax, 0u, 0u, t22, 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t24 = in_ecx;
         t25 = machine_edx;
         eax = t23;
@@ -261,7 +263,7 @@ E_10140339:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t49 = ((uint32_t (*)(void))(uintptr_t)0x101e15c0u)();
+    t49 = YkWndCombine_fn_101e15c0(XI_CAST(struct YkWndCombine *, ecx), ecx, 0u, eax, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_esi);
     t50 = machine_edx;
     if ((uint8_t)t49 == 0u)
     {
@@ -312,7 +314,7 @@ E_101402ea:
         t35 = machine_edx;
         *out_edx = t35;
         t36 = (self->field_0x8);
-        t37 = (CTkMenuCtrlData_SetButtonHelpString(t36, 0xcu, t34, eax, edx), 0u);
+        t37 = (CTkMenuCtrlData_SetButtonHelpString(t36, 0xcu, t34, 0u, 0u, eax, 0u, 0u, t36, 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t38 = in_ecx;
         t39 = machine_edx;
         eax = t37;

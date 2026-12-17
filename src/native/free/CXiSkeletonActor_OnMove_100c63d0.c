@@ -1676,7 +1676,7 @@ E_100c64cf:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (636), xi_ld32(pnx_sp0 + (-452)));
-    t33 = CXiCollisionActor_OnMove(0u, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-636))), eax, ebp, ebx, ecx, edi, edx, in_esi, in_fswx, eax, ebx, edi, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t33 = CXiCollisionActor_OnMove(0u, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-636))), eax, ebp, ebx, ecx, edi, machine_edx, in_esi, in_fswx, eax, ebx, edi, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t34 = machine_edx;
     eax = t33;
     edx = t34;
@@ -2313,7 +2313,7 @@ E_100c6f88:
         xi_st32(pnx_sp0 + (-664), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576));
         xi_st32(pnx_sp0 + (644), xi_ld32(pnx_sp0 + (-484)));
-        (YmAttachments_MakeEIDPoint(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-576)), eax, edi, (uint32_t)(uintptr_t)(self), 0u, xi_ld32(pnx_sp0 + (-644)), ebx, ecx, edi, edx, in_esi, ebp, ebx, edi, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YmAttachments_MakeEIDPoint(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-576)), eax, edi, (uint32_t)(uintptr_t)(self), 0u, xi_ld32(pnx_sp0 + (-644)), ebx, in_ecx, edi, machine_edx, in_esi, ebp, ebx, edi, machine_edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t240 = machine_edx;
         edx = t240;
 E_100c6f97:

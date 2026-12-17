@@ -3,9 +3,11 @@
 #include "TargetMenu_TableHolderCtor_10156d90.h"
 #include "DmsgText_Clear_10257b80.h"
 #include "Scene_GetTableValue_1025b580.h"
+#include "TextInputFiles_EntriesCtorEmpty_101c5920.h"
 
 void TargetMenu_TableHolderCtor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,10 +16,10 @@ void TargetMenu_TableHolderCtor(uint32_t param_1, uint32_t in_eax, uint32_t in_e
     uint32_t puVar2;
     int iVar3;
     (DmsgText_Clear(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x810))), 0u);
-      ((uint32_t (*)(void))(uintptr_t)0x101c5920u)();
+      (TextInputFiles_EntriesCtorEmpty((uint32_t)((int)param_1 + 0x860), in_eax, (uint32_t)((int)param_1 + 0x860), 0u, in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (2160), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10335220u));
-      uVar1 = Scene_GetTableValue(62u, 0u, 0u, &pnx_callee_edx);
+      uVar1 = Scene_GetTableValue(62u, in_edx, in_edx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(uVar1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0xffffffff));
       puVar2 = (uint32_t)((int)param_1 + 0xc);

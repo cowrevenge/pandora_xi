@@ -13,7 +13,7 @@ void gcBazaarCloseSet(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 267u, 0u, 0u, 0u, 0u, 0u, 0u, 267u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 267u, 0u, 0u, 0u, 0u, in_edx, in_edx, 267u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (iVar1 != 0) {
           xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1));
           ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar1, 8, 0);

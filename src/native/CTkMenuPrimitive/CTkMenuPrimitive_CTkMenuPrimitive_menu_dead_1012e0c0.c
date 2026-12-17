@@ -18,7 +18,7 @@ void CTkMenuPrimitive_CTkMenuPrimitive_menu_dead(uint32_t param_1, uint32_t para
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (ntGameTimeGet(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    uVar1 = (ntGameTimeGet(in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
       (CTkMenuMng_CTkMenuMng_OnMenuSwitchCtrl(0u, XI_CAST(struct CTkMenuMng *, 0u), 0x10621838u, 2048u, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, 2048u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       (CTkMenuMng_CTkMenuMng_OnMenuSwitchCtrl(0u, XI_CAST(struct CTkMenuMng *, 0u), 0x10621838u, 2048u, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, 2048u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272037592u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272037592u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);

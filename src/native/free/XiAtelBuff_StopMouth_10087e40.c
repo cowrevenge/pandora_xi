@@ -13,9 +13,9 @@ void XiAtelBuff_StopMouth(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if (((*(uint32_t *)((char *)(param_1) + 288u)) & 0x200) != 0) {
-        cVar1 = CYyObject_IsKindOf(XI_CAST(unsigned char *, in_ecx), 271781564u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        cVar1 = CYyObject_IsKindOf(XI_CAST(unsigned char *, in_ecx), 271781564u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
         if (cVar1 != '\0') {
-          (XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, in_ecx), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+          (XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, in_ecx), in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         }
       }
       *(uint16_t *)((char *)(param_1) + 334u) = (uint16_t)(0);

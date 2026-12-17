@@ -11,7 +11,7 @@ void CBaseInputPin_QueryInterface(uint32_t param_1, uint32_t param_2, uint32_t i
 
     ((uint32_t (*)(void))(uintptr_t)0x1025f960u)();
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

@@ -1,21 +1,26 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10110600.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtSlot_do_ctor_10110600.h"
+#include "FDtNode_do_read_members_10110700.h"
 #include "FDtObject_ctor_10112550.h"
 #include "GNString_fn_10109110_10109110.h"
 
-void FDtSlot_do_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void FDtSlot_do_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (FDtObject_ctor(XI_CAST(uint32_t *, param_1), in_ebx), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(0));
-      (GNString_fn_10109110((in_esi + 12u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (GNString_fn_10109110((in_esi + 20u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (GNString_fn_10109110((in_esi + 28u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (GNString_fn_10109110((in_esi + 12u), in_eax, (in_esi + 12u), in_edx, &pnx_callee_eax), 0u);
+      (GNString_fn_10109110((in_esi + 20u), in_eax, (in_esi + 20u), in_edx, &pnx_callee_eax), 0u);
+      (GNString_fn_10109110((in_esi + 28u), in_eax, (in_esi + 28u), in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0));
@@ -30,7 +35,7 @@ void FDtSlot_do_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332eb4u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x10110700u)(param_2);
+      FDtNode_do_read_members(0u, XI_CAST(unsigned char *, 0u), param_1, param_2, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

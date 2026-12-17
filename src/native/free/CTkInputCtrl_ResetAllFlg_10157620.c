@@ -13,7 +13,7 @@ void CTkInputCtrl_ResetAllFlg(uint32_t *param_1, uint32_t in_eax, uint32_t in_ed
 
     *(uint16_t *)((char *)(param_1) + 104u) = (uint16_t)(0);
 ;
-      (CTkMenuMng_SetCurMCD(XI_CAST(unsigned char *, 274864184u), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CTkMenuMng_SetCurMCD(XI_CAST(unsigned char *, 274864184u), 0u, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

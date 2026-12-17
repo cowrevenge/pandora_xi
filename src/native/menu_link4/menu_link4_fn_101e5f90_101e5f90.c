@@ -6,11 +6,13 @@
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
+#include "gcItemOneSpeaceGet_100eb800.h"
 #include "get_font_by_index_101c8c30.h"
 
 void menu_link4_fn_101e5f90(uint32_t pnx_entry, struct menu_link4 *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -160,7 +162,7 @@ E_101e6030:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t23 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), loc_1c, loc_18, eax, edx), 0u);
+    t23 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), loc_1c, loc_18, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x8)), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t24 = in_edx;
     self->field_0x25 = (uint8_t)(1u);
 ;
@@ -217,7 +219,7 @@ E_101e606c:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb800u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-9)));
+        t30 = gcItemOneSpeaceGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-9))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-9)), 0u, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
         t31 = in_edx;
         if ((uint8_t)t30 == 0u)
         {

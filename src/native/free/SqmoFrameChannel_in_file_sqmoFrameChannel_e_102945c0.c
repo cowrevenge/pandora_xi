@@ -18,31 +18,31 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_e(uint32_t param_1, uint32_t para
     int iVar2;
     iVar2 = 0;
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (48)) != 0) {
-        sqMemFree(in_eax, 272348504u, 461u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree(in_eax, 272348504u, 461u, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (52)) != 0) {
-        sqMemFree((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (52)), 0x103bb558u, 0x1d0, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (52)), 0x103bb558u, 0x1d0, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (56)) != 0) {
-        sqMemFree((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (56)), 0x103bb558u, 0x1d3, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (56)), 0x103bb558u, 0x1d3, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (44)) != 0) {
-        sqMemFree((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (44)), 0x103bb558u, 0x1d6, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (44)), 0x103bb558u, 0x1d6, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(param_2));
-      uVar1 = (SqMem_AllocZeroed(param_2, 4, 0x103bb558u, 0x1d9, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (SqMem_AllocZeroed(param_2, 4, 0x103bb558u, 0x1d9, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(uVar1));
-      uVar1 = (SqMem_AllocZeroed(param_2, 4, 0x103bb558u, 0x1da, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (SqMem_AllocZeroed(param_2, 4, 0x103bb558u, 0x1da, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(uVar1));
-      uVar1 = (SqMem_AllocZeroed((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) * param_2, 4, 0x103bb558u, 0x1db, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (SqMem_AllocZeroed((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) * param_2, 4, 0x103bb558u, 0x1db, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(uVar1));
-      (SqmoFrameChannel_in_file_sqmoFrameChannel_e_shared_step(param_1, 0u, 0u, 0u), 0u);
+      (SqmoFrameChannel_in_file_sqmoFrameChannel_e_shared_step(param_1, in_eax, in_ecx, in_edx), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (60), (uint8_t)(0));
-      uVar1 = (SqMem_AllocZeroed(param_2, 1, 0x103bb558u, 0x1e0, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (SqMem_AllocZeroed(param_2, 1, 0x103bb558u, 0x1e0, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(uVar1));
       if (0 < param_2) {
         do {
-          (SqmoFrameChannel_Apply(param_1, iVar2, 0u, 0u), 0u);
+          (SqmoFrameChannel_Apply(param_1, iVar2, in_ecx, in_edx), 0u);
           iVar2 = iVar2 + 1;
         } while (iVar2 < param_2);
       }

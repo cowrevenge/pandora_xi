@@ -11,7 +11,7 @@ void FDtBrowser_GotoNext(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((int32_t)(*(uint32_t *)((char *)(param_1) + 2288u)) != 0) {
-        iVar1 = FDtHist_GotoNext(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_edx);
+        iVar1 = FDtHist_GotoNext(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_edx);
         if (iVar1 != 0) {
           *(uint32_t *)((char *)(param_1) + 2280u) = (uint32_t)(3);
 ;

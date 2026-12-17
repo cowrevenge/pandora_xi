@@ -11,7 +11,7 @@ void FsAcquaintanceContainerSubA_deleting_dtor_plain(uint32_t param_1, uint32_t 
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103368a0u));
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

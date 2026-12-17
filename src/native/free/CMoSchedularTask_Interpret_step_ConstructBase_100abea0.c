@@ -55,7 +55,7 @@ double d19;
     }
 E_100abea0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (uint32_t)(uintptr_t)((CXiActor_ConstructBase((uint32_t)(uintptr_t)(self), in_eax, in_edx, 0u, &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((CXiActor_ConstructBase((uint32_t)(uintptr_t)(self), in_eax, ebx, (uint32_t)(uintptr_t)(self), in_edx, 0u, &pnx_callee_eax), 0u));
     t2 = machine_edx;
     *out_edx = t2;
     t3 = (uint32_t)(uintptr_t)((CMoAttachments_Construct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), edx, 0u, &pnx_callee_eax), 0u));

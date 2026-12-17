@@ -15,7 +15,7 @@ void NT_wraps_ntGameInit_do_ntTimeNowGet(uint32_t *param_1, uint32_t in_eax, uin
     if ((*(uint8_t *)((char *)(param_1) + 0u)) == '\0') {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      cVar1 = ntGameInit_do_ntTimeNowGet(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      cVar1 = ntGameInit_do_ntTimeNowGet(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(cVar1 == '\x01') & 0xffu)); return;
 /* COW_LIFTED END */
 }

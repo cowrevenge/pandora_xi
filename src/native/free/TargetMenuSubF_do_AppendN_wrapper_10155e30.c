@@ -17,7 +17,7 @@ uint32_t t1;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     *out_eax = arg1;
     *out_edx = t3;
-    t4 = (TargetMenuSubF_do_AppendN(t3, 0u, 0u, arg2, arg3, arg4, t2, t1, 0u, 0u, 0u, arg2, 0u, 0u), 0u);
+    t4 = (TargetMenuSubF_do_AppendN(t3, 0u, 0u, arg2, arg3, arg4, t2, t1, 0u, 0u, 0u, 0u, 0u, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
     t5 = in_edx;
     *out_edx = t5;
     return t4;

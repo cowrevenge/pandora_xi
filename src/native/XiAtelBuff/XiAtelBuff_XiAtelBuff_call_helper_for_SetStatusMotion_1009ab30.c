@@ -9,7 +9,7 @@ void XiAtelBuff_XiAtelBuff_call_helper_for_SetStatusMotion(uint32_t param_1, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(XI_CAST(unsigned char *, (param_1 + 592u)), 0u, 0u, 0u, 0u, 0u), 0u);
+    (XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(XI_CAST(unsigned char *, (param_1 + 592u)), 0u, 0u, 0u, 0u, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

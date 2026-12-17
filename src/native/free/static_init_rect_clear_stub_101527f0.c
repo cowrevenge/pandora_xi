@@ -10,8 +10,8 @@ void static_init_rect_clear_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (rect_clear_on_static_object_a(0u, 0u), 0u);
-    pnx_tail_10152810_101527f0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (rect_clear_on_static_object_a(in_eax, in_edx), 0u);
+    pnx_tail_10152810_101527f0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

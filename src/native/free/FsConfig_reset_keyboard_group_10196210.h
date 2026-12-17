@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsConfig_reset_keyboard_group(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void FsConfig_reset_keyboard_group(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi);

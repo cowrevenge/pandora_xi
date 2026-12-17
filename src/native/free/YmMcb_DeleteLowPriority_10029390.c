@@ -12,10 +12,10 @@ void YmMcb_DeleteLowPriority(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmMcb_fn_10028c70(in_esi, 0u, 0u, 0u), 0u);
-      (YmMcb_fn_10028c90(in_esi, 0u, 0u, 0u), 0u);
-      (YmMcb_fn_10028c50(in_esi, 0u, 0u, 0u), 0u);
-      (YmMcb_fn_10028c30(in_esi, 0u, 0u, 0u), 0u);
+    (YmMcb_fn_10028c70(in_esi, in_eax, in_ecx, in_edx), 0u);
+      (YmMcb_fn_10028c90(in_esi, in_eax, in_ecx, in_edx), 0u);
+      (YmMcb_fn_10028c50(in_esi, in_eax, in_ecx, in_edx), 0u);
+      (YmMcb_fn_10028c30(in_esi, in_eax, in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

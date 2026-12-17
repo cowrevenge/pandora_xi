@@ -10,7 +10,7 @@ void DrawAbilityList_do_config_flag_get(uint32_t param_1, uint32_t param_2, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (KaMenuBuff_fn_10193890(2, 0u, 0u, 0u), 0u);
+    cVar1 = (KaMenuBuff_fn_10193890(2, in_eax, in_ecx, in_edx), 0u);
       if ((cVar1 == '\0') && (param_2 != 0xffff)) {
         if (999 < param_2) {
           Menu_GetTableEntry(6, param_2 + -1000);

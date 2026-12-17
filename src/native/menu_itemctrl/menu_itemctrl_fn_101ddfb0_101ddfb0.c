@@ -10,7 +10,7 @@ void menu_itemctrl_fn_101ddfb0(uint32_t param_1, uint32_t in_eax, uint32_t in_ed
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-        operator_delete(in_eax, 0u);
+        operator_delete(in_eax, in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       }
       return;

@@ -9,7 +9,7 @@ void XiEvent_CodeWaitZoneLoad(uint32_t *param_1, uint32_t in_eax, uint32_t in_ec
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (XiZone_IsReadingExtData(0u, 0u), 0u);
+    cVar1 = (XiZone_IsReadingExtData(in_eax, in_edx), 0u);
       if (cVar1 == '\0') {
         *(uint16_t *)((char *)(param_1) + 598u) = (uint16_t)(uintptr_t)((int16_t)(*(uint16_t *)((char *)(param_1) + 598u)) + 1);
 ;

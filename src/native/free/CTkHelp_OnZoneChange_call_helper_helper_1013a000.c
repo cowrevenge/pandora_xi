@@ -9,7 +9,7 @@ void CTkHelp_OnZoneChange_call_helper_helper(uint32_t in_eax, uint32_t in_ecx, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (AtelIdle_wraps_ResetHelpAndTitle_thunk(in_ecx, 0u, 0u, 0u), 0u);
+    (AtelIdle_wraps_ResetHelpAndTitle_thunk(in_ecx, 0u, in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

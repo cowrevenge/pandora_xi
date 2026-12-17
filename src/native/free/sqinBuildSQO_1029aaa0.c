@@ -142,7 +142,7 @@ E_1029ab3b:
     *out_eax = arg2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t10 = (sqinSkinNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t10 = (sqinSkinNew(eax, 0u, ebx, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx));
     xi_st32(XI_PTR(unsigned char *, t10) + (28), (uint32_t)(arg1));

@@ -20,16 +20,16 @@ void screenshot_write_jpeg_alt(uint32_t param_1, uint32_t in_eax, uint32_t in_eb
     uint32_t this;
     int iVar3;
     uVar2 = 0;
-      this = (uint32_t)Mem_AllocDefault(3324u, 0u, 0u, &pnx_callee_edx);
+      this = (uint32_t)Mem_AllocDefault(3324u, in_edx, in_edx, &pnx_callee_edx);
       if (this != (uint32_t)0x0) {
-        iVar3 = (YkJpeg_YkJpeg_ctor(this, 0u, 0u, &pnx_callee_eax), 0u);
+        iVar3 = (YkJpeg_YkJpeg_ctor(this, in_eax, in_edx, &pnx_callee_eax), 0u);
         if (iVar3 != 0) {
-          cVar1 = YkJpeg_YkJpeg_CaptureAndEncode(XI_CAST(struct YkJpeg *, in_ecx), iVar3, 0x200, 0x17e, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+          cVar1 = YkJpeg_YkJpeg_CaptureAndEncode(XI_CAST(struct YkJpeg *, in_ecx), iVar3, 0x200, 0x17e, in_eax, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
           uVar2 = 0;
           if (cVar1 != '\0') {
             uVar2 = JpegScreenshot_WriteWithFileMngA(0u, 0u, iVar3, param_1, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebx);
           }
-          (YkJpeg_YkJpeg_ctor_alt(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u), 0u);
+          (YkJpeg_YkJpeg_ctor_alt(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx), 0u);
           ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(iVar3);
         }
       }

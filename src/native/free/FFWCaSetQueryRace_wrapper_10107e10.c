@@ -11,9 +11,9 @@ void FFWCaSetQueryRace_wrapper(uint32_t param_1, uint32_t param_2, uint32_t para
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = FFWCaSetQueryRace(in_ecx, param_1, param_2, 0u, 0u, 0u, &pnx_callee_ebx);
+    iVar1 = FFWCaSetQueryRace(in_ecx, param_1, param_2, param_2, 0u, 0u, &pnx_callee_ebx);
       if (0 < iVar1) {
-        iVar1 = (FFWCaSetQueryRace_wrapper_inner_step(param_1, param_3, 0u, 0u, 0u), 0u);
+        iVar1 = (FFWCaSetQueryRace_wrapper_inner_step(param_1, param_3, param_2, in_ecx, in_edx), 0u);
         if (iVar1 != 0) {
           *out_eax = (uint32_t)(1); return;
         }

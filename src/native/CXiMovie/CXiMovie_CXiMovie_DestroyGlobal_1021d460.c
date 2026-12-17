@@ -11,7 +11,7 @@ void CXiMovie_CXiMovie_DestroyGlobal(uint32_t in_eax, uint32_t in_ecx, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) != (uint32_t)0x0) {
-        (MenuPanels_ReleaseReturnTrue(0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (MenuPanels_ReleaseReturnTrue(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) != (uint32_t)0x0) {
           ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10666e7cu)) + (0))) + (24))))(1u);
           XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)0x0);

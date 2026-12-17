@@ -19,7 +19,7 @@ void YkWndMessageReply2_OnCreate(uint32_t *param_1, uint32_t in_eax, uint32_t in
     int iVar1;
     iVar1 = (uint32_t)(uintptr_t)(gcFriendRegistPossibleCheck(0u, XI_CAST(unsigned char *, 0u), in_ecx, 1, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 32u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 36u))), (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 92u))), in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
       if (iVar1 < 0) {
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), 5u, 3u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), 5u, 3u, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

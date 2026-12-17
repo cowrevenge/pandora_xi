@@ -17,7 +17,7 @@ void YkSoldierSubA_deleting_dtor_step_album_index_filename(uint32_t *param_1, ui
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10338608u);
 ;
       if (iVar1 != 0) {
-        (album_index_filename(in_edi, 0u, 0u), 0u);
+        (album_index_filename(in_edi, in_eax, in_edx), 0u);
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_edi);
         *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
 ;

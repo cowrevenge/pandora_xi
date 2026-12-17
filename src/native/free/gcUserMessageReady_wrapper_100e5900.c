@@ -17,7 +17,7 @@ void gcUserMessageReady_wrapper(uint32_t param_1, uint32_t eax, uint32_t in_eax,
     uint32_t puVar3;
     uint32_t puVar4;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        cVar1 = gcUserMessageReady(0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar1 = gcUserMessageReady(0u, in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar1 != '\0') {
           puVar3 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19d50);
           puVar4 = param_1;

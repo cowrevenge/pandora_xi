@@ -18,8 +18,6 @@ void png_handle_gAMA(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -295,7 +293,7 @@ E_102c4d45:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t21 = (png_set_gAMA(XI_CAST(unsigned char *, in_ecx), arg1, arg2, cow_dlo(d20), in_ecx, machine_edx, 0u, 0u, machine_edx, cow_dlo(d20), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t21 = (png_set_gAMA(XI_CAST(unsigned char *, in_ecx), arg1, arg2, cow_dlo(d20), in_ecx, machine_edx, 0u, 0u, machine_edx, cow_dlo(d20), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));

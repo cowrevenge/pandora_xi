@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwFont_menu_mcresed_10134e70.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWndItem_Close_101f2600.h"
 
 void FFwFont_menu_mcresed(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
@@ -10,8 +11,8 @@ void FFwFont_menu_mcresed(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272038080u, 0u, 0u, &pnx_callee_edx), 0u);
+    YkWndItem_Close(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, in_edx, 0u, &pnx_callee_edx);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272038080u, in_edx, 0u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -12,9 +12,9 @@ void CTkMenuWind_menu_mp_mncst(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (menu_mp_stat_close(0u, 0u), 0u);
-      (menu_mp_cstm_close(0u, 0u), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045316u, 0u, 0u, &pnx_callee_edx), 0u);
+    (menu_mp_stat_close(in_eax, in_edx), 0u);
+      (menu_mp_cstm_close(in_eax, in_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045316u, in_edx, 0u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

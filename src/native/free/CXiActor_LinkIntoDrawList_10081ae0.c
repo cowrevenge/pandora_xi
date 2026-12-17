@@ -20,7 +20,7 @@ void CXiActor_LinkIntoDrawList(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
 ;
         XI_GLOBAL(uint32_t, 0x1047d578u) = (uint32_t)(uintptr_t)(param_1);
 ;
-        uVar1 = Actor_CountAll(0u, 0u, &pnx_callee_edx);
+        uVar1 = Actor_CountAll(in_edx, in_edx, &pnx_callee_edx);
         *(uint32_t *)((char *)(param_1) + 116u) = (uint32_t)(uVar1);
 ;
         *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 136u)) | 2);

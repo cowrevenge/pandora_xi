@@ -9,7 +9,7 @@ void call_player_actor_status_is_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YkMyroom_fn_101cbdf0(6u, 0u);
+    YkMyroom_fn_101cbdf0(6u, in_eax);
       return;
 /* COW_LIFTED END */
 }

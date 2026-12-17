@@ -12,7 +12,7 @@ void YkWndClinkList_fn_101e51f0(uint32_t param_1, uint32_t in_eax, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (44)) != 0) {
-        (YkWndClinkName_DisableEdit(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (YkWndClinkName_DisableEdit(XI_CAST(unsigned char *, param_1), 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

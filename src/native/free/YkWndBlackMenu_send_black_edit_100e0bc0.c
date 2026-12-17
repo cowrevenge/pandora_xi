@@ -16,10 +16,10 @@ void YkWndBlackMenu_send_black_edit(uint32_t param_1, uint32_t param_2, uint32_t
         *out_eax = (uint32_t)(2); return;
       }
       if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108184)) != '\x01') {
-        gcCheckBlack(0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        gcCheckBlack(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
         *out_eax = (uint32_t)(2); return;
       }
-      cVar1 = send_0x03D_black_edit(param_1, param_2, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      cVar1 = send_0x03D_black_edit(param_1, param_2, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(1); return;
       }

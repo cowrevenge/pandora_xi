@@ -5,11 +5,13 @@
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "get_font_by_index_101c8c30.h"
+#include "menu_fep_fn_1011ba40_1011ba40.h"
 
 void YkWndPartySubA_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -126,7 +128,7 @@ E_102055da:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), loc_c, loc_8, eax, edx), 0u);
+        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), loc_c, loc_8, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t18 = in_edx;
         eax = t17;
         edx = t18;
@@ -137,7 +139,7 @@ E_102055e2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+    t19 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x1057823cu))), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi);
     t20 = in_edx;
     if ((uint8_t)t19 == 0u)
     {
@@ -161,7 +163,7 @@ E_102055f9:
 E_10205612:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+    t25 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x10578468u))), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi);
     if ((uint8_t)t25 != 0u)
     {
 E_10205621:

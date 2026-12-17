@@ -15,7 +15,7 @@ void pc_XiArea_RegionLoop(uint32_t param_1, uint32_t param_2, uint32_t in_eax, u
     iVar1 = 2;
       iVar2 = (int)param_1 + 0x60;
       do {
-        (XiZone_wraps_InitArea(param_2, iVar2, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (XiZone_wraps_InitArea(param_2, iVar2, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         iVar2 = iVar2 + 0x78;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

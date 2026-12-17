@@ -121,7 +121,7 @@ L_10143d13: ;
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (CTkMenuWind_menu_level(eax, ecx, edx), 0u);
+    t4 = (CTkMenuWind_menu_level(eax, 0u, ecx, 0u, edx, 0u, 0u), 0u);
     t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))) + (8));
     *out_edx = t5;
     t6 = (XI_GLOBAL(uint32_t, 0x10578204u));

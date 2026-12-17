@@ -27,7 +27,7 @@ void SendReqPost_work(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint3
       }
       bVar3 = 0;
       if (bVar1) {
-        iVar2 = wng_print(XI_CAST(unsigned char *, in_ecx), 1, param_1, param_2, 0xffffffff, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        iVar2 = wng_print(XI_CAST(unsigned char *, in_ecx), 1, param_1, param_2, 0xffffffff, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         bVar3 = iVar2 != 0;
       }
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(bVar3) & 0xffu)); return;

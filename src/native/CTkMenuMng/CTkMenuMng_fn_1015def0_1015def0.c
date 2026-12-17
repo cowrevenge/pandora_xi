@@ -11,7 +11,7 @@ void CTkMenuMng_fn_1015def0(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (84)) != 0) && (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))) + (77)) == '\x02')) {
-        CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, param_1), 6u, 0u, 0u, &pnx_callee_edx);
+        CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, param_1), 6u, in_edx, in_edx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

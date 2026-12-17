@@ -9,7 +9,7 @@ void std_string_Tidy_and_free(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (std_string_Tidy(XI_CAST(unsigned char *, in_ecx), 1u, 0u, 0u), 0u);
+    (std_string_Tidy(XI_CAST(unsigned char *, in_ecx), 1u, in_eax, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

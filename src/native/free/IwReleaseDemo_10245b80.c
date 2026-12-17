@@ -10,7 +10,7 @@ void IwReleaseDemo(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ThreadPool_Shutdown(XI_CAST(unsigned char *, in_ecx), 0u, &pnx_callee_eax), 0u);
+    (ThreadPool_Shutdown(XI_CAST(unsigned char *, in_ecx), in_edx, &pnx_callee_eax), 0u);
       if (((XI_GLOBAL(uint32_t, 0x106690a4u)) != 0) && ((XI_GLOBAL(uint32_t, 0x10669098u)) != (uint32_t)0x0)) {
         ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10669098u)) + (0))) + (24))))(1u);
         XI_GLOBAL(uint32_t, 0x10669098u) = (uint32_t)((uint32_t)0x0);

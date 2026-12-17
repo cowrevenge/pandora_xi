@@ -10,7 +10,7 @@ void Weather_wraps_SetNormalized(uint32_t in_eax, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (Time_SetNormalized(275106588u, 2592000u, 0u, &pnx_callee_eax), 0u);
+    (Time_SetNormalized(275106588u, 2592000u, in_edx, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

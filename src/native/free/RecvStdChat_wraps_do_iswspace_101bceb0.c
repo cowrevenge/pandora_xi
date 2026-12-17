@@ -19,7 +19,7 @@ void RecvStdChat_wraps_do_iswspace(uint32_t param_1, uint32_t param_2, uint32_t 
     if ((XI_GLOBAL(uint32_t, 0x10662dc0u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      uVar1 = TextInputFiles_do_iswspace(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = TextInputFiles_do_iswspace(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

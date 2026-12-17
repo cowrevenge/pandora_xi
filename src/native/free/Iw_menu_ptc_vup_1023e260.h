@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Iw_menu_ptc_vup(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax);
+void Iw_menu_ptc_vup(uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax);

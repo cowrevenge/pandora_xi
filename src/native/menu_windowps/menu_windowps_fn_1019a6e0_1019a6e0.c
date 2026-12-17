@@ -10,13 +10,13 @@ void menu_windowps_fn_1019a6e0(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (config_get_value(185u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    uVar1 = (config_get_value(185u, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(186u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(186u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(187u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(187u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(188u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(188u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(uVar1));
       return;
 /* COW_LIFTED END */

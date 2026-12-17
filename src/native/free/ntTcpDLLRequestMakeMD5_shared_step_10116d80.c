@@ -23,7 +23,7 @@ void ntTcpDLLRequestMakeMD5_shared_step(uint32_t param_1, uint32_t param_2, uint
         (NetCellFont_do_md5_init_second_copy_wrapper(param_2, param_3, param_4, 0u), 0u);
         return;
       }
-      (NetCellFont_do_md5_init_second_copy(param_2, param_3, param_4, 0x10, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (NetCellFont_do_md5_init_second_copy(param_2, param_3, param_4, 0x10, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -758,7 +758,7 @@ E_102b2964:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (620), xi_ld32(pnx_sp0 + (-620)));
 
-    t71 = (sqinClusterNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t71 = (sqinClusterNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     eax = t71;
 E_102b296c:
     xi_st32(XI_PTR(unsigned char *, eax) + (56), (uint32_t)(edi));

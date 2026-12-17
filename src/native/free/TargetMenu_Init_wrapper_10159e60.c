@@ -14,7 +14,7 @@ void TargetMenu_Init_wrapper(uint32_t in_eax, uint32_t in_edx)
     this = 0x10579d38u;
       iVar1 = 100;
       do {
-        (TargetMenu_Init(this, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (TargetMenu_Init(this, in_eax, in_edx, 0u, &pnx_callee_eax), 0u);
         this = this + 0x15ac;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

@@ -11,7 +11,7 @@ void sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step_wrapper(uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step(in_edx, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step(in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, in_edx) + (0), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, in_edx) + (16), (uint32_t)(param_3));
       xi_st32(XI_PTR(unsigned char *, in_edx) + (32), (uint32_t)(param_4));

@@ -13,7 +13,7 @@ void CMoAttachments_Construct(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx
     (ActorHandle_Constructor(XI_CAST(uint32_t *, in_ecx)), 0u);
       (ActorHandle_Constructor(XI_CAST(uint32_t *, (in_esi + 32u))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032ab08u));
-      (YmAttachments_fn_1003b640(in_esi, 0u, 0u), 0u);
+      (YmAttachments_fn_1003b640(in_esi, in_eax, in_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

@@ -13,7 +13,7 @@ void LobbyUi_WaitForState1_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in
     int iVar1;
     iVar1 = 0x22;
       do {
-        LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx);
+        LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), 0u, in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       return;

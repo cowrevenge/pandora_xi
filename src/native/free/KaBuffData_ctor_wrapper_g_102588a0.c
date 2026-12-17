@@ -11,7 +11,7 @@ void KaBuffData_ctor_wrapper_g(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033ce80u));
-      (KaBuffData_ctor(in_ecx, 0u, &pnx_callee_eax), 0u);
+      (KaBuffData_ctor(in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033ce90u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

@@ -13,12 +13,12 @@ void FsWindowConfigMenuSubC_OnCreate(uint32_t param_1, uint32_t param_2, uint32_
     uVar1 = 0;
       do {
         if (xi_ld32(XI_PTR(unsigned char *, 0x10379ed4u + 4u * (uint32_t)(uVar1 * 2))) == param_1) {
-          (FsConfig_setConfigValue(xi_ld32(XI_PTR(unsigned char *, 0x10379ed0u + 4u * (uint32_t)(uVar1 * 2))), param_2, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+          (FsConfig_setConfigValue(xi_ld32(XI_PTR(unsigned char *, 0x10379ed0u + 4u * (uint32_t)(uVar1 * 2))), param_2, 0u, in_ecx, in_edx, &pnx_callee_eax), 0u);
           return;
         }
         uVar1 = uVar1 + 1;
       } while (uVar1 < 5);
-      (FsConfig_setConfigValue(param_1, param_2, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (FsConfig_setConfigValue(param_1, param_2, 0u, in_ecx, in_edx, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

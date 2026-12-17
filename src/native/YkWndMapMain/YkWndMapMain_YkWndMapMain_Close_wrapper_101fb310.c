@@ -17,7 +17,7 @@ void YkWndMapMain_YkWndMapMain_Close_wrapper(uint32_t param_1, uint32_t in_eax, 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (124), (uint32_t)(0x101f7b40u));
       }
-      (YkWndMapMain_Close(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (YkWndMapMain_Close(XI_CAST(unsigned char *, in_ecx), 0u, 0u, in_edx, in_edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

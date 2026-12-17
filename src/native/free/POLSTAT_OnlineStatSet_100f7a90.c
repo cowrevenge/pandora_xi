@@ -15,7 +15,7 @@ uint32_t POLSTAT_OnlineStatSet(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
       }
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (36), (uint32_t)(param_1));
       xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (52), (uint8_t)(1));
-      return (sqKbdUninitAPI(0u, 0u), 0u);
+      return (sqKbdUninitAPI(in_ecx, in_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

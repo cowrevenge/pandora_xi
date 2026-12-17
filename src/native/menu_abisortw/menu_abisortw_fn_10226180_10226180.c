@@ -16,8 +16,8 @@ void menu_abisortw_fn_10226180(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
     if (((XI_GLOBAL(uint32_t, 0x10667140u)) & 1) == 0) {
         XI_GLOBAL(uint32_t, 0x10667140u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10667140u)) | 1);
 ;
-        (MenuPanels_singleton_step_rect_clear(275149000u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-        fn_103134c6(270688704u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        (MenuPanels_singleton_step_rect_clear(275149000u, in_eax, in_edx, 0u, &pnx_callee_eax), 0u);
+        fn_103134c6(270688704u, in_eax, in_edx, in_eax, in_ecx, &pnx_callee_ecx, &pnx_callee_edx);
       }
       *out_eax = (uint32_t)(0x106670c8u); return;
 /* COW_LIFTED END */

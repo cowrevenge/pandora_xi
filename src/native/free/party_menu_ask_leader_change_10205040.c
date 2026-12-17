@@ -10,7 +10,7 @@ void party_menu_ask_leader_change(uint32_t param_1, uint32_t in_ecx, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x106643a8u)) != 0) {
-        (YkWndPartyLeader1_fn_10202d30(0x10205020u, param_1, 0, 1, 0, 0, 0u, 0u), 0u);
+        (YkWndPartyLeader1_fn_10202d30(0x10205020u, param_1, 0, 1, 0, 0, in_ecx, in_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

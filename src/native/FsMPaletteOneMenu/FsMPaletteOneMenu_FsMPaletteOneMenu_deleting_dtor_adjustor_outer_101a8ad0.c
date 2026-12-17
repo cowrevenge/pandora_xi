@@ -9,7 +9,7 @@ void FsMPaletteOneMenu_FsMPaletteOneMenu_deleting_dtor_adjustor_outer(uint32_t i
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_101a37d0_101a8ad0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
+    pnx_tail_101a37d0_101a8ad0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

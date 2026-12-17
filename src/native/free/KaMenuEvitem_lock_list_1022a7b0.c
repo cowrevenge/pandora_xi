@@ -11,7 +11,7 @@ void KaMenuEvitem_lock_list(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (KaListBox_DisableDrawButton(XI_CAST(unsigned char *, param_1)), 0u);
-      (KaListBox_DisableDrawScroll(XI_CAST(uint32_t *, in_esi), 0u, 0u, 0u), 0u);
+      (KaListBox_DisableDrawScroll(XI_CAST(uint32_t *, in_esi), in_eax, in_esi, in_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (144), (uint32_t)(3));
       return;
 /* COW_LIFTED END */

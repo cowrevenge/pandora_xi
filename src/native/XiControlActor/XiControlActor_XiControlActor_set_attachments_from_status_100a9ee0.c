@@ -16,13 +16,13 @@ void XiControlActor_XiControlActor_set_attachments_from_status(uint32_t param_1,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uint32_t uVar2;
-    uVar1 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, in_ecx), 0u, 0u, &pnx_callee_edx);
+    uVar1 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, in_ecx), in_edx, 0u, &pnx_callee_edx);
       uVar2 = CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, 0u), param_3, in_ecx, in_edx, in_edx, &pnx_callee_edx);
-      (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), uVar2, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), uVar1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), uVar2, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), uVar1, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(param_3));
-      (glow_tasks_walk(param_1, 15u, 0u, 0u, 0u, 0u, 0u), 0u);
+      (glow_tasks_walk(param_1, 15u, in_eax, param_1, 0u, in_edx, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

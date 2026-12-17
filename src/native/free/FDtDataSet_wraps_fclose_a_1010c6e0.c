@@ -13,7 +13,7 @@ void FDtDataSet_wraps_fclose_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ed
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) != 0) {
-        fn_10311f70(XI_CAST(unsigned char *, param_1), in_eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
+        fn_10311f70(XI_CAST(unsigned char *, param_1), in_eax, in_eax, 0u, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
         xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
       }
       return;

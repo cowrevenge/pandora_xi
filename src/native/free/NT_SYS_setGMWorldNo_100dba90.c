@@ -9,7 +9,7 @@ void NT_SYS_setGMWorldNo(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (gcLoginSetGMWorldNo(in_eax, 0u, 0u), 0u);
+    (gcLoginSetGMWorldNo(in_eax, in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

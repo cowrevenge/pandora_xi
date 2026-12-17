@@ -10,9 +10,9 @@ void FDtSelectionNode_fn_10112bb0(uint32_t param_1, uint32_t param_2, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FDtDataSet_FDtDataSet_dtor_wrapper(XI_CAST(struct FDtDataSet *, param_1), 0u), 0u);
+    (FDtDataSet_FDtDataSet_dtor_wrapper(XI_CAST(struct FDtDataSet *, param_1), in_edx), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

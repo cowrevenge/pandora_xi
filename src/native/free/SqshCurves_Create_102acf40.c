@@ -11,8 +11,8 @@ void SqshCurves_Create(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (SqMem_AllocZeroed(1u, 108u, 272363368u, 36u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (SqshCurves_Init(uVar1, 0u, 0u, 0u), 0u);
+    uVar1 = (SqMem_AllocZeroed(1u, 108u, 272363368u, 36u, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+      (SqshCurves_Init(uVar1, in_eax, in_ecx, in_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

@@ -22,7 +22,7 @@ void BlueMagicSetListMenu_cycle_sort_mode(uint32_t *param_1, uint32_t in_eax, ui
         *(uint8_t *)((char *)(param_1) + 54u) = (uint8_t)(0);
 ;
       }
-      (YmSePlayMessageFeed(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (YmSePlayMessageFeed(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       (BlueMagicSetListMenu_do_C(XI_CAST(unsigned char *, in_ecx), 0u, 0u), 0u);
       return;
 /* COW_LIFTED END */

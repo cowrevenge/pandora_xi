@@ -19,7 +19,7 @@ void YkWndCombine_Send_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
     if ((*(uint32_t *)((char *)(param_1) + 0u)) == 0) {
         *out_eax = (uint32_t)(1); return;
       }
-      YkWndCombine_Send((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x101e0940u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      YkWndCombine_Send((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x101e0940u, 0u, 0u, in_ecx, 0u, in_edx, 0u, in_edx, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

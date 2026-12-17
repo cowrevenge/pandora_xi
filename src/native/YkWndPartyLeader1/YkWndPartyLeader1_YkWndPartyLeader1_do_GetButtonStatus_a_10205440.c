@@ -14,9 +14,9 @@ void YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a(uint32_t param_1, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, in_ecx), in_edi, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    iVar1 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, in_ecx), in_edi, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 == 5) {
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), 11u, in_edi, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), 11u, in_edi, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

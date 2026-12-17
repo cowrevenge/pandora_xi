@@ -16,13 +16,13 @@ void CMoDX_create_ot(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = Mem_AllocDefault(24u, 0u, 0u, &pnx_callee_edx);
+    iVar1 = Mem_AllocDefault(24u, in_edx, in_edx, &pnx_callee_edx);
       if (iVar1 == 0) {
         XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)(0);
 ;
       }
       else {
-        XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)((CMoOT_ctor(in_ecx, 0u, 0u, &pnx_callee_eax), 0u));
+        XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)((CMoOT_ctor(in_ecx, in_eax, in_edx, &pnx_callee_eax), 0u));
 ;
       }
       (OtLink_Init(XI_CAST(unsigned char *, in_ecx), 512u, 0u, 1140850688u, 1140850688u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);

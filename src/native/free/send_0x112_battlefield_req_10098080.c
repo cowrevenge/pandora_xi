@@ -13,7 +13,7 @@ void send_0x112_battlefield_req(uint32_t param_1, uint32_t param_2, uint32_t eax
    reading, and cowdiff against the generated original is what decides whether it is real. */
     const uint32_t cow_eax_base = (uint32_t)(param_1);   /* what the guest left in the rest of eax when it wrote only the low part */
     int iVar1;
-    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 274u, 0u, 0u, 0u, 0u, 0u, 0u, 274u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 274u, 0u, 0u, 0u, 0u, in_edx, in_edx, 274u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }

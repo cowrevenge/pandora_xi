@@ -14,7 +14,7 @@ uint32_t KaMenuBuff_CursorUpdate(uint32_t *param_1, uint32_t in_eax, uint32_t in
     if ((*(uint32_t *)((char *)(param_1) + 64u)) == 0) {
         return 0;
       }
-      return (KaMenuBuff_ResetHelp(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      return (KaMenuBuff_ResetHelp(XI_CAST(unsigned char *, in_ecx), in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

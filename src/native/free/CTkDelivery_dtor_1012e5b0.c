@@ -15,7 +15,7 @@ void CTkDelivery_dtor(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t 
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103335e8u));
       if ((XI_GLOBAL(uint32_t, 0x1057819cu)) != 0) {
-        operator_delete((XI_GLOBAL(uint32_t, 0x1057819cu)), 0u);
+        operator_delete((XI_GLOBAL(uint32_t, 0x1057819cu)), in_eax);
         XI_GLOBAL(uint32_t, 0x1057819cu) = (uint32_t)(0);
 ;
       }

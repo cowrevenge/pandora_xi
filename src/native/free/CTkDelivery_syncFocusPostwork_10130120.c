@@ -12,7 +12,7 @@ void CTkDelivery_syncFocusPostwork(uint32_t param_1, uint32_t in_eax, uint32_t i
     int iVar1;
     iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (444));
       if ((-1 < iVar1) && (iVar1 < 8)) {
-        (SendReqPost_work(2u, in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (SendReqPost_work(2u, in_eax, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
       return;

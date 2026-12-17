@@ -11,7 +11,7 @@ void XiAtelMess_XiAtelMess_format_braced_inner_step_a(uint32_t param_1, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    XiAtelMess_format_braced_inner_step_a_inner_step(in_ecx, in_eax, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    XiAtelMess_format_braced_inner_step_a_inner_step(in_ecx, in_eax, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

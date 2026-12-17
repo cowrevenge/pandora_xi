@@ -19,8 +19,8 @@ void YkWndPartySolo1_dtor(uint32_t *param_1, uint32_t edi, uint32_t esi, uint32_
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033a730u);
 ;
       if (iVar1 != 0) {
-        (YmIcon_dtor(XI_CAST(unsigned char *, in_edi), 0u, 0u, &pnx_callee_edx), 0u);
-        operator_delete(in_edi, 0u);
+        (YmIcon_dtor(XI_CAST(unsigned char *, in_edi), in_edx, in_edx, &pnx_callee_edx), 0u);
+        operator_delete(in_edi, in_eax);
         *(uint32_t *)((char *)(param_1) + 76u) = (uint32_t)(0);
 ;
       }

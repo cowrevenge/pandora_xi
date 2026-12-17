@@ -11,7 +11,7 @@ void FDtReportError(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x104e1708u)) != 0) {
-        (NetCellFont_RecorderRecordCode(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, &pnx_callee_edx), 0u);
+        (NetCellFont_RecorderRecordCode(XI_CAST(unsigned char *, in_ecx), param_1, param_2, in_eax, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

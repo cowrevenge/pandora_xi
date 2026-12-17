@@ -11,7 +11,7 @@ void YkWndPartyList_fn_10203500(uint32_t param_1, uint32_t param_2, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if ((param_2 == '\0') || (param_1 < 6)) {
-        uVar1 = (YkWndPartyList_fn_102034a0(param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        uVar1 = (YkWndPartyList_fn_102034a0(param_1, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         *out_eax = (uint32_t)(uVar1); return;
       }
       *out_eax = (uint32_t)(0); return;

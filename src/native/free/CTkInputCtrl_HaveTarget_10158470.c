@@ -10,7 +10,7 @@ void CTkInputCtrl_HaveTarget(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkInputCtrl_CheckValidTarget(in_ecx, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (CTkInputCtrl_CheckValidTarget(in_ecx, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(iVar1 != 0); return;
 /* COW_LIFTED END */
 }

@@ -13,7 +13,7 @@ void cmdf_COM_TARGNPC_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (cmdf_COM_TARGNPC(0u, XI_CAST(unsigned char *, 0u), in_ecx, param_1, in_ecx, in_edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      YmTask_YmTask_wraps_cmdf_COM_TARGNPC(XI_CAST(struct YmTask *, in_ecx), in_esi, 0u, 0u);
+      YmTask_YmTask_wraps_cmdf_COM_TARGNPC(XI_CAST(struct YmTask *, in_ecx), in_esi, in_eax, in_edx);
       return;
 /* COW_LIFTED END */
 }

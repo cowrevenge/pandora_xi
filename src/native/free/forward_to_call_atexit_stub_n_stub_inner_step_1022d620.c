@@ -14,7 +14,7 @@ void forward_to_call_atexit_stub_n_stub_inner_step(uint32_t in_eax, uint32_t in_
     this = 0x10667a90u;
       iVar1 = 0xf;
       do {
-        (forward_do_Clear(this, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (forward_do_Clear(this, in_eax, this, in_edx, 0u, &pnx_callee_eax), 0u);
         this = this + 0x94;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

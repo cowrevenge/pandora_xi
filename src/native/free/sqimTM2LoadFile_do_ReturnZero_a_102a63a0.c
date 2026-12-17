@@ -3,6 +3,7 @@
 #include "sqimTM2LoadFile_do_ReturnZero_a_102a63a0.h"
 #include "SqScriptRead_ReturnZero_1028a100.h"
 #include "game_do_fread_10298a60.h"
+#include "sqIOSwapBytes_10292150.h"
 
 void sqimTM2LoadFile_do_ReturnZero_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
@@ -13,13 +14,13 @@ void sqimTM2LoadFile_do_ReturnZero_a(uint32_t param_1, uint32_t param_2, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = game_do_fread(in_esi, 1u, 16u, in_eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = game_do_fread(in_esi, 1u, 16u, in_eax, param_2, in_ecx, 0u, in_edx, 0u, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 != 0x10) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       iVar1 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
       if (iVar1 != 0) {
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292150u)(param_1 + 4, 4, 3);
+        (sqIOSwapBytes(XI_CAST(unsigned char *, in_ecx), param_1 + 4, 4, 3, in_edx, in_edx, param_1 + 4, 3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0xff) & 0xffu)); return;
 /* COW_LIFTED END */

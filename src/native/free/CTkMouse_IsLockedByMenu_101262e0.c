@@ -12,7 +12,7 @@ void CTkMouse_IsLockedByMenu(uint32_t param_1, uint32_t in_eax, uint32_t in_edx,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if (xi_ld8(XI_PTR(unsigned char *, param_1) + (77)) == '\x02') {
-        cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, param_1), 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, param_1), 0u, in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }

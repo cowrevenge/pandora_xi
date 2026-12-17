@@ -25,7 +25,7 @@ void FsTextInput_init(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32
       if (((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) < '\0') && ((iVar2 == 2 || (iVar2 == 3)))) {
         iVar2 = 1;
       }
-      (FsWordCompletion_init(XI_CAST(unsigned char *, in_ecx), iVar2 + 1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (FsWordCompletion_init(XI_CAST(unsigned char *, in_ecx), iVar2 + 1, in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       cVar1 = FsWordCompletion_load(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 == '\0') {
         (TextInputFiles_Nop(), 0u);

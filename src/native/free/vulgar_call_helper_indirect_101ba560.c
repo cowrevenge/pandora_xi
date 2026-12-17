@@ -9,7 +9,7 @@ void vulgar_call_helper_indirect(uint32_t in_eax, uint32_t in_ecx, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (TextInputFiles_ClearBufferB(in_ecx, 0u, 0u), 0u);
+    (TextInputFiles_ClearBufferB(in_ecx, in_eax, in_edx), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

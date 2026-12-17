@@ -16,7 +16,7 @@ void VCalibrate2_fn_10186d60(uint32_t param_1, uint32_t param_2, uint32_t param_
     iVar3 = 0;
       piVar2 = (uint32_t)(param_1 + 0xb4);
       while (((xi_ld32(XI_PTR(unsigned char *, piVar2) + (-84)) == 0 || (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) == 0)) ||
-             (iVar1 = XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)), param_2, param_3, 0u, 0u, param_2, &pnx_callee_st, &pnx_callee_top, 0u), iVar1 == 0))) {
+             (iVar1 = XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)), param_2, param_3, in_edx, 0u, param_2, &pnx_callee_st, &pnx_callee_top, 0u), iVar1 == 0))) {
         iVar3 = iVar3 + 1;
         piVar2 = piVar2 + 4u * (uint32_t)(0x1e);
         if (1 < iVar3) {

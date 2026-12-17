@@ -17,7 +17,7 @@ void XiActor_GetPrev(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32
         if (iVar1 == 0) {
           *out_eax = (uint32_t)(0); return;
         }
-        cVar2 = CYyObject_IsKindOf(XI_CAST(unsigned char *, in_ecx), 271776016u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        cVar2 = CYyObject_IsKindOf(XI_CAST(unsigned char *, in_ecx), 271776016u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
         if (cVar2 == '\0') break;
         iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (88));
       }

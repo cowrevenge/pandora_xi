@@ -11,7 +11,7 @@ void CTkPost_PhaseAcceptGet(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
     char cVar1;
     int iVar2;
     iVar2 = (int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (76)) + -1;
-      cVar1 = SendReqPost_get(1, iVar2, 0xffffffff, 0u);
+      cVar1 = SendReqPost_get(1, iVar2, 0xffffffff, in_eax);
       if (cVar1 == '\0') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x13));
         return;

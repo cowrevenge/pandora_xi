@@ -13,9 +13,9 @@ void KO_do_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032b6d8u);
 ;
       if (iVar1 != 0) {
-        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 84u)), 0u, 0u, 0u), 0u);
-        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 44u)), 0u, 0u, 0u), 0u);
-        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 4u)), 0u, 0u, 0u), 0u);
+        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 84u)), in_eax, (in_esi + 84u), in_edx), 0u);
+        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 44u)), in_eax, (in_esi + 44u), in_edx), 0u);
+        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 4u)), in_eax, (in_esi + 4u), in_edx), 0u);
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
 ;

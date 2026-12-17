@@ -14,7 +14,7 @@ void CTkStringDlg_SetMode(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
-    piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 0x1036ffc8u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 0x1036ffc8u, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(piVar1);
 ;
       *(uint8_t *)((char *)(param_1) + 20u) = (uint8_t)(param_2);

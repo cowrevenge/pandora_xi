@@ -13,7 +13,7 @@ void SynthFavoriteToggleMenuSubC_make_list_inner_step_b(uint32_t in_eax, uint32_
     uint8_t bVar3;
     int iVar4;
     uint32_t puVar5;
-    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(0u);
+    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }

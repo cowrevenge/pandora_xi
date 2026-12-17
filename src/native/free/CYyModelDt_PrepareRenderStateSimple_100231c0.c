@@ -15,7 +15,7 @@ void CYyModelDt_PrepareRenderStateSimple(uint32_t param_1, uint32_t param_2, uin
     XI_GLOBAL(uint32_t, 0x10456e40u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_4) + (64)) + 0xfU & 0xfffffff0);
 ;
       if ((xi_ld8(XI_PTR(unsigned char *, param_4) + (60)) == '\0') && ((xi_ld8(XI_PTR(unsigned char *, param_1) + (48)) & 0x10) != 0)) {
-        (SkinVerticesSimple(XI_CAST(unsigned char *, in_ecx), param_1, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SkinVerticesSimple(XI_CAST(unsigned char *, in_ecx), param_1, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

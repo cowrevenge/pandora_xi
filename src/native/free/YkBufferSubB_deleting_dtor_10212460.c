@@ -11,9 +11,9 @@ void YkBufferSubB_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033bcc8u));
-      (YkBuffer_dtor(in_ecx, 0u, 0u), 0u);
+      (YkBuffer_dtor(in_ecx, in_eax, in_edx), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

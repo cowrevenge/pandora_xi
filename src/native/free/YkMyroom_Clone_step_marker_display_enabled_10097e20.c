@@ -11,11 +11,11 @@ void YkMyroom_Clone_step_marker_display_enabled(uint32_t param_1, uint32_t in_ea
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = KaMenuEvitem_fn_10087650(0u);
+    cVar1 = KaMenuEvitem_fn_10087650(in_eax);
       if (cVar1 == '\0') {
         return;
       }
-      (Acter_TestFlagTable(param_1 >> 5, 1 << ((uint8_t)param_1 & 0x1f), 0u, &pnx_callee_eax), 0u);
+      (Acter_TestFlagTable(param_1 >> 5, 1 << ((uint8_t)param_1 & 0x1f), in_eax, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

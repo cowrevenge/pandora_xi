@@ -12,7 +12,7 @@ void sqmdIOLoadByFormat_wrapper_a(uint32_t param_1, uint32_t in_eax, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     (Texture_set_global_indirect(0u), 0u);
-      uVar1 = (sqmdIOLoadByFormat(param_1, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (sqmdIOLoadByFormat(param_1, in_eax, in_ecx, in_edx, 0u, &pnx_callee_eax), 0u);
       (Texture_set_global_indirect(255u), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */

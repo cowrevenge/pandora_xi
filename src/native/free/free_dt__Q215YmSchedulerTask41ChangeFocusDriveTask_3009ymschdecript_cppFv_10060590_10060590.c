@@ -18,7 +18,7 @@ void free_dt__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv_1
         XI_GLOBAL(uint32_t, 0x1047bf18u) = (uint32_t)(0);
 ;
       }
-      (CMoTask_Destructor(in_ecx, 0u, 0u), 0u);
+      (CMoTask_Destructor(in_ecx, 0u, in_edx), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(param_1);
       }

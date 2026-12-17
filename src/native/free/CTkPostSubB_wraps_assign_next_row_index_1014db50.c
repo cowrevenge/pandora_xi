@@ -12,7 +12,7 @@ void CTkPostSubB_wraps_assign_next_row_index(uint32_t *param_1, uint32_t param_2
 
     *(uint16_t *)((char *)(param_1) + 92u) = (uint16_t)(param_2);
 ;
-      (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578450u))) + (8)), 0, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578450u))) + (8)), 0, in_edx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -2,15 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "IwErrorConst_1023e4a0.h"
 #include "IwSetErrorStringMain_wrapper_1023be20.h"
+#include "Iw_show_menu_and_wait_1023e0c0.h"
 
 void IwErrorConst(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (IwSetErrorStringMain_wrapper(in_eax, 0u, 0u, 0u), 0u);
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x1023e0c0u)((XI_GLOBAL(uint32_t, 0x10668ff4u)));
+    (IwSetErrorStringMain_wrapper(in_eax, param_1, in_ecx, in_edx), 0u);
+      (Iw_show_menu_and_wait((XI_GLOBAL(uint32_t, 0x10668ff4u)), param_1, 0u, in_ecx, 0u, in_edx, 0u, 0u, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

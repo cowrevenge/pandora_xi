@@ -13,13 +13,13 @@ void YkMyroom_fn_100a0080(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
     short sVar1;
     uint32_t uVar2;
     int iVar3;
-    uVar2 = (YkMyroom_fn_100fc300(0u, &pnx_callee_eax), 0u);
-      if (((short)uVar2 != 0) && (sVar1 = Acter_IndexIfMatchesKinds(uVar2, 0u), sVar1 != 0)) {
+    uVar2 = (YkMyroom_fn_100fc300(in_eax, &pnx_callee_eax), 0u);
+      if (((short)uVar2 != 0) && (sVar1 = Acter_IndexIfMatchesKinds(uVar2, in_eax), sVar1 != 0)) {
         return;
       }
       iVar3 = 0;
       do {
-        sVar1 = Acter_IndexIfMatchesKinds(iVar3, 0u);
+        sVar1 = Acter_IndexIfMatchesKinds(iVar3, in_eax);
         if (sVar1 != 0) {
           return;
         }

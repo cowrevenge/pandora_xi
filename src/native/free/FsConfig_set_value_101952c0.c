@@ -20,7 +20,7 @@ void FsConfig_set_value(uint32_t param_1, uint32_t param_2, uint32_t param_3, ui
       if ((param_2 != 0xce) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (8)) == param_3)) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      iVar2 = (FsConfig_fn_10196040(iVar1, param_3, 0u, 0u, &pnx_callee_eax), 0u);
+      iVar2 = (FsConfig_fn_10196040(iVar1, param_3, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (iVar2 < 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }

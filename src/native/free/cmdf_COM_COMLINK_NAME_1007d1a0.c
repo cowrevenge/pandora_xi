@@ -11,7 +11,7 @@ void cmdf_COM_COMLINK_NAME(uint32_t param_1, uint32_t param_2, uint32_t param_3,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4)) != 0) {
-        cVar1 = (gcGroupComlinkNameSet(0u, &pnx_callee_eax), 0u);
+        cVar1 = (gcGroupComlinkNameSet(in_eax, &pnx_callee_eax), 0u);
         if (cVar1 != '\x01') {
           *out_eax = (uint32_t)(-param_3); return;
         }

@@ -15,11 +15,11 @@ void YkZip_YkZip_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_e
         xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (16)) != 0) {
-        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (16)), 0u);
+        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (16)), in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
       }
       if ((param_2 & 1) != 0) {
-        operator_delete(param_1, 0u);
+        operator_delete(param_1, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

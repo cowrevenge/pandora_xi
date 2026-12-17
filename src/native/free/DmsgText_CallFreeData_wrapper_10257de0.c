@@ -11,7 +11,7 @@ void DmsgText_CallFreeData_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t i
 
     if (param_1 != 0) {
         ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       return;
 /* COW_LIFTED END */

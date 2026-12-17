@@ -657,7 +657,7 @@ E_1029fdfe:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     *out_edx = t122;
     xi_st32(pnx_sp0 + (616), xi_ld32(pnx_sp0 + (-628)));
-    t123 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), eax, t121, edx, &pnx_callee_eax), 0u);
+    t123 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), 0u, 0u, eax, t121, edi, edx, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
     t124 = in_ecx;
     t125 = machine_edx;
     if ((uint8_t)t123 == 0u)

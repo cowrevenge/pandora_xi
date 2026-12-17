@@ -14,7 +14,7 @@ void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t para
     if (param_2 == (uint32_t)0x0) {
         param_2 = 0x103d3c84u;
       }
-      (FFWCaBuildQueryExInfo2(param_1, param_2, param_3, param_4, param_5, 0, 0x100e3070u, 0x100e3130u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (FFWCaBuildQueryExInfo2(param_1, param_2, param_3, param_4, param_5, 0, 0x100e3070u, 0x100e3130u, in_ecx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

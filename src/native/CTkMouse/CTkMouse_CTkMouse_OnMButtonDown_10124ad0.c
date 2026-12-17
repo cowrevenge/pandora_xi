@@ -32,7 +32,7 @@ void CTkMouse_CTkMouse_OnMButtonDown(uint32_t *param_1, uint32_t in_eax, uint32_
 ;
         cVar1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
         if ((cVar1 != '\0') && (((*(uint8_t *)((char *)(param_1) + 88u)) & 3) == 0)) {
-          iVar2 = (config_get_value(144u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+          iVar2 = (config_get_value(144u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
           if (iVar2 != 0) {
             (CTkMouse_ResetMouseMoveCenter(XI_CAST(unsigned char *, in_esi)), 0u);
             *(uint8_t *)((char *)(param_1) + 77u) = (uint8_t)(4);

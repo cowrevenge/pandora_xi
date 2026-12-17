@@ -12,7 +12,7 @@ void CD3DXBuffer_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint3
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x103485e0u);
 ;
       if ((*(uint32_t *)((char *)(param_1) + 12u)) != 0) {
-        operator_delete((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 12u))), 0u);
+        operator_delete((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 12u))), in_eax);
       }
       return;
 /* COW_LIFTED END */

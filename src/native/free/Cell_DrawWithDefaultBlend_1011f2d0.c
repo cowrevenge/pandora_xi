@@ -14,7 +14,7 @@ void Cell_DrawWithDefaultBlend(uint32_t param_1, uint32_t in_eax, uint32_t in_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (Cell_DrawQuadBlended(XI_CAST(unsigned char *, param_1), param_1 + 0x50, xi_ld8(XI_PTR(unsigned char *, param_1) + (45)), xi_ld8(XI_PTR(unsigned char *, param_1) + (46)), xi_ld8(XI_PTR(unsigned char *, param_1) + (47)), xi_ld8(XI_PTR(unsigned char *, param_1) + (48)), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (Cell_DrawQuadBlended(XI_CAST(unsigned char *, param_1), param_1 + 0x50, xi_ld8(XI_PTR(unsigned char *, param_1) + (45)), xi_ld8(XI_PTR(unsigned char *, param_1) + (46)), xi_ld8(XI_PTR(unsigned char *, param_1) + (47)), xi_ld8(XI_PTR(unsigned char *, param_1) + (48)), 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

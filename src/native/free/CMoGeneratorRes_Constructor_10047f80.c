@@ -12,8 +12,8 @@ void CMoGeneratorRes_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     uint32_t puVar2;
-    (CMoResource_ConstructBase(param_1, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x30), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (CMoResource_ConstructBase(param_1, in_eax, param_1, in_edx, 0u, &pnx_callee_eax), 0u);
+      (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x30), in_eax, (uint32_t)((int)param_1 + 0x30), in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0x1032b140u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032b114u));
       puVar2 = (uint32_t)((int)param_1 + 0x70);

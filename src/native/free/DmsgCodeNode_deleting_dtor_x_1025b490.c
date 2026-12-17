@@ -11,10 +11,10 @@ void DmsgCodeNode_deleting_dtor_x(uint32_t param_1, uint32_t param_2, uint32_t i
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033cefcu));
-      (XiString_dtor(in_ecx, 0u, 0u), 0u);
+      (XiString_dtor(in_ecx, in_eax, in_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033cee0u));
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        operator_delete(in_esi, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

@@ -12,7 +12,7 @@ void MenuPanels_singleton_step_rect_clear(uint32_t param_1, uint32_t in_eax, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (rect_clear(XI_CAST(uint32_t *, param_1)), 0u);
-      (YkCommon_Clear((in_esi + 16u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (YkCommon_Clear((in_esi + 16u), in_eax, in_edx, 0u, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

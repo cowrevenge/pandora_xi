@@ -11,7 +11,7 @@ void FsGameConfigMenu_ctor_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336cd8u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0));

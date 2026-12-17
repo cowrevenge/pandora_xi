@@ -10,8 +10,8 @@ void static_init_DmsgText_Clear_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (DmsgText_Clear_on_static_object(0u, 0u), 0u);
-    pnx_tail_100767a0_10076780((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (DmsgText_Clear_on_static_object(in_eax, in_edx), 0u);
+    pnx_tail_100767a0_10076780((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

@@ -11,9 +11,9 @@ void cmdf_COM_REPORT(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (FaqIsWindowOpened(in_ecx, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (FaqIsWindowOpened(in_ecx, in_eax, in_edx, &pnx_callee_eax), 0u);
       if (iVar1 < 1) {
-        FaqMainMenuPopup(0u, 0u, 0u);
+        FaqMainMenuPopup(in_eax, in_ecx, in_edx);
       }
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */

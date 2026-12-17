@@ -6,6 +6,7 @@
 #include "fn_10312031_10312031.h"
 #include "fn_10312090_10312090.h"
 #include "ntSysChatPrint_100d9b20.h"
+#include "system_message_show_formatted_100a1ab0.h"
 
 uint32_t RecvProc_P7GC_ZONEP19GP_GAME_PACKET_H(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -91,7 +92,7 @@ E_100f8ff0:
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-252))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-252));
     xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-308)));
-    t3 = (chat_sender_is_blacklisted((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-252)), eax, ebp, ebx, t2, edi, edx, 0u, &pnx_callee_eax), 0u);
+    t3 = (chat_sender_is_blacklisted((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-252)), ebp, ebx, t2, edi, edx, 0u, &pnx_callee_eax), 0u);
     t4 = in_ecx;
     t5 = in_edx;
     if (t3 != 0u)
@@ -144,7 +145,7 @@ E_100f90f8:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (308), xi_ld32(pnx_sp0 + (-300)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284)));
+    t8 = system_message_show_formatted(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284)), in_df, eax, ebp, ecx, edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t9 = in_ecx;
     t10 = in_edx;
     xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-304)));

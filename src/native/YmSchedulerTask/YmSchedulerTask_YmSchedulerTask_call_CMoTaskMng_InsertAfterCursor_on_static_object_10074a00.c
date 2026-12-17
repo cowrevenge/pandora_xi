@@ -9,7 +9,7 @@ void YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmSchedulerTask_fn_10074a10(0u, 0u), 0u);
+    (YmSchedulerTask_fn_10074a10(in_eax, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

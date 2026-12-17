@@ -13,16 +13,16 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_c(uint32_t *param_1, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 44u)) != 0) {
-        sqMemFree(in_eax, 272348504u, 97u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree(in_eax, 272348504u, 97u, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((*(uint32_t *)((char *)(param_1) + 48u)) != 0) {
-        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 48u))), 0x103bb558u, 100, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 48u))), 0x103bb558u, 100, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((*(uint32_t *)((char *)(param_1) + 52u)) != 0) {
-        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 52u))), 0x103bb558u, 0x67, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 52u))), 0x103bb558u, 0x67, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if ((*(uint32_t *)((char *)(param_1) + 56u)) != 0) {
-        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 56u))), 0x103bb558u, 0x6a, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 56u))), 0x103bb558u, 0x6a, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

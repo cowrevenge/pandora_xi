@@ -100,7 +100,7 @@ E_10145626:
         t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2bu);
         t9 = machine_edx;
         *out_edi = (uint32_t)(uintptr_t)(self);
-        t10 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 3u, t8, eax, edx), 0u);
+        t10 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 3u, t8, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, esi, 0u, 0u, 0u, 0u), 0u);
         if (!(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)esi * 4u))) + (316)) >> 0x1cu & 1u))
         {
             eax = t10;

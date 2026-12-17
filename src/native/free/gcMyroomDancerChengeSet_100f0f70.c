@@ -12,7 +12,7 @@ void gcMyroomDancerChengeSet(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 257u, 1u, 1u, 0u, 0u, 0u, 0u, 257u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 257u, 1u, 1u, 0u, 0u, in_edx, in_edx, 257u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }

@@ -13,8 +13,8 @@ void CIwMenu_reset_list(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st8(XI_PTR(unsigned char *, param_1) + (82), (uint8_t)(0));
-      (YkWndList_SetItem(XI_CAST(unsigned char *, param_1), 0, 0, 1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (YkWndList_SetItem(XI_CAST(unsigned char *, param_1), 0, 0, 1, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -14,8 +14,8 @@ void sqParserError(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103bf768u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103bf768u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       XI_GLOBAL(uint32_t, 0x109aebd4u) = (uint32_t)(0);
 ;
       XI_GLOBAL(uint32_t, 0x109aebd0u) = (uint32_t)(0);
@@ -26,7 +26,7 @@ void sqParserError(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t
 ;
       XI_GLOBAL(uint32_t, 0x109aebd8u) = (uint32_t)(0);
 ;
-      fn_10311f70(XI_CAST(unsigned char *, in_ecx), param_1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
+      fn_10311f70(XI_CAST(unsigned char *, in_ecx), param_1, 0u, 0u, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

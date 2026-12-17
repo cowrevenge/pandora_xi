@@ -11,7 +11,7 @@ void free_msize_finally_unlock_b_1031d2ae(uint32_t param_1, uint32_t in_eax, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    free_unlock_1031d077(9u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    free_unlock_1031d077(9u, in_eax, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

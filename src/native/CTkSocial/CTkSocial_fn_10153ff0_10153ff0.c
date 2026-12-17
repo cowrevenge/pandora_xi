@@ -16,8 +16,8 @@ void CTkSocial_fn_10153ff0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, ui
     if (((XI_GLOBAL(uint32_t, 0x10578764u)) & 1) == 0) {
         XI_GLOBAL(uint32_t, 0x10578764u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10578764u)) | 1);
 ;
-        (TargetMenu_MessageSetCtor(274171608u, 0u, 0u, &pnx_callee_eax), 0u);
-        fn_103134c6(269828144u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        (TargetMenu_MessageSetCtor(274171608u, in_eax, in_edx, &pnx_callee_eax), 0u);
+        fn_103134c6(269828144u, in_eax, in_edx, in_eax, in_ecx, &pnx_callee_ecx, &pnx_callee_edx);
       }
       *out_eax = (uint32_t)(0x105786d8u); return;
 /* COW_LIFTED END */

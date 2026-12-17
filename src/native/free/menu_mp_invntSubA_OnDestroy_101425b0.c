@@ -11,8 +11,8 @@ void menu_mp_invntSubA_OnDestroy(uint32_t in_eax, uint32_t in_ecx, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(0u, 0u), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045376u, 0u, 0u, &pnx_callee_edx), 0u);
+    (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(in_eax, in_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045376u, in_edx, 0u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

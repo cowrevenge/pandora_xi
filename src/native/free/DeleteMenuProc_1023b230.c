@@ -402,7 +402,7 @@ E_1023b2fe:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (256), xi_ld32(pnx_sp0 + (-272)));
-    t19 = (IwConfirmConst(0u, ecx, edx, &pnx_callee_eax), 0u);
+    t19 = (IwConfirmConst(0u, ecx, edi, edx, esi, zf, &pnx_callee_eax), 0u);
     t20 = in_ecx;
     t21 = machine_edx;
     if ((int32_t)t19 < 0)
@@ -472,7 +472,7 @@ E_1023b35e:
     t34 = (XI_GLOBAL(uint32_t, 0x1066908cu));
     t35 = (XI_GLOBAL(uint32_t, 0x10669080u));
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-8)));
-    t36 = IwNetLoginPhase(0u, 0u, 1u, 0u, 2u, edi, edx, esi, zf, ebp, in_ebx, edi, edx, esi, 0u, 0u, 2u, t33, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t36 = IwNetLoginPhase(0u, 0u, 1u, 0u, 2u, edi, machine_edx, esi, zf, ebp, in_ebx, edi, machine_edx, esi, 0u, 0u, 2u, t33, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t37 = in_ecx;
     t38 = machine_edx;
     if ((int32_t)t36 >= 0) goto L_1023b3f9;

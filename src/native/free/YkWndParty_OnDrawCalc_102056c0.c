@@ -123,7 +123,7 @@ L_1020571f: ;
             *out_edx = edx;
             t13 = xi_ld32(self + (8));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            (CTkMenuCtrlData_SetButtonHelpString(t13, loc_c, loc_8, eax, edx), 0u);
+            (CTkMenuCtrlData_SetButtonHelpString(t13, loc_c, loc_8, 0u, 0u, eax, 0u, 0u, t13, edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
             t14 = in_ecx;
             t15 = machine_edx;
             ecx = t14;

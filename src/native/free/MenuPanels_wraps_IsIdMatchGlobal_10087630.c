@@ -10,7 +10,7 @@ void MenuPanels_wraps_IsIdMatchGlobal(uint32_t in_eax, uint32_t in_ecx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (Acter_IsIdMatchGlobal(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    cVar1 = (Acter_IsIdMatchGlobal(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(-(uint32_t)(cVar1 != '\0') & (XI_GLOBAL(uint32_t, 0x10482f38u))); return;
 /* COW_LIFTED END */
 }

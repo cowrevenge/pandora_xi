@@ -12,19 +12,19 @@ void Settings_CacheValues(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = menu_conf3win_fn_101addc0(0x646e6977, 0x19b, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    uVar1 = menu_conf3win_fn_101addc0(0x646e6977, 0x19b, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (72), (uint32_t)(uVar1));
       xi_st8(XI_PTR(unsigned char *, param_1) + (36), (uint8_t)(0));
-      uVar1 = (config_get_value(168u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(168u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(uVar1));
       xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(0));
-      uVar1 = (config_get_value(171u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(171u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(172u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(172u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(173u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(173u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(175u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (config_get_value(175u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(uVar1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40))));

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009fa70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_dig_send_action_1009fa70.h"
+#include "CalcMove_fn_10095680_10095680.h"
+#include "CalcMove_fn_100956a0_100956a0.h"
 #include "gcZoneCharID_100fc510.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
@@ -15,15 +17,15 @@ void cmd_dig_send_action(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint
     uint32_t puVar2;
     uint32_t uVar3;
     menu_fulllog_fn_101cc4f0();
-      cVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095680u)(255u);
+      cVar1 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, in_ecx), 255u);
       if (cVar1 == '\0') {
-        cVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(255u);
+        cVar1 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, in_ecx), 255u);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)(0xffffffff); return;
         }
       }
       puVar2 = (uint32_t)gcZoneCharID(&pnx_callee_edx);
-      uVar3 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0x11, 0, 0, 0u, 0u), 0u);
+      uVar3 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0x11, 0, 0, in_ecx, in_edx), 0u);
       *out_eax = (uint32_t)(uVar3); return;
 /* COW_LIFTED END */
 }

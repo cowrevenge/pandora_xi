@@ -9,7 +9,7 @@ void MapMarkerListMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_ea
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkWndMapMenu_OnInitialUpdatePrimitive(XI_CAST(uint32_t *, param_1), 0u, 0u, 0u), 0u);
+    (YkWndMapMenu_OnInitialUpdatePrimitive(XI_CAST(uint32_t *, param_1), in_eax, param_1, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

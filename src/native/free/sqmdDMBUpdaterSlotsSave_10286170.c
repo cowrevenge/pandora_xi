@@ -20,13 +20,13 @@ void sqmdDMBUpdaterSlotsSave(uint32_t *param_1, uint32_t param_2, uint32_t in_ec
     int iVar2;
     int iVar3;
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) != 0) {
-        uVar1 = (fn_10313de9(in_esi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-        fn_10314d95(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2788u))), 0x103b8084u, 0x103b8084u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        uVar1 = (fn_10313de9(in_esi, (XI_GLOBAL(uint32_t, 0x109a2788u)), 0u, in_ecx, 0u, in_edx, 0u, 0u, &pnx_callee_eax), 0u);
+        fn_10314d95(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2788u))), 0x103b8084u, 0x103b8084u, (XI_GLOBAL(uint32_t, 0x109a2788u)), 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       }
-      iVar2 = (fn_10313de9(param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      sqmdDMBWordSave(XI_CAST(unsigned char *, in_ecx), (uint32_t)(uintptr_t)((uint32_t)(*(uint8_t *)((char *)(param_1) + 20u))), param_2, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(*(uint8_t *)((char *)(param_1) + 20u))), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      sqmdDMBWordSave(XI_CAST(unsigned char *, in_ecx), 0xefbeddba, param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0xefbeddba, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      iVar3 = (fn_10313de9(param_2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      iVar2 = (fn_10313de9(param_2, (XI_GLOBAL(uint32_t, 0x109a2788u)), 0u, in_ecx, 0u, in_edx, 0u, 0u, &pnx_callee_eax), 0u);
+      sqmdDMBWordSave(XI_CAST(unsigned char *, in_ecx), (uint32_t)(uintptr_t)((uint32_t)(*(uint8_t *)((char *)(param_1) + 20u))), param_2, 0u, 0u, 0u, in_edx, 0u, in_edx, (uint32_t)(uintptr_t)((uint32_t)(*(uint8_t *)((char *)(param_1) + 20u))), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      sqmdDMBWordSave(XI_CAST(unsigned char *, in_ecx), 0xefbeddba, param_2, 0u, 0u, 0u, in_edx, 0u, in_edx, 0xefbeddba, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      iVar3 = (fn_10313de9(param_2, (XI_GLOBAL(uint32_t, 0x109a2788u)), 0u, in_ecx, 0u, in_edx, 0u, 0u, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)((iVar3 - iVar2 != 8) + -1); return;
 /* COW_LIFTED END */
 }

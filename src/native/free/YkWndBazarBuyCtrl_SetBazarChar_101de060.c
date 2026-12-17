@@ -13,7 +13,7 @@ void YkWndBazarBuyCtrl_SetBazarChar(uint32_t param_1, uint32_t param_2, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st16(XI_PTR(unsigned char *, param_1) + (20), (uint16_t)((short)param_3));
-      menu_itemctrl_fn_100e0160(param_2, param_3, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      menu_itemctrl_fn_100e0160(param_2, param_3, 0u, param_3, param_1, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

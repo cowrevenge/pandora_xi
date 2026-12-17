@@ -9,6 +9,7 @@
 #include "png_error_102bc97e.h"
 #include "png_get_uint_32_102c453c.h"
 #include "png_read_data_102c3c7d.h"
+#include "png_reset_crc_102c3647.h"
 #include "png_warning_102bca0a.h"
 
 void png_read_finish_row(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -268,7 +269,7 @@ E_102c6c70:
                     *out_ecx = t19;
                     *out_edx = t20;
                     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-                    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102c3647u)(arg1);
+                    t21 = (png_reset_crc(XI_CAST(uint32_t *, arg1), eax, ecx, edx), 0u);
                     t22 = in_ecx;
                     t23 = machine_edx;
                     xi_st32(pnx_sp0 + (-52), (uint32_t)(4u));

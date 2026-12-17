@@ -381,7 +381,7 @@ E_1029d521:
     *out_edi = t38;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-552)));
-    t48 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), eax, t47, edx, &pnx_callee_eax), 0u);
+    t48 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), 0u, 0u, eax, t47, edi, edx, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
     t49 = in_ecx;
     t50 = machine_edx;
     if ((uint8_t)t48 == 0u)

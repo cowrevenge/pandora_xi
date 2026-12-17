@@ -11,7 +11,7 @@ void ntTcpDLLRequestMakeMD5(uint32_t *param_1, uint32_t param_2, uint32_t in_eax
     int iVar1;
     iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 324012u)));
       if ((int32_t)(*(uint32_t *)((char *)(param_1) + 324008u)) == 0) {
-        (ntTcpDLLRequestMakeMD5_shared_step(iVar1, xi_ld32(XI_PTR(unsigned char *, iVar1) + (312)), iVar1 + 0x10, param_2, 0u, 0u), 0u);
+        (ntTcpDLLRequestMakeMD5_shared_step(iVar1, xi_ld32(XI_PTR(unsigned char *, iVar1) + (312)), iVar1 + 0x10, param_2, in_ecx, in_edx), 0u);
         *(uint32_t *)((char *)(param_1) + 324008u) = (uint32_t)(0xe);
 ;
         *out_eax = (uint32_t)(1); return;

@@ -14,9 +14,9 @@ void FDtSubSlot_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (FDtObject_ctor(XI_CAST(uint32_t *, param_1), 0), 0u);
-      (GNString_fn_10109110((param_1 + 12u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (GNString_fn_10109110((param_1 + 12u), in_eax, (param_1 + 12u), in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332ec4u));
-      FDtSubSlot_FDtSubSlot_assign(XI_CAST(struct FDtSubSlot *, param_1), param_2, 0u, 0u, &pnx_callee_edx);
+      FDtSubSlot_FDtSubSlot_assign(XI_CAST(struct FDtSubSlot *, param_1), param_2, in_edx, in_edx, &pnx_callee_edx);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

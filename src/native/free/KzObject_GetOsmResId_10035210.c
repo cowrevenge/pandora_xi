@@ -14,7 +14,7 @@ void KzObject_GetOsmResId(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, u
     char cVar1;
     int iVar2;
     if ((*(uint32_t *)((char *)(param_1) + 4u)) != 0) {
-        cVar1 = YmResource_fn_10071060(XI_CAST(struct YmResource *, in_esi), 0u, 0u, &pnx_callee_edx);
+        cVar1 = YmResource_fn_10071060(XI_CAST(struct YmResource *, in_esi), in_edx, in_edx, &pnx_callee_edx);
         if (cVar1 != '\0') {
     iVar2 = (uint32_t)(uintptr_t)((YmResourceFile_fn_10072fb0((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u))), &pnx_callee_eax), 0u));
           *out_eax = (uint32_t)(iVar2 + 0x34 + (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (50)) * 0x1e); return;

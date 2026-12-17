@@ -13,13 +13,13 @@ void free_dosmaperr_10319c16(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
     uint32_t puVar1;
     uint32_t puVar2;
     int iVar3;
-    puVar1 = (uint32_t)(free_doserrno_10319c92(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    puVar1 = (uint32_t)(free_doserrno_10319c92(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       iVar3 = 0;
       xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(param_1));
       puVar1 = 0x103d0798u;
       do {
         if (param_1 == xi_ld32(XI_PTR(unsigned char *, puVar1) + (0))) {
-          puVar2 = (uint32_t)(free_errno_10319c89(0u, 0u, 0u, &pnx_callee_eax), 0u);
+          puVar2 = (uint32_t)(free_errno_10319c89(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
           xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar3 * 8) + (272435100))));
           return;
         }
@@ -27,16 +27,16 @@ void free_dosmaperr_10319c16(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
         iVar3 = iVar3 + 1;
       } while (puVar1 < 0x103d0900u);
       if ((0x12 < param_1) && (param_1 < 0x25)) {
-        puVar2 = (uint32_t)(free_errno_10319c89(0u, 0u, 0u, &pnx_callee_eax), 0u);
+        puVar2 = (uint32_t)(free_errno_10319c89(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0xd));
         return;
       }
       if ((param_1 < 0xbc) || (0xca < param_1)) {
-        puVar2 = (uint32_t)(free_errno_10319c89(0u, 0u, 0u, &pnx_callee_eax), 0u);
+        puVar2 = (uint32_t)(free_errno_10319c89(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0x16));
         return;
       }
-      puVar2 = (uint32_t)(free_errno_10319c89(0u, 0u, 0u, &pnx_callee_eax), 0u);
+      puVar2 = (uint32_t)(free_errno_10319c89(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(8));
       return;
 /* COW_LIFTED END */

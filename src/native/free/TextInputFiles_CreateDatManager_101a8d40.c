@@ -10,7 +10,7 @@ void TextInputFiles_CreateDatManager(uint32_t in_eax, uint32_t in_ecx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    XI_GLOBAL(uint32_t, 0x10662db0u) = (uint32_t)(TextInputFiles_get_dat_manager(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax));
+    XI_GLOBAL(uint32_t, 0x10662db0u) = (uint32_t)(TextInputFiles_get_dat_manager(XI_CAST(unsigned char *, in_ecx), in_eax, in_edx, in_edx, &pnx_callee_eax));
 ;
       return;
 /* COW_LIFTED END */

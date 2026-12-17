@@ -22,7 +22,7 @@ void FsTextColorColorMenu_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
       xi_st16(XI_PTR(unsigned char *, param_1) + (70), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336c00u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      uVar1 = menu_conf3win_fn_101addc0(1684957559u, 98u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = menu_conf3win_fn_101addc0(1684957559u, 98u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(uVar1));
       xi_st8(XI_PTR(unsigned char *, param_1) + (60), (uint8_t)(0x80));
       xi_st8(XI_PTR(unsigned char *, param_1) + (61), (uint8_t)(0x80));

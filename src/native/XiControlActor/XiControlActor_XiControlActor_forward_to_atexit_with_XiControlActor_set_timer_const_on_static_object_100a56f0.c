@@ -10,8 +10,8 @@ void XiControlActor_XiControlActor_forward_to_atexit_with_XiControlActor_set_tim
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiControlActor_XiControlActor_construct_static_XiControlActor_compute(0u, 0u), 0u);
-    pnx_tail_100a5710_100a56f0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (XiControlActor_XiControlActor_construct_static_XiControlActor_compute(in_eax, in_edx), 0u);
+    pnx_tail_100a5710_100a56f0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

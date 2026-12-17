@@ -9,7 +9,7 @@ void FsTextInput_fn_10202d10(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkWndPartyLeader1_fn_10202d30(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+    (YkWndPartyLeader1_fn_10202d30(0u, 0u, 0u, 0u, 0u, 0u, in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

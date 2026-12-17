@@ -15,7 +15,7 @@ void format_copyright_line(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkGetYear(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (YkGetYear(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       fn_10312031(0u, XI_CAST(unsigned char *, 275132536u), 272099468u, 272099468u, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(0x10663078u); return;
 /* COW_LIFTED END */

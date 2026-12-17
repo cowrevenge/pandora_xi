@@ -14,7 +14,7 @@ void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uint32_t in_ecx, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uVar1 = (XiString_c_str(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
-      DmsgText_FindFirstTypeByte(uVar1, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      DmsgText_FindFirstTypeByte(uVar1, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

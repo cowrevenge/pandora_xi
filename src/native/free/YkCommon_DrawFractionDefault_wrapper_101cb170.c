@@ -12,7 +12,7 @@ void YkCommon_DrawFractionDefault_wrapper(uint32_t param_1, uint32_t param_2, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
     piVar1 = (uint32_t)(get_font_by_index(1u, &pnx_callee_eax), 0u);
-      (YkCommon_DrawFractionDefault(param_1, param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (392)), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (156)), param_3, 0, 0u, 0u), 0u);
+      (YkCommon_DrawFractionDefault(param_1, param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (392)), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (156)), param_3, 0, in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

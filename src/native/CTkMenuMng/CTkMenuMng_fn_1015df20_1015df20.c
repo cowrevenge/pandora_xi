@@ -17,7 +17,7 @@ void CTkMenuMng_fn_1015df20(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, 
       if (cVar1 == '\0') {
         cVar1 = menu_phase_mode_test(4u);
         if (cVar1 != '\0') {
-          CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, in_esi), 7u, 0u, 0u, &pnx_callee_edx);
+          CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, in_esi), 7u, in_edx, in_edx, &pnx_callee_edx);
         }
       }
       return;

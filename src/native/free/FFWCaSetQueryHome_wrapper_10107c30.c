@@ -12,7 +12,7 @@ void FFWCaSetQueryHome_wrapper(uint32_t param_1, uint32_t param_2, uint32_t para
     int iVar1;
     iVar1 = FFWCaSetQueryHome(param_1, param_2);
       if (0 < iVar1) {
-        iVar1 = (FFWCaSetQueryHome_wrapper_inner_step(param_1, param_3, 0u, 0u, 0u), 0u);
+        iVar1 = (FFWCaSetQueryHome_wrapper_inner_step(param_1, param_3, param_2, in_ecx, in_edx), 0u);
         if (iVar1 != 0) {
           *out_eax = (uint32_t)(1); return;
         }

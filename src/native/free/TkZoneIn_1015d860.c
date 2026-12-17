@@ -13,7 +13,7 @@ void TkZoneIn(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (CTkMenuMng_ZoneInit(XI_CAST(uint32_t *, in_ecx)), 0u);
-      (CTkMenuMng_OnZoneChange(XI_CAST(unsigned char *, 274864184u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CTkMenuMng_OnZoneChange(XI_CAST(unsigned char *, 274864184u), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

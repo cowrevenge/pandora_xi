@@ -10,8 +10,8 @@ void static_init_ActorHandle_Constructor_stub(uint32_t in_eax, uint32_t in_ecx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ActorHandle_Constructor_on_static_object_a(0u, 0u), 0u);
-    pnx_tail_10081790_10081770((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (ActorHandle_Constructor_on_static_object_a(in_eax, in_edx), 0u);
+    pnx_tail_10081790_10081770((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

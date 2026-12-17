@@ -16,8 +16,8 @@ void XiAtelMess_fn_1022bda0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, u
     if (((XI_GLOBAL(uint32_t, 0x10667a64u)) & 1) == 0) {
         XI_GLOBAL(uint32_t, 0x10667a64u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10667a64u)) | 1);
 ;
-        (MenuPanels_SingletonCtor(275151336u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-        fn_103134c6(270712288u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        (MenuPanels_SingletonCtor(275151336u, in_eax, in_edx, 0u, &pnx_callee_eax), 0u);
+        fn_103134c6(270712288u, in_eax, in_edx, in_eax, in_ecx, &pnx_callee_ecx, &pnx_callee_edx);
       }
       *out_eax = (uint32_t)(0x106679e8u); return;
 /* COW_LIFTED END */

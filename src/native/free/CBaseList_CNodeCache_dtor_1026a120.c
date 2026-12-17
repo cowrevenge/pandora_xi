@@ -13,7 +13,7 @@ void CBaseList_CNodeCache_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
     iVar2 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u)));
       while (iVar2 != 0) {
         iVar1 = xi_ld32(XI_PTR(unsigned char *, iVar2) + (4));
-        operator_delete(iVar2, 0u);
+        operator_delete(iVar2, in_eax);
         iVar2 = iVar1;
       }
       return;

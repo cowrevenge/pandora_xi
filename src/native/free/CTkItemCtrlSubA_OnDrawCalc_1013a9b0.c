@@ -9,7 +9,7 @@ void CTkItemCtrlSubA_OnDrawCalc(uint32_t in_eax, uint32_t in_ecx, uint32_t in_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkItemCtrlSubA_do_GetWindowLocate(XI_CAST(unsigned char *, in_ecx), 0u, 0u), 0u);
+    (CTkItemCtrlSubA_do_GetWindowLocate(XI_CAST(unsigned char *, in_ecx), in_edx, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

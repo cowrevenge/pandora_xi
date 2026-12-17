@@ -440,7 +440,7 @@ L_10225db1: ;
 E_10225db1:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read(XI_CAST(uint32_t *, (self->field_0x68)), eax, (uint32_t)(uintptr_t)((self->field_0x68)), edx, 0u), 0u);
+    (KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read(XI_CAST(uint32_t *, (self->field_0x68)), eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x68)), edi, edx, 0u), 0u);
     t25 = in_edx;
     edx = t25;
 L_10225db9: ;
@@ -513,7 +513,7 @@ L_10225e6b: ;
 E_10225e6b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read(XI_CAST(uint32_t *, (self->field_0x68)), eax, (uint32_t)(uintptr_t)((self->field_0x68)), edx, 0u), 0u);
+    (KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read(XI_CAST(uint32_t *, (self->field_0x68)), eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x68)), edi, edx, 0u), 0u);
     t13 = in_edx;
     edx = t13;
 L_10225e73: ;
@@ -555,7 +555,7 @@ L_10225ef5: ;
 E_10225ef5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read(XI_CAST(uint32_t *, (self->field_0x68)), eax, (uint32_t)(uintptr_t)((self->field_0x68)), edx, 0u), 0u);
+    t4 = (KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read(XI_CAST(uint32_t *, (self->field_0x68)), eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x68)), edi, edx, 0u), 0u);
     eax = t4;
 L_10225efd: ;
 E_10225efd:

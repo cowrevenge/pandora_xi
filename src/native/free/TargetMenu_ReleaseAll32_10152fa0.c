@@ -15,7 +15,7 @@ void TargetMenu_ReleaseAll32(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, 
     uVar2 = 1;
       iVar3 = 0;
       do {
-        cVar1 = (TargetMenu_ReleaseOne(iVar3, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        cVar1 = (TargetMenu_ReleaseOne(iVar3, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
           uVar2 = 0;
         }

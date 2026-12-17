@@ -27,7 +27,7 @@ void CTkInputCtrl_fn_10159170(uint32_t *param_1, uint32_t param_2, uint32_t in_e
           puVar2 = puVar2 + 4u * (uint32_t)(3);
         } while (uVar3 != 0);
       }
-      cVar1 = gcConfGmLevelGet(0u, 0u, 0u, 0u, 0u);
+      cVar1 = gcConfGmLevelGet(0u, 0u, in_eax, in_ecx, in_edx);
       *(uint32_t *)((char *)(param_1) + 100u) = (uint32_t)(uVar5);
 ;
       if ((cVar1 != '\0') && ((param_2 & 4) != 0)) {

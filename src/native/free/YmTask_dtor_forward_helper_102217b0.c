@@ -13,8 +13,8 @@ void YmTask_dtor_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_ed
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (YmTask_dtor_forward_helper_inner_step_a(), 0u);
-      (menu_sortyn_fn_102225b0(XI_CAST(struct menu_sortyn *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ecx), 0u);
-    pnx_tail_1021ed60_102217b0((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+      (menu_sortyn_fn_102225b0(XI_CAST(struct menu_sortyn *, in_ecx), in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx), 0u);
+    pnx_tail_1021ed60_102217b0((uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

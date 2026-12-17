@@ -12,7 +12,7 @@ void gcLoginZoneProc(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
     if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      (NetCellFont_UpdateSession(0u, 0u, 0u), 0u);
+      (NetCellFont_UpdateSession((XI_GLOBAL(uint32_t, 0x104df770u)), 0u, 0u, in_ecx, 0u, in_edx, 0u), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

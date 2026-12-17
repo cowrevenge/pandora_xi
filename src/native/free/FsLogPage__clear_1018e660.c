@@ -10,7 +10,7 @@ void FsLogPage__clear(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (204)) != 0) {
-        operator_delete(in_eax, 0u);
+        operator_delete(in_eax, in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (204), (uint32_t)(0));
         xi_st32(XI_PTR(unsigned char *, param_1) + (212), (uint32_t)(0));
         xi_st16(XI_PTR(unsigned char *, param_1) + (216), (uint16_t)(0));

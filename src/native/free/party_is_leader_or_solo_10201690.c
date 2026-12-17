@@ -23,7 +23,7 @@ void party_is_leader_or_solo(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (4)) == 0) {
         *out_eax = (uint32_t)('\x02'); return;
       }
-      cVar1 = YkWndSearchMain_fn_10201f00(XI_CAST(struct YkWndSearchMain *, in_ecx), 0u, 0u, 0u, &pnx_callee_edx);
+      cVar1 = YkWndSearchMain_fn_10201f00(XI_CAST(struct YkWndSearchMain *, in_ecx), (XI_GLOBAL(uint32_t, 0x104dfd98u)), 0u, in_edx, &pnx_callee_edx);
       *out_eax = (uint32_t)((cVar1 != '\0') + '\x03'); return;
 /* COW_LIFTED END */
 }

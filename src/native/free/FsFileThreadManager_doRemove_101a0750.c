@@ -11,7 +11,7 @@ void FsFileThreadManager_doRemove(uint32_t in_eax, uint32_t in_ecx, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    TextInputFiles_DeleteFile(in_eax, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    TextInputFiles_DeleteFile(in_eax, in_eax, in_edx, in_edx, in_eax, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

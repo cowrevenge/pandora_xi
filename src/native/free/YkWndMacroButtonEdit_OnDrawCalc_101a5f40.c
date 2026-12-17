@@ -5,6 +5,8 @@
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
+#include "CTkTitle_SetMessageNoUpper_10150cd0.h"
 #include "FsMacro_getName_101a19a0.h"
 
 void YkWndMacroButtonEdit_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
@@ -137,7 +139,7 @@ E_101a5f68:
                 *out_edx = t2;
                 t3 = (XI_GLOBAL(uint32_t, 0x1057847cu));
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cd0u)(t1, 2u);
+                t4 = (CTkTitle_SetMessageNoUpper(XI_CAST(unsigned char *, t3), t1, 2u, 2u), 0u);
                 t5 = in_ecx;
                 t6 = machine_edx;
                 eax = t4;
@@ -205,12 +207,12 @@ E_101a6023:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
         *out_edx = t30;
-        t31 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, 0u, eax, edx), 0u);
+        t31 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, 0u, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t32 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
         *out_edx = t32;
-        t33 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, 0u, eax, edx), 0u);
+        t33 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, 0u, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t34 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         eax = t33;
@@ -254,7 +256,7 @@ E_101a5fbf:
         xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
         *out_edx = t15;
         t16 = xi_ld32(self + (8));
-        t17 = (CTkMenuCtrlData_SetButtonHelpString(t16, 1u, t14, eax, edx), 0u);
+        t17 = (CTkMenuCtrlData_SetButtonHelpString(t16, 1u, t14, 0u, 0u, eax, 0u, 0u, t16, 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t18 = in_ecx;
         t19 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x29du));
@@ -266,7 +268,7 @@ E_101a5fbf:
         xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
         *out_edx = t21;
         t22 = xi_ld32(self + (8));
-        t23 = (CTkMenuCtrlData_SetButtonHelpString(t22, 2u, t20, eax, edx), 0u);
+        t23 = (CTkMenuCtrlData_SetButtonHelpString(t22, 2u, t20, 0u, 0u, eax, 0u, 0u, t22, 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
         t24 = in_ecx;
         t25 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x29eu));
@@ -284,7 +286,7 @@ E_101a603f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t35 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 3u, loc_14, eax, edx), 0u);
+    t35 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 3u, loc_14, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t36 = machine_edx;
     if ((uint8_t)arg1 == 0u)
     {
@@ -298,7 +300,7 @@ E_101a603f:
 E_101a604f:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t37 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
+        t37 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), eax, machine_edx, &pnx_callee_eax), 0u);
         t38 = machine_edx;
         if ((uint8_t)t37 == 0u)
         {

@@ -18,7 +18,7 @@ void SendReqPost_recv(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint
             *out_eax = (uint32_t)(0); return;
           }
     L_100f7dce:
-          iVar1 = wng_print(XI_CAST(unsigned char *, in_ecx), 6, 1, param_2, param_3, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          iVar1 = wng_print(XI_CAST(unsigned char *, in_ecx), 6, 1, param_2, param_3, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           *out_eax = (uint32_t)(iVar1 != 0); return;
         }
       }

@@ -11,7 +11,7 @@ void YkWindows_DrawLabelIfStateGroup06Or38_inner_step(uint32_t param_1, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(param_1, param_2, param_3, param_4, 0x40000000, 0x3f800000, 0x3f800000, 0x3f800000, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(param_1, param_2, param_3, param_4, 0x40000000, 0x3f800000, 0x3f800000, 0x3f800000, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

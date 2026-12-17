@@ -19,12 +19,12 @@ void recv_0x119_abil_recast(uint32_t param_1, uint32_t param_2, uint32_t param_3
         puVar1 = puVar1 + 4u * (uint32_t)(2);
         puVar2 = puVar2 + 4u * (uint32_t)(2);
       } while ((int)puVar1 < 0x1048581c);
-      (recv_0x119_abil_recast_inner_step_a(273176356u, 0u, 0u, 0u), 0u);
+      (recv_0x119_abil_recast_inner_step_a(273176356u, 0x10485724u, in_ecx, in_edx), 0u);
       XI_GLOBAL(uint32_t, 0x1048581cu) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (252)));
 ;
       XI_GLOBAL(uint32_t, 0x10485820u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (256)));
 ;
-      (recv_0x119_abil_recast_inner_step(273176604u, 0u, 0u, 0u), 0u);
+      (recv_0x119_abil_recast_inner_step(273176604u, 0x10485724u, in_ecx, in_edx), 0u);
       XI_GLOBAL(uint32_t, 0x10485824u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10485824u)) | 1);
 ;
       return;

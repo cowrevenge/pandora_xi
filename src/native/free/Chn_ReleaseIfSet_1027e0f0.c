@@ -18,7 +18,7 @@ uint32_t Chn_ReleaseIfSet(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, u
     if ((*(uint32_t *)((char *)(param_1) + 28u)) == 0) {
         return 0;
       }
-      return SqMatrixConnect_ReleaseConnection(in_ecx, 0u, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      return SqMatrixConnect_ReleaseConnection(in_ecx, in_edx, 0u, in_edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

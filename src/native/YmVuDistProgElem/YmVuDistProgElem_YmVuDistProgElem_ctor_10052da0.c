@@ -10,7 +10,7 @@ void YmVuDistProgElem_YmVuDistProgElem_ctor(uint32_t param_1, uint32_t in_eax, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMoElem_Constructor(param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (CMoElem_Constructor(param_1, in_eax, in_edx, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (412), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (472), (uint32_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (478), (uint16_t)(0));

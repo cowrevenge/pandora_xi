@@ -10,7 +10,7 @@ void CXiSkeletonActor_ComputeCameraFade_inner_step(uint32_t param_1, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (Acter_touch_globals_indirect(0u, &pnx_callee_eax), 0u);
+    cVar1 = (Acter_touch_globals_indirect(in_eax, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(-(cVar1 != '\0') & (XI_GLOBAL(uint32_t, 0x10480826u))) & 0xffu)); return;
 /* COW_LIFTED END */
 }

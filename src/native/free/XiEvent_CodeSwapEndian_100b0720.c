@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeSwapEndian_100b0720.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 
 void XiEvent_CodeSwapEndian(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
 {
@@ -10,10 +11,10 @@ void XiEvent_CodeSwapEndian(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uint32_t uVar2;
-    uVar1 = (XiEvent_getwork(1u, 0u, 0u, 0u), 0u);
-      uVar2 = (XiEvent_getwork(3u, 0u, 0u, 0u), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1, uVar2);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(3, uVar1);
+    uVar1 = (XiEvent_getwork(1u, in_eax, param_1, in_edx), 0u);
+      uVar2 = (XiEvent_getwork(3u, in_eax, param_1, in_edx), 0u);
+      (XiEvent_setwork(1, uVar2, in_eax, param_1, in_edx, 0u), 0u);
+      (XiEvent_setwork(3, uVar1, in_eax, param_1, in_edx, 0u), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));
       return;
 /* COW_LIFTED END */

@@ -12,7 +12,7 @@ void SynthFavoriteToggleMenuSubA_wraps_zone_is_monstrosity_lobby(uint32_t param_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    iVar2 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar2 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (iVar2 == param_1 + 0xf000) {
         *out_eax = (uint32_t)(-0x7faf6fb0); return;
       }

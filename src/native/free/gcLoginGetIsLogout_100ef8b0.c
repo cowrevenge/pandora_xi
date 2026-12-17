@@ -17,7 +17,7 @@ void gcLoginGetIsLogout(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
         if (-1 < cVar1) {
           bVar2 = KmItem_fn_100fc160();
           if ((bVar2 & 0x44) == 4) {
-            gcZoneFlgOrSet(128u, 0u, 0u, 0u, &pnx_callee_edx);
+            gcZoneFlgOrSet(128u, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ecx, in_edx, &pnx_callee_edx);
             *out_eax = (uint32_t)(1); return;
           }
         }

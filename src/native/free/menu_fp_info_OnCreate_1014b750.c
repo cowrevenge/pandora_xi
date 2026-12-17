@@ -27,11 +27,11 @@ void menu_fp_info_OnCreate(uint32_t param_1, uint32_t in_ebx, uint32_t in_ecx, u
       }
       cVar1 = JobPointCategoryMenuSubA_OnCreate_shared_step();
       if (cVar1 == '\0') {
-        (send_0x0C2(0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (send_0x0C2((XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ecx, in_edx, &pnx_callee_eax), 0u);
       }
-      (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, in_ecx), 4294966297u, 4294966297u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_fn_10161670(XI_CAST(struct CTkMenuMng *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      cVar1 = player_in_mog_house_or_nomad(0u, 0u, 0u, &pnx_callee_edx);
+      (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, in_ecx), 4294966297u, 4294966297u, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edx), 0u);
+      (CTkMenuMng_fn_10161670(XI_CAST(struct CTkMenuMng *, in_ecx), (XI_GLOBAL(uint32_t, 0x104dfd98u)), 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      cVar1 = player_in_mog_house_or_nomad(0u, in_edx, in_edx, &pnx_callee_edx);
       if ((cVar1 == '\0') || (cVar1 = player_can_use_item_gate(), cVar1 != '\0')) {
         xi_st8(XI_PTR(unsigned char *, param_1) + (87), (uint8_t)(0));
       }
@@ -39,7 +39,7 @@ void menu_fp_info_OnCreate(uint32_t param_1, uint32_t in_ebx, uint32_t in_ecx, u
         xi_st8(XI_PTR(unsigned char *, param_1) + (87), (uint8_t)(1));
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (86), (uint8_t)(0));
-      (menu_fp_info_OnCreate_step_SetItem(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (menu_fp_info_OnCreate_step_SetItem(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x104dfd98u)), 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
       CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272046628u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272046628u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */

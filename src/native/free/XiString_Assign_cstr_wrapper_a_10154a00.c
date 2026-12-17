@@ -2,23 +2,30 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiString_Assign_cstr_wrapper_a_10154a00.h"
 #include "TargetMenu_IndexOf_wrapper_shared_step_10154840.h"
+#include "TargetMenu_do_GetTableValue_101548d0.h"
 #include "XiString_Assign_cstr_1018d430.h"
 #include "XiString_Assign_cstr_wrapper_a_step_GetEntryPtr_10154460.h"
 
-void XiString_Assign_cstr_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void XiString_Assign_cstr_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     uint32_t uVar2;
-    iVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101548d0u)(in_eax);
+    iVar1 = TargetMenu_do_GetTableValue(0u, XI_CAST(unsigned char *, 0u), param_1, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      uVar2 = XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(iVar1, 0u);
-      (XiString_Assign_cstr(uVar2, 0u, 0u), 0u);
-      (TargetMenu_IndexOf_wrapper_shared_step(in_ecx, 0u, 0u), 0u);
+      uVar2 = XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(iVar1, in_edx);
+      (XiString_Assign_cstr(uVar2, in_ecx, in_edx), 0u);
+      (TargetMenu_IndexOf_wrapper_shared_step(in_ecx, param_2, in_edx), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

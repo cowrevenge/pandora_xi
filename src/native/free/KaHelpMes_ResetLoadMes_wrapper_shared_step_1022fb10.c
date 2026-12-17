@@ -19,7 +19,7 @@ uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t 
     int iVar1;
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 104u)));
       if (iVar1 == 0) {
-        return (quest_window_set_page(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        return (quest_window_set_page(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
         return 1;
       }
       if (iVar1 == 1) {
@@ -27,7 +27,7 @@ uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t 
         return 1;
       }
       if (iVar1 == 2) {
-        return (quest_window_set_page2(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        return (quest_window_set_page2(XI_CAST(unsigned char *, in_ecx), 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         return 1;
       }
       return 0;

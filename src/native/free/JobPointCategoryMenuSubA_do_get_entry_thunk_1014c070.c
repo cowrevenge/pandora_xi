@@ -26,11 +26,11 @@ void JobPointCategoryMenuSubA_do_get_entry_thunk(uint32_t param_1, uint32_t in_e
       if (xi_ld8(XI_PTR(unsigned char *, iVar3) + (3)) <= xi_ld8(XI_PTR(unsigned char *, puVar4 + param_1 + 4))) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      cVar1 = (JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(puVar4, 0u, 0u, &pnx_callee_eax), 0u);
+      cVar1 = (JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(puVar4, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      uVar2 = CTkMenuMng_fn_101617b0(param_1, 0u);
+      uVar2 = CTkMenuMng_fn_101617b0(param_1, in_eax);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar2 <= xi_ld16(XI_PTR(unsigned char *, puVar4) + (0))) & 0xffu)); return;
 /* COW_LIFTED END */
 }

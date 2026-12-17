@@ -15,7 +15,7 @@ void CIwWarnMenu_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, 
     if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) != 1) && (param_2 == 5)) {
         xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(1));
         xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(1));
-        (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

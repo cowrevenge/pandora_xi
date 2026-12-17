@@ -12,7 +12,7 @@ void YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(uint32_t para
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    KzCloth_PossibleCollisionSphere(in_ecx, in_eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    KzCloth_PossibleCollisionSphere(in_ecx, in_eax, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

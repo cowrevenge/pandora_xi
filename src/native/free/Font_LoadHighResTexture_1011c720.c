@@ -174,7 +174,7 @@ E_1011c7ce:
     ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
 E_1011c7d5:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    (TexObj_CreateAndUpload(ecx, eax, ecx, edx, &pnx_callee_eax), 0u);
+    (TexObj_CreateAndUpload(ecx, eax, ebp, ebx, ecx, 0u, edx, 0u, &pnx_callee_eax), 0u);
     t14 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (120))) + (8));
     *out_ebx = ebx;
     *out_edx = loc_4;

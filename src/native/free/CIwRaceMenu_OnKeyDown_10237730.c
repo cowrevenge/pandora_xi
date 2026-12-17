@@ -123,7 +123,7 @@ E_10237784:
             *out_eax = (uint32_t)(int16_t)arg2;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t12 = (uint32_t)(uintptr_t)((CIwRaceMenu_DispRace((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ecx, eax, edx), 0u));
+    t12 = (uint32_t)(uintptr_t)((CIwRaceMenu_DispRace((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ecx, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u), 0u));
             t13 = in_ecx;
             t14 = machine_edx;
             (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, t13), t13, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);

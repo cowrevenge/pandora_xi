@@ -10,7 +10,7 @@ void call_YkWndItemCtrl_assign_next_row_index_stub(uint32_t param_1, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), param_1, 0u, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), param_1, 0u, in_edx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

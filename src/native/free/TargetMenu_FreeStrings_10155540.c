@@ -9,7 +9,7 @@ void TargetMenu_FreeStrings(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    operator_delete(in_eax, 0u);
+    operator_delete(in_eax, in_eax);
       return;
 /* COW_LIFTED END */
 }

@@ -15,7 +15,7 @@ void GNString_ctor_RC8GNString(uint32_t param_1, uint32_t param_2, uint32_t in_e
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e30u));
       (GNString_set__rec_const(XI_CAST(uint32_t *, param_1)), 0u);
-      GNString__shareData(XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      GNString__shareData(XI_CAST(unsigned char *, in_ecx), param_2, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

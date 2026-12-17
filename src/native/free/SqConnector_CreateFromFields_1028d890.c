@@ -10,7 +10,7 @@ void SqConnector_CreateFromFields(uint32_t param_1, uint32_t param_2, uint32_t p
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (SqcoConnector_Create(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (SqcoConnector_Create(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (iVar1 != 0) {
         xi_st32(XI_PTR(unsigned char *, iVar1) + (32), (uint32_t)(param_1));
         xi_st32(XI_PTR(unsigned char *, iVar1) + (28), (uint32_t)(param_2));

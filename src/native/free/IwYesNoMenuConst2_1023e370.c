@@ -37,8 +37,8 @@ void IwYesNoMenuConst2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
         pcVar3 = pcVar3 + 1;
       } while (cVar1 != '\0');
       CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 0x103883c8u, 1, 0, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x103883c8u, 1, 0, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      iVar2 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139208u, 0u, 0u, &pnx_callee_edx), 0u);
+      iVar2 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30, (XI_GLOBAL(uint32_t, 0x10669004u)), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139208u, in_edx, 0u, &pnx_callee_edx), 0u);
       if (iVar2 < 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }

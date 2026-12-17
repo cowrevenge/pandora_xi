@@ -15,9 +15,9 @@ void free_get_osfhandle_10320c66(uint32_t param_1, uint32_t in_ecx, uint32_t in_
          ((xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x109f82e0u + 4u * (uint32_t)((int)param_1 >> 5))) + 4 + (param_1 & 0x1f) * 0x24)) & 1) != 0)) {
         *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x109f82e0u + 4u * (uint32_t)((int)param_1 >> 5))) + (param_1 & 0x1f) * 0x24))); return;
       }
-      puVar1 = (uint32_t)(free_errno_10319c89(0u, 0u, 0u, &pnx_callee_eax), 0u);
+      puVar1 = (uint32_t)(free_errno_10319c89(param_1, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(9));
-      puVar1 = (uint32_t)(free_doserrno_10319c92(0u, 0u, 0u, &pnx_callee_eax), 0u);
+      puVar1 = (uint32_t)(free_doserrno_10319c92(param_1, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
       *out_eax = (uint32_t)(0xffffffff); return;
 /* COW_LIFTED END */

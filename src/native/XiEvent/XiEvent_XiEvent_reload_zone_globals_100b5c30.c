@@ -14,10 +14,10 @@ void XiEvent_XiEvent_reload_zone_globals(uint32_t in_eax, uint32_t in_ecx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CAtelIdleTask_class_name(0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (XiZone_GetInstance(0u, 0u), 0u);
-      (CYyCamMng2_CreateGlobal(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    pnx_tail_10081a50_100b5c30((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (CAtelIdleTask_class_name(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (XiZone_GetInstance(in_ecx, in_edx), 0u);
+      (CYyCamMng2_CreateGlobal(in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    pnx_tail_10081a50_100b5c30((uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

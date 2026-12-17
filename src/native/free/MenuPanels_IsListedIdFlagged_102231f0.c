@@ -9,7 +9,7 @@ void MenuPanels_IsListedIdFlagged(uint32_t param_1, uint32_t in_eax, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(0u);
+    uVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
       if ((char)uVar1 != '\0') {
         uVar1 = 0;
         do {

@@ -14,12 +14,12 @@ void FDtFileParser_dtor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
     uint32_t this_00;
     int iVar1;
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e6cu));
-      (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x8e0)), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x8e0)), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       this_00 = (uint32_t)((int)param_1 + 0x8dc);
       iVar1 = 0x10;
       do {
         this_00 = (uint32_t)((int)this_00 + -8);
-        (NetCellFont_Release(XI_CAST(unsigned char *, this_00), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (NetCellFont_Release(XI_CAST(unsigned char *, this_00), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       return;

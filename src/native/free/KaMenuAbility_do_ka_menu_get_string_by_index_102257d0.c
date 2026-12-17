@@ -4,14 +4,20 @@
 #include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_10225430.h"
 #include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_b_102253e0.h"
 #include "XiAtelMess_expand_entry_text_wrapper_10225560.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 #include "call_Menu_GetTableEntry_stub_10220fb0.h"
 #include "menu_abisortw_fn_10225680_10225680.h"
 #include "menu_sortyn_fn_102225f0_102225f0.h"
 #include "mojishadow_10129f00.h"
 
-void KaMenuAbility_do_ka_menu_get_string_by_index(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KaMenuAbility_do_ka_menu_get_string_by_index(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -154,7 +160,7 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t20 = (XiAtelMess_expand_entry_text_wrapper(arg1, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), eax, arg1, edx, &pnx_callee_eax), 0u);
+                t20 = (XiAtelMess_expand_entry_text_wrapper(arg1, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), eax, ebp, 0u, arg1, edi, edx, 0u, &pnx_callee_eax), 0u);
                 t21 = in_ecx;
                 t22 = machine_edx;
                 if (t20 == 0u)
@@ -196,7 +202,7 @@ uint32_t eax;
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-                    t28 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(arg3, arg4, 0x80808080u, 0u, 0u);
+                    t28 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, eax), arg3, arg4, 0x80808080u, 0u, 0u, ebp, in_ebx, eax, edi, edx, in_esi, in_fswx, ebp, in_ebx, edi, edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t29 = machine_edx;
                     eax = t28;
                     edx = t29;

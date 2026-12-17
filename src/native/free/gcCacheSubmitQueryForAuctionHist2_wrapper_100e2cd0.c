@@ -12,7 +12,7 @@ void gcCacheSubmitQueryForAuctionHist2_wrapper(uint32_t param_1, uint32_t param_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    gcCacheSubmitQueryForAuctionHist2(param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    gcCacheSubmitQueryForAuctionHist2(param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

@@ -5,6 +5,7 @@
 #include "png_crc_read_102c4595.h"
 #include "png_error_102bc97e.h"
 #include "png_get_uint_16_102c4582.h"
+#include "png_set_bKGD_102c7b06.h"
 #include "png_warning_102bca0a.h"
 
 void png_handle_bKGD(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -308,7 +309,7 @@ E_102c5a21:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c7b06u)(arg1, arg2, arg1 + 0x138u);
+    (png_set_bKGD(arg1, arg2, arg1 + 0x138u, eax, ecx, 0u, edx, 0u), 0u);
 E_102c5a2f:
     goto L_102c5a32;
 L_102c59cd: ;

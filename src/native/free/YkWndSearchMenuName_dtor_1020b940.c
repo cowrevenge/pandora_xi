@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuName_dtor_1020b940.h"
 #include "CTkObject_dtor_10126330.h"
+#include "YkWndSearchMenuName_DisableEdit_1020e290.h"
 #include "operator_delete_10311bf0.h"
 
 void YkWndSearchMenuName_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
@@ -12,12 +13,12 @@ void YkWndSearchMenuName_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_ea
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033b708u));
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1020e290u)(0u);
+        (YkWndSearchMenuName_DisableEdit(param_1, 0u, in_eax, param_1, in_edx), 0u);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
       (CTkObject_dtor(), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(param_1, 0u);
+        operator_delete(param_1, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

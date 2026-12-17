@@ -116,11 +116,11 @@ E_100dd74a:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1332));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1464));
     xi_st32(pnx_sp0 + (1480), xi_ld32(pnx_sp0 + (-1348)));
-    t4 = (MD5Update((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1464)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1332)), arg6 - 0x2cu, 0u, 0u, edi, 0u, esi, &pnx_callee_edx), 0u);
+    t4 = (MD5Update((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1464)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1332)), arg6 - 0x2cu, 0u, 0u, edi, in_edx, esi, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     xi_st32(pnx_sp0 + (-1500), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1464))));
     xi_st32(pnx_sp0 + (1348), xi_ld32(pnx_sp0 + (-1352)));
-    (MD5Final((uint32_t)(uintptr_t)(pnx_sp0 + (-1464)), edi, 0u, esi, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (MD5Final((uint32_t)(uintptr_t)(pnx_sp0 + (-1464)), edi, in_edx, esi, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1376));
     edi = arg6 + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1376));
     ecx = 4u;

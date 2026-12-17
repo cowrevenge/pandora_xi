@@ -10,7 +10,7 @@ void XiSkeletonActor_get_origin_vector_inner_step(uint32_t param_1, uint32_t par
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    KzObject_do_get_member_ptr_for_SetAttack(XI_CAST(unsigned char *, in_ecx), param_2, param_3, param_4, 0u, 0u, &pnx_callee_edx);
+    KzObject_do_get_member_ptr_for_SetAttack(XI_CAST(unsigned char *, in_ecx), param_2, param_3, param_4, param_4, in_edx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

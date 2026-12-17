@@ -22,9 +22,9 @@ void menu_abisortw_fn_10226950(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
       if (iVar1 < 0) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      iVar2 = (KaListBox_do_player_is_on_chocobo(iVar1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      iVar2 = (KaListBox_do_player_is_on_chocobo(iVar1, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (iVar2 == 0) {
-        (send_mount_command(XI_CAST(unsigned char *, in_ecx), iVar1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx), 0u);
+        (send_mount_command(XI_CAST(unsigned char *, in_ecx), iVar1, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
       }
       CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, 0u), in_ecx, xi_ld32(XI_PTR(unsigned char *, 0x103861a0u + iVar2 * 4)), in_ecx, in_edi, in_edx, in_esi, in_edi, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);

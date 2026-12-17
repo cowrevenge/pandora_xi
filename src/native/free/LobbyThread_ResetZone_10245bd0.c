@@ -19,11 +19,11 @@ uint32_t LobbyThread_ResetZone(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
     if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) == 0) {
         return 0;
       }
-      (XiZone_ResetState(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      (CAtelIdleTask_class_name(0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (XiZone_GetInstance(0u, 0u), 0u);
-      (CYyCamMng2_CreateGlobal(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      return (Actor_ResetDrawLists(0u, 0u), 0u);
+      (XiZone_ResetState(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (CAtelIdleTask_class_name(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (XiZone_GetInstance(in_ecx, in_edx), 0u);
+      (CYyCamMng2_CreateGlobal(in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      return (Actor_ResetDrawLists(in_eax, in_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

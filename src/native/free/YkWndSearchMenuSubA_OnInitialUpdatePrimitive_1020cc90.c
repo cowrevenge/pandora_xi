@@ -77,7 +77,7 @@ L_1020ccce: ;
         t11 = machine_edx;
         *out_edi = (uint32_t)(uintptr_t)(self);
         *out_edx = t11;
-        t12 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t10, eax, edx), 0u);
+        t12 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t10, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, esi, 0u, 0u, 0u, 0u), 0u);
         t13 = machine_edx;
         eax = t12;
         edx = t13;

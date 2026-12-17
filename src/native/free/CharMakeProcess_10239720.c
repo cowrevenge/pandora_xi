@@ -1248,7 +1248,7 @@ E_10239aa0:
     *out_edx = t76;
     t78 = (XI_GLOBAL(uint32_t, 0x10668facu));
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t79 = (CIwRaceMenu_DispRace(XI_CAST(uint32_t *, t78), t77, eax, edx), 0u);
+    t79 = (CIwRaceMenu_DispRace(XI_CAST(uint32_t *, t78), t77, eax, 0u, t78, edi, edx, esi, zf), 0u);
     t80 = in_ecx;
     t81 = in_edx;
     *out_ecx = t80;
@@ -2360,7 +2360,7 @@ E_1023a861:
     xi_st32(pnx_sp0 + (-2192), (uint32_t)(0xffffffffu));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t349 = (CIwRaceMenu_DispRace(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10668facu))), 0xffffffffu, eax, edx), 0u);
+    t349 = (CIwRaceMenu_DispRace(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10668facu))), 0xffffffffu, eax, 0u, (XI_GLOBAL(uint32_t, 0x10668facu)), edi, edx, esi, zf), 0u);
     t350 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc8u))) + (20));
     xi_st32(pnx_sp0 + (-2192), (uint32_t)(t350));
     *out_ebx = 0u;
@@ -3112,7 +3112,7 @@ E_1023a3d5:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-1908)));
-    t242 = IwNetLoginPhase(0u, 0u, 1u, 0u, 4u, edi, edx, esi, zf, ebp, in_ebx, edi, edx, esi, 0u, 0u, 4u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t242 = IwNetLoginPhase(0u, 0u, 1u, 0u, 4u, edi, in_edx, esi, zf, ebp, in_ebx, edi, in_edx, esi, 0u, 0u, 4u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t243 = in_ecx;
     t244 = in_edx;
     if ((int32_t)t242 >= 0)
@@ -3356,7 +3356,7 @@ E_1023a559:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-1908)));
-    t274 = IwNetLoginPhase(0u, 0u, 1u, 0u, 4u, edi, edx, esi, zf, ebp, in_ebx, edi, edx, esi, 0u, 0u, 4u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t274 = IwNetLoginPhase(0u, 0u, 1u, 0u, 4u, edi, in_edx, esi, zf, ebp, in_ebx, edi, in_edx, esi, 0u, 0u, 4u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t275 = in_ecx;
     t276 = in_edx;
     if ((int32_t)t274 >= 0)
@@ -3614,7 +3614,7 @@ E_1023a90a:
     *out_ecx = t374;
     *out_edx = t375;
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-1924)));
-    t376 = IwNetLoginPhase(0u, 0u, 1u, 0u, 3u, edi, edx, esi, zf, ebp, in_ebx, edi, edx, esi, 0u, 0u, 3u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t376 = IwNetLoginPhase(0u, 0u, 1u, 0u, 3u, edi, in_edx, esi, zf, ebp, in_ebx, edi, in_edx, esi, 0u, 0u, 3u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t377 = in_ecx;
     t378 = in_edx;
     if ((int32_t)t376 >= 0)

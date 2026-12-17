@@ -11,7 +11,7 @@ void KO_MapLocation_fn_1000a800(uint32_t param_1, uint32_t param_2, uint32_t par
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, in_ecx), param_1, param_2, param_3, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, in_ecx), param_1, param_2, param_3, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

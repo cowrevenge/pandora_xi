@@ -15,13 +15,13 @@ void CTkObList_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_
     puVar3 = (uint32_t)(uintptr_t)((uint32_t)(*(uint32_t *)((char *)(param_1) + 0u)));
       while (puVar3 != (uint32_t)0x0) {
         puVar1 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, puVar3) + (0));
-        operator_delete(puVar3, 0u);
+        operator_delete(puVar3, in_eax);
         puVar3 = puVar1;
       }
     iVar4 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u)));
       while (iVar4 != 0) {
         iVar2 = xi_ld32(XI_PTR(unsigned char *, iVar4) + (8));
-        operator_delete(iVar4, 0u);
+        operator_delete(iVar4, in_eax);
         iVar4 = iVar2;
       }
       return;

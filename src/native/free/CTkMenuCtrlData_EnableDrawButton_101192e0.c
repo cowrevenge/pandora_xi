@@ -12,7 +12,7 @@ void CTkMenuCtrlData_EnableDrawButton(uint32_t param_1, uint32_t param_2, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, param_1), in_eax, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, param_1), in_eax, param_2, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 != 0) {
         xi_st8(XI_PTR(unsigned char *, iVar1) + (60), (uint8_t)(1));
         xi_st8(XI_PTR(unsigned char *, iVar1) + (74), (uint8_t)(1));

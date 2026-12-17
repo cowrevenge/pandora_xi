@@ -5,9 +5,10 @@
 #include "png_crc_read_102c4595.h"
 #include "png_error_102bc97e.h"
 #include "png_get_uint_16_102c4582.h"
+#include "png_set_tIME_102c886d.h"
 #include "png_warning_102bca0a.h"
 
-void png_handle_tIME(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void png_handle_tIME(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -180,6 +181,6 @@ E_102c5ffa:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c886du)(arg1, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)));
+    (png_set_tIME(0u, arg1, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), in_df, eax, ecx, in_edi, edx, in_esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
     goto L_102c6030;
 }

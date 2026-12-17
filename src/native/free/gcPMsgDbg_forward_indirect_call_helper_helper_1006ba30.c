@@ -11,7 +11,7 @@ void gcPMsgDbg_forward_indirect_call_helper_helper(uint32_t in_eax, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_esi);
+    gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(XI_CAST(unsigned char *, in_ecx), 0u, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edi, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

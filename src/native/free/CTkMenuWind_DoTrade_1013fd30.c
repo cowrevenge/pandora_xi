@@ -196,7 +196,7 @@ E_1013fdf0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t10 = (chat_sender_is_blacklisted(eax, eax, 0u, ebx, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
+    t10 = (chat_sender_is_blacklisted(eax, 0u, ebx, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     t11 = in_edx;
     eax = t10;
     edx = t11;

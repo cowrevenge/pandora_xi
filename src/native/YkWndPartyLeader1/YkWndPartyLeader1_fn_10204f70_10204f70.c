@@ -15,7 +15,7 @@ void YkWndPartyLeader1_fn_10204f70(uint32_t in_eax, uint32_t in_ecx, uint32_t in
     int iVar1;
     iVar1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
       if (iVar1 != 0) {
-        gcGroupSolicitReqSet(XI_CAST(unsigned char *, in_ecx), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0, 0, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        gcGroupSolicitReqSet(XI_CAST(unsigned char *, in_ecx), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0, 0, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

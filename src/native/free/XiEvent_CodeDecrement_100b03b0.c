@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeDecrement_100b03b0.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 
 void XiEvent_CodeDecrement(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
 {
@@ -9,8 +10,8 @@ void XiEvent_CodeDecrement(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (XiEvent_getwork(1, 0u, 0u, 0u), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1, iVar1 + -1);
+    iVar1 = (XiEvent_getwork(1, in_eax, param_1, in_edx), 0u);
+      (XiEvent_setwork(1, iVar1 + -1, in_eax, param_1, in_edx, 0u), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 3));
       return;
 /* COW_LIFTED END */

@@ -16,7 +16,7 @@ void auction_send_own_list_request(uint32_t param_1, uint32_t in_eax, uint32_t i
         if (iVar1 != 0) {
           (auction_send_and_close_shared_step(in_ebx), 0u);
           xi_st8(XI_PTR(unsigned char *, iVar1) + (5), (uint8_t)((char)param_1));
-          (RecvClose(iVar1, 0, 0u, 0u), 0u);
+          (RecvClose(iVar1, 0, in_ecx, in_edx), 0u);
           *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }
       }

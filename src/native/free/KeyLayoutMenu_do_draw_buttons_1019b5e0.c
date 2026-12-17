@@ -36,12 +36,12 @@ void KeyLayoutMenu_do_draw_buttons(uint32_t *param_1, uint32_t param_2, uint32_t
       case 0x9d:
         *(uint32_t *)((char *)(param_1) + 56u) = (uint32_t)(param_3);
 ;
-        (menu_keylayou_fn_1019b6d0(XI_CAST(struct menu_keylayou *, in_ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
+        (menu_keylayou_fn_1019b6d0(XI_CAST(struct menu_keylayou *, in_ecx), in_eax, 0u, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
         return;
       case 0x9e:
         *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(param_3);
 ;
-        (menu_keylayou_fn_1019b6d0(XI_CAST(struct menu_keylayou *, in_ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
+        (menu_keylayou_fn_1019b6d0(XI_CAST(struct menu_keylayou *, in_ecx), in_eax, 0u, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

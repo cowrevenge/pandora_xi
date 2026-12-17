@@ -10,13 +10,13 @@ void YmGenerater_fn_100493c0(uint32_t param_1, uint32_t in_eax, uint32_t in_edx,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = CMoGeneratorClone_FindCmdByType(XI_CAST(unsigned char *, param_1), 1, 0u, &pnx_callee_edx);
+    iVar1 = CMoGeneratorClone_FindCmdByType(XI_CAST(unsigned char *, param_1), 1, in_edx, &pnx_callee_edx);
       if (iVar1 == 0) {
         XI_GLOBAL(uint32_t, 0x1047bc70u) = (uint32_t)(0);
 ;
         *out_eax = (uint32_t)(0x1047bc70u); return;
       }
-      iVar1 = CMoGeneratorClone_FindCmdByType(XI_CAST(unsigned char *, param_1), 1u, 0u, &pnx_callee_edx);
+      iVar1 = CMoGeneratorClone_FindCmdByType(XI_CAST(unsigned char *, param_1), 1u, in_edx, &pnx_callee_edx);
       *out_eax = (uint32_t)((uint32_t)(iVar1 + 4)); return;
 /* COW_LIFTED END */
 }

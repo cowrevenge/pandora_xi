@@ -15,7 +15,7 @@ void cmdf_COM_DISMOUNT(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
       if (puVar1 == (uint32_t)0x0) {
         *out_eax = (uint32_t)(-param_3); return;
       }
-      (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar1) + (4)), 0x12, 0, 0, 0u, 0u), 0u);
+      (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar1) + (4)), 0x12, 0, 0, in_ecx, in_edx), 0u);
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */
 }

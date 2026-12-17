@@ -18,8 +18,8 @@ void free_isindst_10320284(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     (free_lock_1031d016(0u, XI_CAST(unsigned char *, 0u), in_ecx, 11u, in_ebp, in_ecx, in_edi, in_edx, in_esi, in_edi, in_edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      uVar1 = free_isindst_lk_103202a5(XI_CAST(unsigned char *, in_ecx), param_1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      free_unlock_1031d077(11u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = free_isindst_lk_103202a5(XI_CAST(unsigned char *, in_ecx), param_1, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      free_unlock_1031d077(11u, in_eax, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

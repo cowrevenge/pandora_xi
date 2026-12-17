@@ -22,7 +22,7 @@ void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_inner_step(uint32_t param_1, ui
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (48), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x3d4ccccd));
-      (game_in_file_sqStructArray_e_wrapper_d(param_1 + 4u * (uint32_t)(0x10), 0x30, 0, 5, 0x102b3fe0u, 0x102b3f30u, 0u, 0u), 0u);
+      (game_in_file_sqStructArray_e_wrapper_d(param_1 + 4u * (uint32_t)(0x10), 0x30, 0, 5, 0x102b3fe0u, 0x102b3f30u, in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

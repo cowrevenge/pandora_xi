@@ -13,7 +13,7 @@ void FsConfig_setConfigValue(uint32_t param_1, uint32_t param_2, uint32_t in_eax
     if ((XI_GLOBAL(uint32_t, 0x106626ccu)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      uVar1 = (FsConfig_set_value(in_ecx, param_1, param_2, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (FsConfig_set_value(in_ecx, param_1, param_2, in_eax, 0u, in_ecx, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

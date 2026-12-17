@@ -10,7 +10,7 @@ void TexMgr_set_tail_link(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
-    puVar1 = (uint32_t)(TexMgr_GetTailLink(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    puVar1 = (uint32_t)(TexMgr_GetTailLink(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(param_1));
       return;
 /* COW_LIFTED END */

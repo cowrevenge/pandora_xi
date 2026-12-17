@@ -10,7 +10,7 @@ void game_in_file_sqStructArray_c_wrapper(uint32_t in_eax, uint32_t in_ecx, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (game_in_file_sqStructArray_c(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (game_in_file_sqStructArray_c(0u, 0u, 0u, 0u, 0u, in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

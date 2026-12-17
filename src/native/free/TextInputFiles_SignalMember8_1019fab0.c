@@ -10,7 +10,7 @@ void TextInputFiles_SignalMember8(uint32_t in_eax, uint32_t in_ecx, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (TextInputFiles_SignalMember18(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (TextInputFiles_SignalMember18(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)((uint32_t)(-1 < iVar1) * 2 + -1); return;
 /* COW_LIFTED END */
 }

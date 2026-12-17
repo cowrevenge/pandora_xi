@@ -11,7 +11,7 @@ void XiAtelMess_fn_100c3170(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, 
 
     XI_GLOBAL(uint32_t, 0x104898f8u) = (uint32_t)(1);
 ;
-      XiAtelMess_XiAtelMess_copy_text_escaped(273191176u, in_eax, 0u);
+      XiAtelMess_XiAtelMess_copy_text_escaped(273191176u, in_eax, in_edx);
       return;
 /* COW_LIFTED END */
 }

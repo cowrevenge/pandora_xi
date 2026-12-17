@@ -11,7 +11,7 @@ void CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(uint32_t param_1, uint32_t i
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if (param_1 == 0) {
-        iVar1 = (config_get_value(180u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        iVar1 = (config_get_value(180u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         if (iVar1 == 2) {
           *out_eax = (uint32_t)(0); return;
         }

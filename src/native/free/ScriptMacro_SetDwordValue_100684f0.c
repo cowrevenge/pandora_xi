@@ -10,7 +10,7 @@ void ScriptMacro_SetDwordValue(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ScriptMacro_AssignTyped(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    (ScriptMacro_AssignTyped(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, in_eax, in_edx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

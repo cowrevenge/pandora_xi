@@ -23,15 +23,15 @@ void sqmoChannelMotion_Dispatch(uint32_t *param_1, uint32_t param_2, uint32_t in
     uint32_t uVar2;
     piVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 40u)));
       if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0x50001) {
-        uVar2 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, piVar1), param_2, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        uVar2 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, piVar1), param_2, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         *out_eax = (uint32_t)(uVar2); return;
       }
       if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0x50003) {
         uVar2 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, 0u), in_ecx, piVar1, param_2, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, piVar1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(uVar2); return;
       }
-      sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103bbb20u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103bbb20u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

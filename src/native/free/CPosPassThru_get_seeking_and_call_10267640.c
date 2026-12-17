@@ -14,7 +14,7 @@ void CPosPassThru_get_seeking_and_call(uint32_t param_1, uint32_t param_2, uint3
     uint32_t uVar2;
     iVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (80))))(in_edi, 0u);
       if (iVar1 < 0) {
-        uVar2 = CPosPassThru_GetSeekingLongLong(XI_CAST(unsigned char *, in_ecx), 0x10269a40u, param_2, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        uVar2 = CPosPassThru_GetSeekingLongLong(XI_CAST(unsigned char *, in_ecx), 0x10269a40u, param_2, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
         *out_eax = (uint32_t)(uVar2); return;
       }
       *out_eax = (uint32_t)(0); return;

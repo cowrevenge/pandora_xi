@@ -10,7 +10,7 @@ void YkMyroom_YkMyroom_is_own_mog_house(uint32_t in_eax, uint32_t in_ecx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (YkMyroom_fn_100f0c50(0u, 0u, &pnx_callee_eax), 0u);
+    cVar1 = (YkMyroom_fn_100f0c50(in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (((cVar1 == '\0') || ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0)) ||
          ((xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (265648)) & 0x1000) != 0x1000)) {
         *out_eax = (uint32_t)(0); return;

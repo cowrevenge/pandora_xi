@@ -83,7 +83,7 @@ double d11;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(arg2));
     *out_edx = (uint32_t)(int16_t)t7;
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (0)));
-    (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, in_ecx), arg2, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t13 = in_edx;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(7u));

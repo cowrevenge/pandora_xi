@@ -12,7 +12,7 @@ void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t in_eax, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     char cVar2;
-    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, in_edx, &pnx_callee_edx), 0u);
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (444));
       if ((iVar1 < 0) || (7 < iVar1)) {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
@@ -21,7 +21,7 @@ void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t in_eax, uint32_t in
         xi_st16(XI_PTR(unsigned char *, param_1) + (440), (uint16_t)(0x18));
         return;
       }
-      cVar2 = SendReqPost_get(2, iVar1, 0xffffffff, 0u);
+      cVar2 = SendReqPost_get(2, iVar1, 0xffffffff, in_eax);
       if (cVar2 == '\0') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
         xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(0));

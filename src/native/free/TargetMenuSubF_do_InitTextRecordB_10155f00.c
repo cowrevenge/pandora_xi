@@ -19,7 +19,7 @@ void TargetMenuSubF_do_InitTextRecordB(uint32_t param_1, uint32_t param_2, uint3
       xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(param_5));
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(param_6));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10335180u));
-      (TargetMenu_InitTextRecordB(XI_CAST(unsigned char *, param_1), param_2, param_3, param_4, param_5, param_6, param_7, param_8, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (TargetMenu_InitTextRecordB(XI_CAST(unsigned char *, param_1), param_2, param_3, param_4, param_5, param_6, param_7, param_8, 0u, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

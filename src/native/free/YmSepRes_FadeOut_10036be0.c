@@ -14,7 +14,7 @@ uint32_t YmSepRes_FadeOut(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
       if (((XI_GLOBAL(uint32_t, 0x104638f5u)) == '\0') || ((XI_GLOBAL(uint32_t, 0x1046393cu)) == 0)) {
         return 0;
       }
-      return (SqsSeVolumeFadeOut(in_ecx, in_edx, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+      return (SqsSeVolumeFadeOut(in_ecx, in_edx, in_eax, 0u, in_ecx, 0u, in_edx, 0u), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

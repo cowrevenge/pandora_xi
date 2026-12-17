@@ -12,7 +12,7 @@ void KaBuffEntry_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(param_2));
-      (KaBuffData_ctor(in_ecx, 0u, &pnx_callee_eax), 0u);
+      (KaBuffData_ctor(in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (param_3 == 0) {
         param_3 = (menu_sortyn_fn_102225f0(0, &pnx_callee_eax), 0u);
       }

@@ -81,7 +81,7 @@ uint32_t eax;
             t7 = machine_edx;
             *out_edx = t7;
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-52)));
-    t8 = (uint32_t)(uintptr_t)((XiString_Assign_cstr_wrapper_a(t6, xi_ld32(pnx_sp0 + (-60)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), t6, edx, &pnx_callee_eax), 0u));
+    t8 = (uint32_t)(uintptr_t)((XiString_Assign_cstr_wrapper_a(t6, xi_ld32(pnx_sp0 + (-60)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), 0u, ebx, t6, edi, edx, 0u, &pnx_callee_eax), 0u));
             t9 = machine_edx;
             if ((uint8_t)t8 != 0u)
             {

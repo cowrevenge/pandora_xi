@@ -12,7 +12,7 @@ uint32_t FaqMainMenuPopup(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
     if ((XI_GLOBAL(uint32_t, 0x10664530u)) == 0) {
         return 0;
       }
-      return (FaqTopicMenu_open(0u, 0u), 0u);
+      return (FaqTopicMenu_open(in_eax, in_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

@@ -17,7 +17,7 @@ void CTkItemData_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32
       xi_st16(XI_PTR(unsigned char *, param_1) + (126), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (128), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (130), (uint16_t)(0));
-      (CTkMenuMng_Init(XI_CAST(uint32_t *, in_esi), 0u, 0u, 0u), 0u);
+      (CTkMenuMng_Init(XI_CAST(uint32_t *, in_esi), in_eax, in_esi, in_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (184), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (188), (uint32_t)(0));
       *out_eax = (uint32_t)(param_1); return;

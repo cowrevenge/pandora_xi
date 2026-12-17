@@ -10,7 +10,7 @@ void YmGenerater_OnDeleteTarget(uint32_t in_eax, uint32_t in_ecx, uint32_t in_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmAttachments_YmAttachments_OnDeleteTarget(XI_CAST(struct YmAttachments *, in_ecx), 1u, 0u, 0u, &pnx_callee_edx), 0u);
+    (YmAttachments_YmAttachments_OnDeleteTarget(XI_CAST(struct YmAttachments *, in_ecx), 1u, in_edx, in_edx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
 /* COW_LIFTED END */
 }

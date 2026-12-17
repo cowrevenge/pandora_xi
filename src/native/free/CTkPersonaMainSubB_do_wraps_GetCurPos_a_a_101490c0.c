@@ -18,9 +18,9 @@ void CTkPersonaMainSubB_do_wraps_GetCurPos_a_a(uint32_t *param_1, uint32_t in_ea
     uint32_t uVar2;
     uint32_t uVar3;
     uVar1 = CTkPersonaMainSubB_wraps_GetCurPos_a(XI_CAST(unsigned char *, in_ecx));
-      uVar2 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, in_ecx), uVar1, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      uVar2 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, in_ecx), uVar1, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       if ((uVar2 != 0) && ((int8_t)xi_ld8(XI_PTR(unsigned char *, uVar2) + (2)) != '\0')) {
-        uVar3 = YkWndList_GetCurPos(XI_CAST(unsigned char *, in_esi), 0u, 0u, 0u, &pnx_callee_ecx);
+        uVar3 = YkWndList_GetCurPos(XI_CAST(unsigned char *, in_esi), in_eax, 0u, in_edx, &pnx_callee_ecx);
         uVar2 = uVar3;
         if (((int32_t)(*(uint32_t *)((char *)(param_1) + 56u)) != 0) &&
            (((int)uVar3 < (int)(int16_t)(*(uint16_t *)((char *)(param_1) + 32u)) &&

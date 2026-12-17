@@ -35,10 +35,10 @@ void SqhiNode_Init(uint32_t *param_1, uint32_t in_ecx, uint32_t in_edi, uint32_t
 ;
       *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(0);
 ;
-      (SqMatrixConnect_SetIdentity(in_edi, 0u, 0u, 0u), 0u);
+      (SqMatrixConnect_SetIdentity(in_edi, 0u, in_ecx, in_edx), 0u);
       *(uint8_t *)((char *)(param_1) + 116u) = (uint8_t)(0xff);
 ;
-      SqMatrixConnect_Zero((in_esi + 120u), 0u, 0u, 0u);
+      SqMatrixConnect_Zero((in_esi + 120u), in_edx, 0u, in_edx);
       (sq_matrix44_copy((in_esi + 184u), in_edi, 0u), 0u);
       return;
 /* COW_LIFTED END */

@@ -10,7 +10,7 @@ void YkCommon_FreeBuffer(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0xffffffff));
-      operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (84)), 0u);
+      operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (84)), in_eax);
       xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
       return;

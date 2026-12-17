@@ -15,7 +15,7 @@ void KaListBox_fn_1022a6d0(uint32_t *param_1, uint32_t in_edx)
 ;
       *(uint16_t *)((char *)(param_1) + 142u) = (uint16_t)(0);
 ;
-      (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

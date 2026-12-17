@@ -12,9 +12,9 @@ void CTkInputCtrl_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CKaTarget_ctor(param_1, 0u, 0u, &pnx_callee_eax), 0u);
-      (CKaTarget_ctor((in_esi + 40u), 0u, 0u, &pnx_callee_eax), 0u);
-      (CTkInputCtrl_Init(XI_CAST(uint32_t *, in_esi), 0u, 0u), 0u);
+    (CKaTarget_ctor(param_1, in_eax, in_edx, &pnx_callee_eax), 0u);
+      (CKaTarget_ctor((in_esi + 40u), in_eax, in_edx, &pnx_callee_eax), 0u);
+      (CTkInputCtrl_Init(XI_CAST(uint32_t *, in_esi), in_edx, 0u), 0u);
       (CTkInputCtrl_fn_101579b0(XI_CAST(uint32_t *, in_esi)), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

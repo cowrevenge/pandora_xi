@@ -14,7 +14,7 @@ uint32_t YkWndFriendMenuLv_OnKeyDown_inner_step(uint32_t param_1, uint32_t in_ea
         return 0;
       }
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(param_1));
-      return (POLSTAT_OpenLevelSet(0u, 0u), 0u);
+      return (POLSTAT_OpenLevelSet(in_ecx, in_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

@@ -9,7 +9,7 @@ void SynthFavoriteToggleMenuSubA_make_list_inner_step_b(uint32_t param_1, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(0u);
+    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
       if (cVar1 != '\0') {
         if (param_1 < 0) {
           if (param_1 < 0x80) {

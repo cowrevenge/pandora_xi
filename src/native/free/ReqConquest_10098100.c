@@ -14,7 +14,7 @@ void ReqConquest(uint32_t param_1, uint32_t eax, uint32_t in_eax, uint32_t in_ec
     const uint32_t cow_eax_base = (uint32_t)(param_1);   /* what the guest left in the rest of eax when it wrote only the low part */
     int iVar1;
     if ((XI_GLOBAL(uint32_t, 0x10487e9cu)) == 0) {
-        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 274u, 0u, 0u, 0u, 0u, 0u, 0u, 274u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 274u, 0u, 0u, 0u, 0u, in_edx, in_edx, 274u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (iVar1 != 0) {
           xi_st8(XI_PTR(unsigned char *, iVar1) + (4), (uint8_t)(2));
           ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar1, 6, 0);

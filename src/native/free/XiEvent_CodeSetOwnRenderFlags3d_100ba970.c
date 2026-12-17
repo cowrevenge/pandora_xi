@@ -10,7 +10,7 @@ void XiEvent_CodeSetOwnRenderFlags3d(uint32_t param_1, uint32_t in_eax, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) {
-        uVar1 = (XiEvent_getwork(1u, 0u, 0u, 0u), 0u);
+        uVar1 = (XiEvent_getwork(1u, in_eax, in_esi, in_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (300), (uint32_t)((uVar1 & 1) << 0xc ^
              xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (300)) & 0xffffefff));
       }

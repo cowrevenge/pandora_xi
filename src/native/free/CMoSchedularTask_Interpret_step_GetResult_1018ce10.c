@@ -24,11 +24,11 @@ void CMoSchedularTask_Interpret_step_GetResult(uint32_t *param_1, uint32_t in_ea
         if (((xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar3) + (32)) + 0x10 + uVar2 * 0x34)) & 1) != 0) &&
            (((*(uint8_t *)((char *)(param_1) + 2u)) & 2) != 0)) {
           CXiSchStatus_GetResult(0u, XI_CAST(unsigned char *, 0u), in_ecx, uVar2, in_ecx, in_edx, in_esi, in_edx, &pnx_callee_edx, &pnx_callee_esi);
-          XiActor_SubLockStatus(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u);
+          XiActor_SubLockStatus(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx);
           iVar3 = CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ecx, in_edx, in_edx, &pnx_callee_edx);
           if (iVar3 != 0) {
             CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ecx, in_edx, in_edx, &pnx_callee_edx);
-            XiActor_SubLockStatus(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u);
+            XiActor_SubLockStatus(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx);
           }
           *(uint8_t *)((char *)(param_1) + 2u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 2u)) & 0xfd);
 ;

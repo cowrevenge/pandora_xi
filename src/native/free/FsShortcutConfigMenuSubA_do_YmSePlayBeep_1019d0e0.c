@@ -20,7 +20,7 @@ void FsShortcutConfigMenuSubA_do_YmSePlayBeep(uint32_t param_1, uint32_t param_2
       }
       if ((1 < bVar1) && (bVar1 < 0xc)) {
     switchD_1019d114_caseD_47:
-        (YmSePlayBeep(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        (YmSePlayBeep(XI_CAST(unsigned char *, param_1), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         xi_st8(XI_PTR(unsigned char *, param_1) + (40), (uint8_t)(0));
         return;
       }
@@ -37,7 +37,7 @@ void FsShortcutConfigMenuSubA_do_YmSePlayBeep(uint32_t param_1, uint32_t param_2
       case 0x52:
         goto switchD_1019d114_caseD_47;
       default:
-        (FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         xi_st8(XI_PTR(unsigned char *, param_1) + (40), (uint8_t)(0));
         return;
       }

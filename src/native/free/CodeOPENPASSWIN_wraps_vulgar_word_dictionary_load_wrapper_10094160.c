@@ -3,6 +3,7 @@
 #include "CodeOPENPASSWIN_wraps_vulgar_word_dictionary_load_wrapper_10094160.h"
 #include "CIwNameMenu_wraps_sqPlayOnlineVulgarCharaEntryTest_wrapper_101ba240.h"
 #include "CharMakeProcess_shared_step_101ba260.h"
+#include "vulgar_word_dictionary_load_wrapper_101ba220.h"
 
 void CodeOPENPASSWIN_wraps_vulgar_word_dictionary_load_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -12,11 +13,11 @@ void CodeOPENPASSWIN_wraps_vulgar_word_dictionary_load_wrapper(uint32_t param_1,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ((uint32_t (*)(void))(uintptr_t)0x101ba220u)();
+    iVar1 = vulgar_word_dictionary_load_wrapper(in_eax, 0u, in_edx, 0u);
       if (iVar1 < 0) {
         *out_eax = (uint32_t)(1); return;
       }
-      iVar1 = (CIwNameMenu_wraps_sqPlayOnlineVulgarCharaEntryTest_wrapper(param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      iVar1 = (CIwNameMenu_wraps_sqPlayOnlineVulgarCharaEntryTest_wrapper(param_1, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       CharMakeProcess_shared_step(&pnx_callee_ecx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(iVar1 == 0) & 0xffu)); return;
 /* COW_LIFTED END */

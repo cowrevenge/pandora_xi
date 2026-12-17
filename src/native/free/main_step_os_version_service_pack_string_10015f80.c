@@ -18,7 +18,7 @@ void main_step_os_version_service_pack_string(uint32_t in_eax, uint32_t in_ecx, 
         (App_SetErrorCode(6u), 0u);
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      cVar1 = (os_return_true_indirect(0u, &pnx_callee_eax), 0u);
+      cVar1 = (os_return_true_indirect(in_eax, &pnx_callee_eax), 0u);
       if (cVar1 == '\0') {
         (App_SetErrorCode(7u), 0u);
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;

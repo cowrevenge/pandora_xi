@@ -10,11 +10,11 @@ void YkWndMessageList_YkWndMessageList_free_lists(uint32_t param_1, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (108)) != 0) {
-        operator_delete(in_eax, 0u);
+        operator_delete(in_eax, in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(0));
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (104)) != 0) {
-        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (104)), 0u);
+        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (104)), in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));
       }
       return;

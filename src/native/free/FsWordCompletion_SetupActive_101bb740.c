@@ -28,7 +28,7 @@ void FsWordCompletion_SetupActive(uint32_t param_1, uint32_t in_eax, uint32_t in
       if ((cVar1 == '\0') && (cVar2 == '\0')) {
         *out_eax = (uint32_t)(0); return;
       }
-      cVar1 = FsWordCompletion__prepareAllData(0u, XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      cVar1 = FsWordCompletion__prepareAllData(0u, XI_CAST(unsigned char *, in_ecx), in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }

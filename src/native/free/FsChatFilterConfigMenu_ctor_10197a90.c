@@ -19,15 +19,15 @@ void FsChatFilterConfigMenu_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336b10u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 88u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 88u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(uVar1));
-      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 89u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 89u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(uVar1));
-      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 83u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 83u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(uVar1));
-      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 136u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 136u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(uVar1));
-      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 137u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = menu_conf3win_fn_101addc0(1835102822u, 137u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(uVar1));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

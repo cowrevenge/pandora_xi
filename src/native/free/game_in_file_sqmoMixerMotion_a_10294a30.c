@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10294a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqmoMixerMotion_a_10294a30.h"
+#include "game_in_file_sqmoMixerMotion_c_10294a60.h"
 #include "sqMemFree_10276110.h"
 
 void game_in_file_sqmoMixerMotion_a(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
@@ -12,8 +13,8 @@ void game_in_file_sqmoMixerMotion_a(uint32_t *param_1, uint32_t in_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10294a60u)(in_eax);
-      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bb674u, 0x5b, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    (game_in_file_sqmoMixerMotion_c(in_eax, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bb674u, 0x5b, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

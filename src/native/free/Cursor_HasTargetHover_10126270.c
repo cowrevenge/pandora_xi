@@ -9,7 +9,7 @@ void Cursor_HasTargetHover(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkInputCtrl_GetMouseTarget(in_ecx, 0u, 0u, 0u), 0u);
+    iVar1 = (CTkInputCtrl_GetMouseTarget(in_ecx, in_eax, in_ecx, in_edx), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(iVar1 != 0) & 0xffu)); return;
 /* COW_LIFTED END */
 }

@@ -16,7 +16,7 @@ void write_string(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t
           param_2 = param_2 + -1;
           cVar1 = xi_ld8(XI_PTR(unsigned char *, param_1) + (0));
           param_1 = param_1 + 1;
-          (write_char((int)cVar1, param_3, param_4, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+          (write_char((int)cVar1, param_3, param_4, in_ebx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
           if (xi_ld32(XI_PTR(unsigned char *, param_4) + (0)) == -1) {
             return;
           }

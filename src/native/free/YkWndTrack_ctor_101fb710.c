@@ -10,7 +10,7 @@ void YkWndTrack_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edi, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    Yk_InitBase(XI_CAST(unsigned char *, param_1), in_edi, 0u, 0u, 0u, &pnx_callee_edx);
+    Yk_InitBase(XI_CAST(unsigned char *, param_1), in_edi, 0u, in_edx, in_edx, &pnx_callee_edx);
       xi_st16(XI_PTR(unsigned char *, param_1) + (80), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (82), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (96), (uint16_t)(0xffff));

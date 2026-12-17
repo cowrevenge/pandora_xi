@@ -11,7 +11,7 @@ void FsWindowConfigMenuSubA_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = menu_conf3win_fn_101addc0(0x646e6977, 0x19b, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    uVar1 = menu_conf3win_fn_101addc0(0x646e6977, 0x19b, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(uVar1));
       return;
 /* COW_LIFTED END */

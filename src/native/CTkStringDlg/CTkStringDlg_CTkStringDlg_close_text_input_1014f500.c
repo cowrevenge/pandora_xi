@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014f500.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkStringDlg_CTkStringDlg_close_text_input_1014f500.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
 void CTkStringDlg_CTkStringDlg_close_text_input(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
@@ -12,8 +13,8 @@ void CTkStringDlg_CTkStringDlg_close_text_input(uint32_t *param_1, uint32_t in_e
 
     *(uint8_t *)((char *)(param_1) + 356u) = (uint8_t)(0);
 ;
-      ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
-      (XiTextInputManager_textInputManagerOn(in_ecx, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (TextInputFiles_CloseTextInput(in_ecx, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+      (XiTextInputManager_textInputManagerOn(in_ecx, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

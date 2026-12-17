@@ -28,11 +28,11 @@ L_100ef64d: ;
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(arg1, arg1);
     t2 = in_ecx;
     t3 = machine_edx;
-    (NetCellFont_UpdateSession(in_eax, in_ecx, t3), 0u);
+    (NetCellFont_UpdateSession(in_eax, 0u, 0u, in_ecx, 0u, t3, 0u), 0u);
     return t1;
 L_100ef670: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (NetCellFont_UpdateSession(in_eax, in_ecx, in_edx), 0u);
+    (NetCellFont_UpdateSession(in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u), 0u);
     return arg1;
     return eax;
 }

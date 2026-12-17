@@ -9,7 +9,7 @@ void YmTask_OnDraw(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMoTask_Destructor(param_1, 0u, 0u), 0u);
+    (CMoTask_Destructor(param_1, in_eax, in_edx), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(in_esi);
       }

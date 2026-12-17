@@ -16,11 +16,11 @@ void WinMain_ShutdownActorsAndTables(uint32_t param_1, uint32_t in_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = Acter_ShutdownGlobals(0u, 0u, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    cVar1 = Acter_ShutdownGlobals(0u, 0u, in_ebp, in_ebx, param_1, in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      (CAtelIdleTask_class_name(0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CAtelIdleTask_class_name(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

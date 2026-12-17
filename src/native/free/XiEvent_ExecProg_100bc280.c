@@ -703,7 +703,7 @@ L_100bc477: ;
     return;
 L_100bc47f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (XiEvent_CodeTestBitJump((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
+    (XiEvent_CodeTestBitJump((uint32_t)(uintptr_t)(self), 0u, 0u, 0u), 0u);
     return;
 L_100bc487: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

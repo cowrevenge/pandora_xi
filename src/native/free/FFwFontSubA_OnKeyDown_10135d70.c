@@ -20,20 +20,20 @@ void FFwFontSubA_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t in_eax, 
     switch((short)param_1) {
       case 1:
       case 2:
-        FFwFontSubA_OnKeyDown_inner_step(XI_CAST(uint32_t *, param_1), 0u, 0u, 0u, 0u);
+        FFwFontSubA_OnKeyDown_inner_step(XI_CAST(uint32_t *, param_1), in_eax, in_ecx, in_edx, 0u);
         return;
       case 3:
       case 4:
-        (FFwFontSubA_OnKeyDown_step_moveCursor(XI_CAST(unsigned char *, in_ecx), param_1, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx), 0u);
+        (FFwFontSubA_OnKeyDown_step_moveCursor(XI_CAST(unsigned char *, in_ecx), param_1, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         break;
       case 5:
-        (FFwFontSubA_OnKeyDown_step_ClipCursor(XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        (FFwFontSubA_OnKeyDown_step_ClipCursor(XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
         return;
       case 6:
-        FFwFontSubA_wraps_assign_next_row_index_a(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u);
+        FFwFontSubA_wraps_assign_next_row_index_a(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx);
         return;
       case 8:
-        (FFwFontSubA_wraps_assign_next_row_index(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (FFwFontSubA_wraps_assign_next_row_index(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         return;
       }
       return;

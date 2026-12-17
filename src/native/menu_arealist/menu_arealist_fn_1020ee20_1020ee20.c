@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020ee20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_arealist_fn_1020ee20_1020ee20.h"
+#include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndSearchMenuZone_CloseZone_1020eed0.h"
 
-void menu_arealist_fn_1020ee20(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_arealist_fn_1020ee20(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,14 +17,14 @@ void menu_arealist_fn_1020ee20(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
 
     if ((((int8_t)(*(uint8_t *)((char *)(param_1) + 108u)) == '\x01') || ((int8_t)(*(uint8_t *)((char *)(param_1) + 108u)) == '\x02')) &&
          (((int16_t)((int16_t)(*(uint16_t *)((char *)(param_1) + 32u))) < (int16_t)(1)))) {
-        (YkWndSearchMenuZone_CloseZone(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YkWndSearchMenuZone_CloseZone(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         *(uint8_t *)((char *)(param_1) + 109u) = (uint8_t)(0);
 ;
         *(uint8_t *)((char *)(param_1) + 108u) = (uint8_t)(0);
 ;
         return;
       }
-      ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015e350u)(272128868u, 1u, 0u);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272128868u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272128868u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

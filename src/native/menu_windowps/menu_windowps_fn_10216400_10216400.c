@@ -10,19 +10,19 @@ void menu_windowps_fn_10216400(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (sqKBSearchUnInit(XI_CAST(unsigned char *, in_ecx), 0u), 0u);
+    (sqKBSearchUnInit(XI_CAST(unsigned char *, in_ecx), in_edx), 0u);
       if ((XI_GLOBAL(uint32_t, 0x1066454cu)) != 0) {
-        operator_delete((XI_GLOBAL(uint32_t, 0x1066454cu)), 0u);
+        operator_delete((XI_GLOBAL(uint32_t, 0x1066454cu)), in_eax);
         XI_GLOBAL(uint32_t, 0x1066454cu) = (uint32_t)(0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10664548u)) != 0) {
-        operator_delete((XI_GLOBAL(uint32_t, 0x10664548u)), 0u);
+        operator_delete((XI_GLOBAL(uint32_t, 0x10664548u)), in_eax);
         XI_GLOBAL(uint32_t, 0x10664548u) = (uint32_t)(0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10664540u)) != 0) {
-        operator_delete((XI_GLOBAL(uint32_t, 0x10664540u)), 0u);
+        operator_delete((XI_GLOBAL(uint32_t, 0x10664540u)), in_eax);
         XI_GLOBAL(uint32_t, 0x10664540u) = (uint32_t)(0);
 ;
       }

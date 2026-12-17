@@ -13,11 +13,11 @@ void MenuPanels_wraps_ctor_c(uint32_t param_1, uint32_t in_eax, uint32_t in_edx,
     int iVar1;
     uint32_t this_00;
     uint32_t puVar2;
-    (KaListBox_ctor(param_1, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (KaListBox_ctor(param_1, in_eax, param_1, in_edx, 0u, &pnx_callee_eax), 0u);
       this_00 = (uint32_t)((int)param_1 + 0x68);
       iVar1 = 0x20;
       do {
-        MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, this_00), 0u, 0u);
+        MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, this_00), in_eax, in_edx);
         this_00 = (uint32_t)((int)this_00 + 0x10);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

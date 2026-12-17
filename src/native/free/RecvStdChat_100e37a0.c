@@ -390,7 +390,7 @@ E_100e38e8:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-304)));
-    t17 = (chat_sender_is_blacklisted((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), eax, 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
+    t17 = (chat_sender_is_blacklisted((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t18 = machine_edx;
     eax = t17;
     edx = t18;

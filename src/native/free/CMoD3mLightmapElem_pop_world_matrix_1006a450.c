@@ -12,7 +12,7 @@ void CMoD3mLightmapElem_pop_world_matrix(uint32_t param_1, uint32_t in_eax, uint
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (3744)) != 0) {
         iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (3744)) + -1;
         xi_st32(XI_PTR(unsigned char *, param_1) + (3744), (uint32_t)(iVar1));
-        (CMoDX_SetWorldMatrix(param_1, iVar1 * 0x40 + 0x710 + param_1, 0u, 0u, 0u), 0u);
+        (CMoDX_SetWorldMatrix(param_1, iVar1 * 0x40 + 0x710 + param_1, in_eax, param_1, in_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

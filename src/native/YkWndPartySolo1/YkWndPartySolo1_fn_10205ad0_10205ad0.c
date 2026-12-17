@@ -14,10 +14,10 @@ void YkWndPartySolo1_fn_10205ad0(uint32_t param_1, uint32_t in_eax, uint32_t in_
     int iVar1;
     int iVar2;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (44));
-      iVar2 = (config_get_value(152u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      iVar2 = (config_get_value(152u, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
       if (iVar2 != iVar1) {
-        (FsConfig_setConfigValue(0x98, iVar1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-        (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (44)), 0u, 0u, 0u), 0u);
+        (FsConfig_setConfigValue(0x98, iVar1, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+        (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (44)), in_eax, in_ecx, in_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

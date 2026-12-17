@@ -11,7 +11,7 @@ void TargetMenu_IsEvent(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, in_ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, in_ecx), 0u, in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(cVar1 != '\0') & 0xffu)); return;
 /* COW_LIFTED END */
 }

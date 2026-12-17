@@ -10,7 +10,7 @@ void MenuPanels_DrawTargetEntryIcons_inner_step(uint32_t param_1, uint32_t param
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = MenuPanels_DrawTargetEntryIcons_inner_step_step_dtor(XI_CAST(unsigned char *, in_ecx), xi_ld16(XI_PTR(unsigned char *, param_1 + 0x234 + param_2 * 2)), 0u, 0u, 0u, 0u, &pnx_callee_edx);
+    iVar1 = MenuPanels_DrawTargetEntryIcons_inner_step_step_dtor(XI_CAST(unsigned char *, in_ecx), xi_ld16(XI_PTR(unsigned char *, param_1 + 0x234 + param_2 * 2)), in_eax, 0u, in_edx, in_edx, &pnx_callee_edx);
       if (iVar1 < 0) {
         *out_eax = (uint32_t)(0); return;
       }

@@ -14,10 +14,10 @@ void game_do_game_in_file_sqshSuQuadMesh_d_a(uint32_t param_1, uint32_t param_2,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (game_in_file_sqshSuQuadMesh_d(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (game_in_file_sqshSuQuadMesh_d(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (iVar1 != 0) {
-        (game_do_Create(XI_CAST(unsigned char *, in_ecx), iVar1, param_1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        (game_in_file_sqshSuQuadMesh_c(XI_CAST(uint32_t *, iVar1), param_2, 0u, 0u, 0u), 0u);
+        (game_do_Create(XI_CAST(unsigned char *, in_ecx), iVar1, param_1, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (game_in_file_sqshSuQuadMesh_c(XI_CAST(uint32_t *, iVar1), param_2, in_eax, in_ecx, in_edx), 0u);
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

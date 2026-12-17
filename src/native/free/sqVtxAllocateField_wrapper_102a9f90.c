@@ -11,7 +11,7 @@ void sqVtxAllocateField_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_
     int iVar1;
     int iVar2;
     if ((*(uint32_t *)((char *)(param_1) + 92u)) == 0) {
-        (sqVtxAllocateField(in_esi, 2u, 2u, 0u, 0u, 0u, 0u), 0u);
+        (sqVtxAllocateField(in_esi, 2u, 2u, in_eax, in_ecx, 0u, in_edx), 0u);
       }
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 92u)));
       iVar2 = 0;

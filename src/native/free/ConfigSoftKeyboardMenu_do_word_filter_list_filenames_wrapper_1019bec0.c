@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConfigSoftKeyboardMenu_do_word_filter_list_filenames_wrapper_1019bec0.h"
 #include "FsConfig_setConfigValue_10193830.h"
+#include "word_filter_list_filenames_wrapper_101bced0.h"
 
 void ConfigSoftKeyboardMenu_do_word_filter_list_filenames_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
@@ -20,9 +21,9 @@ void ConfigSoftKeyboardMenu_do_word_filter_list_filenames_wrapper(uint32_t *para
 ;
           return;
         }
-        iVar1 = ((uint32_t (*)(void))(uintptr_t)0x101bced0u)();
+        iVar1 = word_filter_list_filenames_wrapper(in_ecx, in_eax);
         if (iVar1 < 1) {
-          (FsConfig_setConfigValue(206u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+          (FsConfig_setConfigValue(206u, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
           return;
         }
         *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(param_3);

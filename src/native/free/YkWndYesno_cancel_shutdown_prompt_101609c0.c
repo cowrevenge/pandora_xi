@@ -15,7 +15,7 @@ void YkWndYesno_cancel_shutdown_prompt(uint32_t in_edx)
       if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664520u))) + (20)) == 0x101608b0u) {
         xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664520u))) + (58), (uint8_t)(0));
         xi_st32(XI_PTR(unsigned char *, iVar1) + (20), (uint32_t)(0));
-        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, iVar1) + (8)), 1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, iVar1) + (8)), 1, (XI_GLOBAL(uint32_t, 0x10664520u)), in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

@@ -18,7 +18,7 @@ void YkMyroom_SetFurnitureColor(uint32_t param_1, uint32_t param_2, uint32_t in_
         iVar3 = 0x51;
         do {
           if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) != 0) {
-            (YkFurniture_SetColor(XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+            (YkFurniture_SetColor(XI_CAST(unsigned char *, in_ecx), param_2, in_eax, 0u, in_edx, in_edx, &pnx_callee_edx), 0u);
           }
           piVar2 = piVar2 + 4u * (uint32_t)(1);
           iVar3 = iVar3 + -1;

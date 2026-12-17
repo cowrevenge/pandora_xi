@@ -765,7 +765,7 @@ E_102891cb:
                             *out_ecx = ecx;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
-                            t45 = (SqhiNode_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
+                            t45 = (SqhiNode_Create(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
                             t46 = in_ecx;
                             t47 = in_edx;
                             eax = t45;
@@ -775,7 +775,7 @@ E_102891d0:
                             *out_eax = eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                            t48 = (sqskJointNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+                            t48 = (sqskJointNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
                             t49 = in_edx;
                             edx = t49;
                             loc_14 = eax;

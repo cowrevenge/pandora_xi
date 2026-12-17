@@ -24,7 +24,7 @@ void sqimTM2LoadFile_in_file_sqimImageTM2(uint32_t param_1, uint32_t param_2, ui
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      game_do_fread(iVar1, 1, param_1, param_2, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      game_do_fread(iVar1, 1, param_1, param_2, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */
 }

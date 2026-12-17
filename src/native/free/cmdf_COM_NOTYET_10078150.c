@@ -12,7 +12,7 @@ void cmdf_COM_NOTYET(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 103u);
-      ChatLog_AddFormattedMessage(uVar1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      ChatLog_AddFormattedMessage(uVar1, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */
 }

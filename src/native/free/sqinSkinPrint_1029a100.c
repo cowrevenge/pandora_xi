@@ -13,8 +13,8 @@ void sqinSkinPrint(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 != 0) {
-        sq_debug_printf(272352144u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        sq_debug_printf(0x103bc368u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272352144u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(0x103bc368u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

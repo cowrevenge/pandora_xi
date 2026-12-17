@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10294020.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_d_10294020.h"
+#include "SqmoFrameChannel_in_file_sqmoFrameChannel_c_10294050.h"
 #include "sqMemFree_10276110.h"
 
 void SqmoFrameChannel_in_file_sqmoFrameChannel_d(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
@@ -12,8 +13,8 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_d(uint32_t *param_1, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10294050u)(in_eax);
-      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bb558u, 0x53, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    (SqmoFrameChannel_in_file_sqmoFrameChannel_c(XI_CAST(uint32_t *, in_eax), in_eax, in_ecx, in_edx), 0u);
+      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bb558u, 0x53, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

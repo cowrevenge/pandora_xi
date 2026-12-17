@@ -14,10 +14,10 @@ void YkWndSearchList_ReadMessage(uint32_t param_1, uint32_t in_eax, uint32_t in_
     int iVar2;
     uint32_t puVar3;
     if (param_1 != (uint32_t)0x0) {
-        cVar1 = (YkWndAuctionMain_fn_1020a410(0u, &pnx_callee_eax), 0u);
+        cVar1 = (YkWndAuctionMain_fn_1020a410(in_eax, &pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
           if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (48)) & 0x10) != 0) {
-            cVar1 = (gcCacheSubmitQueryForUserMsg(xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0, 3, 0x1020b440u, xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0u, 0u), 0u);
+            cVar1 = (gcCacheSubmitQueryForUserMsg(xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0, 3, 0x1020b440u, xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), in_ecx, in_edx), 0u);
             if (cVar1 != '\0') {
               puVar3 = 0x10664448u;
               for (iVar2 = 0x12; iVar2 != 0; iVar2 = iVar2 + -1) {

@@ -20,7 +20,7 @@ void FDtBrowser_do_dtor(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint
     iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (2288));
       if (iVar1 != 0) {
         (FDtHist_dtor(0u, XI_CAST(unsigned char *, 0u), in_edi, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        operator_delete(in_edi, 0u);
+        operator_delete(in_edi, in_eax);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (2288), (uint32_t)(0));
       (FDtDataSet_fn_1010c950(XI_CAST(struct FDtDataSet *, in_ecx)), 0u);

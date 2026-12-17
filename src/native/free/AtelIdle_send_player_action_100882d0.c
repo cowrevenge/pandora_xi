@@ -13,7 +13,7 @@ void AtelIdle_send_player_action(uint32_t in_eax, uint32_t in_ecx, uint32_t in_e
     if ((XI_GLOBAL(uint32_t, 0x1047d6a0u)) == '\0') {
         iVar1 = menu_fulllog_fn_101cc4f0();
         if ((iVar1 != 0) && ((xi_ld32(XI_PTR(unsigned char *, iVar1) + (288)) >> 9 & 1) != 0)) {
-          iVar1 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, iVar1) + (116)), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0x14, 0, 0, 0u, 0u), 0u);
+          iVar1 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, iVar1) + (116)), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0x14, 0, 0, in_ecx, in_edx), 0u);
           if (iVar1 == 0) {
             XI_GLOBAL(uint32_t, 0x1047d6a0u) = (uint32_t)('\x01');
 ;

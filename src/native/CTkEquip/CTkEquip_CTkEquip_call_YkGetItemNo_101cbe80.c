@@ -9,7 +9,7 @@ void CTkEquip_CTkEquip_call_YkGetItemNo(uint32_t in_eax, uint32_t in_ecx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YkGetItemNo(44u, 0u);
+    YkGetItemNo(44u, in_eax);
       return;
 /* COW_LIFTED END */
 }

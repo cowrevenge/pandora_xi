@@ -22,7 +22,7 @@ void credits_find_menu_shape_file(uint32_t *param_1, uint32_t in_eax, uint32_t i
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) != 1) goto L_1019e01c;
         pcVar2 = 0x1037a854u;
       }
-      uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), pcVar2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), pcVar2, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uVar1);
 ;
     L_1019e01c:

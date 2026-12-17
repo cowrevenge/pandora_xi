@@ -14,7 +14,7 @@ void sqrdLightDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (sqrdLightDestroy_noop_helper(), 0u);
-      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103b10ecu, 0x3f, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103b10ecu, 0x3f, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

@@ -13,7 +13,7 @@ void YkWndSearchMenuLv_OnDrawCalc(uint32_t param_1, uint32_t in_eax, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld8(XI_PTR(unsigned char *, param_1) + (21)) != '\0') {
-        gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, param_1), 270588992u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, param_1), 270588992u, 0u, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         xi_st8(XI_PTR(unsigned char *, param_1) + (21), (uint8_t)(0));
       }
       return;

@@ -10,7 +10,7 @@ void CTkMenuMng_CTkMenuMng_call_helper_for_OnCalc(uint32_t param_1, uint32_t par
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(param_2, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(param_2, param_2, param_1, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(param_1 + 0xa0 + iVar1 * 2); return;
 /* COW_LIFTED END */
 }

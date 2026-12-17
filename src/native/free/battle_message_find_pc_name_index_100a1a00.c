@@ -115,7 +115,7 @@ L_100a1a7b: ;
 L_100a1a83: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (chat_sender_is_blacklisted(arg1, eax, 0u, ebx, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
+    t8 = (chat_sender_is_blacklisted(arg1, 0u, ebx, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     t9 = machine_edx;
     if (t8 == 0u)
     {

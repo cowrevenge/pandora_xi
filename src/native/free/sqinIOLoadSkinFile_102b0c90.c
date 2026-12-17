@@ -248,7 +248,7 @@ E_102b0d85:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
-    t19 = (sqinSkinNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t19 = (sqinSkinNew(eax, 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t20 = in_ecx;
     eax = t19;
     ecx = t20;

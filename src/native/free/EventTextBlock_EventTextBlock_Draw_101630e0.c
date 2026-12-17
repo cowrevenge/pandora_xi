@@ -12,9 +12,9 @@ void EventTextBlock_EventTextBlock_Draw(uint32_t param_1, uint32_t in_eax, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0) {
-        (EventTextBlock_DrawBgRect(param_1, 0u, 0u), 0u);
+        (EventTextBlock_DrawBgRect(param_1, in_eax, in_edx), 0u);
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12)), 0, 0x10, 2);
-        TextInputFiles_DrawTextBlockOnce(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_edx);
+        TextInputFiles_DrawTextBlockOnce(XI_CAST(unsigned char *, in_ecx), in_edx, in_edx, &pnx_callee_edx);
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12)), 0, 0x10, 1);
       }
       return;

@@ -10,7 +10,7 @@ void CTkHandOver_CTkHandOver_OnRecvRequest(uint32_t param_1, uint32_t param_2, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) && ((param_2 & 0x838) != 0)) {
-        (CTkHandOver_HandOverCancel(XI_CAST(uint32_t *, param_1), 0u, 0u), 0u);
+        (CTkHandOver_HandOverCancel(XI_CAST(uint32_t *, param_1), in_eax, in_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

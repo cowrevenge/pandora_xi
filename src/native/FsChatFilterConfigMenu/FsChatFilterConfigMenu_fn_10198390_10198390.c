@@ -10,7 +10,7 @@ void FsChatFilterConfigMenu_fn_10198390(uint32_t param_1, uint32_t in_eax, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FsConfig_setConfigValue(146u, in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (FsConfig_setConfigValue(146u, in_eax, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -29,7 +29,7 @@ void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx,
 ;
           return;
         }
-        (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
 ;
         return;
@@ -60,7 +60,7 @@ void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx,
       default:
         return;
       }
-      (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+      (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
     switchD_1014d431_caseD_4:
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
 ;

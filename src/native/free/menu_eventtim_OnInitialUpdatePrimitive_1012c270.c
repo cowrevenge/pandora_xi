@@ -10,7 +10,7 @@ void menu_eventtim_OnInitialUpdatePrimitive(uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, in_ecx), 1u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, in_ecx), 1u, 0u, in_edx, in_edx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

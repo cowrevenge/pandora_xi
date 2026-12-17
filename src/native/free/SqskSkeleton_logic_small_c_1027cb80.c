@@ -9,7 +9,7 @@ void SqskSkeleton_logic_small_c(uint32_t param_1, uint32_t in_ecx, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (SqskSkeleton_logic_small_a(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28))), 0x103b4550u, 0x10291a70u, 0u, 0u, 0u, 0u), 0u);
+    (SqskSkeleton_logic_small_a(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28))), 0x103b4550u, 0x10291a70u, param_1, in_ecx, in_edx, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

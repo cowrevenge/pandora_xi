@@ -11,7 +11,7 @@ void CXiControlActor_AmIUserControlTarget(uint32_t param_1, uint32_t in_eax, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    iVar1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(iVar1 == param_1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

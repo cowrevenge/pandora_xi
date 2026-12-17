@@ -13,7 +13,7 @@ void OnKeyDown_logic_small(uint32_t param_1, uint32_t param_2, uint32_t in_eax, 
         param_1 = param_1 + -4;
       }
       if ((param_2 & 1) != 0) {
-        operator_delete(param_1, 0u);
+        operator_delete(param_1, in_eax);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

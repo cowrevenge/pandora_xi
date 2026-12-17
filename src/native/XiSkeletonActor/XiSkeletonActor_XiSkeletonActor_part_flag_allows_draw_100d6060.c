@@ -17,8 +17,8 @@ void XiSkeletonActor_XiSkeletonActor_part_flag_allows_draw(uint32_t *param_1, ui
     int iVar2;
     if (((1 << ((uint8_t)param_2 & 0x1f) & (*(uint32_t *)((char *)(param_1) + 2112u)) >> 0x12 & 1) != 0) &&
          (param_2 == 0)) {
-        iVar2 = (config_get_value(190u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-        if ((iVar2 != 1) && (cVar1 = XiSkeletonActor_XiSkeletonActor_release_status_by_tag(XI_CAST(struct XiSkeletonActor *, in_esi), 825255457u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), cVar1 == '\0')) {
+        iVar2 = (config_get_value(190u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+        if ((iVar2 != 1) && (cVar1 = XiSkeletonActor_XiSkeletonActor_release_status_by_tag(XI_CAST(struct XiSkeletonActor *, in_esi), 825255457u, 0u, 0u, in_eax, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), cVar1 == '\0')) {
           return;
         }
         *(uint32_t *)((char *)(param_1) + 2112u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 2112u)) & 0xfffbffff);

@@ -16,7 +16,7 @@ void CD3DXRenderToSurface_Release(uint32_t *param_1, uint32_t in_eax, uint32_t i
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(iVar1);
 ;
       if (iVar2 == 1) {
-        (CD3DXRenderToSurface_scalar_deleting_dtor(in_ecx, in_eax, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (CD3DXRenderToSurface_scalar_deleting_dtor(in_ecx, in_eax, in_eax, in_ecx, in_edx, 0u, &pnx_callee_eax), 0u);
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

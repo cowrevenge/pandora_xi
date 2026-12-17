@@ -18,9 +18,9 @@ void YmCameraManager_YmCameraManager_set_pos_and_make_matrix(uint32_t param_1, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YmCameraManager_MakeMatrix(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (in_esi + 96u)), (in_esi + 68u), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-      VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (in_esi + 108u)), (in_esi + 80u), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    YmCameraManager_MakeMatrix(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (in_esi + 96u)), (in_esi + 68u), (in_esi + 68u), in_edx, &pnx_callee_eax, &pnx_callee_edx);
+      VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (in_esi + 108u)), (in_esi + 80u), (in_esi + 108u), (in_esi + 80u), &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (92))));
       *out_eax = (uint32_t)(param_1 + 4); return;
 /* COW_LIFTED END */

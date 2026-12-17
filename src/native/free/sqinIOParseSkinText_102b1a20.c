@@ -807,7 +807,7 @@ E_102b1ce1:
 E_102b1cf1:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (1072), xi_ld32(pnx_sp0 + (-1084)));
-    t87 = (sqinClusterNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t87 = (sqinClusterNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     eax = t87;
 E_102b1cf6:
     xi_st32(pnx_sp0 + (-1056), (uint32_t)(eax));

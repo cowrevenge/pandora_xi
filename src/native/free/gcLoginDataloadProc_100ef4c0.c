@@ -22,9 +22,9 @@ void gcLoginDataloadProc(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, ui
     iVar3 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)));
       if (iVar3 == 0) {
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79532), (uint32_t)(0));
-        uVar2 = (NetCellFont_GetRecordWordFwd(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (128)), 0u, 0u, 0u), 0u);
+        uVar2 = (NetCellFont_GetRecordWordFwd(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (128)), in_eax, in_ecx, in_edx), 0u);
         (gcFriendWorldNoSet(0u, 0u), 0u);
-        (gcFriendChrUpdateAll(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (gcFriendChrUpdateAll(in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
       }
       else {
         if (iVar3 != 1) {
@@ -39,7 +39,7 @@ void gcLoginDataloadProc(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, ui
           }
           goto L_100ef535;
         }
-        iVar3 = (gcFriendChrUpdateAllCheck(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        iVar3 = (gcFriendChrUpdateAllCheck(in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
         if (iVar3 != 1) goto L_100ef535;
       }
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)) + 1);
@@ -48,7 +48,7 @@ void gcLoginDataloadProc(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, ui
       if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      (NetCellFont_UpdateSession(0u, 0u, 0u), 0u);
+      (NetCellFont_UpdateSession(in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u), 0u);
       *out_eax = (uint32_t)(uVar4); return;
 /* COW_LIFTED END */
 }

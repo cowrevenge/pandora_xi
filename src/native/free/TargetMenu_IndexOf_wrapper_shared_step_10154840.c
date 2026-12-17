@@ -10,7 +10,7 @@ void TargetMenu_IndexOf_wrapper_shared_step(uint32_t param_1, uint32_t in_eax, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
-      operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (124)), 0u);
+      operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (124)), in_eax);
       xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(0));
       return;
 /* COW_LIFTED END */

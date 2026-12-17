@@ -10,7 +10,7 @@ void TkInit_inner_step_c(uint32_t param_1, uint32_t param_2, uint32_t in_edx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (TkInit_inner_step_c_shared_step(param_1, param_2, 0u, &pnx_callee_eax), 0u);
+    (TkInit_inner_step_c_shared_step(param_1, param_2, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103339a0u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

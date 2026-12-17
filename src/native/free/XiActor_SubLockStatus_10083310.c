@@ -12,7 +12,7 @@ uint32_t XiActor_SubLockStatus(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
     if ((*(uint32_t *)((char *)(param_1) + 112u)) == 0) {
         return 0;
       }
-      return (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, in_ecx), 0u), 0u);
+      return (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, in_ecx), in_eax), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

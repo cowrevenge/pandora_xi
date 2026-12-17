@@ -26,7 +26,7 @@ void FsFepPalette_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
       xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0x19c));
       xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(param_4));
-      uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272071868u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272071868u, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(uVar1));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

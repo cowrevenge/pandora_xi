@@ -14,7 +14,7 @@ void menu_query_fn_101620d0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (Gfx_SetAdditiveBlend(0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      font_moji_shape_get(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b90u))), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+      font_moji_shape_get(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b90u))), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     return;
       return;
 /* COW_LIFTED END */

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeMul_100b0590.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 
 void XiEvent_CodeMul(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
 {
@@ -10,9 +11,9 @@ void XiEvent_CodeMul(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     int iVar2;
-    iVar1 = (XiEvent_getwork(3u, 0u, 0u, 0u), 0u);
-      iVar2 = (XiEvent_getwork(1u, 0u, 0u, 0u), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1, iVar1 * iVar2);
+    iVar1 = (XiEvent_getwork(3u, in_eax, param_1, in_edx), 0u);
+      iVar2 = (XiEvent_getwork(1u, in_eax, param_1, in_edx), 0u);
+      (XiEvent_setwork(1, iVar1 * iVar2, in_eax, param_1, in_edx, 0u), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));
       return;
 /* COW_LIFTED END */

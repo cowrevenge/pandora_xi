@@ -21,7 +21,7 @@ void ntTcpDLL_request_queue_push(uint32_t param_1, uint32_t param_2, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (nt_queue_push(XI_CAST(unsigned char *, in_ecx), param_1 + 0x2c, param_2, 0u, 0u, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    (nt_queue_push(XI_CAST(unsigned char *, in_ecx), param_1 + 0x2c, param_2, 0u, 0u, in_edx, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
       (perror_fragment(0u), 0u);
       return;
 /* COW_LIFTED END */

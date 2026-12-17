@@ -13,7 +13,7 @@ void SetConfigDefault(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32
     if ((XI_GLOBAL(uint32_t, 0x106626ccu)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      uVar1 = (FsConfig_setGroupToDefault(param_1, 0u, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (FsConfig_setGroupToDefault(param_1, in_ecx, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

@@ -19,7 +19,7 @@ void CTkInputCtrl_fn_101593c0(uint32_t *param_1, uint32_t in_eax, uint32_t in_ec
       if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-    cVar1 = (uint32_t)(uintptr_t)(YkPartyListBase_IsParty((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u))), 1, 0, 0u, 0u, &pnx_callee_edx));
+    cVar1 = (uint32_t)(uintptr_t)(YkPartyListBase_IsParty((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u))), 1, 0, in_eax, in_edx, &pnx_callee_edx));
       *out_eax = (uint32_t)(cVar1 != '\0'); return;
 /* COW_LIFTED END */
 }

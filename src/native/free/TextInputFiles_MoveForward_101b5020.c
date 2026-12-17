@@ -21,7 +21,7 @@ void TextInputFiles_MoveForward(uint32_t param_1, uint32_t in_eax, uint32_t in_e
             return;
           }
           if (1 < iVar3) {
-            cVar2 = (menu_cnqframe_fn_1011c900(iVar1 + param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+            cVar2 = (menu_cnqframe_fn_1011c900(iVar1 + param_1, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
             if (cVar2 == '\0') {
               xi_st32(XI_PTR(unsigned char *, param_1) + (456), (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (456)) + 2));
               return;

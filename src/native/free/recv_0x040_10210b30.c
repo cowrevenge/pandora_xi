@@ -12,13 +12,13 @@ void recv_0x040(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
-    (YkWndShop_Close(in_ecx, 0u, 0u), 0u);
+    (YkWndShop_Close(in_ecx, in_eax, in_edx), 0u);
       puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x1066451cu)) + 0x14);
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)) != 0) {
-        operator_delete((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)), 0u);
+        operator_delete((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)), in_eax);
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
       }
-      (gcShopCloseSet(0u, &pnx_callee_eax), 0u);
+      (gcShopCloseSet(in_eax, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

@@ -10,7 +10,7 @@ void ZoneMap_SetVtableApplyRecord(uint32_t param_1, uint32_t in_eax, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103367b8u));
-      (Env_ApplyRecord(param_1, 0u, 0u), 0u);
+      (Env_ApplyRecord(param_1, in_eax, in_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

@@ -22,7 +22,7 @@ void YkWndMapMain_AddMark_iiss(uint32_t param_1, uint32_t param_2, uint32_t para
       xi_st16(XI_PTR(unsigned char *, pbVar2) + (6), (uint16_t)((uint16_t)param_4));
       xi_st16(XI_PTR(unsigned char *, pbVar2) + (8), (uint16_t)((uint16_t)param_5));
       xi_st8(XI_PTR(unsigned char *, param_1) + (2628), (uint8_t)(1));
-      (YkWndMapMain_SetKind(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (YkWndMapMain_SetKind(XI_CAST(unsigned char *, param_1), 0u, in_eax, in_edx, in_edx, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

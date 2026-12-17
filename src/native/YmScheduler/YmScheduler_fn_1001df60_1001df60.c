@@ -126,7 +126,7 @@ E_1001dfe1:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                t15 = (TexObj_CreateAndUpload(esi, eax, esi, edx, &pnx_callee_eax), 0u);
+                t15 = (TexObj_CreateAndUpload(esi, eax, 0u, 0u, esi, 0u, edx, esi, &pnx_callee_eax), 0u);
                 t16 = machine_edx;
                 eax = t15;
                 edx = t16;

@@ -11,11 +11,11 @@ void SqScriptRead_ReadBlock_wrapper(uint32_t param_1, uint32_t param_2, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     int iVar2;
-    uVar1 = (SqScriptRead_ReadBlock(in_esi, 4u, 1u, in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    uVar1 = (SqScriptRead_ReadBlock(in_esi, 4u, 1u, in_eax, 0u, in_ecx, in_edx, &pnx_callee_eax), 0u);
       iVar2 = 2;
       do {
         param_1 = param_1 + 4;
-        uVar1 = (SqScriptRead_ReadBlock(param_1, 4, 1, uVar1, 0, 0u, 0u, &pnx_callee_eax), 0u);
+        uVar1 = (SqScriptRead_ReadBlock(param_1, 4, 1, uVar1, 0, in_ecx, in_edx, &pnx_callee_eax), 0u);
         iVar2 = iVar2 + -1;
       } while (iVar2 != 0);
       return;

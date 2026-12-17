@@ -12,7 +12,7 @@ void CMoTask_Destructor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032c978u));
-      (CMoTask_DetachAndRecycle(XI_CAST(unsigned char *, param_1), 1u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CMoTask_DetachAndRecycle(XI_CAST(unsigned char *, param_1), 1u, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -22,13 +22,13 @@ void Camera_ReleaseAll(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint3
     char cVar1;
     (TextInputFiles_RunPairB(0u, XI_CAST(unsigned char *, 0u), param_1, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if ((XI_GLOBAL(uint32_t, 0x106693fcu)) != 0) {
-        (StAvatar_SetActive(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+        (StAvatar_SetActive(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u, 0u, in_eax, in_ecx, in_edx), 0u);
       }
-      (ModelDtInit_ReleaseAll(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (ModelDtInit_ReleaseAll(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       cVar1 = Acter_ShutdownGlobals(0u, 0u, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 != '\0') {
-        (Camera_wraps_DeleteLowPriority(0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        cVar1 = (TargetMenu_ReleaseAll32(0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (Camera_wraps_DeleteLowPriority(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        cVar1 = (TargetMenu_ReleaseAll32(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
         if (cVar1 != '\0') {
           *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }

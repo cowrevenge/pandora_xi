@@ -16,7 +16,7 @@ void FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(uint32_t *param_1, uint3
     if ((*(uint32_t *)((char *)(param_1) + 8u)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar1 = FsLanguageConfigEngMenu_do_GetHeadPosition(XI_CAST(unsigned char *, in_ecx), 5u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = FsLanguageConfigEngMenu_do_GetHeadPosition(XI_CAST(unsigned char *, in_ecx), 5u, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

@@ -18,7 +18,7 @@ void game_get_global_indirect_h_wrapper(uint32_t param_1, uint32_t in_ecx, uint3
          (iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), -1 < iVar1)) {
         iVar2 = (game_get_global_indirect_h(&pnx_callee_eax), 0u);
         if (iVar1 < iVar2) {
-          (game_get_global_indirect_h_wrapper_inner_step(iVar1, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (game_get_global_indirect_h_wrapper_inner_step(iVar1, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
       }
       *out_eax = (uint32_t)(0xffffffff); return;

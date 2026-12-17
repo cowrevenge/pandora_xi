@@ -10,9 +10,9 @@ void FsKeyboard_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_eax, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = FsKeyboard_is_plain_key_down(0x38, param_1, 0u, 0u, &pnx_callee_edx);
+    cVar1 = FsKeyboard_is_plain_key_down(0x38, param_1, in_edx, in_edx, &pnx_callee_edx);
       if (cVar1 == '\0') {
-        cVar1 = FsKeyboard_is_plain_key_down(184u, in_esi, 0u, 0u, &pnx_callee_edx);
+        cVar1 = FsKeyboard_is_plain_key_down(184u, in_esi, in_edx, in_edx, &pnx_callee_edx);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)(0); return;
         }

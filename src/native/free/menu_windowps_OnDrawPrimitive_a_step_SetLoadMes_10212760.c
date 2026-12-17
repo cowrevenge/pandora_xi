@@ -44,13 +44,13 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
         break;
       case 1:
-        (XiTextInputContext_setString_wrapper(in_ecx, 0u, 0u, 0u), 0u);
+        (XiTextInputContext_setString_wrapper(in_ecx, in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (272), (uint32_t)(3));
         xi_st8(XI_PTR(unsigned char *, param_1) + (276), (uint8_t)(0));
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
         break;
       case 2:
-        (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_CloseTextInput(in_ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+        (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_CloseTextInput(in_ecx, in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (272), (uint32_t)(3));
         xi_st8(XI_PTR(unsigned char *, param_1) + (276), (uint8_t)(0));
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
@@ -59,7 +59,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         break;
       case 4:
-        iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+        iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
         if (iVar1 < 0) {
           xi_st32(XI_PTR(unsigned char *, param_1) + (272), (uint32_t)(2));
           xi_st8(XI_PTR(unsigned char *, param_1) + (276), (uint8_t)(0));
@@ -67,7 +67,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         }
         else if (0 < iVar1) {
           if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0) {
-            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, in_ecx), 8u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, in_ecx), 8u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
           }
           xi_st32(XI_PTR(unsigned char *, param_1) + (272), (uint32_t)(5));
           xi_st8(XI_PTR(unsigned char *, param_1) + (276), (uint8_t)(0));
@@ -100,7 +100,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
         break;
       case 6:
-        (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u), 0u);
+        (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (272), (uint32_t)(8));
         xi_st8(XI_PTR(unsigned char *, param_1) + (276), (uint8_t)(0));
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
@@ -112,14 +112,14 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
         break;
       case 8:
-        (game_call_helper_indirect_h(0u, 0u, 0u), 0u);
+        (game_call_helper_indirect_h(in_eax, in_ecx, in_edx), 0u);
         break;
       case 9:
         iVar1 = format_quest_number(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ebp, in_ecx, in_edi, in_edx, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (-1 < iVar1) {
           if (0 < iVar1) {
             if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0) {
-              (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, in_ecx), 8u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+              (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, in_ecx), 8u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
             }
             xi_st32(XI_PTR(unsigned char *, param_1) + (272), (uint32_t)(10));
             xi_st8(XI_PTR(unsigned char *, param_1) + (276), (uint8_t)(0));

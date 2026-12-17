@@ -17,7 +17,7 @@ void menu_mp_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t 
       xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      (menu_mp_ctor_call_helper_helper((in_esi + 20u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (menu_mp_ctor_call_helper_helper((in_esi + 20u), in_eax, (in_esi + 20u), in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (28), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (30), (uint16_t)(0));

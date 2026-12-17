@@ -9,7 +9,7 @@ void player_is_on_chocobo(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YkMyroom_fn_101cbdf0(5u, 0u);
+    YkMyroom_fn_101cbdf0(5u, in_eax);
       return;
 /* COW_LIFTED END */
 }

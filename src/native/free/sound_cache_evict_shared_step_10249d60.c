@@ -15,7 +15,7 @@ void sound_cache_evict_shared_step(uint32_t *param_1, uint32_t in_eax, uint32_t 
 ;
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
 ;
-      operator_delete((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0u);
+      operator_delete((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), in_eax);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

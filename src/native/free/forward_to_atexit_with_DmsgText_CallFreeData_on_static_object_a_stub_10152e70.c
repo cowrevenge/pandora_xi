@@ -10,8 +10,8 @@ void forward_to_atexit_with_DmsgText_CallFreeData_on_static_object_a_stub(uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (construct_static_rect_clear_stub(0u, 0u), 0u);
-    pnx_tail_10152e90_10152e70((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (construct_static_rect_clear_stub(in_eax, in_edx), 0u);
+    pnx_tail_10152e90_10152e70((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

@@ -10,7 +10,7 @@ void Skel_GetRecordAt(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (KzObject_GetOsmResId(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    iVar1 = (KzObject_GetOsmResId(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx, 0u, &pnx_callee_eax), 0u);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }

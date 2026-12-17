@@ -40,7 +40,7 @@ void CMoResource_CopyHeaderAndBodyThenReset(uint32_t *param_1, uint32_t *param_2
         puVar2 = (uint32_t)((int)puVar2 + 1);
         puVar3 = (uint32_t)((int)puVar3 + 1);
       }
-      (YmAttachments_fn_1003b640((in_eax + 48u), 0u, 0u), 0u);
+      (YmAttachments_fn_1003b640((in_eax + 48u), in_ecx, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

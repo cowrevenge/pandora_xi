@@ -10,7 +10,7 @@ void call_XiInfoRead_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiInfoRead(0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (XiInfoRead(0u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

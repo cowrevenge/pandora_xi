@@ -10,11 +10,11 @@ void YkWndItemCtrlPlntSubC_build_plant_title_shared_step(uint32_t param_1, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0) {
-        operator_delete(in_eax, 0u);
+        operator_delete(in_eax, in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), 0u);
+        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (33), (uint8_t)(0));

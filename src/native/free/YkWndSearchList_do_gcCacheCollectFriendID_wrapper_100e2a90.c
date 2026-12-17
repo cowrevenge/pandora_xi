@@ -12,7 +12,7 @@ void YkWndSearchList_do_gcCacheCollectFriendID_wrapper(uint32_t param_1, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YkWndSearchList_do_gcCacheCollectFriendID(XI_CAST(unsigned char *, in_ecx), param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    YkWndSearchList_do_gcCacheCollectFriendID(XI_CAST(unsigned char *, in_ecx), param_1, param_2, param_3, param_4, param_5, 0x14, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

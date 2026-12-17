@@ -10,10 +10,10 @@ void file_buffer_release_data(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (0)) != '\0') && (xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != 0)) {
-        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), 0u);
+        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), in_eax);
       }
       if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (8)) != '\0') && (xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0)) {
-        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (12)), 0u);
+        operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (12)), in_eax);
       }
       return;
 /* COW_LIFTED END */

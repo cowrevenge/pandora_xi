@@ -134,7 +134,7 @@ L_10158662: ;
     }
     eax = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (Target_ActOrTrySubSelect(edi, eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u);
+    (Target_ActOrTrySubSelect(edi, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, &pnx_callee_eax), 0u);
     return;
 L_10158681: ;
     *out_eax = eax;
@@ -152,7 +152,7 @@ L_10158681: ;
     edx = t10;
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))) + (77)) != 4u) goto L_101586a1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (Target_ActOrTrySubSelect(edi, eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u);
+    (Target_ActOrTrySubSelect(edi, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, &pnx_callee_eax), 0u);
     return;
 L_101586a1: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));

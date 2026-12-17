@@ -17,14 +17,14 @@ void CTkInputCtrl_SearchTargetedAtelWork(uint32_t in_eax, uint32_t in_ecx, uint3
     int iVar4;
     _Bool bVar2;
       
-      iVar4 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      iVar4 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       if ((iVar4 != 0) && (this = xi_ld32(XI_PTR(unsigned char *, iVar4) + (112)), this != (uint32_t)0x0)) {
         iVar4 = 0;
         do {
           iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar4)));
           if (iVar1 != 0) {
             if ((xi_ld32(XI_PTR(unsigned char *, iVar1) + (288)) >> 0xd & 1) == 0) {
-              cVar3 = Acter_IsBytes1FFBothIn89NotEqual(XI_CAST(unsigned char *, this), iVar1, 0u);
+              cVar3 = Acter_IsBytes1FFBothIn89NotEqual(XI_CAST(unsigned char *, this), iVar1, in_eax);
               if (cVar3 != '\0') goto L_10157daa;
               bVar2 = 0;
             }

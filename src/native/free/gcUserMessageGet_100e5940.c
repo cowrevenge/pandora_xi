@@ -13,7 +13,7 @@ void gcUserMessageGet(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        cVar1 = gcUserMessageReady(0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar1 = gcUserMessageReady(0u, in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar1 != '\0') {
           *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105936))); return;
         }

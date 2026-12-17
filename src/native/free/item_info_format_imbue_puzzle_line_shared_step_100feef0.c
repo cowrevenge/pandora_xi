@@ -10,7 +10,7 @@ void item_info_format_imbue_puzzle_line_shared_step(uint32_t param_1, uint32_t p
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t pcVar1;
-    pcVar1 = (uint32_t)(item_info_format_imbue_puzzle_line_shared_step_inner_step(in_edx, in_ecx, in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    pcVar1 = (uint32_t)(item_info_format_imbue_puzzle_line_shared_step_inner_step(in_edx, in_ecx, in_eax, param_3, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if ((pcVar1 == (uint32_t)0x0) || (xi_ld8(XI_PTR(unsigned char *, pcVar1) + (0)) != '\x03')) {
         pcVar1 = (uint32_t)0x0;
       }

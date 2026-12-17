@@ -17,11 +17,11 @@ void KaListBox_do_free_buffers_wrapper_step_Reset(uint32_t *param_1, uint32_t in
     XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0x1e);
 ;
       (MenuPanels_Reset((in_esi + 112u)), 0u);
-      (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x10231720u);
 ;
-      (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u), 0u);
-      (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, in_esi, in_edx), 0u);
+      (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

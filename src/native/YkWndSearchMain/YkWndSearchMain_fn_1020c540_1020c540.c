@@ -218,7 +218,7 @@ E_1020c589:
     t8 = machine_edx;
     *out_edi = edi;
     *out_edx = t8;
-    (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 1u, t7, eax, edx), 0u);
+    (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 1u, t7, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x8)), edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t9 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
     {
@@ -304,7 +304,7 @@ E_1020c605:
     *out_edi = edi;
     *out_edx = t19;
     t20 = (self->field_0x8);
-    t21 = (CTkMenuCtrlData_SetButtonHelpString(t20, 4u, t18, eax, edx), 0u);
+    t21 = (CTkMenuCtrlData_SetButtonHelpString(t20, 4u, t18, 0u, 0u, eax, 0u, 0u, t20, edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     eax = t21;
@@ -320,7 +320,7 @@ E_1020c645:
     t31 = machine_edx;
     *out_edi = edi;
     *out_edx = t31;
-    t32 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 5u, t30, eax, edx), 0u);
+    t32 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 5u, t30, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x8)), edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t33 = machine_edx;
     eax = t32;
     edx = t33;
@@ -543,7 +543,7 @@ E_1020c75a:
     t79 = machine_edx;
     *out_edi = edi;
     *out_edx = t79;
-    t80 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 3u, t78, eax, edx), 0u);
+    t80 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 3u, t78, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)((self->field_0x8)), edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t81 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -559,7 +559,7 @@ E_1020c626:
     *out_edi = edi;
     *out_edx = t25;
     t26 = (self->field_0x8);
-    t27 = (CTkMenuCtrlData_SetButtonHelpString(t26, 4u, t24, eax, edx), 0u);
+    t27 = (CTkMenuCtrlData_SetButtonHelpString(t26, 4u, t24, 0u, 0u, eax, 0u, 0u, t26, edi, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t28 = in_ecx;
     t29 = machine_edx;
     eax = t27;

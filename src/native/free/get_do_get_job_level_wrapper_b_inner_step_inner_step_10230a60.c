@@ -10,7 +10,7 @@ void get_do_get_job_level_wrapper_b_inner_step_inner_step(uint32_t param_1, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (CTkChat_OnDrawPrimitive_call_helper_helper(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    uVar1 = (CTkChat_OnDrawPrimitive_call_helper_helper(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(uVar1 == (param_1 & 0xff)); return;
 /* COW_LIFTED END */
 }

@@ -14,7 +14,7 @@ void send_do_send_0x04E_auc(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, 
       if (iVar1 == 0) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      (RecvClose(iVar1, 0, 0u, 0u), 0u);
+      (RecvClose(iVar1, 0, in_ecx, in_edx), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

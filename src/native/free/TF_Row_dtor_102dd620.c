@@ -9,7 +9,7 @@ void TF_Row_dtor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), 0u);
+    operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), in_eax);
       return;
 /* COW_LIFTED END */
 }

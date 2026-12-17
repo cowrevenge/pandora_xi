@@ -14,7 +14,7 @@ void NetCellFont_SetState10ForIndex58(uint32_t param_1, uint32_t in_eax, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((int16_t)(0) < (int16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (88))))) {
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, param_1), 16u, in_eax, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, param_1), 16u, in_eax, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

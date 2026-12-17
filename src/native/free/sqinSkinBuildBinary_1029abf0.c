@@ -291,7 +291,7 @@ E_1029ad37:
 E_1029ad62:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-28)));
-        t27 = (sqinClusterNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+        t27 = (sqinClusterNew(eax, 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
         t28 = xi_ld32(pnx_sp0 + (-4));
         xi_st32(XI_PTR(unsigned char *, t27) + (156), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t27));

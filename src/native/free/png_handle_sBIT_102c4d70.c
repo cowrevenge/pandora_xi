@@ -4,6 +4,7 @@
 #include "png_crc_finish_102c45b9.h"
 #include "png_crc_read_102c4595.h"
 #include "png_error_102bc97e.h"
+#include "png_set_sBIT_102c84df.h"
 #include "png_warning_102bca0a.h"
 
 void png_handle_sBIT(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -245,7 +246,7 @@ E_102c4e58:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
         xi_st8(XI_PTR(unsigned char *, arg1) + (384), (uint8_t)((uint8_t)eax));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c84dfu)(arg1, arg2, arg1 + 0x17cu);
+        (png_set_sBIT(arg1, arg2, arg1 + 0x17cu, eax, ecx, 0u, edx, 0u), 0u);
     }
     goto L_102c4e69;
 }

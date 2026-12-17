@@ -18,7 +18,7 @@ uint32_t menu_quest00_OnDrawPrimitive_inner_step(uint32_t param_1, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (100)) == 0) {
-        (MenuPanelsSubC_wraps_menu_button_draw_text_shadow(XI_CAST(unsigned char *, param_1), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) + 0xc4, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        (MenuPanelsSubC_wraps_menu_button_draw_text_shadow(XI_CAST(unsigned char *, param_1), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) + 0xc4, 0u, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
         return 0;
       }
       return (menu_abisortw_fn_10221f50(0u, XI_CAST(struct menu_abisortw *, 0u), in_ecx, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

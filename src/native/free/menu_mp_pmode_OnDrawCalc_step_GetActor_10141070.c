@@ -15,7 +15,7 @@ void menu_mp_pmode_OnDrawCalc_step_GetActor(uint32_t in_eax, uint32_t in_ecx, ui
     char cVar1;
     int iVar2;
     int iVar3;
-    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
       if (iVar2 == 0) {
         *out_eax = (uint32_t)(-1); return;
       }
@@ -26,7 +26,7 @@ void menu_mp_pmode_OnDrawCalc_step_GetActor(uint32_t in_eax, uint32_t in_ecx, ui
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (368)) == 1) {
         *out_eax = (uint32_t)(3); return;
       }
-      cVar1 = (CTkInputCtrl_HaveTarget(0u, 0u, 0u, &pnx_callee_eax), 0u);
+      cVar1 = (CTkInputCtrl_HaveTarget(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
       if (cVar1 != '\0') {
         iVar3 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
         if (iVar3 != 0) {

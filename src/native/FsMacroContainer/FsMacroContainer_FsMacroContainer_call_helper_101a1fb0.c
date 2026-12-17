@@ -14,7 +14,7 @@ void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t pa
     iVar1 = 0x14;
       this = (uint32_t)(param_2 + 4);
       do {
-        TextInputFiles_ValidateRecord6x3D(XI_CAST(unsigned char *, this), 0u, &pnx_callee_eax);
+        TextInputFiles_ValidateRecord6x3D(XI_CAST(unsigned char *, this), in_edx, &pnx_callee_eax);
         this = (uint32_t)((int)this + 0x17c);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

@@ -750,7 +750,7 @@ E_102a0753:
     xi_st32(pnx_sp0 + (-576), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     *out_edx = t134;
     xi_st32(pnx_sp0 + (560), xi_ld32(pnx_sp0 + (-572)));
-    t135 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), edx, &pnx_callee_eax), 0u);
+    t135 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), 0u, 0u, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), edi, edx, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
     t136 = in_ecx;
     t137 = machine_edx;
     if ((uint8_t)t135 == 0u)

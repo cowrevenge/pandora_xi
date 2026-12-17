@@ -10,7 +10,7 @@ void KaMenuAbilitySel_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KaListBox_ctor(param_1, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (KaListBox_ctor(param_1, in_eax, param_1, param_2, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(0));

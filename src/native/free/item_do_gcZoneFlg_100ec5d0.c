@@ -28,7 +28,7 @@ void item_do_gcZoneFlg(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint3
         bVar2 = xi_ld8(XI_PTR(unsigned char *, pbVar5 + 1u * (uint32_t)(iVar1)));
       }
       if ((xi_ld8(XI_PTR(unsigned char *, pbVar5 + 1u * (uint32_t)(iVar4))) != 0xff) && (uVar3 = KmItem_fn_100fc160(), (uVar3 & 0x200000) == 0)) {
-        gcZoneFlgOrSet(2097152u, 0u, 0u, 0u, &pnx_callee_edx);
+        gcZoneFlgOrSet(2097152u, in_eax, in_ecx, in_edx, &pnx_callee_edx);
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (104648), (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (104648)) + 1));
       }
       return;

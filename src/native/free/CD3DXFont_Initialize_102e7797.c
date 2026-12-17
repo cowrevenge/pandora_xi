@@ -40,7 +40,7 @@ E_102e77aa:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(CD3DXText_Create(XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), in_edi, eax, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx));
+    t1 = (uint32_t)(uintptr_t)(CD3DXText_Create(XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), in_edi, 0u, eax, 0u, 0u, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx));
     t2 = machine_edx;
     if ((int32_t)t1 < 0)
     {

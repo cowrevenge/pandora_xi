@@ -12,8 +12,8 @@ void TargetMenu_MenuGetLayoutWord(uint32_t param_1, uint32_t param_2, uint32_t i
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uint32_t puVar2;
-    uVar1 = (CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      puVar2 = (uint32_t)(CTkMenuMng_CTkMenuMng_call_helper_for_OnCalc(in_esi, uVar1, 0u, &pnx_callee_eax), 0u);
+    uVar1 = (CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(in_eax, param_2, param_1, in_edx, &pnx_callee_eax), 0u);
+      puVar2 = (uint32_t)(CTkMenuMng_CTkMenuMng_call_helper_for_OnCalc(in_esi, uVar1, in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)((in_eax & 0xffff0000u) | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, puVar2) + (0))) & 0xffffu)); return;
 /* COW_LIFTED END */
 }

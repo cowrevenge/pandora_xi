@@ -18449,7 +18449,7 @@ E_1005cb92:
 E_1005cbb4:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (628), xi_ld32(pnx_sp0 + (-612)));
-    t422 = (CMoSchedularTask_Interpret_step_SqsSePlay(xi_ld32(pnx_sp0 + (-628)), xi_ld32(pnx_sp0 + (-624)), xi_ld32(pnx_sp0 + (-620)), xi_ld32(pnx_sp0 + (-616)), eax, edx, &pnx_callee_eax), 0u);
+    t422 = (CMoSchedularTask_Interpret_step_SqsSePlay(xi_ld32(pnx_sp0 + (-628)), xi_ld32(pnx_sp0 + (-624)), xi_ld32(pnx_sp0 + (-620)), xi_ld32(pnx_sp0 + (-616)), ebp, ebx, eax, edi, edx, esi, &pnx_callee_eax), 0u);
     eax = t422;
 E_1005cbbb:
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-616), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));

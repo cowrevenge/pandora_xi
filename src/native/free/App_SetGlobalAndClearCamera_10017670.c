@@ -14,7 +14,7 @@ void App_SetGlobalAndClearCamera(uint32_t in_eax, uint32_t in_ecx, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (item_data_files_close(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (item_data_files_close(in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       (App_SetGlobalAndClearCamera_set_global_helper(1u), 0u);
     pnx_tail_10014ce0_10017670();
     return;

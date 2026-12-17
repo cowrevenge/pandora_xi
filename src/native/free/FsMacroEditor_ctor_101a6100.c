@@ -11,10 +11,10 @@ void FsMacroEditor_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 == 1) {
-        (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627acu))) + (8)), 0, 0u, &pnx_callee_edx), 0u);
+        (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627acu))) + (8)), 0, in_edx, &pnx_callee_edx), 0u);
       }
       else if (param_1 == 2) {
-        (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627b0u))) + (8)), 0, 0u, &pnx_callee_edx), 0u);
+        (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627b0u))) + (8)), 0, in_edx, &pnx_callee_edx), 0u);
         return;
       }
       return;

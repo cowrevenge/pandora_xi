@@ -9,7 +9,7 @@ void FFWCaSetQueryRace_wrapper_inner_step(uint32_t param_1, uint32_t param_2, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    FFWCaClrQueryRank_wrapper_inner_step_shared_step(in_ecx, 5u, in_eax, 0u, 0u);
+    FFWCaClrQueryRank_wrapper_inner_step_shared_step(in_ecx, 5u, in_eax, 0u, in_edx);
       return;
 /* COW_LIFTED END */
 }

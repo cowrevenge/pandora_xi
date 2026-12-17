@@ -13,10 +13,10 @@ void XiEvent_CodeOpenMapWindow(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
     short sVar1;
     short sVar2;
     uint32_t uVar3;
-    sVar1 = (XiEvent_getwork(1u, 0u, 0u, 0u), 0u);
-      sVar2 = (XiEvent_getwork(3u, 0u, 0u, 0u), 0u);
-      uVar3 = (XiEvent_getwork(5u, 0u, 0u, 0u), 0u);
-      (XiEvent_open_mapframe_menu(1, (int)sVar1, (int)sVar2, (((uint32_t)(((uint32_t)uVar3 >> 8)) & 0xffffffu) << 8 | ((uint32_t)((short)uVar3 != 0) & 0xffu)), 0, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    sVar1 = (XiEvent_getwork(1u, in_eax, param_1, in_edx), 0u);
+      sVar2 = (XiEvent_getwork(3u, in_eax, param_1, in_edx), 0u);
+      uVar3 = (XiEvent_getwork(5u, in_eax, param_1, in_edx), 0u);
+      (XiEvent_open_mapframe_menu(1, (int)sVar1, (int)sVar2, (((uint32_t)(((uint32_t)uVar3 >> 8)) & 0xffffffu) << 8 | ((uint32_t)((short)uVar3 != 0) & 0xffu)), 0, in_ecx, in_edx, in_edx, &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 7));
       return;
 /* COW_LIFTED END */

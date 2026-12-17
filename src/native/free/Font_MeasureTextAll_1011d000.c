@@ -11,7 +11,7 @@ void Font_MeasureTextAll(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    Font_MeasureText(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, 0u, 0u, in_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    Font_MeasureText(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, in_edx, in_edx, in_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

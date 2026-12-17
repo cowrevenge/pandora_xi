@@ -149,7 +149,7 @@ E_100785fe:
     *out_edx = (XI_GLOBAL(uint32_t, 0x103551e0u));
     t12 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (1040), xi_ld32(pnx_sp0 + (-1036)));
-    t13 = (chat_sender_is_blacklisted(t11, eax, 0u, 0u, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
+    t13 = (chat_sender_is_blacklisted(t11, 0u, 0u, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t14 = machine_edx;
     if (t13 != 1u)
     {

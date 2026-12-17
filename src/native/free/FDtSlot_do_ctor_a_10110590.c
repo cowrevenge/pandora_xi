@@ -13,9 +13,9 @@ void FDtSlot_do_ctor_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint3
 
     (FDtObject_ctor(XI_CAST(uint32_t *, param_1), in_ebx), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(0));
-      (GNString_fn_10109110((in_esi + 12u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (GNString_fn_10109110((in_esi + 20u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (GNString_fn_10109110((in_esi + 28u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (GNString_fn_10109110((in_esi + 12u), in_eax, (in_esi + 12u), in_edx, &pnx_callee_eax), 0u);
+      (GNString_fn_10109110((in_esi + 20u), in_eax, (in_esi + 20u), in_edx, &pnx_callee_eax), 0u);
+      (GNString_fn_10109110((in_esi + 28u), in_eax, (in_esi + 28u), in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0));

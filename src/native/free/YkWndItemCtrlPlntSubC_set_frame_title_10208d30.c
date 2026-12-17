@@ -14,9 +14,9 @@ void YkWndItemCtrlPlntSubC_set_frame_title(uint32_t in_eax, uint32_t in_ecx, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    iVar1 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, iVar1) + (64), (uint32_t)(0));
-      (YkWndItemCtrlPlntSubC_build_plant_title_shared_step(in_esi, 0u, 0u, 0u), 0u);
+      (YkWndItemCtrlPlntSubC_build_plant_title_shared_step(in_esi, in_eax, in_esi, in_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

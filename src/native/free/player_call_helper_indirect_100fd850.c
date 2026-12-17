@@ -9,7 +9,7 @@ void player_call_helper_indirect(uint32_t param_1, uint32_t param_2, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    player_call_helper_indirect_inner_step(in_eax, 0u, 0u);
+    player_call_helper_indirect_inner_step(in_eax, param_2, in_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -115,7 +115,7 @@ E_101b38b3:
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg1));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
-    t3 = (FsTextInput_FsTextInput_getCandidateList((uint32_t)(uintptr_t)(self), arg1, arg1, machine_edx, &pnx_callee_eax), 0u);
+    t3 = (FsTextInput_FsTextInput_getCandidateList((uint32_t)(uintptr_t)(self), arg1, arg1, ebp, 0u, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, &pnx_callee_eax), 0u);
     t4 = machine_edx;
     eax = t3;
     edx = t4;
@@ -334,7 +334,7 @@ E_101b39fc:
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg1));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
-    t38 = (FsTextInput_FsTextInput_getCandidateList((uint32_t)(uintptr_t)(self), arg1, eax, machine_edx, &pnx_callee_eax), 0u);
+    t38 = (FsTextInput_FsTextInput_getCandidateList((uint32_t)(uintptr_t)(self), arg1, eax, ebp, 0u, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, &pnx_callee_eax), 0u);
     t39 = machine_edx;
     eax = t38;
     edx = t39;

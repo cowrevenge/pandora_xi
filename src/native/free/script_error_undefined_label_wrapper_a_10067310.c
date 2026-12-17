@@ -12,8 +12,8 @@ void script_error_undefined_label_wrapper_a(uint32_t param_1, uint32_t in_eax, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    script_error_undefined_label(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_esi);
-      (script_error_undefined_label_wrapper_a_inner_step((in_esi + 32u), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    script_error_undefined_label(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, 0u, 0u, &pnx_callee_esi);
+      (script_error_undefined_label_wrapper_a_inner_step((in_esi + 32u), in_eax, (in_esi + 32u), in_edx, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

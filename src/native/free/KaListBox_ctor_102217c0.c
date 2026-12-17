@@ -19,7 +19,7 @@ void KaListBox_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t
       xi_st32(XI_PTR(unsigned char *, param_1) + (76), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033bf78u));
-      (KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, 0u, 0u), 0u);
+      (KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, in_esi, in_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

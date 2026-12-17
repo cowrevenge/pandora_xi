@@ -19,7 +19,7 @@ void CTkEventCtrl_CTkEventCtrl_on_cancel_key(uint32_t param_1, uint32_t param_2,
 
     if (((xi_ld8(XI_PTR(unsigned char *, param_1) + (32)) & 1) != 0) && (param_2 == 5)) {
         (CTkEventCtrl_EndOneEventMenber(0u, XI_CAST(unsigned char *, 0u), param_1, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        (YmSePlayMessageFeed(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (YmSePlayMessageFeed(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

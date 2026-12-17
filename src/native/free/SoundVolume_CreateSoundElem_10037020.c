@@ -19,9 +19,9 @@ void SoundVolume_CreateSoundElem(uint32_t param_1, uint32_t *param_2, uint32_t p
     int iVar1;
     this_00 = (uint32_t)YmGetMem_or_error(0u, XI_CAST(unsigned char *, 0u), param_1, 749u, 3u, in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (this_00 != (uint32_t)0x0) {
-        iVar1 = (CYySoundElem_Constructor(this_00, 0u, 0u, &pnx_callee_eax), 0u);
+        iVar1 = (CYySoundElem_Constructor(this_00, in_eax, in_edx, &pnx_callee_eax), 0u);
         if (iVar1 != 0) {
-          (YmResource_AddRef(param_1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+          (YmResource_AddRef(param_1, in_eax, param_1, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
           xi_st32(XI_PTR(unsigned char *, iVar1) + (260), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (20))));
           xi_st32(XI_PTR(unsigned char *, iVar1) + (84), (uint32_t)((*(uint32_t *)((char *)(param_2) + 0u))));
           xi_st32(XI_PTR(unsigned char *, iVar1) + (88), (uint32_t)((*(uint32_t *)((char *)(param_2) + 4u))));

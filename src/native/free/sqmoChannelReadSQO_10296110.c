@@ -188,7 +188,7 @@ E_102961a9:
     *out_ecx = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-    t29 = (SqmoFrameChannel_in_file_sqmoFrameChannel_a(esi, eax, ecx, 0u, edx, &pnx_callee_eax), 0u);
+    t29 = (SqmoFrameChannel_in_file_sqmoFrameChannel_a(esi, eax, 0u, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     t30 = in_ecx;
     t31 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));

@@ -26,7 +26,7 @@ E_101564f0:
     if (xi_ld32(self + (4)) != 0u) goto L_101564fc;
 E_101564f7:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (16))))((uint32_t)(uintptr_t)(xi_ld32(self + (0))), (uint32_t)(uintptr_t)(self), in_edx); return;
 L_101564fc: ;
 E_101564fc:
     t1 = xi_ld32(self + (32));
@@ -37,7 +37,7 @@ E_101564fc:
     *out_eax = t4;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = (TargetMenuSubF_do_AppendN(t5, t4, t3, arg1, arg2, arg3, t2, t1, 0u, 0u, 0u, t5, 0u, 0u), 0u);
+    t6 = (TargetMenuSubF_do_AppendN(t5, t4, t3, arg1, arg2, arg3, t2, t1, 0u, 0u, 0u, 0u, 0u, t5, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
     t7 = machine_edx;
     *out_edx = t7;
     return;

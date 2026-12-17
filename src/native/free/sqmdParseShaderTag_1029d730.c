@@ -2136,7 +2136,7 @@ E_1029d83d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-40)));
-    t38 = (sqsdAnisoNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t38 = (sqsdAnisoNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t39 = in_ecx;
     t40 = machine_edx;
     eax = t38;
@@ -2164,7 +2164,7 @@ E_1029d85a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-40)));
-    t45 = (sqsdSamplingNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t45 = (sqsdSamplingNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t46 = in_ecx;
     t47 = machine_edx;
     eax = t45;
@@ -2192,7 +2192,7 @@ E_1029d877:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-40)));
-    t52 = (sqsdGlowNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t52 = (sqsdGlowNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t53 = in_ecx;
     t54 = machine_edx;
     eax = t52;
@@ -7973,7 +7973,7 @@ L_1029f999: ;
 E_1029f999:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-40)));
-    t1150 = (sqsdAnisoNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t1150 = (sqsdAnisoNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     eax = t1150;
 E_1029f99e:
     ecx = 0x1bu;
@@ -7982,7 +7982,7 @@ L_1029f9a5: ;
 E_1029f9a5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t1149 = (sqsdSamplingNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t1149 = (sqsdSamplingNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     eax = t1149;
 E_1029f9aa:
     ecx = 0x5bu;
@@ -7991,7 +7991,7 @@ L_1029f9b1: ;
 E_1029f9b1:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t1148 = (sqsdGlowNew(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t1148 = (sqsdGlowNew(eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     eax = t1148;
 E_1029f9b6:
     ecx = 0x19u;

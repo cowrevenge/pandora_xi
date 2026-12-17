@@ -10,8 +10,8 @@ void static_init_XiFileBase_ctor_thunk_stub(uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiFileBase_ctor_thunk(0u, 0u), 0u);
-    pnx_tail_1019f6c0_1019f6a0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (XiFileBase_ctor_thunk(in_eax, in_edx), 0u);
+    pnx_tail_1019f6c0_1019f6a0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */

@@ -15,7 +15,7 @@ void MogLayout1Menu_dtor(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033a6d0u));
       if ((XI_GLOBAL(uint32_t, 0x10663790u)) != 0) {
-        operator_delete((XI_GLOBAL(uint32_t, 0x10663790u)), 0u);
+        operator_delete((XI_GLOBAL(uint32_t, 0x10663790u)), in_eax);
         XI_GLOBAL(uint32_t, 0x10663790u) = (uint32_t)(0);
 ;
       }

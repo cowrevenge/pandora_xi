@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10053e00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoGeneratorClone_InitDefaultParams_10053e00.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "YmGenerater_fn_1006c0f0_1006c0f0.h"
 
 void CMoGeneratorClone_InitDefaultParams(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
@@ -11,9 +12,9 @@ void CMoGeneratorClone_InitDefaultParams(uint32_t param_1, uint32_t in_eax, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (164)) == 0) {
-        uVar1 = (YmGenerater_fn_1006c0f0(64u, 1u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        uVar1 = (YmGenerater_fn_1006c0f0(64u, 1u, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (164), (uint32_t)(uVar1));
-        ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+        (BeginEffectOffscreenPass_shared_step(in_eax, in_ecx, in_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0x3f800000));
         xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(0x3f800000));
         xi_st32(XI_PTR(unsigned char *, param_1) + (128), (uint32_t)(0x3f800000));

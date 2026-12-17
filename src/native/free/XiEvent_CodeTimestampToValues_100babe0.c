@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeTimestampToValues_100babe0.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 #include "ntGameDayGet_10103ab0.h"
 #include "ntGameDayWeekGet_10103ae0.h"
 #include "ntGameHourGet_10103b10.h"
@@ -20,21 +21,21 @@ void XiEvent_CodeTimestampToValues(uint32_t param_1, uint32_t in_eax, uint32_t i
     uint32_t uVar1;
     int iVar2;
     uint32_t uVar3;
-    uVar1 = (XiEvent_getwork(1u, 0u, 0u, 0u), 0u);
+    uVar1 = (XiEvent_getwork(1u, in_eax, param_1, in_edx), 0u);
       iVar2 = ntGameYearGet(XI_CAST(unsigned char *, in_ecx), uVar1);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(3, iVar2 + 0x376);
+      (XiEvent_setwork(3, iVar2 + 0x376, in_eax, param_1, in_edx, 0u), 0u);
       iVar2 = (ntGameMonthGet(uVar1, &pnx_callee_eax), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(5, iVar2 + 1);
+      (XiEvent_setwork(5, iVar2 + 1, in_eax, param_1, in_edx, 0u), 0u);
       iVar2 = (ntGameDayGet(uVar1, &pnx_callee_eax), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(7, iVar2 + 1);
+      (XiEvent_setwork(7, iVar2 + 1, in_eax, param_1, in_edx, 0u), 0u);
       uVar3 = (ntGameDayWeekGet(uVar1, &pnx_callee_eax), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(9, uVar3);
+      (XiEvent_setwork(9, uVar3, in_eax, param_1, in_edx, 0u), 0u);
       uVar3 = ntGameHourGet(uVar1, &pnx_callee_edx);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(0xb, uVar3);
+      (XiEvent_setwork(0xb, uVar3, in_eax, param_1, in_edx, 0u), 0u);
       uVar3 = (ntGameMinGet(uVar1, &pnx_callee_eax), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(0xd, uVar3);
+      (XiEvent_setwork(0xd, uVar3, in_eax, param_1, in_edx, 0u), 0u);
       uVar1 = ntGameMoonGet(uVar1);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(0xf, uVar1);
+      (XiEvent_setwork(0xf, uVar1, in_eax, param_1, in_edx, 0u), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 0x11));
       return;
 /* COW_LIFTED END */

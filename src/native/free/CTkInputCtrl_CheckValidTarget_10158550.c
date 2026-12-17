@@ -18,7 +18,7 @@ void CTkInputCtrl_CheckValidTarget(uint32_t param_1, uint32_t in_eax, uint32_t i
           if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (33)) == '\x01') {
             *out_eax = (uint32_t)(uVar2); return;
           }
-          cVar1 = CKaTarget_fn_10159e10(uVar2, 0u);
+          cVar1 = CKaTarget_fn_10159e10(uVar2, in_eax);
           *out_eax = (uint32_t)(-(uint32_t)(cVar1 != '\0') & uVar2); return;
         }
       }

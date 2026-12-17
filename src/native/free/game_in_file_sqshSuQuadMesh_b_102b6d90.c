@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b6d90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshSuQuadMesh_b_102b6d90.h"
+#include "SqObject_Release_10285760.h"
 #include "sqMemFree_10276110.h"
 
 void game_in_file_sqshSuQuadMesh_b(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
@@ -13,10 +14,10 @@ void game_in_file_sqshSuQuadMesh_b(uint32_t *param_1, uint32_t in_eax, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 52u)) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)(in_eax);
+        (SqObject_Release(in_eax, in_edx, in_edx, in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       if ((*(uint32_t *)((char *)(param_1) + 72u)) != 0) {
-        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 76u))), 0x103c2193u + 1, 0x8b, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 76u))), 0x103c2193u + 1, 0x8b, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

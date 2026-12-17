@@ -28,8 +28,8 @@ void Iw_menu_ptc_yesn(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (28), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (20), (uint32_t)(param_3));
       CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 0x103883c8u, 1, 0, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x103883c8u, 1, 0, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      iVar1 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139208u, 0u, 0u, &pnx_callee_edx), 0u);
+      iVar1 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30, (XI_GLOBAL(uint32_t, 0x10669004u)), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139208u, in_edx, 0u, &pnx_callee_edx), 0u);
       if (iVar1 < 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }

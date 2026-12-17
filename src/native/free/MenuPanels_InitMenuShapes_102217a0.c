@@ -16,9 +16,9 @@ void MenuPanels_InitMenuShapes(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ShapeMng_FillMenuShapes(0u, 0u, 0u), 0u);
+    (ShapeMng_FillMenuShapes(in_eax, in_ecx, in_edx), 0u);
       (SortConfirmMenu_ctor(0u, 0u, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    pnx_tail_1021ed30_102217a0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
+    pnx_tail_1021ed30_102217a0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

@@ -10,7 +10,7 @@ void FsChatFilterConfigMenu_ctor_wrapper(uint32_t param_1, uint32_t in_eax, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FsChatFilterConfigMenu_ctor(param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (FsChatFilterConfigMenu_ctor(param_1, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336bb0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0));
       *out_eax = (uint32_t)(param_1); return;

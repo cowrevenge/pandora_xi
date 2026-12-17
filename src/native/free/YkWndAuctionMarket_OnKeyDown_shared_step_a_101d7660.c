@@ -11,7 +11,7 @@ void YkWndAuctionMarket_OnKeyDown_shared_step_a(uint32_t param_1, uint32_t param
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     char cVar2;
-    cVar2 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step(in_edx, 0u, 0u, &pnx_callee_edx);
+    cVar2 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step(in_edx, in_edx, in_edx, &pnx_callee_edx);
       if (cVar2 != '\0') {
         puVar1 = (uint32_t)(in_ecx + 8 + in_edx * 0x14);
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));

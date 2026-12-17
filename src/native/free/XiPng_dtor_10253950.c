@@ -10,7 +10,7 @@ void XiPng_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiPng_XiPng_free_buffers(XI_CAST(struct XiPng *, param_1), 0u, 0u, &pnx_callee_edx), 0u);
+    (XiPng_XiPng_free_buffers(XI_CAST(struct XiPng *, param_1), in_edx, in_edx, &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
       }

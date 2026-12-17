@@ -9,9 +9,9 @@ void YkMyroom_fn_101cbe90(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = YkMyroom_fn_101cbdf0(33u, 0u);
+    cVar1 = YkMyroom_fn_101cbdf0(33u, in_eax);
       if (cVar1 == '\0') {
-        cVar1 = YkMyroom_fn_101cbdf0(7u, 0u);
+        cVar1 = YkMyroom_fn_101cbdf0(7u, in_eax);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)(0); return;
         }

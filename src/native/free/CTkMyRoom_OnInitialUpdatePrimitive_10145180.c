@@ -116,7 +116,7 @@ L_101451a7: ;
     t20 = machine_edx;
     *out_edx = t20;
     t21 = xi_ld32(self + (8));
-    t22 = (CTkMenuCtrlData_SetButtonHelpString(t21, 3u, t19, eax, edx), 0u);
+    t22 = (CTkMenuCtrlData_SetButtonHelpString(t21, 3u, t19, 0u, 0u, eax, 0u, 0u, t21, 0u, edx, 0u, 0u, 0u, 0u, 0u), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));

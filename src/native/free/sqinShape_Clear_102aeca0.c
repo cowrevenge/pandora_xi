@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aeca0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqinShape_Clear_102aeca0.h"
+#include "SqdfShape_in_file_sqdfShape_d_102af000.h"
 #include "sqMemFree_10276110.h"
 
 void sqinShape_Clear(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
@@ -15,16 +16,16 @@ void sqinShape_Clear(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_
     if ((param_1 != (uint32_t)0x0) && (xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) != 0)) {
         if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (12)) & 1) != 0) {
           if (xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != 0) {
-            sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), 0x103bf234u, 0x48, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+            sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), 0x103bf234u, 0x48, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
           }
           if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-            sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0x103bf234u, 0x49, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+            sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0x103bf234u, 0x49, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
           }
         }
         xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) & 0xfffffffe));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x102af000u)(param_1);
+        (SqdfShape_in_file_sqdfShape_d(XI_CAST(unsigned char *, in_ecx), param_1, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

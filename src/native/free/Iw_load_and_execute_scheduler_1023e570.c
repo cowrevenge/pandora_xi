@@ -11,9 +11,9 @@ void Iw_load_and_execute_scheduler(uint32_t in_eax, uint32_t in_ecx, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmScheduler_LoadAndExecute(33193u, 1953457779u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (YmScheduler_LoadAndExecute(33193u, 1953457766u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-    pnx_tail_1023e5b0_1023e570((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    (YmScheduler_LoadAndExecute(33193u, 1953457779u, 0u, 0u, 0u, in_edx, &pnx_callee_eax), 0u);
+      (YmScheduler_LoadAndExecute(33193u, 1953457766u, 0u, 0u, 0u, in_edx, &pnx_callee_eax), 0u);
+    pnx_tail_1023e5b0_1023e570((uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx));
     return;
       return;
 /* COW_LIFTED END */
