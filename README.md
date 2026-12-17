@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 3.7% judged gold on the 32-bit judge (798 gold of 2,588 judged there), pass rate 30.8% (gold / judged). 789 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 3.7% judged gold on the 32-bit judge (802 gold of 2,600 judged there), pass rate 30.8% (gold / judged). 792 of that gold survived the sabotage control on that judge.
 
-Measured at commit 0bbdbe3f, 2026-12-18 05:59 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 94402c50, 2026-12-18 06:10 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (31,916 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
+x64 DLL: LINKED (31,916 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,187 / 21,505 functions
-judged   #...................   3.7%  798 / 21,505  (32-bit judge; 2,588 rows judged there)
+judged   #...................   3.7%  802 / 21,505  (32-bit judge; 2,600 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,21 +27,21 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 798 |
-| of those, survived the sabotage control on THAT judge | 789 |
-| rows judged on the 32-bit judge so far | 2,588 |
-| gold rows re-proved against the bytes on disk this run | 797 of 798 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 802 |
+| of those, survived the sabotage control on THAT judge | 792 |
+| rows judged on the 32-bit judge so far | 2,600 |
+| gold rows re-proved against the bytes on disk this run | 800 of 802 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 4,800 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 2,588 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,020 units     668 gold     795 judged there   84.0%
-  makes calls to another unit by name         9,003 units      73 gold   1,271 judged there    5.7%
-  calls through a raw address                 4,800 units       0 gold     301 judged there    0.0%
-  has pnx_frame                               9,961 units      15 gold     957 judged there    1.6%
-  x87                                         1,790 units      52 gold     354 judged there   14.7%
+unit texts on disk this run; gold and judged are the 32-bit judge, 2,600 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,020 units     672 gold     800 judged there   84.0%
+  makes calls to another unit by name         9,003 units      73 gold   1,273 judged there    5.7%
+  calls through a raw address                 4,800 units       0 gold     303 judged there    0.0%
+  has pnx_frame                               9,961 units      15 gold     962 judged there    1.6%
+  x87                                         1,790 units      52 gold     357 judged there   14.6%
 
 Raw-address call sites left: 11,182 (in 4,800 units, 2,919 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
 Fixed-offset accesses left: 43,206 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,400 units) - counted this run
@@ -63,7 +63,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 230 (recorded at c2eba9b4; this board at 0bbdbe3f) | class: pass 230: the drain runs on all cores and continuously, and the pnx_frame group produced a generator rule - units that threw away the value their own vendor adapter returns. Switch PNX_VOIDRET230. | group taken: Phase 3, group = pnx_frame (9,962 units, 0.8%%). Grouped by first mismatch and filtered to verdicts whose fingerprint still matches the bytes: unjudged 9,065 (the drain), fail/fault 182 current, fail/eax 23, callee-saved register 14, memory 13, out-of-region write 9. The eax cell was five ~595-byte units all at blocks=0/5 clean=0 - one rule, not five bugs. Separately: build/drain230.py now runs the queue on 8 processes over both goal pools (stale + the never-judged x64-gold cohort) instead of one process at ~35 rows/hour on a 32-core box. | rule changed: tools/nativeize.py (build/patch_voidret230.py): promote a void unit to a real uint32_t return when the VENDOR'S OWN adapter takes the value (`const uint32_t r = cow_fn_<e>(g)`), the vendor body is STRAIGHT-LINE, its last statement is `return <name>;` for a bare identifier, and our emitted body assigns that name as a plain 32-bit integer. rtype AND ret_kind are both set because the registry record comes from ret_kind (nativeize.py:9902) and judge_stubs builds the reference stub's return type from the record - a uint32_t header beside a void record is a conflicting declaration in the judge TU. Authority is the adapter, not the contract comment: 0x10014e80 says ret=void and the harness still compares eax (A:0fa6ac20 B:00000000). Measured first: 327 admissible units, 0 gold on either judge, and only 1 GOLD unit in the whole tree carries the shape - the control that makes a "one rule for N KB" claim believable here. Seven arms PASS: 326 gained / 0 worse, switch-off == HEAD on all 327, only the definition and return lines move, predicate says NO five ways, 40 outside rows unmoved, 60 gold renders unmoved, 25 rows compile ok at x64 AND x86. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
+Last pass: pass 231 | class: pass 231: pnx_frame again. The bridge call threw away the registers the bridge was carrying - 2,071 units called a native callee with 0u where the guest passed ecx/edx/eax. Switch PNX_BRIDGEREGS231. | group taken: Phase 3, group = pnx_frame (9,962 units). The cell was fail / callee-saved register (13 rows whose fingerprint still matches the bytes). The store label was a summary: the unmasked harness line on the two smallest rows read `fault 0/-1073741819 @00000000 ... esp=0fbc37d4/0fbc37d0` - side B calls through a value that was zeroed. That is why the probe reads the raw line now (build/csraw231.py), not the tier. | rule changed: tools/nativeize.py (build/patch_bridgereg231.py): bridge_sub hands conv_args the site's own (ecx, edx, eax) slots as regvals, so a callee that DECLARES in_<reg> receives the value the guest put in that register instead of the filler's typed zero. It is wiring, not new authority: the same function reads those three slots twenty lines above for the positional parameters, and the direct call path has passed regvals since pass 91. Guards: a slot the site itself writes as 0u is left to the filler (nothing can move for the wrong reason) and for a method the ecx slot IS the object already handed, so it is not also passed as a register input. Measured first (build/regzero231.py, asking the shipping find_bridge_sites and callee_params): 2,071 installed units carry the defect, 0 of them gold on the counted judge, 3 gold on the x64 prover. build/sweep_bridgereg231.py renders every candidate both ways: 2,037 change text, 131 do not, and 0 rows that ship today are refused by the rule. Seven arms PASS: 197/200 gained; 197/197 moved rows explained by a qualifying site; the call multiset (callee AND arity) identical so only argument expressions moved; 190 predicate NO cases with 0 moving; 150 outside rows with 6 moved, all 6 explained; 80 gold renders byte-identical; 25 rows compile ok at x64 AND x86. | +0 native, +150 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
