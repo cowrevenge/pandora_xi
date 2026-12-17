@@ -92,6 +92,26 @@ def launch(i, pool_file, budget, chunk):
     return p.pid
 
 
+def worker_store(i):
+    """Where worker i books. ONE definition, because the first version of the merger globbed a different name
+    ('verdicts_x86_w<i>.json' in WORKDIR) than the worker wrote ('w<i>/verdicts_x86.json') and so silently
+    merged nothing while the workers were happily producing verdicts."""
+    return os.path.join(WORKDIR, 'w%d' % i, 'verdicts_x86.json')
+
+
+def all_worker_rows():
+    out = {}
+    for i in range(64):
+        f = worker_store(i)
+        if os.path.isfile(f):
+            for (k, v) in load(f).items():
+                if v:
+                    prev = out.get(k)
+                    if prev is None or (v.get('ts') or '') >= (prev.get('ts') or ''):
+                        out[k] = v
+    return out
+
+
 def shards(n):
     """The rows nobody has answered yet, split into n DISJOINT shard files.
 
@@ -104,10 +124,8 @@ def shards(n):
     sys.path.insert(0, os.path.join(ROOT, 'tools'))
     import queue32 as Q                                          # noqa: E402
     have = load(STORE)
-    for f in sorted(os.listdir(WORKDIR)):
-        if f.startswith('verdicts_x86_w') and f.endswith('.json'):
-            for (k, v) in load(os.path.join(WORKDIR, f)).items():
-                have.setdefault(k, v)
+    for (k, v) in all_worker_rows().items():
+        have.setdefault(k, v)
     specs = [s.strip() for s in (os.environ.get('DRAIN_POOLS') or 'stale').split(',') if s.strip()]
     os.makedirs(WORKDIR, exist_ok=True)
     # how many workers each pool gets: as even as the worker count allows
@@ -150,33 +168,30 @@ def merge():
     if not cur:
         return (0, 0, 0)
     added = updated = kept = 0
-    for f in sorted(os.listdir(WORKDIR)):
-        if not (f.startswith('verdicts_x86_w') and f.endswith('.json')):
+    for (e, r) in all_worker_rows().items():
+        if not r:
             continue
-        for (e, r) in load(os.path.join(WORKDIR, f)).items():
-            if not r:
-                continue
-            old = cur.get(e)
-            if old is None:
-                cur[e] = r
-                added += 1
-                continue
-            same_fp = (r.get('fp') or '') == (old.get('fp') or '') and r.get('fp')
-            real_new = (r.get('tier') or '') not in NO_ANSWER
-            real_old = (old.get('tier') or '') not in NO_ANSWER
-            if same_fp and not real_new and real_old:
-                kept += 1                       # bytes unchanged: do not trade a verdict for a machinery answer
-                continue
-            if old.get('tier') == 'gold' and r.get('tier') != 'gold' and not same_fp:
-                cur[e] = r                      # bytes moved: the gold claim is stale, replace it
-                updated += 1
-                continue
-            if (r.get('ts') or '') >= (old.get('ts') or ''):
-                if old.get('tier') == 'gold' and r.get('tier') == 'gold' and old.get('verified') \
-                        and (old.get('blocks'), old.get('clean')) == (r.get('blocks'), r.get('clean')):
-                    r['verified'] = True
-                cur[e] = r
-                updated += 1
+        old = cur.get(e)
+        if old is None:
+            cur[e] = r
+            added += 1
+            continue
+        same_fp = (r.get('fp') or '') == (old.get('fp') or '') and r.get('fp')
+        real_new = (r.get('tier') or '') not in NO_ANSWER
+        real_old = (old.get('tier') or '') not in NO_ANSWER
+        if same_fp and not real_new and real_old:
+            kept += 1                           # bytes unchanged: do not trade a verdict for a machinery answer
+            continue
+        if old.get('tier') == 'gold' and r.get('tier') != 'gold' and not same_fp:
+            cur[e] = r                          # bytes moved: the gold claim is stale, replace it
+            updated += 1
+            continue
+        if (r.get('ts') or '') >= (old.get('ts') or ''):
+            if old.get('tier') == 'gold' and r.get('tier') == 'gold' and old.get('verified') \
+                    and (old.get('blocks'), old.get('clean')) == (r.get('blocks'), r.get('clean')):
+                r['verified'] = True
+            cur[e] = r
+            updated += 1
     tmp = STORE + '.merge'
     json.dump(cur, open(tmp, 'w'), indent=1)
     os.replace(tmp, STORE)
@@ -267,10 +282,8 @@ def supervisor(n, budget, chunk, minutes):
 def _remaining(i):
     """Re-slice worker i's shard from the rows still unanswered (used when relaunching)."""
     have = load(STORE)
-    for f in os.listdir(WORKDIR):
-        if f.startswith('verdicts_x86_w') and f.endswith('.json'):
-            for (k, v) in load(os.path.join(WORKDIR, f)).items():
-                have.setdefault(k, v)
+    for (k, v) in all_worker_rows().items():
+        have.setdefault(k, v)
     src = os.path.join(WORKDIR, 'pool_w%d.json' % i)
     if not os.path.isfile(src):
         return None

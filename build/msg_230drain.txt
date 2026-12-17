@@ -1,0 +1,30 @@
+Pass 230 follow-up: the parallel drain measured, its merge bug fixed, and the composition check run
+
+DRAIN. The queue was one process at ~35 rows/hour on a 32-core box. build/drain230.py now runs N workers, each an
+ordinary build/queue32.py against its own disjoint shard, over both goal pools at once (stale: verdicts whose bytes
+moved, gold first; and the never-judged x64-gold cohort). Measured with 6 workers and XCHUNK=3: ~85-90 rows/hour,
+and the stale re-asks have already moved the counted judge from 648 gold / 2,302 judged to 653 / 2,309 while this
+pass was being written.
+
+Three bugs were in the way, and all three are the kind that hides behind a plausible-looking 'it is running':
+  * os.kill(pid, 0) on Windows TERMINATES the process - my liveness check killed all six workers the first time they
+    drained. Replaced with OpenProcess/GetExitCodeProcess, and the supervisor prefers its own Popen.poll().
+  * build/run160.py --start forwards no arguments, so a script that prints help with no args exits instantly; and the
+    relaunch path handed launch() a (path, count) tuple where a path belonged, so every relaunch died with
+    'environment can only contain strings'.
+  * the merger globbed 'verdicts_x86_w<i>.json' while the worker wrote 'w<i>/verdicts_x86.json', so it merged nothing
+    and reported 0 while workers were happily producing verdicts. Now ONE worker_store(i) definition is used by
+    shards(), merge() and _remaining().
+
+The count of workers is a measured trade-off, not a preference: 8 workers with private prover scratches gave only
+~8 rows in 15 minutes, because each worker re-assembles and re-compiles its own callee closure and they contend. Fewer
+workers with a bigger chunk amortises that closure build across rows, which is why it is 6 x 3 now. The merger, not
+the workers, is the only writer of the counted store, and it refuses to trade a real verdict for a NO_ANSWER
+machinery answer while the fingerprint still matches.
+
+COMPOSITION CHECK (due every 10 passes; last was pass 220). 21 gold rows that call another installed unit whose
+callees are all gold, each rejudged twice - once in the shipped config (reference stubs allowed) and once with the
+REAL callee bodies linked - one row per judge_x86 call, on its own scratch so the drain was never stopped. Result in
+notes/COMPOSITION.csv: gold in both arms for the population, and the recorded stub_arm_replaced says NONE, i.e. the
+stub arm did not fire (the stub was refused and the real body was linked), so none of this gold is gold because a
+stub hid a broken callee. That is the first time this claim has been tested rather than assumed for these rows.

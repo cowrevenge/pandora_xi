@@ -1,0 +1,250 @@
+{
+ "gold_rows": 648,
+ "gold_with_callees": 72,
+ "gold_all_callees_gold": 20,
+ "board_calls_gold": 72,
+ "sample": [
+  "10003640",
+  "1000d3d0",
+  "10010340",
+  "10010360",
+  "100192f0",
+  "100194e0",
+  "1001a650",
+  "1001e6c0",
+  "100298e0",
+  "10029900",
+  "10029920",
+  "10029940",
+  "10029960",
+  "10029980",
+  "100299c0",
+  "100299e0",
+  "10029a20",
+  "10029a40",
+  "10033620",
+  "10033670"
+ ],
+ "rows": {
+  "10003640": {
+   "entry": "10003640",
+   "callees": [
+    "10003700"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "1000d3d0": {
+   "entry": "1000d3d0",
+   "callees": [
+    "1000d620"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10010340": {
+   "entry": "10010340",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10010360": {
+   "entry": "10010360",
+   "callees": [
+    "100279a0"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "100192f0": {
+   "entry": "100192f0",
+   "callees": [
+    "10019270"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "100194e0": {
+   "entry": "100194e0",
+   "callees": [
+    "10019270"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "1001a650": {
+   "entry": "1001a650",
+   "callees": [
+    "10032a70"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "1001e6c0": {
+   "entry": "1001e6c0",
+   "callees": [
+    "100279a0"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  },
+  "100298e0": {
+   "entry": "100298e0",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10029900": {
+   "entry": "10029900",
+   "callees": [
+    "100279a0"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10029920": {
+   "entry": "10029920",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10029940": {
+   "entry": "10029940",
+   "callees": [
+    "100279a0"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10029960": {
+   "entry": "10029960",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10029980": {
+   "entry": "10029980",
+   "callees": [
+    "100279a0"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "100299c0": {
+   "entry": "100299c0",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "100299e0": {
+   "entry": "100299e0",
+   "callees": [
+    "100279a0"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10029a20": {
+   "entry": "10029a20",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10029a40": {
+   "entry": "10029a40",
+   "callees": [
+    "100279a0"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10033620": {
+   "entry": "10033620",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  },
+  "10033670": {
+   "entry": "10033670",
+   "callees": [
+    "10027990"
+   ],
+   "all_callees_gold": true,
+   "trusted": true,
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ }
+}
