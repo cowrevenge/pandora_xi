@@ -40,6 +40,12 @@ RET_OK = ('void', 'u32', 'u8', 'u16')
 # callee its own floating-point view (the guest has ONE FPU stack). Accepted only at the station's own types, read
 # from the read-only vendor Guest struct: double st[8]; uint32_t top; uint16_t fcw.
 STUB_X87VIEW232 = (os.environ.get('PNX_STUB_X87VIEW232') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+# PASS 233: the return kinds a reference stub can deliver, each justified by a clause of the vendor's own
+# judge2.RET_KINDS (see build/patch_retkind233.py). 'u64' is deliberately NOT here: a 64-bit return lives in edx:eax
+# and the callee's published header returns uint32_t, so the half the judge reads would be a guess.
+STUB_RET233 = (os.environ.get('PNX_STUB_RET233') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+RET_STRICT_OK233 = ('strict',)                  # mask 0 compares eax; the helper returns g->eax
+RET_FLOAT_OK233 = ('f32', 'f64')                # mask all: the compared value is st(0), which the original leaves
 X87_VIEW_TYPES232 = {'pnx_st': ('double *', 'double*'),
                      'pnx_top': ('unsigned *', 'unsigned*'),
                      'pnx_fcw': ('uint32_t',)}
@@ -415,15 +421,22 @@ def stub_for(entry, want_name=None):
     if want_name is not None and want_name != name:
         return None, 'name disagreement (%s vs %s)' % (name, want_name)
     ret = info.get('ret')
-    if ret not in RET_OK:
+    if ret not in RET_OK and not (STUB_RET233 and (ret in RET_STRICT_OK233 or ret in RET_FLOAT_OK233)):
         return None, 'return kind %s' % ret
     idx = native_index().get(entry) or {}
     params = prototype(idx.get('h'))
     if params is None:
         return None, 'prototype unreadable'
+    if (not STUB_RET233) and ret not in RET_OK:
+        return None, 'return kind %s' % ret
     cls, why = classify(params)
     if cls is None:
         return None, why
+    _v233 = x87_view(params) if STUB_X87VIEW232 else (None, None, None)
+    if STUB_RET233 and ret in RET_FLOAT_OK233 and not (_v233[0] and _v233[1]):
+        # the compared value for a float return is st(0), and the caller only sees the stack the original moved
+        # through the view it hands the callee - no view, no delivery, so keep refusing with the kind's own reason
+        return None, 'return kind %s (the callee declares no x87 view to carry st(0) back)' % ret
     (words, reg_in, reg_out, self_name, state_in) = cls
     # PASS 187: the stub calls the ORIGINAL machine code, so it must supply what the ORIGINAL consumes - and that is
     # not what OUR body consumed. Our prototype only names the registers and stack words our native body happened to
@@ -523,10 +536,15 @@ def stub_for(entry, want_name=None):
     else:
         lines.append('    return (%s)pnx_ref_r;' % ('uint8_t' if ret == 'u8' else 'uint16_t'))
     lines.append('}')
-    return '\n'.join(lines), 'stubbed %s via %s (%d word(s), cleanup %d, ret %s%s)' % (
+    _k233 = ''
+    if STUB_RET233 and ret in RET_FLOAT_OK233:
+        _k233 = ', float return: the judge compares st(0) (judge2.RET_KINDS mask 0xFFFFFFFF) and the original left it'
+    elif STUB_RET233 and ret in RET_STRICT_OK233:
+        _k233 = ', strict return: mask 0 compares eax and the helper returns g->eax'
+    return '\n'.join(lines), 'stubbed %s via %s (%d word(s), cleanup %d, ret %s%s%s)' % (
         name, helper, len(words), cleanup, ret,
         (', x87 view %s/%s%s marshalled' % (_xst, _xtop, ('/' + _xfcw) if _xfcw else ''))
-        if (_xst and _xtop) else '')
+        if (_xst and _xtop) else '', _k233)
 
 
 def caller_callees(caller_text, exclude=None):
