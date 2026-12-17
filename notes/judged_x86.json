@@ -3239,21 +3239,27 @@
   "why": "fault",
   "blocks": "0/16",
   "clean": 0,
-  "src": "native-x86"
+  "src": "native-x86",
+  "fp": "48fee83a4f6a7166",
+  "ts": "2026-12-17T13:15:20+0900"
  },
  "10014390": {
   "tier": "fail",
   "why": "fault",
-  "blocks": "0/417",
-  "clean": 0,
-  "src": "native-x86"
+  "blocks": "42/417",
+  "clean": 4,
+  "src": "native-x86",
+  "fp": "79d16587c00e76b9",
+  "ts": "2026-12-17T13:15:58+0900"
  },
  "10014a30": {
   "tier": "fail",
-  "why": "fault",
-  "blocks": "15/48",
-  "clean": 70,
-  "src": "native-x86"
+  "why": "callee-saved register",
+  "blocks": "32/48",
+  "clean": 65,
+  "src": "native-x86",
+  "fp": "f3a6615db7075bc6",
+  "ts": "2026-12-17T13:16:14+0900"
  },
  "10014ad0": {
   "tier": "fail",
@@ -6570,7 +6576,9 @@
   "why": "fault",
   "blocks": "9/12",
   "clean": 16,
-  "src": "native-x86"
+  "src": "native-x86",
+  "fp": "fa2ece2f03d77e94",
+  "ts": "2026-12-17T13:14:22+0900"
  },
  "100149b0": {
   "tier": "fail",

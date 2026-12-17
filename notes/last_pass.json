@@ -11,13 +11,13 @@
  },
  "class": "pass 228: queue honesty. 1,347 rows in the counted 32-bit store carry NO fingerprint (booked before pass 220), 1,235 of them reported as judged-failed on the board, and none has been re-proved against the bytes on disk. The drain now works them, machinery-first then fails, smallest unit first.",
  "commit": "a02cab4f",
- "gold_delta": 6,
+ "gold_delta": 0,
  "group": "Phase 1 / the queue, aimed at the FOSSIL verdicts. Pass 227 had concluded the machinery buckets were \"failing today\" after re-asking 27 rows and 24 repeating; pass 228 disproves that in the other direction: three rows the store held as fail/st0 and error/no_row_output are GOLD (10027680 8/8 clean=100, 1002c950 3/3 clean=100, 1003de00 6/6 clean=100), booked by the drain with the sabotage control passed. So a verdict with no fingerprint is not evidence in either direction.",
  "measured": {
   "pass228_correction": "pass 227 said the machinery buckets are failing today. It re-asked 27 of 138 and 24 repeated - true as far as it went - but three other rows in the same population came back GOLD when asked in the warm tree: 10027680, 1002c950, 1003de00, held as fail/st0 and error/no_row_output. All three booked as gold THROUGH THE DRAIN with verified True, so the probe path and the booking path agree. Store gold 640 -> 645.",
-  "pass228_fossils": "the real defect: 1327 of 2302 rows in build/judge/verdicts_x86.json have NO fp field at all. They were booked before pass 220 made the store carry a fingerprint over the unit, its header, the generated shim and the stub arm. Tiers: {'fail': 1215, 'noisy': 28, 'error': 59, 'nocompile': 11, 'silver': 3, 'hang': 8, 'weak': 3}. 1,235 of them are counted as judged-failed on the board right now. src in this store is the constant string native-x86, so fp/ts is the ONLY way to tell a re-proved verdict from a fossil, and nobody had asked the question for the rows lacking both.",
-  "pass228_reask": "drain status on the new pool while this section was written: 20 of 1347 rows in the pool have been re-asked; 1 moved tier so far ({'fail->error': 1}); 0 of them are now gold. Still machinery: {'error': 60, 'noisy': 28, 'hang': 8, 'nocompile': 11, 'weak': 3, 'silver': 3, 'fail': 1234}. The re-ask is the goal queue, not a detour: every row it touches gains a fingerprint, so the board line \"gold rows re-proved against the bytes on disk this run\" stops being a fraction and becomes a guarantee.",
-  "pass228_no_gold_lost": "no gold lost: every row this pass re-asked was non-gold before, and gold moved only upward (639 -> 645 since the pass-227 board). 637 gold rows carry the sabotage certification and 645 of 645 gold rows have a current fingerprint.",
+  "pass228_fossils": "the real defect: 1325 of 2302 rows in build/judge/verdicts_x86.json have NO fp field at all. They were booked before pass 220 made the store carry a fingerprint over the unit, its header, the generated shim and the stub arm. Tiers: {'fail': 1213, 'noisy': 28, 'error': 59, 'nocompile': 11, 'silver': 3, 'hang': 8, 'weak': 3}. 1,235 of them are counted as judged-failed on the board right now. src in this store is the constant string native-x86, so fp/ts is the ONLY way to tell a re-proved verdict from a fossil, and nobody had asked the question for the rows lacking both.",
+  "pass228_reask": "drain status on the new pool while this section was written: 22 of 1347 rows in the pool have been re-asked; 1 moved tier so far ({'fail->error': 1}); 0 of them are now gold. Still machinery: {'error': 60, 'noisy': 28, 'hang': 8, 'nocompile': 11, 'weak': 3, 'silver': 3, 'fail': 1234}. The re-ask is the goal queue, not a detour: every row it touches gains a fingerprint, so the board line \"gold rows re-proved against the bytes on disk this run\" stops being a fraction and becomes a guarantee.",
+  "pass228_no_gold_lost": "no gold lost: every row this pass re-asked was non-gold before, and gold moved only upward (645 -> 645 since the pass-227 board). 637 gold rows carry the sabotage certification and 645 of 645 gold rows have a current fingerprint.",
   "pass228_standing": "standing: native 98.5%% (21,184 / 21,505); x64 and x86 errors 0, pointer-width 0, DLL LINKED; raw sites 11,853 in 5,176 units; classes offset-free 0 / 514; notes/WALL.md 4 groups. Next named Phase 3 cluster unchanged: the x87/float stub lane (pnx_st 72, return kind strict 57, f64 19) is ONE mechanism with a decision to make, not three rules; and the 38 rows with clean high and blocks FULL in why=fault are the cheapest place to find a single generator defect."
  },
  "native_delta": 0,
@@ -32,6 +32,6 @@
  "x64_after": 0,
  "x64_before": 0,
  "base_commit": "7065fc50",
- "sha": "7a391b8a",
+ "sha": "9b9a3e45",
  "wall_groups": 1
 }
