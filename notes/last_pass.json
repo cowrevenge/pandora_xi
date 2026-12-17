@@ -1,37 +1,38 @@
 {
  "board": {
-  "native": 21184,
+  "native": 21187,
   "universe": 21505,
   "native_pct": 98.5,
   "judged_gold": 648,
-  "dll": "LINKED (29,579 objects)",
+  "dll": "LINKED (30,135 objects)",
   "x64_errors": 0,
   "ptrw_warnings": 0,
-  "x86_errors": 0
+  "x86_errors": 0,
+  "units_on_disk": 21280
  },
- "class": "pass 229: Phase 3 by cause on the x87 lane. The station gave a callee a PRIVATE floating-point stack (&pnx_callee_st scratch) while the vendor lift pops the value from the SAME stack the caller uses; 611 installed units carry that split. The rule hands the callee the caller's own x87 view when the callee declares it at the same type. Switch PNX_X87_SHARE229.",
+ "class": "pass 230: the drain runs on all cores and continuously, and the pnx_frame group produced a generator rule - units that threw away the value their own vendor adapter returns. Switch PNX_VOIDRET230.",
  "commit": "a02cab4f",
  "gold_delta": 0,
- "group": "Phase 3, group = the x87 / multi-register stub lane (labels x87/frame parameter pnx_st, return kind strict / f64 / f32 / u64). Priced before writing: 276 distinct callees refused, and on the 1,387 judged rows that make calls, 60 rows have this lane as their ONLY stub blocker with 0 gold rows able to gain a stub (blast radius 0). The price then turned out to point at the wrong file.",
+ "group": "Phase 3, group = pnx_frame (9,962 units, 0.8%%). Grouped by first mismatch and filtered to verdicts whose fingerprint still matches the bytes: unjudged 9,065 (the drain), fail/fault 182 current, fail/eax 23, callee-saved register 14, memory 13, out-of-region write 9. The eax cell was five ~595-byte units all at blocks=0/5 clean=0 - one rule, not five bugs. Separately: build/drain230.py now runs the queue on 8 processes over both goal pools (stale + the never-judged x64-gold cohort) instead of one process at ~35 rows/hour on a 32-core box.",
  "measured": {
-  "pass229_evidence": "the vendor lift is the authority and it disagrees with our emitted text: vendor/cow_ffxi_disassembly/src/lifted/cow_10002e80.c does `cow_cdecl(g, COW_IMG(0x10002ee0u), 1, arg1); d3 = cow_take_float(g);` - the callee pushes and the caller pops ONE stack. Our unit for the same address declares `double pnx_callee_st = 0.0;`, passes `&pnx_callee_st` to the callee, and then pops `pnx_st, pnx_top`, its own array. The callee's value is dropped. 611 of 21,280 installed units carry that split, and 2,812 of their call sites declare the callee slots at exactly the type the station declares its own view (build/sharepop229.py).",
-  "pass229_stub_lane_was_the_wrong_half": "the obvious fix was judge-side (let the reference stub marshal pnx_st/pnx_top/pnx_fcw, which is what pass 226 did for scalar Guest fields). Reading a real caller first showed the state was already thrown away BEFORE the stub ever saw it, so a stub change would have hidden a station defect behind a plausible verdict - the same shape of lesson as pass 226's x87 helpers \"failed two proven gold units and fixed nothing\". The stub side is now the honest next step for the 60 priced rows, with the caller actually supplying the state.",
-  "pass229_release": "released through build/rel225.py (the compiler over the whole tree at BOTH arches is the arbiter, not the per-unit gate): baseline x64 21,280 ok / 0 fail and x86 21,280 ok / 0 fail, pointer-width 0; the 9 frozen rows held and 2 of the 611 are in that frozen set, left exactly as they were. The standing drain was stopped for the release and comes back on the stale queue, which re-asks exactly the rows whose bytes moved.",
-  "pass229_store": "counted 32-bit judge now: 648 gold of 2302 judged (640 control-trusted); of the 611 released rows the store holds {'unjudged': 489, 'fail': 101, 'error': 9, 'noisy': 5, 'nocompile': 4, 'hang': 2} and 0 are gold so far (the re-ask is what converts them). x64 backlog store 12446 rows / 4882 gold.",
-  "pass228_standing": "standing: native 98.5%% (21,184 / 21,505); x64 and x86 errors 0; raw sites 11,853 in 5,176 units; classes offset-free 0 / 514; notes/WALL.md 4 groups; the drain owns pool195.json (4,318 x64-gold rows never judged on the counted judge) once this pass's re-ask empties."
+  "pass230_drain": "the drain is now build/drain230.py: N workers each an ordinary queue32 shard, per-worker judge_src (poison rewrites the shim, so a shared dir means two workers sabotage each other), per-worker judge_tree (assemble() rmtree's it), per-worker store and proof, and the supervisor merge is the ONLY writer of the counted store - a real verdict is never replaced by a NO_ANSWER machinery answer while the fingerprint matches, and a gold row whose bytes moved IS replaced. Three of my own bugs, all found by measurement: os.kill(pid, 0) TERMINATES a process on Windows (my liveness check killed all six workers), run160 --start forwards no arguments (a script that prints help with no args exits instantly), and --pause printed without gating the relaunch, which then died on a tuple handed in as XPOOL (environment can only contain strings).",
+  "pass230_evidence": "the vendor lift is the authority and the harness confirms it: cow_10014e80.c declares `COW_CONTRACT ret=void` yet its body ends `return t1;` and its adapter writes `const uint32_t r = cow_fn_10014e80(g); rt_return(g, r, 0u);`. Our unit was `void camera_manager_set_far_clip(float arg_0x4)` and the shim fabricated 0u, so the counted judge reported reg=eax A:0fa6ac20 B:00000000 with esp equal. The comment and the machine disagree; the machine is what is judged.",
+  "pass230_release": "released through build/rel225.py (the compiler over the whole tree at BOTH arches is the arbiter): 327 rows asked, the 9 frozen rows held. Released-row tiers now in the store: {'unjudged': 266, 'fail': 50, 'error': 10, 'nocompile': 1}, of which 0 gold; the drain re-asks the rest, and every re-ask is a row whose bytes genuinely moved.",
+  "pass230_store": "counted 32-bit judge: 648 gold of 2302 judged, 640 control-trusted. x64 backlog store 12446 rows / 4882 gold. gold rows with a current fingerprint: 648 of 648.",
+  "pass230_next": "next in this group, all with a named mechanism and none walled: pnx_frame / fail / callee-saved register (14 rows with a current fingerprint; the sibling tree proved the mechanism - a callee-saved pop read from the lift's remembered slot instead of through the live esp), out-of-region write (9), call count (4). The x87 stub side of pass 229 is now the honest next rule, and the composition check is due."
  },
  "native_delta": 0,
  "next": "(1) Make the release caller closure iterate to a fixed point for HEADER changes (the reopen condition), then land the pass-205 rule (already written and controlled). (2) Keep the standing drain running - the biggest lever on judged gold. (3) pnx_frame x fault fix 2 is the seam-answered esp/return discipline named in pass 204. (4) Phase 2 raw-call targets, 0x10152ef0 (1,129) first. (5) Phase 1 stub fidelity 101cc4c0. (6) Phase 4 after Phase 3.",
- "pass": 229,
+ "pass": 230,
  "recorded_at": "2026-12-15 14:59 JST",
  "recorded_at_commit": "7ad6c22d",
  "rows_asked": 64,
- "rule": "tools/nativeize.py (patch build/patch_x87share229.py): in fill_reg_tail's x87 arm, when this unit is on the x87 path - the same flag that decides whether its signature carries double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw - and the callee declares pnx_st / pnx_top at textually the same type, pass our own parameter down instead of minting a scratch nobody reads, and exempt that position from the boundary-crossing loop. One vocabulary: X87_VIEW_PARAMS229 is read by the emitter AND the arm, so the declaration and the comparison cannot drift (pass 141's lesson). Fail closed; PNX_X87_SHARE229=0 restores the pre-pass behaviour word for word. Seven arms PASS: 608/611 gained, 0 worse; switch-off equals HEAD on all 611; shape compared as LINE MULTISETS (a positional zip invented 72,539 problems because the rule DELETES scratch declarations); predicate says NO to float*/uint32_t*/no-view callers and leaves pnx_fcw identical; 40 outside rows unmoved; 60 gold renders unmoved; 25 rows compile ok at x64 AND x86.",
+ "rule": "tools/nativeize.py (build/patch_voidret230.py): promote a void unit to a real uint32_t return when the VENDOR'S OWN adapter takes the value (`const uint32_t r = cow_fn_<e>(g)`), the vendor body is STRAIGHT-LINE, its last statement is `return <name>;` for a bare identifier, and our emitted body assigns that name as a plain 32-bit integer. rtype AND ret_kind are both set because the registry record comes from ret_kind (nativeize.py:9902) and judge_stubs builds the reference stub's return type from the record - a uint32_t header beside a void record is a conflicting declaration in the judge TU. Authority is the adapter, not the contract comment: 0x10014e80 says ret=void and the harness still compares eax (A:0fa6ac20 B:00000000). Measured first: 327 admissible units, 0 gold on either judge, and only 1 GOLD unit in the whole tree carries the shape - the control that makes a \"one rule for N KB\" claim believable here. Seven arms PASS: 326 gained / 0 worse, switch-off == HEAD on all 327, only the definition and return lines move, predicate says NO five ways, 40 outside rows unmoved, 60 gold renders unmoved, 25 rows compile ok at x64 AND x86.",
  "units_released": 0,
  "withdrawn": 0,
  "x64_after": 0,
  "x64_before": 0,
  "base_commit": "7065fc50",
- "sha": "27eddb35",
+ "sha": "c2eba9b4",
  "wall_groups": 1
 }
