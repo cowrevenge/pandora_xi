@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 2.9% judged gold on the 32-bit judge (631 gold of 2,269 judged there), pass rate 27.8% (gold / judged). 623 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 2.9% judged gold on the 32-bit judge (632 gold of 2,269 judged there), pass rate 27.9% (gold / judged). 624 of that gold survived the sabotage control on that judge.
 
-Measured at commit 9e1d52c9, 2026-12-17 10:44 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 36be5aca, 2026-12-17 11:41 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (29,551 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,184 / 21,505 functions
-judged   #...................   2.9%  631 / 21,505  (32-bit judge; 2,269 rows judged there)
+judged   #...................   2.9%  632 / 21,505  (32-bit judge; 2,269 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,17 +27,17 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 631 |
-| of those, survived the sabotage control on THAT judge | 623 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 632 |
+| of those, survived the sabotage control on THAT judge | 624 |
 | rows judged on the 32-bit judge so far | 2,269 |
-| gold rows re-proved against the bytes on disk this run | 631 of 631 |
+| gold rows re-proved against the bytes on disk this run | 632 of 632 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 5,176 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
 unit texts on disk this run; gold and judged are the 32-bit judge, 2,269 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,020 units     529 gold     642 judged there   82.4%
+  leaf: no calls, no raw call, no pnx_frame   6,020 units     530 gold     642 judged there   82.6%
   makes calls to another unit by name         8,627 units      72 gold   1,172 judged there    6.1%
   calls through a raw address                 5,176 units       0 gold     263 judged there    0.0%
   has pnx_frame                               9,962 units       6 gold     879 judged there    0.7%
@@ -63,7 +63,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 224 (recorded at f99b0e1a; this board at 9e1d52c9) | class: pass 224: the CRT name list is measured off the library, not written from memory. 20 installed units take a name libucrt.lib also DEFINES (wctomb, mbtowc, isalpha, signal, raise, rand, setlocale and the rest of the ctype/wchar/locale/multibyte family the hand-written CRT_NAMES never carried); the station now namespaces them, switch PNX_CRTNAME224. | group taken: Phase 3, the named cause pass 221 left behind: 101c49a0 and 101c49b0 die in the 32-bit link on libucrt.lib(wctomb.obj) LNK2005 _wctomb already defined in wctomb_10323bf7.obj. The station already had _is_crt_name / CRT_NAMES / CRT_PREFIX with a comment explaining the hazard, but the list was written from memory and missed the ctype/wchar/locale/multibyte family, which is how wctomb got in. | rule changed: build/patch_crtname224.py in tools/nativeize.py: CRT_NAMES_MEASURED224, read out of build/crtname224.json by the patch script so the rule and its evidence cannot drift apart, consulted by _is_crt_name() behind PNX_CRTNAME224 (default on). EVIDENCE: dumpbin /linkermember:1 on Windows Kits/10/Lib/10.0.26100.0/ucrt/x86/libucrt.lib (2,382 defined symbols parsed) intersected with the names the registry has given installed units - 20 collisions, one row each. The patch refuses to run at all if the evidence file is missing or implausibly small. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
+Last pass: pass 225 (recorded at 9e1d52c9; this board at 36be5aca) | class: pass 225: the station could not see headers it had just written, so no header-changing release had ever reached a proven fixed point. The header index is now self-healing and writers invalidate it; the release path gained a compiler-arbitrated fixed-point driver; and the pass-224 CRT renames are released (17 of 20) with one withheld by rule. | group taken: The release lane (pass 205 s named reopen condition), taken to release the 20 CRT-name renames pass 224 priced and deliberately held back. Blocking fact, measured: rendering the release s own 73 caller rows against the tree the release left refused 49 of them with "the registry declares register effects for it but no parameter list" - because callee_params() reads the callee header through _header_index(), which walks src/native ONCE per process. A rename writes a header name the cache has never seen, so in the same process the station is blind to its own output. | rule changed: build/patch_hdrindex225.py in tools/nativeize.py: invalidate_header_index() for writers, plus _header_path_225(name) used by all five header lookups, which rebuilds the index on a name it has NEVER held (bounded by PNX_HEADER_HEAL_LIMIT, default 64 per write generation) and still returns None for a cached name whose file is gone - a real dangling include must stay visible. Switch PNX_HEADER_INDEX225=0 restores today s behaviour word for word. Writers (build/reship_184.py, build/install_127.py) call invalidate_header_index() after they replace a row. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
