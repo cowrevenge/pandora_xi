@@ -4860,6 +4860,62 @@ def adopt_hand_model(entry, txt, registry=None):
 
 
 
+# PASS 230: a unit must return the value its own vendor adapter takes. See build/patch_voidret230.py for the
+# evidence; the short version is that the contract COMMENT and the vendor's ADAPTER can disagree (the comment says
+# ret=void, the adapter writes `const uint32_t r = cow_fn_<e>(g)` and hands r to rt_return), and the harness
+# compares eax. Only a straight-line body is promoted, so the returned local is unconditionally assigned.
+VOIDRET230 = (os.environ.get('PNX_VOIDRET230') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_VOIDRET_FLOW230 = re.compile(r'\b(?:if|goto|switch|for|while|do)\b|\?')
+_VOIDRET_WANTS230 = re.compile(r'=\s*cow_fn_[0-9a-fA-F]{1,8}\s*\(')
+_VOIDRET_TAIL230 = re.compile(r'return\s+([A-Za-z_]\w*)\s*;\s*\}\s*$')
+_VOIDRET_NOT_INT230 = r'(?:double|float|long\s+double|uint64_t|__int64|long\s+long|struct\s+\w+\s*\*|\w+\s*\*)'
+
+
+def vendor_return_name230(txt, entry):
+    """The bare identifier the vendor's own `cow_fn_<entry>` ends by returning, or None.
+
+    None means 'do not promote'. Every test is read off the vendor text (read only): the adapter must take the
+    value, the body must be straight-line, and the final statement must be `return <name>;` with a plain name.
+    """
+    if not txt:
+        return None
+    i = txt.find('cow_fn_%s' % entry)
+    if i < 0:
+        i = txt.find('cow_fn_')
+    j = txt.find('{', i) if i >= 0 else -1
+    if j < 0:
+        return None
+    k = txt.find('/* COW_ADAPTER BEGIN', j)
+    body = txt[j + 1:k if k > j else len(txt)]
+    body = re.sub(r'/\*.*?\*/', '', body, flags=re.S)
+    body = re.sub(r'//[^\n]*', '', body)
+    if _VOIDRET_FLOW230.search(body):
+        return None                                      # a conditional path could skip the assignment
+    m = _VOIDRET_TAIL230.search(body.strip())
+    if not m:
+        return None
+    name = m.group(1)
+    if name in ('g', 'self'):
+        return None
+    return name
+
+
+def voidret_promote230(txt, entry, native_body, ret_kind):
+    """(name or None). The whole admission test, in one place so the rule and the control cannot drift."""
+    if not VOIDRET230 or (ret_kind or 'void') != 'void':
+        return None
+    if not _VOIDRET_WANTS230.search(txt or ''):
+        return None                                      # the vendor does not take the value: nothing to return
+    name = vendor_return_name230(txt, entry)
+    if not name:
+        return None
+    if not re.search(r'\b%s\s*=[^=]' % re.escape(name), native_body or ''):
+        return None                                      # our body must compute it, not merely mention it
+    if re.search(r'\b(?:%s)\s+%s\b' % (_VOIDRET_NOT_INT230, re.escape(name)), native_body or ''):
+        return None                                      # not a plain 32-bit integer value
+    return name
+
+
 _CALLED_INDEX_197 = None
 
 
@@ -9169,6 +9225,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        '    PnxXmm pnx_xmm[8];\n'
                        '    memset(pnx_mm, 0, sizeof pnx_mm);\n'
                        '    memset(pnx_xmm, 0, sizeof pnx_xmm);\n') + native_body
+    # PASS 230: promote a void unit whose OWN vendor adapter takes the returned value (see
+    # vendor_return_name230). ret_kind is set too, because the registry record is built from it at :9902 and the
+    # reference stub's return type comes from the record - leaving one side of that pair on 'void' would put a
+    # `uint32_t f(...)` header next to a `void f(...)` stub in the judge's own translation unit.
+    _vr230 = voidret_promote230(txt, entry, native_body, ret_kind)
+    if _vr230:
+        ret_kind = 'u32'
+        hazards.append('returns %s, the value the vendor unit returns and its own adapter hands to rt_return: '
+                       'the contract comment says void, the adapter and the harness (which compares eax) do not, '
+                       'so this unit returns it too (straight-line body, our own body assigns it)' % _vr230)
     rtype = 'void' if ret_kind == 'void' else 'uint32_t'
     if rtype == 'void':
         # PASS 61b: the old blanket rewrite dropped the WHOLE statement, so `return f(x);` became

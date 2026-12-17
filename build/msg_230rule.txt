@@ -1,0 +1,48 @@
+Pass 230 rule: a unit must return the value its own vendor adapter takes
+
+THE DEFECT, read off the vendor (read only) and confirmed by the harness. For 0x10014e80:
+
+    /* COW_CONTRACT ret=void stack_args=1 */
+    uint32_t cow_fn_10014e80(Guest* g) {
+        t1 = rd32(COW_IMG(0x104568fcu)); d2 = (double)rdf32(sp0 + 4u); wrf32(t1 + 0x300u, (float)d2);
+        return t1;                                    /* the vendor RETURNS the value */
+    }
+    void cow_adapter_10014e80(Guest* g) { ... const uint32_t r = cow_fn_10014e80(g); rt_return(g, r, 0u); }
+
+Our station emitted `void camera_manager_set_far_clip(float arg_0x4)` and the shim fabricated
+`(camera_manager_set_far_clip(arg_0x4), 0u)`. The counted judge's own line says what that costs:
+
+    (eax) reg=eax A:0fa6ac20 B:00000000  esp equal  clean=0  judge=2
+
+The contract COMMENT says void; the vendor's ADAPTER takes the value and hands it to rt_return; and the harness
+compares eax (retuse). The comment and the machine disagree, and the machine is what is judged. Five near-identical
+~595-byte units in the pnx_frame group all sat at blocks=0/5 clean=0 on exactly this.
+
+THE RULE, gated on text rather than on the comment. Promote a void unit to a real uint32_t return, returning the
+name the vendor returns, only when every claim is read off the source:
+  * our contract kind is void,
+  * the vendor's OWN adapter assigns from cow_fn_<entry> (so the vendor takes the value),
+  * the vendor's cow_fn body is STRAIGHT-LINE - no if / goto / switch / loop / ternary - so `return <name>;`
+    cannot return an uninitialised local,
+  * its final statement is `return <name>;` for a bare identifier,
+  * our emitted body assigns that name and declares it as a plain 32-bit integer (never double/float - that is the
+    x87 return, a different claim - and never a pointer, which belongs to the existing uintptr_t path).
+rtype AND ret_kind are both set, because the registry record is built from ret_kind at nativeize.py:9902 and
+judge_stubs takes the reference stub's return type from the record: a `uint32_t f(...)` header beside a `void`
+record is a conflicting declaration inside the judge's own translation unit.
+
+POPULATION AND SAFETY, measured first (build/voidok230.py): 327 admissible units; 0 of them gold on either judge;
+50 judged fail today, 266 never judged. The wider shape (2,434 units) is deliberately NOT touched, because 1,893
+of them have control flow and the unconditional-value claim needs more proof than this pass has. THE CONTROL that
+makes this believable is the one this repo has been burned by three times: the same signature was measured across
+GOLD units, and only 1 gold unit in the tree carries it, so this is a discriminator and not a coincidence.
+
+SEVEN ARMS, all PASS (build/control_voidret230.py), gated IN PROCESS: population 326 gained / 0 held / 1 unchanged
+/ 0 worse; attributable PNX_VOIDRET230=0 equals `git show HEAD` on all 327; shape line-multiset diff shows only the
+definition line and the return move, classify clean on all 150 inspected; predicate asked of the shipping
+admission test and it says NO five ways (control flow, already-u32, adapter that does not take the value, name our
+body never assigns, a double-typed name); can-fail 40 outside rows unmoved; no-drift 60 installed gold renders
+identical and 0 gold in the population; compile 25 changed rows ok at x64 AND x86 through install_127's own gate
+shape (header from transpile's return, sibling headers beside the temp .c, temp tree on the repo's drive).
+
+Switch PNX_VOIDRET230=0 restores today's behaviour word for word.
