@@ -36,6 +36,23 @@ REGPATH = os.path.join(ROOT, 'notes', 'native_registry.json')
 
 GPR = ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
 RET_OK = ('void', 'u32', 'u8', 'u16')
+# PASS 232: a reference stub may marshal the x87 view the callee DECLARES, because pass 229 made the caller hand the
+# callee its own floating-point view (the guest has ONE FPU stack). Accepted only at the station's own types, read
+# from the read-only vendor Guest struct: double st[8]; uint32_t top; uint16_t fcw.
+STUB_X87VIEW232 = (os.environ.get('PNX_STUB_X87VIEW232') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+X87_VIEW_TYPES232 = {'pnx_st': ('double *', 'double*'),
+                     'pnx_top': ('unsigned *', 'unsigned*'),
+                     'pnx_fcw': ('uint32_t',)}
+
+
+def x87_view(params):
+    """(st, top, fcw) parameter names, or Nones. Fail closed: a right name with a wrong type is NOT the view."""
+    got = {}
+    for (ctype, pname) in params:
+        t = ' '.join((ctype or '').split())
+        if pname in X87_VIEW_TYPES232 and t in X87_VIEW_TYPES232[pname]:
+            got[pname] = pname
+    return (got.get('pnx_st'), got.get('pnx_top'), got.get('pnx_fcw'))
 MAX_WORDS = 16                      # COW_CALL_MAX_ARGS in vendor layout/cow_call.h
 
 # PASS 226: the guest state a reference stub may marshal, read out of the read-only vendor Guest struct.
@@ -257,6 +274,13 @@ def classify(params):
                 return None, 'pnx_entry is %s' % ctype
             continue
         if pname.startswith('pnx_'):
+            # PASS 232: the x87 view is not 'plumbing we cannot model' any more - pass 229 made the caller pass its
+            # own st/top, and the Guest really holds them. Accepted ONLY at the station's own types, and stub_for
+            # does the marshalling; anything else keeps the refusal and its sentence unchanged.
+            if STUB_X87VIEW232 and pname in X87_VIEW_TYPES232:
+                _t232 = ' '.join((ctype or '').split())
+                if _t232 in X87_VIEW_TYPES232[pname]:
+                    continue
             return None, 'x87/frame parameter %s' % pname
         return None, 'parameter %s is outside the vocabulary' % pname
     if len(words) > MAX_WORDS:
@@ -413,7 +437,10 @@ def stub_for(entry, want_name=None):
     if needs is None:
         return None, nwhy
     (need_regs, need_words, need_x87) = needs
-    if need_x87:
+    _xst, _xtop, _xfcw = x87_view(params) if STUB_X87VIEW232 else (None, None, None)
+    if need_x87 and not (_xst and _xtop):
+        # the original touches the floating-point stack and the signature does not carry it: still no stub. The
+        # refusal is only lifted when the callee declares the pair that can deliver it.
         return None, 'original uses x87 state the signature does not carry'
     supplied = set(r for (r, _n) in reg_in)
     if self_name:
@@ -464,6 +491,14 @@ def stub_for(entry, want_name=None):
     lines.append('    Guest *g = pnx_ref_guest;   /* the guest the unit under test is running */')
     for (regname, pname) in (list(reg_in) + list(extra_reg_in) + list(state_in or [])):
         lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
+    if _xst and _xtop:
+        # seed the one shared FPU stack from the caller's own view before the original runs
+        lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { g->st[i232] = %s[i232]; }' % _xst)
+        lines.append('    g->top = (uint32_t)*%s;' % _xtop)
+        if _xfcw:
+            lines.append('    g->fcw = (uint16_t)%s;' % _xfcw)
+    elif _xfcw:
+        lines.append('    g->fcw = (uint16_t)%s;' % _xfcw)
     args = ', '.join('(uint32_t)%s' % n for (_o, n) in words)
     if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
         head = 'g, COW_IMG(0%su), (uint32_t)(uintptr_t)%s, %u%s' % (
@@ -474,6 +509,11 @@ def stub_for(entry, want_name=None):
         lines.append('    %s(%s);' % (helper, head))
     else:
         lines.append('    uint32_t pnx_ref_r = %s(%s);' % (helper, head))
+    if _xst and _xtop:
+        # copy the stack back: side A shares one stack, so a callee that pushed leaves the CALLER's view moved, and
+        # the caller's own xi_fpop / cow_take_float reads that view afterwards
+        lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { %s[i232] = g->st[i232]; }' % _xst)
+        lines.append('    *%s = g->top;' % _xtop)
     for (regname, pname) in reg_out:
         lines.append('    if (%s) *%s = g->%s;' % (pname, pname, regname))
     if ret == 'void':
@@ -483,8 +523,10 @@ def stub_for(entry, want_name=None):
     else:
         lines.append('    return (%s)pnx_ref_r;' % ('uint8_t' if ret == 'u8' else 'uint16_t'))
     lines.append('}')
-    return '\n'.join(lines), 'stubbed %s via %s (%d word(s), cleanup %d, ret %s)' % (
-        name, helper, len(words), cleanup, ret)
+    return '\n'.join(lines), 'stubbed %s via %s (%d word(s), cleanup %d, ret %s%s)' % (
+        name, helper, len(words), cleanup, ret,
+        (', x87 view %s/%s%s marshalled' % (_xst, _xtop, ('/' + _xfcw) if _xfcw else ''))
+        if (_xst and _xtop) else '')
 
 
 def caller_callees(caller_text, exclude=None):
