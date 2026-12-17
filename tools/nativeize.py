@@ -415,10 +415,25 @@ def _ptr_arith_to_int(body, names):
 
 
 _NATIVE_HEADERS = None
+_HEADER_RES225 = None          # rescans left in this write generation (None = not yet spent from)
+_HEADER_RESCANS225 = 0         # how often this process had to repair its own cache (a control reads it)
+HEADER_HEAL_LIMIT225 = int(os.environ.get('PNX_HEADER_HEAL_LIMIT', '64'))
+STALE_HEAL225 = (os.environ.get('PNX_HEADER_INDEX225') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+def invalidate_header_index():
+    """PASS 225: forget the cached header index. A release that renames a unit writes a header the cache has
+    never seen while the registry already points at it, so every later lookup in the same process reports 'no
+    parameter list' and the caller refuses - which is what stopped pass 205's release reaching a fixed point.
+    Writers call this; the reader below also self-heals so a tool that forgets cannot be silently wrong.
+    """
+    global _NATIVE_HEADERS, _HEADER_RES225
+    _NATIVE_HEADERS = None
+    _HEADER_RES225 = None
 
 
 def _header_index():
-    """file name -> path, for the headers we generated (built once per process)."""
+    """file name -> path, for the headers we generated (rebuilt when the tree moves under it, PASS 225)."""
     global _NATIVE_HEADERS
     if _NATIVE_HEADERS is None:
         _NATIVE_HEADERS = {}
@@ -427,6 +442,27 @@ def _header_index():
                 if fn.endswith('.h'):
                     _NATIVE_HEADERS[fn] = os.path.join(dirpath, fn)
     return _NATIVE_HEADERS
+
+
+def _header_path_225(name):
+    """The path of a generated header, or None. THE FIX for the blind cache: on a name the index has NEVER
+    held, rebuild it and look again. A name it knows whose file is gone still returns None - that is a real
+    dangling include and a release has to notice it. Bounded by PNX_HEADER_HEAL_LIMIT per write generation.
+    """
+    global _NATIVE_HEADERS, _HEADER_RES225, _HEADER_RESCANS225
+    if not name:
+        return None
+    idx = _header_index()
+    if STALE_HEAL225 and name not in idx:
+        if _HEADER_RES225 is None:
+            _HEADER_RES225 = HEADER_HEAL_LIMIT225
+        if _HEADER_RES225 > 0:
+            _HEADER_RES225 -= 1
+            _HEADER_RESCANS225 += 1
+            _NATIVE_HEADERS = None
+            idx = _header_index()
+    p = idx.get(name)
+    return p if (p and os.path.exists(p)) else None
 
 
 # The four helpers that place values in registers before the call. cow_tailcall is deliberately NOT here:
@@ -1364,7 +1400,7 @@ def callee_params(header_name, fname):
     The registry records how many inputs and outputs a unit has; the header says WHAT they are
     called, and the names are the evidence (in_/machine_/out_ are this generator's own spellings).
     """
-    p = _header_index().get(header_name or '')
+    p = _header_path_225(header_name or '')
     if not p or not os.path.exists(p):
         return None
     try:
@@ -1637,7 +1673,7 @@ def callee_param_types(header_name, fname):
     register tail passes more arguments than that list, and appending those raw is how a pointer
     reached a uint32_t parameter. The header is the callee's own declaration, so it wins.
     """
-    p = _header_index().get(header_name or '')
+    p = _header_path_225(header_name or '')
     if not p or not os.path.exists(p):
         return None
     try:
@@ -1675,7 +1711,7 @@ def callee_never_writes_reg(callee, entry, reg):
     if 'out_%s' % reg in (callee_params(callee.get('header'), callee.get('name')) or []):
         return False                              # it says so; the pass-61 path owns this register
     nm = callee.get('name') or ''
-    p = _header_index().get(callee.get('header') or '')
+    p = _header_path_225(callee.get('header') or '')
     dirs = [os.path.dirname(p)] if p else []
     dirs.append(NATIVE)
     src = None
@@ -1732,7 +1768,7 @@ def callee_param_proved_unused(callee, entry, name):
     if not callee or not entry:
         return False
     nm = callee.get('name') or ''
-    p = _header_index().get(callee.get('header') or '')
+    p = _header_path_225(callee.get('header') or '')
     dirs = [os.path.dirname(p)] if p else []
     dirs.append(NATIVE)
     src = None
@@ -1781,7 +1817,7 @@ def callee_param_written_first(callee, entry, name):
     if not callee or not entry or not name:
         return False
     nm = callee.get('name') or ''
-    p = _header_index().get(callee.get('header') or '')
+    p = _header_path_225(callee.get('header') or '')
     dirs = [os.path.dirname(p)] if p else []
     dirs.append(NATIVE)
     src = None
