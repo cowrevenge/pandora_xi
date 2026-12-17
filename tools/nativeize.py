@@ -4900,10 +4900,35 @@ def vendor_return_name230(txt, entry):
     return name
 
 
+VOIDRET_WITHHELD230 = None
+
+
+def voidret_withheld230():
+    """Entries the promotion must NOT touch, read once per process.
+
+    A withhold has to live IN the rule, not only in the release: restoring a file that the station will
+    happily re-promote on the next render is not a withhold (pass 225 learned that with the CRT names).
+    Sources: the env list PNX_VOIDRET230_WITHHOLD and build/voidret_withheld.json.
+    """
+    global VOIDRET_WITHHELD230
+    if VOIDRET_WITHHELD230 is None:
+        s = set(x.strip() for x in (os.environ.get('PNX_VOIDRET230_WITHHOLD') or '').split(',')
+                if x.strip())
+        try:
+            s |= set(json.load(open(os.path.join(ROOT, 'build', 'voidret_withheld.json'),
+                                   encoding='utf-8')))
+        except Exception:                                    # noqa: BLE001
+            pass
+        VOIDRET_WITHHELD230 = s
+    return VOIDRET_WITHHELD230
+
+
 def voidret_promote230(txt, entry, native_body, ret_kind):
     """(name or None). The whole admission test, in one place so the rule and the control cannot drift."""
     if not VOIDRET230 or (ret_kind or 'void') != 'void':
         return None
+    if str(entry) in voidret_withheld230():
+        return None             # withheld: an installed caller cannot be re-rendered to match a wider call
     if not _VOIDRET_WANTS230.search(txt or ''):
         return None                                      # the vendor does not take the value: nothing to return
     name = vendor_return_name230(txt, entry)

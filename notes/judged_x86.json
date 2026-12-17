@@ -4532,8 +4532,8 @@
   "blocks": "13/13",
   "clean": 26,
   "src": "native-x86",
-  "fp": "4b091b3ea9d86905",
-  "ts": "2026-12-17T14:59:32+0900"
+  "fp": "f441df062d0cc388",
+  "ts": "2026-12-18T03:00:03+0900"
  },
  "10002eb0": {
   "tier": "gold",
@@ -18926,5 +18926,54 @@
   "src": "native-x86",
   "fp": "e3d0723f0f197fad",
   "ts": "2026-12-17T12:29:40+0900"
+ },
+ "10047490": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "20/20",
+  "clean": 100,
+  "src": "native-x86"
+ },
+ "10047450": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "20/20",
+  "clean": 100,
+  "src": "native-x86"
+ },
+ "10047550": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "src": "native-x86"
+ },
+ "10047580": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "src": "native-x86"
+ },
+ "100473f0": {
+  "tier": "silver",
+  "why": "",
+  "blocks": "31/34",
+  "clean": 914,
+  "src": "native-x86"
+ },
+ "10047520": {
+  "tier": "fail",
+  "why": "eax",
+  "blocks": "0/13",
+  "clean": 0,
+  "src": "native-x86"
+ },
+ "10047570": {
+  "tier": "gold",
+  "why": "",
+  "blocks": "3/3",
+  "clean": 100,
+  "src": "native-x86"
  }
 }
