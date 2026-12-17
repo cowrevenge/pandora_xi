@@ -12,8 +12,6 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, unsigned char *self, uint32
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -155,7 +153,7 @@ E_10021947:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-    t12 = (uint32_t)(uintptr_t)((Camera_SetTargetIfMoved((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t12 = (uint32_t)(uintptr_t)((Camera_SetTargetIfMoved((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
         t13 = in_ecx;
         t14 = machine_edx;
         eax = t12;
@@ -182,7 +180,7 @@ E_1002198e:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-    t17 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t17 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     d20 = xi_fpop(pnx_st, pnx_top);
@@ -205,7 +203,7 @@ E_100219a0:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-        t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
         t22 = in_ecx;
         t23 = machine_edx;
         d24 = xi_fpop(pnx_st, pnx_top);
@@ -221,7 +219,7 @@ E_100219ad:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t25 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t26 = in_ecx;
     t27 = machine_edx;
     eax = t25;
@@ -351,7 +349,7 @@ E_10021ab7:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x41200000u));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-    t38 = Rand_SignedUniformTimes(0x41200000u, 0u, 0x41200000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t38 = Rand_SignedUniformTimes(0x41200000u, 0u, 0x41200000u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d39 = xi_fpop(pnx_st, pnx_top);
     eax = t38;
     x0 = d39;

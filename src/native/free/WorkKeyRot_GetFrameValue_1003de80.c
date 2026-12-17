@@ -9,8 +9,6 @@ uint32_t WorkKeyRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint3
 {
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -66,7 +64,7 @@ E_1003dea9:
         *out_edx = t8;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-        t9 = (ElemCurve_EvaluateWithFlag34(XI_CAST(unsigned char *, eax), t8, t7, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        t9 = (ElemCurve_EvaluateWithFlag34(XI_CAST(unsigned char *, eax), t8, t7, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
         t10 = in_ecx;
         t11 = in_edx;
         d12 = xi_fpop(pnx_st, pnx_top);
@@ -86,7 +84,7 @@ E_1003de91:
         *out_edx = t1;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-        t3 = ElemCurve_EvaluateEaseIn(0u, XI_CAST(unsigned char *, eax), t2, t1, eax, edx, in_esi, in_fswx, t2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx, &pnx_callee_esi);
+        t3 = ElemCurve_EvaluateEaseIn(0u, XI_CAST(unsigned char *, eax), t2, t1, eax, edx, in_esi, in_fswx, t2, pnx_st, pnx_top, 0u, &pnx_callee_edx, &pnx_callee_esi);
         t4 = in_ecx;
         t5 = in_edx;
         d6 = xi_fpop(pnx_st, pnx_top);

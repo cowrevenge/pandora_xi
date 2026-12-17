@@ -8,8 +8,6 @@ void KzFQuat_do_sceVu0InnerProduct(unsigned char *self, uint32_t arg1, uint32_t 
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -31,7 +29,7 @@ double d4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-24)));
-    sceVu0InnerProduct(arg2, t1, &pnx_callee_st, &pnx_callee_top, 0u);
+    sceVu0InnerProduct(arg2, t1, pnx_st, pnx_top, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -41,7 +39,7 @@ double d4;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    (sceVu0OuterProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), arg2, t1, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (sceVu0OuterProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), arg2, t1, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t5 = machine_edx;
     d6 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, t1) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t1) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)))) + (double)xi_ldf32(pnx_sp0 + (-8)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d6));

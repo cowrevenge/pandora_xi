@@ -41,8 +41,6 @@ uint32_t getNounFromPronoun(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[436];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 396;
@@ -666,7 +664,7 @@ E_1007722f:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-324));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (340), xi_ld32(pnx_sp0 + (-340)));
-    t94 = KaCompass_SearchNearestYell(0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-324)), eax, ecx, edi, esi, in_fswx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t94 = KaCompass_SearchNearestYell(0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-324)), eax, ecx, edi, esi, in_fswx, edi, esi, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t95 = machine_edx;
     d96 = xi_fpop(pnx_st, pnx_top);
     if (d96 == (double)(XI_GLOBAL(float, 0x103295d8u)))

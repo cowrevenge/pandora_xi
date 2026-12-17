@@ -9,8 +9,6 @@
 uint32_t YmCameraTask_GetT(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -62,7 +60,7 @@ E_1003d173:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
-    Smooth(arg1, eax, arg1, &pnx_callee_st, &pnx_callee_top, 0u);
+    Smooth(arg1, eax, arg1, pnx_st, pnx_top, 0u);
     d1 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d1);
@@ -106,7 +104,7 @@ E_1003d1be:
 E_1003d1c2:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), in_edx, in_fswx, eax, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), in_edx, in_fswx, eax, arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d4);
@@ -115,7 +113,7 @@ L_1003d1d3: ;
 E_1003d1d3:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, in_edx, in_fswx, eax, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, in_edx, in_fswx, eax, arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d5);
@@ -126,7 +124,7 @@ E_1003d1e4:
 E_1003d1e8:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), in_edx, in_fswx, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), in_edx, in_fswx, arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d6 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d6);
@@ -135,7 +133,7 @@ L_1003d1f9: ;
 E_1003d1f9:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, in_edx, in_fswx, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, in_edx, in_fswx, arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d7);

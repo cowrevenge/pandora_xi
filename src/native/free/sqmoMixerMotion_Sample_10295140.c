@@ -4,6 +4,7 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqmoChannelGetValue_10284f70.h"
 #include "sqmoChannelMotion_Dispatch_10296040.h"
+#include "sqmoMixerMotionEntrySize_10295670.h"
 #include "sqmoMixerMotion_Sample_inner_step_1027d100.h"
 #include "sqmoMixerMotion_in_file_sqmoMixerMotion_a_10295340.h"
 
@@ -16,8 +17,6 @@ uint32_t sqmoMixerMotion_Sample(uint32_t pnx_entry, uint32_t in_df, uint32_t in_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -96,7 +95,7 @@ E_10295140:
     *out_eax = t2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10295670u)(t1);
+    t4 = sqmoMixerMotionEntrySize(XI_CAST(unsigned char *, t1), ecx, edx, edx, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = machine_edx;
     edi = xi_ld32(XI_PTR(unsigned char *, t1) + (48));
     eax = 0u;
@@ -179,7 +178,7 @@ E_102951ec:
     *out_eax = t12;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t14 = sqmoMixerMotion_Sample_inner_step(t13, t12, &pnx_callee_st, &pnx_callee_top, 0u);
+    t14 = sqmoMixerMotion_Sample_inner_step(t13, t12, pnx_st, pnx_top, 0u);
     t15 = in_ecx;
     d16 = xi_fpop(pnx_st, pnx_top);
     arg_0x8 = xi_as_u32((float)((float)d16));
@@ -192,7 +191,7 @@ L_1029526f: ;
 E_1029526f:
     t21 = xi_ld32(XI_PTR(unsigned char *, ebx) + (48));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    (sqmoMixerMotion_in_file_sqmoMixerMotion_a(0u, ebp, loc_4, eax, esi, t21, ebx, in_ecx, edi, machine_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, ebp, ebx, edi, esi, ebp, loc_4, eax, esi, t21, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (sqmoMixerMotion_in_file_sqmoMixerMotion_a(0u, ebp, loc_4, eax, esi, t21, ebx, in_ecx, edi, machine_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, ebp, ebx, edi, esi, ebp, loc_4, eax, esi, t21, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

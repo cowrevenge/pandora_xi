@@ -13,8 +13,6 @@ uint32_t cmd_localsettings(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, ui
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -374,7 +372,7 @@ E_10080a62:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t39 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t39 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t40 = in_ecx;
     t41 = machine_edx;
     eax = t39;

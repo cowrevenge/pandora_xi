@@ -17,8 +17,6 @@ uint32_t YkWndCombine_send_or_beep(unsigned char *self, uint32_t in_eax, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -54,7 +52,7 @@ double d5;
     edx = t3;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t4 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     d5 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d5);
     return t4 & 0xffffff00u;

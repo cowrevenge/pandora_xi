@@ -5,8 +5,6 @@
 
 void YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,7 +41,7 @@ double d1;
         xi_stf32(self + (196), (float)((float)d3));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
         t4 = machine_edx;
         d5 = xi_fpop(pnx_st, pnx_top);
         if (xi_ld8(self + (216)) == 1u)

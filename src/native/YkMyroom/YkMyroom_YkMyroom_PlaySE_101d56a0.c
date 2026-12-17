@@ -8,8 +8,6 @@
 void YkMyroom_YkMyroom_PlaySE(struct YkMyroom *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -53,7 +51,7 @@ double d6;
             d6 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10351700u)) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
             xi_fpush(pnx_st, pnx_top, d6);
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t8 = in_edx;
             xi_st32(pnx_sp0 + (-20), (uint32_t)(t7));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(0x40u));

@@ -15,8 +15,6 @@ void TextInputFiles_DrawTextLines_step_ExtraDraw(uint32_t pnx_entry, unsigned ch
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -193,7 +191,7 @@ E_1019e667:
                 d25 = xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(float, 0x10337188u)));
                 xi_fpush(pnx_st, pnx_top, d25);
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t26 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t26 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t27 = machine_edx;
                 edx = t27;
                 ebx = ebx + t26;
@@ -250,7 +248,7 @@ E_1019e616:
                 d21 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0xc);
                 xi_fpush(pnx_st, pnx_top, d21);
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t22 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t22 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
@@ -261,7 +259,7 @@ E_1019e616:
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx - t22));
                 *out_eax = arg4;
                 *out_edx = arg2;
-                t23 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t20), ebx - t22, arg2, arg3, arg4, arg6, 0u, 0u, 0u, in_ebp, ebx, t20, edi, edx, esi, in_fswx, in_ebp, ebx, edi, edx, esi, arg3, arg4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                t23 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t20), ebx - t22, arg2, arg3, arg4, arg6, 0u, 0u, 0u, in_ebp, ebx, t20, edi, edx, esi, in_fswx, in_ebp, ebx, edi, edx, esi, arg3, arg4, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t24 = machine_edx;
                 eax = t23;
                 edx = t24;
@@ -288,7 +286,7 @@ E_1019e595:
         d11 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0xc);
         xi_fpush(pnx_st, pnx_top, d11);
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
@@ -298,7 +296,7 @@ E_1019e595:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx - t12));
         *out_edx = arg4;
-        (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t10), ebx - t12, arg2, arg3, arg4, arg6, 0u, 0u, 0u, in_ebp, ebx, t10, edi, edx, esi, in_fswx, in_ebp, ebx, edi, edx, esi, arg3, arg4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t10), ebx - t12, arg2, arg3, arg4, arg6, 0u, 0u, 0u, in_ebp, ebx, t10, edi, edx, esi, in_fswx, in_ebp, ebx, edi, edx, esi, arg3, arg4, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t13 = machine_edx;
         edx = t13;
         ebx = ebx - t12;
@@ -383,7 +381,7 @@ E_1019e7cd:
                 d54 = xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(float, 0x10337188u)));
                 xi_fpush(pnx_st, pnx_top, d54);
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t55 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t55 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t56 = machine_edx;
                 arg_0x4 = (uint32_t)(esi + t55);
                 edx = t56;
@@ -409,7 +407,7 @@ E_1019e769:
             d51 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) - xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0xc));
             xi_fpush(pnx_st, pnx_top, d51);
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-            t52 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t52 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             xi_st32(pnx_sp0 + (-36), (uint32_t)(arg4));
             xi_st32(pnx_sp0 + (-40), (uint32_t)(arg3));
             xi_st32(pnx_sp0 + (-44), (uint32_t)(arg6));
@@ -487,7 +485,7 @@ E_1019e701:
             d43 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) - xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)arg_0xc));
             xi_fpush(pnx_st, pnx_top, d43);
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-            t44 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t44 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             xi_st32(pnx_sp0 + (-36), (uint32_t)(arg4));
             xi_st32(pnx_sp0 + (-40), (uint32_t)(arg3));
             xi_st32(pnx_sp0 + (-44), (uint32_t)(arg6));

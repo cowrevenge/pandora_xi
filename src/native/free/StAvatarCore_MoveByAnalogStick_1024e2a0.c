@@ -20,8 +20,6 @@ void StAvatarCore_MoveByAnalogStick(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -296,7 +294,7 @@ E_1024e3ee:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
 
-    t18 = (StAvatarControlCameraUpdate(0u, esi, eax, ecx, edi, edx, esi, in_fswx, edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t18 = (StAvatarControlCameraUpdate(0u, esi, eax, ecx, edi, edx, esi, in_fswx, edi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     eax = t18;
@@ -463,7 +461,7 @@ E_1024e427:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
 
-        t25 = (StAvatar_UpdateHeading(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebx, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), edi, edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t25 = (StAvatar_UpdateHeading(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebx, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), edi, edx, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         eax = t25;
 E_1024e459: ;
     }
@@ -582,7 +580,7 @@ E_1024e6fa:
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-41));
                 xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-64)));
 
-                t67 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(0u, t66, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-41)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), in_ecx, edi, machine_edx, esi, in_fswx, t66, edi, esi, t66, eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                t67 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(0u, t66, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-41)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), in_ecx, edi, machine_edx, esi, in_fswx, t66, edi, esi, t66, eax, pnx_st, pnx_top, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t68 = in_ecx;
                 t69 = machine_edx;
                 ecx = t68;
@@ -637,7 +635,7 @@ E_1024e34a:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
 
-    (StAvatar_UpdateHeading(XI_CAST(unsigned char *, ecx), esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 2u, ebx, ecx, edi, edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (StAvatar_UpdateHeading(XI_CAST(unsigned char *, ecx), esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 2u, ebx, ecx, edi, edx, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_1024e376:
     ebx = 2u;
     loc_24_f = (double)xi_ldf32(pnx_sp0 + (-36));

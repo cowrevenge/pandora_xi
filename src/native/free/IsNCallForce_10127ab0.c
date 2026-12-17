@@ -14,8 +14,6 @@ uint32_t IsNCallForce(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, ui
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -254,7 +252,7 @@ E_10127b6e:
     *out_edx = t15;
     d16 = (double)xi_ldf32(XI_PTR(unsigned char *, t13) + (0));
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t18 = machine_edx;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
     t19 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
@@ -267,7 +265,7 @@ E_10127b6e:
     *out_edx = t24;
     d25 = (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (8));
     xi_fpush(pnx_st, pnx_top, d25);
-    t26 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t26 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t27 = machine_edx;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
     *out_edx = t27;
@@ -277,7 +275,7 @@ E_10127b6e:
     t31 = machine_edx;
     d32 = (double)xi_ldf32(XI_PTR(unsigned char *, t29) + (0));
     xi_fpush(pnx_st, pnx_top, d32);
-    t33 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t33 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
     t34 = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (444))))(ebp);
@@ -290,7 +288,7 @@ E_10127b6e:
     t39 = machine_edx;
     d40 = (double)xi_ldf32(XI_PTR(unsigned char *, t37) + (8));
     xi_fpush(pnx_st, pnx_top, d40);
-    t41 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t41 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     if ((int32_t)((t33 - t17) * (t33 - t17) + (t41 - t26) * (t41 - t26)) >= 16)
     {
         eax = t41 - t26;

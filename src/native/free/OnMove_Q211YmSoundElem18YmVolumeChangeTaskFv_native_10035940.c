@@ -12,8 +12,6 @@ uint32_t OnMove_Q211YmSoundElem18YmVolumeChangeTaskFv_native(uint32_t pnx_entry,
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -64,7 +62,7 @@ E_10035940:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -123,7 +121,7 @@ E_10035996:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = (YmSoundElem__SetSystemVolume(cow_f2bits(loc_4_f), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t18 = (YmSoundElem__SetSystemVolume(cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u), 0u);
     t19 = machine_edx;
     eax = t18;
     edx = t19;
@@ -136,7 +134,7 @@ E_100359a8:
     *out_eax = eax;
     *out_edx = cow_f2bits(loc_4_f);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = (YmSoundElem__SetEffectVolume(cow_f2bits(loc_4_f), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t16 = (YmSoundElem__SetEffectVolume(cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u), 0u);
     t17 = machine_edx;
     eax = t16;
     edx = t17;
@@ -149,7 +147,7 @@ E_100359ba:
     *out_eax = cow_f2bits(loc_4_f);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, cow_f2bits(loc_4_f)), ecx, edx, 0u, edx, cow_f2bits(loc_4_f), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t14 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, cow_f2bits(loc_4_f)), ecx, edx, 0u, edx, cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     eax = t14;
     edx = t15;
@@ -161,7 +159,7 @@ L_100359cc: ;
 E_100359cc:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t12 = (YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, cow_f2bits(loc_4_f)), cow_f2bits(loc_4_f), in_esi, cow_f2bits(loc_4_f), 0u, machine_edx, cow_f2bits(loc_4_f), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t12 = (YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, cow_f2bits(loc_4_f)), cow_f2bits(loc_4_f), in_esi, cow_f2bits(loc_4_f), 0u, machine_edx, cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     eax = t12;
     edx = t13;

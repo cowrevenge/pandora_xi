@@ -11,8 +11,6 @@ void SqshCurves_in_file_sqshCurves_c(uint32_t pnx_entry, unsigned char *self, ui
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -205,7 +203,7 @@ E_102ad39a:
         xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)d9));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(cow_f2bits((double)(float)d9)));
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-4)));
-        SqshCurves_in_file_sqshCurves_c_inner_step(0u, cow_f2bits((double)(float)d9), 0u, 0u, arg3, loc_1c, loc_18, loc_14, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_esi);
+        SqshCurves_in_file_sqshCurves_c_inner_step(0u, cow_f2bits((double)(float)d9), 0u, 0u, arg3, loc_1c, loc_18, loc_14, arg3, pnx_st, pnx_top, 0u, &pnx_callee_esi);
         d10 = xi_fpop(pnx_st, pnx_top);
         x0 = d10;
 E_102ad3c2: ;

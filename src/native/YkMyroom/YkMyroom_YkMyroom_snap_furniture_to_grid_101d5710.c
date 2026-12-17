@@ -15,8 +15,6 @@ uint32_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct YkM
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[164];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 124;
@@ -618,7 +616,7 @@ E_101d58c2:
     *out_eax = t28;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-    t29 = YkMyroom_wraps_GetXSize(XI_CAST(unsigned char *, esi), &pnx_callee_st, &pnx_callee_top, 0u);
+    t29 = YkMyroom_wraps_GetXSize(XI_CAST(unsigned char *, esi), pnx_st, pnx_top, 0u);
     t30 = in_edx;
     d31 = xi_fpop(pnx_st, pnx_top);
     eax = t29;
@@ -630,7 +628,7 @@ E_101d58d0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-    t33 = YkMyroom_wraps_GetZSize(XI_CAST(unsigned char *, esi), &pnx_callee_st, &pnx_callee_top, 0u);
+    t33 = YkMyroom_wraps_GetZSize(XI_CAST(unsigned char *, esi), pnx_st, pnx_top, 0u);
     t34 = in_edx;
     d35 = xi_fpop(pnx_st, pnx_top);
     eax = t33;

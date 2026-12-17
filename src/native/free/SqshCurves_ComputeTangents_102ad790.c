@@ -10,8 +10,6 @@ void SqshCurves_ComputeTangents(uint32_t in_ecx, uint32_t in_edx, uint32_t machi
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -134,7 +132,7 @@ L_102ad832: ;
         t17 = in_ecx;
         t18 = machine_edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-        (SqVec_Normalize(t15, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SqVec_Normalize(t15, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         d19 = xi_fpop(pnx_st, pnx_top);
         if ((int32_t)(loc_c - 2u) <= 0)
         {
@@ -161,7 +159,7 @@ L_102ad8cb: ;
             *out_ecx = t21;
             *out_edx = t22;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-            (SqVec_Normalize(ebx, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            (SqVec_Normalize(ebx, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t23 = in_ecx;
             t24 = machine_edx;
             d25 = xi_fpop(pnx_st, pnx_top);
@@ -188,7 +186,7 @@ L_102ad8cb: ;
         t31 = machine_edx;
         *out_edx = t31;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-        (SqVec_Normalize(t28, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SqVec_Normalize(t28, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t32 = machine_edx;
         d33 = xi_fpop(pnx_st, pnx_top);
         edx = t32;

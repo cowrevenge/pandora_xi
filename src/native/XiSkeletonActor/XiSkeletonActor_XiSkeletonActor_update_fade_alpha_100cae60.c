@@ -10,8 +10,6 @@ void XiSkeletonActor_XiSkeletonActor_update_fade_alpha(uint32_t pnx_entry, struc
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -109,7 +107,7 @@ E_100caee0:
     arg_0x4 = (uint32_t)(t7);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t8 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t9 = in_edx;
     d10 = xi_fpop(pnx_st, pnx_top);
     d11 = xi_fr(pnx_fcw, (double)arg_0x4 - d10);

@@ -21,8 +21,6 @@ void game_in_file_sqshDraw_b(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_eb
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -248,7 +246,7 @@ E_102b35d2:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-        (SqVec_Normalize(ebp, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SqVec_Normalize(ebp, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         d15 = xi_fpop(pnx_st, pnx_top);
@@ -285,7 +283,7 @@ E_102b35ef:
     t23 = machine_edx;
     *out_edx = t23;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-    t24 = (sqgxShapeBegin(0u, 0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, ebp, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t24 = (sqgxShapeBegin(0u, 0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, ebp, ebx, edi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t25 = machine_edx;
     *out_ecx = loc_8;
     *out_edx = t25;

@@ -29,8 +29,6 @@ void CApp_RunMainLoop_step_call_ImmGetVirtualKey(uint32_t pnx_entry, unsigned ch
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[144];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 104;
@@ -870,7 +868,7 @@ E_10001949:
         d81 = xi_fr(pnx_fcw, d79 / (double)(int32_t)arg_0x4);
         xi_fpush(pnx_st, pnx_top, d81);
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-        t82 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t82 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t82));
         t83 = xi_ld32(pnx_sp0 + (-4));
         t84 = t83 - xi_ld32(pnx_sp0 + (-12));
@@ -883,7 +881,7 @@ E_10001949:
         *out_edx = edi * 2u;
         d88 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-36)) * (double)arg_0x4) / (double)(int32_t)t87);
         xi_fpush(pnx_st, pnx_top, d88);
-        t89 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t89 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t90 = machine_edx;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t89));
         t91 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b8u)) - (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b4u));
@@ -892,7 +890,7 @@ E_10001949:
         t92 = (XI_GLOBAL(uint16_t, 0x106218b4u));
         d93 = xi_fr(pnx_fcw, (double)(int32_t)t91 * xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-40)) / (double)(int32_t)t80));
         xi_fpush(pnx_st, pnx_top, d93);
-        t94 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t94 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t95 = in_ecx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t94));
         t96 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218bau)) - (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x106218b6u));
@@ -901,7 +899,7 @@ E_10001949:
         t97 = (XI_GLOBAL(uint16_t, 0x106218b6u));
         d98 = xi_fr(pnx_fcw, (double)(int32_t)t96 * xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-36)) / (double)arg_0x4));
         xi_fpush(pnx_st, pnx_top, d98);
-        t99 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t99 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t100 = machine_edx;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t99));
         eax = t99;

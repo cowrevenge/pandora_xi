@@ -9,8 +9,6 @@ uint32_t DirectInput_ApplyRumble(uint32_t pnx_entry, unsigned char *self, uint32
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -191,12 +189,12 @@ E_10007d74:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-12)));
-    t6 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t6 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t11 = xi_ld32(self + (3512)) - (uint32_t)(int16_t)t10;
     t12 = xi_ld32(self + (3512));
     xi_st32(self + (3512), (uint32_t)(t11));
@@ -296,12 +294,12 @@ E_10007bb6:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-76)));
-    t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     d24 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d24);
-    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t25 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t26 = xi_ld32(self + (3512)) - (uint32_t)(int16_t)t25;
     t27 = xi_ld32(self + (3512));
     xi_st32(self + (3512), (uint32_t)(t26));
@@ -335,7 +333,7 @@ E_10007c29:
         d33 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, d32 + d32)));
         xi_fpush(pnx_st, pnx_top, d33);
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-        t34 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t34 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         eax = t34;
     }
     else

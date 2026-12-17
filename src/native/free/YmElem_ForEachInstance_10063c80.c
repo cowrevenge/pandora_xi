@@ -11,8 +11,6 @@
 uint32_t YmElem_ForEachInstance(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[2748];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 2708;
@@ -157,7 +155,7 @@ E_10063c98:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-2680), xi_ld32(pnx_sp0 + (-2640)));
 
-        t1 = CMoD3bElem_wraps_GetGlobalByte(eax, in_ecx, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+        t1 = CMoD3bElem_wraps_GetGlobalByte(eax, in_ecx, machine_edx, machine_edx, pnx_st, pnx_top, 0u, &pnx_callee_edx);
         t2 = in_ecx;
         t3 = machine_edx;
         d4 = xi_fpop(pnx_st, pnx_top);
@@ -187,7 +185,7 @@ E_10063cc5:
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (2640), xi_ld32(pnx_sp0 + (-2640)));
 
-        t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         eax = t8;
         loc_a50 = xi_ld32(pnx_sp0 + (-2640));
     }

@@ -6,8 +6,6 @@
 void CTkMouse_CTkMouse_SetMousePoint(struct CTkMouse *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -227,14 +225,14 @@ L_10124755: ;
                         *out_edx = edx;
                         xi_fpush(pnx_st, pnx_top, x1);
                         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-36)));
-                        t31 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                        t31 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                         t32 = in_ecx;
                         t33 = in_edx;
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(t31));
                         *out_edx = t33;
                         xi_fpush(pnx_st, pnx_top, x0);
                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
-                        t34 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                        t34 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                         t35 = in_edx;
                         xi_st32(pnx_sp0 + (-44), (uint32_t)(t34));
                         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));

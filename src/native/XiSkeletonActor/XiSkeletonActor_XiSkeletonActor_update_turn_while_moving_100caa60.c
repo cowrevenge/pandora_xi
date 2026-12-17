@@ -11,8 +11,6 @@ uint32_t XiSkeletonActor_XiSkeletonActor_update_turn_while_moving(uint32_t pnx_e
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -551,7 +549,7 @@ E_100cae05:
     t93 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t88) + (520))))(ebx, cow_f2bits((double)(float)d92));
     t94 = machine_edx;
     *out_edx = t94;
-    (XiSkeletonActor_XiSkeletonActor_update_fade_alpha(0u, XI_PTRP(struct XiSkeletonActor *, self), ebx, (uint32_t)(uintptr_t)(self), edx, esi, in_fswx, esi, ebx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (XiSkeletonActor_XiSkeletonActor_update_fade_alpha(0u, XI_PTRP(struct XiSkeletonActor *, self), ebx, (uint32_t)(uintptr_t)(self), edx, esi, in_fswx, esi, ebx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t95 = machine_edx;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
     t96 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));

@@ -31,8 +31,6 @@ void Zone_RenderEnvironment(uint32_t pnx_entry, unsigned char *self, uint32_t in
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[384];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 344;
@@ -1233,7 +1231,7 @@ E_1017bc80:
         xi_st32(pnx_sp0 + (-296), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-    t112 = (uint32_t)(uintptr_t)((XiZone_fn_10188b70(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x391e8u), 0u, (XI_GLOBAL(uint32_t, 0x1065cb04u)), edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
+    t112 = (uint32_t)(uintptr_t)((XiZone_fn_10188b70(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x391e8u), 0u, (XI_GLOBAL(uint32_t, 0x1065cb04u)), edi, edx, esi, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u));
         eax = t112;
 E_1017bcb8:
         xi_st32(pnx_sp0 + (-292), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u));
@@ -1241,7 +1239,7 @@ E_1017bcb8:
         xi_st32(pnx_sp0 + (-296), (uint32_t)(t113));
         *out_edx = t113;
         xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-        KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t113, (uint32_t)(uintptr_t)(self + 0x39180u), 0u, 0u, 0u, edi, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx);
+        KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t113, (uint32_t)(uintptr_t)(self + 0x39180u), 0u, 0u, 0u, edi, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx);
         t114 = in_edx;
         edx = t114;
 E_1017bccb:
@@ -1256,7 +1254,7 @@ E_1017bcf1:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-    t119 = KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), loc_128, loc_124, 0u, 0u, 0u, edi, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx);
+    t119 = KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), loc_128, loc_124, 0u, 0u, 0u, edi, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx);
     t120 = in_edx;
     eax = t119;
     edx = t120;
@@ -1305,7 +1303,7 @@ E_1017bd59:
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
         xi_st32(pnx_sp0 + (-292), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
         xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-        Light_ApplyTimeOfDayTint(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), (uint32_t)(uintptr_t)(pnx_sp0 + (-104)), (XI_GLOBAL(uint32_t, 0x1045666cu)), in_fswx, (uint32_t)(uintptr_t)(pnx_sp0 + (-104)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
+        Light_ApplyTimeOfDayTint(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), (uint32_t)(uintptr_t)(pnx_sp0 + (-104)), (XI_GLOBAL(uint32_t, 0x1045666cu)), in_fswx, (uint32_t)(uintptr_t)(pnx_sp0 + (-104)), pnx_st, pnx_top, 0u, &pnx_callee_eax);
 E_1017bdca:
         t126 = xi_ld32(pnx_sp0 + (-100));
         t127 = xi_ld32(pnx_sp0 + (-96));
@@ -1316,7 +1314,7 @@ E_1017bdca:
         xi_st32(self + (234716), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-292), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x394e0u));
         xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-        (KO_MapLocation_setup_ambient_float(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)(self + 0x394e0u), eax, (XI_GLOBAL(uint32_t, 0x1065cb04u)), in_fswx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax), 0u);
+        (KO_MapLocation_setup_ambient_float(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)(self + 0x394e0u), eax, (XI_GLOBAL(uint32_t, 0x1065cb04u)), in_fswx, pnx_st, pnx_top, 0u, &pnx_callee_eax), 0u);
 E_1017be09:
         t129 = xi_ld32(self + (234072));
         d130 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (234072)) - (double)xi_ldf32(self + (234076)));
@@ -1410,7 +1408,7 @@ E_1017bf2e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-    t147 = XiZone_fn_1018b8f0(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u, esi, 0u, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t147 = XiZone_fn_1018b8f0(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u, esi, 0u, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t148 = in_edx;
     d149 = xi_fpop(pnx_st, pnx_top);
     eax = t147;
@@ -1421,7 +1419,7 @@ E_1017bf3a:
     xi_st32(pnx_sp0 + (-292), (uint32_t)(0u));
     xi_stf32(self + (234532), (float)((float)xi_fr(pnx_fcw, x0 * x0)));
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-    Env_FogDistanceFactor(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u, 0u, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    Env_FogDistanceFactor(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u, 0u, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     d150 = xi_fpop(pnx_st, pnx_top);
     x0 = d150;
 E_1017bf58:
@@ -1443,7 +1441,7 @@ E_1017bf58:
     xi_st32(pnx_sp0 + (-312), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38e5cu));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-    (ZoneMap_BuildPerspective((uint32_t)(uintptr_t)(self + 0x38e5cu), t154, t153, cow_f2bits(d156), 0x3e4ccccdu, t151, t153, cow_f2bits(d156), 0x3e4ccccdu, t151, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (ZoneMap_BuildPerspective((uint32_t)(uintptr_t)(self + 0x38e5cu), t154, t153, cow_f2bits(d156), 0x3e4ccccdu, t151, t153, cow_f2bits(d156), 0x3e4ccccdu, t151, pnx_st, pnx_top, 0u), 0u);
     t157 = in_ecx;
     ecx = t157;
 E_1017bfb9:
@@ -1705,7 +1703,7 @@ E_1017c33d:
 E_1017c358:
                         xi_st32(pnx_sp0 + (-300), (uint32_t)(loc_104));
                         xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-                        (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                        (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                         loc_104 = xi_ld32(pnx_sp0 + (-260));
                         loc_10c = xi_ld32(pnx_sp0 + (-268));
                     }
@@ -1717,7 +1715,7 @@ E_1017c34c:
                         xi_st32(pnx_sp0 + (-300), (uint32_t)(loc_104));
                         *out_ebx = 0u;
                         xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-                        (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, edi, esi, loc_104, loc_128, loc_124, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                        (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, edi, esi, loc_104, loc_128, loc_124, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_1017c356:
                         loc_104 = xi_ld32(pnx_sp0 + (-260));
                         loc_10c = xi_ld32(pnx_sp0 + (-268));
@@ -1776,7 +1774,7 @@ E_1017c4c0:
             xi_st32(pnx_sp0 + (-300), (uint32_t)(t193));
             *out_edx = t192;
             xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-            (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t193, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t192, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t193, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t192, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t194 = in_edx;
             edx = t194;
 E_1017c4d2:
@@ -1811,7 +1809,7 @@ E_1017c49a:
             *out_ebx = 0u;
             *out_edx = t189;
             xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-            (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t190, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t189, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, edi, esi, t190, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), t189, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t190, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t189, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, edi, esi, t190, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), t189, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t191 = in_edx;
             edx = t191;
 E_1017c4ac:
@@ -2226,7 +2224,7 @@ E_1017c438:
 E_1017c453:
                     xi_st32(pnx_sp0 + (-300), (uint32_t)(loc_104));
                     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-                    (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                    (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     loc_104 = xi_ld32(pnx_sp0 + (-260));
                     loc_10c = xi_ld32(pnx_sp0 + (-268));
                 }
@@ -2239,7 +2237,7 @@ E_1017c445:
                     xi_st32(pnx_sp0 + (-300), (uint32_t)(loc_104));
                     *out_ebx = 0u;
                     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-                    (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, edi, esi, loc_104, loc_128, loc_124, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                    (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, loc_128, loc_124, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, edi, esi, loc_104, loc_128, loc_124, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_1017c451:
                     loc_104 = xi_ld32(pnx_sp0 + (-260));
                     loc_10c = xi_ld32(pnx_sp0 + (-268));

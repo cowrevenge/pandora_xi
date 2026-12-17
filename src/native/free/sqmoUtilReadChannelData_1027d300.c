@@ -10,8 +10,6 @@ void sqmoUtilReadChannelData(unsigned char *self, uint32_t arg4, uint32_t arg3, 
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[180];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 140;
@@ -149,7 +147,7 @@ L_1027d373: ;
         xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
         xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-100)));
-        t12 = StAvatar_UpdateCameraFollow_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), &pnx_callee_st, &pnx_callee_top, 0u);
+        t12 = StAvatar_UpdateCameraFollow_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), pnx_st, pnx_top, 0u);
         d13 = xi_fpop(pnx_st, pnx_top);
         if (d13 < (double)(XI_GLOBAL(float, 0x103295d8u)))
         {

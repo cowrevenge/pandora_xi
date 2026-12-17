@@ -21,8 +21,6 @@ void EventTimerMenuSubA_OnDrawPrimitive_step_ntGameTimeDiff(uint32_t pnx_entry, 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[192];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 152;
@@ -215,7 +213,7 @@ E_1012c721:
 E_1012c734:
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-                t26 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+                t26 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
                 t27 = in_ecx;
                 d28 = xi_fpop(pnx_st, pnx_top);
                 t29 = xi_ld32(self + (32));
@@ -223,7 +221,7 @@ E_1012c734:
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t30));
                 d31 = xi_fr(pnx_fcw, (double)(int32_t)t30 - xi_fr(pnx_fcw, d28 * (double)(XI_GLOBAL(float, 0x1032a3e8u))));
                 xi_fpush(pnx_st, pnx_top, d31);
-                t32 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t32 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t33 = ((t32 ^ t29) & 0x1ffu) ^ t29;
                 t34 = xi_ld32(pnx_sp0 + (-76));
                 xi_st32(self + (32), (uint32_t)(t33));
@@ -260,7 +258,7 @@ E_1012c780:
         t37 = (uint32_t)(int16_t)arg2 - 0x10u;
         xi_st32(pnx_sp0 + (-120), (uint32_t)(t37));
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-        draw_string_right(0u, XI_CAST(unsigned char *, loc_44), t37, loc_44, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), t36, 1u, 0x3f800000u, 0x3f800000u, ebx, loc_44, edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, ebp, ebx, edi, in_esi, t37, loc_44, t36, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        draw_string_right(0u, XI_CAST(unsigned char *, loc_44), t37, loc_44, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), t36, 1u, 0x3f800000u, 0x3f800000u, ebx, loc_44, edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, ebp, ebx, edi, in_esi, t37, loc_44, t36, 0x3f800000u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (xi_ld32(self + (40)) != 0u)
         {
             ecx = xi_ld32(self + (40));

@@ -33,8 +33,6 @@ void CTkPost_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df,
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -133,13 +131,13 @@ E_1014cb7b:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t1 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         d4 = xi_fpop(pnx_st, pnx_top);
         *out_edx = t3;
         xi_fpush(pnx_st, pnx_top, d4);
-        t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t6 = machine_edx;
         xi_st32(self + (28), (uint32_t)(xi_ld32(self + (28)) - t5));
         eax = t5;
@@ -228,7 +226,7 @@ E_1014cbbd:
                 *out_ebx = ebx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, in_df, eax, in_ebp, ebx, ecx, edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, in_esi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, in_df, eax, in_ebp, ebx, ecx, edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, in_esi, eax, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t9 = machine_edx;
                 edx = t9;
             }

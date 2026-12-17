@@ -18,8 +18,6 @@ uint32_t StChannel_RegisterItem(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -106,7 +104,7 @@ E_102510ae:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t3 = mdlChannelRegister(t2, eax, ecx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t3 = mdlChannelRegister(t2, eax, ecx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = in_ecx;
     t5 = machine_edx;
     eax = t3;
@@ -193,7 +191,7 @@ E_1025114f:
             xi_st32(XI_PTR(unsigned char *, edi) + (172), (uint32_t)(t23));
             xi_fpush(pnx_st, pnx_top, d24);
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t25 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             eax = t25;
 E_10251168:
             xi_st32(XI_PTR(unsigned char *, edi) + (152), (uint32_t)(eax * 2u));

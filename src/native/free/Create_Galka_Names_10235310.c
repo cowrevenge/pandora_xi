@@ -10,8 +10,6 @@ void Create_Galka_Names(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -157,7 +155,7 @@ E_1023538d:
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, 0.69314718055994531 * log2((double)(int32_t)arg_0x4)) * (XI_GLOBAL(double, 0x1033c810u)));
     xi_fpush(pnx_st, pnx_top, d12);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t13 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t14 = in_ecx;
     t15 = machine_edx;
     if ((int32_t)t13 < 0)

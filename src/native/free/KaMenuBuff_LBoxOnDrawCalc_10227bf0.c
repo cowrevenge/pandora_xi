@@ -24,8 +24,6 @@ void KaMenuBuff_LBoxOnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -496,7 +494,7 @@ E_10227e4c:
     xi_stf32(self + (648), (float)((float)d44));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t45 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t45 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t46 = machine_edx;
     d47 = xi_fpop(pnx_st, pnx_top);
     d48 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (652)) - d47);

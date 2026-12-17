@@ -5,8 +5,6 @@
 
 uint32_t fFMOD(uint32_t pnx_entry, unsigned char *self, uint32_t in_c0, uint32_t in_c1, uint32_t in_c2, uint32_t in_c3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_c2, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -66,7 +64,7 @@ E_10313913:
     xi_fpush(pnx_st, pnx_top, x1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t2 = free_adj_fprem_1031e9ec(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, pnx_fcw);
+    t2 = free_adj_fprem_1031e9ec(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, pnx_st, pnx_top, pnx_fcw);
     t3 = in_ecx;
     t4 = machine_edx;
     d5 = xi_fpop(pnx_st, pnx_top);

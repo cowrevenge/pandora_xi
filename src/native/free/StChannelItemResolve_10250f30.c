@@ -17,8 +17,6 @@ uint32_t StChannelItemResolve(uint32_t pnx_entry, unsigned char *self, uint32_t 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -131,7 +129,7 @@ L_10250f7a: ;
 E_10250f7a:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t6 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t7 = machine_edx;
     eax = t6;
     edx = t7;
@@ -170,7 +168,7 @@ E_10250f9a:
 E_10250fab:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t18 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t19 = in_ecx;
     t20 = machine_edx;
     eax = t18;
@@ -220,7 +218,7 @@ E_10251000:
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t29));
     *out_ecx = t28;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    SqgxVertexShaderRelease_GetFloat20(t28, &pnx_callee_st, &pnx_callee_top, 0u);
+    SqgxVertexShaderRelease_GetFloat20(t28, pnx_st, pnx_top, 0u);
     t30 = in_ecx;
     d31 = xi_fpop(pnx_st, pnx_top);
     ecx = t30;
@@ -239,7 +237,7 @@ E_10251022:
 E_10251029:
     t32 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    SqgxVertexShaderRelease_GetFloat20(t32, &pnx_callee_st, &pnx_callee_top, 0u);
+    SqgxVertexShaderRelease_GetFloat20(t32, pnx_st, pnx_top, 0u);
     d33 = xi_fpop(pnx_st, pnx_top);
     x0 = d33;
 E_10251032:

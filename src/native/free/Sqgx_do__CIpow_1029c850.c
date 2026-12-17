@@ -8,8 +8,6 @@ uint32_t Sqgx_do__CIpow(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, 
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -75,7 +73,7 @@ E_1029c850:
     d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_as_f32(arg_0xc));
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2;
@@ -135,7 +133,7 @@ E_1029c909:
                 d17 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x10329a20u)));
                 xi_fpush(pnx_st, pnx_top, d17);
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-36)));
-                t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t18 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t19 = machine_edx;
                 eax = t18;
                 edx = t19;

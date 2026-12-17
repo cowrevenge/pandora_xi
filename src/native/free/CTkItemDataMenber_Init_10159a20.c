@@ -11,8 +11,6 @@ void CTkItemDataMenber_Init(unsigned char *self, uint32_t in_eax, uint32_t in_ec
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -105,13 +103,13 @@ double d16;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t13 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t13 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     d16 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t15;
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(int16_t)t17));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0xc4u));

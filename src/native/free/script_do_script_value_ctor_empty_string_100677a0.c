@@ -23,8 +23,6 @@ void script_do_script_value_ctor_empty_string(uint32_t pnx_entry, unsigned char 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1928];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1888;
@@ -303,7 +301,7 @@ E_1006786a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1832), xi_ld32(pnx_sp0 + (-1840)));
-    t18 = script_define_get_float(XI_CAST(unsigned char *, esi), &pnx_callee_st, &pnx_callee_top, 0u);
+    t18 = script_define_get_float(XI_CAST(unsigned char *, esi), pnx_st, pnx_top, 0u);
     t19 = machine_edx;
     d20 = xi_fpop(pnx_st, pnx_top);
     xi_stf64(pnx_sp0 + (-1848), (double)(d20));

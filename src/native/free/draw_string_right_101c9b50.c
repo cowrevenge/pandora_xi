@@ -14,8 +14,6 @@ uint32_t draw_string_right(uint32_t pnx_entry, unsigned char *self, uint32_t arg
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -281,10 +279,10 @@ E_101c9cde:
                 d17 = (double)arg_0x4;
                 xi_fpush(pnx_st, pnx_top, d17);
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-48)));
-                t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t18 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t19 = in_edx;
                 xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-20)));
-                t20 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), t18, t15, arg6, ebp, ebx, 0u, 0u, 0u, ebp, ebx, esi, edi, edx, esi, in_fswx, ebp, ebx, edi, edx, esi, arg6, ebp, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                t20 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), t18, t15, arg6, ebp, ebx, 0u, 0u, 0u, ebp, ebx, esi, edi, edx, esi, in_fswx, ebp, ebx, edi, edx, esi, arg6, ebp, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t21 = in_ecx;
                 eax = t20;
                 ecx = t21;
@@ -305,7 +303,7 @@ E_101c9d31:
     d22 = xi_fr(pnx_fcw, (double)arg_0x4 + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d22);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    t23 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t23 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     esi = t23;
 L_101c9d42: ;
 E_101c9d42:

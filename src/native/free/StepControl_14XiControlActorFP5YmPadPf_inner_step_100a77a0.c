@@ -6,8 +6,6 @@
 uint32_t StepControl_14XiControlActorFP5YmPadPf_inner_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -78,7 +76,7 @@ L_100a786c: ;
     d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, atan2(x1, x0)) + (double)(XI_GLOBAL(float, 0x1032df98u))) * (double)(XI_GLOBAL(float, 0x1032df94u))) + (double)(XI_GLOBAL(float, 0x1032b088u))) * (double)(XI_GLOBAL(float, 0x1032a1acu)));
     xi_fpush(pnx_st, pnx_top, d4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(t5 & 0xfu) * (double)(XI_GLOBAL(float, 0x1032a9f0u))) * (double)(XI_GLOBAL(float, 0x1032df90u))) - (double)(XI_GLOBAL(float, 0x1032df98u)));
     xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)xi_fr(pnx_fcw, cos(d6))));
     xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (float)((float)xi_fr(pnx_fcw, sin(d6))));

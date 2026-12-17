@@ -13,8 +13,6 @@ uint32_t FontGlyphRenderer_cache_glyph_tile(unsigned char *self, uint32_t arg2, 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -239,7 +237,7 @@ L_1025d10c: ;
         *out_edx = t47;
         d49 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)xi_ldf32(self + (12)));
         xi_fpush(pnx_st, pnx_top, d49);
-        t50 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t50 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t51 = in_edx;
         t52 = xi_ld32(pnx_sp0 + (-56));
         arg_0x4 = (uint32_t)(t33 + t50);

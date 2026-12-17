@@ -7,8 +7,6 @@
 uint32_t free_fFEXP_1031ad51(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -52,7 +50,7 @@ E_1031ad51:
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
     xi_fpush(pnx_st, pnx_top, d1);
 
-    t2 = fn_1031ae9e(0u, XI_CAST(unsigned char *, in_ecx), in_eax, in_ebp, in_ecx, in_edx, in_fswx, in_eax, in_ebp, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t2 = fn_1031ae9e(0u, XI_CAST(unsigned char *, in_ecx), in_eax, in_ebp, in_ecx, in_edx, in_fswx, in_eax, in_ebp, in_edx, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     d5 = xi_fpop(pnx_st, pnx_top);
@@ -83,7 +81,7 @@ E_1031ad7f:
             xi_fpush(pnx_st, pnx_top, 1.0);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-            t9 = free_safe_fdivr_1031e7d1(eax, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+            t9 = free_safe_fdivr_1031e7d1(eax, machine_edx, machine_edx, pnx_st, pnx_top, 0u, &pnx_callee_edx);
             t10 = in_ecx;
             t11 = machine_edx;
             d12 = xi_fpop(pnx_st, pnx_top);

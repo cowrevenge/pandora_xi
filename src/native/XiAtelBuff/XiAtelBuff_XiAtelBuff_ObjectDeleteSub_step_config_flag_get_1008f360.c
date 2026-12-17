@@ -16,8 +16,6 @@ void XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get(uint32_t pnx_ent
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -116,7 +114,7 @@ E_1008f385:
                 eax = ((self->field_0x134) >> 0x15u & 0xfu) - 2u;
 E_1008f39a:
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-                XiAtelBuff_fn_1009aec0(XI_PTRP(struct XiAtelBuff *, self), &pnx_callee_st, &pnx_callee_top, 0u);
+                XiAtelBuff_fn_1009aec0(XI_PTRP(struct XiAtelBuff *, self), pnx_st, pnx_top, 0u);
                 d3 = xi_fpop(pnx_st, pnx_top);
                 t4 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
                 t5 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (8));

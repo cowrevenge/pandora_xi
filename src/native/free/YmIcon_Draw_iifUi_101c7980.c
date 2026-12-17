@@ -6,8 +6,6 @@
 uint32_t YmIcon_Draw_iifUi(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -71,7 +69,7 @@ L_101c79bb: ;
     d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10337d24u))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = in_edx;
     if ((int32_t)t5 <= 255)
@@ -97,7 +95,7 @@ L_101c79bb: ;
     d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)loc_4 * (double)(XI_GLOBAL(float, 0x10337d24u))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d8);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t9 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t10 = in_ecx;
     t11 = in_edx;
     if ((int32_t)t9 <= 255)
@@ -117,7 +115,7 @@ L_101c79bb: ;
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)loc_8 * (double)(XI_GLOBAL(float, 0x10337d24u))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d12);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t13 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     if ((int32_t)t13 <= 255)
     {
         eax = t13;

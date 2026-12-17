@@ -18,8 +18,6 @@ void bgm_stream_stop_and_free(uint32_t pnx_entry, unsigned char *self, uint32_t 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -655,7 +653,7 @@ E_1024b342:
         d75 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, ebx) + (24)) * (double)(XI_GLOBAL(float, 0x106690ecu)));
         xi_fpush(pnx_st, pnx_top, d75);
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t76 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t76 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         xi_st32(XI_PTR(unsigned char *, ebp) + (152), (uint32_t)(t76));
         xi_st32(XI_PTR(unsigned char *, ebp) + (136), (uint32_t)(t76));
         xi_st32(XI_PTR(unsigned char *, ebp) + (176), (uint32_t)(t76));

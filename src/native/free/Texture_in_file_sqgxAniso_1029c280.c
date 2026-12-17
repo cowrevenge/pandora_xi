@@ -14,8 +14,6 @@ uint32_t Texture_in_file_sqgxAniso(uint32_t pnx_entry, unsigned char *self, uint
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1144];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1104;
@@ -134,7 +132,7 @@ E_1029c2a5:
     xi_fpush(pnx_st, pnx_top, loc_418_f);
     xi_st32(pnx_sp0 + (-1076), xi_ld32(pnx_sp0 + (-1056)));
 
-    t4 = free_CIpow_10312cd0(eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
+    t4 = free_CIpow_10312cd0(eax, pnx_st, pnx_top, 0u, &pnx_callee_eax);
     t5 = in_ecx;
     t6 = machine_edx;
     d7 = xi_fpop(pnx_st, pnx_top);
@@ -236,7 +234,7 @@ E_1029c36a:
     xi_fpush(pnx_st, pnx_top, d14);
     xi_st32(pnx_sp0 + (1056), xi_ld32(pnx_sp0 + (-1064)));
 
-    t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t16 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t17 = in_ecx;
     t18 = machine_edx;
     (*pnx_top) = ((*pnx_top) + 3u) & 7u;
@@ -254,7 +252,7 @@ E_1029c37d:
     xi_fpush(pnx_st, pnx_top, d20);
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
 
-    t21 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t21 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t22 = in_ecx;
     t23 = machine_edx;
     (*pnx_top) = ((*pnx_top) + 3u) & 7u;
@@ -286,7 +284,7 @@ E_1029c3b8:
     xi_fpush(pnx_st, pnx_top, d24);
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
 
-    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t25 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t26 = in_ecx;
     t27 = machine_edx;
     (*pnx_top) = ((*pnx_top) + 3u) & 7u;
@@ -315,7 +313,7 @@ E_1029c3df:
     xi_fpush(pnx_st, pnx_top, d28);
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
 
-    t29 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t29 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     eax = t29;
 E_1029c3f0:

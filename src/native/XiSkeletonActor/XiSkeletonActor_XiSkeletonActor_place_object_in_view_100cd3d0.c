@@ -8,8 +8,6 @@ uint32_t XiSkeletonActor_XiSkeletonActor_place_object_in_view(uint32_t pnx_entry
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -68,7 +66,7 @@ E_100cd401:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-    t6 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t6 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     t7 = in_edx;
     eax = t6;
     edx = t7;

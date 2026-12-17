@@ -8,8 +8,6 @@
 void ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[164];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 124;
@@ -103,7 +101,7 @@ E_1006406d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
-    t11 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t11 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     d14 = xi_fpop(pnx_st, pnx_top);
@@ -112,14 +110,14 @@ E_1006406d:
     *out_ecx = t12;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-84)));
-    t15 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t15 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t16 = in_ecx;
     t17 = machine_edx;
     d18 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(pnx_sp0 + (-68), (float)((float)(double)(float)d18));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
-    Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d19 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(pnx_sp0 + (-60), (float)((float)(double)(float)d19));
     t20 = xi_ld32(pnx_sp0 + (-68));

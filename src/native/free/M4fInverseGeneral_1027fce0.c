@@ -6,8 +6,6 @@
 
 uint32_t M4fInverseGeneral(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[272];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 232;
@@ -111,7 +109,7 @@ double d19;
     t18 = in_edx;
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-152)));
-    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), pnx_st, pnx_top, 0u);
     d19 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-160), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (-164), (uint32_t)(t16));
@@ -136,7 +134,7 @@ double d19;
     t26 = in_edx;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-112)));
-    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), pnx_st, pnx_top, 0u);
     d27 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-120), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t16));
@@ -164,7 +162,7 @@ double d19;
     t36 = in_edx;
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-156)));
-    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), pnx_st, pnx_top, 0u);
     d37 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-164), (uint32_t)(t11));
     t38 = xi_ld32(pnx_sp0 + (-96));
@@ -189,7 +187,7 @@ double d19;
     t44 = in_edx;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-112)));
-    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), pnx_st, pnx_top, 0u);
     d45 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)arg_0x4 - xi_fr(pnx_fcw, d45 * (double)xi_ldf32(pnx_sp0 + (-40)))));
     return 0u;

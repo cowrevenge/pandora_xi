@@ -26,8 +26,6 @@ uint32_t XiEvent_StepTimedMessage(uint32_t pnx_entry, unsigned char *self, uint3
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1672];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1632;
@@ -368,13 +366,13 @@ E_100c3558:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1580), xi_ld32(pnx_sp0 + (-1580)));
-    t24 = CTkInputCtrl_fn_10014cf0(t23, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t24 = CTkInputCtrl_fn_10014cf0(t23, 0u, pnx_st, pnx_top, 0u);
     t25 = in_ecx;
     t26 = in_edx;
     d27 = xi_fpop(pnx_st, pnx_top);
     d28 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-1568)) - d27);
     xi_fpush(pnx_st, pnx_top, d28);
-    t29 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t29 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     xi_st16(self + (88), (uint16_t)((uint16_t)t29));
     if ((int16_t)t29 > 0)
     {
@@ -432,14 +430,14 @@ E_100c35d9:
     *out_ecx = t32;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1580), xi_ld32(pnx_sp0 + (-1580)));
-    t33 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t33 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t34 = in_ecx;
     t35 = in_edx;
     d36 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t35;
     d37 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-1568)) - d36);
     xi_fpush(pnx_st, pnx_top, d37);
-    t38 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t38 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t39 = in_edx;
     xi_st16(self + (88), (uint16_t)((uint16_t)t38));
     if ((int16_t)t38 > 0) goto L_100c35a9;

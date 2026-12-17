@@ -10,8 +10,6 @@ uint32_t Font_DrawString(uint32_t pnx_entry, unsigned char *self, uint32_t arg1,
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[244];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 204;
@@ -97,7 +95,7 @@ E_10038720:
     d1 = (double)arg_0x8;
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (-176), xi_ld32(pnx_sp0 + (-152)));
-    t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2;
@@ -110,7 +108,7 @@ E_10038735:
     d5 = (double)arg_0xc;
     xi_fpush(pnx_st, pnx_top, d5);
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-152)));
-    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = machine_edx;
     ecx = t7;
@@ -148,7 +146,7 @@ E_100388e5:
             d33 = xi_fr(pnx_fcw, (double)(int32_t)loc_80 + (double)(XI_GLOBAL(float, 0x1032a1acu)));
             xi_fpush(pnx_st, pnx_top, d33);
             xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-156)));
-            t34 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t34 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t35 = in_ecx;
             t36 = machine_edx;
             eax = t34;
@@ -250,7 +248,7 @@ E_10038898:
             d24 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-120)) * (double)arg_0x10) + (double)xi_ldf32(pnx_sp0 + (-140)));
             xi_fpush(pnx_st, pnx_top, d24);
             xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-            t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t25 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t26 = machine_edx;
             eax = t25;
             edx = t26;

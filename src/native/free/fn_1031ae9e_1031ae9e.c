@@ -5,8 +5,6 @@
 
 uint32_t fn_1031ae9e(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,6 +37,6 @@ E_1031aebb:
 L_1001031ae50: ;
 E_1001031ae50:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(fn_1031ae50(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_ebp, (uint32_t)(uintptr_t)(self), in_edx, in_fswx, in_ebp, in_edx, &pnx_callee_st, &pnx_callee_top, 0u));
+    return (uint32_t)(uintptr_t)(fn_1031ae50(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_ebp, (uint32_t)(uintptr_t)(self), in_edx, in_fswx, in_ebp, in_edx, pnx_st, pnx_top, 0u));
     return 0u;
 }

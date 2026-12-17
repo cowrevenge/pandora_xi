@@ -11,8 +11,6 @@ void SqinSkin_do_sqTimerNow(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -80,7 +78,7 @@ E_1029a9d0:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-72)));
-    t1 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t1 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -226,7 +224,7 @@ E_1029aa71:
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-                        t11 = (SqVec_Normalize(esi, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                        t11 = (SqVec_Normalize(esi, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                         t12 = in_ecx;
                         t13 = machine_edx;
                         d14 = xi_fpop(pnx_st, pnx_top);
@@ -247,7 +245,7 @@ E_1029aa77:
 E_1029aa82:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-            t15 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+            t15 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t16 = machine_edx;
             eax = t15;
             edx = t16;

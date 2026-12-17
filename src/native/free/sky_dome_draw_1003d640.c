@@ -16,8 +16,6 @@ void sky_dome_draw(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -158,7 +156,7 @@ E_1003d66f:
         d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (-4))) * (double)(XI_GLOBAL(float, 0x1032aba8u)));
         xi_fpush(pnx_st, pnx_top, d3);
         xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-76)));
-        t4 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t4 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t5 = machine_edx;
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t4));
         if (t4 != 0u)
@@ -207,14 +205,14 @@ E_1003d6b5:
             xi_stf32(pnx_sp0 + (-36), (float)((float)(double)(float)d13));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-            t14 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), cow_f2bits((double)(float)d8), edx, 0u, edx, cow_f2bits((double)(float)d8), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            t14 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), cow_f2bits((double)(float)d8), edx, 0u, edx, cow_f2bits((double)(float)d8), pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t15 = arg_0x8;
             xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (0))));
             xi_st32(pnx_sp0 + (-80), (uint32_t)(t15));
             xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
             *out_edx = t15;
-            t16 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t15, edx, 0u, edx, t15, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            t16 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t15, edx, 0u, edx, t15, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t17 = machine_edx;
             xi_st32(pnx_sp0 + (-80), (uint32_t)(t16));
             *out_ebx = ebx;
@@ -222,7 +220,7 @@ E_1003d6b5:
             t19 = xi_ld32(pnx_sp0 + (-52));
             xi_st32(pnx_sp0 + (-80), (uint32_t)(t19));
             xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-            t20 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), t19, edx, 0u, edx, t19, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            t20 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), t19, edx, 0u, edx, t19, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t21 = arg_0x14;
             xi_st32(pnx_sp0 + (-80), (uint32_t)(t21));
             xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
@@ -230,7 +228,7 @@ E_1003d6b5:
             *out_eax = xi_ld32(XI_PTR(unsigned char *, t20) + (0));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
             t22 = xi_ld32(XI_PTR(unsigned char *, t20) + (0));
-            t23 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), t21, edx, 0u, edx, t21, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            t23 = (SkyDome_ScaleColorBytes(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), t21, edx, 0u, edx, t21, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t24 = machine_edx;
             xi_st32(pnx_sp0 + (-80), (uint32_t)(t23));
             *out_ebx = ebx;

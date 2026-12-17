@@ -11,8 +11,6 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine_a(uint32_t pnx_entry, ui
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -73,7 +71,7 @@ E_102b527d:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    t5 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, in_ecx), t4, t3, t2, t1, 0u, machine_edx, esi, 0u, machine_edx, t4, t3, t2, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t5 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, in_ecx), t4, t3, t2, t1, 0u, machine_edx, esi, 0u, machine_edx, t4, t3, t2, t1, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = machine_edx;
     d7 = xi_fpop(pnx_st, pnx_top);
     eax = t5;
@@ -113,7 +111,7 @@ E_102b52ba:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t12));
     *out_edx = t10;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, in_ecx), t12, t11, t10, t8, 0u, machine_edx, esi, 0u, machine_edx, t12, t11, t10, t8, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t13 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, in_ecx), t12, t11, t10, t8, 0u, machine_edx, esi, 0u, machine_edx, t12, t11, t10, t8, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t14 = machine_edx;
     d15 = xi_fpop(pnx_st, pnx_top);
     eax = t13;

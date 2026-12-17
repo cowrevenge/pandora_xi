@@ -12,8 +12,6 @@ void game_in_file_sqshIndex_shared_step(unsigned char *self, uint32_t arg4, uint
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -73,7 +71,7 @@ double d1;
     *out_edx = in_edx;
     xi_fpush(pnx_st, pnx_top, x1);
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-24)));
-    t4 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t4 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     d7 = (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (20));
@@ -98,7 +96,7 @@ double d1;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x1);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t9 = in_ecx;
     t10 = machine_edx;
     d11 = (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (24));
@@ -121,7 +119,7 @@ double d1;
     }
     xi_fpush(pnx_st, pnx_top, x1);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     d13 = (XI_GLOBAL(double, 0x1032a108u));
     arg_0x4 = (uint32_t)(t12);
     if ((xi_fsw(x0, d13, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)

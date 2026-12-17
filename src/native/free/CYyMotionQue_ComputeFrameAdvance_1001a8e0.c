@@ -10,8 +10,6 @@ void CYyMotionQue_ComputeFrameAdvance(uint32_t pnx_entry, unsigned char *self, u
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -264,7 +262,7 @@ E_1001a9ed:
     *out_eax = arg2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t27 = (uint32_t)(uintptr_t)((KzQue_Kill((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_st, &pnx_callee_top, 0u), 0u));
+    t27 = (uint32_t)(uintptr_t)((KzQue_Kill((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), pnx_st, pnx_top, 0u), 0u));
     t28 = machine_edx;
     eax = t27;
     edx = t28;
@@ -280,7 +278,7 @@ L_1001a9ab: ;
 E_1001a9ab:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t22 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t22 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t23 = machine_edx;
     d24 = xi_fpop(pnx_st, pnx_top);
     eax = t22;
@@ -391,7 +389,7 @@ E_1001aaa8:
 E_1001aab8:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (KzQue_Kill((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (KzQue_Kill((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_st, pnx_top, 0u), 0u);
     t40 = machine_edx;
     edx = t40;
 E_1001aabf:

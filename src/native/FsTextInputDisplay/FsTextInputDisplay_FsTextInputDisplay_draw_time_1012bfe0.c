@@ -13,8 +13,6 @@ void FsTextInputDisplay_FsTextInputDisplay_draw_time(struct FsTextInputDisplay *
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +26,7 @@ double d1;
     *out_edx = in_edx;
     d1 = xi_fr(pnx_fcw, (double)(self->field_0x18) * (double)(XI_GLOBAL(float, 0x1032b160u)));
     xi_fpush(pnx_st, pnx_top, d1);
-    t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     *out_edx = t4;
@@ -36,6 +34,6 @@ double d1;
     t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c93c0u)(t2, 0x80808080u, 1u);
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    draw_string_right(0u, XI_CAST(unsigned char *, arg1 + 0x69u), arg1 + 0x69u, arg2 + 9u, t5, 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, arg1 + 0x69u, in_edi, in_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, in_ebp, in_ebx, in_edi, in_esi, arg1 + 0x69u, arg2 + 9u, 0x80808080u, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    draw_string_right(0u, XI_CAST(unsigned char *, arg1 + 0x69u), arg1 + 0x69u, arg2 + 9u, t5, 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, arg1 + 0x69u, in_edi, in_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, in_ebp, in_ebx, in_edi, in_esi, arg1 + 0x69u, arg2 + 9u, 0x80808080u, 0x3f800000u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return;
 }

@@ -19,8 +19,6 @@ uint32_t CYySoundElem_UpdateTimerAndPosition(uint32_t pnx_entry, unsigned char *
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -268,7 +266,7 @@ E_10036625:
     d23 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-32)) * (double)(XI_GLOBAL(float, 0x10351704u)));
     xi_fpush(pnx_st, pnx_top, d23);
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t24 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t24));
     if (xi_ld32(self + (480)) != 0u)
@@ -286,7 +284,7 @@ E_10036642:
         xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        (YmSoundElem_YmSoundElem_set_volume_scaled((struct YmSoundElem *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(self), machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        (YmSoundElem_YmSoundElem_set_volume_scaled((struct YmSoundElem *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(self), machine_edx, pnx_st, pnx_top, 0u), 0u);
         t26 = machine_edx;
         edx = t26;
         loc_20 = xi_ld32(pnx_sp0 + (-32));
@@ -301,7 +299,7 @@ E_1003664f:
 E_1003665d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t27 = (uint32_t)(uintptr_t)(CYySoundElem_IsTimerPositive((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax));
+    t27 = (uint32_t)(uintptr_t)(CYySoundElem_IsTimerPositive((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax));
     t28 = machine_edx;
     if ((uint8_t)t27 == 0u)
     {
@@ -342,7 +340,7 @@ E_100366d0:
         t39 = xi_ld32(self + (480));
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t39));
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        (sound_set_world_position(t39, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, ecx, edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        (sound_set_world_position(t39, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, ecx, edx, pnx_st, pnx_top, 0u), 0u);
     }
 L_100366e6: ;
 E_100366e6:
@@ -435,7 +433,7 @@ E_1003674b:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)(self));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        (CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)(self), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t49 = machine_edx;
         edx = t49;
         loc_24 = xi_ld32(pnx_sp0 + (-36));

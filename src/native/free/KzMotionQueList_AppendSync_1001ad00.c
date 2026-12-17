@@ -14,8 +14,6 @@ void KzMotionQueList_AppendSync(uint32_t pnx_entry, unsigned char *self, uint32_
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -412,7 +410,7 @@ E_1001af1d:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-        t50 = (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t49, 0u, t49, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t50 = (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t49, 0u, t49, pnx_st, pnx_top, 0u), 0u);
         t51 = machine_edx;
         eax = t50;
         edx = t51;
@@ -440,7 +438,7 @@ E_1001af3b:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-        t55 = (KzQue_Kill_f(XI_CAST(unsigned char *, esi), 0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t55 = (KzQue_Kill_f(XI_CAST(unsigned char *, esi), 0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u), 0u);
         t56 = machine_edx;
         eax = t55;
         edx = t56;

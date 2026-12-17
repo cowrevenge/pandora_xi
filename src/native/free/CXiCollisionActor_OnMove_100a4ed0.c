@@ -27,8 +27,6 @@ uint32_t CXiCollisionActor_OnMove(uint32_t pnx_entry, unsigned char *self, uint3
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[284];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 244;
@@ -351,7 +349,7 @@ E_100a4ed0:
     xi_st8(pnx_sp0 + (-159), (uint8_t)(0u));
     xi_st32(pnx_sp0 + (-216), xi_ld32(pnx_sp0 + (-172)));
 
-    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_fswx, in_eax, edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_fswx, in_eax, edi, in_edx, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = in_ecx;
     eax = t1;
     ecx = t2;
@@ -755,7 +753,7 @@ E_100a54e4:
 E_100a54e8:
                     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
 
-                    (XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                    (XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t141 = in_edx;
                     edx = t141;
                 }
@@ -1005,7 +1003,7 @@ E_100a5194:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-188)));
 
-    CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t68 = in_ecx;
     d69 = xi_fpop(pnx_st, pnx_top);
     ecx = t68;
@@ -1286,7 +1284,7 @@ E_100a53ee:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
 
-    t115 = (uint32_t)(uintptr_t)((XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t115 = (uint32_t)(uintptr_t)((XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u));
             t116 = in_ecx;
             t117 = in_edx;
             eax = t115;

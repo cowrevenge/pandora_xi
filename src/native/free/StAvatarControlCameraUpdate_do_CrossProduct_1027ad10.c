@@ -13,8 +13,6 @@ void StAvatarControlCameraUpdate_do_CrossProduct(uint32_t pnx_entry, uint32_t ar
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -97,7 +95,7 @@ E_1027ad10:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-20)));
-    t2 = (SqVec_CrossProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), arg2, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t2 = (SqVec_CrossProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), arg2, t1, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;
@@ -108,7 +106,7 @@ E_1027ad29:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t4 = (SqVec_Normalize((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = (SqVec_Normalize((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     d7 = xi_fpop(pnx_st, pnx_top);
@@ -151,7 +149,7 @@ E_1027ad5a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t13 = SqVec_Dot(arg2, edi, &pnx_callee_st, &pnx_callee_top, 0u);
+    t13 = SqVec_Dot(arg2, edi, pnx_st, pnx_top, 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     d16 = xi_fpop(pnx_st, pnx_top);
@@ -240,7 +238,7 @@ E_1027ae33:
             xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-36)));
-            t31 = (SqVec_Normalize((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            t31 = (SqVec_Normalize((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             d32 = xi_fpop(pnx_st, pnx_top);
             eax = t31;
             x0 = d32;
@@ -269,7 +267,7 @@ E_1027ae42:
     *out_ecx = t33;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t34 = (SqQuat_FromAxisAngle(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t33, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t34 = (SqQuat_FromAxisAngle(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t33, pnx_st, pnx_top, 0u), 0u);
     t35 = in_ecx;
     t36 = machine_edx;
     eax = t34;
@@ -278,7 +276,7 @@ E_1027ae42:
 E_1027ae56:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edx));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    (SqQuat_NormalizeVec4(edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqQuat_NormalizeVec4(edx, 0u, pnx_st, pnx_top, 0u), 0u);
 E_1027ae5c:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));

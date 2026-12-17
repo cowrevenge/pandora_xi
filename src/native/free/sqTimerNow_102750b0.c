@@ -9,8 +9,6 @@ uint32_t sqTimerNow(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, ui
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -125,7 +123,7 @@ E_10275115:
     d16 = xi_fr(pnx_fcw, d14 * (double)(int32_t)(t11 - t12));
     xi_fpush(pnx_st, pnx_top, d16);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     eax = t17;
 E_1027514b:
     t18 = eax + (XI_GLOBAL(uint32_t, 0x1099cef0u));

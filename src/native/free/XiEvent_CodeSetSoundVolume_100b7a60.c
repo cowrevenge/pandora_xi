@@ -13,8 +13,6 @@ void XiEvent_CodeSetSoundVolume(unsigned char *self, uint32_t in_eax, uint32_t i
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -116,7 +114,7 @@ uint32_t eax;
     {
         xi_fpush(pnx_st, pnx_top, cow_bits2f(loc_4));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x10351710u) = (uint32_t)(t15);
 ;
     }

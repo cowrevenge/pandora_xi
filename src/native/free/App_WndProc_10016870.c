@@ -13,8 +13,6 @@ uint32_t App_WndProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[216];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 176;
@@ -427,7 +425,7 @@ E_1001696e:
             d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(eax - edi) / (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10456a58u))) * (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10456c08u)));
             xi_fpush(pnx_st, pnx_top, d23);
             xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-            t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t24 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t25 = machine_edx;
             eax = t24;
             edx = t25;
@@ -528,7 +526,7 @@ E_10016a57:
             d35 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(edx - edi) / (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10456a58u))) * loc_60_f) + (double)(int32_t)loc_54) + (double)(int32_t)xi_ld32(pnx_sp0 + (-100)));
             xi_fpush(pnx_st, pnx_top, d35);
             xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-            t36 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t36 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             eax = t36;
 E_10016a78:
             xi_st32(XI_PTR(unsigned char *, arg4) + (20), (uint32_t)(eax));
@@ -544,7 +542,7 @@ E_10016a8e:
     d37 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10456a58u)) * loc_58_f) + (double)(int32_t)xi_ld32(pnx_sp0 + (-80)));
     xi_fpush(pnx_st, pnx_top, d37);
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t38 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t38 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     eax = t38;
 E_10016aa1:
     xi_st32(XI_PTR(unsigned char *, arg4) + (16), (uint32_t)(eax));

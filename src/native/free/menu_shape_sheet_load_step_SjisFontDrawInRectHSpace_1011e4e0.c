@@ -8,8 +8,6 @@ void menu_shape_sheet_load_step_SjisFontDrawInRectHSpace(uint32_t pnx_entry, uns
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -358,7 +356,7 @@ E_1011e608:
             *out_edx = edx;
             xi_fpush(pnx_st, pnx_top, x0);
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-            t32 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t32 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t33 = in_ecx;
             t34 = machine_edx;
             eax = t32;
@@ -455,7 +453,7 @@ E_1011e697:
 E_1011e6c1:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-20)));
-    SjisFontDrawInRectHSpace((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, ebp, ebx, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
+    SjisFontDrawInRectHSpace((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, ebp, ebx, edi, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax);
 E_1011e6c8:
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-16));

@@ -6,8 +6,6 @@
 
 uint32_t SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub(uint32_t arg4, uint32_t in_edx, uint32_t in_fswx, float arg_0x4, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -32,7 +30,7 @@ double d3;
     d3 = xi_fr(pnx_fcw, (double)arg_0x4 + (double)arg_0xc);
     arg_0x8 = (float)((float)d3);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-    t4 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
+    t4 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), pnx_st, pnx_top, 0u);
     d5 = xi_fpop(pnx_st, pnx_top);
     d6 = (double)arg_0x8;
     if (!(d5 <= d6))

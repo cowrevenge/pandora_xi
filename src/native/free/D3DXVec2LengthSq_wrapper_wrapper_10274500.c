@@ -5,8 +5,6 @@
 
 void D3DXVec2LengthSq_wrapper_wrapper(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
 double d4;
     double d5;
     double d6;
@@ -21,7 +19,7 @@ double d4;
 
     *out_ecx = arg1;
     *out_edx = in_edx;
-    t1 = D3DXVec2LengthSq_wrapper(arg1, &pnx_callee_st, &pnx_callee_top, 0u);
+    t1 = D3DXVec2LengthSq_wrapper(arg1, pnx_st, pnx_top, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);

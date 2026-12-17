@@ -9,8 +9,6 @@ void YkWndTrack_OnCreate(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, 
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -99,7 +97,7 @@ double d12;
                 t11 = machine_edx;
                 d12 = (double)xi_ldf32(XI_PTR(unsigned char *, t9) + (0));
                 xi_fpush(pnx_st, pnx_top, d12);
-                t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t13 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 xi_st16(self + (104), (uint16_t)((uint16_t)t13));
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 t14 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
@@ -117,7 +115,7 @@ double d12;
                 *out_edx = t21;
                 d22 = (double)xi_ldf32(XI_PTR(unsigned char *, t19) + (8));
                 xi_fpush(pnx_st, pnx_top, d22);
-                t23 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t23 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t24 = in_ecx;
                 t25 = machine_edx;
                 xi_st16(self + (106), (uint16_t)((uint16_t)t23));

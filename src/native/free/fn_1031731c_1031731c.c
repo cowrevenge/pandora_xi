@@ -12,8 +12,6 @@ uint32_t fn_1031731c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uin
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -131,7 +129,7 @@ E_10317359:
 E_10317381:
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-                    free_handle_qnan1_1031f766(XI_CAST(unsigned char *, ecx), 0x15u, cow_dlo(x0), cow_dhi(x0), loc_18, edx, cow_dlo(x0), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+                    free_handle_qnan1_1031f766(XI_CAST(unsigned char *, ecx), 0x15u, cow_dlo(x0), cow_dhi(x0), loc_18, edx, cow_dlo(x0), pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
                     d9 = xi_fpop(pnx_st, pnx_top);
                     x0 = d9;
 E_1031738d: ;
@@ -146,7 +144,7 @@ E_10317360:
                     d7 = arg_0x4;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-                    free_except1_1031f81a(XI_CAST(unsigned char *, ecx), 8u, 0x15u, cow_dlo(d7), cow_dhi(d7), cow_dlo(d6), cow_dhi(d6), loc_18, edx, 0u, edx, cow_dlo(d7), cow_dlo(d6), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx);
+                    free_except1_1031f81a(XI_CAST(unsigned char *, ecx), 8u, 0x15u, cow_dlo(d7), cow_dhi(d7), cow_dlo(d6), cow_dhi(d6), loc_18, edx, 0u, edx, cow_dlo(d7), cow_dlo(d6), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx);
                     d8 = xi_fpop(pnx_st, pnx_top);
                     x0 = d8;
 E_1031737c: ;

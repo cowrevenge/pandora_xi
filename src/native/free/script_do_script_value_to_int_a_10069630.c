@@ -12,8 +12,6 @@ uint32_t script_do_script_value_to_int_a(uint32_t pnx_entry, unsigned char *self
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -78,7 +76,7 @@ E_1006964d:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-    t16 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_st, &pnx_callee_top, 0u));
+    t16 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
     t17 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t16));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(2u));
@@ -95,7 +93,7 @@ E_1006967d:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t11 = (uint32_t)(uintptr_t)(script_value_to_float((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_st, &pnx_callee_top, 0u));
+    t11 = (uint32_t)(uintptr_t)(script_value_to_float((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), pnx_st, pnx_top, 0u));
     t12 = machine_edx;
     d13 = xi_fpop(pnx_st, pnx_top);
     d14 = xi_fr(pnx_fcw, d13 - (double)arg_0x8);
@@ -112,7 +110,7 @@ E_100696a5:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_st, &pnx_callee_top, 0u));
+    t7 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
@@ -135,7 +133,7 @@ E_100696dd:
     t4 = machine_edx;
     d5 = (double)arg_0x8;
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t2 - t6));
     eax = 3u;
 L_100696f8: ;

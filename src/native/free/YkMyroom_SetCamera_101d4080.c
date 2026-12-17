@@ -12,8 +12,6 @@ void YkMyroom_SetCamera(unsigned char *self, uint32_t arg1, uint32_t in_edi, uin
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -244,7 +242,7 @@ L_101d40d7: ;
     xi_stf32(pnx_sp0 + (-24), (float)((float)d35));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), esi, 0u, edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), esi, 0u, edx, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t36 = machine_edx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
@@ -252,7 +250,7 @@ L_101d40d7: ;
     t37 = (Camera_SetPosition(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), eax, esi, edx), 0u);
     t38 = machine_edx;
     *out_edx = t38;
-    t39 = YmCameraManager_YmCameraManager_get_target_distance(XI_CAST(struct YmCameraManager *, esi), eax, &pnx_callee_st, &pnx_callee_top, 0u);
+    t39 = YmCameraManager_YmCameraManager_get_target_distance(XI_CAST(struct YmCameraManager *, esi), eax, pnx_st, pnx_top, 0u);
     t40 = machine_edx;
     d41 = xi_fpop(pnx_st, pnx_top);
     if (xi_ld8(self + (36)) != 0u)
@@ -270,7 +268,7 @@ L_101d40d7: ;
         t43 = machine_edx;
         t44 = xi_ld32(XI_PTR(unsigned char *, t42) + (4));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t44));
-        t45 = (YmCameraManager_CloseUp(XI_CAST(unsigned char *, esi), t44, esi, 0u, edx, esi, edx, t44, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t45 = (YmCameraManager_CloseUp(XI_CAST(unsigned char *, esi), t44, esi, 0u, edx, esi, edx, t44, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         eax = t45;
     }
     *out_esi = xi_ld32(pnx_sp0 + (-52));

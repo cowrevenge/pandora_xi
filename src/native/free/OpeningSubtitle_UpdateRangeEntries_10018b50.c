@@ -12,8 +12,6 @@ void OpeningSubtitle_UpdateRangeEntries(unsigned char *self, uint32_t in_ebp, ui
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -79,7 +77,7 @@ double d1;
                     d10 = xi_fr(pnx_fcw, (double)(int32_t)t6 - xi_fr(pnx_fcw, (double)(int32_t)t7 * (double)(XI_GLOBAL(float, 0x10329a08u))));
                     xi_fpush(pnx_st, pnx_top, d10);
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-                    t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                    t11 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                     t12 = in_edx;
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
                     t13 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t9), t11, t5, 0x80808080u, 0u, 0u, in_ebp, in_ebx, t9, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

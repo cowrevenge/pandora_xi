@@ -6,8 +6,6 @@
 void VCalibrate2_es_anmo_inner_step_g(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -65,12 +63,12 @@ E_10167b19:
             d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (16)) + (double)xi_ldf32(self + (64))) * (double)(XI_GLOBAL(float, 0x10329ce4u)));
             xi_fpush(pnx_st, pnx_top, d1);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-            t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t3 = in_ecx;
             t4 = in_edx;
             d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (20)) + (double)xi_ldf32(self + (68))) * (double)(XI_GLOBAL(float, 0x10329ce4u)));
             xi_fpush(pnx_st, pnx_top, d5);
-            t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t7 = ((t2 & 0x1ffu) << 0xeu ^ (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0x17ffu) ^ t6 << 0x17u) | 0x800u;
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t7));
             if (xi_ld32(XI_PTR(unsigned char *, t2 * 4u + xi_ld32(self + (96)) + xi_ld32(self + (72)) * t6 * 4u)) == 0u)

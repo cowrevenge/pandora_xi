@@ -22,8 +22,6 @@ void CMoOtTask_GetColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_af,
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[392];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 352;
@@ -278,7 +276,7 @@ E_100422e0:
     d33 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-288))) + (176))) * (double)(XI_GLOBAL(float, 0x1032ae60u)));
     xi_fpush(pnx_st, pnx_top, d33);
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-304)));
-    t34 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t34 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t35 = in_edx;
     eax = t34;
     edx = t35;

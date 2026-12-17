@@ -18,8 +18,6 @@ uint32_t YmCameraTask_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t i
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -198,7 +196,7 @@ E_1003d276:
         xi_st32(XI_PTR(unsigned char *, t6) + (2704), (uint32_t)(t5));
         xi_st32(pnx_sp0 + (-72), (uint32_t)(t7));
         xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-60)));
-        YmGenerater_BuildAttachMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), t7, 0u, 0u, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 0x34u), edi, edx, in_esi, ebp, ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        YmGenerater_BuildAttachMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), t7, 0u, 0u, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 0x34u), edi, edx, in_esi, ebp, ebx, edi, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         d8 = xi_fpop(pnx_st, pnx_top);
         edi = t7;
         x0 = d8;
@@ -246,7 +244,7 @@ E_1003d2e3:
     d13 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - d12);
     xi_stf32(pnx_sp0 + (-64), (float)((float)(double)(float)d13));
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    YmCameraTask_GetT(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits((double)(float)d13), eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_fswx, in_esi, cow_f2bits((double)(float)d13), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    YmCameraTask_GetT(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits((double)(float)d13), eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_fswx, in_esi, cow_f2bits((double)(float)d13), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     d14 = xi_fpop(pnx_st, pnx_top);
     x0 = d14;
 E_1003d2fe:
@@ -411,7 +409,7 @@ E_1003d48d:
     *out_ebx = 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    t51 = (uint32_t)(uintptr_t)((YmCamera_ExportCamera(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), eax, ebp, ebx, ecx, edi, in_edx, 0u, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t51 = (uint32_t)(uintptr_t)((YmCamera_ExportCamera(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), eax, ebp, ebx, ecx, edi, in_edx, 0u, (uint32_t)(uintptr_t)(self), pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t52 = in_edx;
     eax = t51;
     edx = t52;

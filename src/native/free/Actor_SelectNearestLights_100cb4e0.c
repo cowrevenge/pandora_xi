@@ -18,8 +18,6 @@ void Actor_SelectNearestLights(uint32_t pnx_entry, unsigned char *self, uint32_t
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[204];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 164;
@@ -316,7 +314,7 @@ E_100cb4e0:
     xi_st32(pnx_sp0 + (-108), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-136), xi_ld32(pnx_sp0 + (-108)));
-    t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     d2 = xi_fpop(pnx_st, pnx_top);
     eax = t1;
     x0 = d2;
@@ -671,7 +669,7 @@ E_100cb863:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-            (YmCameraManager_fn_100274b0(esi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            (YmCameraManager_fn_100274b0(esi, eax, 0u, pnx_st, pnx_top, 0u), 0u);
             t51 = in_ecx;
             t52 = in_edx;
             ecx = t51;
@@ -1093,7 +1091,7 @@ E_100cbb15:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t89 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t89 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t90 = in_ecx;
     t91 = in_edx;
     eax = t89;
@@ -1105,7 +1103,7 @@ E_100cbb1a:
     d92 = (double)xi_ldf32(pnx_sp0 + (-60));
     xi_fpush(pnx_st, pnx_top, d92);
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t93 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t93 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t94 = in_ecx;
     t95 = in_edx;
     ecx = t94;
@@ -1116,7 +1114,7 @@ E_100cbb28:
     d96 = (double)xi_ldf32(pnx_sp0 + (-64));
     xi_fpush(pnx_st, pnx_top, d96);
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t97 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t97 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     ebp = (ebp | eax) << 8u;
     eax = t97;
 E_100cbb36:
@@ -1233,7 +1231,7 @@ E_100cbc3d:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, cow_bits2f(loc_38));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t111 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t111 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t112 = in_ecx;
     t113 = in_edx;
     eax = t111;
@@ -1245,7 +1243,7 @@ E_100cbc46:
     d114 = (double)xi_ldf32(pnx_sp0 + (-60));
     xi_fpush(pnx_st, pnx_top, d114);
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t115 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t115 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t116 = in_ecx;
     t117 = in_edx;
     ecx = t116;
@@ -1258,7 +1256,7 @@ E_100cbc54:
     d118 = (double)xi_ldf32(pnx_sp0 + (-64));
     xi_fpush(pnx_st, pnx_top, d118);
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t119 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t119 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t120 = in_ecx;
     t121 = in_edx;
     ecx = t120;
@@ -1268,7 +1266,7 @@ E_100cbc54:
 E_100cbc62:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(ebp | eax));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t122 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t122 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     d123 = xi_fpop(pnx_st, pnx_top);
     eax = t122;
     x0 = d123;

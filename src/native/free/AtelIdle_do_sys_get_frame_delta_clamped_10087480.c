@@ -15,8 +15,6 @@ void AtelIdle_do_sys_get_frame_delta_clamped(uint32_t pnx_entry, unsigned char *
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -91,12 +89,12 @@ E_10087495:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t4 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t4 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     d7 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d7);
-    t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     if ((int32_t)(uint8_t)(XI_GLOBAL(uint32_t, 0x10487e54u)) <= (int32_t)t8)
     {
         eax = t8;
@@ -205,7 +203,7 @@ E_1008758a:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t14 = TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), edi, 0u, 0u, 0u, 1u, in_df, eax, in_ebp, ebx, in_ecx, edi, machine_edx, esi, in_fswx, eax, in_ebp, ebx, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t14 = TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), edi, 0u, 0u, 0u, 1u, in_df, eax, in_ebp, ebx, in_ecx, edi, machine_edx, esi, in_fswx, eax, in_ebp, ebx, machine_edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t15 = machine_edx;
     if (t14 == 0u)
     {

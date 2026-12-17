@@ -19,8 +19,6 @@ uint32_t SqPlanarShadow_do_Normalize(uint32_t pnx_entry, uint32_t arg1, uint32_t
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[304];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 264;
@@ -240,7 +238,7 @@ E_102a30bf:
     d13 = xi_fr(pnx_fcw, cow_bits2f(loc_2c) - (double)xi_ldf32(pnx_sp0 + (-160)));
     xi_stf32(pnx_sp0 + (-132), (float)((float)(double)(float)d13));
     xi_st32(pnx_sp0 + (-236), xi_ld32(pnx_sp0 + (-188)));
-    (SqVec_Normalize((uint32_t)(uintptr_t)(pnx_sp0 + (-140)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (SqVec_Normalize((uint32_t)(uintptr_t)(pnx_sp0 + (-140)), ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     d14 = xi_fpop(pnx_st, pnx_top);
     x0 = d14;
 E_102a30ea:
@@ -251,7 +249,7 @@ E_102a30ea:
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52));
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-192)));
-    (StAvatarControlCameraUpdate_do_CrossProduct(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-52)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), 0x40490fdbu, edi, edx, esi, in_fswx, edi, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), 0x40490fdbu, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (StAvatarControlCameraUpdate_do_CrossProduct(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-52)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), 0x40490fdbu, edi, edx, esi, in_fswx, edi, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), 0x40490fdbu, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t15 = in_ecx;
     ecx = t15;
 E_102a310d:
@@ -315,7 +313,7 @@ E_102a3198:
     *out_eax = eax;
     *out_ecx = t25;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t27 = (SqgxContext_SetPerspective(0x3f800000u, cow_f2bits((double)(float)d26), t25, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t27 = (SqgxContext_SetPerspective(0x3f800000u, cow_f2bits((double)(float)d26), t25, pnx_st, pnx_top, 0u), 0u);
     t28 = in_ecx;
     eax = t27;
     ecx = t28;
@@ -437,7 +435,7 @@ E_102a3264:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t46 = (SqgxContext_SetPerspective(0x3f800000u, cow_f2bits((double)(float)d45), t44, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t46 = (SqgxContext_SetPerspective(0x3f800000u, cow_f2bits((double)(float)d45), t44, pnx_st, pnx_top, 0u), 0u);
     t47 = in_ecx;
     t48 = in_edx;
     eax = t46;

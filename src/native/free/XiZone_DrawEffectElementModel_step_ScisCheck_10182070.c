@@ -6,8 +6,6 @@
 
 uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -243,7 +241,7 @@ L_10182257: ;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72));
     xi_st32(pnx_sp0 + (-132), xi_ld32(pnx_sp0 + (-108)));
-    t20 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72)), t19, 0u, t19, &pnx_callee_st, &pnx_callee_top, 0u);
+    t20 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72)), t19, 0u, t19, pnx_st, pnx_top, 0u);
     t21 = in_ecx;
     if ((ebx & t20) != 0u)
     {
@@ -260,7 +258,7 @@ L_101822eb: ;
     xi_st32(pnx_sp0 + (-116), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60))));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t22 = ZoneMap_MulPointXyz((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), esi, arg2 + 0x24u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t22 = ZoneMap_MulPointXyz((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), esi, arg2 + 0x24u, pnx_st, pnx_top, 0u);
     d23 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d23));
     t24 = arg_0x4;
@@ -268,7 +266,7 @@ L_101822eb: ;
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-    t25 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), t24, 0u, t24, &pnx_callee_st, &pnx_callee_top, 0u);
+    t25 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), t24, 0u, t24, pnx_st, pnx_top, 0u);
     t26 = in_edx;
     if ((ebx & t25) != 0u)
     {
@@ -286,7 +284,7 @@ L_1018231f: ;
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-108)));
-    ZoneMap_MulPointXyz((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), esi, arg2 + 0x30u, &pnx_callee_st, &pnx_callee_top, 0u);
+    ZoneMap_MulPointXyz((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), esi, arg2 + 0x30u, pnx_st, pnx_top, 0u);
     t27 = in_ecx;
     d28 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d28));
@@ -294,7 +292,7 @@ L_1018231f: ;
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t29));
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-    t30 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), t29, 0u, t29, &pnx_callee_st, &pnx_callee_top, 0u);
+    t30 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), t29, 0u, t29, pnx_st, pnx_top, 0u);
     if ((ebx & t30) != 0u)
     {
         ebx = ebx & t30;
@@ -310,7 +308,7 @@ L_10182353: ;
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-108)));
-    ZoneMap_MulPointXyz((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), esi, arg2 + 0x3cu, &pnx_callee_st, &pnx_callee_top, 0u);
+    ZoneMap_MulPointXyz((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), esi, arg2 + 0x3cu, pnx_st, pnx_top, 0u);
     t31 = in_edx;
     d32 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d32));
@@ -319,7 +317,7 @@ L_10182353: ;
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-    t34 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)), t33, 0u, t33, &pnx_callee_st, &pnx_callee_top, 0u);
+    t34 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)), t33, 0u, t33, pnx_st, pnx_top, 0u);
     t35 = in_ecx;
     if ((ebx & t34) != 0u)
     {
@@ -336,7 +334,7 @@ L_10182387: ;
     xi_st32(pnx_sp0 + (-116), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-108)));
-    t36 = ZoneMap_MulPointXyz((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), esi, arg2 + 0x48u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t36 = ZoneMap_MulPointXyz((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), esi, arg2 + 0x48u, pnx_st, pnx_top, 0u);
     d37 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d37));
     t38 = arg_0x4;
@@ -345,7 +343,7 @@ L_10182387: ;
     *out_ecx = t38;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-    t39 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), t38, 0u, t38, &pnx_callee_st, &pnx_callee_top, 0u);
+    t39 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), t38, 0u, t38, pnx_st, pnx_top, 0u);
     t40 = in_ecx;
     t41 = in_edx;
     if ((ebx & t39) != 0u)
@@ -364,14 +362,14 @@ L_101823bb: ;
     xi_st32(pnx_sp0 + (-116), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-108)));
-    t42 = ZoneMap_MulPointXyz((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), esi, arg2 + 0x54u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t42 = ZoneMap_MulPointXyz((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), esi, arg2 + 0x54u, pnx_st, pnx_top, 0u);
     d43 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d43));
     t44 = arg_0x4;
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t44));
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-    t45 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t44, 0u, t44, &pnx_callee_st, &pnx_callee_top, 0u);
+    t45 = ScisCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t44, 0u, t44, pnx_st, pnx_top, 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-100));
     *out_esi = xi_ld32(pnx_sp0 + (-104));
     *out_edi = xi_ld32(pnx_sp0 + (-108));

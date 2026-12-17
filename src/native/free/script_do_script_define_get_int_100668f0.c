@@ -17,8 +17,6 @@ uint32_t script_do_script_define_get_int(unsigned char *self, uint32_t arg1, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -137,7 +135,7 @@ L_10066997: ;
     edx = t16;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, ecx, 0u, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, ecx, 0u, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     d17 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d17));
     xi_st8(XI_PTR(unsigned char *, arg1) + (4), (uint8_t)(2u));

@@ -6,8 +6,6 @@
 uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -76,7 +74,7 @@ L_10060509: ;
     d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, x0 / (double)xi_ldf32(self + (56))));
     xi_fpush(pnx_st, pnx_top, d13);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t16 = in_ecx;
     XI_GLOBAL(uint32_t, 0x1065ca4cu) = (uint32_t)(t15);
 ;
@@ -88,7 +86,7 @@ L_10060509: ;
     *out_edx = t19;
     d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t19 * d14) + (double)(int32_t)t18);
     xi_fpush(pnx_st, pnx_top, d20);
-    t21 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t21 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t22 = in_edx;
     XI_GLOBAL(uint32_t, 0x1065ca48u) = (uint32_t)(t21);
 ;

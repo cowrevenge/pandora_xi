@@ -22,8 +22,6 @@ uint32_t CXiActor_FindNearestLowerInView(uint32_t pnx_entry, uint32_t arg1, uint
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[216];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 176;
@@ -171,7 +169,7 @@ E_10083b6d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t10 = (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t10 = (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), eax, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     eax = t10;
@@ -208,7 +206,7 @@ E_10083bac:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t14 = camera_manager_get_distance(&pnx_callee_st, &pnx_callee_top, 0u);
+    t14 = camera_manager_get_distance(pnx_st, pnx_top, 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     d17 = xi_fpop(pnx_st, pnx_top);
@@ -272,7 +270,7 @@ E_10083bfe:
             *out_eax = eax;
             *out_edx = arg2;
             xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-124)));
-            t26 = CXiActor_ComputeDrawState(0u, esi, edi, arg2, ebx, 1u, in_ebp, ebx, ecx, edi, edx, esi, in_fswx, in_ebp, edi, edx, esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            t26 = CXiActor_ComputeDrawState(0u, esi, edi, arg2, ebx, 1u, in_ebp, ebx, ecx, edi, edx, esi, in_fswx, in_ebp, edi, edx, esi, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t27 = machine_edx;
             eax = t26;
             edx = t27;
@@ -299,7 +297,7 @@ E_10083c25:
                 xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96))));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-                t31 = (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+                t31 = (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), eax, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
                 t32 = in_ecx;
                 eax = t31;
                 ecx = t32;
@@ -309,7 +307,7 @@ E_10083c34:
                 *out_ecx = ecx;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
                 xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-                t33 = MathVector_Length3((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), &pnx_callee_st, &pnx_callee_top, 0u);
+                t33 = MathVector_Length3((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), pnx_st, pnx_top, 0u);
                 t34 = in_ecx;
                 t35 = machine_edx;
                 d36 = xi_fpop(pnx_st, pnx_top);
@@ -360,7 +358,7 @@ E_10083c9c:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-                    t41 = camera_manager_get_distance(&pnx_callee_st, &pnx_callee_top, 0u);
+                    t41 = camera_manager_get_distance(pnx_st, pnx_top, 0u);
                     t42 = machine_edx;
                     d43 = xi_fpop(pnx_st, pnx_top);
                     eax = t41;

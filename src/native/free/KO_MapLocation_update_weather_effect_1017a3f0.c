@@ -11,8 +11,6 @@ void KO_MapLocation_update_weather_effect(uint32_t pnx_entry, unsigned char *sel
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -134,7 +132,7 @@ E_1017a47c:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(cow_f2bits(loc_4_f)));
     *out_edx = cow_f2bits(loc_4_f);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t11 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), cow_f2bits(loc_4_f), eax, machine_edx, in_fswx, cow_f2bits(loc_4_f), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t11 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), cow_f2bits(loc_4_f), eax, machine_edx, in_fswx, cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     d14 = xi_fpop(pnx_st, pnx_top);
@@ -166,7 +164,7 @@ L_1017a4bb: ;
 E_1017a4bb:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t17 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t17 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t18 = machine_edx;
     d19 = xi_fpop(pnx_st, pnx_top);
     d20 = xi_fr(pnx_fcw, d19 + (double)xi_as_f32(arg_0x4));

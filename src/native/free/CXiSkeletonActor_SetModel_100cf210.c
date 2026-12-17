@@ -32,8 +32,6 @@ void CXiSkeletonActor_SetModel(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -566,7 +564,7 @@ E_100cf518:
 E_100cf51f:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, edi + 0x878u), eax, &pnx_callee_st, &pnx_callee_top, 0u);
+    Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, edi + 0x878u), eax, pnx_st, pnx_top, 0u);
     d51 = xi_fpop(pnx_st, pnx_top);
     x0 = d51;
 E_100cf52b:
@@ -1014,7 +1012,7 @@ E_100cf54e:
     ecx = xi_ld32(self + (1936));
 E_100cf558:
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    XiActor_CXiActor_GetModelFloat9AEC0(XI_CAST(struct XiActor *, ecx), eax, edx, &pnx_callee_st, &pnx_callee_top, 0u);
+    XiActor_CXiActor_GetModelFloat9AEC0(XI_CAST(struct XiActor *, ecx), eax, edx, pnx_st, pnx_top, 0u);
     d55 = xi_fpop(pnx_st, pnx_top);
     x0 = d55;
 E_100cf55d:
@@ -1066,7 +1064,7 @@ E_100cf5be:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t64 = (uint32_t)(uintptr_t)(Actor_LookupPercentScaleA(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x878u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x878u), edx, eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
+    t64 = (uint32_t)(uintptr_t)(Actor_LookupPercentScaleA(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x878u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x878u), edx, eax, pnx_st, pnx_top, 0u, &pnx_callee_edx));
     t65 = machine_edx;
     d66 = xi_fpop(pnx_st, pnx_top);
     eax = t64;
@@ -1084,7 +1082,7 @@ E_100cf5d1:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    Actor_LookupPercentScaleB(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x878u), eax, (uint32_t)(uintptr_t)(self + 0x878u), edx, eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    Actor_LookupPercentScaleB(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x878u), eax, (uint32_t)(uintptr_t)(self + 0x878u), edx, eax, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t69 = machine_edx;
     d70 = xi_fpop(pnx_st, pnx_top);
     edx = t69;
@@ -1106,7 +1104,7 @@ E_100cf5f6:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t74 = Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, ebx), eax, &pnx_callee_st, &pnx_callee_top, 0u);
+    t74 = Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, ebx), eax, pnx_st, pnx_top, 0u);
     t75 = machine_edx;
     d76 = xi_fpop(pnx_st, pnx_top);
     eax = t74;
@@ -1116,7 +1114,7 @@ E_100cf5fe:
     arg_0x4 = xi_as_u32((float)((float)x0));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, ebx), 1u, &pnx_callee_st, &pnx_callee_top, 0u);
+    Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, ebx), 1u, pnx_st, pnx_top, 0u);
     d77 = xi_fpop(pnx_st, pnx_top);
     x0 = d77;
 E_100cf60b:
@@ -1158,7 +1156,7 @@ L_100cf641: ;
 E_100cf641:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    Actor_GetPercentScaleByIndex((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x878u), eax, &pnx_callee_st, &pnx_callee_top, 0u);
+    Actor_GetPercentScaleByIndex((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x878u), eax, pnx_st, pnx_top, 0u);
     d86 = xi_fpop(pnx_st, pnx_top);
     x0 = d86;
 E_100cf64d:
@@ -1191,7 +1189,7 @@ E_100cf66f:
     *out_eax = (eax & 0xffffff00u) | t87;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t89 = (uint32_t)(uintptr_t)(Actor_GetPercentScaleByIndex((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x878u), t88, &pnx_callee_st, &pnx_callee_top, 0u));
+    t89 = (uint32_t)(uintptr_t)(Actor_GetPercentScaleByIndex((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x878u), t88, pnx_st, pnx_top, 0u));
     t90 = machine_edx;
     d91 = xi_fpop(pnx_st, pnx_top);
     eax = t89;
@@ -1209,7 +1207,7 @@ E_100cf68b:
 E_100cf696:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, edi + 0x878u), eax, &pnx_callee_st, &pnx_callee_top, 0u);
+    Actor_GetPercentScaleByIndex(XI_CAST(unsigned char *, edi + 0x878u), eax, pnx_st, pnx_top, 0u);
     d94 = xi_fpop(pnx_st, pnx_top);
     x0 = d94;
 E_100cf6a2:

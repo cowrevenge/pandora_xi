@@ -14,8 +14,6 @@ uint32_t Sqgx_in_file_sqgxPhong(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -87,7 +85,7 @@ E_1029c710:
     d5 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_as_f32(arg_0x8));
     xi_fpush(pnx_st, pnx_top, d5);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
-    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;
     if ((int32_t)t1 <= 0)
     {
@@ -142,7 +140,7 @@ E_1029c7ce:
             d19 = xi_fr(pnx_fcw, d15 * (double)(XI_GLOBAL(float, 0x10329a20u)));
             xi_fpush(pnx_st, pnx_top, d19);
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-40)));
-            t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t20 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t21 = machine_edx;
             if ((int32_t)t20 <= 255)
             {

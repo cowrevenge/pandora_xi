@@ -9,8 +9,6 @@
 uint32_t OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -69,19 +67,19 @@ double d13;
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (52)) / (double)xi_ldf32(self + (56)));
     xi_fpush(pnx_st, pnx_top, d3);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = (uint32_t)(int16_t)xi_ld16(self + (62));
     t8 = xi_ld8(self + (69));
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t7 * d4) + (double)(int32_t)t8);
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t11 = (uint32_t)(int16_t)xi_ld16(self + (64));
     t12 = xi_ld8(self + (68));
     *out_edx = t12;
     d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t11 * d4) + (double)(int32_t)t12);
     xi_fpush(pnx_st, pnx_top, d13);
-    t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t14 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t15 = in_edx;
     t16 = (uint32_t)(int16_t)xi_ld16(self + (66));
     t17 = xi_ld8(self + (71));
@@ -89,7 +87,7 @@ double d13;
     *out_edx = t15;
     d18 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t16 * d4) + (double)(int32_t)t17);
     xi_fpush(pnx_st, pnx_top, d18);
-    t19 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t19 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t20 = in_ecx;
     t21 = in_edx;
     if (xi_ld32(self + (72)) == 0xfu)

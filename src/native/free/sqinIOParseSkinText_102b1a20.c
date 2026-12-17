@@ -25,8 +25,6 @@ void sqinIOParseSkinText(uint32_t pnx_entry, unsigned char *self, uint32_t in_af
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1144;
@@ -741,7 +739,7 @@ E_102b1ca8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1072)));
-    t73 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), ecx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t73 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), ecx, edi, edx, esi, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t74 = machine_edx;
     d75 = xi_fpop(pnx_st, pnx_top);
     eax = t73;
@@ -775,7 +773,7 @@ E_102b1ccc:
     *out_ebx = ebx;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1072)));
-    t80 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), ecx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t80 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), ecx, edi, edx, esi, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t81 = in_ecx;
     d82 = xi_fpop(pnx_st, pnx_top);
     eax = t80;

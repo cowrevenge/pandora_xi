@@ -14,8 +14,6 @@ void script_parse_number_token(uint32_t pnx_entry, unsigned char *self, uint32_t
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -91,7 +89,7 @@ E_100642d9:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, ecx, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t7 = fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, ecx, edi, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
     (script_define_set_name_wrapper((uint32_t)(uintptr_t)(self), arg1, cow_f2bits((double)(float)d9), edx), 0u);

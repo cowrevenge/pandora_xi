@@ -7,8 +7,6 @@
 void XiControlActor_do_sceVu0InnerProduct(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,7 +41,7 @@ double d1;
         if ((double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) == (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_100a6216;
 L_100a6118: ;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t2 = sceVu0InnerProduct(arg1, 0x10487f64u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t2 = sceVu0InnerProduct(arg1, 0x10487f64u, pnx_st, pnx_top, 0u);
         d3 = xi_fpop(pnx_st, pnx_top);
         if ((double)(XI_GLOBAL(float, 0x10487f64u)) != (double)(XI_GLOBAL(float, 0x103295d8u)))
         {

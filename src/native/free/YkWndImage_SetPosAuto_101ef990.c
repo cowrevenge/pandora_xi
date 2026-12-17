@@ -5,8 +5,6 @@
 
 void YkWndImage_SetPosAuto(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -55,7 +53,7 @@ double d10;
     d10 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)t4 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_ldf32(self + (88)))) + (double)xi_ldf32(self + (36))) + (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)(int32_t)(uint32_t)(int16_t)t3));
     d11 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 * d9) + xi_fr(pnx_fcw, d10 * d10));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t12 = CTkInputCtrl_fn_10014cf0((uint32_t)(int16_t)t3, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t12 = CTkInputCtrl_fn_10014cf0((uint32_t)(int16_t)t3, 0u, pnx_st, pnx_top, 0u);
     d13 = xi_fpop(pnx_st, pnx_top);
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)(XI_GLOBAL(float, 0x10329a34u)));
     if ((xi_fsw(d14, d11, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)

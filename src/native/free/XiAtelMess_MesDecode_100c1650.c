@@ -42,8 +42,6 @@ uint32_t XiAtelMess_MesDecode(uint32_t pnx_entry, unsigned char *self, uint32_t 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[324];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 284;
@@ -2682,7 +2680,7 @@ E_100c2772:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-216)));
-        t15 = (enDirCli(cow_f2bits((double)(float)d14), 0u, cow_f2bits((double)(float)d14), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t15 = (enDirCli(cow_f2bits((double)(float)d14), 0u, cow_f2bits((double)(float)d14), pnx_st, pnx_top, 0u), 0u);
         t16 = in_ecx;
         t17 = in_edx;
         d18 = xi_fpop(pnx_st, pnx_top);
@@ -2691,7 +2689,7 @@ E_100c2772:
         d19 = xi_fr(pnx_fcw, d18 * (double)(XI_GLOBAL(float, 0x10330270u)));
         xi_fpush(pnx_st, pnx_top, d19);
         xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-220)));
-        t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t20 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t21 = in_ecx;
         t22 = in_edx;
         if ((int32_t)(t20 & 0x80000007u) >= 0)

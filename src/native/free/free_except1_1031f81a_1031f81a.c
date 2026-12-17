@@ -16,8 +16,6 @@ uint32_t free_except1_1031f81a(unsigned char *self, uint32_t arg7, uint32_t arg1
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -109,7 +107,7 @@ double d10;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    free_umatherr_1031fe21(eax, arg2, cow_dlo(d11), cow_dhi(d11), cow_dlo(0.0), cow_dhi(0.0), cow_dlo(d10), cow_dhi(d10), arg7, cow_dlo(d10), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    free_umatherr_1031fe21(eax, arg2, cow_dlo(d11), cow_dhi(d11), cow_dlo(0.0), cow_dhi(0.0), cow_dlo(d10), cow_dhi(d10), arg7, cow_dlo(d10), pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = machine_edx;
     d13 = xi_fpop(pnx_st, pnx_top);
     *out_ebp = xi_ld32(pnx_sp0 + (-4));

@@ -7,8 +7,6 @@
 void KaMenuAbilitySel_fn_10223cf0(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -82,7 +80,7 @@ L_10223d06: ;
     t4 = in_ecx;
     t5 = machine_edx;
     *out_edx = t5;
-    t6 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t4, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t6 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t4, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     d8 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t7;
@@ -97,7 +95,7 @@ L_10223d31: ;
     t12 = in_ecx;
     t13 = machine_edx;
     *out_edx = t13;
-    t14 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t12), t12, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t14 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t12), t12, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     d16 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t15;
@@ -117,7 +115,7 @@ L_10223d65: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t21 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t21 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     t22 = machine_edx;
     d23 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t22;

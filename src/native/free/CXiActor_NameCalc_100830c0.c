@@ -11,8 +11,6 @@ uint32_t CXiActor_NameCalc(unsigned char *self, uint32_t arg4, uint32_t arg1, ui
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,7 +38,7 @@ double d15;
     t1 = arg_0xc;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, eax, ecx, edx, esi, in_fswx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, eax, ecx, edx, esi, in_fswx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     if ((uint8_t)t2 != 0u)
     {
         esi = t1;
@@ -117,7 +115,7 @@ L_1008315e: ;
         arg_0xc = (uint32_t)(t14);
         d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032a840u))))) * (double)(XI_GLOBAL(float, 0x1032b08cu))) + (double)(XI_GLOBAL(float, 0x1032d3dcu))) * (double)(int32_t)t11);
         xi_fpush(pnx_st, pnx_top, d15);
-        t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t16 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t17 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) | ((t16 & 0xffffff00u) | (t16 & 0x80u)) << 0x11u;
         xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t17));
     }

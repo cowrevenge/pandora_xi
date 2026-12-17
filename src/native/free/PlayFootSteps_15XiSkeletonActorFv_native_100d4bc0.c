@@ -31,8 +31,6 @@ void PlayFootSteps_15XiSkeletonActorFv_native(uint32_t pnx_entry, unsigned char 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[236];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 196;
@@ -458,7 +456,7 @@ E_100d4c0c:
         xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-140)));
-        t13 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_st, &pnx_callee_top, 0u);
+        t13 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), pnx_st, pnx_top, 0u);
         d14 = xi_fpop(pnx_st, pnx_top);
         eax = t13;
         x0 = d14;
@@ -1243,7 +1241,7 @@ E_100d5183:
             *out_edx = edx;
             xi_fpush(pnx_st, pnx_top, x0);
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            t110 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t110 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t111 = machine_edx;
             eax = t110;
             edx = t111;
@@ -1255,7 +1253,7 @@ E_100d5188:
             xi_st32(pnx_sp0 + (-160), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-164), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu));
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            (YmSepRes_PlayHere(XI_CAST(unsigned char *, ebx), (uint32_t)(uintptr_t)(self + 0x5fcu), 0u, 0u, 0u, 0u, eax, edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            (YmSepRes_PlayHere(XI_CAST(unsigned char *, ebx), (uint32_t)(uintptr_t)(self + 0x5fcu), 0u, 0u, 0u, 0u, eax, edx, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             loc_64 = xi_ld32(pnx_sp0 + (-100));
         }
 L_100d519f: ;
@@ -1478,7 +1476,7 @@ E_100d5313:
                         xi_st32(pnx_sp0 + (-144), (uint32_t)(0u));
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                        ElemGenerate_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, eax), 0u, in_df, eax, ebp, ebx, eax, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                        ElemGenerate_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, eax), 0u, in_df, eax, ebp, ebx, eax, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                         t142 = machine_edx;
                         edx = t142;
                     }
@@ -1563,7 +1561,7 @@ E_100d539a:
                                     xi_st32(XI_PTR(unsigned char *, edi) + (208), (uint32_t)(0x461c4000u));
                                     xi_st32(XI_PTR(unsigned char *, edi) + (200), (uint32_t)(0u));
                                     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                                    Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, edi), xi_ld32(pnx_sp0 + (-144)), eax, ebp, ebx, edi, edi, machine_edx, in_esi, in_fswx, eax, ebp, ebx, edi, machine_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-144))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                                    Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, edi), xi_ld32(pnx_sp0 + (-144)), eax, ebp, ebx, edi, edi, machine_edx, in_esi, in_fswx, eax, ebp, ebx, edi, machine_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-144))), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_100d53b2:
                                     xi_st32(XI_PTR(unsigned char *, edi) + (200), (uint32_t)(0x461c4400u));
                                 }

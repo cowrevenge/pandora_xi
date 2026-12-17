@@ -14,8 +14,6 @@ uint32_t YmGenerater_AttachCalc(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -237,7 +235,7 @@ E_10053f0b:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    YmGenerater_BuildAttachMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), eax, loc_38, loc_34, in_df, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(self + 0x30u), edi, edx, in_esi, ebp, in_ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    YmGenerater_BuildAttachMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), eax, loc_38, loc_34, in_df, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(self + 0x30u), edi, edx, in_esi, ebp, in_ebx, edi, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t13 = machine_edx;
     d14 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (144), (float)((float)d14));

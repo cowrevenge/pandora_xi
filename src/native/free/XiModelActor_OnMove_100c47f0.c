@@ -16,8 +16,6 @@ uint32_t XiModelActor_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t i
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -123,7 +121,7 @@ E_100c47f0:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-48)));
-    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_fswx, in_eax, edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_fswx, in_eax, edi, in_edx, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = xi_ld32(self + (212));
     xi_st32(self + (1844), (uint32_t)(t2));
     t3 = xi_ld32(self + (216));
@@ -167,7 +165,7 @@ E_100c485a:
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t9 = CTkInputCtrl_fn_10014cf0(t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t9 = CTkInputCtrl_fn_10014cf0(t6, 0u, pnx_st, pnx_top, 0u);
     t10 = in_ecx;
     t11 = in_edx;
     d12 = xi_fpop(pnx_st, pnx_top);

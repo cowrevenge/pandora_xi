@@ -22,8 +22,6 @@ void YmScheduler_fn_1003fee0(uint32_t pnx_entry, struct YmScheduler *self, uint3
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[144];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 104;
@@ -414,7 +412,7 @@ L_10040017: ;
 E_10040017:
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
 
-        t30 = YmScheduler_fn_1003fda0(XI_PTRP(struct YmScheduler *, self), eax, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t30 = YmScheduler_fn_1003fda0(XI_PTRP(struct YmScheduler *, self), eax, edx, 0u, pnx_st, pnx_top, 0u);
         t31 = in_ecx;
         t32 = machine_edx;
         d33 = xi_fpop(pnx_st, pnx_top);
@@ -442,7 +440,7 @@ E_1004003b:
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
 
-        t35 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t35 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t36 = in_ecx;
         t37 = machine_edx;
         eax = t35;

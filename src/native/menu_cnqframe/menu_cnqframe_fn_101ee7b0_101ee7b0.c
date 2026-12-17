@@ -9,8 +9,6 @@ void menu_cnqframe_fn_101ee7b0(uint32_t pnx_entry, struct menu_cnqframe *self, u
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -194,14 +192,14 @@ E_101ee805:
     d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(self->field_0x24)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d10);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t11 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t12 = (self->field_0x6e);
     t13 = xi_ld16(XI_PTR(unsigned char *, ebp) + (8));
     arg_0x4 = (uint32_t)(t11);
     t14 = (uint32_t)(int16_t)t13 - (uint32_t)(int16_t)t12;
     d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t14 - (double)(self->field_0x28)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d15);
-    t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t16 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, ebp) + (0)) & 0x10u) != 0u)
     {
         eax = (t16 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebp) + (0));

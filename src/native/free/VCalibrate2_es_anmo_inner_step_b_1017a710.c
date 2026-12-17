@@ -5,8 +5,6 @@
 
 void VCalibrate2_es_anmo_inner_step_b(uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -105,19 +103,19 @@ double d1;
         t32 = xi_ld32(XI_PTR(unsigned char *, edi) + (84));
         t33 = xi_ld32(XI_PTR(unsigned char *, edi) + (76));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        VCalibrate2_es_anmo_inner_step_b_shared_step(arg1 + 0x130u, arg1 + 0x40u, t33, t32, t31, &pnx_callee_st, &pnx_callee_top, 0u);
+        VCalibrate2_es_anmo_inner_step_b_shared_step(arg1 + 0x130u, arg1 + 0x40u, t33, t32, t31, pnx_st, pnx_top, 0u);
         d34 = xi_fpop(pnx_st, pnx_top);
         t35 = xi_ld32(XI_PTR(unsigned char *, edi) + (88));
         t36 = xi_ld32(XI_PTR(unsigned char *, edi) + (84));
         t37 = xi_ld32(XI_PTR(unsigned char *, edi) + (76));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
-        VCalibrate2_es_anmo_inner_step_b_shared_step(arg1 + 0x13cu, arg1 + 0x40u, t37, t36, t35, &pnx_callee_st, &pnx_callee_top, 0u);
+        VCalibrate2_es_anmo_inner_step_b_shared_step(arg1 + 0x13cu, arg1 + 0x40u, t37, t36, t35, pnx_st, pnx_top, 0u);
         d38 = xi_fpop(pnx_st, pnx_top);
         t39 = xi_ld32(XI_PTR(unsigned char *, edi) + (88));
         t40 = xi_ld32(XI_PTR(unsigned char *, edi) + (84));
         t41 = xi_ld32(XI_PTR(unsigned char *, edi) + (72));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-52)));
-        VCalibrate2_es_anmo_inner_step_b_shared_step(arg1 + 0x148u, arg1 + 0x40u, t41, t40, t39, &pnx_callee_st, &pnx_callee_top, 0u);
+        VCalibrate2_es_anmo_inner_step_b_shared_step(arg1 + 0x148u, arg1 + 0x40u, t41, t40, t39, pnx_st, pnx_top, 0u);
         d42 = xi_fpop(pnx_st, pnx_top);
     }
     return;

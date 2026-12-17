@@ -6,8 +6,6 @@
 
 void XiZone_fn_10188b70(struct XiZone *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -34,7 +32,7 @@ double d11;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-28)));
-    ZoneMap_GetFloatRef18Plus44(XI_PTRP(unsigned char *, self), &pnx_callee_st, &pnx_callee_top, 0u);
+    ZoneMap_GetFloatRef18Plus44(XI_PTRP(unsigned char *, self), pnx_st, pnx_top, 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     d3 = xi_fpop(pnx_st, pnx_top);
@@ -72,7 +70,7 @@ double d11;
     xi_st32(XI_PTR(unsigned char *, arg1) + (84), (uint32_t)(0x3f800000u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (80), (uint32_t)(0x3f800000u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(0x3f800000u));
-    ZoneMap_GetFloatRef18Plus44(XI_PTRP(unsigned char *, self), &pnx_callee_st, &pnx_callee_top, 0u);
+    ZoneMap_GetFloatRef18Plus44(XI_PTRP(unsigned char *, self), pnx_st, pnx_top, 0u);
     t10 = in_ecx;
     d11 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));

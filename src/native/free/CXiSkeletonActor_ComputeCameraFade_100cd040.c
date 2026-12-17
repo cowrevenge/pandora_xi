@@ -20,8 +20,6 @@ uint32_t CXiSkeletonActor_ComputeCameraFade(uint32_t pnx_entry, unsigned char *s
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -211,7 +209,7 @@ E_100cd04c:
     *out_eax = eax;
     t5 = xi_ld32(self + (112));
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t6 = (uint32_t)(uintptr_t)(CXiControlActor_GetSpeed((uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax));
+    t6 = (uint32_t)(uintptr_t)(CXiControlActor_GetSpeed((uint32_t)(uintptr_t)(self), pnx_st, pnx_top, 0u, &pnx_callee_eax));
     d7 = xi_fpop(pnx_st, pnx_top);
     eax = t6;
     esi = t5;

@@ -12,8 +12,6 @@ void Post_Afterimage(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, dou
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -245,7 +243,7 @@ L_1001316f: ;
             t35 = machine_edx;
             d36 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1045689cu)) * (double)(XI_GLOBAL(float, 0x10329a20u)));
             xi_fpush(pnx_st, pnx_top, d36);
-            t37 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t37 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             if (esi != 0u)
             {
                 ecx = (XI_GLOBAL(uint32_t, 0x1045666cu));

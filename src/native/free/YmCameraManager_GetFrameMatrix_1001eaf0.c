@@ -12,8 +12,6 @@ void YmCameraManager_GetFrameMatrix(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -80,7 +78,7 @@ E_1001eb54:
     *out_eax = cow_f2bits(loc_8_f);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t7 = vec2_length(cow_f2bits(loc_4_f), cow_f2bits(loc_8_f), cow_f2bits(loc_8_f), &pnx_callee_st, &pnx_callee_top, 0u);
+    t7 = vec2_length(cow_f2bits(loc_4_f), cow_f2bits(loc_8_f), cow_f2bits(loc_8_f), pnx_st, pnx_top, 0u);
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
     eax = t7;
@@ -105,7 +103,7 @@ E_1001eb7b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t12 = (uint32_t)(uintptr_t)(YmCameraManager_MakeMatrix((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t12 = (uint32_t)(uintptr_t)(YmCameraManager_MakeMatrix((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t13 = machine_edx;
     eax = t12;
     edx = t13;

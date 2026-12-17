@@ -5,8 +5,6 @@
 
 void sqgxDrawShadowVolume_step_Dot(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -129,7 +127,7 @@ E_10297ff8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-32)));
-    t4 = SqVec_Dot(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
+    t4 = SqVec_Dot(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), pnx_st, pnx_top, 0u);
     t5 = in_edx;
     d6 = xi_fpop(pnx_st, pnx_top);
     if (!(d6 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
@@ -222,7 +220,7 @@ E_1029808a:
         *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 3u;
         t14 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t15 = SqVec_Dot(t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
+        t15 = SqVec_Dot(t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), pnx_st, pnx_top, 0u);
         d16 = xi_fpop(pnx_st, pnx_top);
         if (!(d16 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
         {
@@ -308,7 +306,7 @@ E_1029812e:
         *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx + esi * 4u)) * 3u;
         t24 = xi_ld32(XI_PTR(unsigned char *, ecx + esi * 4u));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t25 = SqVec_Dot(t22, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
+        t25 = SqVec_Dot(t22, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), pnx_st, pnx_top, 0u);
         d26 = xi_fpop(pnx_st, pnx_top);
         if (!(d26 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
         {

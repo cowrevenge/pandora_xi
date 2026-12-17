@@ -5,13 +5,11 @@
 
 uint32_t SqVec_Length(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
 double d2;
     uint32_t t1;
 
     *out_edx = in_edx;
-    (D3DXVec3LengthSq(arg1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (D3DXVec3LengthSq(arg1, pnx_st, pnx_top, 0u), 0u);
     t1 = machine_edx;
     d2 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t1;

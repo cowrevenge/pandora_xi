@@ -11,8 +11,6 @@ uint32_t SqshCurves_in_file_sqshCurves_c_inner_step(uint32_t pnx_entry, uint32_t
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -62,7 +60,7 @@ E_102b51cd:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
 
-    SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(XI_CAST(unsigned char *, in_ecx), t3, t2, t1, in_ecx, 0u, in_edx, esi, 0u, in_edx, t3, t2, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(XI_CAST(unsigned char *, in_ecx), t3, t2, t1, in_ecx, 0u, in_edx, esi, 0u, in_edx, t3, t2, t1, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     d4 = xi_fpop(pnx_st, pnx_top);
     x0 = d4;
 E_102b51e1:
@@ -94,7 +92,7 @@ E_102b5205:
     xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d6));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(XI_CAST(unsigned char *, in_ecx), t8, t7, t5, in_ecx, 0u, in_edx, esi, 0u, in_edx, t8, t7, t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(XI_CAST(unsigned char *, in_ecx), t8, t7, t5, in_ecx, 0u, in_edx, esi, 0u, in_edx, t8, t7, t5, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     d9 = xi_fpop(pnx_st, pnx_top);
     x0 = d9;
 E_102b5225:

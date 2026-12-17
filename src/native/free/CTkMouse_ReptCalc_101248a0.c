@@ -9,8 +9,6 @@ void CTkMouse_ReptCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, ui
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -51,12 +49,12 @@ L_101248dc: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t3 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     d6 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     d8 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (112)) - (double)(int32_t)(uint32_t)(int16_t)t7);
     xi_stf32(self + (112), (float)((float)d8));
     if (!(d8 < (double)(XI_GLOBAL(float, 0x103295d8u))))

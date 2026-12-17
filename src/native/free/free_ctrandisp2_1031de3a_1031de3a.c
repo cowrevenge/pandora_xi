@@ -12,8 +12,6 @@ void free_ctrandisp2_1031de3a(uint32_t pnx_entry, uint32_t in_c0, uint32_t in_c1
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -57,7 +55,7 @@ E_1031de3a:
     else
     {
 E_1031de43:
-        xi_stf64(XI_PTR(unsigned char *, in_ebp) + (-720), (uint64_t)(xin0));
+        xi_stf64(XI_PTR(unsigned char *, in_ebp) + (-720), (double)(xin0));
         if (xi_ld8(XI_PTR(unsigned char *, in_ebp) + (-144)) == 0u)
         {
             eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, in_ebp) + (-144));
@@ -108,7 +106,7 @@ E_1031df33:
             }
         }
 E_1031df3b:
-        xi_stf64(XI_PTR(unsigned char *, in_ebp) + (-118), (uint64_t)(x0));
+        xi_stf64(XI_PTR(unsigned char *, in_ebp) + (-118), (double)(x0));
         (*pnx_top) = ((*pnx_top) + 1u) & 7u;          /* 1031df3b fstp: depth follows the instruction */
         xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebp - 0xa4u));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebp - 0x8eu));
@@ -117,7 +115,7 @@ E_1031df3b:
         t8 = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-148));
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
 
-        (free_87except_10324571(t7, in_ebp - 0x8eu, in_ebp - 0xa4u, 0u, ebx, 0u, edi, 0u, esi, 0u, in_ebp - 0xa4u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (free_87except_10324571(t7, in_ebp - 0x8eu, in_ebp - 0xa4u, 0u, ebx, 0u, edi, 0u, esi, 0u, in_ebp - 0xa4u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         ebx = t8;
 E_1031df5e:
         esi = xi_ld32(pnx_sp0 + (-4));

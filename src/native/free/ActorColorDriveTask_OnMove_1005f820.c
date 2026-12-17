@@ -7,8 +7,6 @@
 uint32_t ActorColorDriveTask_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -117,28 +115,28 @@ E_1005f870:
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t8 * x0) + (double)(int32_t)t7);
     xi_fpush(pnx_st, pnx_top, d9);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t11 = machine_edx;
     t12 = xi_ld8(self + (125));
     t13 = xi_ld8(self + (129)) - t12;
     *out_ecx = t13;
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t13 * x0) + (double)(int32_t)t12);
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t16 = in_ecx;
     t17 = xi_ld8(self + (124));
     t18 = xi_ld8(self + (128)) - t17;
     *out_edx = t18;
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t18 * x0) + (double)(int32_t)t17);
     xi_fpush(pnx_st, pnx_top, d19);
-    t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t20 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t21 = machine_edx;
     t22 = xi_ld8(self + (127));
     t23 = xi_ld8(self + (131)) - t22;
     *out_edx = t21;
     d24 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t23 * x0) + (double)(int32_t)t22);
     xi_fpush(pnx_st, pnx_top, d24);
-    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t25 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t26 = machine_edx;
     *out_edx = t26;
     t27 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));

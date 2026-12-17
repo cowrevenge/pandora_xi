@@ -45,8 +45,6 @@ void menu_keytops3_fn_1012e880(uint32_t pnx_entry, struct menu_keytops3 *self, u
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -163,7 +161,7 @@ E_1012e8a1:
 E_1012e8ab:
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, in_df, eax, in_ebp, in_ebx, ecx, edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, in_esi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, in_df, eax, in_ebp, in_ebx, ecx, edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, in_esi, eax, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t1 = in_ecx;
             t2 = machine_edx;
             ecx = t1;
@@ -183,13 +181,13 @@ E_1012e8ec:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t8 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t8 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
         t9 = in_ecx;
         t10 = machine_edx;
         d11 = xi_fpop(pnx_st, pnx_top);
         *out_edx = t10;
         xi_fpush(pnx_st, pnx_top, d11);
-        t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t13 = machine_edx;
         self->field_0x1c0 = (uint32_t)((self->field_0x1c0) - t12);
 ;
@@ -343,7 +341,7 @@ E_1012ea93:
         t29 = (CTkDelivery_checkErrForMessage(0u, eax, ecx, edx, eax, &pnx_callee_edx), 0u);
         t30 = in_ecx;
         t31 = machine_edx;
-        (YmSePlayBeep(XI_CAST(unsigned char *, t30), t30, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        (YmSePlayBeep(XI_CAST(unsigned char *, t30), t30, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     }
 E_1012eaa0:
     t32 = (XI_GLOBAL(uint32_t, 0x104dfd98u));

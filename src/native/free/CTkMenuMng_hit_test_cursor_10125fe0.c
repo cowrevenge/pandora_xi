@@ -7,8 +7,6 @@
 uint32_t CTkMenuMng_hit_test_cursor(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -89,7 +87,7 @@ double d3;
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t8 = CTkMouse_GetMoveH(XI_CAST(unsigned char *, ecx), xi_ld32(pnx_sp0 + (-4)), &pnx_callee_st, &pnx_callee_top, 0u);
+    t8 = CTkMouse_GetMoveH(XI_CAST(unsigned char *, ecx), xi_ld32(pnx_sp0 + (-4)), pnx_st, pnx_top, 0u);
     d9 = xi_fpop(pnx_st, pnx_top);
     if (d9 != (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_101260ba;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032a3f0u)));

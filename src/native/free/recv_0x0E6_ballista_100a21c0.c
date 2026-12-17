@@ -11,8 +11,6 @@ uint32_t recv_0x0E6_ballista(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, u
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[620];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 580;
@@ -118,7 +116,7 @@ E_100a221e:
     *out_eax = eax + 4u;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (532), xi_ld32(pnx_sp0 + (-524)));
-    t7 = recv_0x0E6_ballista_inner_step(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528))), eax + 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)), in_esi, t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)), &pnx_callee_st, &pnx_callee_top, 0u);
+    t7 = recv_0x0E6_ballista_inner_step(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528))), eax + 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)), in_esi, t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-528)), pnx_st, pnx_top, 0u);
     t8 = in_ecx;
     t9 = in_edx;
     if ((int32_t)(t7 & 0xfu) >= 0)
@@ -151,7 +149,7 @@ E_100a2259:
     *out_edx = t12;
     xi_fpush(pnx_st, pnx_top, d13);
     xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-536)));
-    t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t14 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = in_edx;
     xi_st32(pnx_sp0 + (-540), (uint32_t)(t14));

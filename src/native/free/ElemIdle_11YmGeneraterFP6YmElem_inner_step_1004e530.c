@@ -6,8 +6,6 @@
 
 uint32_t ElemIdle_11YmGeneraterFP6YmElem_inner_step(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,14 +26,14 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, edx), eax, eax, edx, in_fswx, eax, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    return ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, edx), eax, eax, edx, in_fswx, eax, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return eax;
 L_1004e54f: ;
     t2 = arg_0x4;
     arg_0x4 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t2;
-    return ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, t2), eax, eax, t2, in_fswx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    return ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, t2), eax, eax, t2, in_fswx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return eax;
 L_1004e55e: ;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));

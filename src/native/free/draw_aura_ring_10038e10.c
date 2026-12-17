@@ -15,8 +15,6 @@ uint32_t draw_aura_ring(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[276];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 236;
@@ -655,7 +653,7 @@ E_10039366:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-184)));
-    t76 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t76 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t77 = in_ecx;
     t78 = machine_edx;
     d79 = xi_fpop(pnx_st, pnx_top);
@@ -666,7 +664,7 @@ E_10039366:
 E_1003936b:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-184)));
-    t80 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t80 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     eax = t80;
 E_10039370:
     xi_st32(pnx_sp0 + (-188), (uint32_t)(0u));

@@ -6,8 +6,6 @@
 void SqVec_Normalize(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
 double d4;
     double d5;
     double d6;
@@ -22,7 +20,7 @@ double d4;
 
     *out_ecx = arg1;
     *out_edx = in_edx;
-    t1 = SqVec_Length(arg1, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t1 = SqVec_Length(arg1, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);

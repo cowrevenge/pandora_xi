@@ -15,8 +15,6 @@ void YkMyroom_YkMyroom_DrawCursor(uint32_t pnx_entry, struct YkMyroom *self, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -83,7 +81,7 @@ E_101d3fd0:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
         *out_ecx = t3;
         *out_edx = t4;
-        (YkMyroom_draw_cursor_model(t2, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (YkMyroom_draw_cursor_model(t2, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t5 = in_ecx;
         t6 = in_edx;
         if ((int16_t)(uintptr_t)self >= 0)
@@ -110,14 +108,14 @@ E_101d4008:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t7 = CTkInputCtrl_fn_10014cf0(0x64u, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t7 = CTkInputCtrl_fn_10014cf0(0x64u, 0u, pnx_st, pnx_top, 0u);
         t8 = in_ecx;
         t9 = in_edx;
         d10 = xi_fpop(pnx_st, pnx_top);
         *out_ecx = t8;
         *out_edx = t9;
         xi_fpush(pnx_st, pnx_top, d10);
-        t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t11 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t12 = in_ecx;
         t13 = in_edx;
         t14 = (self->field_0x858);

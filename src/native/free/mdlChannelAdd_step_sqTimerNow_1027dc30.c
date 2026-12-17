@@ -17,8 +17,6 @@ uint32_t mdlChannelAdd_step_sqTimerNow(uint32_t pnx_entry, unsigned char *self, 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -76,7 +74,7 @@ double d13;
     }
 E_1027dc30:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t1 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -123,7 +121,7 @@ E_1027dc5a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    SqgxVertexShaderRelease_GetFloat20(ebx, &pnx_callee_st, &pnx_callee_top, 0u);
+    SqgxVertexShaderRelease_GetFloat20(ebx, pnx_st, pnx_top, 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     d13 = xi_fpop(pnx_st, pnx_top);
@@ -146,7 +144,7 @@ E_1027dc75:
     *out_ecx = t16;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-    t17 = SqBounds_SumAxis(edi, &pnx_callee_st, &pnx_callee_top, 0u);
+    t17 = SqBounds_SumAxis(edi, pnx_st, pnx_top, 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     d20 = xi_fpop(pnx_st, pnx_top);
@@ -184,7 +182,7 @@ E_1027dca5:
 E_1027dcc6:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-12)));
-    t25 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t25 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t25;
 E_1027dccb:
     xi_st32(XI_PTR(unsigned char *, arg1) + (132), (uint32_t)(eax - ebp));

@@ -11,8 +11,6 @@ uint32_t XiSkeletonActor_FishingProc(uint32_t pnx_entry, unsigned char *self, ui
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -524,7 +522,7 @@ E_100ca63d:
 E_100ca64f:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                XiActor_CXiActor_GetModelFloat9AEC0(XI_CAST(struct XiActor *, ebx), eax, edx, &pnx_callee_st, &pnx_callee_top, 0u);
+                XiActor_CXiActor_GetModelFloat9AEC0(XI_CAST(struct XiActor *, ebx), eax, edx, pnx_st, pnx_top, 0u);
                 t70 = machine_edx;
                 d71 = xi_fpop(pnx_st, pnx_top);
                 xi_stf32(XI_PTR(unsigned char *, ebx) + (1876), (float)((float)d71));

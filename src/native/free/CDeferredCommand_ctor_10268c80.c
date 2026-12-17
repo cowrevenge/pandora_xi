@@ -15,8 +15,6 @@ uint32_t CDeferredCommand_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -100,7 +98,7 @@ E_10268c80:
     xi_st32(self + (12), (uint32_t)(0x10340ad8u));
     *out_edx = t4;
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t7 = machine_edx;
     t8 = xi_ld32(self + (32));
     xi_st32(self + (24), (uint32_t)(t6));

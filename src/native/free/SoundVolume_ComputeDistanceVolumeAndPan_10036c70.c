@@ -12,8 +12,6 @@ uint32_t SoundVolume_ComputeDistanceVolumeAndPan(uint32_t pnx_entry, unsigned ch
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -277,7 +275,7 @@ E_10036d4e:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t25 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_st, &pnx_callee_top, 0u);
+    t25 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), pnx_st, pnx_top, 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     d28 = xi_fpop(pnx_st, pnx_top);
@@ -331,7 +329,7 @@ E_10036df5:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
 
-    t41 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-32)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t41 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     t42 = in_ecx;
     t43 = machine_edx;
     eax = t41;
@@ -351,7 +349,7 @@ E_10036e22:
         xi_fpush(pnx_st, pnx_top, d45);
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-        t46 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t46 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t47 = in_ecx;
         t48 = machine_edx;
         eax = t46;
@@ -406,7 +404,7 @@ E_10036e69:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t51 = camera_manager_get_distance(&pnx_callee_st, &pnx_callee_top, 0u);
+    t51 = camera_manager_get_distance(pnx_st, pnx_top, 0u);
     d52 = xi_fpop(pnx_st, pnx_top);
     eax = t51;
     x0 = d52;
@@ -497,7 +495,7 @@ E_10036dc9:
         xi_fpush(pnx_st, pnx_top, d35);
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-        t36 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t36 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t37 = in_ecx;
         t38 = machine_edx;
         eax = t36;

@@ -11,8 +11,6 @@ void SqMatrixConnect_do_vec4_copy(unsigned char *self, uint32_t arg1, uint32_t i
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -153,7 +151,7 @@ L_1027e7fd: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t17 = StAvatar_UpdateCameraFollow_shared_step(t16, esi, &pnx_callee_st, &pnx_callee_top, 0u);
+    t17 = StAvatar_UpdateCameraFollow_shared_step(t16, esi, pnx_st, pnx_top, 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     d20 = xi_fpop(pnx_st, pnx_top);
@@ -176,7 +174,7 @@ L_1027e7fd: ;
     }
     t22 = arg_0x10;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
-    (SceneCamera_do__CIacos(0u, arg1, esi, edi, t22, in_edi, in_esi, cow_f2bits(loc_4_f), esi, edi, t22, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (SceneCamera_do__CIacos(0u, arg1, esi, edi, t22, in_edi, in_esi, cow_f2bits(loc_4_f), esi, edi, t22, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
     return;
 L_1027e878: ;
     t23 = arg_0x8;
@@ -207,7 +205,7 @@ L_1027e878: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t29 = StAvatar_UpdateCameraFollow_shared_step(edi, t28, &pnx_callee_st, &pnx_callee_top, 0u);
+    t29 = StAvatar_UpdateCameraFollow_shared_step(edi, t28, pnx_st, pnx_top, 0u);
     t30 = in_ecx;
     t31 = machine_edx;
     d32 = xi_fpop(pnx_st, pnx_top);
@@ -229,6 +227,6 @@ L_1027e878: ;
     }
     t34 = arg_0x10;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
-    (SceneCamera_do__CIacos(0u, arg1, edi, esi, t34, in_edi, in_esi, cow_f2bits(loc_4_f), edi, esi, t34, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (SceneCamera_do__CIacos(0u, arg1, edi, esi, t34, in_edi, in_esi, cow_f2bits(loc_4_f), edi, esi, t34, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
     return;
 }

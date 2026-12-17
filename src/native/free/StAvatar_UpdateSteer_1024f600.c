@@ -15,8 +15,6 @@ void StAvatar_UpdateSteer(uint32_t pnx_entry, unsigned char *self, uint32_t arg2
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -285,7 +283,7 @@ E_1024f6f5:
         eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
 E_1024f706:
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-48)));
-        t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
         d22 = xi_fpop(pnx_st, pnx_top);
         eax = t21;
         x0 = d22;
@@ -443,7 +441,7 @@ E_1024f8de:
                 *out_ecx = t53;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
                 xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-                t54 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(t53, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-33)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), xi_ld32(pnx_sp0 + (-52)), in_ecx, edi, machine_edx, esi, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-33)), edi, esi, t53, eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                t54 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(t53, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-33)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), xi_ld32(pnx_sp0 + (-52)), in_ecx, edi, machine_edx, esi, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-33)), edi, esi, t53, eax, pnx_st, pnx_top, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t55 = in_ecx;
                 t56 = machine_edx;
                 ecx = t55;

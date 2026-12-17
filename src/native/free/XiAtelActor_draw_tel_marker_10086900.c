@@ -22,8 +22,6 @@ void XiAtelActor_draw_tel_marker(uint32_t pnx_entry, uint32_t arg1, uint32_t arg
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1828];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1788;
@@ -236,7 +234,7 @@ E_100869a8:
             *out_ecx = 0u;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1696));
             xi_st32(pnx_sp0 + (1736), xi_ld32(pnx_sp0 + (-1736)));
-            (Gfx_NdcToScreen((uint32_t)(uintptr_t)(pnx_sp0 + (-1696)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            (Gfx_NdcToScreen((uint32_t)(uintptr_t)(pnx_sp0 + (-1696)), pnx_st, pnx_top, 0u), 0u);
             t10 = in_ecx;
             t11 = machine_edx;
             xi_st32(pnx_sp0 + (-1744), (uint32_t)(0xbf000000u));
@@ -480,7 +478,7 @@ E_10086b48:
                             t47 = xi_ld16(XI_PTR(unsigned char *, esi) + (0));
                             d48 = xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (0)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
                             xi_fpush(pnx_st, pnx_top, d48);
-                            t49 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                            t49 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                             t50 = machine_edx;
                             t51 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (2));
                             xi_st32(pnx_sp0 + (-1720), (uint32_t)(t51));
@@ -488,7 +486,7 @@ E_10086b48:
                             *out_ecx = t51;
                             d52 = xi_fr(pnx_fcw, (double)(int32_t)t51 * (double)(XI_GLOBAL(float, 0x10329a08u)));
                             xi_fpush(pnx_st, pnx_top, d52);
-                            t53 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                            t53 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                             t54 = in_ecx;
                             t55 = xi_ld16(XI_PTR(unsigned char *, esi) + (0));
                             xi_st16(XI_PTR(unsigned char *, t43) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, t43) + (0)) + (uint16_t)t53)));

@@ -29,8 +29,6 @@ uint32_t KzAfterImage_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t i
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[316];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 276;
@@ -249,7 +247,7 @@ E_1001bc96:
 E_1001bc9c:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-248), xi_ld32(pnx_sp0 + (-180)));
-    CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t1 = machine_edx;
     d2 = xi_fpop(pnx_st, pnx_top);
     edx = t1;
@@ -340,7 +338,7 @@ E_1001bd6e:
     xi_st32(pnx_sp0 + (-188), (uint32_t)(t15));
     *out_edx = t15;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-    (KzAfb_GetVertex1(XI_CAST(unsigned char *, edi), t15, (uint32_t)(uintptr_t)(pnx_sp0 + (-96)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (KzAfb_GetVertex1(XI_CAST(unsigned char *, edi), t15, (uint32_t)(uintptr_t)(pnx_sp0 + (-96)), pnx_st, pnx_top, 0u), 0u);
     t16 = machine_edx;
     edx = t16;
 E_1001bd81:
@@ -350,7 +348,7 @@ E_1001bd81:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-    t18 = (KzAfb_GetVertex2(XI_CAST(unsigned char *, edi), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t18 = (KzAfb_GetVertex2(XI_CAST(unsigned char *, edi), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), pnx_st, pnx_top, 0u), 0u);
     t19 = machine_edx;
     eax = t18;
     edx = t19;
@@ -403,7 +401,7 @@ E_1001bf65:
 E_1001bf69:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-            (VertexProc_12KzAfterImageFv_native((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (VertexProc_12KzAfterImageFv_native((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t59 = machine_edx;
             edx = t59;
         }
@@ -441,7 +439,7 @@ E_1001be49:
         t30 = xi_ld32(pnx_sp0 + (-164));
         xi_st32(pnx_sp0 + (-196), (uint32_t)(t30));
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        BSplineFunc(t30, t29, t28, t27, &pnx_callee_st, &pnx_callee_top, 0u);
+        BSplineFunc(t30, t29, t28, t27, pnx_st, pnx_top, 0u);
         d31 = xi_fpop(pnx_st, pnx_top);
         edi = t30;
         x0 = d31;
@@ -455,7 +453,7 @@ E_1001be68:
         xi_st32(pnx_sp0 + (-208), (uint32_t)(t34));
         xi_st32(pnx_sp0 + (-212), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-196)));
-        BSplineFunc(edi, t34, t33, t32, &pnx_callee_st, &pnx_callee_top, 0u);
+        BSplineFunc(edi, t34, t33, t32, pnx_st, pnx_top, 0u);
         d35 = xi_fpop(pnx_st, pnx_top);
         x0 = d35;
 E_1001be87:
@@ -468,7 +466,7 @@ E_1001be87:
         xi_st32(pnx_sp0 + (-224), (uint32_t)(t38));
         xi_st32(pnx_sp0 + (-228), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-212)));
-        BSplineFunc(edi, t38, t37, t36, &pnx_callee_st, &pnx_callee_top, 0u);
+        BSplineFunc(edi, t38, t37, t36, pnx_st, pnx_top, 0u);
         d39 = xi_fpop(pnx_st, pnx_top);
         x0 = d39;
 E_1001bea6:
@@ -481,7 +479,7 @@ E_1001bea6:
         xi_st32(pnx_sp0 + (-240), (uint32_t)(t42));
         xi_st32(pnx_sp0 + (-244), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (212), xi_ld32(pnx_sp0 + (-228)));
-        BSplineFunc(edi, t42, t41, t40, &pnx_callee_st, &pnx_callee_top, 0u);
+        BSplineFunc(edi, t42, t41, t40, pnx_st, pnx_top, 0u);
         d43 = xi_fpop(pnx_st, pnx_top);
         x0 = d43;
 E_1001bec8:
@@ -494,7 +492,7 @@ E_1001bec8:
         xi_st32(pnx_sp0 + (-192), (uint32_t)(t46));
         xi_st32(pnx_sp0 + (-196), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (228), xi_ld32(pnx_sp0 + (-180)));
-        BSplineFunc(edi, t46, t45, t44, &pnx_callee_st, &pnx_callee_top, 0u);
+        BSplineFunc(edi, t46, t45, t44, pnx_st, pnx_top, 0u);
         d47 = xi_fpop(pnx_st, pnx_top);
         x0 = d47;
 E_1001beea:
@@ -507,7 +505,7 @@ E_1001beea:
         xi_st32(pnx_sp0 + (-208), (uint32_t)(t50));
         xi_st32(pnx_sp0 + (-212), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-196)));
-        BSplineFunc(edi, t50, t49, t48, &pnx_callee_st, &pnx_callee_top, 0u);
+        BSplineFunc(edi, t50, t49, t48, pnx_st, pnx_top, 0u);
         d51 = xi_fpop(pnx_st, pnx_top);
         x0 = d51;
 E_1001bf09:
@@ -528,7 +526,7 @@ E_1001bf09:
 E_1001bf29:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        (VertexProc_12KzAfterImageFv_native(XI_CAST(unsigned char *, ecx), ebp, ebx, ecx, edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (VertexProc_12KzAfterImageFv_native(XI_CAST(unsigned char *, ecx), ebp, ebx, ecx, edi, edx, 0u, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t55 = machine_edx;
         edx = t55;
 E_1001bf2e:
@@ -597,7 +595,7 @@ E_1001bfd3:
         d67 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTRP(unsigned char *, ebx * 0x10u + (uint32_t)(uintptr_t)(self) + 0x48u)) - (double)xi_ldf32(XI_PTRP(unsigned char *, ebx * 0x10u + (uint32_t)(uintptr_t)(self) + 0x548u)));
         xi_stf32(pnx_sp0 + (-132), (float)((float)(double)(float)d67));
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        sceVu0InnerProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-140)), (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), &pnx_callee_st, &pnx_callee_top, 0u);
+        sceVu0InnerProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-140)), (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), pnx_st, pnx_top, 0u);
         d68 = xi_fpop(pnx_st, pnx_top);
     edi = (uint32_t)(uintptr_t)(ebx * 0x10u + (uint32_t)(uintptr_t)(self));
         x0 = d68;
@@ -661,7 +659,7 @@ E_1001c095:
             xi_stf32(pnx_sp0 + (-132), (float)((float)(double)(float)d77));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140));
             xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-            t78 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), &pnx_callee_st, &pnx_callee_top, 0u);
+            t78 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), pnx_st, pnx_top, 0u);
             d79 = xi_fpop(pnx_st, pnx_top);
             eax = t78;
             x0 = d79;
@@ -812,7 +810,7 @@ E_1001c221:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1530u);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        t92 = (CXiSkeletonActor_do_IsFloatClassAccepted(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bc94u))), xi_ld32(pnx_sp0 + (-184)), 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-184))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax), 0u);
+        t92 = (CXiSkeletonActor_do_IsFloatClassAccepted(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bc94u))), xi_ld32(pnx_sp0 + (-184)), 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-184))), pnx_st, pnx_top, 0u, &pnx_callee_eax), 0u);
         t93 = machine_edx;
         eax = t92;
         edx = t93;
@@ -845,7 +843,7 @@ E_1001bf9a:
 E_1001bfb2:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-    (VertexProc_12KzAfterImageFv_native((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (VertexProc_12KzAfterImageFv_native((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t64 = machine_edx;
     edx = t64;
     goto L_1001bfb9;

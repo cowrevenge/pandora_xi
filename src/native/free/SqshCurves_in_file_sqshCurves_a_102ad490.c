@@ -13,8 +13,6 @@ void SqshCurves_in_file_sqshCurves_a(uint32_t pnx_entry, uint32_t in_eax, uint32
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -374,7 +372,7 @@ E_102ad67b:
                     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
                     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-104)));
 
-                    (SqVec_LerpFactor((uint32_t)(uintptr_t)(pnx_sp0 + (-24)), edi, (uint32_t)(uintptr_t)(pnx_sp0 + (-60)), t34, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+                    (SqVec_LerpFactor((uint32_t)(uintptr_t)(pnx_sp0 + (-24)), edi, (uint32_t)(uintptr_t)(pnx_sp0 + (-60)), t34, pnx_st, pnx_top, 0u), 0u);
 E_102ad690:
                     t35 = xi_ld32(pnx_sp0 + (-24));
                     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t35));
@@ -402,7 +400,7 @@ E_102ad6a3:
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-104)));
 
-                t37 = (SqVec_Normalize(xi_ld32(pnx_sp0 + (-108)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                t37 = (SqVec_Normalize(xi_ld32(pnx_sp0 + (-108)), ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                 t38 = in_ecx;
                 d39 = xi_fpop(pnx_st, pnx_top);
                 eax = t37;
@@ -416,7 +414,7 @@ E_102ad6ac:
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
                 xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-108)));
 
-                t40 = SqVec_Dot(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u);
+                t40 = SqVec_Dot(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), pnx_st, pnx_top, 0u);
                 t41 = in_ecx;
                 t42 = machine_edx;
                 d43 = xi_fpop(pnx_st, pnx_top);

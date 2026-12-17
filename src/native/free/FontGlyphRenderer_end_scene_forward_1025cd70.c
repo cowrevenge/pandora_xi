@@ -5,8 +5,6 @@
 
 void FontGlyphRenderer_end_scene_forward(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,5 +24,5 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t5;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)t3 * (double)xi_ldf32(self + (12))));
-    free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx)); return;
+    free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

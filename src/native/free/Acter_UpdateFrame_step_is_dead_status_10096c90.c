@@ -23,8 +23,6 @@ void Acter_UpdateFrame_step_is_dead_status(uint32_t pnx_entry, uint32_t arg1, ui
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -1179,7 +1177,7 @@ E_1009721e:
 E_10097247:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-36)));
-    t69 = ((uint32_t (*)(void))(uintptr_t)0x100780a0u)();
+    t69 = (send_0x01A_action_wrapper(0u, 0u, 0u, 0u, 0u, ecx, edx), 0u);
     eax = t69;
 E_1009724c:
     if (eax != 0u) goto L_10097108;
@@ -1198,7 +1196,7 @@ E_1009726a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-16)));
-    t57 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t57 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t58 = in_ecx;
     t59 = machine_edx;
     d60 = xi_fpop(pnx_st, pnx_top);
@@ -1212,7 +1210,7 @@ L_1009727a: ;
 E_1009727a:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t61 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t61 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     eax = t61;
 E_1009727f:
     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(eax));
@@ -1232,7 +1230,7 @@ E_10097295:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t52 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t52 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t53 = in_ecx;
     t54 = machine_edx;
     d55 = xi_fpop(pnx_st, pnx_top);

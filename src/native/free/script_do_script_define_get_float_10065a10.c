@@ -13,8 +13,6 @@ uint32_t script_do_script_define_get_float(unsigned char *self, uint32_t arg1, u
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -90,7 +88,7 @@ L_10065a3e: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = script_define_get_float(XI_CAST(unsigned char *, eax), &pnx_callee_st, &pnx_callee_top, 0u);
+            t5 = script_define_get_float(XI_CAST(unsigned char *, eax), pnx_st, pnx_top, 0u);
             t6 = in_ecx;
             t7 = in_edx;
             d8 = xi_fpop(pnx_st, pnx_top);

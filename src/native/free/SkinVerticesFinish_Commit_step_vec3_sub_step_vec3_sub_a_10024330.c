@@ -6,8 +6,6 @@
 
 void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +26,7 @@ double d4;
     t1 = in_ecx;
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t3 = sceVu0InnerProduct(arg4, arg4, &pnx_callee_st, &pnx_callee_top, 0u);
+    t3 = sceVu0InnerProduct(arg4, arg4, pnx_st, pnx_top, 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0)) * (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)));
     xi_stf32(XI_PTR(unsigned char *, arg4) + (0), (float)((float)d5));

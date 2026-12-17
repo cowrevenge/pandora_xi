@@ -15,8 +15,6 @@ uint32_t XiSkeletonActor_XiSkeletonActor_update_turn_with_pitch(struct XiSkeleto
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 116;
@@ -580,7 +578,7 @@ L_100c96bb: ;
         t108 = machine_edx;
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t107));
         *out_edx = t108;
-        XiSkeletonActor_update_turn_with_pitch_inner_step(XI_CAST(unsigned char *, t107), ecx, t107, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx);
+        XiSkeletonActor_update_turn_with_pitch_inner_step(XI_CAST(unsigned char *, t107), ecx, t107, pnx_st, pnx_top, 0u, &pnx_callee_ecx);
         t109 = machine_edx;
         d110 = xi_fpop(pnx_st, pnx_top);
         xi_stf32(pnx_sp0 + (-28), (float)((float)(double)(float)d110));

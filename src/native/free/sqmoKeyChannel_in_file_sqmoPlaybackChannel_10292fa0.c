@@ -13,8 +13,6 @@ uint32_t sqmoKeyChannel_in_file_sqmoPlaybackChannel(uint32_t arg1, uint32_t arg2
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,7 +38,7 @@ uint32_t edx;
     edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, arg2), arg1, arg2, in_eax, in_ebp, in_ebx, arg2, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t1 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, arg2), arg1, arg2, in_eax, in_ebp, in_ebx, arg2, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, arg1, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t2 = machine_edx;
     *out_edx = t2;
     xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, arg3 * 4u + t1)));

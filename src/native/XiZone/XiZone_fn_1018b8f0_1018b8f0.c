@@ -8,8 +8,6 @@ uint32_t XiZone_fn_1018b8f0(struct XiZone *self, uint32_t in_edx, uint32_t in_es
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -33,7 +31,7 @@ double d3;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x42c80000u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
-    Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), t1, 0u, edx, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), t1, 0u, edx, t1, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t2 = machine_edx;
     d3 = xi_fpop(pnx_st, pnx_top);
     t4 = (self->field_0x1c);
@@ -50,7 +48,7 @@ double d3;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t5 = ZoneMap_GetFloatRef1CPlus0C(XI_PTRP(unsigned char *, self), &pnx_callee_st, &pnx_callee_top, 0u);
+        t5 = ZoneMap_GetFloatRef1CPlus0C(XI_PTRP(unsigned char *, self), pnx_st, pnx_top, 0u);
         t6 = machine_edx;
         d7 = xi_fpop(pnx_st, pnx_top);
         xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d7));

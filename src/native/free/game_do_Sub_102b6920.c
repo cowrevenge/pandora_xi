@@ -10,8 +10,6 @@
 
 void game_do_Sub(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[280];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 240;
@@ -225,7 +223,7 @@ E_102b6a0c:
         *out_ecx = arg5;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
         xi_st32(pnx_sp0 + (-212), xi_ld32(pnx_sp0 + (-156)));
-        (game_do_Sub_inner_step_a((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), arg1, ebx, arg5, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        (game_do_Sub_inner_step_a((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), arg1, ebx, arg5, pnx_st, pnx_top, 0u), 0u);
         t5 = in_ecx;
         t6 = in_edx;
         xi_st32(pnx_sp0 + (-176), (uint32_t)(arg4));
@@ -288,7 +286,7 @@ E_102b6a59:
         *out_ecx = t11;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60));
         xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-180)));
-        t12 = SqVec_Dot((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), &pnx_callee_st, &pnx_callee_top, 0u);
+        t12 = SqVec_Dot((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), pnx_st, pnx_top, 0u);
         t13 = in_ecx;
         t14 = in_edx;
         d15 = xi_fpop(pnx_st, pnx_top);
@@ -297,7 +295,7 @@ E_102b6a59:
         xi_st32(pnx_sp0 + (-196), (uint32_t)(t10));
         *out_edx = t14;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-188)));
-        t16 = SqVec_Dot(t10, esi, &pnx_callee_st, &pnx_callee_top, 0u);
+        t16 = SqVec_Dot(t10, esi, pnx_st, pnx_top, 0u);
         t17 = in_edx;
         d18 = xi_fpop(pnx_st, pnx_top);
         d19 = xi_fr(pnx_fcw, d18 + (double)(XI_GLOBAL(float, 0x1032961cu)));

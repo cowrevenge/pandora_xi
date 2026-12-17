@@ -19,8 +19,6 @@ void png_handle_sCAL(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, u
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -276,7 +274,7 @@ E_102c5ec0:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-    fn_103173d1(ecx, XI_CAST(unsigned char *, esi + 1u), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (-32)), eax, 0u, ebx, ecx, edi, edx, esi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_103173d1(ecx, XI_CAST(unsigned char *, esi + 1u), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (-32)), eax, 0u, ebx, ecx, edi, edx, esi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t16 = machine_edx;
     d17 = xi_fpop(pnx_st, pnx_top);
     edx = t16;
@@ -319,7 +317,7 @@ E_102c5ef3:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    fn_103173d1((uint32_t)(uintptr_t)(pnx_sp0 + (4)), XI_CAST(unsigned char *, eax + 1u), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (-32)), eax, 0u, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (4)), edi, edx, esi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_103173d1((uint32_t)(uintptr_t)(pnx_sp0 + (4)), XI_CAST(unsigned char *, eax + 1u), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (-32)), eax, 0u, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (4)), edi, edx, esi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t18 = machine_edx;
     d19 = xi_fpop(pnx_st, pnx_top);
     edx = t18;

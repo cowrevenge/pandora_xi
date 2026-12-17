@@ -5,8 +5,6 @@
 
 void MoDX_Update(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,7 +35,7 @@ double d3;
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (3756)) * (double)(XI_GLOBAL(float, 0x10329ce8u))) + xi_ldf64(self + (3764)));
     xi_stf64(self + (3764), (double)(d5));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     d6 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (3760), (float)((float)d6));
     return;

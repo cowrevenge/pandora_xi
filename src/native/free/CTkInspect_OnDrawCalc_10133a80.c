@@ -26,8 +26,6 @@ void CTkInspect_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[256];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 216;
@@ -266,7 +264,7 @@ E_10133abe:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
 
-    t8 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t8 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     d11 = xi_fpop(pnx_st, pnx_top);
@@ -279,7 +277,7 @@ E_10133ac3:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
 
-    t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t13 = machine_edx;
     eax = t12;
     edx = t13;
@@ -466,7 +464,7 @@ E_10133bce:
                                 t40 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
                                 xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
 
-                                t41 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t40), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), edi, machine_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                                t41 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t40), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), edi, machine_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                                 t42 = in_ecx;
                                 eax = t41;
                                 ecx = t42;

@@ -23,8 +23,6 @@ uint32_t YmCameraTask_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -157,7 +155,7 @@ E_1003cc80:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u));
     t11 = xi_ld32(self + (116));
     xi_st32(self + (196), (uint32_t)(0u));
-    YmGenerater_BuildAttachMatrix(0u, XI_CAST(unsigned char *, t11 + 0x30u), (uint32_t)(uintptr_t)(self + 0x80u), 0u, 0u, in_df, eax, in_ebp, ebx, t11 + 0x30u, edi, edx, esi, in_ebp, ebx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    YmGenerater_BuildAttachMatrix(0u, XI_CAST(unsigned char *, t11 + 0x30u), (uint32_t)(uintptr_t)(self + 0x80u), 0u, 0u, in_df, eax, in_ebp, ebx, t11 + 0x30u, edi, edx, esi, in_ebp, ebx, edi, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t12 = in_ecx;
     d13 = xi_fpop(pnx_st, pnx_top);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (116))) + (112)) >> 0x14u & 1u)
@@ -171,7 +169,7 @@ E_1003cd11:
         t14 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
-        (YmCameraManager_GetDefaultCamera((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, ebx, ecx, edi, edx, esi, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YmCameraManager_GetDefaultCamera((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, ebx, ecx, edi, edx, esi, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
 E_1003cd28:
     t15 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) + 1u;
@@ -210,7 +208,7 @@ E_1003cd71:
 E_1003cfd5:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t58 = CMoPathObject_ctor(XI_CAST(unsigned char *, arg1 + 0x70u), 0u, ebx, arg1 + 0x70u, edi, edx, esi, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        t58 = CMoPathObject_ctor(XI_CAST(unsigned char *, arg1 + 0x70u), 0u, ebx, arg1 + 0x70u, edi, edx, esi, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         xi_st32(self + (192), (uint32_t)(t58));
         loc_24 = in_ebx;
         loc_28 = in_ebp;
@@ -281,7 +279,7 @@ E_1003cdea:
                 t37 = xi_ld32(self + (196));
                 d38 = (double)xi_ldf32(XI_PTR(unsigned char *, t35) + (164));
                 xi_stf32(XI_PTR(unsigned char *, t37) + (32), (float)((float)d38));
-                camera_manager_get_fov(&pnx_callee_st, &pnx_callee_top, 0u);
+                camera_manager_get_fov(pnx_st, pnx_top, 0u);
                 d39 = xi_fpop(pnx_st, pnx_top);
                 xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (196))) + (36), (float)((float)d39));
                 esi = 3u;

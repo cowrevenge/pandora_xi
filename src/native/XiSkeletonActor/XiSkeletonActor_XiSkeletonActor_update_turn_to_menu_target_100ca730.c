@@ -11,8 +11,6 @@ uint32_t XiSkeletonActor_XiSkeletonActor_update_turn_to_menu_target(struct XiSke
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -133,7 +131,7 @@ double d20;
                     xi_st32(XI_PTR(unsigned char *, ebx) + (2532), (uint32_t)(0x3f800000u));
                     *out_edx = t7;
                     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-36)));
-                    XiActor_XiActor_forward(XI_PTRP(struct XiActor *, self), eax, edx, &pnx_callee_st, &pnx_callee_top, 0u);
+                    XiActor_XiActor_forward(XI_PTRP(struct XiActor *, self), eax, edx, pnx_st, pnx_top, 0u);
                     t8 = in_edx;
                     d9 = xi_fpop(pnx_st, pnx_top);
                     xi_stf32(XI_PTR(unsigned char *, ebx) + (1876), (float)((float)d9));

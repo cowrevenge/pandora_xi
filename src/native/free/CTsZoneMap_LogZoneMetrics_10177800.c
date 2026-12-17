@@ -12,8 +12,6 @@ void CTsZoneMap_LogZoneMetrics(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[364];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 324;
@@ -139,7 +137,7 @@ E_1017782f:
         d9 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x10621c94u + t8)) * (double)(XI_GLOBAL(float, 0x1032d68cu)));
         xi_fpush(pnx_st, pnx_top, d9);
         xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-        t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t11 = in_ecx;
         t12 = machine_edx;
         eax = t10;
@@ -153,7 +151,7 @@ E_1017784c:
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, d13);
         xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-272)));
-        t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t14 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t15 = in_ecx;
         t16 = machine_edx;
         eax = t14;
@@ -166,7 +164,7 @@ E_1017785e:
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, d17);
         xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-276)));
-        t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t18 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t19 = in_ecx;
         t20 = machine_edx;
         eax = t18;
@@ -179,7 +177,7 @@ E_10177870:
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, d21);
         xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-280)));
-        t22 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+        t22 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t23 = in_ecx;
         t24 = machine_edx;
         eax = t22;

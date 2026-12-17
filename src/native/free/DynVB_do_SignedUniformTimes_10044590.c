@@ -7,8 +7,6 @@
 uint32_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -51,7 +49,7 @@ E_10044590:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t1 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -60,14 +58,14 @@ E_10044590:
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t6 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t6 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(XI_PTR(unsigned char *, t5) + (4), (float)((float)d9));
     *out_edx = t8;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t10 = machine_edx;
     d11 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(XI_PTR(unsigned char *, t5) + (8), (float)((float)d11));
@@ -89,7 +87,7 @@ E_10044590:
         esi = t5;
 E_100445dc:
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t16 = Rand_UniformTimes(arg2, 0u, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+        t16 = Rand_UniformTimes(arg2, 0u, arg2, pnx_st, pnx_top, 0u, &pnx_callee_edx);
         d17 = xi_fpop(pnx_st, pnx_top);
         t18 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
         t19 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));

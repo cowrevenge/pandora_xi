@@ -24,8 +24,6 @@ void CMoDistModelElem_BuildDistortedMesh(uint32_t pnx_entry, unsigned char *self
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -151,7 +149,7 @@ E_1004333d:
 E_10043347:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-    t1 = CMoD3bElem_wraps_GetGlobalByte(eax, in_ecx, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    t1 = CMoD3bElem_wraps_GetGlobalByte(eax, in_ecx, machine_edx, machine_edx, pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t2 = machine_edx;
     d3 = xi_fpop(pnx_st, pnx_top);
     eax = t1;
@@ -295,7 +293,7 @@ E_1004347f:
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t26 = CMoDistMorphElem_ValidateMorphData(0u, ecx, eax, ebx, 1u, ebx, ecx, edi, edx, esi, in_fswx, ebx, esi, eax, ebx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        t26 = CMoDistMorphElem_ValidateMorphData(0u, ecx, eax, ebx, 1u, ebx, ecx, edi, edx, esi, in_fswx, ebx, esi, eax, ebx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t27 = in_ecx;
         t28 = machine_edx;
         eax = t26;

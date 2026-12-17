@@ -9,8 +9,6 @@ void D3DX_png_build_gamma_table(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -332,7 +330,7 @@ E_102f1af8:
                     d51 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (XI_GLOBAL(double, 0x10342dd0u))) + (XI_GLOBAL(double, 0x1032ab90u)));
                     xi_fpush(pnx_st, pnx_top, d51);
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-56)));
-                    t52 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                    t52 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                     eax = t52;
 E_102f1b09:
                     t53 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (324)) + arg_0x4 * 4u));
@@ -430,7 +428,7 @@ E_102f1a07:
                 d30 = xi_fr(pnx_fcw, x0 * loc_2c_d);
                 xi_fpush(pnx_st, pnx_top, d30);
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-56)));
-                t31 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t31 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t32 = in_ecx;
                 t33 = machine_edx;
                 eax = t31;
@@ -562,7 +560,7 @@ E_102f18ae:
             d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (XI_GLOBAL(double, 0x10342dc8u))) + (XI_GLOBAL(double, 0x1032ab90u)));
             xi_fpush(pnx_st, pnx_top, d10);
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-56)));
-            t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t11 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             eax = t11;
 E_102f18bf:
             t12 = arg_0x4;

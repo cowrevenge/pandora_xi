@@ -38,8 +38,6 @@ uint32_t CD3DXImage_LoadPNG(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[484];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 444;
@@ -625,13 +623,13 @@ E_102dc725:
 E_102dc73b:
             d47 = xi_ldf64(pnx_sp0 + (-88));
             xi_stf64(pnx_sp0 + (-364), (double)(d47));
-            xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-372), (uint64_t)((XI_GLOBAL(double, 0x10346130u))));
+            xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-372), (double)((XI_GLOBAL(double, 0x10346130u))));
             t48 = xi_ld32(pnx_sp0 + (-8));
             xi_st32(pnx_sp0 + (-376), (uint32_t)(t48));
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-360)));
-            t49 = (D3DX_png_set_gamma(t48, cow_dlo((XI_GLOBAL(double, 0x10346130u))), cow_dhi((XI_GLOBAL(double, 0x10346130u))), cow_dlo(d47), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            t49 = (D3DX_png_set_gamma(t48, cow_dlo((XI_GLOBAL(double, 0x10346130u))), cow_dhi((XI_GLOBAL(double, 0x10346130u))), cow_dlo(d47), pnx_st, pnx_top, 0u), 0u);
             t50 = in_ecx;
             t51 = machine_edx;
             eax = t49;
@@ -1183,7 +1181,7 @@ E_102dc993:
     d117 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d113 * (XI_GLOBAL(double, 0x10342dc8u))) + (XI_GLOBAL(double, 0x1032ab90u)));
     xi_fpush(pnx_st, pnx_top, d117);
     xi_st32(pnx_sp0 + (328), xi_ld32(pnx_sp0 + (-356)));
-    t118 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+    t118 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
     t119 = machine_edx;
     t120 = xi_ld32(pnx_sp0 + (-24));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t120 + 1u));

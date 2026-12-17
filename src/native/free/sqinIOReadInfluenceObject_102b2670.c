@@ -20,8 +20,6 @@ uint32_t sqinIOReadInfluenceObject(uint32_t pnx_entry, unsigned char *self, uint
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[736];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 696;
@@ -685,7 +683,7 @@ E_102b291b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (612), xi_ld32(pnx_sp0 + (-620)));
 
-    t55 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-628)), 0x103bfba0u, ecx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t55 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-628)), 0x103bfba0u, ecx, edi, edx, esi, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t56 = in_ecx;
     t57 = machine_edx;
     d58 = xi_fpop(pnx_st, pnx_top);
@@ -724,7 +722,7 @@ E_102b293f:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (612), xi_ld32(pnx_sp0 + (-620)));
 
-    t63 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, 0u, 0x103bfba0u, ecx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t63 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, 0u, 0x103bfba0u, ecx, edi, edx, esi, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t64 = in_ecx;
     t65 = machine_edx;
     d66 = xi_fpop(pnx_st, pnx_top);

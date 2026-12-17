@@ -11,8 +11,6 @@ void KaHelpMes_Exec(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -71,14 +69,14 @@ unsigned af;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-            t22 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+            t22 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
             t23 = in_ecx;
             t24 = machine_edx;
             d25 = xi_fpop(pnx_st, pnx_top);
             *out_edx = t24;
             d26 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) - d25);
             xi_fpush(pnx_st, pnx_top, d26);
-            t27 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+            t27 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
             t28 = machine_edx;
             xi_st32(self + (84), (uint32_t)(t27));
             if ((int32_t)t27 > 0)
@@ -119,14 +117,14 @@ unsigned af;
                 *out_ecx = t7;
                 *out_edx = t8;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-                t9 = CTkInputCtrl_fn_10014cf0(t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+                t9 = CTkInputCtrl_fn_10014cf0(t6, 0u, pnx_st, pnx_top, 0u);
                 t10 = in_ecx;
                 t11 = machine_edx;
                 d12 = xi_fpop(pnx_st, pnx_top);
                 *out_ecx = t10;
                 d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 * (double)(XI_GLOBAL(float, 0x1032a1acu))) + (double)(int32_t)xi_ld32(self + (76)));
                 xi_fpush(pnx_st, pnx_top, d13);
-                t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
+                t14 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
                 t15 = in_ecx;
                 xi_st32(self + (76), (uint32_t)(t14));
                 if ((int32_t)(uint32_t)((int32_t)t14 >> 4u) <= (int32_t)t6)
@@ -177,7 +175,7 @@ unsigned af;
         eax = xi_ld32(self + (100));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t1 = machine_edx;
         edx = t1;
     }
@@ -186,7 +184,7 @@ unsigned af;
         eax = xi_ld32(self + (104));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x18u), (uint32_t)(uintptr_t)(self + 0x18u), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x18u), (uint32_t)(uintptr_t)(self + 0x18u), edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t29 = machine_edx;
         edx = t29;
     }
@@ -194,7 +192,7 @@ unsigned af;
     {
         eax = xi_ld32(self + (108));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), (uint32_t)(uintptr_t)(self + 0x30u), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), (uint32_t)(uintptr_t)(self + 0x30u), edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
     return;
 }
