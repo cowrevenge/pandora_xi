@@ -1,0 +1,800 @@
+32-bit queue: 30 rows to ask (store holds 3360)
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 1s
+syntax check: 0/2 files with compile errors (1s)
+chunk pnx32c000: 2/2 pass  (7s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 7s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 962, 'error': 371, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10036050  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1003e2a0  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  2/30 chunk {'gold': 2} | store gold 962 (trusted 946) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 2/2 pass  (4s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 964, 'error': 369, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1003e650  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1003e690  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  4/30 chunk {'gold': 2} | store gold 964 (trusted 948) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 1s
+syntax check: 0/2 files with compile errors (1s)
+chunk pnx32c000: 2/2 pass  (4s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 966, 'error': 367, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1003e6a0  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1003ef00  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  6/30 chunk {'gold': 2} | store gold 966 (trusted 950) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 1s
+syntax check: 0/2 files with compile errors (1s)
+chunk pnx32c000: 2/2 pass  (5s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 968, 'error': 365, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1003ef10  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005e4f0  10 mismatch(es), first at state 3 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  8/30 chunk {'gold': 2} | store gold 968 (trusted 952) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 1s
+syntax check: 0/2 files with compile errors (1s)
+chunk pnx32c000: 2/2 pass  (12s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 12s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 970, 'error': 363, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (4s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005e520  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005e550  10 mismatch(es), first at state 2 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  10/30 chunk {'gold': 2} | store gold 970 (trusted 954) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 2/2 pass  (3s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 972, 'error': 361, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005e620  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005e720  10 mismatch(es), first at state 1 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  12/30 chunk {'gold': 2} | store gold 972 (trusted 956) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 2/2 pass  (3s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 974, 'error': 359, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005e970  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (5s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 7s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005f370  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  14/30 chunk {'gold': 2} | store gold 974 (trusted 958) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 2/2 pass  (3s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1846, 'noisy': 48, 'gold': 976, 'error': 357, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1005f4f0  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10060940  10 mismatch(es), first at state 2 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  16/30 chunk {'gold': 2} | store gold 976 (trusted 960) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 1s
+syntax check: 0/2 files with compile errors (1s)
+chunk pnx32c000: 1/2 pass  (16s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  gold 1  fail 1
+
+LIFT PROOF  1/2 pass (50.0%)  in 18s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  out-of-region write                  1
+
+one example per pattern:
+  out-of-region write          0x10063c50  3 mismatch(es), first at state 134 (out-of-region write) fault 0/0 @# #/# x0 other store=missing A:0/# B:0/# reg=- #/# e
+  x86 verdicts: {'fail': 1847, 'noisy': 48, 'gold': 977, 'error': 355, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10064180  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  18/30 chunk {'fail': 1, 'gold': 1} | store gold 977 (trusted 961) judged 3360
+  tree: 2 entries, 16 files
+  link_closure: registry candidates: 21279
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 1/2 pass  (4s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  gold 1  fail 1
+
+LIFT PROOF  1/2 pass (50.0%)  in 7s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  callee-saved register                1
+
+one example per pattern:
+  callee-saved register        0x100673c0  10 mismatch(es), first at state 2 (callee-saved register) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=esi #/# es
+  x86 verdicts: {'fail': 1848, 'noisy': 48, 'gold': 978, 'error': 353, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x100673a0  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  20/30 chunk {'gold': 1, 'fail': 1} | store gold 978 (trusted 962) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 2/2 pass  (4s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1848, 'noisy': 48, 'gold': 980, 'error': 351, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10067e60  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10069d30  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  22/30 chunk {'gold': 2} | store gold 980 (trusted 964) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 1s
+syntax check: 0/2 files with compile errors (1s)
+chunk pnx32c000: 2/2 pass  (3s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1848, 'noisy': 48, 'gold': 982, 'error': 349, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10069e90  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1006b040  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  24/30 chunk {'gold': 2} | store gold 982 (trusted 966) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 1/2 pass  (3s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  gold 1  fail 1
+
+LIFT PROOF  1/2 pass (50.0%)  in 6s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  fault                                1
+
+one example per pattern:
+  fault                        0x1006ba10  10 mismatch(es), first at state 49 (fault) fault 0/-# @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=0 af
+  x86 verdicts: {'fail': 1849, 'noisy': 48, 'gold': 983, 'error': 347, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1006b4f0  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  26/30 chunk {'gold': 1, 'fail': 1} | store gold 983 (trusted 967) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 0s
+syntax check: 0/2 files with compile errors (0s)
+chunk pnx32c000: 1/2 pass  (31s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  gold 1  fail 1
+
+LIFT PROOF  1/2 pass (50.0%)  in 36s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  eax                                  1
+
+one example per pattern:
+  eax                          0x1006cc80  1 mismatch(es), first at state 0 (eax) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=eax #/# esp=#/# clean=0 afaul
+  x86 verdicts: {'fail': 1850, 'noisy': 48, 'gold': 984, 'error': 345, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1006cf90  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  28/30 chunk {'fail': 1, 'gold': 1} | store gold 984 (trusted 968) judged 3360
+  tree: 2 entries, 12 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 3/3 files (0 bad) 1s
+syntax check: 0/2 files with compile errors (1s)
+chunk pnx32c000: 2/2 pass  (5s)
+
+TIERS  gold 2
+
+LIFT PROOF  2/2 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 1850, 'noisy': 48, 'gold': 986, 'error': 343, 'nocompile': 70, 'hang': 24, 'timeout': 5, 'weak': 24, 'silver': 10}
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x1006dcd0  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  tree: 1 entries, 9 files
+  link_closure: registry candidates: 21280
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x100719f0  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x2 image store=extra A:0/# B:1/# reg=- #/# esp=#/# clean=0 a
+  x86 verdicts: {'fail': 1}
+  poison(x86): 0 of 1 still gold after sabotage
+  tree: 1 entries, 9 files
+  30/30 chunk {'gold': 2} | store gold 986 (trusted 970) judged 3360
+stopped after 30 rows asked; 0 left
