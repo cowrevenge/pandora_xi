@@ -1,0 +1,46 @@
+Pass 229 rule: the machine has one floating-point stack, so share the caller's x87 view
+
+THE DEFECT, proven by reading the vendor (read only). vendor/cow_ffxi_disassembly/src/lifted/cow_10002e80.c:
+
+    cow_cdecl(g, COW_IMG(0x10002ee0u), 1, arg1);   /* the callee fld's its result onto THE stack */
+    d3 = cow_take_float(g);                          /* the caller pops that same stack */
+
+What the station emitted for that same unit:
+
+    double pnx_callee_st = 0.0;  unsigned pnx_callee_top = 0u;
+    Gfx_GetAspectTableB(arg1, &pnx_callee_st, &pnx_callee_top, 0u);   /* callee writes a scratch */
+    d3 = xi_fpop(pnx_st, pnx_top);                                     /* caller pops its OWN array */
+
+The callee's value is dropped on the floor and the caller pops words nobody wrote. That is not a stub problem or a
+judge problem: it is one generator rule, in the x87 arm of fill_reg_tail, that minted a scratch instead of handing
+the callee the x87 view this unit already receives. 611 installed units carry the split (build/sharepop229.py).
+
+THE RULE. When this unit is on the x87 path - the SAME flag that decides whether its signature carries
+`double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw` - and the callee declares pnx_st / pnx_top at textually the
+same type, pass our own parameter down (it is already a pointer, so no '&'), and exempt that position from the
+boundary-crossing loop, which would otherwise invent a cast the types do not need. Fail closed: any other declared
+shape keeps today's scratch route, and anything the scratch route cannot name still refuses with today's sentence.
+Switch PNX_X87_SHARE229=0 restores the pre-pass behaviour word for word.
+
+NO NEW AUTHORITY and no drift: the spelling of the view is ONE module-level constant, X87_VIEW_PARAMS229, that the
+emitter and the sharing arm both read - the pass-141 lesson that two vocabularies for one fact are how a release
+silently loses a parameter.
+
+CONTROL, seven arms, all PASS (build/control_x87share229.py), gated IN PROCESS because build/install_127.py skips
+installed rows and so cannot be an arm:
+  1 population    611 rows re-rendered both ways: 608 gained the shared view, 0 worse, 3 unchanged.
+  2 attributable  PNX_X87_SHARE229=0 equals `git show HEAD:tools/nativeize.py` for all 611 (0 rows differ).
+  3 shape         150 changed rows diffed as LINE MULTISETS (a positional zip reported 72,539 problems because this
+                  rule DELETES scratch declarations and misaligns the comparison): every added line names the view,
+                  every removed line is a scratch, and classify stays clean.
+  4 predicate     asked of the shipping function, and it says NO: a callee declaring `float *pnx_st` keeps the
+                  scratch, a `uint32_t *pnx_top` keeps the scratch, a caller without the view never shares, and
+                  pnx_fcw - not this rule's business - renders identically on and off.
+  5 can-fail      40 rows OUTSIDE the population: 0 moved.
+  6 no-drift      60 installed GOLD rows re-rendered both ways: 0 moved; and 0 of the 611 population rows is gold
+                  on either judge, which is what makes the release safe.
+  7 compile       25 changed rows compile ok at x64 AND x86 through install_127's own gate shape, with the header
+                  written from transpile's return (not a guessed slice) and sibling headers copied beside the temp
+                  .c. The temp tree is on the repo's drive: tools/build.py calls os.path.relpath(path, NATIVE) and a
+                  C: temp dir raised 'path is on mount C:, start on mount D:' - an instrument bug that looks
+                  exactly like a compile failure.

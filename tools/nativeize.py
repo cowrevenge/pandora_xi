@@ -2564,10 +2564,25 @@ def narrow_word_wrap(v, form):
     return v
 
 
+# PASS 229: the ONE spelling of the x87 view a unit on the x87 path receives. The emitter and the callee-sharing
+# arm both read this, so the station cannot declare `double *pnx_st` in one place and compare against a different
+# string in the other - the class of bug that made pass 141's two vocabularies disagree by one parameter, and the
+# reason a "one rule for N KB" claim has to be measured against gold units before it is believed.
+X87_VIEW_PARAMS229 = (('pnx_st', 'double *'), ('pnx_top', 'unsigned *'), ('pnx_fcw', 'uint32_t'))
+X87_SHARE229 = (os.environ.get('PNX_X87_SHARE229') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+def x87_view_decls():
+    """The parameter declarations for a unit on the x87 path, from X87_VIEW_PARAMS229. Byte-identical to the three
+    lines this replaces: a pointer type and its name have NO space between them ('double *pnx_st')."""
+    return [(_t229 + _n229) if _t229.endswith('*') else ('%s %s' % (_t229, _n229))
+            for (_n229, _t229) in X87_VIEW_PARAMS229]
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False,
-                  frame_args=None, entry=None):
+                  frame_args=None, entry=None, caller_x87=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -2575,6 +2590,7 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
     the judge is there to catch, not the generator.
     """
     vals, notes = [], []
+    shared229 = set()          # PASS 229: positions filled from THIS unit's own x87 view
     for _ti, pn in enumerate(tail):
         if pn == 'pnx_entry':
             # the block-entry address: 0 matches no case, so the callee runs its normal entry
@@ -2863,6 +2879,28 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                 # `tail` is the callee's LAST parameters, so index from the end of the declared list
                 _ty = (_all[len(_all) - len(tail) + _ti]
                        if _all and len(_all) >= len(tail) else '') or ''
+            # PASS 229: THE MACHINE HAS ONE FLOATING-POINT STACK. The vendor's own lift pops the value the
+            # callee pushed from the SAME state (`cow_cdecl(g, COW_IMG(0x10002ee0u), 1, arg1); d3 =
+            # cow_take_float(g);`), but this generator minted a scratch local for the callee's pnx_st / pnx_top
+            # and left the unit's own pop reading `pnx_st, pnx_top` - so the callee's result was dropped and the
+            # pop read words nobody wrote (611 installed units carry that split, build/sharepop229.py). When this
+            # unit is on the x87 path it ALREADY receives that state as parameters, and if the callee declares
+            # the slot at textually the same type the faithful answer is to hand our own view down. Our
+            # parameter is already a pointer, so it goes without `&`, and the position is recorded so the
+            # boundary-crossing loop below does not re-wrap a value that is already the declared type. Admitted
+            # only on an exact type match against X87_VIEW_PARAMS229 - the same constant the emitter uses to
+            # declare it - so a callee declaring a different shape still takes the scratch route or refuses.
+            if X87_SHARE229 and caller_x87 and pn in ('pnx_st', 'pnx_top'):
+                _want229 = dict(caller_x87).get(pn)
+                if _want229 and re.sub(r'\s+', ' ', _ty.strip()) == _want229:
+                    vals.append(pn)
+                    shared229.add(_ti)
+                    notes.append(
+                        'shares this unit\'s own x87 view %s (%s) with the callee instead of a scratch local: '
+                        'the guest has one floating-point stack, the callee declares the slot at the same type, '
+                        'and the pops this unit does after the call read exactly the words the callee writes'
+                        % (pn, _want229))
+                    continue
             if _ty.rstrip().endswith('*'):
                 # the prefix is `pnx_` (four characters); slicing five named every slot local
                 # pnx_callee_t, which is what the first version of this rule shipped
@@ -3079,6 +3117,10 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
     for _i, _v in enumerate(vals):
         _t = (ptypes or [None] * len(vals))[_i] if _i < len(ptypes or []) else None
         if not _t:
+            continue
+        if _i in shared229:
+            # PASS 229: the value IS this unit's own parameter of that exact declared type, so there
+            # is no boundary to cross - wrapping it would invent a cast the types do not need.
             continue
         if _t.rstrip().endswith('*'):
             if _v.startswith('&'):
@@ -6811,8 +6853,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                         frame_args=frame_args, entry=entry,
                                         # the control word this unit may hand over: the SAME flag that
                                         # decides whether pnx_fcw is in its signature, not a guess about
-                                        # what the body happens to mention
-                                        caller_fcw=bool(x87_state))
+                                        # what the body happens to mention. PASS 229 passes that fact
+                                        # again under its own name: the x87 VIEW is declared by exactly
+                                        # this flag, so the sharing arm can only fire when the
+                                        # parameters exist in this unit's signature.
+                                        caller_fcw=bool(x87_state),
+                                        caller_x87=(X87_VIEW_PARAMS229 if x87_state else None))
             if vals is None:
                 # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
                 # which parameter could not be named, so a census grouping on the clause saw 31 rows with
@@ -7544,9 +7590,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                             ('xi_as_f32(%s)' % load) if ctype == 'float' else
                             ('(%s)(%s)' % (ctype, load))))
         if x87_state:
-            _a.append('double *pnx_st')
-            _a.append('unsigned *pnx_top')
-            _a.append('uint32_t pnx_fcw')
+            for _d229 in x87_view_decls():          # PASS 229: one vocabulary with the sharing arm
+                _a.append(_d229)
         _outs = sorted(out_regs)
         for r in _outs:
             _a.append('uint32_t *out_%s' % r)
