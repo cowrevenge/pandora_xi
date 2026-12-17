@@ -1,0 +1,36 @@
+Pass 227: the machinery buckets are not stale, they are failing today - and a cold prover scratch produces a different answer
+
+Group taken: the buckets the store CALLS judged but that decide nothing about the unit - error/link_error 56,
+error/no_row_output 52, nocompile/compile_blocked 12, hang 9, nocompile/compile:C2197 5, timeout 2,
+error/harness_timeout 1, error/queue_missing 1 = 138 of the rows on the counted 32-bit judge. tools/judge_native.py
+itself calls eight reasons NO_ANSWER ('the machinery did not answer, the judge did not say no'), so these are booked
+as judged-failed while saying nothing.
+
+Theory and result. I expected them to be STALE - booked before the pass-219 shim-TU fix, the pass-225 header-index
+repair and the release, and protected from the stale queue because their bytes never moved. build/machinery227.py
+counted them and named each bucket's smallest unit; build/pool227.json re-asked them through the drain (XREFRESH=1,
+one row per chunk so the COW_LIFT_EXTRA_SRCS env cap is not blown, the standing queue stopped so two judge processes
+never share the prover scratch). The budget bought 27 rows: 3 left the machinery buckets for real verdicts and 24
+came back the SAME answer (110 error / 17 nocompile / 9 hang / 2 timeout became 107 / 17 / 9 / 2 plus 3 fail). So the
+staleness theory was wrong for this population and the pass says so: 135 rows are a LIVE defect set in
+tools/judge_native.py, not queue dust, and that is where the unjudged gold is hiding.
+
+The instrument lesson. Probing the smallest row (Sky_store_members_indirect, 1003de00) in an ISOLATED prover scratch
+(PNX_X86_TAG, to leave the drain alone) returned `no_adapter: no src/lifted file for this entry` - which reads like a
+defect in the row. The same row in the WARM shared scratch is `COWDIFF PASS 1003de00 states=133 blocks=6/6
+clean=100 afault=33 asym=0 grade=exact judge=2` = GOLD. assemble() had copied 9 files instead of the ~190 the link
+closure admits, so lift_proof found no unit and booked a machinery answer. Standing rule recorded: a machinery answer
+from a cold scratch is not a verdict about the unit - reproduce it in the warm tree before believing it. Sixth
+instrument this grind that needed a known answer, and the first whose failure mode was the scratch being cold rather
+than my regex being wrong.
+
+Correction to the pass-225 message, so the record is right: it claimed this pass unblocked 'the already-written
+PNX_UNDERCALL205 raw-call rule'. That rule actually SHIPPED at pass 206 (bare cdecl/stdcall admitted to pass 91's
+under-supply delegation, 109 raw calls removed, 0 gold). What pass 225 unblocked is further header-changing releases
+such as the remaining CRT renames.
+
+Standing: the drain is back on build/pool195.json at XBUDGET=21600 and is the lever - it moved the goal number from
+632 to 637 gold of 2,289 judged (628 control-trusted) while this pass was being measured. 4,318 of its rows are gold
+on the x64 prover and have never been judged on the counted judge. Next: the two buckets proved live - link_error 56
+(the unresolved-symbol family, _wrapper names already a known sub-case) and no_row_output 52 - both judge-side, my
+lane, no unit byte needs to move.
