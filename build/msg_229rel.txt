@@ -1,0 +1,18 @@
+Pass 229 release: 606 units re-rendered to share the caller's x87 view
+
+The tree the rule applies to. 611 units carry the scratch-and-pop split; the converging driver asked 609 (2 are in
+the frozen set and were left exactly as they were) and 606 shipped through the gate (classify clean, x64 ok, x86
+ok, include-ok). Three were refused by the station for OTHER reasons and keep their pre-pass text - 10011a00
+('guest plumbing left after rewrite: vendor helper call (not modelled)'), 100facf0, 1018c2b0 - so the release
+regressed nothing and did not pretend to fix them.
+
+PROOF, not a per-unit gate: build/rel225.py compiles the WHOLE tree at BOTH arches and re-renders exactly the rows
+the compiler names, because the per-unit gate cannot see a cross-unit break (that cost this repo 39 x64 errors in
+pass 184 and 79 in pass 199). Baseline before the release: x64 21,280 ok / 0 fail, x86 21,280 ok / 0 fail,
+pointer-width 0. After the release: the same numbers, verdict FIXED POINT after 1 round, new failures since
+baseline 0, frozen failures 0. Units on disk 21,280 == registry 21,280, 0 orphans, 0 missing.
+
+The standing drain was stopped for the whole release (a verdict booked against a mid-release tree is a fossil with
+a timestamp) and comes back on the stale queue, which re-asks exactly the rows whose bytes moved - the 122 of these
+611 that already hold a counted verdict are all non-gold, so nothing gold is at risk and every re-ask is an
+improvement in what the board is allowed to claim.
