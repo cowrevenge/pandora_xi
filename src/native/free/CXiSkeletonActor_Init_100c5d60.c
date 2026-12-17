@@ -174,7 +174,7 @@ E_100c5d60:
     xi_st32(self + (1576), (uint32_t)(t13));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t14 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu), &pnx_callee_edx), 0u));
+    t14 = (uint32_t)(uintptr_t)(fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu), &pnx_callee_edx));
     d15 = (double)xi_ldf32(self + (68));
     if ((xi_fsw(d15, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
@@ -256,7 +256,7 @@ E_100c5f53:
     xi_st32(self + (1544), (uint32_t)(t28));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t29 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), &pnx_callee_edx), 0u));
+    t29 = (uint32_t)(uintptr_t)(fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), &pnx_callee_edx));
     d30 = (double)xi_ldf32(self + (68));
     if ((xi_fsw(d30, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
@@ -373,7 +373,7 @@ E_100c6037:
     *out_ebx = 0u;
     *out_eax = t43;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t45 = (uint32_t)(uintptr_t)((XiSkeletonActor_fn_100d5430((struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_edx), 0u));
+    t45 = (uint32_t)(uintptr_t)(XiSkeletonActor_fn_100d5430((struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_edx));
     t46 = xi_ld32(self + (0));
     xi_st32(self + (2084), (uint32_t)(0u));
     xi_st32(self + (1992), (uint32_t)(0x3f6c6469u));

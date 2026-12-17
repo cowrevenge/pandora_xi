@@ -3,7 +3,7 @@
 #include "SqMatrix3_do_wrapper_10296d80.h"
 #include "M4fRotateByOrder_wrapper_10297210.h"
 
-void SqMatrix3_do_wrapper(uint32_t arg5, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t SqMatrix3_do_wrapper(uint32_t arg5, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
@@ -28,5 +28,6 @@ double d1;
     t7 = (M4fRotateByOrder_wrapper(arg1, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), arg5, 0u, &pnx_callee_ecx), 0u);
     t8 = machine_edx;
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

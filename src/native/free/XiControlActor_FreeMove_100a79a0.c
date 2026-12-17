@@ -137,11 +137,11 @@ E_100a79a0:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(t11));
     xi_stf32(pnx_sp0 + (-128), (float)((float)(double)(float)d13));
     *out_edx = t12;
-    t14 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), cow_f2bits((double)(float)d13), cow_f2bits((double)(float)d13), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t14 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), cow_f2bits((double)(float)d13), cow_f2bits((double)(float)d13), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(arg1));
     *out_edx = t15;
-    t16 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t16 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     t17 = in_ecx;
     t18 = machine_edx;
     if ((XI_GLOBAL(uint8_t, 0x10487f81u)) == 0u)
@@ -216,7 +216,7 @@ E_100a7a50:
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-92));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
             xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-140)));
-            t25 = (sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-92)), edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            t25 = sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-92)), edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
             t26 = in_ecx;
             t27 = machine_edx;
             d28 = (double)xi_ldf32(pnx_sp0 + (-100));

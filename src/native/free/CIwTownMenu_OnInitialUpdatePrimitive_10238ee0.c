@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_RePosition_10119110.h"
 #include "CTkMenuMng_fn_101602f0_101602f0.h"
 
-void CIwTownMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CIwTownMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -49,5 +49,6 @@ uint32_t t1;
     t6 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t5, t4, t3, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, in_edx, in_esi, t3, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t7 = in_edx;
     *out_edx = t7;
-    return;
+    return t6;
+    return 0u;
 }

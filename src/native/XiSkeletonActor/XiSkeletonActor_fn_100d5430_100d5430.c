@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_fn_100d5430_100d5430.h"
 
-void XiSkeletonActor_fn_100d5430(struct XiSkeletonActor *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t XiSkeletonActor_fn_100d5430(struct XiSkeletonActor *self, uint32_t arg1, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -12,5 +12,6 @@ uint32_t t1;
     self->field_0x840 = (uint32_t)(t1);
 ;
     *out_edx = t1;
-    return;
+    return t2;
+    return 0u;
 }

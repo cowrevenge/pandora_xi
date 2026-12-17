@@ -4,7 +4,7 @@
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "camera_manager_get_distance_100152c0.h"
 
-void YmCameraManager_GetDirection(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmCameraManager_GetDirection(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -34,5 +34,6 @@ double d6;
     d6 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (276), (float)((float)d6));
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

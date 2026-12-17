@@ -110,7 +110,7 @@ double d11;
                         *out_eax = eax;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                        t3 = (Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx), 0u);
+                        t3 = Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx);
                         t4 = machine_edx;
                         if (t3 == 0u)
                         {

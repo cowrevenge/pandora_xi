@@ -190,7 +190,7 @@ E_1005ea05:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-80)));
-        (CMoSpline_SetValue(XI_CAST(unsigned char *, eax + 0x30u), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0x3f800000u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        CMoSpline_SetValue(XI_CAST(unsigned char *, eax + 0x30u), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0x3f800000u, eax, 0u, ebx, edi, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t4 = machine_edx;
         if (xi_ld32(self + (156)) == 0u)
         {
@@ -321,7 +321,7 @@ E_1005eb95:
     t29 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
                 t30 = machine_edx;
                 *out_edx = t30;
-                (CXiControlActor_SetVec4(XI_CAST(unsigned char *, t29), xi_ld32(pnx_sp0 + (-84)), &pnx_callee_edx), 0u);
+                CXiControlActor_SetVec4(XI_CAST(unsigned char *, t29), xi_ld32(pnx_sp0 + (-84)), &pnx_callee_edx);
                 t31 = machine_edx;
                 edx = t31;
 L_1005eba4: ;

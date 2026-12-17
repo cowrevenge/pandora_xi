@@ -5,7 +5,7 @@
 #include "gcEquipInspectedUniqNo_100e56e0.h"
 #include "menu_itemctrl_fn_100e5700_100e5700.h"
 
-void menu_itemctrl_fn_101de030(struct menu_itemctrl *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_itemctrl_fn_101de030(struct menu_itemctrl *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -41,5 +41,6 @@ uint32_t t1;
     t7 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t7;
-    return;
+    return t6;
+    return 0u;
 }

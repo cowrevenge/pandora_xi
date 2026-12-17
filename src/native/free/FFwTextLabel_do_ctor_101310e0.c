@@ -5,7 +5,7 @@
 #include "FFwTextLabel_ctor_10130fd0.h"
 #include "FFwTextLabel_set_base_vtable_10130fc0.h"
 
-void FFwTextLabel_do_ctor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FFwTextLabel_do_ctor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -31,5 +31,6 @@ uint32_t t1;
     t4 = (FFwTextLabel_set_base_vtable(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)))), 0u);
     t5 = machine_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

@@ -21,8 +21,8 @@ void sqshTriMeshCalcVertexNormals(uint32_t param_1, uint32_t in_ecx, uint32_t in
     uint32_t puVar4;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (52));
       if ((iVar1 == 0) || ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (20)) == 0)) {
-        (sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        (sq_debug_printf(272362148u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272362148u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       else {
         iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (76));

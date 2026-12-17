@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubC_make_list_10208b60.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "YkWndItemCtrlPlntSubC_make_list_inner_step_102085f0.h"
+#include "YkWndItemCtrlPlntSubC_make_list_inner_step_a_102085c0.h"
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_102088b0.h"
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_a_102087c0.h"
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_b_102086d0.h"
@@ -120,7 +122,7 @@ E_10208b78:
 E_10208b7d:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x102085f0u)();
+    t2 = (uint32_t)(uintptr_t)(YkWndItemCtrlPlntSubC_make_list_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, machine_edx, 0u, 0u, 0u, 0u, machine_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2 + 2u;
@@ -243,7 +245,7 @@ E_10208c1d:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t24 = (uint32_t)(uintptr_t)((YkWndItemCtrlPlntSubC_make_list_step_Set((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t24 = (uint32_t)(uintptr_t)(YkWndItemCtrlPlntSubC_make_list_step_Set((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax, &pnx_callee_edx));
             t25 = machine_edx;
             (YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_cf, in_df, t24, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, t25, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, t25, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t26 = machine_edx;
@@ -313,7 +315,7 @@ L_10208b87: ;
 E_10208b87:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x102085c0u)();
+    t5 = (uint32_t)(uintptr_t)(YkWndItemCtrlPlntSubC_make_list_inner_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, machine_edx, 0u, 0u, 0u, 0u, machine_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;
@@ -325,10 +327,10 @@ L_10208b90: ;
 E_10208b90:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x102085f0u)();
+    t8 = (uint32_t)(uintptr_t)(YkWndItemCtrlPlntSubC_make_list_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, machine_edx, 0u, 0u, 0u, 0u, machine_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t9 = machine_edx;
     *out_edx = t9;
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x102085c0u)();
+    t10 = (uint32_t)(uintptr_t)(YkWndItemCtrlPlntSubC_make_list_inner_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t8, (uint32_t)(uintptr_t)(self), edi, machine_edx, 0u, 0u, 0u, 0u, machine_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t11 = in_ecx;
     t12 = machine_edx;
     eax = t10 + t8 + 2u;

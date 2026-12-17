@@ -2,10 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "chasmPreallocate_10273c40.h"
 #include "Chasm_in_file_chasm_c_shared_step_10273db0.h"
+#include "Chn_InitDefaults_wrapper_10273fc0.h"
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t chasmPreallocate(uint32_t sp0, unsigned char *self, uint32_t count1, uint32_t count2, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t chasmPreallocate(unsigned char *self, uint32_t count1, uint32_t count2, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -44,7 +45,7 @@ uint32_t eax;
         *out_ebp = saved_ebp;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
 
-        (sq_debug_printf(0x103b2678u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103b2678u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
         edx = xi_ld32(self + (28));
         eax = xi_ld32(self + (12));
@@ -54,7 +55,7 @@ uint32_t eax;
         *out_esi = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
 
-        (sq_debug_printf(0x103b2648u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103b2648u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
         eax = in_eax;
         edx = in_edx;
@@ -170,7 +171,7 @@ uint32_t eax;
                     *out_esi = (uint32_t)(uintptr_t)(self);
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x10273fc0u)(ecx);
+                    (Chn_InitDefaults_wrapper(XI_CAST(unsigned char *, ecx), ecx, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
                     eax = xi_ld32(self + (28));
                     ++ebx;

@@ -90,7 +90,7 @@ E_10289973:
     *out_ebx = arg2;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t2 = (sq_debug_printf(0x103b95c0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t2 = sq_debug_printf(0x103b95c0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

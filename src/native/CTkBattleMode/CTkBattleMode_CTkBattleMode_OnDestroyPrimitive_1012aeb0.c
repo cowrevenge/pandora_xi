@@ -4,7 +4,7 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void CTkBattleMode_CTkBattleMode_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CTkBattleMode_CTkBattleMode_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
@@ -19,5 +19,6 @@ uint32_t t1;
     t3 = (CTkHelp_SetHelpString(0u, (XI_GLOBAL(uint32_t, 0x105781f8u)), 0u), 0u);
     t4 = machine_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

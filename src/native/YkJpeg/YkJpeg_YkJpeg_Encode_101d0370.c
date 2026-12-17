@@ -209,7 +209,7 @@ E_101d03cc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1032), xi_ld32(pnx_sp0 + (-1040)));
-    t8 = (Mem_AllocDefault(0x14u, edx, edx, &pnx_callee_edx), 0u);
+    t8 = Mem_AllocDefault(0x14u, edx, edx, &pnx_callee_edx);
     t9 = machine_edx;
     if (t8 == 0u)
     {

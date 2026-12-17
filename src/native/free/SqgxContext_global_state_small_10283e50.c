@@ -3,7 +3,7 @@
 #include "SqgxContext_global_state_small_10283e50.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SqgxContext_global_state_small(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t SqgxContext_global_state_small(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 double d2;
@@ -27,5 +27,6 @@ double d2;
     t7 = in_edx;
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t6));
     *out_edx = t7;
-    return;
+    return t6;
+    return 0u;
 }

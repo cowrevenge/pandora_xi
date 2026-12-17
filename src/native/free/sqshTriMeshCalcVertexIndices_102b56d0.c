@@ -321,14 +321,14 @@ E_102b584c:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t23 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t23 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t24 = in_ecx;
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x103c2024u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103beaa4u));
     *out_ebx = 0u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    (sq_debug_printf(0x103beaa4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103beaa4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     ebp = in_ebp;
     edi = in_edi;
 L_102b5872: ;

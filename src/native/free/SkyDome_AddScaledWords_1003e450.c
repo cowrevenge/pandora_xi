@@ -3,7 +3,7 @@
 #include "SkyDome_AddScaledWords_1003e450.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SkyDome_AddScaledWords(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SkyDome_AddScaledWords(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -82,5 +82,6 @@ double d13;
     t26 = in_edx;
     xi_st8(self + (3), (uint8_t)((uint8_t)t25));
     *out_edx = t26;
-    return;
+    return t25;
+    return 0u;
 }

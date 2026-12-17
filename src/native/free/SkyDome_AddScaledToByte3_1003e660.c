@@ -3,7 +3,7 @@
 #include "SkyDome_AddScaledToByte3_1003e660.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SkyDome_AddScaledToByte3(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t SkyDome_AddScaledToByte3(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -27,5 +27,6 @@ double d3;
     t6 = machine_edx;
     xi_st8(self + (3), (uint8_t)((uint8_t)t5));
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

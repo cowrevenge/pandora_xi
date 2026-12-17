@@ -236,7 +236,7 @@ E_101d0f97:
     *out_ebx = 0u;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (508), xi_ld32(pnx_sp0 + (-516)));
-    t33 = (screenshot_write_jpeg_alt((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), eax, ecx, edx, &pnx_callee_eax), 0u);
+    t33 = (screenshot_write_jpeg_alt((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), eax, 0u, ecx, edx, &pnx_callee_eax), 0u);
     eax = t33;
 E_101d0fa4:
     *out_ebx = xi_ld32(pnx_sp0 + (-516));

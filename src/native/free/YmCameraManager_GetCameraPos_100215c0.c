@@ -101,7 +101,7 @@ E_100215e7:
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-88), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t7 = (matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), xi_ld32(XI_PTR(unsigned char *, eax) + (0)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t7 = matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), xi_ld32(XI_PTR(unsigned char *, eax) + (0)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t7;
 E_100215f3:
     *out_eax = eax;
@@ -117,7 +117,7 @@ E_100215fd:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t11));
     *out_eax = t11;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t12 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t11, t11, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t12 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t11, t11, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t12;
 E_1002160a:
     *out_eax = eax;
@@ -133,7 +133,7 @@ E_10021614:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t16));
     *out_eax = t16;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t17 = (matrix44_rotate_z(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t16, t16, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t17 = matrix44_rotate_z(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t16, t16, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t17;
 E_10021621:
     *out_eax = eax;

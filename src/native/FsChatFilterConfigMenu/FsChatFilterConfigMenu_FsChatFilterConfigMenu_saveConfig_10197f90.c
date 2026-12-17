@@ -3,7 +3,7 @@
 #include "FsChatFilterConfigMenu_FsChatFilterConfigMenu_saveConfig_10197f90.h"
 #include "FsConfig_setConfigValue_10193830.h"
 
-void FsChatFilterConfigMenu_FsChatFilterConfigMenu_saveConfig(struct FsChatFilterConfigMenu *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsChatFilterConfigMenu_FsChatFilterConfigMenu_saveConfig(struct FsChatFilterConfigMenu *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -52,5 +52,6 @@ uint32_t t1;
     t14 = (FsConfig_setConfigValue(0x47u, t13, t11, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t15 = machine_edx;
     *out_edx = t15;
-    return;
+    return t14;
+    return 0u;
 }

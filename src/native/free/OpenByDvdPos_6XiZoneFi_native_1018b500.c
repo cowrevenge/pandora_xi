@@ -177,7 +177,7 @@ E_1018b5b0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t14 = (CYyCamMng2_Reset(XI_CAST(unsigned char *, eax), eax, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t14 = CYyCamMng2_Reset(XI_CAST(unsigned char *, eax), eax, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t15 = machine_edx;
     eax = t14;
     edx = t15;

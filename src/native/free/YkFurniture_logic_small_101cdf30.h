@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkFurniture_logic_small(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx);
+uint32_t YkFurniture_logic_small(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx);

@@ -78,7 +78,7 @@ L_1026ef67: ;
     edx = t9;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t10 = (sq_debug_printf(0x103b1b04u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t10 = sq_debug_printf(0x103b1b04u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     return 0xffffffffu;
 L_1026efa2: ;
@@ -90,7 +90,7 @@ L_1026efa2: ;
 L_1026efb2: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = (sq_debug_printf(0x103b1ac0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t12 = sq_debug_printf(0x103b1ac0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return 0xffffffffu;
     return eax;
 }

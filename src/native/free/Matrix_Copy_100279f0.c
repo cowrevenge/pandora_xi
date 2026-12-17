@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Matrix_Copy_100279f0.h"
 
-void Matrix_Copy(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t Matrix_Copy(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t10;
@@ -19,6 +19,7 @@ uint32_t t1;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
 ;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
@@ -52,5 +53,6 @@ uint32_t t1;
     t15 = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
     xi_st32(self + (60), (uint32_t)(t15));
     *out_edx = t14;
-    return;
+    return t15;
+    return 0u;
 }

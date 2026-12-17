@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqgxContext_global_state_routine(uint32_t arg1, uint32_t *out_edx);
+uint32_t SqgxContext_global_state_routine(uint32_t arg1, uint32_t *out_edx);

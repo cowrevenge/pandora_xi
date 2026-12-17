@@ -3,7 +3,7 @@
 #include "sceVu0OuterProduct_10027550.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-void sceVu0OuterProduct(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t sceVu0OuterProduct(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -30,5 +30,6 @@ double d1;
     t4 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t5 = machine_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

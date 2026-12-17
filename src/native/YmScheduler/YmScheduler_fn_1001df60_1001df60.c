@@ -60,7 +60,7 @@ E_1001df60:
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x48u));
     *out_edx = t3;
-    t4 = (Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx), 0u);
+    t4 = Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx);
     t5 = machine_edx;
     if (t4 == 0u)
     {

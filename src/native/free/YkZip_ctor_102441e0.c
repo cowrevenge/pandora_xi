@@ -64,7 +64,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-300), xi_ld32(pnx_sp0 + (-268)));
-        t1 = (Mem_AllocDefault(0x18u, edx, edx, &pnx_callee_edx), 0u);
+        t1 = Mem_AllocDefault(0x18u, edx, edx, &pnx_callee_edx);
         t2 = in_ecx;
         t3 = machine_edx;
         if (t1 == 0u)

@@ -3,7 +3,7 @@
 #include "CTkChat_OnDestroyPrimitive_1012ce30.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-void CTkChat_OnDestroyPrimitive(uint32_t in_edx, uint32_t *out_edx)
+uint32_t CTkChat_OnDestroyPrimitive(uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -18,5 +18,6 @@ uint32_t t1;
     t4 = (XI_GLOBAL(uint32_t, 0x1066268cu));
     xi_st8(XI_PTR(unsigned char *, t4) + (269), (uint8_t)(0u));
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

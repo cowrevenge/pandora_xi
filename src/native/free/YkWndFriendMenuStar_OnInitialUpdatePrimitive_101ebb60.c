@@ -3,7 +3,7 @@
 #include "YkWndFriendMenuStar_OnInitialUpdatePrimitive_101ebb60.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndFriendMenuStar_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndFriendMenuStar_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -21,5 +21,6 @@ uint32_t t1;
     t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     xi_st32(self + (24), (uint32_t)(t3));
     *out_edx = t2;
-    return;
+    return t4;
+    return 0u;
 }

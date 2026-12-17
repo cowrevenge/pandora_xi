@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXMatrixOrthoOffCenterLH_102d8902.h"
 
-void D3DXMatrixOrthoOffCenterLH(uint32_t arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t D3DXMatrixOrthoOffCenterLH(uint32_t arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,5 +44,6 @@ double d1;
     d10 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)arg_0x18);
     xi_stf32(XI_PTR(unsigned char *, t3) + (56), (float)((float)-d10));
     xi_stf32(XI_PTR(unsigned char *, t3) + (60), (float)((float)1.0));
-    return;
+    return t3;
+    return 0u;
 }

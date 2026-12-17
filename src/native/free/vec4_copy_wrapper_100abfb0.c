@@ -10,7 +10,7 @@ void vec4_copy_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (fn_10026e90(in_edx, in_ecx, &pnx_callee_edx), 0u);
+    fn_10026e90(in_edx, in_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

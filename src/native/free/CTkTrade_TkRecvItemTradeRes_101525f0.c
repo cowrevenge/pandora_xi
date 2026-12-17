@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101525f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTrade_TkRecvItemTradeRes_101525f0.h"
+#include "CTkTrade_recvTradeStartInfo_101521c0.h"
 #include "CTkTrade_recvTradeStatusChange_10152240.h"
 
 uint32_t CTkTrade_TkRecvItemTradeRes(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -34,7 +35,7 @@ uint32_t ecx;
     *out_eax = arg3;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101521c0u)(t2, t1, ecx);
+    t3 = (CTkTrade_recvTradeStartInfo((XI_GLOBAL(uint32_t, 0x10578484u)), t2, 0u, (XI_GLOBAL(uint32_t, 0x10578484u)), 0u, 0u, 0u, 0u), 0u);
     t4 = in_edx;
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;
@@ -44,7 +45,7 @@ L_10152613: ;
     *out_eax = t6;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (CTkTrade_recvTradeStatusChange((XI_GLOBAL(uint32_t, 0x10578484u)), XI_CAST(unsigned char *, ecx), t6, t5, 0u, 0u, 0u, (XI_GLOBAL(uint32_t, 0x10578484u)), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t7 = (CTkTrade_recvTradeStatusChange((XI_GLOBAL(uint32_t, 0x10578484u)), XI_CAST(unsigned char *, ecx), t6, t5, 0u, 0u, 0u, 0u, (XI_GLOBAL(uint32_t, 0x10578484u)), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t8 = in_edx;
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;

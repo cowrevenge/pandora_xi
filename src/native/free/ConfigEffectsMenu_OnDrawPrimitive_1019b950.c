@@ -3,7 +3,7 @@
 #include "ConfigEffectsMenu_OnDrawPrimitive_1019b950.h"
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
 
-void ConfigEffectsMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ConfigEffectsMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -57,5 +57,6 @@ uint32_t t1;
     t16 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t15, 0xdu, 0xeu, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t17 = machine_edx;
     *out_edx = t17;
-    return;
+    return t16;
+    return 0u;
 }

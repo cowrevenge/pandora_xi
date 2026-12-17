@@ -325,7 +325,7 @@ E_1001d6fe:
             *out_ebx = 0u;
             *out_eax = t44;
             *out_edx = t43;
-            t45 = (KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t44, t43, t42, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            t45 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t44, t43, t42, 0u, &pnx_callee_eax, &pnx_callee_edx);
             t46 = in_edx;
             xi_st32(pnx_sp0 + (-136), (uint32_t)(0x1cu));
             xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))));

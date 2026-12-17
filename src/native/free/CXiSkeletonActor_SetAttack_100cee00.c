@@ -3,7 +3,7 @@
 #include "CXiSkeletonActor_SetAttack_100cee00.h"
 #include "ChatLog_AddMessage_10127c00.h"
 
-void CXiSkeletonActor_SetAttack(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x8, uint32_t arg_0xa, uint32_t *out_edx)
+uint32_t CXiSkeletonActor_SetAttack(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x8, uint32_t arg_0xa, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -39,5 +39,6 @@ uint32_t t1;
     t3 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t2), arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 0u, 1u, 0u, in_af, in_cf, in_df, in_eax, in_ebp, in_ebx, t2, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t4 = in_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

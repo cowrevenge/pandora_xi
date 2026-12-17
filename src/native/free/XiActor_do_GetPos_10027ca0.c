@@ -5,7 +5,7 @@
 #include "KzObject_fn_10027d10_10027d10.h"
 #include "matrix44_set_identity_100279b0.h"
 
-void XiActor_do_GetPos(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiActor_do_GetPos(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -35,5 +35,6 @@ uint32_t t1;
     t4 = (uint32_t)(uintptr_t)((KzObject_fn_10027d10((struct KzObject *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t5 = machine_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

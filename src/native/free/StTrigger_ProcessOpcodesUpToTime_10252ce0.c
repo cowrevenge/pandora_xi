@@ -289,7 +289,7 @@ E_10252dd0:
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(0x40u));
                         *out_edx = 0u;
                         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                        (SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, ecx), 0x40u, 0x7fu, 0x40u, &pnx_callee_edx), 0u);
+                        SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, ecx), 0x40u, 0x7fu, 0x40u, &pnx_callee_edx);
                         t12 = in_ecx;
                         t13 = in_edx;
                         t14 = arg_0x8 + 1u;

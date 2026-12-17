@@ -5,6 +5,7 @@
 #include "sqmdModelFindAuxTag_1027a040.h"
 #include "sqmdModelFindShaderTag_10279ef0.h"
 #include "sqmdModelFindShapeTag_10279fd0.h"
+#include "sqmdModelFindTextureTag_10279e80.h"
 #include "sqmdModelFindUpdaterTag_10279f60.h"
 
 void SqmdModel_in_file_sqmdModel(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
@@ -20,13 +21,13 @@ void SqmdModel_in_file_sqmdModel(uint32_t param_1, uint32_t param_2, uint32_t pa
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (112)) == 0) {
-        (sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);        ;
-        (sq_debug_printf(272317904u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(272317904u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(0); return;
       }
       switch(param_3) {
       case 0:
-        uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279e80u)(param_1, param_2);
+        uVar1 = (sqmdModelFindTextureTag(param_1, param_2, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
         *out_eax = (uint32_t)(uVar1); return;
       case 1:
         uVar1 = sqmdModelFindShaderTag(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
@@ -41,8 +42,8 @@ void SqmdModel_in_file_sqmdModel(uint32_t param_1, uint32_t param_2, uint32_t pa
         uVar1 = sqmdModelFindAuxTag(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(uVar1); return;
       default:
-        (sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);        ;
-        (sq_debug_printf(0x103b3db8u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103b3db8u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(0); return;
       }
 /* COW_LIFTED END */

@@ -5,7 +5,7 @@
 #include "CIwConfirm_wraps_GetWindowLocate_1011a730.h"
 #include "IwMenu_DrawMessageText_1023c040.h"
 
-void CIwWarnMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CIwWarnMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -177,5 +177,6 @@ uint32_t t1;
     t35 = (IwMenu_DrawMessageText((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100)), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t36 = machine_edx;
     *out_edx = t36;
-    return;
+    return t35;
+    return 0u;
 }

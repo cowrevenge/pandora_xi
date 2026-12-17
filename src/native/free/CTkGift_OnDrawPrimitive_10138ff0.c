@@ -129,7 +129,7 @@ L_1013903e: ;
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t5));
             *out_eax = t5;
             *out_edx = t4;
-            t6 = (CTkMoney_DrawMoneyStringRA(t5, t4, t3, 1u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
+            t6 = CTkMoney_DrawMoneyStringRA(t5, t4, t3, 1u, eax, ebp, ebx, ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx);
             t7 = machine_edx;
             edx = t7;
             ebp = t6;

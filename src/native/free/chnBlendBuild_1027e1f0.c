@@ -161,7 +161,7 @@ E_1027e1fc:
 E_1027e203:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
 
-    (sq_debug_printf(0x103b46fcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b46fcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1027e20d:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

@@ -76,7 +76,7 @@ E_10092b52:
         *out_eax = eax;
         t2 = xi_ld32(self + (160));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)((fn_10026e90(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_edx), 0u));
+    t3 = (uint32_t)(uintptr_t)(fn_10026e90(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_edx));
         if ((xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, t1) + (0)), (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
         {
             eax = xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, t1) + (0)), (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u;

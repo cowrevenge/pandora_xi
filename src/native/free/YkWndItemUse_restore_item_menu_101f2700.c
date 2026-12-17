@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
-void YkWndItemUse_restore_item_menu(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t YkWndItemUse_restore_item_menu(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -27,5 +27,6 @@ uint32_t t1;
     t5 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0u, t4, &pnx_callee_edx), 0u);
     t6 = in_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

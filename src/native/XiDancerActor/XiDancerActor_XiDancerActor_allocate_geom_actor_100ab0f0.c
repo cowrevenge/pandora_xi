@@ -36,7 +36,7 @@ E_100ab0f0:
 E_100ab116:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (XiDancerActor_fn_100ab1b0(esi, arg1, arg2, arg3, arg4, 0u, esi, 0u, &pnx_callee_eax), 0u);
+    t3 = (XiDancerActor_fn_100ab1b0(esi, arg1, arg2, arg3, arg4, 0u, 0u, 0u, esi, 0u, 0u, esi, &pnx_callee_eax), 0u);
     *out_esi = in_esi;
     return t3;
 L_100ab133: ;

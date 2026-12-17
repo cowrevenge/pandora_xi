@@ -6,9 +6,11 @@
 #include "CTkTrade_set_selected_item_10151c90.h"
 #include "fn_10312031_10312031.h"
 #include "fn_10312090_10312090.h"
+#include "gcItemTradeReqSet_100eb980.h"
 #include "gcItemTradeStartSet_100eb9c0.h"
 #include "gcZoneCharID_100fc510.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
+#include "menu_holdtime_fn_10210fc0_10210fc0.h"
 
 uint32_t CTkTrade_TradeMenuSelected(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -199,6 +201,7 @@ E_10151e66:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-20)));
+
     t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152490u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u), 1u));
     t2 = in_ecx;
     t3 = machine_edx;
@@ -279,6 +282,7 @@ E_10151ec1:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+
     t12 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152490u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6cu), 0u));
     t13 = machine_edx;
     eax = t12;
@@ -290,6 +294,7 @@ E_10151ed0:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+
     t26 = (uint32_t)(uintptr_t)(CTkTrade_TradeCancel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax));
     eax = t26;
 E_10151ed9:
@@ -370,6 +375,7 @@ E_10151f34:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
+
     t17 = (uint32_t)(uintptr_t)(fn_10312031(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), eax, xi_ld32(pnx_sp0 + (-24)), eax, ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
     t18 = machine_edx;
     eax = t17;
@@ -380,7 +386,7 @@ E_10151f3e:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10210fc0u)(0u);
+    t19 = (menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, edx, in_esi, edx, in_esi, 0u, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t20 = machine_edx;
     eax = t19;
     edx = t20;
@@ -397,6 +403,7 @@ E_10151f4e:
     *out_edx = edx;
     t21 = (XI_GLOBAL(uint32_t, 0x10664520u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+
     t22 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t21), 0x10151e00u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), 0u, 0x1034f2b8u, 1u, 0u, 0u, 0u, 0u, ebp, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx));
     t23 = in_ecx;
     t24 = machine_edx;
@@ -447,7 +454,7 @@ E_10151fae:
     *out_eax = eax + 0x214u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t28 = (CTkTrade_AddSystemMessage(0u, 0x1cu, ebx, eax + 0x214u, in_df, eax, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t28 = (CTkTrade_AddSystemMessage(0u, 0x1cu, ebx, eax + 0x214u, in_df, eax, ebp, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = t28;
 E_10151fbc:
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
@@ -464,7 +471,7 @@ E_10151fc9:
     *out_eax = eax + 0x7cu;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t29 = (CTkTrade_AddSystemMessage(0u, 0x1cu, ebx, eax + 0x7cu, in_df, eax, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t29 = (CTkTrade_AddSystemMessage(0u, 0x1cu, ebx, eax + 0x7cu, in_df, eax, ebp, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = t29;
 E_10151fd5:
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
@@ -481,7 +488,7 @@ E_10151fe2:
     *out_eax = 0u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t30 = (CTkTrade_AddSystemMessage(0u, 0x1cu, ebx, 0u, in_df, eax, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t30 = (CTkTrade_AddSystemMessage(0u, 0x1cu, ebx, 0u, in_df, eax, ebp, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = t30;
 E_10151fed:
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
@@ -547,6 +554,7 @@ E_10152041:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+
     t37 = (uint32_t)(uintptr_t)(CTkTrade_TradeCancel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax));
         t38 = machine_edx;
         eax = t37;
@@ -565,7 +573,7 @@ E_1015204a:
     *out_ecx = t40;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t41 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb980u)(t40, t39);
+    t41 = gcItemTradeReqSet(XI_CAST(unsigned char *, t40), t39, t39, ecx, &pnx_callee_eax, &pnx_callee_ecx);
     t42 = in_ecx;
     eax = t41;
     ecx = t42;
@@ -618,6 +626,7 @@ E_101520b6:
     *out_eax = t45;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+
     t46 = (uint32_t)(uintptr_t)((CTkTrade_set_selected_item((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), t45), 0u));
     t47 = in_ecx;
     t48 = machine_edx;
@@ -634,7 +643,7 @@ E_101520c4:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t49 = (CTkTrade_AddSystemMessage(0u, 0u, 0u, ebp, in_df, eax, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t49 = (CTkTrade_AddSystemMessage(0u, 0u, 0u, ebp, in_df, eax, ebp, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t50 = in_ecx;
     t51 = machine_edx;
     eax = t49;
@@ -662,7 +671,7 @@ E_101520e3:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t53 = (CTkTrade_AddSystemMessage(0u, 0x1du, 0u, 0u, in_df, eax, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t53 = (CTkTrade_AddSystemMessage(0u, 0x1du, 0u, 0u, in_df, eax, ebp, ecx, edi, edx, in_esi, eax, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = t53;
 E_101520ee:
 L_101520f1: ;

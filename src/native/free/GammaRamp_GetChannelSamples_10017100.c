@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GammaRamp_GetChannelSamples_10017100.h"
 
-void GammaRamp_GetChannelSamples(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t GammaRamp_GetChannelSamples(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,5 +24,6 @@ double d2;
     arg_0x4 = (uint32_t)(t5);
     d6 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10329e8cu)));
     xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (float)((float)d6));
-    return;
+    return t5;
+    return 0u;
 }

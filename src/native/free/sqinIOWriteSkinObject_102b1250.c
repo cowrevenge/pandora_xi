@@ -57,12 +57,12 @@ E_102b125d:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-140), xi_ld32(pnx_sp0 + (-92)));
-    t1 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-104), (uint32_t)(0x103bebacu));
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-96)));
-    (sq_debug_printf(0x103bebacu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bebacu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

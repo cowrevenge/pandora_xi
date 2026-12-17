@@ -237,12 +237,18 @@ def supervisor(n, budget, chunk, minutes):
     while time.time() < t_end:
         time.sleep(20)
         if os.path.isfile(PAUSE):
-            print('  paused (drain.pause); workers left running down', flush=True)
+            # a full build or a release is running: do NOT relaunch, or --pause is a message and not a switch
+            if time.time() - last >= 120:
+                print('  paused (drain.pause): workers left down', flush=True)
+                last = time.time()
+            continue
         for i in range(n):
             if not alive(i):
                 rest = _remaining(i)
                 if rest:
-                    pid = launch(i, rest, budget, chunk)
+                    # rest is (path, count) - pass the PATH. Handing the tuple to launch put a non-string in the
+                    # child's environment and every relaunch died with "environment can only contain strings".
+                    pid = launch(i, rest[0], budget, chunk)
                     print('  relaunched worker %d on %s rows (pid %d)' % (i, rest[1], pid), flush=True)
                 else:
                     print('  worker %d finished its shard' % i, flush=True)

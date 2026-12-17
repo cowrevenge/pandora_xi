@@ -122,7 +122,7 @@ E_1018cf19:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t6 = (Mem_AllocDefault(0x68u, edx, edx, &pnx_callee_edx), 0u);
+        t6 = Mem_AllocDefault(0x68u, edx, edx, &pnx_callee_edx);
         t7 = machine_edx;
         if (t6 == 0u)
         {

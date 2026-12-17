@@ -34,6 +34,40 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 STORE = os.path.join(ROOT, 'build', 'judge', 'verdicts_x86.json')
 MIRROR = os.path.join(ROOT, 'notes', 'judged_x86.json')
 X64 = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')
+
+# PASS 230: WORKER MODE. build/drain230.py runs N of these at once, so every path this process WRITES must be
+# private, or two workers corrupt each other's verdicts:
+#   * the store and the mirror  -> per worker (the supervisor's merge is the ONLY writer of the counted store)
+#   * build/judge_src           -> a private COPY, because poison_x86 rewrites the shim it sabotages while another
+#     worker may be reading that same shim as a callee. A hardlink would not do: writing through a hardlink writes
+#     the shared file.
+#   * build/judge_tree          -> per worker (assemble() rmtree's and rebuilds it on every run)
+#   * build/judge/proof_x86.json-> per worker
+# The 32-bit prover scratch in the vendor tree is already private per PNX_X86_TAG (judge_native, pass 220).
+WORKER = (os.environ.get('XWORKER') or '').strip()
+if WORKER != '':
+    WDIR = os.path.join(ROOT, 'build', 'drain230', 'w%s' % WORKER)
+    os.makedirs(WDIR, exist_ok=True)
+    STORE = os.path.join(WDIR, 'verdicts_x86.json')
+    MIRROR = os.path.join(WDIR, 'mirror.json')
+    X64 = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')     # read only; the counted x64 store
+    JUDGE_SRC_W = os.path.join(WDIR, 'judge_src')
+    TREE_W = os.path.join(WDIR, 'judge_tree')
+    PROOF_W = os.path.join(WDIR, 'proof_x86.json')
+    _shared = os.path.join(ROOT, 'build', 'judge_src')
+    if not os.path.isdir(JUDGE_SRC_W):
+        import shutil
+        shutil.copytree(_shared, JUDGE_SRC_W)
+    else:
+        # keep the copy current: a release or a re-render writes new shims into the shared dir while we run
+        import shutil
+        for _f in os.listdir(_shared):
+            _a, _b = os.path.join(_shared, _f), os.path.join(JUDGE_SRC_W, _f)
+            try:
+                if not os.path.isfile(_b) or os.path.getmtime(_a) > os.path.getmtime(_b):
+                    shutil.copyfile(_a, _b)
+            except OSError:
+                pass
 BUDGET = float(os.environ.get('XBUDGET', '1500'))
 CHUNK = int(os.environ.get('XCHUNK', '8'))
 NO_ANSWER = ('compile_blocked', 'link_error', 'harness_timeout', 'build_exception',
@@ -45,6 +79,12 @@ def load_judge(tag):
     mod = importlib.util.module_from_spec(spec)
     sys.modules['jg_' + tag] = mod
     spec.loader.exec_module(mod)
+    if WORKER != '':
+        # worker mode: every path the judge WRITES is private to this shard
+        mod.JUDGE_SRC = JUDGE_SRC_W
+        mod.TREE = TREE_W
+        mod.PROOF_X86 = PROOF_W
+        mod.PROOF = os.path.join(os.path.dirname(PROOF_W), 'proof.json')
     return mod
 
 
@@ -122,7 +162,8 @@ def poison_x86(JN, entries):
     if not entries:
         return True
     backup, keep = {}, JN.VERDICTS
-    JN.VERDICTS = os.path.join(ROOT, 'build', 'judge', 'verdicts_x86_poison.json')
+    JN.VERDICTS = (os.path.join(os.path.dirname(PROOF_W), 'verdicts_x86_poison.json') if WORKER != ''
+                   else os.path.join(ROOT, 'build', 'judge', 'verdicts_x86_poison.json'))
     try:
         for e in entries:
             p = os.path.join(JN.JUDGE_SRC, 'cow_%s.c' % e)

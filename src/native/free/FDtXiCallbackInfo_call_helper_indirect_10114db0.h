@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FDtXiCallbackInfo_call_helper_indirect(uint32_t arg4, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t FDtXiCallbackInfo_call_helper_indirect(uint32_t arg4, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);

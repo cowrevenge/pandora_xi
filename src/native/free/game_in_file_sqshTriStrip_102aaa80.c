@@ -9,8 +9,6 @@ void game_in_file_sqshTriStrip(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 116;
@@ -315,7 +313,7 @@ E_102aadc1:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t45;
-    game_in_file_sqshTriStrip_shared_step(ecx, &pnx_callee_st, &pnx_callee_top, 0u); return;
+    game_in_file_sqshTriStrip_shared_step(ecx, pnx_st, pnx_top, 0u); return;
 L_102aaaee: ;
 E_102aaaee:
     ebx = loc_44;
@@ -372,13 +370,13 @@ E_102aadd4:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-80)));
-    t46 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t46 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t47 = in_ecx;
     t48 = machine_edx;
     *out_ebx = ebx;
     *out_edx = t48;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-88)));
-    t49 = (sq_debug_printf(0x103beaa4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t49 = sq_debug_printf(0x103beaa4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t50 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

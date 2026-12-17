@@ -3,7 +3,7 @@
 #include "fn_102a4890_102a4890.h"
 #include "fn_102a3dc0_102a3dc0.h"
 
-void fn_102a4890(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+uint32_t fn_102a4890(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -16,5 +16,6 @@ uint32_t t1;
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2858u))) + (60))) + (32));
     xi_st32(XI_PTR(unsigned char *, t1) + (32), (uint32_t)(t2));
     *out_edx = t2;
-    return;
+    return t1;
+    return 0u;
 }

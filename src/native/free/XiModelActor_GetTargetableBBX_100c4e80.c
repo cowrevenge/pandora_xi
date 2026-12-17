@@ -149,7 +149,7 @@ E_100c4eae:
     t12 = xi_ld32(XI_PTR(unsigned char *, t10) + (4));
     xi_st32(pnx_sp0 + (-236), (uint32_t)(t12));
     *out_eax = t12;
-    t13 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t12, t12, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t13 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t12, t12, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     *out_edx = xi_ld32(self + (0));
     t14 = xi_ld32(self + (0));
     t15 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (444))))((uint32_t)(uintptr_t)(self)));
@@ -236,12 +236,12 @@ E_100c5056:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t26 = (fn_10026e90(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_edx), 0u);
+    t26 = fn_10026e90(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_edx);
     t27 = machine_edx;
     xi_st32(pnx_sp0 + (-244), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216))));
     xi_st32(pnx_sp0 + (-248), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-240)));
-    t28 = (fn_10026e90(arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_edx), 0u);
+    t28 = fn_10026e90(arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_edx);
     eax = t28;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-196));
     edx = 7u;

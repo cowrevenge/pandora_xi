@@ -17,8 +17,6 @@ uint32_t XiDoorActor_GetArrowPos(uint32_t pnx_entry, unsigned char *self, uint32
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[300];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 260;
@@ -95,7 +93,7 @@ E_100ac390:
     xi_st32(pnx_sp0 + (-200), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-204), (uint32_t)(arg1));
     *out_edx = t4;
-    t5 = (fn_10026e90(arg1, t2, &pnx_callee_edx), 0u);
+    t5 = fn_10026e90(arg1, t2, &pnx_callee_edx);
     t6 = machine_edx;
     *out_edx = t6;
     t7 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_eax), 0u);
@@ -159,7 +157,7 @@ E_100ac390:
     xi_st32(pnx_sp0 + (-228), (uint32_t)(arg1));
     *out_edx = t33;
     xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-224)));
-    t34 = (Gfx_NdcToScreen(arg1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t34 = (Gfx_NdcToScreen(arg1, pnx_st, pnx_top, 0u), 0u);
     t35 = machine_edx;
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-204), (uint32_t)(2u));

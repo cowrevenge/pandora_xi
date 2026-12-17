@@ -11,8 +11,6 @@ void sqshTriStripZSort(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, u
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -186,7 +184,7 @@ E_102ac619:
                     *out_edi = edi;
                     *out_edx = edx - 1u;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                    (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, ecx), 0u, edx - 1u, in_esi, in_ebp, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi), 0u);
+                    (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, ecx), 0u, edx - 1u, in_esi, in_ebp, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
                     t13 = machine_edx;
                     t14 = (XI_GLOBAL(uint32_t, 0x109aaab4u)) - 1u;
                     q15 = (int64_t)cow_muls(0x55555556u, (XI_GLOBAL(uint32_t, 0x109aaab4u)) * 2u - 2u);
@@ -209,13 +207,13 @@ E_102ac5e5:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-                    t9 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                    t9 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t10 = in_ecx;
                     t11 = machine_edx;
                     *out_ebx = ebx;
                     *out_edx = t11;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-                    (sq_debug_printf(0x103bebccu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                    sq_debug_printf(0x103bebccu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t12 = machine_edx;
                     eax = loc_4;
                     ecx = arg_0x10;

@@ -121,7 +121,7 @@ E_100333b9:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t14 = (sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ebx, edi, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t14 = sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ebx, edi, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t15 = machine_edx;
     eax = t14;
     edx = t15;

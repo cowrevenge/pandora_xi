@@ -214,7 +214,7 @@ E_1003b319:
 E_1003b33c:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t8 = (Mem_AllocDefault(0x20u, edx, edx, &pnx_callee_edx), 0u);
+    t8 = Mem_AllocDefault(0x20u, edx, edx, &pnx_callee_edx);
     if (t8 == 0u) goto L_1003b39e;
     eax = t8;
 E_1003b34a:

@@ -170,7 +170,7 @@ E_1001ad29:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t4 = (Mem_AllocDefault(0x40u, edx, edx, &pnx_callee_edx), 0u);
+    t4 = Mem_AllocDefault(0x40u, edx, edx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;

@@ -15,7 +15,7 @@ void V4iPrint(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (sq_debug_print_indent(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_eax, in_ecx, in_edx, in_esi, in_eax, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      (sq_debug_printf(0x103b27d8u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      sq_debug_printf(0x103b27d8u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -3,7 +3,7 @@
 #include "XiDateTime_SetDayKeepTime_1018bff0.h"
 #include "Time_Normalize_1018bc40.h"
 
-void XiDateTime_SetDayKeepTime(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiDateTime_SetDayKeepTime(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -23,5 +23,6 @@ uint32_t t1;
     t4 = (uint32_t)(uintptr_t)((Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, 0u, 0u, &pnx_callee_edx), 0u));
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

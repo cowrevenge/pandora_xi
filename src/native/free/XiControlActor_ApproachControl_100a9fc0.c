@@ -198,7 +198,7 @@ E_100aa04a:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u);
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
-    t22 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u), edi, &pnx_callee_edx), 0u));
+    t22 = (uint32_t)(uintptr_t)(fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u), edi, &pnx_callee_edx));
     t23 = in_ecx;
     eax = t22;
     ecx = t23;
@@ -207,7 +207,7 @@ E_100aa07f:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-64)));
-    t24 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), edi, &pnx_callee_edx), 0u));
+    t24 = (uint32_t)(uintptr_t)(fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), edi, &pnx_callee_edx));
     eax = t24;
 E_100aa08c:
     xi_st32(self + (1544), (uint32_t)(0x3f800000u));

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_statpup_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t menu_statpup_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);

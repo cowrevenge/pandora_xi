@@ -87,7 +87,7 @@ E_101c9a46:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-28)));
-    t1 = (CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
+    t1 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), pnx_st, pnx_top, 0u, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));

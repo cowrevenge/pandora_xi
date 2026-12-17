@@ -3,7 +3,7 @@
 #include "sqObjectValidate_10285720.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t sqObjectValidate(uint32_t sp0, uint32_t param, uint32_t in_eax, uint32_t saved_esi, uint32_t *out_esi)
+uint32_t sqObjectValidate(uint32_t param, uint32_t in_eax, uint32_t saved_esi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -60,7 +60,7 @@ uint32_t esi = param;
 
     /* Before first call: esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) (saved esi). cow_cdecl adds 3 args + ret. */
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
     /*
      * After the original first call, esp is (uint32_t)(uintptr_t)(pnx_sp0 + (-16)) because the three pushed
@@ -72,7 +72,7 @@ uint32_t esi = param;
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
 
     /* Before second call: cow_cdecl adds 3 args + ret from (uint32_t)(uintptr_t)(pnx_sp0 + (-16)). */
-    (sq_debug_printf(0x103b7c34u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b7c34u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
     /*
      * Original add esp, 0x18 after the second call:

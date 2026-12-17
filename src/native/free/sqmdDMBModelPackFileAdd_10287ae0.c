@@ -4,6 +4,9 @@
 #include "SqmdModel_in_file_sqmdModel_d_1027a310.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_10312031_10312031.h"
+#include "fn_103121bf_103121bf.h"
+#include "fn_103122d6_103122d6.h"
+#include "fn_10313de9_10313de9.h"
 #include "fn_10314d95_10314d95.h"
 #include "mdlview_printf_to_output_10291220.h"
 #include "sqMemFree_10276110.h"
@@ -80,7 +83,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-588), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-592), (uint32_t)(arg5));
         xi_st32(pnx_sp0 + (-628), xi_ld32(pnx_sp0 + (-580)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg5, arg2, in_ebp);
+        t1 = (fn_10313de9(arg5, in_eax, ebx, in_ecx, edi, in_edx, esi, 0u, &pnx_callee_eax), 0u);
         t2 = machine_edx;
         xi_st32(pnx_sp0 + (-592), (uint32_t)(t1));
         xi_st32(pnx_sp0 + (-596), (uint32_t)(0x103b8944u));
@@ -142,7 +145,7 @@ L_10287b65: ;
     xi_st32(pnx_sp0 + (-624), (uint32_t)(esi + t11));
     *out_ecx = t12;
     xi_st32(pnx_sp0 + (572), xi_ld32(pnx_sp0 + (-600)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)(esi + t11, 1u, 0x800u, ebx, xi_ld32(pnx_sp0 + (-608)), xi_ld32(pnx_sp0 + (-604)));
+    t14 = (fn_103121bf(esi + t11, 1u, 0x800u, ebx, in_eax, ebx, in_ecx, edi, t13, esi, &pnx_callee_eax), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     if (t14 == 0x800u)
@@ -230,7 +233,7 @@ L_10287b65: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-596)));
-    (sq_debug_printf(0x103b8920u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b8920u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t32 = in_ecx;
     t33 = machine_edx;
     xi_st32(pnx_sp0 + (-608), (uint32_t)(arg5));
@@ -264,7 +267,7 @@ L_10287cb0: ;
     xi_st32(pnx_sp0 + (-608), (uint32_t)(ebx + edi));
     *out_ecx = arg5;
     xi_st32(pnx_sp0 + (604), xi_ld32(pnx_sp0 + (-584)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103122d6u)(ebx + edi, 1u, eax, arg5, xi_ld32(pnx_sp0 + (-592)), xi_ld32(pnx_sp0 + (-588)));
+    t36 = (fn_103122d6(ebx + edi, 1u, eax, arg5, in_eax, ebx, in_ecx, edi, ebx + edi, esi, &pnx_callee_eax), 0u);
     t37 = in_ecx;
     t38 = machine_edx;
     if ((int32_t)(ebx + t36) < (int32_t)esi)

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void parse_forward_indirect_inner_step(uint32_t *out_edx);
+uint32_t parse_forward_indirect_inner_step(uint32_t *out_edx);

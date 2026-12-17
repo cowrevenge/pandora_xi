@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d7240.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_XiSkeletonActor_ctor_full_100d7240.h"
+#include "CXiSkeletonActor_Constructor_1Arg_100c52a0.h"
 #include "CXiSkeletonActor_Init_100c5d60.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 #include "XiSkeletonActor2_clear_look_state_100d73e0.h"
 #include "fn_10026e90_10026e90.h"
+#include "send_0x00C_gameok_10093db0.h"
 
 uint32_t XiSkeletonActor_XiSkeletonActor_ctor_full(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -36,7 +38,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100c52a0u)(0u);
+    t1 = (CXiSkeletonActor_Constructor_1Arg((uint32_t)(uintptr_t)(self), 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, &pnx_callee_eax), 0u);
     t2 = (self->field_0x88);
     self->sema = (uint32_t)(0x103313e8u);
 ;
@@ -98,20 +100,20 @@ L_100d7358: ;
     *out_eax = t3;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), arg1, &pnx_callee_edx), 0u);
+    t5 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), arg1, &pnx_callee_edx);
     t6 = in_edx;
     self->field_0x608 = (uint32_t)(0x3f800000u);
 ;
     *out_ecx = (uint32_t)(uintptr_t)(self) + 0x9d8u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t7 = (fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x9d8u), arg1, &pnx_callee_edx), 0u);
+    t7 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x9d8u), arg1, &pnx_callee_edx);
     t8 = in_ecx;
     self->field_0x9e4 = (uint32_t)(0x3f800000u);
 ;
     *out_ecx = t8;
     *out_edx = (uint32_t)(uintptr_t)(self) + 0x678u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t9 = (fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x678u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), &pnx_callee_edx), 0u);
+    t9 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x678u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), &pnx_callee_edx);
     t10 = in_ecx;
     t11 = in_edx;
     *out_edx = t11;

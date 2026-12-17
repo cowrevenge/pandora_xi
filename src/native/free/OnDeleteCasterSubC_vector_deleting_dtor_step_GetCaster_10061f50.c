@@ -50,7 +50,7 @@ uint32_t t1;
     t11 = machine_edx;
     *out_eax = t9 + 0x5fcu;
     *out_edx = t11;
-    t12 = (fn_10026e90(t9 + 0x5fcu, t7 + 0x5c4u, &pnx_callee_edx), 0u);
+    t12 = fn_10026e90(t9 + 0x5fcu, t7 + 0x5c4u, &pnx_callee_edx);
     t13 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t9) + (1544), (uint32_t)(0x3f800000u));
     *out_edx = t13;

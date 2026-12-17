@@ -4,7 +4,7 @@
 #include "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_100fea90.h"
 #include "item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_100fed70.h"
 
-void item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,5 +23,6 @@ uint32_t t1;
     t4 = item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step(t2, t3);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

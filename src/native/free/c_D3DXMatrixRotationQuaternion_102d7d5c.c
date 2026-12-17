@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "c_D3DXMatrixRotationQuaternion_102d7d5c.h"
 
-void c_D3DXMatrixRotationQuaternion(uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t c_D3DXMatrixRotationQuaternion(uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -64,5 +64,6 @@ double d1;
     xi_stf32(XI_PTR(unsigned char *, t14) + (52), (float)((float)0.0));
     xi_stf32(XI_PTR(unsigned char *, t14) + (56), (float)((float)0.0));
     xi_stf32(XI_PTR(unsigned char *, t14) + (60), (float)((float)1.0));
-    return;
+    return t14;
+    return 0u;
 }

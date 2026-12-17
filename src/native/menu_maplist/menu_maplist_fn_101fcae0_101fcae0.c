@@ -441,7 +441,7 @@ E_101fcba0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t24 = (menu_maplist_menu_maplist_step_Set_b(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t24 = menu_maplist_menu_maplist_step_Set_b(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t25 = machine_edx;
     eax = t24;
     edx = t25;

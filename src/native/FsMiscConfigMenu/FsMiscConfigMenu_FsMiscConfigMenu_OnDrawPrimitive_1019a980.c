@@ -2,13 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMiscConfigMenu_FsMiscConfigMenu_OnDrawPrimitive_1019a980.h"
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
+#include "FsGameConfigMenu_do_DrawButtonShape_10196b80.h"
 #include "FsKeyLayoutMenu_OnDrawPrimitive_10196a90.h"
+#include "menu_conf3win_fn_1019ae80_1019ae80.h"
 
-void FsMiscConfigMenu_FsMiscConfigMenu_OnDrawPrimitive(struct FsMiscConfigMenu *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsMiscConfigMenu_FsMiscConfigMenu_OnDrawPrimitive(struct FsMiscConfigMenu *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -52,14 +56,15 @@ uint32_t t1;
     t12 = (t9 & 0xffffff00u) | (self->field_0x20) == 1u;
     *out_edx = (t11 & 0xffffff00u) | (self->field_0x20);
     t13 = (self->field_0x20);
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(0xbu, t12, t11, t10, 0x19u);
+    t14 = (FsGameConfigMenu_do_DrawButtonShape(XI_PTRP(unsigned char *, self), 0xbu, t12, t11, t10, 0x19u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t15 = machine_edx;
     t16 = (self->field_0x4c);
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1019ae80u)(t16, 0xdu, 0xcu);
+    t17 = (menu_conf3win_fn_1019ae80(XI_PTRP(struct menu_conf3win *, self), t16, 0xdu, 0xcu, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi), 0u);
     t18 = (self->field_0x54);
     *out_edx = t18;
     t19 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t18, 0xeu, 0xfu, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t20 = machine_edx;
     *out_edx = t20;
-    return;
+    return t19;
+    return 0u;
 }

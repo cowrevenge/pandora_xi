@@ -4,7 +4,7 @@
 #include "KO_do_rand_101674c0.h"
 #include "XiArea_GetCurrentWeatherID_101880b0.h"
 
-void XiArea_GetCurrentWeatherID_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiArea_GetCurrentWeatherID_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
@@ -30,5 +30,6 @@ uint32_t t1;
     t4 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (352), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))));
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

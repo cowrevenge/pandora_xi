@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Mem_AllocDefault(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t Mem_AllocDefault(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);

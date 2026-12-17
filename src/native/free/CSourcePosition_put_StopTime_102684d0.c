@@ -3,7 +3,7 @@
 #include "CSourcePosition_put_StopTime_102684d0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CSourcePosition_put_StopTime(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CSourcePosition_put_StopTime(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -46,5 +46,6 @@ double d5;
     t12 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t12;
-    return;
+    return t11;
+    return 0u;
 }

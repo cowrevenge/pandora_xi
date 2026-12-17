@@ -3,6 +3,7 @@
 #include "sqmdModelAddIllumLightInLayer_10278a40.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdModelValidate_10277a70.h"
+#include "sqsnSceneAddLight_1028f300.h"
 
 void sqmdModelAddIllumLightInLayer(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -44,12 +45,12 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t7 = (sq_debug_printf(0x103b3ae4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t7 = sq_debug_printf(0x103b3ae4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = machine_edx;
     *out_edx = t8;
     return;
@@ -78,7 +79,7 @@ L_10278aac: ;
             ecx = (uint32_t)((int32_t)t9 >> 0x10u);
             *out_edx = arg2;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028f300u)(arg2, eax, arg4);
+            (sqsnSceneAddLight(arg2, eax, arg4, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t10 = machine_edx;
             edx = t10;
         }

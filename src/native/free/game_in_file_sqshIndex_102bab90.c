@@ -84,13 +84,13 @@ L_102babe1: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-                t4 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                t4 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t5 = in_ecx;
                 t6 = machine_edx;
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103c2510u));
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-                (sq_debug_printf(0x103c2510u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                sq_debug_printf(0x103c2510u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             }
             t7 = xi_ld32(XI_PTR(unsigned char *, ebx + xi_ld32(XI_PTR(unsigned char *, edi) + (4))));
             xi_st32(XI_PTR(unsigned char *, arg5 + esi * 4u), (uint32_t)(t7));

@@ -3,7 +3,7 @@
 #include "Acter_call_helper_indirect_b_10096340.h"
 #include "Acter_OffsetTableLastIndex_10096250.h"
 
-void Acter_call_helper_indirect_b(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Acter_call_helper_indirect_b(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t t1;
@@ -16,5 +16,6 @@ uint32_t t1;
     t2 = (Acter_OffsetTableLastIndex(t1, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     *out_edx = t3;
-    return;
+    return t2;
+    return 0u;
 }

@@ -3,7 +3,7 @@
 #include "ConfigSoftKeyboardMenu_OnDrawPrimitive_1019bda0.h"
 #include "FsKeyLayoutMenu_OnDrawPrimitive_10196a90.h"
 
-void ConfigSoftKeyboardMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ConfigSoftKeyboardMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -27,5 +27,6 @@ uint32_t t1;
     t5 = (uint32_t)(uintptr_t)((FsKeyLayoutMenu_OnDrawPrimitive((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, 6u, 4u, 5u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t6 = machine_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

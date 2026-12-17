@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mat4x4_Transpose_1006d460.h"
 
-void Mat4x4_Transpose(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+uint32_t Mat4x4_Transpose(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t10;
@@ -52,5 +52,6 @@ uint32_t t1;
     t15 = xi_ld32(XI_PTR(unsigned char *, arg2) + (60));
     xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(t15));
     *out_edx = t14;
-    return;
+    return t15;
+    return 0u;
 }

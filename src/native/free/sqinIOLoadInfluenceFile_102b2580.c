@@ -4,6 +4,7 @@
 #include "SqinSkinAppend_Append_1029a3a0.h"
 #include "fn_10311f70_10311f70.h"
 #include "mdlview_printf_to_output_10291220.h"
+#include "sqSQOReadHeader_1029cb00.h"
 #include "sq_debug_printf_102858b0.h"
 
 void sqinIOLoadInfluenceFile(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -12,6 +13,7 @@ void sqinIOLoadInfluenceFile(unsigned char *self, uint32_t arg1, uint32_t arg2, 
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -77,14 +79,14 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x103b9960u));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t7 = (sq_debug_printf(0x103b9960u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t7 = sq_debug_printf(0x103b9960u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = machine_edx;
     *out_edx = t8;
     return;
@@ -93,7 +95,7 @@ L_102b25bf: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1029cb00u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)));
+    t9 = sqSQOReadHeader(XI_CAST(unsigned char *, ecx), esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), eax, ecx, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t10 = in_ecx;
     t11 = machine_edx;
     if ((uint8_t)t9 != 0u)
@@ -113,7 +115,7 @@ L_102b25bf: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t12 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t12 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg3));
@@ -121,7 +123,7 @@ L_102b25bf: ;
     *out_ecx = t13;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    (sq_debug_printf(0x103b994cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b994cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
@@ -174,7 +176,7 @@ L_102b2632: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t26 = in_ecx;
     t27 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg3));
@@ -182,7 +184,7 @@ L_102b2632: ;
     *out_ecx = t26;
     *out_edx = t27;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    (sq_debug_printf(0x103bfc1cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bfc1cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t28 = in_ecx;
     t29 = machine_edx;
     ecx = t28;

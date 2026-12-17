@@ -232,14 +232,14 @@ E_100ac5da:
     t14 = machine_edx;
     xi_st32(pnx_sp0 + (-292), (uint32_t)(t13));
     *out_edx = t14;
-    t15 = (Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), t13, &pnx_callee_edx), 0u);
+    t15 = Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), t13, &pnx_callee_edx);
     t16 = in_ecx;
     t17 = machine_edx;
     *out_edx = t17;
     t18 = (app_get_projection_matrix(&pnx_callee_eax), 0u);
     t19 = machine_edx;
     xi_st32(pnx_sp0 + (-292), (uint32_t)(t18));
-    t20 = (Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t18, &pnx_callee_edx), 0u);
+    t20 = Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t18, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-292), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd4u));
     xi_st32(pnx_sp0 + (-296), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144));
@@ -337,7 +337,7 @@ E_100ac6ba:
     xi_st32(pnx_sp0 + (-300), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-240))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-240));
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-292)));
-    (fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-240)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), &pnx_callee_edx), 0u);
+    fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-240)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), &pnx_callee_edx);
     t36 = machine_edx;
     edx = t36;
     edi = 0x1035bda8u;

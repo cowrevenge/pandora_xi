@@ -27,7 +27,7 @@ void YkMyroom_OpenFurniture(uint32_t param_1, uint32_t param_2, uint32_t param_3
       piVar1 = (uint32_t)(param_1 + 0x4c + iVar2 * 4);
       iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x4c + iVar2 * 4));
       if (iVar2 == 0) {
-        iVar2 = (Mem_AllocDefault(244u, 0u, 0u, &pnx_callee_edx), 0u);
+        iVar2 = Mem_AllocDefault(244u, 0u, 0u, &pnx_callee_edx);
         if (iVar2 == 0) {
           iVar2 = 0;
         }

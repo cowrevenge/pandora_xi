@@ -3,7 +3,7 @@
 #include "StAvatarInfo_SendBytePairKind0_10253610.h"
 #include "FsConfig_fn_102532e0_102532e0.h"
 
-void StAvatarInfo_SendBytePairKind0(uint32_t arg2, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t *out_eax)
+uint32_t StAvatarInfo_SendBytePairKind0(uint32_t arg2, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -22,5 +22,6 @@ uint32_t t1;
     *out_eax = (in_eax & 0xffffff00u) | t1;
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (0)));
     t2 = (FsConfig_fn_102532e0(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 2u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    return;
+    return t2;
+    return 0u;
 }

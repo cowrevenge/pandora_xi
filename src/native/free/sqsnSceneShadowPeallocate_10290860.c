@@ -25,7 +25,7 @@ void sqsnSceneShadowPeallocate(uint32_t *param_1, uint32_t param_2, uint32_t par
           xi_st32(XI_PTR(unsigned char *, iVar2) + (8), (uint32_t)(uVar1));
           return;
         }
-        (sq_debug_printf(272345968u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(272345968u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

@@ -13,8 +13,6 @@ uint32_t free_dt__Q215YmSchedulerTask38EffectScrollActor_2635ymschdecript_cppFv_
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -82,7 +80,7 @@ double d12;
             eax = xi_ld32(self + (124));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t11 = (uint32_t)(uintptr_t)((fn_10026e90(esi + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), &pnx_callee_edx), 0u));
+    t11 = (uint32_t)(uintptr_t)(fn_10026e90(esi + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), &pnx_callee_edx));
             d12 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (68));
             if ((xi_fsw(d12, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
             {
@@ -198,7 +196,7 @@ double d12;
                 t8 = machine_edx;
                 *out_edx = t8;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t9 = (uint32_t)(uintptr_t)((PathDriveActorTask_fn_1005edc0(XI_CAST(struct PathDriveActorTask *, t7), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax), 0u));
+    t9 = (uint32_t)(uintptr_t)((PathDriveActorTask_fn_1005edc0(XI_CAST(struct PathDriveActorTask *, t7), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax), 0u));
                 t10 = machine_edx;
                 eax = t9;
                 edx = t10;

@@ -5,7 +5,7 @@
 #include "FsKeyLayoutMenu_OnDrawPrimitive_10196a90.h"
 #include "FsWindowConfigMenu_OnDrawPrimitive_10199630.h"
 
-void FsWindowConfigMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsWindowConfigMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -41,5 +41,6 @@ uint32_t t1;
     t9 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t8, 0xfu, 0x10u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t10 = machine_edx;
     *out_edx = t10;
-    return;
+    return t9;
+    return 0u;
 }

@@ -10,8 +10,9 @@
 #include "CMoElemFamily_SharedEarlyExit_10040c20.h"
 #include "ElemFog_ComputeWorldPos_10044c40.h"
 #include "YmElem_RestoreDevice_100472f0.h"
+#include "YmElem_YmElem_SetupDevice_100467e0.h"
 
-void CMoD3mLightmapElem_DrawLightmapPass(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CMoD3mLightmapElem_DrawLightmapPass(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -175,14 +176,14 @@ E_10040ef1:
         t18 = machine_edx;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));
-        t19 = (CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), 0u, 0u, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), t18, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t19 = CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), 0u, 0u, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), t18, &pnx_callee_eax, &pnx_callee_edx);
         *out_edx = xi_ld32(self + (0));
         t20 = xi_ld32(self + (0));
     t21 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (60))))((uint32_t)(uintptr_t)(self)));
         t22 = machine_edx;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t21));
         *out_edx = t22;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100467e0u)(t21);
+        YmElem_YmElem_SetupDevice(0u, (struct YmElem *)(uintptr_t)(uintptr_t)(self), t21, t21, ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, in_fswx, ebp, in_ebx, edi, esi, t21, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t23 = machine_edx;
         xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
         xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));

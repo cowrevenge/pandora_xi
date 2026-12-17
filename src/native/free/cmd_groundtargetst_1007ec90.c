@@ -135,7 +135,7 @@ E_1007ed1e:
     xi_st32(pnx_sp0 + (-516), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (508), xi_ld32(pnx_sp0 + (-512)));
-    (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), &pnx_callee_eax), 0u);
+    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     t16 = machine_edx;
     *out_esi = esi;
     *out_edx = t16;

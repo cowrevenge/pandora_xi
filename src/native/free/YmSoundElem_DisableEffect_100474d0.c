@@ -3,7 +3,7 @@
 #include "YmSoundElem_DisableEffect_100474d0.h"
 #include "CAcc_fn_10009e00_10009e00.h"
 
-void YmSoundElem_DisableEffect(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YmSoundElem_DisableEffect(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t t1;
@@ -34,5 +34,6 @@ uint32_t t1;
     XI_GLOBAL(float, 0x1047bbd4u) = (float)(double)(int32_t)t8;
 ;
     *out_edx = t7;
-    return;
+    return t6;
+    return 0u;
 }

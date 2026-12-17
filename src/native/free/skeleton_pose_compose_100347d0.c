@@ -340,7 +340,7 @@ E_100348eb:
             xi_st32(pnx_sp0 + (-92), (uint32_t)(t16));
             *out_eax = t15;
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            t17 = (Matrix_Copy(XI_CAST(unsigned char *, t15 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (0)) * 0x40u), t16, &pnx_callee_edx), 0u);
+            t17 = Matrix_Copy(XI_CAST(unsigned char *, t15 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (0)) * 0x40u), t16, &pnx_callee_edx);
             eax = t17;
             loc_4c = xi_ld32(pnx_sp0 + (-76));
             loc_50 = xi_ld32(pnx_sp0 + (-80));

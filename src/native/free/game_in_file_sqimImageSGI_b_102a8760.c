@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a8760.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqimImageSGI_b_102a8760.h"
+#include "fclose_do_mdlview_printf_to_output_102a8890.h"
+#include "game_in_file_sqimImageSGI_a_102a8960.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sq_debug_printf_102858b0.h"
@@ -48,7 +50,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-52)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a8890u)(arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
+    t1 = (uint32_t)(uintptr_t)(fclose_do_mdlview_printf_to_output((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
     if (t1 != 0u) goto L_102a8797;
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
@@ -86,12 +88,12 @@ L_102a8797: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-56)));
-    t8 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t8 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t9 = in_ecx;
     t10 = in_edx;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x103be550u));
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
-    t11 = (sq_debug_printf(0x103be550u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t11 = sq_debug_printf(0x103be550u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-44));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
     *out_edi = xi_ld32(pnx_sp0 + (-52));
@@ -101,7 +103,7 @@ L_102a8806: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg2));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-44)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a8960u)(arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)));
+    t12 = game_in_file_sqimImageSGI_a(XI_CAST(unsigned char *, in_ecx), arg2, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), 0u, 0u, in_ecx, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     t13 = in_edx;
     if (t12 != 0u) goto L_102a883a;
     edx = t13;

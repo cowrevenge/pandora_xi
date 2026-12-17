@@ -104,7 +104,7 @@ L_1003442a: ;
             eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
             t2 = (XI_GLOBAL(uint32_t, 0x1045ec20u)) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (-2)) * 0x40u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-            (Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(int8_t)eax * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t2, &pnx_callee_edx), 0u);
+            Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(int8_t)eax * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t2, &pnx_callee_edx);
             t3 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(XI_PTR(unsigned char *, 0x1045ec28u + (uint32_t)(int8_t)t3 * 4u), (uint32_t)(1u));
             edx = (uint32_t)(int8_t)t3;

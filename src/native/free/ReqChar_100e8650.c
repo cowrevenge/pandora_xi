@@ -4,7 +4,7 @@
 #include "fn_103128b2_103128b2.h"
 #include "gcGmPrintSend_100e84c0.h"
 
-void ReqChar(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ReqChar(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -37,5 +37,6 @@ uint32_t t1;
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc830u)(0x200u, (uint16_t)t4, 0x3e8u, 0u, 0u);
     t8 = machine_edx;
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

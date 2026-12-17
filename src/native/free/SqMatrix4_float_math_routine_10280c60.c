@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrix4_float_math_routine_10280c60.h"
 
-void SqMatrix4_float_math_routine(uint32_t arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t SqMatrix4_float_math_routine(uint32_t arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -63,5 +63,6 @@ double d10;
     xi_stf32(XI_PTR(unsigned char *, t1) + (36), (float)((float)xi_fr(pnx_fcw, d17 + d15)));
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x14 * (double)arg_0x10) * (double)arg_0x10) + d2);
     xi_stf32(XI_PTR(unsigned char *, t1) + (40), (float)((float)d19));
-    return;
+    return t1;
+    return 0u;
 }

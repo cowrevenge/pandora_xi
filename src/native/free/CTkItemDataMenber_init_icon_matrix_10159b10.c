@@ -12,8 +12,6 @@ void CTkItemDataMenber_init_icon_matrix(unsigned char *self, uint32_t arg1, uint
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -89,12 +87,12 @@ double d17;
     d23 = (double)(float)xi_fr(pnx_fcw, atan2((double)xi_ldf32(pnx_sp0 + (-80)), (double)xi_ldf32(pnx_sp0 + (-72))));
     xi_stf32(pnx_sp0 + (-88), (float)((float)d23));
     *out_edx = t22;
-    (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), cow_f2bits(d23), cow_f2bits(d23), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), cow_f2bits(d23), cow_f2bits(d23), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
     *out_eax = arg1;
     *out_edx = t24;
-    t25 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t25 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t26 = machine_edx;
     (MathVector_Nop(), 0u);
     return;

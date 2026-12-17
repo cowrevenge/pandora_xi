@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmDB_FullScreenAnti();
+uint32_t YmDB_FullScreenAnti();

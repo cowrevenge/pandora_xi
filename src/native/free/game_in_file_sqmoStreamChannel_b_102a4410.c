@@ -4,6 +4,7 @@
 #include "free_lseek_1031f0f0_1031f0f0.h"
 #include "sqMemRealloc_10275eb0.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmoUtilOpenFile_1027d920.h"
 #include "sqmoUtilReadFromFile_1027d6e0.h"
 
 uint32_t game_in_file_sqmoStreamChannel_b(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -109,7 +110,7 @@ E_102a447c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027d920u)(edx, ecx + 0x40u, 0u);
+    t3 = sqmoUtilOpenFile(XI_CAST(unsigned char *, ecx + 0x40u), edx, ecx + 0x40u, 0u, ecx + 0x40u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t4 = in_ecx;
     t5 = machine_edx;
     if ((int32_t)t3 >= 0) goto L_102a44bc;
@@ -120,11 +121,11 @@ E_102a448f:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t6 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44)) + 0x40u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    (sq_debug_printf(0x103bdb7cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bdb7cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -194,10 +195,10 @@ E_102a4527:
 L_102a4576: ;
 E_102a4576:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t18 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (44))) + (60))) + (36));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-    (sq_debug_printf(0x103bb414u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb414u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

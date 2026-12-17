@@ -87,7 +87,7 @@ uint32_t al_m8c;
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136));
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-144)));
-    t8 = (sq_debug_printf(0x103b21d8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t8 = sq_debug_printf(0x103b21d8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t9 = machine_edx;
     *out_edx = t9;
     return;

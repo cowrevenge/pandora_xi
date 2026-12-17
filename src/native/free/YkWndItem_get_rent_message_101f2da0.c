@@ -43,7 +43,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, edx), t7, (uint32_t *)(uintptr_t)(out_eax)); return;
+    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, edx), t7, 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax)); return;
     return;
 L_101f2ddb: ;
     return;

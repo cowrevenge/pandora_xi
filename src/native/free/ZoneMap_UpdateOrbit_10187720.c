@@ -457,7 +457,7 @@ E_1018789d:
         *out_edx = edx;
         t31 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
         xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-200)));
-        t32 = (matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), cow_f2bits((double)(float)d30), cow_f2bits((double)(float)d30), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t32 = matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), cow_f2bits((double)(float)d30), cow_f2bits((double)(float)d30), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t33 = in_ecx;
         t34 = in_edx;
         eax = t32;
@@ -478,7 +478,7 @@ E_101878fa:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-200)));
-    t37 = (uint32_t)(uintptr_t)((KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t37 = (uint32_t)(uintptr_t)(KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx));
         t38 = in_ecx;
         t39 = in_edx;
         eax = t37;
@@ -583,7 +583,7 @@ E_101879fc:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-196)));
-    t61 = (uint32_t)(uintptr_t)((KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa4u), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t61 = (uint32_t)(uintptr_t)(KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa4u), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx));
         t62 = in_ecx;
         t63 = in_edx;
         eax = t61;

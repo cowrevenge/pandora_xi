@@ -48,7 +48,7 @@ uint32_t eax;
     t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f718u, edx, 0u, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
-    t5 = (YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx), 0u);
+    t5 = YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx);
     t6 = machine_edx;
     *out_edx = t6;
     t7 = KmItem_SortSet(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e2cu))), 0u, 1u);

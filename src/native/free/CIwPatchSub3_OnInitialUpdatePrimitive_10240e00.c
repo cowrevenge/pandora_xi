@@ -3,7 +3,7 @@
 #include "CIwPatchSub3_OnInitialUpdatePrimitive_10240e00.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 
-void CIwPatchSub3_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CIwPatchSub3_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -39,5 +39,6 @@ uint32_t t1;
     t8 = (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t5), t4, t3, t2, 1u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t9 = in_edx;
     *out_edx = t9;
-    return;
+    return t8;
+    return 0u;
 }

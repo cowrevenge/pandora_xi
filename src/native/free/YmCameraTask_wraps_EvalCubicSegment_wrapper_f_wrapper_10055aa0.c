@@ -3,7 +3,7 @@
 #include "YmCameraTask_wraps_EvalCubicSegment_wrapper_f_wrapper_10055aa0.h"
 #include "YmCameraTask_wraps_EvalCubicSegment_wrapper_f_10055a60.h"
 
-void YmCameraTask_wraps_EvalCubicSegment_wrapper_f_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmCameraTask_wraps_EvalCubicSegment_wrapper_f_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -23,5 +23,6 @@ uint32_t t1;
     t1 = (uint32_t)(uintptr_t)((YmCameraTask_wraps_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t2 = in_edx;
     *out_edx = t2;
-    return;
+    return t1;
+    return 0u;
 }

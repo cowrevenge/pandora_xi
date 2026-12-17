@@ -193,7 +193,7 @@ E_10188ec0:
                         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
                         t8 = (XI_GLOBAL(uint32_t, 0x1045666cu));
                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                        t9 = (GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t8 + 0x1f4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), pnx_st, pnx_top, 0u), 0u);
+                        t9 = GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t8 + 0x1f4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), pnx_st, pnx_top, 0u);
                         t10 = in_ecx;
                         t11 = in_edx;
                         eax = t9;

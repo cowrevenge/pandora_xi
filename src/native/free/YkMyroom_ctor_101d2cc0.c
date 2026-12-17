@@ -108,7 +108,7 @@ E_101d2cc0:
     xi_st32(self + (0), (uint32_t)(0x103384a4u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (Mem_AllocDefault(0x2acu, edx, edx, &pnx_callee_edx), 0u);
+    t1 = Mem_AllocDefault(0x2acu, edx, edx, &pnx_callee_edx);
     t2 = machine_edx;
     eax = t1;
     edx = t2;

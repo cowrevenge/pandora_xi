@@ -179,7 +179,7 @@ E_100442ce:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = (Mem_AllocDefault(0x10u, edx, edx, &pnx_callee_edx), 0u);
+    t8 = Mem_AllocDefault(0x10u, edx, edx, &pnx_callee_edx);
     t9 = in_edx;
     eax = t8;
     edx = t9;
@@ -449,7 +449,7 @@ E_10044459:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0xd0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t57 = (Mem_AllocDefault(0xd0u, edx, edx, &pnx_callee_edx), 0u);
+    t57 = Mem_AllocDefault(0xd0u, edx, edx, &pnx_callee_edx);
     eax = t57;
 E_10044463:
     if (eax == 0u) goto L_10044478;

@@ -41,7 +41,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = (YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx), 0u);
+        t3 = YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx);
         t4 = machine_edx;
         eax = t3;
         edx = t4;

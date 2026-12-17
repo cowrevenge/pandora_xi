@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoMixerMotionAddInputMotion_10295740.h"
 #include "Sqgx_in_file_sqArray_e_102a3890.h"
+#include "chnBlendBuild_forward_helper_1028d9a0.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmoMixerMotionEntrySize_10295670.h"
 
 void sqmoMixerMotionAddInputMotion(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -43,7 +45,7 @@ uint32_t eax;
 E_10295740:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d9a0u)(arg2);
+    t1 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, arg2), edx, arg2), 0u);
     t2 = machine_edx;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (44))) + (28)) <= 0)
     {
@@ -60,7 +62,7 @@ E_10295760:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10295670u)(arg1);
+    t3 = sqmoMixerMotionEntrySize(XI_CAST(unsigned char *, arg1), ecx, edx, edx, arg1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = in_ecx;
     t5 = machine_edx;
     if (edi == t3)
@@ -78,18 +80,18 @@ E_1029576d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t6 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t6 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = machine_edx;
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10295670u)(arg1);
+    t9 = sqmoMixerMotionEntrySize(XI_CAST(unsigned char *, arg1), ecx, edx, edx, arg1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t10 = in_ecx;
     t11 = machine_edx;
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    (sq_debug_printf(0x103bb8f8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb8f8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

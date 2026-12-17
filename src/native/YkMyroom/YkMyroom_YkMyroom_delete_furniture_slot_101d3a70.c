@@ -156,7 +156,7 @@ E_101d3aff:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t11 = (Mem_AllocDefault(0xf4u, edx, edx, &pnx_callee_edx), 0u);
+        t11 = Mem_AllocDefault(0xf4u, edx, edx, &pnx_callee_edx);
         t12 = in_ecx;
         if (t11 == 0u)
         {

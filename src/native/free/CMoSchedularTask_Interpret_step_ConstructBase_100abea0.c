@@ -87,7 +87,7 @@ E_100abee5:
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (444))))(arg1);
     t8 = machine_edx;
-    t9 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x404u), t7, &pnx_callee_edx), 0u));
+    t9 = (uint32_t)(uintptr_t)(fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x404u), t7, &pnx_callee_edx));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (448))))(arg1);
@@ -95,7 +95,7 @@ E_100abee5:
     t13 = machine_edx;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x414u);
     *out_edx = t13;
-    t14 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x414u), t11, &pnx_callee_edx), 0u));
+    t14 = (uint32_t)(uintptr_t)(fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x414u), t11, &pnx_callee_edx));
     t15 = machine_edx;
     t16 = (uint32_t)(uintptr_t)((CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));

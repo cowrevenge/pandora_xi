@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102956b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoMixerMotionSetEntrySize_102956b0.h"
+#include "chnBlendBuild_forward_helper_1028d9a0.h"
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sq_debug_printf_102858b0.h"
 
@@ -74,7 +75,7 @@ E_102956d0:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d9a0u)(t1);
+    t2 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, t1), edx, t1), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2;
@@ -114,7 +115,7 @@ E_10295712:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t5 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t5 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;
@@ -123,7 +124,7 @@ E_10295712:
 E_10295726:
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    (sq_debug_printf(0x103bb890u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb890u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_10295731:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

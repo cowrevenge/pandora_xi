@@ -21,7 +21,7 @@ uint32_t eax;
 E_102aed10:
     *out_edx = in_edx;
 
-    t1 = (sq_debug_printf(0x103bf264u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103bf264u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     eax = t1;
     edx = t2;

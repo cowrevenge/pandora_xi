@@ -19,13 +19,13 @@ void FsConfig_loadConfig(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    (StAvatarInfo_SendBytePairKind0(param_1, 8, 0, 0u, &pnx_callee_eax), 0u);
+    StAvatarInfo_SendBytePairKind0(param_1, 8, 0, 0u, &pnx_callee_eax);
       iVar1 = FsConfig__loadCharacterConfig(0u, XI_CAST(unsigned char *, 0u), param_1, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 < 0) {
         (FsConfig_FsConfig_apply_chat_filter_values(XI_CAST(struct FsConfig *, param_1), 1u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       }
       FsConfig_FsConfig_readConfigFile(0u, XI_CAST(struct FsConfig *, 0u), in_ecx, in_cf, in_df, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      (StAvatarInfo_SendBytePairKind0(in_ecx, 8u, 1u, 0u, &pnx_callee_eax), 0u);
+      StAvatarInfo_SendBytePairKind0(in_ecx, 8u, 1u, 0u, &pnx_callee_eax);
       xi_st8(XI_PTR(unsigned char *, param_1) + (9), (uint8_t)(1));
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

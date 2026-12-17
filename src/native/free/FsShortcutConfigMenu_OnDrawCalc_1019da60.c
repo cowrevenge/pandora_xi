@@ -3,7 +3,7 @@
 #include "FsShortcutConfigMenu_OnDrawCalc_1019da60.h"
 #include "FsConfig_setConfigValue_10193830.h"
 
-void FsShortcutConfigMenu_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsShortcutConfigMenu_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -58,5 +58,6 @@ uint32_t t1;
     t15 = (FsConfig_setConfigValue(0xafu, t14, t14, in_ecx, in_edx, &pnx_callee_eax), 0u);
     t16 = in_edx;
     *out_edx = t16;
-    return;
+    return t15;
+    return 0u;
 }

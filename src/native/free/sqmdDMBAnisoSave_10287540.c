@@ -5,11 +5,13 @@
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdDMBAnisoSave_shared_step_10287240.h"
+#include "sqmdDMBMaterialSave_10287300.h"
 #include "sqmdDMBObjectSlotsSave_102860e0.h"
 
 uint32_t sqmdDMBAnisoSave(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -97,7 +99,7 @@ uint32_t eax;
     t10 = machine_edx;
     *out_ebx = t6;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10287300u)(arg2 + 0x14u, arg3, arg2, arg3, arg3, in_edi);
+    sqmdDMBMaterialSave(XI_CAST(unsigned char *, in_ecx), arg2 + 0x14u, arg3, in_eax, ebx, in_ecx, 0u, t10, 0u, t10, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t11 = machine_edx;
     t12 = xi_ld32(XI_PTR(unsigned char *, arg2) + (76));
     *out_ecx = t12;
@@ -173,7 +175,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-    (sq_debug_printf(0x103b879cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b879cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t40 = in_ecx;
     t41 = machine_edx;
     *out_ecx = t40;
@@ -182,7 +184,7 @@ uint32_t eax;
     t44 = machine_edx;
     *out_eax = t42 - ebx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
-    t45 = (sq_debug_printf(0x103b81e4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t45 = sq_debug_printf(0x103b81e4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return t45 & 0xffffff00u;
 L_10287634: ;

@@ -5,7 +5,7 @@
 #include "script_value_free_owned_string_100683d0.h"
 #include "script_value_init_int_10068300.h"
 
-void script_do_script_value_init_int_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t script_do_script_value_init_int_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,5 +31,6 @@ uint32_t t1;
     t5 = (script_value_free_owned_string((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, 0u), 0u);
     t6 = in_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

@@ -143,7 +143,7 @@ E_101dce06:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-            t15 = (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), &pnx_callee_eax), 0u);
+            t15 = CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
             t16 = machine_edx;
             eax = t15;
             edx = t16;

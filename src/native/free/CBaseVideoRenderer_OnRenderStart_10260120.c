@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseVideoRenderer_OnRenderStart_10260120.h"
 
-void CBaseVideoRenderer_OnRenderStart(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CBaseVideoRenderer_OnRenderStart(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,5 +29,6 @@ uint32_t t1;
     t8 = in_edx;
     xi_st32(self + (252), (uint32_t)(t7));
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

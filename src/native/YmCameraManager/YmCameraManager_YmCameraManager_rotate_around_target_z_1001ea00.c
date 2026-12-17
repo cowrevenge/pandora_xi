@@ -14,7 +14,7 @@
 #include "YmCameraManager_rotate_around_target_z_inner_step_10027070.h"
 #include "fn_10026e90_10026e90.h"
 
-void YmCameraManager_YmCameraManager_rotate_around_target_z(struct YmCameraManager *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmCameraManager_YmCameraManager_rotate_around_target_z(struct YmCameraManager *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -64,7 +64,7 @@ double d16;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(t2));
     *out_edx = t3;
-    t4 = (Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t2, &pnx_callee_edx), 0u);
+    t4 = Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t2, &pnx_callee_edx);
     t5 = machine_edx;
     *out_edx = t5;
     (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
@@ -86,7 +86,7 @@ double d16;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
-    (fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), (uint32_t)(uintptr_t)(self + 0x50u), &pnx_callee_edx), 0u);
+    fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), (uint32_t)(uintptr_t)(self + 0x50u), &pnx_callee_edx);
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-108), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u));
     xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
@@ -114,7 +114,7 @@ double d16;
     t19 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88))));
     *out_edx = t19;
-    (KzObject_fn_10028140(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)(pnx_sp0 + (-88)), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    KzObject_fn_10028140(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)(pnx_sp0 + (-88)), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t20 = machine_edx;
     d21 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-88)) + (double)(self->field_0x50));
     self->field_0x50 = (float)((float)d21);
@@ -132,5 +132,6 @@ double d16;
     t26 = (MathVector_Nop(), 0u);
     t27 = machine_edx;
     *out_edx = t27;
-    return;
+    return t26;
+    return 0u;
 }

@@ -14,8 +14,6 @@ void sqmoMixerMotion_in_file_sqmoMixerMotion_a(uint32_t pnx_entry, uint32_t in_a
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[316];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 276;
@@ -352,7 +350,7 @@ E_102955ac:
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160));
                 xi_st32(pnx_sp0 + (204), xi_ld32(pnx_sp0 + (-216)));
 
-                (game_do_vec4_copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-176))), (uint32_t)(uintptr_t)(pnx_sp0 + (-160)), (uint32_t)(uintptr_t)(pnx_sp0 + (-176)), (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), t31, cow_f2bits(d30), esi, 0u, in_edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-176)), (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), t31, cow_f2bits(d30), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                (game_do_vec4_copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-176))), (uint32_t)(uintptr_t)(pnx_sp0 + (-160)), (uint32_t)(uintptr_t)(pnx_sp0 + (-176)), (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), t31, cow_f2bits(d30), esi, 0u, in_edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-176)), (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), t31, cow_f2bits(d30), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                 t32 = in_edx;
                 edx = t32;
 E_102955d5:
@@ -446,7 +444,7 @@ E_102954c4:
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (204), xi_ld32(pnx_sp0 + (-204)));
 
-    t17 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t17 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t18 = in_ecx;
     t19 = in_edx;
     eax = t17;
@@ -457,7 +455,7 @@ E_102954d8:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (204), xi_ld32(pnx_sp0 + (-212)));
 
-    (sq_debug_printf(0x103bb7c8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb7c8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_102954e2:
     edi = arg_0x4;
     loc_c0 = xi_ld32(pnx_sp0 + (-192));

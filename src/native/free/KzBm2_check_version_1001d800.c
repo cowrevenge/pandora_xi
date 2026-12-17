@@ -144,7 +144,7 @@ E_1001d871:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t17 = (Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx), 0u);
+    t17 = Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx);
     t18 = machine_edx;
     if (t17 == 0u)
     {

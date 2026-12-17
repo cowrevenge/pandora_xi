@@ -18,7 +18,7 @@ double d2;
     uint32_t t1;
     double x0;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((KzObject_fn_10028140((struct KzObject *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t1 = (uint32_t)(uintptr_t)(KzObject_fn_10028140((struct KzObject *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
     d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
     if (d2 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {

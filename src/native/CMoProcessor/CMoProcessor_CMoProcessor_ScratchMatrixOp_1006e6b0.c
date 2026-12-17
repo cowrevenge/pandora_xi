@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoProcessor_CMoProcessor_ScratchMatrixOp_1006e6b0.h"
 
-void CMoProcessor_CMoProcessor_ScratchMatrixOp(struct CMoProcessor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoProcessor_CMoProcessor_ScratchMatrixOp(struct CMoProcessor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,5 +28,6 @@ uint32_t t1;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

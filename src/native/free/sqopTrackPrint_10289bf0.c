@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqopTrackPrint_10289bf0.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqopOpcodePrint_1029b4b0.h"
 
 void sqopTrackPrint(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -76,7 +79,7 @@ E_10289bfe:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
 
-    t4 = (sq_debug_printf(0x103b9684u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103b9684u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -103,7 +106,7 @@ E_10289c22:
         t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
 
-        t10 = (sq_debug_printf(0x103b9670u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t10 = sq_debug_printf(0x103b9670u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t11 = in_ecx;
         t12 = machine_edx;
         eax = t10;
@@ -126,7 +129,7 @@ E_10289c35:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
 
-        t16 = (sq_debug_printf(0x103b965cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t16 = sq_debug_printf(0x103b965cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t17 = in_ecx;
         t18 = machine_edx;
         eax = t16;
@@ -147,7 +150,7 @@ E_10289c49:
         *out_edx = t21;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
 
-        (sq_debug_printf(0x103b9648u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103b9648u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t22 = machine_edx;
         edx = t22;
 E_10289c57:
@@ -165,7 +168,7 @@ E_10289c6d:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-16)));
 
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029b4b0u)(t23, arg2, arg3 + 4u);
+                (sqopOpcodePrint(0u, t23, arg2, arg3 + 4u, eax, ecx, edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t24 = machine_edx;
                 edx = t24;
 E_10289c7e:

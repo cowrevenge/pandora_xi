@@ -88,7 +88,7 @@ E_1028972e:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t4 = (sq_debug_printf(0x103b9508u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103b9508u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -113,7 +113,7 @@ E_10289756:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-        t10 = (sq_debug_printf(0x103b94f0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t10 = sq_debug_printf(0x103b94f0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t11 = in_ecx;
         t12 = machine_edx;
         eax = t10;
@@ -135,7 +135,7 @@ E_1028976a:
         *out_ecx = t15;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-        t16 = (sq_debug_printf(0x103b94dcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t16 = sq_debug_printf(0x103b94dcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t17 = in_ecx;
         t18 = machine_edx;
         eax = t16;
@@ -157,7 +157,7 @@ E_1028977e:
         *out_ecx = ecx;
         *out_edx = t21;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-        t22 = (sq_debug_printf(0x103b94c8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t22 = sq_debug_printf(0x103b94c8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t23 = in_ecx;
         t24 = machine_edx;
         eax = t22;
@@ -179,7 +179,7 @@ E_10289792:
         *out_eax = t27;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-56)));
-        t28 = (sq_debug_printf(0x103b94b4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t28 = sq_debug_printf(0x103b94b4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t29 = machine_edx;
         eax = t28;
         edx = t29;

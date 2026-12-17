@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SkyDome_logic_small_1003e210.h"
 
-void SkyDome_logic_small(unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edx, uint32_t in_of, uint32_t *out_edx)
+uint32_t SkyDome_logic_small(unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edx, uint32_t in_of, uint32_t *out_edx)
 {
 unsigned cf;
     uint32_t eax;
@@ -34,5 +34,6 @@ unsigned cf;
     { /* imul dl */ { int32_t p = (int32_t)(int8_t)eax * (int32_t)(int8_t)(uint8_t)edx; eax = (eax & 0xFFFF0000u) | ((uint32_t)p & 0xFFFFu); cf = of = p != (int32_t)(int8_t)p; } }
     xi_st8(self + (3), (uint8_t)((uint8_t)eax));
     *out_edx = edx;
-    return;
+    return eax;
+    return eax;
 }

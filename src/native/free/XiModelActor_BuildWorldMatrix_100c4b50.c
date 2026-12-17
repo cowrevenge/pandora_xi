@@ -72,7 +72,7 @@ E_100c4b69:
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (matrix44_rotate_z(XI_CAST(unsigned char *, arg2), t5, t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t6 = matrix44_rotate_z(XI_CAST(unsigned char *, arg2), t5, t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t6;
 E_100c4b74:
     *out_eax = eax;
@@ -87,7 +87,7 @@ E_100c4b7e:
     t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     *out_eax = t10;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = (matrix44_rotate_y(XI_CAST(unsigned char *, arg2), t10, t10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t11 = matrix44_rotate_y(XI_CAST(unsigned char *, arg2), t10, t10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t11;
 E_100c4b89:
     *out_eax = eax;
@@ -102,7 +102,7 @@ E_100c4b93:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t15 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = (matrix44_rotate_x(XI_CAST(unsigned char *, arg2), t15, t15, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t16 = matrix44_rotate_x(XI_CAST(unsigned char *, arg2), t15, t15, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t16;
 E_100c4b9d:
     *out_eax = eax;

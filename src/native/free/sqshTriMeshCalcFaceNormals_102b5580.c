@@ -125,11 +125,11 @@ E_102b5623:
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = (sq_debug_printf(0x103b379cu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t7 = sq_debug_printf(0x103b379cu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    (sq_debug_printf(0x103beaa4u, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103beaa4u, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 L_102b5649: ;
 E_102b5649:
     *out_ebx = in_ebx;

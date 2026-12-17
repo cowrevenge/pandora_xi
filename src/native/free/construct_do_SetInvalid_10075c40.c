@@ -238,7 +238,7 @@ E_10075cad:
     *out_eax = t4;
     t6 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t7 = (Gfx_InitCubeMapTextures_shared_step(XI_CAST(unsigned char *, t6), t5, 0u, t4, t6, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t7 = Gfx_InitCubeMapTextures_shared_step(XI_CAST(unsigned char *, t6), t5, 0u, t4, t6, edx, &pnx_callee_eax, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     eax = t7;
@@ -411,7 +411,7 @@ E_10075e7d:
     *out_ebx = ebx;
     t39 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (Gfx_InitCubeMapTextures_shared_step(XI_CAST(unsigned char *, t39), t38, 0u, xi_ld32(XI_PTR(unsigned char *, ebp) + (0)), t39, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    Gfx_InitCubeMapTextures_shared_step(XI_CAST(unsigned char *, t39), t38, 0u, xi_ld32(XI_PTR(unsigned char *, ebp) + (0)), t39, edx, &pnx_callee_eax, &pnx_callee_edx);
     t40 = in_ecx;
     ecx = t40;
 E_10075e93:
@@ -459,7 +459,7 @@ E_10075ede:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), 0u, 0u, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), 0u, 0u, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), edx, &pnx_callee_eax, &pnx_callee_edx);
     t53 = machine_edx;
     edx = t53;
 E_10075eed:
@@ -524,7 +524,7 @@ E_10075f3c:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     t64 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, t64), 0u, 0u, t64, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, t64), 0u, 0u, t64, edx, &pnx_callee_eax, &pnx_callee_edx);
     t65 = in_ecx;
     ecx = t65;
 E_10075f4b:

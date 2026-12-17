@@ -252,7 +252,7 @@ E_100753b9:
         *out_ebx = ebx;
         t31 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        (Gfx_InitCubeMapTextures_shared_step(XI_CAST(unsigned char *, t31), t30, 0u, t29, t31, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        Gfx_InitCubeMapTextures_shared_step(XI_CAST(unsigned char *, t31), t30, 0u, t29, t31, edx, &pnx_callee_eax, &pnx_callee_edx);
         t32 = in_ecx;
         ecx = t32;
 E_100753d3:
@@ -306,7 +306,7 @@ E_10075427:
         xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx));
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-64), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))));
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        (CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), edx, &pnx_callee_eax, &pnx_callee_edx);
         t44 = in_edx;
         edx = t44;
 E_10075436:

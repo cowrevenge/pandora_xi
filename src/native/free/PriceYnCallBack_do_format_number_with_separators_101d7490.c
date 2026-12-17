@@ -46,7 +46,7 @@ uint32_t eax;
     t6 = machine_edx;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    (XiStrSnprintfStr(0x106631f0u, 0x200u, 0xau, 0x1fu, 1u, edx, &pnx_callee_edx), 0u);
+    XiStrSnprintfStr(0x106631f0u, 0x200u, 0xau, 0x1fu, 1u, eax, 0u, 0u, 0u, edx, 0u, &pnx_callee_edx);
     t7 = machine_edx;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));

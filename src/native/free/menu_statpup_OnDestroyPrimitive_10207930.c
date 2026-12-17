@@ -5,7 +5,7 @@
 #include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void menu_statpup_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t menu_statpup_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
@@ -25,5 +25,6 @@ uint32_t t1;
     t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385554u, 0u, 0u, &pnx_callee_edx), 0u);
     t6 = machine_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

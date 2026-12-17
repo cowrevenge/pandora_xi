@@ -42,7 +42,7 @@ L_102755fd: ;
         xi_st32(pnx_sp0 + (-160), (uint32_t)(0x10361dc0u));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-152)));
-        (sq_debug_printf(0x10361dc0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x10361dc0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t3 = machine_edx;
         if ((int32_t)(esi + 0x10u) < (int32_t)arg2)
         {

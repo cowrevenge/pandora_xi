@@ -4,7 +4,7 @@
 #include "item_container_is_accessible_101cb7a0.h"
 #include "item_container_is_accessible_wrapper_shared_step_101cbac0.h"
 
-void item_container_is_accessible_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t item_container_is_accessible_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,5 +25,6 @@ uint32_t t1;
     t4 = item_container_is_accessible_wrapper_shared_step(XI_CAST(unsigned char *, t2), t1, arg2, arg3, 0u, t1);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

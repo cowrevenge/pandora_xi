@@ -4,7 +4,7 @@
 #include "Mat4_TransformNormal_100282c0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-void Mat4_TransformNormalInPlace(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Mat4_TransformNormalInPlace(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -33,5 +33,6 @@ uint32_t t1;
     t3 = (uint32_t)(uintptr_t)((Mat4_TransformNormal((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
     t4 = machine_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

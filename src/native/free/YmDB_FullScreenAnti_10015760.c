@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmDB_FullScreenAnti_10015760.h"
 
-void YmDB_FullScreenAnti()
+uint32_t YmDB_FullScreenAnti()
 {
 uint32_t t1;
     uint32_t t2;
@@ -25,5 +25,6 @@ uint32_t t1;
 ;
     XI_GLOBAL(uint32_t, 0x104569a4u) = (uint32_t)(0xff1600afu);
 ;
-    return;
+    return t2;
+    return 0u;
 }

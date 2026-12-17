@@ -4,6 +4,7 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqScriptRead_ReadBlock_1028a110.h"
 #include "SqmoFrameChannel_Apply_10294500.h"
+#include "SqmoFrameChannel_Create_10293fa0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqmoBuildFrameChannel(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -115,7 +116,7 @@ E_10285208:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103b7b08u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    (sq_debug_printf(0x103b7b08u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b7b08u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_10285215:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = in_esi;
@@ -129,7 +130,7 @@ E_1028521d:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10293fa0u)();
+    t6 = (SqmoFrameChannel_Create(0u, 0u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     eax = t6;
     ecx = t7;

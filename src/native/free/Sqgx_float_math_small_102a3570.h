@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Sqgx_float_math_small(float arg_0x4, float arg_0x8);
+uint32_t Sqgx_float_math_small(float arg_0x4, float arg_0x8);

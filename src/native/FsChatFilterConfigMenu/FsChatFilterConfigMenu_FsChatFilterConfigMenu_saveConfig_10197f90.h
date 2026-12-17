@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsChatFilterConfigMenu_FsChatFilterConfigMenu_saveConfig(struct FsChatFilterConfigMenu *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t FsChatFilterConfigMenu_FsChatFilterConfigMenu_saveConfig(struct FsChatFilterConfigMenu *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx);

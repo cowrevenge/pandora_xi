@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063c30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSpline_SetValue_10063c30.h"
+#include "CMoSpline_EvalCubicSegment_wrapper_f_10063a60.h"
+#include "YmVtxList_YmVtxList_GetSpline_10063b80.h"
 
-void CMoSpline_SetValue(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CMoSpline_SetValue(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -11,11 +21,12 @@ uint32_t t1;
 
     *out_eax = arg1;
     *out_edx = arg2;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10063b80u)(arg2, arg1);
+    t1 = (uint32_t)(uintptr_t)(YmVtxList_YmVtxList_GetSpline(0u, (struct YmVtxList *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = in_edx;
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10063a60u)(arg2, arg1);
+    t3 = CMoSpline_EvalCubicSegment_wrapper_f(XI_CAST(unsigned char *, t1), arg2, arg1, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     t4 = in_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

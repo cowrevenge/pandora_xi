@@ -4,11 +4,13 @@
 #include "SqMem_ClassifyBlock_10275310.h"
 #include "SqMem_FindArena_10275690.h"
 #include "SqMem_GetPayloadEnd_10275340.h"
+#include "SqMem_HexDump_102755e0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqMemFree(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -41,7 +43,7 @@ uint32_t eax;
     uint32_t t9;
     if (arg1 != 0u) goto L_10276134;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (sq_debug_printf(0x103b2e24u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b2e24u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return 0u;
 L_10276134: ;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (-16)) != 0xabbadabau)
@@ -50,12 +52,12 @@ L_10276134: ;
         goto L_1027615c;
     }
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (sq_debug_printf(0x103b2df8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b2df8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return 0u;
 L_1027615c: ;
     if (eax != 0xdeadbeefu) goto L_1027617e;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (sq_debug_printf(0x103b2dc8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b2dc8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return 0u;
 L_1027617e: ;
     *out_eax = eax;
@@ -74,11 +76,11 @@ L_1027617e: ;
     *out_ecx = arg3;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (sq_debug_printf(0x103b2d8cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103b2d8cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102755e0u)(arg1 - 0x10u, 0x100u);
+    (SqMem_HexDump(arg1 - 0x10u, 0x100u, in_eax, ebx, in_ecx, edi, t6, esi, t6, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     return 0u;
 L_102761ba: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (-12));

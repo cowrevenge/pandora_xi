@@ -71,14 +71,14 @@ E_10081ba0:
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (444))))((uint32_t)(uintptr_t)(self), 0x103581b4u));
     t3 = in_ecx;
     t4 = machine_edx;
-    t5 = (fn_10026e90(t2, 0x103581b4u, &pnx_callee_edx), 0u);
+    t5 = fn_10026e90(t2, 0x103581b4u, &pnx_callee_edx);
     *out_edx = xi_ld32(self + (0));
     t6 = xi_ld32(self + (0));
     t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (448))))((uint32_t)(uintptr_t)(self), 0x103581c4u));
     t8 = in_ecx;
     t9 = machine_edx;
     *out_edx = t9;
-    (fn_10026e90(t7, 0x103581c4u, &pnx_callee_edx), 0u);
+    fn_10026e90(t7, 0x103581c4u, &pnx_callee_edx);
     t10 = machine_edx;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (616))))((uint32_t)(uintptr_t)(self), 0u);
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (9)) != 0u)

@@ -13,8 +13,8 @@ void SqmoUtil_MarkSlot(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((param_3 < 0) || (param_2 <= param_3)) {
-        (sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);        ;
-        (sq_debug_printf(0x103b45b4u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103b45b4u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       else {
         iVar1 = 0;

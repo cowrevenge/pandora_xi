@@ -37,7 +37,7 @@ L_10036196: ;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
         t4 = machine_edx;
-        t5 = (SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, arg1), 0x40u, t3, 0x40u, &pnx_callee_edx), 0u);
+        t5 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, arg1), 0x40u, t3, 0x40u, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x10463910u) = (uint32_t)(t5);
 ;
         XI_GLOBAL(uint32_t, 0x10463914u) = (uint32_t)(arg1);

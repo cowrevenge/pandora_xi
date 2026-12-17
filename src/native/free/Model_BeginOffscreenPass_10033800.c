@@ -12,8 +12,6 @@ uint32_t Model_BeginOffscreenPass(unsigned char *self, uint32_t arg1, uint32_t a
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[228];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 188;
@@ -100,7 +98,7 @@ uint32_t eax;
         t10 = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (-144), (uint32_t)(t10));
         xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-        (KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t10, t9, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t10, t9, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     }
     else
     {
@@ -112,7 +110,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-        t7 = (KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t6, t5, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t7 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t6, t5, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
         t8 = machine_edx;
         xi_st32(pnx_sp0 + (-136), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-140), (uint32_t)(0u));
@@ -199,7 +197,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-148), (uint32_t)(0x3e490fdbu));
     xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
-    (D3DXMatrixPerspectiveFovRH((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0x3e490fdbu, 0x3f800000u, 0x3dcccccdu, 0x477fff00u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (D3DXMatrixPerspectiveFovRH((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0x3e490fdbu, 0x3f800000u, 0x3dcccccdu, 0x477fff00u, pnx_st, pnx_top, 0u), 0u);
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(3u));

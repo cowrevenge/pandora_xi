@@ -3,7 +3,7 @@
 #include "sqmdIOLoadByFormat_wrapper_1028bdd0.h"
 #include "sqmdIOLoadByFormat_1028bd30.h"
 
-void sqmdIOLoadByFormat_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t sqmdIOLoadByFormat_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t t1;
@@ -23,5 +23,6 @@ uint32_t t1;
     XI_GLOBAL(uint8_t, 0x109a2796u) = (uint8_t)(0u);
 ;
     *out_edx = t3;
-    return;
+    return t1;
+    return 0u;
 }

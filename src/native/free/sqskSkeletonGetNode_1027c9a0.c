@@ -13,8 +13,8 @@ void sqskSkeletonGetNode(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((param_2 < 0) || (((int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 40u))) <= (int32_t)(param_2)))) {
-        (sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);        ;
-        (sq_debug_printf(0x103b4520u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103b4520u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(0); return;
       }
       *out_eax = (uint32_t)(uintptr_t)((uint32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 32u)) + param_2 * 0xf8)); return;

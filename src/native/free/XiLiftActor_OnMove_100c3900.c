@@ -1,17 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3900.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiLiftActor_OnMove_100c3900.h"
+#include "CXiAtelActor_CopyAndWrapAngles_10086e90.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
 
 void XiLiftActor_OnMove(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint8_t uVar1;
-    uVar1 = ((uint32_t (*)(void))(uintptr_t)0x10086e90u)();
-      (CXiControlActor_SetVec4(XI_CAST(unsigned char *, param_1), (in_esi + 196u), &pnx_callee_edx), 0u);
+    uVar1 = (CXiAtelActor_CopyAndWrapAngles(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      CXiControlActor_SetVec4(XI_CAST(unsigned char *, param_1), (in_esi + 196u), &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

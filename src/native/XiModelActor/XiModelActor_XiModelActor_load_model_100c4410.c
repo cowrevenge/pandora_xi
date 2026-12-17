@@ -66,7 +66,7 @@ double d10;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-32)));
-    (fn_10026e90((uint32_t)(uintptr_t)(self + 0x34u), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx), 0u);
+    fn_10026e90((uint32_t)(uintptr_t)(self + 0x34u), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx);
     self->field_0x738 = (uint32_t)(0u);
 ;
     self->field_0x734 = (uint32_t)(0u);
@@ -79,7 +79,7 @@ double d10;
 ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-    t1 = (fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx), 0u);
+    t1 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx);
     d2 = (double)(self->field_0x44);
     if ((xi_fsw(d2, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {

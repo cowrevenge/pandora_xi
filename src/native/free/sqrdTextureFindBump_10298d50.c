@@ -23,7 +23,7 @@ void sqrdTextureFindBump(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, u
     iVar2 = (sqimImageNew(0u, 0u, 0u, &pnx_callee_eax), 0u);
       cVar1 = SqimImage_in_file_sqimImage_c(0u, XI_CAST(unsigned char *, 0u), in_ecx, iVar2, param_2, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, iVar2, param_2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 == '\0') {
-        (sq_debug_printf(0x103bbe80u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103bbe80u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(0xffffffff); return;
       }
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(iVar2);

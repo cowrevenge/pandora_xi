@@ -3,7 +3,7 @@
 #include "FsTextInputDisplay_OnDestroyPrimitive_101b7fb0.h"
 #include "FsTextInputDisplay__closeModeTag_101b8cb0.h"
 
-void FsTextInputDisplay_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsTextInputDisplay_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -18,5 +18,6 @@ uint32_t t1;
     t3 = (uint32_t)(uintptr_t)((FsTextInputDisplay__closeModeTag((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
     t4 = in_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

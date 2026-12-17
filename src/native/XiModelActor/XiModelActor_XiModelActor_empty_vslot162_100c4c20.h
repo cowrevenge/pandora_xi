@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiModelActor_XiModelActor_empty_vslot162(struct XiModelActor *self, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void XiModelActor_XiModelActor_empty_vslot162(struct XiModelActor *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx);

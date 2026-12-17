@@ -24,7 +24,7 @@ void Sqgx_CheckShadowGroupMember(uint32_t param_1, uint32_t param_2, uint32_t pa
           piVar2 = piVar2 + 4u * (uint32_t)(1);
         } while (((int32_t)(iVar1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_3) + (68)))));
       }
-      (sq_debug_printf(272356868u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      sq_debug_printf(272356868u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

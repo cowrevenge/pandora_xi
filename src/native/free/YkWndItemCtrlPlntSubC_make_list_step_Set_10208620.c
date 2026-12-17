@@ -4,7 +4,7 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndItemCtrlPlntSubC_make_list_step_Set(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubC_make_list_step_Set(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -69,5 +69,6 @@ uint32_t t1;
     t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, 0x54u);
     xi_st32(XI_PTR(unsigned char *, t18) + (76), (uint32_t)(t22));
     xi_st32(XI_PTR(unsigned char *, t18) + (72), (uint32_t)(0xfffffffeu));
-    return;
+    return t22;
+    return 0u;
 }

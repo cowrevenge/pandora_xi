@@ -6,7 +6,7 @@
 #include "CTkMenuWind_CTkMenuWind_send_trade_reply_10140850.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void CTkMenuWind_TradeCancelCallBack(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CTkMenuWind_TradeCancelCallBack(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -42,5 +42,6 @@ uint32_t t1;
     t9 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, in_ebp, in_ebx, 0x10621838u, in_edi, machine_edx, in_esi, t7, in_ebp, in_ebx, in_edi, machine_edx, in_esi, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t10 = machine_edx;
     *out_edx = t10;
-    return;
+    return t9;
+    return 0u;
 }

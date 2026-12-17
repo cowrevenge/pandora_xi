@@ -3,6 +3,7 @@
 #include "sqopSystemLoad_10289850.h"
 #include "SqopTrack_Reset_10289b60.h"
 #include "fn_10311f70_10311f70.h"
+#include "fn_103121bf_103121bf.h"
 #include "mdlview_printf_to_output_10291220.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqop_read_u32_10289580.h"
@@ -100,7 +101,7 @@ E_10289878:
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 8u, 1u, ebx, in_edi, in_esi);
+    t3 = (fn_103121bf((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 8u, 1u, ebx, in_eax, ebx, in_ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     xi_st8(pnx_sp0 + (-8), (uint8_t)(0u));
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     edi = 0x103b95b4u;
@@ -124,7 +125,7 @@ E_102898a3:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t4 = (sq_debug_printf(0x103b9588u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103b9588u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));

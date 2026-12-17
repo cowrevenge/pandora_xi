@@ -14,8 +14,6 @@ void YkFurniture_SetDirInt(uint32_t pnx_entry, unsigned char *self, uint32_t arg
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -204,7 +202,7 @@ L_101ce00c: ;
 E_101ce00c:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_CAST(struct XiDancerActor *, eax), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, eax, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_CAST(struct XiDancerActor *, eax), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, eax, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t21 = in_ecx;
             t22 = machine_edx;
             ecx = t21;
@@ -225,7 +223,7 @@ E_101ce01e:
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(esi + 0x44u));
                 *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t23 = (fn_10026e90(esi + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx), 0u);
+                t23 = fn_10026e90(esi + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx);
                 d24 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (68));
                 if ((xi_fsw(d24, (double)(XI_GLOBAL(float, 0x10337e24u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
                 {
@@ -338,7 +336,7 @@ E_101cdfe2:
     t12 = (YkFurniture_YkFurniture_get_first_actor_model((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_eax), 0u);
     t13 = machine_edx;
     *out_edx = t13;
-    (XiModelActor_fn_100c4050(XI_CAST(struct XiModelActor *, t12), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax), 0u);
+    (XiModelActor_fn_100c4050(XI_CAST(struct XiModelActor *, t12), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax), 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     ecx = t14;

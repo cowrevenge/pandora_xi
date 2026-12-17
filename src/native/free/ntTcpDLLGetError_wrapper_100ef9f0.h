@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ntTcpDLLGetError_wrapper(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t ntTcpDLLGetError_wrapper(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

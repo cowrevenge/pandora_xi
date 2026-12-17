@@ -18,8 +18,6 @@ uint32_t XiModelActor_GetArrowPos(uint32_t pnx_entry, unsigned char *self, uint3
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[304];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 264;
@@ -101,7 +99,7 @@ E_100c4ce0:
     xi_st32(pnx_sp0 + (-208), (uint32_t)(arg1));
     *out_ecx = t3;
     *out_edx = t4;
-    t5 = (fn_10026e90(arg1, t2, &pnx_callee_edx), 0u);
+    t5 = fn_10026e90(arg1, t2, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (-212), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u));
@@ -174,7 +172,7 @@ E_100c4ce0:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(arg1));
     *out_edx = t36;
     xi_st32(pnx_sp0 + (220), xi_ld32(pnx_sp0 + (-228)));
-    t37 = (Gfx_NdcToScreen(arg1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t37 = (Gfx_NdcToScreen(arg1, pnx_st, pnx_top, 0u), 0u);
     t38 = machine_edx;
     xi_st32(pnx_sp0 + (-204), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-208), (uint32_t)(2u));

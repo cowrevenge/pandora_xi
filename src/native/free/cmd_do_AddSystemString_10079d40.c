@@ -221,7 +221,7 @@ E_10079e71:
             xi_st32(pnx_sp0 + (-288), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
             t29 = (XI_GLOBAL(uint32_t, 0x10578158u));
             xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-284)));
-            t30 = (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, t29), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), &pnx_callee_eax), 0u);
+            t30 = CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, t29), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, 0u, 0u, eax, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
             t31 = in_ecx;
             xi_st32(pnx_sp0 + (-288), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272))));
             xi_st32(pnx_sp0 + (-292), (uint32_t)(0x6au));
@@ -275,7 +275,7 @@ E_10079eef:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (284), xi_ld32(pnx_sp0 + (-284)));
-    t38 = (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), &pnx_callee_eax), 0u);
+    t38 = CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, 0u, 0u, eax, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     t39 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-280));

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnDestroyPrimitive(struct YkWndMacroButtonEdit *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnDestroyPrimitive(struct YkWndMacroButtonEdit *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);

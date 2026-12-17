@@ -148,7 +148,7 @@ E_10124f66:
             t9 = machine_edx;
             t10 = xi_ld32(XI_PTR(unsigned char *, 0x1036e4f4u + (self->field_0x4c) * 0x40u));
             xi_st32(pnx_sp0 + (-104), (uint32_t)(t10));
-            (matrix44_rotate_z(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t10, t10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            matrix44_rotate_z(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t10, t10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
             xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
             xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
             t11 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, 0x1036e4fau + (self->field_0x4c) * 0x40u));

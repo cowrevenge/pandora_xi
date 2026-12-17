@@ -3,7 +3,7 @@
 #include "Gfx_DrawWireBox_10182f10.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void Gfx_DrawWireBox(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Gfx_DrawWireBox(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -353,5 +353,6 @@ double d10;
     t58 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t56) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, t56) + (0)), t56, 0x89u, 1u);
     t59 = in_edx;
     *out_edx = t59;
-    return;
+    return t58;
+    return 0u;
 }

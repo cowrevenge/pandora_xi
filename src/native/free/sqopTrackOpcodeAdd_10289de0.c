@@ -28,7 +28,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (sq_debug_printf(0x103b96fcu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103b96fcu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     *out_edx = t2;
     return 0xffffffffu;

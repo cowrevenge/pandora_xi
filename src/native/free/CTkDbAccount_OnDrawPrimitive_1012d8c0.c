@@ -5,7 +5,7 @@
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "mojishadow_10129f00.h"
 
-void CTkDbAccount_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t CTkDbAccount_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -249,5 +249,6 @@ uint32_t t1;
     t47 = in_edx;
     *out_edi = in_edi;
     *out_edx = t47;
-    return;
+    return t46;
+    return 0u;
 }

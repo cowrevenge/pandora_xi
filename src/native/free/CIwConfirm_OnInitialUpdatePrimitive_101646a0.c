@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_CenteringWindow_1011acc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void CIwConfirm_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CIwConfirm_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -32,5 +32,6 @@ uint32_t t1;
     t4 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 3u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

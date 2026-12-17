@@ -427,7 +427,7 @@ E_1020ad3c:
                     xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
                     *out_ebx = ebx;
                     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-                    (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), &pnx_callee_eax), 0u);
+                    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, eax, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
 E_1020ad4f:
                     if ((XI_GLOBAL(uint32_t, 0x106644f0u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106644e4u))) + (8)) - 1u >= xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106644e4u))) + (12)))
                     {

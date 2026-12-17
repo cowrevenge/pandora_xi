@@ -4,6 +4,7 @@
 #include "game_in_file_sqmoMixerMotion_b_10294cc0.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmoChannelGetValue_10284f70.h"
+#include "sqmoMixerMotionEntrySize_10295670.h"
 
 uint32_t game_in_file_sqmoMixerMotion(uint32_t pnx_entry, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -14,8 +15,6 @@ uint32_t game_in_file_sqmoMixerMotion(uint32_t pnx_entry, uint32_t arg2, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -87,7 +86,7 @@ E_10294b80:
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (40));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
 
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10295670u)(t1);
+    t4 = sqmoMixerMotionEntrySize(XI_CAST(unsigned char *, t1), ecx, edx, edx, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t4;
     ebx = t2;
     ebp = t3;
@@ -138,7 +137,7 @@ E_10294be3:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    (game_in_file_sqmoMixerMotion_b(0u, ebx, t12, eax, arg2, t11, in_af, in_cf, in_df, t12, ebp, ebx, in_ecx, edi, in_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, t12, ebp, ebx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (game_in_file_sqmoMixerMotion_b(0u, ebx, t12, eax, arg2, t11, in_af, in_cf, in_df, t12, ebp, ebx, in_ecx, edi, in_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, t12, ebp, ebx, edi, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t13 = in_edx;
     edx = t13;
 E_10294bf8:
@@ -154,7 +153,7 @@ E_10294c04:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t14 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t14 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t14;
 E_10294c18:
     t15 = xi_ld32(XI_PTR(unsigned char *, ebp) + (28));
@@ -163,7 +162,7 @@ E_10294c18:
     *out_edx = t16;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
 
-    (sq_debug_printf(0x103bb788u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb788u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t17 = in_edx;
     edx = t17;
 E_10294c2a:
@@ -181,7 +180,7 @@ E_10294c35:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
 
-    t18 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t18 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t19 = in_ecx;
     t20 = in_edx;
     eax = t18;
@@ -192,7 +191,7 @@ E_10294c49:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
 
-    (sq_debug_printf(0x103bb774u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb774u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t21 = in_edx;
     edx = t21;
 E_10294c53:
@@ -210,7 +209,7 @@ E_10294c5e:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
 
-    t22 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t22 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t23 = in_ecx;
     t24 = in_edx;
     eax = t22;
@@ -221,7 +220,7 @@ E_10294c72:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
 
-    (sq_debug_printf(0x103bb75cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb75cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t25 = in_edx;
     edx = t25;
 E_10294c7c:
@@ -238,7 +237,7 @@ E_10294c87:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
 
-    (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t26 = in_ecx;
     t27 = in_edx;
     ecx = t26;
@@ -249,7 +248,7 @@ E_10294c9b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
 
-    (sq_debug_printf(0x103bb73cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bb73cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t29 = in_edx;
     edx = t29;
 E_10294caa:

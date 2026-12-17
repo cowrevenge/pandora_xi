@@ -23,8 +23,8 @@ void CXiDollActor_do_ConstructBase(uint32_t param_1, uint32_t in_eax, uint32_t i
       xi_st8(XI_PTR(unsigned char *, param_1) + (1060), (uint8_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (1061), (uint8_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (1062), (uint8_t)(0));
-      (fn_10026e90((in_esi + 1028u), 273186744u, &pnx_callee_edx), 0u);
-      (fn_10026e90((in_esi + 1044u), 273186744u, &pnx_callee_edx), 0u);
+      fn_10026e90((in_esi + 1028u), 273186744u, &pnx_callee_edx);
+      fn_10026e90((in_esi + 1044u), 273186744u, &pnx_callee_edx);
       (CMoAttachments_SetCaster(XI_CAST(unsigned char *, puVar1), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       iVar2 = 0x30;
       xi_st32(XI_PTR(unsigned char *, param_1) + (1076), (uint32_t)(0x3f800000));

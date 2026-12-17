@@ -4,7 +4,7 @@
 #include "CTkEquip_IsEquipment_wrapper_shared_step_100febe0.h"
 #include "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_100fea90.h"
 
-void CTkEquip_IsEquipment_wrapper_shared_step_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkEquip_IsEquipment_wrapper_shared_step_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,5 +24,6 @@ uint32_t t1;
     t4 = (CTkEquip_IsEquipment_wrapper_shared_step(t2, t3, &pnx_callee_eax), 0u);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

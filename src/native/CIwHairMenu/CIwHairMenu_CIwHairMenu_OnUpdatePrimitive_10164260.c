@@ -3,7 +3,7 @@
 #include "CIwHairMenu_CIwHairMenu_OnUpdatePrimitive_10164260.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 
-void CIwHairMenu_CIwHairMenu_OnUpdatePrimitive(struct CIwHairMenu *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CIwHairMenu_CIwHairMenu_OnUpdatePrimitive(struct CIwHairMenu *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -25,5 +25,6 @@ uint32_t t1;
     t4 = (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, (self->field_0x8)), t3, in_ebx, (uint32_t)(uintptr_t)((self->field_0x8)), in_edi, in_edx, in_esi, in_edi, in_edx, in_esi, t3, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

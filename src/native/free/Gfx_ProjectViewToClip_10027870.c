@@ -38,7 +38,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
     *out_edx = t3;
-    t4 = (fn_10026e90(arg1, arg2, &pnx_callee_edx), 0u);
+    t4 = fn_10026e90(arg1, arg2, &pnx_callee_edx);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg1));
     *out_edx = t5;

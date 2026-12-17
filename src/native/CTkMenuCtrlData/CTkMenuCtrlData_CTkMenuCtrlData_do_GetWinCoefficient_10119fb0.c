@@ -107,7 +107,7 @@ E_10119fe1:
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (20))));
         xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (16))));
         xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-8)));
-        (CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)(pnx_sp0 + (16)), (uint32_t)(uintptr_t)(pnx_sp0 + (20)), pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
+        CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)(pnx_sp0 + (16)), (uint32_t)(uintptr_t)(pnx_sp0 + (20)), pnx_st, pnx_top, 0u, &pnx_callee_edx);
         loc_8 = xi_ld32(pnx_sp0 + (-8));
     }
 E_10119ff5:

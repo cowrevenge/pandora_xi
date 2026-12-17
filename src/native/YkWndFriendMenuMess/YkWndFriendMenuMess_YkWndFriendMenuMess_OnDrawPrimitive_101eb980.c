@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMenuMess_YkWndFriendMenuMess_OnDrawPrimitive_101eb980.h"
 
-void YkWndFriendMenuMess_YkWndFriendMenuMess_OnDrawPrimitive(struct YkWndFriendMenuMess *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndFriendMenuMess_YkWndFriendMenuMess_OnDrawPrimitive(struct YkWndFriendMenuMess *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,5 +30,6 @@ uint32_t t1;
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9780u)(t6, t5, (uint32_t)(uintptr_t)(self) + 0x28u, 0x80808080u, 0x6cu, t2, t1, (uint32_t)(uintptr_t)(self) + 0x14u, 0x80808080u);
     t8 = machine_edx;
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

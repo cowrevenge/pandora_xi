@@ -5,7 +5,7 @@
 #include "Vec3_Set_10026e50.h"
 #include "YmDB_SetProjection_10015290.h"
 
-void CYyCamMng2_Reset(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CYyCamMng2_Reset(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -67,5 +67,6 @@ double d9;
     xi_st8(self + (137), (uint8_t)(0u));
     xi_st8(self + (138), (uint8_t)(0u));
     xi_st8(self + (244), (uint8_t)(0u));
-    return;
+    return t14;
+    return 0u;
 }

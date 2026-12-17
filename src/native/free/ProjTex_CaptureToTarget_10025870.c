@@ -129,7 +129,7 @@ double d11;
         xi_st32(pnx_sp0 + (-8), (uint32_t)(0x3f800000u));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
         *out_ebx = 0u;
-        (KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t15, t14, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t15, t14, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         xi_st32(pnx_sp0 + (-136), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-140), (uint32_t)(0xfu));
         t17 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));

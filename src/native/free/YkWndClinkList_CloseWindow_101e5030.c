@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkList_CloseWindow_101e5030.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWndClinkItem_OpenClinkItem_101e4470.h"
 
-void YkWndClinkList_CloseWindow(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndClinkList_CloseWindow(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -35,8 +39,9 @@ uint32_t t1;
     t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3d0u, 0u, 0u, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     *out_edx = t10;
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101e4470u)(0u, 0u, 0u);
+    t11 = (YkWndClinkItem_OpenClinkItem(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663520u))), 0u, 0u, 0u, (XI_GLOBAL(uint32_t, 0x10663520u)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t12 = machine_edx;
     *out_edx = t12;
-    return;
+    return t11;
+    return 0u;
 }

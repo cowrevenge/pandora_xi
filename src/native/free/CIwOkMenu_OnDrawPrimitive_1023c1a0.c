@@ -6,7 +6,7 @@
 #include "CIwLicenceMenu_OnDrawPrimitive_shared_step_1023c000.h"
 #include "XiString_c_str_1018d470.h"
 
-void CIwOkMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CIwOkMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -103,5 +103,6 @@ uint32_t t1;
     t22 = (CIwLicenceMenu_OnDrawPrimitive_shared_step(t19, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), 0u);
     t23 = machine_edx;
     *out_edx = t23;
-    return;
+    return t22;
+    return 0u;
 }

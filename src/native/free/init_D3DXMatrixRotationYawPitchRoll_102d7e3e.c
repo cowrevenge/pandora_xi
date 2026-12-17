@@ -3,7 +3,7 @@
 #include "init_D3DXMatrixRotationYawPitchRoll_102d7e3e.h"
 #include "D3DXCpuOptimizations_102e7670.h"
 
-void init_D3DXMatrixRotationYawPitchRoll(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, float arg_0x8, float arg_0xc, float arg_0x10, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t init_D3DXMatrixRotationYawPitchRoll(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, float arg_0x8, float arg_0xc, float arg_0x10, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -32,5 +32,6 @@ double d4;
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4b0u))))(t2, arg1, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4));
     t8 = machine_edx;
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

@@ -90,7 +90,7 @@ E_1006b2b0:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1eccu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (Mem_AllocDefault(0x1eccu, edx, edx, &pnx_callee_edx), 0u);
+    t1 = Mem_AllocDefault(0x1eccu, edx, edx, &pnx_callee_edx);
     t2 = machine_edx;
     if (t1 == 0u)
     {
@@ -117,7 +117,7 @@ E_1006b2cc:
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x4a8u));
     *out_edx = t6;
-    t7 = (Mem_AllocDefault(0x4a8u, edx, edx, &pnx_callee_edx), 0u);
+    t7 = Mem_AllocDefault(0x4a8u, edx, edx, &pnx_callee_edx);
     t8 = machine_edx;
     if (t7 == 0u)
     {
@@ -191,7 +191,7 @@ E_1006b348:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10u));
     *out_ecx = t18;
     *out_edx = t19;
-    t20 = (Mem_AllocDefault(0x10u, edx, edx, &pnx_callee_edx), 0u);
+    t20 = Mem_AllocDefault(0x10u, edx, edx, &pnx_callee_edx);
     t21 = in_ecx;
     t22 = machine_edx;
     if (t20 == 0u)
@@ -234,7 +234,7 @@ E_1006b373:
     t31 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1cu));
     *out_edx = t31;
-    t32 = (Mem_AllocDefault(0x1cu, edx, edx, &pnx_callee_edx), 0u);
+    t32 = Mem_AllocDefault(0x1cu, edx, edx, &pnx_callee_edx);
     t33 = machine_edx;
     if (t32 == 0u)
     {

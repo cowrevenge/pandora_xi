@@ -3,7 +3,7 @@
 #include "init_D3DXVec2BaryCentric_102d63f3.h"
 #include "D3DXCpuOptimizations_102e7670.h"
 
-void init_D3DXVec2BaryCentric(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, float arg_0x14, float arg_0x18, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t init_D3DXVec2BaryCentric(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, float arg_0x14, float arg_0x18, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -31,5 +31,6 @@ double d4;
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4d0u))))(t2, arg1, arg2, arg3, arg4, cow_f2bits(d5), cow_f2bits(d4));
     t7 = machine_edx;
     *out_edx = t7;
-    return;
+    return t6;
+    return 0u;
 }

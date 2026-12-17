@@ -9,6 +9,9 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqskBone_set_max_angle_102917b0.h"
 #include "sqskBone_set_min_angle_102917a0.h"
+#include "sqskBone_set_rotation_10291600.h"
+#include "sqskBone_set_scale_10291610.h"
+#include "sqskBone_set_translation_102915d0.h"
 #include "sqskBuildBinary_shared_step_102916f0.h"
 #include "sqskSkeletonNew_1027b5a0.h"
 
@@ -128,7 +131,7 @@ E_1029af4e:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0x103bc634u));
     xi_st32(pnx_sp0 + (-132), xi_ld32(pnx_sp0 + (-56)));
-    (sq_debug_printf(0x103bc634u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bc634u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1029af5b:
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-52));
@@ -167,7 +170,7 @@ E_1029af8e:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0x103bc5fcu));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-52)));
-    (sq_debug_printf(0x103bc5fcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bc5fcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1029af99:
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-52));

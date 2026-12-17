@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMount_bit_math_small_10226500.h"
 
-void KaMenuMount_bit_math_small(uint32_t *out_edx)
+uint32_t KaMenuMount_bit_math_small(uint32_t *out_edx)
 {
 uint32_t t1;
 
@@ -14,5 +14,6 @@ uint32_t t1;
     XI_GLOBAL(uint32_t, 0x10667044u) = (uint32_t)(t1);
 ;
     *out_edx = 0x10667044u;
-    return;
+    return t1;
+    return 0u;
 }

@@ -153,7 +153,7 @@ E_100d4560:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-136), xi_ld32(pnx_sp0 + (-104)));
 
-    (fn_10026e90(t1, (uint32_t)(uintptr_t)(self + 0x678u), &pnx_callee_edx), 0u);
+    fn_10026e90(t1, (uint32_t)(uintptr_t)(self + 0x678u), &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     ecx = t2;

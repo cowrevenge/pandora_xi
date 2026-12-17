@@ -3,7 +3,7 @@
 #include "friend_global_state_small_100e7280.h"
 #include "fn_10312090_10312090.h"
 
-void friend_global_state_small(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t friend_global_state_small(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
@@ -17,5 +17,6 @@ uint32_t t1;
     t3 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st8(XI_PTR(unsigned char *, t3) + (452), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t3) + (452)) | 1u));
     *out_edx = t2;
-    return;
+    return t3;
+    return 0u;
 }

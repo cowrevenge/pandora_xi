@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10278730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmdModel_Link_10278730.h"
+#include "SqmdModel_GetItemNameKind3_10279b60.h"
 #include "fn_10312980_10312980.h"
 #include "sq_debug_printf_102858b0.h"
 
@@ -58,11 +59,11 @@ E_10278741:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    (sq_debug_printf(0x103b3b14u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b3b14u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -92,7 +93,7 @@ E_10278788:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b60u)(arg1, edi);
+        t4 = (SqmdModel_GetItemNameKind3(arg1, edi, eax, ecx, edx, 0u), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         *out_ecx = t5;
@@ -142,7 +143,7 @@ E_102787d3:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b60u)(arg1, edi);
+        t12 = (SqmdModel_GetItemNameKind3(arg1, edi, eax, ecx, edx, 0u), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         *out_ecx = t13;

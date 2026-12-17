@@ -142,7 +142,7 @@ L_10286f79: ;
 L_10286f97: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t16 = (sq_debug_printf(0x103b8644u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t16 = sq_debug_printf(0x103b8644u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return t16 & 0xffffff00u;
     return eax;

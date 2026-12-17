@@ -361,11 +361,11 @@ E_100c4adb:
                 *out_eax = eax;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u);
                 xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-48)));
-    t43 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x734u), &pnx_callee_edx), 0u));
+    t43 = (uint32_t)(uintptr_t)(fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x734u), &pnx_callee_edx));
                 t44 = in_edx;
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x734u));
                 *out_edx = t44;
-    t45 = (uint32_t)(uintptr_t)((CXiControlActor_SetVec4((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x734u), &pnx_callee_edx), 0u));
+    t45 = (uint32_t)(uintptr_t)(CXiControlActor_SetVec4((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x734u), &pnx_callee_edx));
                 t46 = in_edx;
                 eax = t45;
                 edx = t46;

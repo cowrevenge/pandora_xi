@@ -3,7 +3,7 @@
 #include "menu_mp_invntSubA_OnKey_101ec0b0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void menu_mp_invntSubA_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_mp_invntSubA_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
@@ -26,5 +26,6 @@ uint32_t t1;
     t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (40))))((uint32_t)(uintptr_t)(xi_ld32(self + (88))), (uint32_t)(uintptr_t)(self), arg1, t3));
     t6 = machine_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

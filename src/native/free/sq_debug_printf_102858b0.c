@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sq_debug_printf_102858b0.h"
 
-void sq_debug_printf(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sq_debug_printf(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[344];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,5 +29,6 @@ uint32_t t1;
     t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))))(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)));
     t4 = in_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

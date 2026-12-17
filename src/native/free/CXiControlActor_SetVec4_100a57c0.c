@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiControlActor_SetVec4_100a57c0.h"
 
-void CXiControlActor_SetVec4(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t CXiControlActor_SetVec4(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -16,5 +16,6 @@ uint32_t t1;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     xi_st32(self + (224), (uint32_t)(t3));
     *out_edx = t2;
-    return;
+    return t3;
+    return 0u;
 }

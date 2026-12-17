@@ -3,7 +3,7 @@
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "SoundVolume_SetVolumeVector_10036f50.h"
 
-void SoundVolume_SetVolumeScalar(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t SoundVolume_SetVolumeScalar(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
@@ -28,5 +28,6 @@ double d2;
     t3 = (uint32_t)(uintptr_t)(SoundVolume_SetVolumeVector((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg2, in_edx, in_edx, &pnx_callee_edx));
     t4 = in_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

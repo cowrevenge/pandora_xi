@@ -3,9 +3,17 @@
 #include "YkWndAuctionMain_do_OnUpdatePrimitive_101d97e0.h"
 #include "CTkItemInfo_OnUpdatePrimitive_1013e560.h"
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
+#include "CTkMenuCtrlData_RePosition_10119110.h"
 
-void YkWndAuctionMain_do_OnUpdatePrimitive(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t YkWndAuctionMain_do_OnUpdatePrimitive(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -40,8 +48,9 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t6));
     *out_edx = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-22));
     t7 = xi_ld16(pnx_sp0 + (-22));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10119110u)(t6, t5);
+    t8 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, arg1), t6, t5, t5, in_ebp, in_ebx, arg1, in_edi, in_edx, in_esi, t5, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t9 = in_edx;
     *out_edx = t9;
-    return;
+    return t8;
+    return 0u;
 }

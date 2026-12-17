@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SkyDome_bit_math_small_1003e240.h"
 
-void SkyDome_bit_math_small(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t SkyDome_bit_math_small(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -26,5 +26,6 @@ uint32_t t1;
     t8 = xi_mods(xi_ld8(self + (3)), (uint8_t)arg1);
     xi_st8(self + (3), (uint8_t)((uint8_t)t7));
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

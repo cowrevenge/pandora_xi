@@ -39,8 +39,6 @@ void CXiSkeletonActor_DrawModel(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[228];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 188;
@@ -405,7 +403,7 @@ E_1002b6e0:
     *out_eax = arg4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-160), xi_ld32(pnx_sp0 + (-140)));
-    t1 = (fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), arg4, &pnx_callee_edx), 0u);
+    t1 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), arg4, &pnx_callee_edx);
     t2 = machine_edx;
     eax = t1;
     edx = t2;
@@ -529,7 +527,7 @@ E_1002b806:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-    t26 = (CXiSkeletonActor_DrawModel_inner_step(XI_CAST(unsigned char *, 0x10457198u), eax, 0u, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t26 = (CXiSkeletonActor_DrawModel_inner_step(XI_CAST(unsigned char *, 0x10457198u), eax, 0u, edi, esi, pnx_st, pnx_top, 0u), 0u);
     t27 = machine_edx;
     eax = t26;
     edx = t27;
@@ -538,7 +536,7 @@ E_1002b811:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-    t28 = (CXiSkeletonActor_DrawModel_inner_step(XI_CAST(unsigned char *, 0x10457198u), 0x1045b7c0u, 0u, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t28 = (CXiSkeletonActor_DrawModel_inner_step(XI_CAST(unsigned char *, 0x10457198u), 0x1045b7c0u, 0u, edi, esi, pnx_st, pnx_top, 0u), 0u);
     t29 = machine_edx;
     eax = t28;
     edx = t29;
@@ -657,7 +655,7 @@ E_1002b970:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            t52 = (CXiSkeletonActor_DrawModel_inner_step(XI_CAST(unsigned char *, 0x10457158u), eax, 0u, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            t52 = (CXiSkeletonActor_DrawModel_inner_step(XI_CAST(unsigned char *, 0x10457158u), eax, 0u, edi, esi, pnx_st, pnx_top, 0u), 0u);
             t53 = machine_edx;
             eax = t52;
             edx = t53;
@@ -699,7 +697,7 @@ E_1002b9cb:
 E_1002b9d9:
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x10457158u), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), 0u, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x10457158u), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), 0u, edi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
 E_1002b9e8:
             xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-144), (uint32_t)((XI_GLOBAL(uint32_t, 0x104570f8u))));
             xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-148), (uint32_t)((XI_GLOBAL(uint32_t, 0x10457100u))));
@@ -729,7 +727,7 @@ E_1002ba17:
 E_1002ba23:
             xi_st32(pnx_sp0 + (-144), (uint32_t)(0x10457468u));
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            (Matrix_Copy(XI_CAST(unsigned char *, 0x104574f8u), 0x10457468u, &pnx_callee_edx), 0u);
+            Matrix_Copy(XI_CAST(unsigned char *, 0x104574f8u), 0x10457468u, &pnx_callee_edx);
 E_1002ba32:
             xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-112), (uint32_t)((XI_GLOBAL(uint32_t, 0x1045726cu))));
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-116))));
@@ -739,7 +737,7 @@ E_1002ba32:
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-116));
             t66 = (XI_GLOBAL(uint32_t, 0x10457458u));
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            t67 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, 0x104574f8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-116)), edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            t67 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, 0x104574f8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-116)), edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
             t68 = machine_edx;
             eax = t67;
             edx = t68;
@@ -782,7 +780,7 @@ E_1002baba:
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x104574f8u), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), 0u, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x104574f8u), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), 0u, edi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t75 = in_ecx;
             t76 = machine_edx;
             ecx = t75;
@@ -856,7 +854,7 @@ E_1002bb49:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                t87 = (Matrix_Copy(XI_CAST(unsigned char *, 0x1045b780u), 0x10457270u, &pnx_callee_edx), 0u);
+                t87 = Matrix_Copy(XI_CAST(unsigned char *, 0x1045b780u), 0x10457270u, &pnx_callee_edx);
                 t88 = machine_edx;
                 eax = t87;
                 edx = t88;
@@ -1442,7 +1440,7 @@ E_1002c199:
 E_1002c1a0:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-        draw_aura_ring(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x9cu), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self + 0x9cu), edi, machine_edx, esi, in_fswx, eax, in_ebp, in_ebx, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        draw_aura_ring(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x9cu), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self + 0x9cu), edi, machine_edx, esi, in_fswx, eax, in_ebp, in_ebx, edi, machine_edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t181 = machine_edx;
         edx = t181;
 E_1002c1a7:
@@ -1492,7 +1490,7 @@ E_1002c209:
         xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-        Shadow_DrawByMode((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x48u), (uint32_t)(uintptr_t)(pnx_sp0 + (-80)), eax, 0u, 0u, edi, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
+        Shadow_DrawByMode((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x48u), (uint32_t)(uintptr_t)(pnx_sp0 + (-80)), eax, 0u, 0u, edi, machine_edx, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax);
         t190 = machine_edx;
         edx = t190;
 E_1002c216:

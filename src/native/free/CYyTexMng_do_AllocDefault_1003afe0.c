@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx), 0u);
+    t1 = Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx);
     t2 = machine_edx;
     if (t1 == 0u)
     {

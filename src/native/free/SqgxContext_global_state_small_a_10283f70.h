@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqgxContext_global_state_small_a(float arg_0x4);
+uint32_t SqgxContext_global_state_small_a(float arg_0x4);

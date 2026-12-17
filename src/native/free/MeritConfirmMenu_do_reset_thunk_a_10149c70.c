@@ -74,7 +74,7 @@ E_10149c7e:
 E_10149ca0:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            (XiStrSnprintfStr(0x105782e0u, 0x100u, 0xau, 0x51u, 1u, edx, &pnx_callee_edx), 0u);
+            XiStrSnprintfStr(0x105782e0u, 0x100u, 0xau, 0x51u, 1u, eax, 0u, ecx, edi, edx, 0u, &pnx_callee_edx);
             t7 = machine_edx;
             t8 = (XI_GLOBAL(uint32_t, 0x10578438u));
             xi_st8(XI_PTR(unsigned char *, t8) + (58), (uint8_t)(0u));

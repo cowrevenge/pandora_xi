@@ -6,13 +6,11 @@
 #include "YmCameraManager_YmCameraManager_set_position_xyz_1001edf0.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-void XiActor_XiActor_point_camera_at_self(struct XiActor *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiActor_XiActor_point_camera_at_self(struct XiActor *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -75,7 +73,7 @@ double d11;
     t13 = in_edx;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t14 = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, t12), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t12, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t14 = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, t12), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t12, 0u, 0u, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t15 = in_ecx;
     t16 = in_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x40400000u));
@@ -84,7 +82,7 @@ double d11;
     t17 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t18 = in_edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t19 = (YmCameraManager_CloseUp(XI_CAST(unsigned char *, t17), 0x40400000u, t17, 0u, 0u, 0u, 0u, 0x40400000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t19 = YmCameraManager_CloseUp(XI_CAST(unsigned char *, t17), 0x40400000u, t17, 0u, 0u, 0u, 0u, 0x40400000u, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
     t20 = ((uint32_t)(uintptr_t)self->field_0x0);
@@ -104,5 +102,6 @@ double d11;
     t27 = (YmCameraManager_YmCameraManager_set_position_xyz(XI_CAST(struct YmCameraManager *, t25), 0u, xi_ld32(pnx_sp0 + (-28)), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t28 = in_edx;
     *out_edx = t28;
-    return;
+    return t27;
+    return 0u;
 }

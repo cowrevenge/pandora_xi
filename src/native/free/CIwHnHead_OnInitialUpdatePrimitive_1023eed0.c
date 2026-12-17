@@ -5,7 +5,7 @@
 #include "MenuPanels_InitDrawRect_10234630.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 
-void CIwHnHead_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CIwHnHead_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -59,5 +59,6 @@ uint32_t t1;
     t15 = (MenuPanels_InitDrawRect(XI_CAST(uint32_t *, t11), t12, 0x40u, 0xaau, 3u, 0x40u), 0u);
     t16 = in_edx;
     *out_edx = t16;
-    return;
+    return t15;
+    return 0u;
 }

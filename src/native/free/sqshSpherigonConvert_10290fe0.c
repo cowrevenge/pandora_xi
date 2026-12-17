@@ -5,6 +5,7 @@
 #include "SqObject_Release_10285760.h"
 #include "Sqgx_ResetCounter_102a3780.h"
 #include "SqshDispList_Create_102a2020.h"
+#include "sqDrawableDraw_10285870.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxDlistEnd_1029b640.h"
@@ -62,7 +63,7 @@ uint32_t eax;
     ecx = xi_ld32(XI_PTR(unsigned char *, arg2) + (80));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x103bad58u));
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (0)));
-    (sq_debug_printf(0x103bad58u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bad58u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return arg2;
 L_10291009: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
@@ -88,7 +89,7 @@ L_10291009: ;
             *out_ecx = ecx;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            (sq_debug_printf(0x103bad30u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            sq_debug_printf(0x103bad30u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t1 = in_ecx;
             t2 = machine_edx;
             ecx = t1;
@@ -110,7 +111,7 @@ L_10291009: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            (sq_debug_printf(0x103bad0cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            sq_debug_printf(0x103bad0cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t3 = in_ecx;
             t4 = machine_edx;
             ecx = t3;
@@ -130,7 +131,7 @@ L_10291009: ;
             xi_st32(pnx_sp0 + (-16), (uint32_t)(0x103bace4u));
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            (sq_debug_printf(0x103bace4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            sq_debug_printf(0x103bace4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t5 = in_ecx;
             ecx = t5;
         }
@@ -155,7 +156,7 @@ L_10291009: ;
     *out_ecx = t9;
     *out_edx = t10;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(arg2);
+    (sqDrawableDraw(XI_CAST(unsigned char *, arg2), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     *out_ecx = t11;

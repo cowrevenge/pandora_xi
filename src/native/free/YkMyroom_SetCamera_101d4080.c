@@ -268,7 +268,7 @@ L_101d40d7: ;
         t43 = machine_edx;
         t44 = xi_ld32(XI_PTR(unsigned char *, t42) + (4));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t44));
-        t45 = (YmCameraManager_CloseUp(XI_CAST(unsigned char *, esi), t44, esi, 0u, edx, esi, edx, t44, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t45 = YmCameraManager_CloseUp(XI_CAST(unsigned char *, esi), t44, esi, 0u, edx, esi, edx, t44, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
         eax = t45;
     }
     *out_esi = xi_ld32(pnx_sp0 + (-52));

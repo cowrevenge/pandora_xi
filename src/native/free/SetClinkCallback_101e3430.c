@@ -3,7 +3,7 @@
 #include "SetClinkCallback_101e3430.h"
 #include "packet_handler_register_impl_100fc340.h"
 
-void SetClinkCallback(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SetClinkCallback(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,5 +26,6 @@ uint32_t t1;
     t4 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
     t5 = packet_handler_register_impl(0x20u, 0x101e3490u, 0u);
-    return;
+    return t5;
+    return 0u;
 }

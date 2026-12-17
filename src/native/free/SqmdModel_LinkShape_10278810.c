@@ -3,6 +3,7 @@
 #include "SqmdModel_LinkShape_10278810.h"
 #include "SqmdModel_GetItemKind1_10279870.h"
 #include "SqmdModel_GetItemKind3_102798b0.h"
+#include "SqmdModel_GetItemNameKind3_10279b60.h"
 #include "SqmdModel_LookupKind2_10279d70.h"
 #include "fn_10312031_10312031.h"
 #include "sqMemRealloc_10275eb0.h"
@@ -88,13 +89,13 @@ E_10278827:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-316), xi_ld32(pnx_sp0 + (-272)));
-    t1 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-284), (uint32_t)(0x103b3b44u));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(0x103b3b14u));
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-280)));
-    (sq_debug_printf(0x103b3b14u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b3b14u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -229,7 +230,7 @@ E_1027893b:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-280)));
-            t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b60u)(arg1, arg2);
+            t25 = (SqmdModel_GetItemNameKind3(arg1, arg2, eax, ecx, edx, 0u), 0u);
             t26 = in_ecx;
             t27 = machine_edx;
             xi_st32(pnx_sp0 + (-292), (uint32_t)(t25));

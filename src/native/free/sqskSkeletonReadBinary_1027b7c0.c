@@ -10,6 +10,9 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqskBone_set_max_angle_102917b0.h"
 #include "sqskBone_set_min_angle_102917a0.h"
+#include "sqskBone_set_rotation_10291600.h"
+#include "sqskBone_set_scale_10291610.h"
+#include "sqskBone_set_translation_102915d0.h"
 #include "sqskBuildBinary_shared_step_102916f0.h"
 #include "sqskSkeletonNew_1027b5a0.h"
 
@@ -123,13 +126,13 @@ E_1027b7d2:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-228), xi_ld32(pnx_sp0 + (-148)));
-    t1 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-160), (uint32_t)(0x103b424cu));
     *out_ebx = arg1;
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-152)));
-    (sq_debug_printf(0x103b424cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b424cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -147,13 +150,13 @@ E_1027b807:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-148)));
-    t4 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-160), (uint32_t)(0x103b4228u));
     *out_ebx = arg1;
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-152)));
-    (sq_debug_printf(0x103b4228u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b4228u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -198,14 +201,14 @@ E_1027b85b:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-148)));
-    t11 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t11 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = xi_ld32(pnx_sp0 + (-140));
     xi_st32(pnx_sp0 + (-160), (uint32_t)(t13));
     xi_st32(pnx_sp0 + (-164), (uint32_t)(0x103b41fcu));
     *out_ebx = arg1;
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-156)));
-    (sq_debug_printf(0x103b41fcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b41fcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-144));
     *out_esi = in_esi;
     *out_edi = in_edi;

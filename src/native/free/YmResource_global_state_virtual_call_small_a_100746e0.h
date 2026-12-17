@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmResource_global_state_virtual_call_small_a(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t YmResource_global_state_virtual_call_small_a(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

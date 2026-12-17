@@ -560,7 +560,7 @@ E_1028720a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t144 = (sq_debug_printf(0x103b867cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t144 = sq_debug_printf(0x103b867cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t145 = in_ecx;
     t146 = machine_edx;
     *out_ecx = t145;
@@ -570,7 +570,7 @@ E_1028720a:
     *out_ebx = ebx;
     *out_eax = t147 - edi;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
-    t150 = (sq_debug_printf(0x103b81e4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t150 = sq_debug_printf(0x103b81e4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

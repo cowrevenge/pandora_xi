@@ -12,7 +12,7 @@ void sqsdCartoon_BakeOntoShape_Stub(uint32_t in_eax, uint32_t in_ecx, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (sq_debug_printf(272351308u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(272351308u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

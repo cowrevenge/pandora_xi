@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_reset_input_controller_102f5e3b.h"
 
-void D3DX_reset_input_controller(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DX_reset_input_controller(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,5 +31,6 @@ uint32_t t1;
     t6 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (140), (uint32_t)(0u));
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

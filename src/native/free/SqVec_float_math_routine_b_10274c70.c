@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqVec_float_math_routine_b_10274c70.h"
 
-void SqVec_float_math_routine_b(uint32_t arg1, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t SqVec_float_math_routine_b(uint32_t arg1, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,5 +32,6 @@ double d5;
     d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(float, 0x103b27b0u)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d9));
     *out_edx = (uint32_t)(int16_t)(((int16_t)t3 <= 0) * 2u - 1u);
-    return;
+    return t8;
+    return 0u;
 }

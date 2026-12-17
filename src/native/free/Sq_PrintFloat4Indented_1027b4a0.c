@@ -38,7 +38,7 @@ E_1027b4aa:
     d4 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
     d5 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    (sq_debug_printf(0x103b27c8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b27c8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1027b4d5:
     return;
 }

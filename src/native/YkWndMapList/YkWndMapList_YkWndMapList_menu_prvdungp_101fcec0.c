@@ -5,7 +5,7 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CTkPersonaMain_menu_bluehelp_101ec220.h"
 
-void YkWndMapList_YkWndMapList_menu_prvdungp(struct YkWndMapList *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t YkWndMapList_YkWndMapList_menu_prvdungp(struct YkWndMapList *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -63,5 +63,6 @@ uint32_t t1;
     t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))) + (8));
     t5 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0u, t4, &pnx_callee_edx), 0u);
     *out_ebx = in_ebx;
-    return;
+    return t5;
+    return 0u;
 }

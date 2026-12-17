@@ -7,7 +7,7 @@
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 #include "menu_query_fn_1014e300_1014e300.h"
 
-void menu_query_fn_1014de10(struct menu_query *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t menu_query_fn_1014de10(struct menu_query *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -55,5 +55,6 @@ uint32_t t1;
     xi_st8(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)) + (133), (uint8_t)(0u));
     *out_ebx = in_ebx;
     *out_edx = t10;
-    return;
+    return t9;
+    return 0u;
 }

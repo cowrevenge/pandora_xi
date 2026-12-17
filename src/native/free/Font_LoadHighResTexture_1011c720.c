@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011c720.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Font_LoadHighResTexture_1011c720.h"
+#include "CYyIcon_CYyIcon_ctor_10026890.h"
 #include "FileMng_ResolveOrExit_101c4af0.h"
+#include "Font_ReleaseHighResTexture_1011c810.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "TexObj_CreateAndUpload_10039a30.h"
 #include "Tex_LoadSurfaceFromDatFile_1011c670.h"
@@ -10,7 +12,10 @@
 void Font_LoadHighResTexture(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
@@ -116,7 +121,7 @@ E_1011c790:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011c5d0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), ebx, ebp));
+    t6 = (uint32_t)(uintptr_t)(font_high_shape_create((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), ebx, ebp, ebp, ebx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t7 = in_ecx;
     t8 = machine_edx;
     if (xi_ld32(self + (124)) == 0u)
@@ -132,7 +137,7 @@ E_1011c7a3:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t9 = (Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx), 0u);
+        t9 = Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx);
         t10 = machine_edx;
         if (t9 == 0u)
         {
@@ -149,7 +154,7 @@ E_1011c7b1:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026890u)(0xffffffffu, t11, 0u);
+            t12 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, 0xffffffffu), t11, 0u, eax, ebx, eax, 0u, edx, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t13 = machine_edx;
             eax = t12;
             edx = t13;
@@ -191,7 +196,7 @@ E_1011c7f1:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011c810u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
+    Font_ReleaseHighResTexture((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx); return;
     return;
 L_1011c7fe: ;
 E_1011c7fe:

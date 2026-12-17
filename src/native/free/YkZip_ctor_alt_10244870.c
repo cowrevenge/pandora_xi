@@ -71,7 +71,7 @@ L_10244895: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t6 = (Mem_AllocDefault(0x18u, edx, edx, &pnx_callee_edx), 0u);
+        t6 = Mem_AllocDefault(0x18u, edx, edx, &pnx_callee_edx);
         t7 = machine_edx;
         if (t6 == 0u)
         {

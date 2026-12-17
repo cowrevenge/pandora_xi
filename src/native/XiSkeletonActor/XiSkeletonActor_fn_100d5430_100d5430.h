@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiSkeletonActor_fn_100d5430(struct XiSkeletonActor *self, uint32_t arg1, uint32_t *out_edx);
+uint32_t XiSkeletonActor_fn_100d5430(struct XiSkeletonActor *self, uint32_t arg1, uint32_t *out_edx);

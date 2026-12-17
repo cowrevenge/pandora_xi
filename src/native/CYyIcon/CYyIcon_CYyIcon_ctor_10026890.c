@@ -89,7 +89,7 @@ E_10026890:
     *out_ecx = 0x80808080u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx), 0u);
+    t1 = Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)

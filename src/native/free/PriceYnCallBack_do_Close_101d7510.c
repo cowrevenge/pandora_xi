@@ -64,7 +64,7 @@ uint32_t eax;
     t7 = auction_do_send_0x04E_auc_b(eax, t5, t6, t4, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = machine_edx;
     *out_edx = t8;
-    t9 = (YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx), 0u);
+    t9 = YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx);
     t10 = machine_edx;
     eax = t9;
     edx = t10;

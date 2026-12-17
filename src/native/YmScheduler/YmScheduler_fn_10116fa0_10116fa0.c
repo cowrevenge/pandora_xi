@@ -3,7 +3,7 @@
 #include "YmScheduler_fn_10116fa0_10116fa0.h"
 #include "CTkMenuMng_AddResourceMenu_1015df80.h"
 
-void YmScheduler_fn_10116fa0(struct YmScheduler *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmScheduler_fn_10116fa0(struct YmScheduler *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
@@ -21,5 +21,6 @@ uint32_t t1;
     t1 = (CTkMenuMng_AddResourceMenu(XI_CAST(unsigned char *, 0x10621838u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     *out_edx = t2;
-    return;
+    return t1;
+    return 0u;
 }

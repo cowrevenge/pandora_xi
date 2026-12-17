@@ -24,7 +24,7 @@ void album_index_open(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32
       xi_st16(XI_PTR(unsigned char *, param_1) + (26), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      this_00 = (uint32_t)(Mem_AllocDefault(808u, 0u, 0u, &pnx_callee_edx), 0u);
+      this_00 = (uint32_t)Mem_AllocDefault(808u, 0u, 0u, &pnx_callee_edx);
       if (this_00 == (uint32_t)0x0) {
         xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
         *out_eax = (uint32_t)(param_1); return;

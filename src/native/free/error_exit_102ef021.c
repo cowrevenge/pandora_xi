@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ef021.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "error_exit_102ef021.h"
+#include "D3DX_jpeg_destroy_102f690f.h"
+#include "fn_103158ee_103158ee.h"
 
-void error_exit(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t error_exit(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[284];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 244;
@@ -26,11 +35,11 @@ uint32_t t1;
     t3 = in_ecx;
     t4 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102f690fu)(arg1);
+    t5 = D3DX_jpeg_destroy(t3, XI_CAST(unsigned char *, arg1), in_eax, t4, 0u, 0u, 0u, t4, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x103158eeu)(1u);
+    (fn_103158ee(1u, 0u, 0u, 0u), 0u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-204))));
     xi_st32(pnx_sp0 + (-212), (uint32_t)(arg1));
@@ -41,5 +50,6 @@ uint32_t t1;
     t8 = machine_edx;
     *out_esi = 1u;
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

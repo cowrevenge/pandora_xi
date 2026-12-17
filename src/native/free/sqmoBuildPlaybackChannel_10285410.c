@@ -3,6 +3,7 @@
 #include "sqmoBuildPlaybackChannel_10285410.h"
 #include "SqChannelHandler_SetHandlerByType_10293f20.h"
 #include "SqScriptRead_ReadBlock_1028a110.h"
+#include "SqmoPlaybackChannel_Create_10292510.h"
 #include "SqmoPlaybackChannel_Update_10293020.h"
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sq_debug_printf_102858b0.h"
@@ -169,7 +170,7 @@ E_1028543b:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(0x103b7bf4u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-48)));
-    (sq_debug_printf(0x103b7bf4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b7bf4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -182,7 +183,7 @@ E_10285453:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10292510u)();
+    t6 = (SqmoPlaybackChannel_Create(0u, 0u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx + 0x50u));

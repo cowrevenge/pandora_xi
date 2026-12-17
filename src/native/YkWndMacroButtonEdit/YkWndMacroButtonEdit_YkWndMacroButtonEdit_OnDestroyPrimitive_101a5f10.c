@@ -3,7 +3,7 @@
 #include "YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnDestroyPrimitive_101a5f10.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 
-void YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnDestroyPrimitive(struct YkWndMacroButtonEdit *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnDestroyPrimitive(struct YkWndMacroButtonEdit *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,5 +25,6 @@ uint32_t t1;
     t5 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 3u, 0u, 0u, 0u), 0u);
     t6 = machine_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

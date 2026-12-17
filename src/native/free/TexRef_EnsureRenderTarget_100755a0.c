@@ -120,7 +120,7 @@ E_100755f7:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t5 = (Mem_AllocDefault(0x10u, edx, edx, &pnx_callee_edx), 0u);
+        t5 = Mem_AllocDefault(0x10u, edx, edx, &pnx_callee_edx);
         t6 = machine_edx;
         if (t5 == 0u)
         {

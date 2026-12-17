@@ -64,7 +64,7 @@ double d10;
         edx = t7;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t8 = (fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu), arg1, &pnx_callee_edx), 0u);
+        t8 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu), arg1, &pnx_callee_edx);
         d9 = (double)(self->field_0x61c);
         if ((xi_fsw(d9, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
         {

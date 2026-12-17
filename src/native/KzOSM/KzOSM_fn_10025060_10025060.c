@@ -4,7 +4,7 @@
 #include "CYyModelDt_PrepareRenderStateSimple_100231c0.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-void KzOSM_fn_10025060(struct KzOSM *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t KzOSM_fn_10025060(struct KzOSM *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -25,5 +25,6 @@ uint32_t t1;
     t4 = (CYyModelDt_PrepareRenderStateSimple(arg1, arg2, arg3, (uint32_t)(uintptr_t)(self), t2, 0u), 0u);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

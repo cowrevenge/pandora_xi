@@ -3,7 +3,7 @@
 #include "MogLayout1Menu_set_target_furniture_101f4190.h"
 #include "MogLayout1Menu_set_target_furniture_step_GetSlotForEntry_101f41d0.h"
 
-void MogLayout1Menu_set_target_furniture(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MogLayout1Menu_set_target_furniture(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -34,5 +34,6 @@ uint32_t t1;
     t5 = (uint32_t)(uintptr_t)((MogLayout1Menu_set_target_furniture_step_GetSlotForEntry((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, t2), 9u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t6 = machine_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

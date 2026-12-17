@@ -137,7 +137,7 @@ E_101d986d:
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-168), xi_ld32(pnx_sp0 + (-148)));
-    t1 = (YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, ebx, 0u, edx, esi, &pnx_callee_edx), 0u);
+    t1 = YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, ebx, 0u, edx, esi, &pnx_callee_edx);
     t2 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -299,7 +299,7 @@ E_101d991e:
                 *out_edx = t21;
                 t22 = (XI_GLOBAL(uint32_t, 0x10578158u));
                 xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-148)));
-                t23 = (CTkMsgWinData_AddErrorString(XI_CAST(unsigned char *, t22), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), &pnx_callee_eax), 0u);
+                t23 = CTkMsgWinData_AddErrorString(XI_CAST(unsigned char *, t22), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), 0u, 0u, 0u, eax, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
                 t24 = in_ecx;
                 t25 = machine_edx;
                 eax = t23;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_global_state_routine_102839e0.h"
 
-void SqgxContext_global_state_routine(uint32_t arg1, uint32_t *out_edx)
+uint32_t SqgxContext_global_state_routine(uint32_t arg1, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -20,5 +20,6 @@ uint32_t t1;
     XI_GLOBAL(uint32_t, 0x109a2730u) = (uint32_t)(1u);
 ;
     *out_edx = t3;
-    return;
+    return t4;
+    return 0u;
 }

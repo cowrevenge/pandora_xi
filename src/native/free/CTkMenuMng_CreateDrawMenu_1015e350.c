@@ -382,7 +382,7 @@ E_1015e49e:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(ebx));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    (CTkMenuCtrlData_SetResourceData(XI_CAST(unsigned char *, esi), ebx, eax, 0u, ebx, esi, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_SetResourceData(XI_CAST(unsigned char *, esi), ebx, 0u, 0u, 0u, eax, 0u, ebx, esi, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t34 = in_edx;
     edx = t34;
 E_1015e4a6:

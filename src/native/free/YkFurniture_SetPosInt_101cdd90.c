@@ -200,7 +200,7 @@ L_101cded7: ;
         d47 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) - (double)(XI_GLOBAL(float, 0x1032b15cu)));
         xi_stf32(pnx_sp0 + (-12), (float)((float)d47));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        (fn_10026e90(eax + 0x34u, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx), 0u);
+        fn_10026e90(eax + 0x34u, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx);
         t48 = xi_ld32(pnx_sp0 + (-16));
         t49 = xi_ld32(self + (100));
         xi_st32(XI_PTR(unsigned char *, t49) + (1844), (uint32_t)(t48));

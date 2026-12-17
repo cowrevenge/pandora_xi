@@ -326,7 +326,7 @@ L_10288aa1: ;
     goto L_10288b66;
 L_10288b79: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (sq_debug_printf(0x103b9028u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b9028u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return 0u;
     return eax;

@@ -5,7 +5,7 @@
 #include "Camera_SetTargetIfMoved_1001e780.h"
 #include "YmDB_SetProjection_10015290.h"
 
-void YmCameraManager_do_SetPosition(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmCameraManager_do_SetPosition(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -37,5 +37,6 @@ double d6;
     t7 = (YmDB_SetProjection(t5, 0u, 0u, 0u), 0u);
     t8 = machine_edx;
     *out_edx = t8;
-    return;
+    return t7;
+    return 0u;
 }

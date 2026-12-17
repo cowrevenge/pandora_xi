@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_global_state_small_b_10297330.h"
 
-void SqgxContext_global_state_small_b(float arg_0x4)
+uint32_t SqgxContext_global_state_small_b(float arg_0x4)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,5 +12,6 @@ double d2;
     t1 = (XI_GLOBAL(uint32_t, 0x1099d200u));
     d2 = (double)arg_0x4;
     xi_stf32(XI_PTR(unsigned char *, t1) + (288), (float)((float)d2));
-    return;
+    return t1;
+    return 0u;
 }

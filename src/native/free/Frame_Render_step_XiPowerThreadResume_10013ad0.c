@@ -1,13 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10013ad0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Frame_Render_step_XiPowerThreadResume_10013ad0.h"
+#include "Actor_ResetDrawLists_10081a50.h"
 #include "App_AdvanceSeqStep_10010d00.h"
 #include "App_SetGlobalAndClearCamera_set_global_helper_10016400.h"
 #include "CYyCamMng2_CreateGlobal_1001e470.h"
 #include "DiggingTest_101813f0.h"
+#include "Frame_do_ReleaseChain_10164b80.h"
 #include "FsConfig_save_tig_if_dirty_on_static_object_101ab720.h"
 #include "GameMode_OpenTacticsUrl_100dbb50.h"
 #include "GameSystems_InitializeAll_10163640.h"
+#include "IwReleaseDemo_10245b80.h"
 #include "KO_Init_10179390.h"
 #include "KO_MapLocation_fn_10009670_10009670.h"
 #include "LobbyThread_Start_10245620.h"
@@ -15,6 +18,8 @@
 #include "VCalibrate2_VCalibrate2_store_members_for_MainFlow_enter_zone_as_client_10179410.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiPowerThreadResume_101ab6d0.h"
+#include "YmCameraManager_fn_1001e4b0_1001e4b0.h"
+#include "call_frame_rate_set_divisor_stub_1008a0d0.h"
 
 uint32_t Frame_Render_step_XiPowerThreadResume(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -133,7 +138,7 @@ L_10013aed: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-40)));
-    t32 = ((uint32_t (*)(void))(uintptr_t)0x1008a0d0u)();
+    t32 = (call_frame_rate_set_divisor_stub(ecx, eax, edx), 0u);
     t33 = in_ecx;
     t34 = machine_edx;
     (XiPowerThreadResume(in_ecx, t34), 0u);
@@ -159,7 +164,7 @@ L_10013aed: ;
     t41 = in_ecx;
     t42 = machine_edx;
     *out_edx = t42;
-    ((uint32_t (*)(void))(uintptr_t)0x10081a50u)();
+    (Actor_ResetDrawLists(eax, edx), 0u);
     t43 = machine_edx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x22u));
@@ -236,7 +241,7 @@ L_10013b83: ;
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-44), (uint32_t)((XI_GLOBAL(uint32_t, 0x1045694cu))));
     *out_edx = t68;
     t69 = (XI_GLOBAL(uint32_t, 0x1045694cu));
-    t70 = (LobbyThread_Start(t69, eax, ecx, edx, &pnx_callee_eax), 0u);
+    t70 = (LobbyThread_Start(t69, eax, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     t71 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1045694cu) = (uint32_t)(1u);
 ;
@@ -325,7 +330,7 @@ L_10013c7a: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10245b80u)();
+    t17 = (IwReleaseDemo(eax, ecx, edx, &pnx_callee_eax), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     if (t17 == 0u)
@@ -418,10 +423,10 @@ L_10013d76: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1001e4b0u)();
+    t2 = (YmCameraManager_fn_1001e4b0(in_eax, in_ecx, in_edx), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10164b80u)();
+    t5 = (Frame_do_ReleaseChain(in_eax, 0u, t4, esi, t4, &pnx_callee_eax, &pnx_callee_edx), 0u);
     eax = t5;
 L_10013d95: ;
     xi_st32(self + (820), (uint32_t)(0x80808080u));

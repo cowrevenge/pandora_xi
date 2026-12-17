@@ -110,7 +110,7 @@ double d11;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x40u));
     *out_edx = t13;
-    t14 = (SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, edi), 0x40u, t12, 0x40u, &pnx_callee_edx), 0u);
+    t14 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, edi), 0x40u, t12, 0x40u, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = machine_edx;
     d17 = xi_fpop(pnx_st, pnx_top);

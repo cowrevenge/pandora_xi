@@ -97,7 +97,7 @@ E_101a1e3a:
     *out_ebx = arg4;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-272)));
-    t9 = (CTkMsgWinData_AddErrorString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), &pnx_callee_eax), 0u);
+    t9 = CTkMsgWinData_AddErrorString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, 0u, 0u, eax, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     t10 = machine_edx;
     eax = t9;
     edx = t10;

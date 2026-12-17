@@ -3,7 +3,7 @@
 #include "CTkInspect_CTkInspect_EditLine_10135020.h"
 #include "KmItem_SortSet_1021c7a0.h"
 
-void CTkInspect_CTkInspect_EditLine(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CTkInspect_CTkInspect_EditLine(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t10;
@@ -72,5 +72,6 @@ uint32_t t1;
     t16 = KmItem_SortSet(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e6cu))), 0u, 1u);
     t17 = machine_edx;
     *out_edx = t17;
-    return;
+    return t16;
+    return 0u;
 }

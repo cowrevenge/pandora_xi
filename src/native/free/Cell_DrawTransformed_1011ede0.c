@@ -193,7 +193,7 @@ E_1011ee83:
     t22 = arg_0x4;
     xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)(double)(int32_t)t22));
     *out_edx = t18;
-    (Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))), esi, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))), esi, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t23 = in_ecx;
     t24 = machine_edx;
     d25 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) + (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));

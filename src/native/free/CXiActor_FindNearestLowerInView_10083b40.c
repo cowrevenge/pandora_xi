@@ -151,7 +151,7 @@ E_10083b54:
     xi_st32(pnx_sp0 + (-124), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    (Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), eax, &pnx_callee_edx), 0u);
+    Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), eax, &pnx_callee_edx);
     t6 = machine_edx;
     edx = t6;
 E_10083b5e:

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqBounds_logic_small(uint32_t arg1, uint32_t arg2, uint32_t *out_edx);
+uint32_t SqBounds_logic_small(uint32_t arg1, uint32_t arg2, uint32_t *out_edx);

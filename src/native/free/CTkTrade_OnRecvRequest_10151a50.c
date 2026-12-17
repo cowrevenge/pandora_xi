@@ -5,10 +5,13 @@
 #include "CTkTrade_RequestExitTradeMode_10151d90.h"
 #include "CTkTrade_TradeCancel_10151340.h"
 
-void CTkTrade_OnRecvRequest(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkTrade_OnRecvRequest(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -71,7 +74,7 @@ E_10151a71:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10151ad0u)(0x1au, (uint32_t)(uintptr_t)(self + 0x6cu), (uint32_t)(uintptr_t)(self + 0x7cu));
+        (CTkTrade_AddSystemMessage(0u, 0x1au, (uint32_t)(uintptr_t)(self + 0x6cu), (uint32_t)(uintptr_t)(self + 0x7cu), in_df, eax, in_ebp, in_ecx, in_edi, edx, in_esi, eax, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t2 = machine_edx;
         edx = t2;
 E_10151a80:
@@ -89,6 +92,7 @@ E_10151a92:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+
     t3 = (uint32_t)(uintptr_t)(CTkTrade_TradeCancel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax));
         t4 = machine_edx;
         eax = t3;
@@ -124,6 +128,7 @@ E_10151aa3:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+
     t7 = (uint32_t)(uintptr_t)(CTkTrade_TradeCancel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax));
     t8 = machine_edx;
     eax = t7;

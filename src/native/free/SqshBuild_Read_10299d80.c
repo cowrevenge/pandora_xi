@@ -96,7 +96,7 @@ E_10299dab:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x103bc210u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (sq_debug_printf(0x103bc210u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bc210u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_10299db6:
     xi_st32(XI_PTR(unsigned char *, arg_0x8) + (0), (uint32_t)(ebx));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));

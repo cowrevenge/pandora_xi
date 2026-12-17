@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102867c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBMatrixArraySave_102867c0.h"
+#include "fn_10313de9_10313de9.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdDMBMatrixArraySave_inner_step_10286900.h"
@@ -62,7 +63,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg3));
     *out_eax = arg3;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg3, 0u);
+    t1 = (fn_10313de9(arg3, in_eax, ebx, in_ecx, edi, in_edx, esi, 0u, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x103b839cu));
@@ -88,7 +89,7 @@ L_102867fc: ;
         *out_eax = arg2;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg3, arg2, in_edi);
+        t4 = (fn_10313de9(arg3, in_eax, ebx, in_ecx, edi, in_edx, esi, 0u, &pnx_callee_eax), 0u);
         t5 = in_ecx;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t4));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(0x103b8374u));
@@ -137,7 +138,7 @@ L_1028683e: ;
             xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103b8330u));
             *out_ebx = arg1;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-            (sq_debug_printf(0x103b8330u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            sq_debug_printf(0x103b8330u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         }
         if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
         {
@@ -155,7 +156,7 @@ L_1028683e: ;
             *out_eax = arg3;
             *out_ecx = arg2;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg3, arg3, arg2);
+            t12 = (fn_10313de9(arg3, in_eax, ebx, in_ecx, edi, edx, esi, 0u, &pnx_callee_eax), 0u);
             t13 = in_ecx;
             t14 = machine_edx;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t12));

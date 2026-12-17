@@ -8,7 +8,7 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkHelp_CTkHelp_OnInitialUpdatePrimitive(struct CTkHelp *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkHelp_CTkHelp_OnInitialUpdatePrimitive(struct CTkHelp *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -100,5 +100,6 @@ double d11;
     self->field_0x1c = (uint32_t)(t21);
 ;
     *out_edx = t20;
-    return;
+    return t22;
+    return 0u;
 }

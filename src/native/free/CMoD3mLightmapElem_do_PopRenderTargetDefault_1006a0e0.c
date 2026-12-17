@@ -3,7 +3,7 @@
 #include "CMoD3mLightmapElem_do_PopRenderTargetDefault_1006a0e0.h"
 #include "KO_MapLocation_fn_1000a290_1000a290.h"
 
-void CMoD3mLightmapElem_do_PopRenderTargetDefault(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CMoD3mLightmapElem_do_PopRenderTargetDefault(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,5 +42,6 @@ uint32_t t1;
     t12 = in_edx;
     *out_eax = arg2;
     t13 = (KO_MapLocation_fn_1000a290(arg1, arg2, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (3528))), 0u), 0u);
-    return;
+    return t13;
+    return 0u;
 }

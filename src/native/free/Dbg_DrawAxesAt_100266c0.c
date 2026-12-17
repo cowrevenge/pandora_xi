@@ -9,7 +9,7 @@
 #include "MathVector_ReturnThis_10027990.h"
 #include "matrix44_set_identity_100279b0.h"
 
-void Dbg_DrawAxesAt(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Dbg_DrawAxesAt(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -142,5 +142,6 @@ uint32_t t1;
     t27 = (MathVector_Nop(), 0u);
     t28 = machine_edx;
     *out_edx = t28;
-    return;
+    return t27;
+    return 0u;
 }

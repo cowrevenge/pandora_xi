@@ -84,7 +84,7 @@ E_10279f8a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    t5 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t5 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;
@@ -94,7 +94,7 @@ E_10279f9e:
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
 
-    (sq_debug_printf(0x103b3e44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b3e44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_10279fa9:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

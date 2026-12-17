@@ -113,7 +113,7 @@ E_10281754:
     *out_ebx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
 
-    (sq_debug_printf(0x103b48a8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b48a8u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1028175e:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -201,7 +201,7 @@ E_1028180c:
         *out_ebx = ebx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
 
-        (sq_debug_printf(0x103b4874u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103b4874u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_10281816: ;
     }
 L_10281819: ;

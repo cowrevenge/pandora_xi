@@ -4,7 +4,7 @@
 #include "SqhiNode_Nop_10291c70.h"
 #include "sqMemFree_10276110.h"
 
-void sqhiNodeDestroy(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t sqhiNodeDestroy(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -28,5 +28,6 @@ uint32_t t1;
     t5 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

@@ -1,15 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021eb10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaComDataBuf_Exec_1021eb10.h"
+#include "CYyIcon_CYyIcon_ctor_10026890.h"
 #include "KaComDataBuf_ReqSearch_1021eae0.h"
 #include "KaComDataBuf_ctor_1021ea60.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "MenuPanels_RotateBytesByBitCount_1021e870.h"
+#include "XiFileManager_readFile_101c46d0.h"
 
 void KaComDataBuf_Exec(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -157,7 +162,7 @@ E_1021eba3:
 E_1021ebac:
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t4 = (Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx), 0u);
+                t4 = Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx);
                 if (t4 == 0u) goto L_1021ebe5;
                 eax = t4;
 E_1021ebba:
@@ -166,7 +171,7 @@ E_1021ebba:
                 t7 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) * 4u + xi_ld32(self + (16))));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026890u)(t7, t6, t5);
+                t8 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, t7), t6, t5, eax, ebx, eax, (uint32_t)(uintptr_t)(edi), edx, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) * 4u + xi_ld32(self + (4))), (uint32_t)(t8));
                 xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) + xi_ld32(self + (8))), (uint8_t)(0xffu));
             }
@@ -302,7 +307,7 @@ E_1021ecca:
     *out_ebx = loc_4;
     *out_eax = t16;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c46d0u)(t17, ebp, t16, t16 * loc_4);
+    t18 = (XiFileManager_readFile(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
     if (t18 != 1u)
     {
         eax = t18;

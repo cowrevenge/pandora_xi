@@ -5,6 +5,7 @@
 #include "XiFileManager_fileThreadResume_101c4d40.h"
 #include "XiFileManager_fileThreadStop_101c4d30.h"
 #include "sqMemFree_10276110.h"
+#include "sqTimerNow_102750b0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t StModelItem_Resolve(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -12,6 +13,8 @@ uint32_t StModelItem_Resolve(uint32_t pnx_entry, unsigned char *self, uint32_t a
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -94,7 +97,7 @@ E_1025291b:
 E_10252926:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t2 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t3 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t2));
     *out_edx = t3;
@@ -114,7 +117,7 @@ E_10252926:
     t10 = (XiFileManager_fileThreadResume(eax, t9, edx), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t13 = sqTimerNow(0u, XI_CAST(unsigned char *, t11), eax, t11, t12, t12, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t14 = in_ecx;
     t15 = machine_edx;
     t16 = t13 - xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
@@ -132,7 +135,7 @@ E_10252969:
     *out_eax = t18;
     *out_edx = t17;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t19 = (sq_debug_printf(0x10389bfcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t19 = sq_debug_printf(0x10389bfcu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t20 = machine_edx;
     t21 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));

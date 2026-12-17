@@ -5,7 +5,7 @@
 #include "CIwConfirm_wraps_GetWindowLocate_1011a730.h"
 #include "CIwLicenceMenu_OnDrawPrimitive_shared_step_1023c000.h"
 
-void CIwLicenceMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CIwLicenceMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
@@ -45,5 +45,6 @@ uint32_t t1;
     t8 = (CIwLicenceMenu_OnDrawPrimitive_shared_step(t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), 0u);
     t9 = machine_edx;
     *out_edx = t9;
-    return;
+    return t8;
+    return 0u;
 }

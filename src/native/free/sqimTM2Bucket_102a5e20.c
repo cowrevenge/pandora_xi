@@ -62,7 +62,7 @@ E_102a5e32:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    (sq_debug_printf(0x103bde58u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bde58u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = machine_edx;
     edx = t5;
 E_102a5e3d:
@@ -107,7 +107,7 @@ E_102a5e66:
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 t8 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-                (sq_debug_printf(0x103bde44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                sq_debug_printf(0x103bde44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t9 = machine_edx;
                 edx = t9;
 E_102a5e74:

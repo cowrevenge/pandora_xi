@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqBounds_logic_small_1028da10.h"
 
-void SqBounds_logic_small(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+uint32_t SqBounds_logic_small(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -22,5 +22,6 @@ uint32_t t1;
     t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (20));
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t5));
     *out_edx = t4;
-    return;
+    return t5;
+    return 0u;
 }

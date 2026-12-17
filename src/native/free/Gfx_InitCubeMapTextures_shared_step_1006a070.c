@@ -3,7 +3,7 @@
 #include "Gfx_InitCubeMapTextures_shared_step_1006a070.h"
 #include "KO_MapLocation_fn_1000a070_1000a070.h"
 
-void Gfx_InitCubeMapTextures_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Gfx_InitCubeMapTextures_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -37,6 +37,7 @@ uint32_t t1;
     t10 = xi_ld32(self + (3772));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t10) + (0))) + (244))))(t9, t10, 3u, 0u);
     *out_eax = arg3;
-    t11 = (KO_MapLocation_fn_1000a070(XI_CAST(struct KO_MapLocation *, xi_ld32(self + (3528))), arg1, arg2, arg3, &pnx_callee_eax), 0u);
-    return;
+    t11 = KO_MapLocation_fn_1000a070(XI_CAST(struct KO_MapLocation *, xi_ld32(self + (3528))), arg1, arg2, arg3, &pnx_callee_eax);
+    return t11;
+    return 0u;
 }

@@ -30,7 +30,7 @@ void XiEvent_CodeStopOwnAction(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
         if (cVar1 != '\0') {
           xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (160))) + (1992), (uint32_t)(uVar2));
           xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (160))) + (2008), (uint32_t)(0x20202020));
-          (XiSkeletonActor_fn_100d5430(XI_CAST(struct XiSkeletonActor *, in_ecx), 0u, &pnx_callee_edx), 0u);
+          XiSkeletonActor_fn_100d5430(XI_CAST(struct XiSkeletonActor *, in_ecx), 0u, &pnx_callee_edx);
         }
       }
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));

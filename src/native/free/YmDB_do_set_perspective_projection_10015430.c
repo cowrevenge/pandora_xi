@@ -20,7 +20,7 @@ void YmDB_do_set_perspective_projection(uint32_t param_1, uint32_t param_2, uint
       xi_st32(XI_PTR(unsigned char *, param_1) + (724), (uint32_t)(param_7));
       xi_st32(XI_PTR(unsigned char *, param_1) + (736), (uint32_t)(param_10));
       xi_st32(XI_PTR(unsigned char *, param_1) + (732), (uint32_t)(param_9));
-      (YmDB_set_perspective_projection(XI_CAST(unsigned char *, param_1), 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      YmDB_set_perspective_projection(XI_CAST(unsigned char *, param_1), 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

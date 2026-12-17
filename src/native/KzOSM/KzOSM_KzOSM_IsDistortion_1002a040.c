@@ -3,7 +3,7 @@
 #include "KzOSM_KzOSM_IsDistortion_1002a040.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-void KzOSM_KzOSM_IsDistortion(struct KzOSM *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t KzOSM_KzOSM_IsDistortion(struct KzOSM *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,5 +24,6 @@ uint32_t t1;
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10030bd0u)(arg1, arg2, arg3, arg4, arg5);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

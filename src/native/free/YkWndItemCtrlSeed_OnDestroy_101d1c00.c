@@ -4,7 +4,7 @@
 #include "KmItem_SortSet_1021c7a0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void YkWndItemCtrlSeed_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlSeed_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
@@ -22,5 +22,6 @@ uint32_t t1;
     t3 = machine_edx;
     xi_st16(self + (8), (uint16_t)((uint16_t)t2));
     *out_edx = t3;
-    return;
+    return t2;
+    return 0u;
 }

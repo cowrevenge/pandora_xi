@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_d3dx_jpeg_output_message_102dbb5b.h"
 
-void D3DX_d3dx_jpeg_output_message(uint32_t arg1, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DX_d3dx_jpeg_output_message(uint32_t arg1, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[284];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,5 +19,6 @@ uint32_t t1;
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (12))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-204)));
     t2 = in_edx;
     *out_edx = t2;
-    return;
+    return t1;
+    return 0u;
 }

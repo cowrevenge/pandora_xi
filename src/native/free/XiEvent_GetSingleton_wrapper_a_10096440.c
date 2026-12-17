@@ -4,7 +4,7 @@
 #include "XiEvent_GetSingleton_100bd760.h"
 #include "XiEvent_GetSingleton_wrapper_a_inner_step_100c1620.h"
 
-void XiEvent_GetSingleton_wrapper_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t XiEvent_GetSingleton_wrapper_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -22,5 +22,6 @@ uint32_t t1;
     t3 = (XiEvent_GetSingleton_wrapper_a_inner_step(XI_CAST(unsigned char *, t1), arg1, arg1), 0u);
     t4 = machine_edx;
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

@@ -213,7 +213,7 @@ E_100012fa:
     *out_eax = t14;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t15 = (Mem_AllocDefault(0x24u, edx, edx, &pnx_callee_edx), 0u);
+    t15 = Mem_AllocDefault(0x24u, edx, edx, &pnx_callee_edx);
     t16 = machine_edx;
     eax = t15;
     edx = t16;

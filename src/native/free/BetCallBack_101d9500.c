@@ -53,7 +53,7 @@ uint32_t t1;
     *out_ecx = t6;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t8 = (XiStrSnprintfStr(0x106631f0u, 0x200u, 0xau, 0x1eu, 1u, 0u, &pnx_callee_edx), 0u);
+    t8 = XiStrSnprintfStr(0x106631f0u, 0x200u, 0xau, 0x1eu, 1u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx);
     t9 = in_ecx;
     t10 = machine_edx;
     *out_edx = t10;

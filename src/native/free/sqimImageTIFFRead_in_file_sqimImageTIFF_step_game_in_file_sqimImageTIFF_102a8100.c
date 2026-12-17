@@ -46,7 +46,7 @@ L_102a8139: ;
     if (!(xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 1u)) goto L_102a8180;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (sq_debug_printf(0x103be4a0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103be4a0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     XI_GLOBAL(uint32_t, 0x109a2870u) = (uint32_t)(0x102a8490u);
 ;
     return t4 & 0xffffff00u;

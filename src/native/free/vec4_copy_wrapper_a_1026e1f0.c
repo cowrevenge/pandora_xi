@@ -3,7 +3,7 @@
 #include "vec4_copy_wrapper_a_1026e1f0.h"
 #include "vec4_copy_1027a720.h"
 
-void vec4_copy_wrapper_a(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t vec4_copy_wrapper_a(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -13,5 +13,6 @@ uint32_t t1;
     t1 = (vec4_copy(XI_CAST(uint32_t *, arg2), XI_CAST(uint32_t *, arg1 + 0x68u)), 0u);
     t2 = machine_edx;
     *out_edx = t2;
-    return;
+    return t1;
+    return 0u;
 }

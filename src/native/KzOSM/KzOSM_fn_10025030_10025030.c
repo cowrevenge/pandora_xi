@@ -4,7 +4,7 @@
 #include "CYyModelDt_PrepareRenderState_100224d0.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-void KzOSM_fn_10025030(struct KzOSM *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KzOSM_fn_10025030(struct KzOSM *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -33,5 +33,6 @@ uint32_t t1;
     t4 = (CYyModelDt_PrepareRenderState(t2, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, (uint32_t)(uintptr_t)(self), 0u, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, arg3, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t5 = in_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

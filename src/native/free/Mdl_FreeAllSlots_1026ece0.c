@@ -101,14 +101,14 @@ L_1026ed1e: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-            t12 = (sq_debug_printf(0x103b1a2cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            t12 = sq_debug_printf(0x103b1a2cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t13 = in_ecx;
             t14 = machine_edx;
             *out_ebx = ebx;
             *out_ecx = t13;
             *out_edx = t14;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-            (sq_debug_printf(0x103b1a0cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            sq_debug_printf(0x103b1a0cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t15 = in_ecx;
             t16 = machine_edx;
             if (!(xi_ld32(XI_PTR(unsigned char *, esi) + (0)) >> 8u & 1u))

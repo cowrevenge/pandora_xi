@@ -4121,7 +4121,7 @@ E_1004ed54:
             xi_st32(pnx_sp0 + (-284), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-288), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-252))));
             xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-            (CMoSpline_SetValue(XI_CAST(unsigned char *, eax + 0x30u), (uint32_t)(uintptr_t)(pnx_sp0 + (-252)), 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            CMoSpline_SetValue(XI_CAST(unsigned char *, eax + 0x30u), (uint32_t)(uintptr_t)(pnx_sp0 + (-252)), 0u, eax, ebp, ebx, edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx);
 E_1004ed63:
             d1682 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-252)) - (double)xi_ldf32(XI_PTR(unsigned char *, edi + (xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) >> 0xdu & 0x3fu) * 4u + 0xcu)));
             xi_stf32(pnx_sp0 + (-104), (float)((float)(double)(float)d1682));
@@ -9520,7 +9520,7 @@ E_10050dac:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t651 = (GeneratorClone_AllocWithFallback(0x1d9u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t651 = GeneratorClone_AllocWithFallback(0x1d9u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t652 = in_edx;
     eax = t651;
     edx = t652;
@@ -10096,7 +10096,7 @@ E_10050e35:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t645 = (GeneratorClone_AllocWithFallback(0x1b4u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t645 = GeneratorClone_AllocWithFallback(0x1b4u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t646 = in_edx;
     edx = t646;
     ebx = eax;
@@ -10132,7 +10132,7 @@ E_10050e66:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t625 = (GeneratorClone_AllocWithFallback(0x194u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t625 = GeneratorClone_AllocWithFallback(0x194u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t626 = in_edx;
     eax = t625;
     edx = t626;
@@ -10174,7 +10174,7 @@ E_10050e98:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t613 = (GeneratorClone_AllocWithFallback(0x231u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t613 = GeneratorClone_AllocWithFallback(0x231u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t614 = in_edx;
     eax = t613;
     edx = t614;
@@ -10199,7 +10199,7 @@ E_10050ec4:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t617 = (GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t617 = GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t618 = in_edx;
     eax = t617;
     edx = t618;
@@ -10222,7 +10222,7 @@ E_10050ee7:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t621 = (GeneratorClone_AllocWithFallback(0x194u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t621 = GeneratorClone_AllocWithFallback(0x194u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t622 = in_edx;
     eax = t621;
     edx = t622;
@@ -10246,7 +10246,7 @@ E_10050f0a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t602 = (GeneratorClone_AllocWithFallback(0x1e0u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t602 = GeneratorClone_AllocWithFallback(0x1e0u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t603 = in_edx;
     eax = t602;
     edx = t603;
@@ -10290,7 +10290,7 @@ E_10050f48:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t594 = (GeneratorClone_AllocWithFallback(0x1c4u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t594 = GeneratorClone_AllocWithFallback(0x1c4u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t595 = in_edx;
     eax = t594;
     edx = t595;
@@ -10313,7 +10313,7 @@ E_10050f6b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t598 = (GeneratorClone_AllocWithFallback(0x1c0u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t598 = GeneratorClone_AllocWithFallback(0x1c0u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t599 = in_edx;
     eax = t598;
     edx = t599;
@@ -10346,7 +10346,7 @@ E_10050f99:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t574 = (GeneratorClone_AllocWithFallback(0x19cu, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t574 = GeneratorClone_AllocWithFallback(0x19cu, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t575 = in_edx;
     eax = t574;
     edx = t575;
@@ -10390,7 +10390,7 @@ E_10050fbc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t578 = (GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t578 = GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t579 = in_edx;
     eax = t578;
     edx = t579;
@@ -10415,7 +10415,7 @@ E_10050fde:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t582 = (GeneratorClone_AllocWithFallback(0x1c0u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t582 = GeneratorClone_AllocWithFallback(0x1c0u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t583 = in_edx;
     eax = t582;
     edx = t583;
@@ -10438,7 +10438,7 @@ E_10050ffa:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t586 = (GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t586 = GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t587 = in_edx;
     eax = t586;
     edx = t587;
@@ -10484,7 +10484,7 @@ E_1005103c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t566 = (GeneratorClone_AllocWithFallback(0x1e0u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t566 = GeneratorClone_AllocWithFallback(0x1e0u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t567 = in_edx;
     eax = t566;
     edx = t567;
@@ -10507,7 +10507,7 @@ E_1005105f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t570 = (GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t570 = GeneratorClone_AllocWithFallback(0x198u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t571 = in_edx;
     eax = t570;
     edx = t571;
@@ -10531,7 +10531,7 @@ E_10051082:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t557 = (GeneratorClone_AllocWithFallback(0x1a8u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t557 = GeneratorClone_AllocWithFallback(0x1a8u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t558 = in_edx;
     eax = t557;
     edx = t558;
@@ -10566,7 +10566,7 @@ E_100510b6:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t549 = (GeneratorClone_AllocWithFallback(0x1bau, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t549 = GeneratorClone_AllocWithFallback(0x1bau, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t550 = in_edx;
     eax = t549;
     edx = t550;
@@ -10589,7 +10589,7 @@ E_100510d9:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t553 = (GeneratorClone_AllocWithFallback(0x1b6u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t553 = GeneratorClone_AllocWithFallback(0x1b6u, loc_11c, edx, &pnx_callee_eax, &pnx_callee_edx);
     t554 = in_edx;
     eax = t553;
     edx = t554;
@@ -10613,7 +10613,7 @@ E_100510fc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t545 = (GeneratorClone_AllocWithFallback(0x1e8u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t545 = GeneratorClone_AllocWithFallback(0x1e8u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t546 = in_edx;
     eax = t545;
     edx = t546;
@@ -10637,7 +10637,7 @@ E_1005111d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t535 = (GeneratorClone_AllocWithFallback(0x1edu, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t535 = GeneratorClone_AllocWithFallback(0x1edu, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t536 = in_edx;
     eax = t535;
     edx = t536;
@@ -10697,7 +10697,7 @@ E_1005115d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t531 = (GeneratorClone_AllocWithFallback(0x1a0u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t531 = GeneratorClone_AllocWithFallback(0x1a0u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t532 = in_edx;
     eax = t531;
     edx = t532;
@@ -10721,7 +10721,7 @@ E_1005117a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t657 = (GeneratorClone_AllocWithFallback(0x194u, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t657 = GeneratorClone_AllocWithFallback(0x194u, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t658 = in_edx;
     eax = t657;
     edx = t658;

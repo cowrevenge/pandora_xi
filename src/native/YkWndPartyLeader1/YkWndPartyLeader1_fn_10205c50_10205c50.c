@@ -5,7 +5,7 @@
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "config_get_value_10193850.h"
 
-void YkWndPartyLeader1_fn_10205c50(struct YkWndPartyLeader1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWndPartyLeader1_fn_10205c50(struct YkWndPartyLeader1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -52,5 +52,6 @@ uint32_t t1;
 ;
     *out_edi = in_edi;
     *out_edx = t7;
-    return;
+    return t6;
+    return 0u;
 }

@@ -168,7 +168,7 @@ E_101eaa10:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t20 = (Mem_AllocDefault(0x3f4u, edx, edx, &pnx_callee_edx), 0u);
+        t20 = Mem_AllocDefault(0x3f4u, edx, edx, &pnx_callee_edx);
         t21 = in_ecx;
         t22 = in_edx;
         if (t20 == 0u)

@@ -2,12 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_SnapHeightToZoneMap_100929d0.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
+#include "VCalibrate2_fn_10181290_10181290.h"
+#include "VCalibrate2_fn_10181300_10181300.h"
 #include "fn_10026e90_10026e90.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 void Acter_SnapHeightToZoneMap(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -81,7 +86,7 @@ L_10092a07: ;
                 *out_eax = t8;
                 *out_edx = t10;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10181300u)(t10, t9, t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+                t11 = (VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t10, t9, t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (XI_GLOBAL(uint32_t, 0x10631f24u)), 0u, edx, 0u, edx, t9, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
                 t12 = machine_edx;
                 if ((uint8_t)t11 != 1u)
                 {
@@ -112,7 +117,7 @@ L_10092a07: ;
                 *out_eax = t4;
                 *out_edx = t3;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10181290u)(t4, t3, t2, 0x42480000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+                t5 = (VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t4, t3, t2, 0x42480000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t3, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
                 t6 = machine_edx;
                 if ((uint8_t)t5 != 1u)
                 {
@@ -136,7 +141,7 @@ L_10092a07: ;
         *out_eax = eax;
         *out_ecx = t14;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t15 = (uint32_t)(uintptr_t)((fn_10026e90(t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx), 0u));
+    t15 = (uint32_t)(uintptr_t)(fn_10026e90(t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx));
         t16 = in_ecx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
         t17 = xi_ld32(self + (160)) + 0x5fcu;
@@ -145,7 +150,7 @@ L_10092a07: ;
         *out_edx = t17;
         t18 = xi_ld32(self + (160));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-        (fn_10026e90(t17, (uint32_t)(uintptr_t)(self + 4u), &pnx_callee_edx), 0u);
+        fn_10026e90(t17, (uint32_t)(uintptr_t)(self + 4u), &pnx_callee_edx);
         t19 = in_ecx;
         t20 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, t18) + (1544), (uint32_t)(0x3f800000u));
@@ -155,17 +160,17 @@ L_10092a07: ;
         *out_eax = t21;
         *out_edx = t20;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-    t22 = (uint32_t)(uintptr_t)((fn_10026e90(t21, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx), 0u));
+    t22 = (uint32_t)(uintptr_t)(fn_10026e90(t21, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx));
         t23 = machine_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
         *out_edx = t23;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-28)));
-    t24 = (uint32_t)(uintptr_t)((CXiControlActor_SetVec4(XI_CAST(unsigned char *, xi_ld32(self + (160))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx), 0u));
+    t24 = (uint32_t)(uintptr_t)(CXiControlActor_SetVec4(XI_CAST(unsigned char *, xi_ld32(self + (160))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx));
         t25 = machine_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
         t26 = xi_ld32(self + (160)) + 0xc4u;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t26));
-        (fn_10026e90(t26, (uint32_t)(uintptr_t)(self + 4u), &pnx_callee_edx), 0u);
+        fn_10026e90(t26, (uint32_t)(uintptr_t)(self + 4u), &pnx_callee_edx);
     }
 L_10092b14: ;
     return;

@@ -3,7 +3,7 @@
 #include "project_world_to_screen_wrapper_100277c0.h"
 #include "project_world_to_screen_100276f0.h"
 
-void project_world_to_screen_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t project_world_to_screen_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -21,5 +21,6 @@ double d3;
     d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)-d3));
     *out_edx = t2;
-    return;
+    return t1;
+    return 0u;
 }

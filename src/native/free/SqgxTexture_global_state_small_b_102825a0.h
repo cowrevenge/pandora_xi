@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqgxTexture_global_state_small_b(float arg_0x4);
+uint32_t SqgxTexture_global_state_small_b(float arg_0x4);

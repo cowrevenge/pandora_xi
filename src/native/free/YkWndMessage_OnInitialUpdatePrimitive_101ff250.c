@@ -2,16 +2,21 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMessage_OnInitialUpdatePrimitive_101ff250.h"
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
+#include "YkWndMessage_YkWndMessage_start_text_input_101fee00.h"
 
-void YkWndMessage_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t YkWndMessage_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -51,14 +56,15 @@ uint32_t t1;
     (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t5), t4, t3, t2, 1u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t6 = in_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    t7 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), 0u, in_edx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t8 = xi_ld32(pnx_sp0 + (-10));
     xi_st16(self + (22), (uint16_t)((uint16_t)(xi_ld32(pnx_sp0 + (-12)) + 2u)));
     xi_st16(self + (24), (uint16_t)((uint16_t)(t8 + 2u)));
-    ((uint32_t (*)(void))(uintptr_t)0x101fee00u)();
+    (YkWndMessage_YkWndMessage_start_text_input((struct YkWndMessage *)(uintptr_t)(uintptr_t)(self), t7, t8 + 2u, t7, t8 + 2u, &pnx_callee_edx), 0u);
     t9 = in_edx;
     t10 = (XI_GLOBAL(uint32_t, 0x1062193cu));
     xi_st8(XI_PTR(unsigned char *, t10) + (76), (uint8_t)(1u));
     *out_edx = t9;
-    return;
+    return t10;
+    return 0u;
 }

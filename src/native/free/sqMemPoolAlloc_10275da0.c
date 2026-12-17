@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10275da0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqMemPoolAlloc_10275da0.h"
+#include "sqMemPoolPrint_10275ce0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqMemPoolAlloc(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -78,7 +79,7 @@ E_10275de5:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
 
-    t1 = (sq_debug_printf(0x103b2c44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103b2c44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = in_edx;
     eax = t1;
@@ -88,7 +89,7 @@ E_10275df0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x10275ce0u)();
+    (sqMemPoolPrint(eax, ecx, edx), 0u);
     t4 = in_edx;
     edx = t4;
 E_10275df8:
@@ -113,7 +114,7 @@ E_10275e0b:
     *out_edx = arg4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t5 = (sq_debug_printf(0x103b2c08u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t5 = sq_debug_printf(0x103b2c08u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = in_edx;
     eax = t5;
@@ -176,7 +177,7 @@ E_10275e8c:
     *out_edx = arg4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    (sq_debug_printf(0x103b2bd0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b2bd0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t11 = in_edx;
     edx = t11;
 E_10275ea2:

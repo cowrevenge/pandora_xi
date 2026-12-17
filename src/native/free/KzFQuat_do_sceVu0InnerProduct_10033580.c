@@ -39,7 +39,7 @@ double d4;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    (sceVu0OuterProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), arg2, t1, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    sceVu0OuterProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), arg2, t1, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t5 = machine_edx;
     d6 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, t1) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t1) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)))) + (double)xi_ldf32(pnx_sp0 + (-8)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d6));

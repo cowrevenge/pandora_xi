@@ -1,0 +1,24 @@
+Pass 230 release: 1,386 units re-rendered so a void unit returns what its vendor adapter takes
+
+The tree the rule applies to. 327 admissible rows were asked; the release's own caller closure carried it to 1,386
+reships across 2 rounds, because promoting a callee to return uint32_t also makes the station declare the register
+inputs it previously omitted, and every caller of a widened callee has to be re-rendered to match. The per-unit gate
+cannot see that, which is why build/rel225.py compiles the WHOLE tree at BOTH arches and re-renders exactly the rows
+the compiler names (the lesson that cost this repo 39 x64 errors in pass 184 and 79 in pass 199).
+
+PROVEN, not believed: baseline x64 21,280 ok / 0 fail, x86 21,280 ok / 0 fail, pointer-width 0; after the release the
+same numbers, VERDICT FIXED POINT after 2 rounds, new failures since baseline 0, frozen failures 0. Units on disk
+21,280 == registry 21,280, 0 orphans, 0 missing, no entry with two .c files. x64 DLL LINKED (30,135 objects).
+
+One row was WITHHELD by rule, not by hand: 1000a1d0. It is named by 10011a00 (Frame_Render), which the station
+refuses to render ('guest plumbing left after rewrite: vendor helper call (not modelled)'), so it could not follow a
+widened callee. The withhold lives inside the rule (voidret_withheld230(), read from PNX_VOIDRET230_WITHHOLD and
+build/voidret_withheld.json) because a withhold that only restores files is re-promoted by the next render - the
+pass-225 lesson. Its unit, header and registry record were restored from HEAD and the restored name / header /
+param count / ret were printed, and the claim is recorded in notes/BLOCKED.csv only after it was re-measured
+(caller still refused, header really back to 4 params, withhold really visible to the station).
+
+Side effect worth stating: units still calling through a raw address fell 5,176 -> 5,052, because re-rendering the
+callers resolved some call sites by name. The promoted rows have NOT been re-judged yet (266 were never judged, 50
+held a fail verdict on the old bytes), so this commit does not claim gold from the rule - the drain, now running on
+8 workers over the stale + never-judged pools, is what converts them, and it will say so in the board.

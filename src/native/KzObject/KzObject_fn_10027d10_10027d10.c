@@ -43,7 +43,7 @@ L_10027d2b: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-76)));
-    t5 = (Matrix_Copy(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_edx), 0u);
+    t5 = Matrix_Copy(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_edx);
     t6 = in_edx;
     *out_edx = t6;
     return;

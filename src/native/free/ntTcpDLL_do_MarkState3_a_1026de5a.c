@@ -4,7 +4,7 @@
 #include "FontGlyphCache_MarkState3_1026db44.h"
 #include "perror_fragment_10316dab.h"
 
-void ntTcpDLL_do_MarkState3_a(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+uint32_t ntTcpDLL_do_MarkState3_a(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
@@ -37,5 +37,6 @@ uint32_t t1;
     t5 = (perror_fragment(0u), 0u);
     t6 = machine_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

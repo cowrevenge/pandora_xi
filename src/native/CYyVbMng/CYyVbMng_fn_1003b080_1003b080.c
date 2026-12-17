@@ -92,7 +92,7 @@ E_1003b080:
 ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-32)));
-    t1 = (Mem_AllocDefault(0x20u, edx, edx, &pnx_callee_edx), 0u);
+    t1 = Mem_AllocDefault(0x20u, edx, edx, &pnx_callee_edx);
     t2 = machine_edx;
     if (t1 == 0u)
     {

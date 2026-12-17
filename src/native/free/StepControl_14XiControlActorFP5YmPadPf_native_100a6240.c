@@ -2184,14 +2184,14 @@ E_100a6ea2:
         xi_st32(pnx_sp0 + (-236), (uint32_t)(t319));
         *out_edx = t319;
         xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-        (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), t319, t319, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), t319, t319, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t320 = machine_edx;
         edx = t320;
 E_100a6eb2:
         xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188));
         xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-        t321 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t321 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
         eax = t321;
 E_100a6ec0:
         *out_eax = eax;
@@ -2373,12 +2373,12 @@ E_100a7008:
     xi_stf32(pnx_sp0 + (-236), (float)((float)(double)(float)d364));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t365 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), cow_f2bits((double)(float)d364), cow_f2bits((double)(float)d364), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t365 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), cow_f2bits((double)(float)d364), cow_f2bits((double)(float)d364), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t365;
 E_100a701f:
     xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188))));
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint32_t)(uintptr_t)(pnx_sp0 + (-188)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint32_t)(uintptr_t)(pnx_sp0 + (-188)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
 E_100a702d:
     t366 = xi_ld32(pnx_sp0 + (-164));
     t367 = xi_ld32(pnx_sp0 + (-172));
@@ -2773,7 +2773,7 @@ E_100a6ce2:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-        t272 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), cow_f2bits(d271), cow_f2bits(d271), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t272 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), cow_f2bits(d271), cow_f2bits(d271), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t273 = machine_edx;
         eax = t272;
         edx = t273;
@@ -2782,7 +2782,7 @@ E_100a6cf9:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-        t274 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), 0x10487f64u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t274 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), 0x10487f64u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
         t275 = machine_edx;
         eax = t274;
         edx = t275;
@@ -2907,7 +2907,7 @@ E_100a6da3:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208));
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188));
         xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-        t295 = (sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), eax, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t295 = sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), eax, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t296 = in_ecx;
         eax = t295;
         ecx = t296;
@@ -2933,7 +2933,7 @@ E_100a6dcf:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-232)));
-        t301 = (sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t301 = sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t302 = machine_edx;
         eax = t301;
         edx = t302;
@@ -3598,7 +3598,7 @@ E_100a74b8:
     *out_eax = t471;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t472 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), t471, t471, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t472 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), t471, t471, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t473 = machine_edx;
     eax = t472;
     edx = t473;
@@ -3606,7 +3606,7 @@ E_100a74c5:
     xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t474 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t474 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-188)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     t475 = in_ecx;
     eax = t474;
     ecx = t475;
@@ -3835,7 +3835,7 @@ E_100a766f:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-        t526 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), cow_f2bits(d525), cow_f2bits(d525), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t526 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), cow_f2bits(d525), cow_f2bits(d525), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t527 = machine_edx;
         eax = t526;
         edx = t527;
@@ -3844,7 +3844,7 @@ E_100a7686:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-        t528 = (KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), 0x10487f64u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t528 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), 0x10487f64u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
         t529 = machine_edx;
         eax = t528;
         edx = t529;

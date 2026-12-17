@@ -34,7 +34,7 @@ uint32_t YmCameraManager_YmCameraManager_call_helper_b(struct YmCameraManager *s
        The callee pops its one stack argument, leaving esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)). */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     *out_esi = (uint32_t)(uintptr_t)(self);
-    (YmCameraManager_CloseUp(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    YmCameraManager_CloseUp(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
 
     /* pop esi */
     *out_esi = entry_esi;

@@ -69,7 +69,7 @@ E_10063b8f:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = (Mem_AllocDefault(0x28u, edx, edx, &pnx_callee_edx), 0u);
+        t1 = Mem_AllocDefault(0x28u, edx, edx, &pnx_callee_edx);
         t2 = machine_edx;
         if (t1 == 0u)
         {

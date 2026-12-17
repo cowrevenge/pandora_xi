@@ -80,7 +80,7 @@ uint32_t eax;
     t11 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t11));
     *out_ebx = arg3;
-    (KO_MapLocation_fn_10009e20(XI_PTRP(struct KO_MapLocation *, self), t11, 0u, t10, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    KO_MapLocation_fn_10009e20(XI_PTRP(struct KO_MapLocation *, self), t11, 0u, t10, edx, &pnx_callee_eax, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));

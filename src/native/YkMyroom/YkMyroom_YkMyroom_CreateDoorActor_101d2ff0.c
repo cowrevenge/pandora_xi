@@ -113,7 +113,7 @@ E_101d305e:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     t11 = (self->field_0x38);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (fn_10026e90(t10, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx), 0u);
+    fn_10026e90(t10, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx);
     xi_st8(XI_PTR(unsigned char *, t11) + (192), (uint8_t)(1u));
     t12 = (self->field_0x4);
     xi_st32(XI_PTR(unsigned char *, t11) + (112), (uint32_t)(t12));

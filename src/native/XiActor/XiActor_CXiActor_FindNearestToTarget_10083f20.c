@@ -201,7 +201,7 @@ E_10083f56:
     xi_st32(pnx_sp0 + (-104), (uint32_t)(t9));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-100)));
-    t10 = (matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t9, t9, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t10 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t9, t9, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t10;
 E_10083f63:
     *out_eax = eax;

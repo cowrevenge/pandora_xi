@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a3b80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqArrayInsert_102a3b80.h"
+#include "Sqgx_in_file_sqArray_f_102a3aa0.h"
 #include "sq_debug_printf_102858b0.h"
 
 void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
@@ -14,7 +15,7 @@ void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_
     uint32_t puVar1;
     int iVar2;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) == (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20))) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a3aa0u)(param_1, (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)));
+        (Sqgx_in_file_sqArray_f(XI_CAST(uint32_t *, param_1), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
       }
       iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28));
       if (iVar2 <= param_2) {
@@ -23,8 +24,8 @@ void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_
         return;
       }
       if (param_2 < 0) {
-        (sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);        ;
-        (sq_debug_printf(0x103bd804u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(272316316u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103bd804u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         return;
       }
       for (; param_2 < iVar2; iVar2 = iVar2 + -1) {

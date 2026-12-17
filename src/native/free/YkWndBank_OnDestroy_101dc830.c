@@ -64,7 +64,7 @@ L_101dc872: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx), 0u);
+    t8 = YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx);
     t9 = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t9;

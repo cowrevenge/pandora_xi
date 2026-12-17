@@ -4,7 +4,7 @@
 #include "SceneRecord_in_file_chasm_b_10273940.h"
 #include "sqMemFree_10276110.h"
 
-void SceneRecord_in_file_chasm(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SceneRecord_in_file_chasm(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -22,7 +22,7 @@ uint32_t t1;
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10273940u)(t1);
+    t2 = (SceneRecord_in_file_chasm_b(t1, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     *out_edx = t4;
@@ -31,5 +31,6 @@ uint32_t t1;
     t6 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

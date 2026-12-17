@@ -141,7 +141,7 @@ E_101d0672:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t9 = (Mem_AllocDefault(0x14u, edx, edx, &pnx_callee_edx), 0u);
+    t9 = Mem_AllocDefault(0x14u, edx, edx, &pnx_callee_edx);
     t10 = machine_edx;
     eax = t9;
     edx = t10;

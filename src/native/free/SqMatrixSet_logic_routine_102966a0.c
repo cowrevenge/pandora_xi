@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrixSet_logic_routine_102966a0.h"
 
-void SqMatrixSet_logic_routine(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+uint32_t SqMatrixSet_logic_routine(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -31,5 +31,6 @@ uint32_t t1;
     t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (32));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t8));
     *out_edx = t7;
-    return;
+    return t8;
+    return 0u;
 }

@@ -346,7 +346,7 @@ E_102a86c2:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
 
-    t22 = (sq_debug_printf(0x103be528u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t22 = sq_debug_printf(0x103be528u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t23 = in_ecx;
     t24 = machine_edx;
     eax = t22;
@@ -361,7 +361,7 @@ E_102a86d3:
         *out_ebx = ebx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
 
-        (sq_debug_printf(0x103be4f0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103be4f0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_102a86e3: ;
     }
     goto L_102a86e6;

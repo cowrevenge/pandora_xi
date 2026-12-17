@@ -131,7 +131,7 @@ E_10257a32:
     {
 E_10257a38:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        (DmsgText_swap_header(XI_CAST(unsigned char *, in_ecx), arg1, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        DmsgText_swap_header(XI_CAST(unsigned char *, in_ecx), arg1, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);
     }
 E_10257a41:
     if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (12)) != 3u)

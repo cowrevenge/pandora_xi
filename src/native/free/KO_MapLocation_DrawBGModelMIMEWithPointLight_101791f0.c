@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101791f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_DrawBGModelMIMEWithPointLight_101791f0.h"
+#include "KO_MapLocation_DrawBGModelMIME_1000cc00.h"
 
-void KO_MapLocation_DrawBGModelMIMEWithPointLight(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KO_MapLocation_DrawBGModelMIMEWithPointLight(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,8 +45,9 @@ uint32_t t1;
     t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (0))) + (340))))(xi_ld32(XI_PTR(unsigned char *, t8) + (0)), t8, t9, 0u);
     t11 = in_edx;
     *out_edx = t11;
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cc00u)(4u, 0u, 0x18u, 0u, 0xcu);
+    t12 = KO_MapLocation_DrawBGModelMIME(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 4u, 0u, 0x18u, 0u, 0xcu, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     t13 = in_edx;
     *out_edx = t13;
-    return;
+    return t12;
+    return 0u;
 }

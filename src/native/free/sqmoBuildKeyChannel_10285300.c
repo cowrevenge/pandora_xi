@@ -112,7 +112,7 @@ E_10285328:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103b7b44u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    (sq_debug_printf(0x103b7b44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b7b44u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_10285335:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = in_esi;

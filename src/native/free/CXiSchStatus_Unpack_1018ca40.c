@@ -15,6 +15,7 @@
 #include "Mem_AllocDefault_1002c890.h"
 #include "Mem_AllocObject_10028640.h"
 #include "XiActor_AddLockStatus_10083300.h"
+#include "YmFreeMem_prefixed_10028700.h"
 
 uint32_t CXiSchStatus_Unpack(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -239,7 +240,7 @@ E_1018ca40:
     *out_ecx = t5;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t7 = (Mem_AllocDefault(0x68u, edx, edx, &pnx_callee_edx), 0u);
+    t7 = Mem_AllocDefault(0x68u, edx, edx, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     if (t7 == 0u)
@@ -643,7 +644,7 @@ E_1018cc6e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t111 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(edi);
+    t111 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, edi), 0u);
     t112 = machine_edx;
     if (xi_ld32(self + (12)) == 0u) goto L_1018cd78;
     eax = t111;
@@ -696,7 +697,7 @@ E_1018ccbd:
     edx = t118;
 E_1018ccd2:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(edi);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, edi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -724,7 +725,7 @@ E_1018ccf5:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t124 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(edi);
+    t124 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, edi), 0u);
     t125 = machine_edx;
     if (xi_ld32(self + (12)) == 0u) goto L_1018cd78;
     eax = t124;
@@ -793,7 +794,7 @@ E_1018cd58:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t133 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(edi);
+    t133 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, edi), 0u);
     t134 = machine_edx;
     if (xi_ld32(self + (12)) != 0u)
     {
@@ -877,7 +878,7 @@ E_1018cdcb:
 L_1018cdd9: ;
 E_1018cdd9:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(edi);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, edi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

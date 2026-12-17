@@ -5,7 +5,7 @@
 #include "Gfx_GetAspectTableB_10002ee0.h"
 #include "camera_manager_set_aspect_scaled_100153a0.h"
 
-void Gfx_ApplyAspectScale(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Gfx_ApplyAspectScale(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,5 +34,6 @@ double d3;
     d7 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
     t8 = (camera_manager_set_aspect_scaled(cow_f2bits((double)(float)d7), cow_f2bits((double)(float)d3), pnx_st, pnx_top, 0u), 0u);
-    return;
+    return t8;
+    return 0u;
 }

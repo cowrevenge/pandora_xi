@@ -3,7 +3,7 @@
 #include "DmsgText_SwapEndianPair_102573e0.h"
 #include "ByteSwap_ByteSwap32_1000d150.h"
 
-void DmsgText_SwapEndianPair(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t DmsgText_SwapEndianPair(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -25,5 +25,6 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t5 = (ByteSwap_ByteSwap32(t4, &pnx_callee_eax), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t5));
-    return;
+    return t5;
+    return 0u;
 }

@@ -25,7 +25,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-4)));
-    (KO_MapLocation_fn_10009f20(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    KO_MapLocation_fn_10009f20(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t1 = in_edx;
     *out_edx = t1;
     return;

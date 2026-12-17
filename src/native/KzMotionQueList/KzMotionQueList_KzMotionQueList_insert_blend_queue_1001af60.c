@@ -11,8 +11,6 @@ void KzMotionQueList_KzMotionQueList_insert_blend_queue(struct KzMotionQueList *
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -58,7 +56,7 @@ double d10;
         t2 = in_ecx;
         t3 = machine_edx;
         *out_edx = t3;
-        t4 = (Mem_AllocDefault(0x80u, edx, edx, &pnx_callee_edx), 0u);
+        t4 = Mem_AllocDefault(0x80u, edx, edx, &pnx_callee_edx);
         t5 = machine_edx;
         if (t1 != 0u)
         {
@@ -162,7 +160,7 @@ L_1001b033: ;
         {
             t20 = arg_0x18;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t20, 0u, t20, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t20, 0u, t20, pnx_st, pnx_top, 0u), 0u);
         }
     }
 L_1001b0a2: ;

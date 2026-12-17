@@ -79,7 +79,7 @@ uint32_t eax;
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t4 = (sq_debug_printf(0x103bf624u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t4 = sq_debug_printf(0x103bf624u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     if ((int32_t)arg2 < 1)
@@ -110,7 +110,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-72)));
-        t9 = (sq_debug_printf(0x103bf614u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t9 = sq_debug_printf(0x103bf614u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t10 = in_ecx;
         t11 = machine_edx;
         if ((int32_t)arg2 < 2)
@@ -150,7 +150,7 @@ uint32_t eax;
         *out_ecx = t17;
         *out_edx = t16;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-        t18 = (sq_debug_printf(0x103bf604u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t18 = sq_debug_printf(0x103bf604u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t19 = in_ecx;
         t20 = machine_edx;
         if ((int32_t)arg2 < 2)
@@ -192,7 +192,7 @@ uint32_t eax;
         *out_ecx = t26;
         *out_edx = t27;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-        t28 = (sq_debug_printf(0x103bf5f4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t28 = sq_debug_printf(0x103bf5f4u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t29 = in_ecx;
         t30 = machine_edx;
         if ((int32_t)arg2 < 2)
@@ -233,7 +233,7 @@ uint32_t eax;
         *out_ebx = arg2;
         *out_edx = t35;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-260)));
-        t36 = (sq_debug_printf(0x103bf5e0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t36 = sq_debug_printf(0x103bf5e0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t37 = machine_edx;
         if ((int32_t)arg2 < 2)
         {

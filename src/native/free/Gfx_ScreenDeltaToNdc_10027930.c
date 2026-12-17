@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_ScreenDeltaToNdc_10027930.h"
 
-void Gfx_ScreenDeltaToNdc(uint32_t arg1, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t Gfx_ScreenDeltaToNdc(uint32_t arg1, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,5 +29,6 @@ double d5;
     d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032a3f0u)) / (double)(int32_t)arg_0x8) * (double)xi_ldf32(XI_PTR(unsigned char *, t4) + (4)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d6));
     *out_edx = t3;
-    return;
+    return t4;
+    return 0u;
 }

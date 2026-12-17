@@ -2,10 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMenuStar_OnDrawPrimitive_101ebc20.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 
-void YkWndFriendMenuStar_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWndFriendMenuStar_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -30,9 +36,10 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(8u));
     *out_eax = 8u;
     *out_edx = 0x18u;
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(8u, 0x18u, 0x80808080u, 0u, 0u);
+    t2 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(self + (24))), 8u, 0x18u, 0x80808080u, 0u, 0u, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (24))), in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t3 = in_edx;
     *out_edi = in_edi;
     *out_edx = t3;
-    return;
+    return t2;
+    return 0u;
 }

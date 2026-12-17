@@ -47,11 +47,11 @@ L_102a996b: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-    (sq_debug_printf(0x103b379cu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103b379cu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t1 = in_ecx;
     t2 = machine_edx;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1 + arg2 * 4u + 0x18u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    (sq_debug_printf(0x103be8c0u, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103be8c0u, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return;
 }

@@ -4,7 +4,7 @@
 #include "Font_QueueText_100384b0.h"
 #include "fn_10312031_10312031.h"
 
-void debug_print_value(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t debug_print_value(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -52,5 +52,6 @@ double d5;
     t8 = (Font_QueueText((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x440c0000u, 0u, 0u, 0u), 0u);
     t9 = in_edx;
     *out_edx = t9;
-    return;
+    return t8;
+    return 0u;
 }

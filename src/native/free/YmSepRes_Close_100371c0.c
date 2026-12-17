@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100371c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSepRes_Close_100371c0.h"
+#include "SoundVolume_CreateSoundElem_10037020.h"
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
@@ -61,7 +62,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-24)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10037020u)(t5, 0u, 0u, 0u, 0x42800000u, 0u, 0u, 0x7fu);
+    t7 = (uint32_t)(uintptr_t)((SoundVolume_CreateSoundElem((uint32_t)(uintptr_t)(self), XI_CAST(uint32_t *, t5), 0u, 0u, 0u, 0x42800000u, 0u, 0u, 0x7fu, eax, (uint32_t)(uintptr_t)(self), 0u, edx, 0u), 0u));
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x42800000u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
@@ -95,7 +96,7 @@ L_10037263: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t15 = (uint32_t)(uintptr_t)((SoundVolume_SetVolumeScalar((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x40u, 0x7fu, 0x40u, &pnx_callee_edx), 0u));
+    t15 = (uint32_t)(uintptr_t)(SoundVolume_SetVolumeScalar((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x40u, 0x7fu, 0x40u, &pnx_callee_edx));
     t16 = machine_edx;
     *out_edx = t16;
     return;

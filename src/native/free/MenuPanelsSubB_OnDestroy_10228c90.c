@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10228c90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubB_OnDestroy_10228c90.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 
-void MenuPanelsSubB_OnDestroy(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MenuPanelsSubB_OnDestroy(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[308];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -367,8 +368,9 @@ uint32_t t1;
     *out_edx = t83;
     t85 = xi_ld32(self + (48));
     xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-172)));
-    t86 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t84, 2u);
+    t86 = (CTkHelp_SetHelpString(0u, (XI_GLOBAL(uint32_t, 0x105781f8u)), 0u), 0u);
     t87 = machine_edx;
     *out_edx = t87;
-    return;
+    return t86;
+    return 0u;
 }

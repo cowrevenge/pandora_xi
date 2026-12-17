@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KO_MapLocation_fn_10009d20(struct KO_MapLocation *self, uint32_t *out_eax);
+uint32_t KO_MapLocation_fn_10009d20(struct KO_MapLocation *self, uint32_t *out_eax);

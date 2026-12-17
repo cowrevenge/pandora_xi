@@ -5,6 +5,7 @@
 #include "KaMenuMagicGetRecastTime_1022b2f0.h"
 #include "MenuPanels_FindRecordIdByText_10222e20.h"
 #include "MenuPanels_FindTableIdByText_1022b430.h"
+#include "MenuPanels_GetSlotInfo_10222c90.h"
 #include "fn_10312031_10312031.h"
 
 uint32_t cmdf_COM_RECAST(uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -103,7 +104,7 @@ uint32_t eax;
     t11 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))), 0x10357f90u, t10, eax, in_ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
-    (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), &pnx_callee_eax), 0u);
+    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     t12 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-520));
     *out_edx = t12;
@@ -141,7 +142,7 @@ L_1007bc8a: ;
     xi_st32(pnx_sp0 + (-528), (uint32_t)(eax));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516));
     xi_st32(pnx_sp0 + (492), xi_ld32(pnx_sp0 + (-520)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10222c90u)(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)));
+    t18 = (MenuPanels_GetSlotInfo(eax, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516))), eax, ecx, edx, &pnx_callee_eax), 0u);
     t19 = machine_edx;
     if ((int32_t)t18 < 0)
     {
@@ -188,7 +189,7 @@ L_1007bc8a: ;
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     *out_edx = t24;
-    (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), &pnx_callee_eax), 0u);
+    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     t25 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-520));
     *out_edx = t25;
@@ -211,7 +212,7 @@ L_1007bd23: ;
     xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     *out_edx = t28;
     xi_st32(pnx_sp0 + (512), xi_ld32(pnx_sp0 + (-520)));
-    (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), &pnx_callee_eax), 0u);
+    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     t29 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-520));
     *out_edx = t29;

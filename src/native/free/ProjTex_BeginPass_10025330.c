@@ -107,7 +107,7 @@ L_10025358: ;
     *out_eax = t11;
     t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t11) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, t11) + (0)), t11, 0u, 0xeu, 1u);
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg3));
-    (Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg3, &pnx_callee_edx), 0u);
+    Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg3, &pnx_callee_edx);
     if (((XI_GLOBAL(uint32_t, 0x10456e50u)) & 0xff000000u) != 0x80000000u)
     {
         xi_st32(pnx_sp0 + (-72), (uint32_t)(1u));

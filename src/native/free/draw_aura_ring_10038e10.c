@@ -580,7 +580,7 @@ E_100392c4:
     *out_eax = t63;
     *out_edx = t62;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t64 = (KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t63, t62, t61, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t64 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t63, t62, t61, edx, &pnx_callee_eax, &pnx_callee_edx);
     t65 = machine_edx;
     eax = t64;
     edx = t65;

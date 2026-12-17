@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndPartyLeader1_fn_10205c10(struct YkWndPartyLeader1 *self, uint32_t *out_edx);
+uint32_t YkWndPartyLeader1_fn_10205c10(struct YkWndPartyLeader1 *self, uint32_t *out_edx);

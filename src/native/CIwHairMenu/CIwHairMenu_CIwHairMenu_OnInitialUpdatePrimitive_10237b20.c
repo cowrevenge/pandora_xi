@@ -5,7 +5,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuMng_fn_101602f0_101602f0.h"
 
-void CIwHairMenu_CIwHairMenu_OnInitialUpdatePrimitive(struct CIwHairMenu *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CIwHairMenu_CIwHairMenu_OnInitialUpdatePrimitive(struct CIwHairMenu *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -66,5 +66,6 @@ uint32_t t1;
     t10 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, (self->field_0x8)), t9, t8, t7, in_ebp, in_ebx, (uint32_t)(uintptr_t)((self->field_0x8)), in_edi, in_edx, in_esi, t7, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t11 = in_edx;
     *out_edx = t11;
-    return;
+    return t10;
+    return 0u;
 }

@@ -5,7 +5,7 @@
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_do_GetItemDataMenber_102344d0.h"
 
-void menu_do_GetTableEntry(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_do_GetTableEntry(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -29,5 +29,6 @@ uint32_t t1;
     t4 = (menu_do_GetItemDataMenber(XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, 0u, 0u, &pnx_callee_edx), 0u);
     t5 = machine_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

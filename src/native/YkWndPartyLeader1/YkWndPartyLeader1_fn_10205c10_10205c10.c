@@ -3,7 +3,7 @@
 #include "YkWndPartyLeader1_fn_10205c10_10205c10.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndPartyLeader1_fn_10205c10(struct YkWndPartyLeader1 *self, uint32_t *out_edx)
+uint32_t YkWndPartyLeader1_fn_10205c10(struct YkWndPartyLeader1 *self, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -22,5 +22,6 @@ uint32_t t1;
 ;
     xi_st8(XI_PTR(unsigned char *, t4) + (134), (uint8_t)(0u));
     *out_edx = t4;
-    return;
+    return t3;
+    return 0u;
 }

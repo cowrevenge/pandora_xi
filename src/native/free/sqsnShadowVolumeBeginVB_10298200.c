@@ -55,7 +55,7 @@ uint32_t eax;
         edx = t6;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (sq_debug_printf(0x103bbc54u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103bbc54u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t7 = in_edx;
         edx = t7;
     }
@@ -73,7 +73,7 @@ uint32_t eax;
         ecx = t11;
         edx = t12;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (sq_debug_printf(0x103bbc38u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        sq_debug_printf(0x103bbc38u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     }
     t13 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x140u;
     t14 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (316));

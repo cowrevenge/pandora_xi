@@ -4,7 +4,7 @@
 #include "ByteSwap_ByteSwap32_1000d150.h"
 #include "ByteSwap_Swap16_1000d100.h"
 
-void DmsgText_swap_header(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t DmsgText_swap_header(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -139,5 +139,6 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
     t44 = (ByteSwap_Swap16(t43, &pnx_callee_eax), 0u);
     xi_st16(XI_PTR(unsigned char *, arg1) + (50), (uint16_t)((uint16_t)t44));
-    return;
+    return t44;
+    return 0u;
 }

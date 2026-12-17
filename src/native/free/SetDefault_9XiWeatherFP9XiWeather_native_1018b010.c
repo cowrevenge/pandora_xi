@@ -93,11 +93,11 @@ uint32_t eax;
     *out_edx = t14;
     t15 = (XI_GLOBAL(uint32_t, 0x1065ca94u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-    t16 = (camera_manager_set_far_clip(t15), 0u);
+    t16 = camera_manager_set_far_clip(t15);
     t17 = machine_edx;
     *out_edx = t17;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t18 = (camera_manager_set_near_clip((XI_GLOBAL(uint32_t, 0x1065ca98u))), 0u);
+    t18 = camera_manager_set_near_clip((XI_GLOBAL(uint32_t, 0x1065ca98u)));
     t19 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) == 0u)
     {
@@ -157,7 +157,7 @@ L_1018b0a3: ;
     *out_ecx = t30;
     *out_edx = t31;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-    t32 = (camera_manager_set_far_clip(0x43000000u), 0u);
+    t32 = camera_manager_set_far_clip(0x43000000u);
     t33 = in_ecx;
     t34 = machine_edx;
     arg_0x4 = (uint32_t)(0x43000000u);

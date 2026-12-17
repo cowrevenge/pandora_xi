@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void camera_manager_set_far_clip(float arg_0x4);
+uint32_t camera_manager_set_far_clip(float arg_0x4);

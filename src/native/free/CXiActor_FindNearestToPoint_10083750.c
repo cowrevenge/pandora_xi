@@ -23,8 +23,6 @@ uint32_t CXiActor_FindNearestToPoint(uint32_t pnx_entry, unsigned char *self, ui
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[228];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 188;
@@ -157,7 +155,7 @@ E_10083760:
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t12));
     *out_edx = t13;
-    t14 = (Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t12, &pnx_callee_edx), 0u);
+    t14 = Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t12, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = machine_edx;
     *out_edx = t16;
@@ -165,7 +163,7 @@ E_10083760:
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t17));
     *out_edx = t18;
-    t19 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t17, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t19 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t17, ebx, edi, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t20 = in_ecx;
     t21 = machine_edx;
     xi_st32(pnx_sp0 + (-116), (uint32_t)(0u));
@@ -208,7 +206,7 @@ E_100837de:
         *out_eax = t27;
         *out_edx = arg2;
         xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-136)));
-        t28 = CXiActor_ComputeDrawState(0u, esi, t27, arg2, arg3, ebx, in_ebp, ebx, ecx, edi, edx, esi, in_fswx, in_ebp, edi, edx, esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        t28 = CXiActor_ComputeDrawState(0u, esi, t27, arg2, arg3, ebx, in_ebp, ebx, ecx, edi, edx, esi, in_fswx, in_ebp, edi, edx, esi, esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t29 = machine_edx;
         if ((uint8_t)t28 == 0u)
         {

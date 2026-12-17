@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaMenuMount_bit_math_small(uint32_t *out_edx);
+uint32_t KaMenuMount_bit_math_small(uint32_t *out_edx);

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void friend_global_state_small_a(uint32_t arg1);
+uint32_t friend_global_state_small_a(uint32_t arg1);

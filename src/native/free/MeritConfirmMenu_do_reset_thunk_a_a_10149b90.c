@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MeritConfirmMenu_do_reset_thunk_a_a_10149b90.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkMenuResource_do_RecvEquipList_10160fb0.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
 #include "XiStrSnprintfStr_10153180.h"
 #include "YkWndListItem_do_reset_thunk_a_10161070.h"
@@ -11,6 +12,7 @@ void MeritConfirmMenu_do_reset_thunk_a_a(uint32_t pnx_entry, uint32_t arg1, uint
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -60,7 +62,7 @@ E_10149b9e:
         t4 = machine_edx;
         *out_edi = t3;
         *out_edx = t4;
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10160fb0u)(arg1);
+        t5 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, arg1), arg1, 0u, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
         t6 = machine_edx;
         if (t5 == 0u)
         {
@@ -78,7 +80,7 @@ E_10149bcc:
 E_10149bd0:
                 t7 = xi_ld8(XI_PTR(unsigned char *, eax) + (2));
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-                (XiStrSnprintfStr(0x105782e0u, 0x100u, 0xau, 0x50u, 1u, edx, &pnx_callee_edx), 0u);
+                XiStrSnprintfStr(0x105782e0u, 0x100u, 0xau, 0x50u, 1u, eax, 0u, 0u, edi, edx, 0u, &pnx_callee_edx);
                 t8 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578438u))) + (8));
                 t9 = (XI_GLOBAL(uint32_t, 0x10578438u));
                 xi_st8(XI_PTR(unsigned char *, t9) + (58), (uint8_t)(0u));

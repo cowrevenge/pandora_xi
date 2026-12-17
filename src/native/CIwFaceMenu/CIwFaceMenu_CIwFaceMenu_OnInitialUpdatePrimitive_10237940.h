@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CIwFaceMenu_CIwFaceMenu_OnInitialUpdatePrimitive(struct CIwFaceMenu *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t CIwFaceMenu_CIwFaceMenu_OnInitialUpdatePrimitive(struct CIwFaceMenu *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx);

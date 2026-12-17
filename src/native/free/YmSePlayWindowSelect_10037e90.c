@@ -66,7 +66,7 @@ L_10037ec6: ;
         t8 = machine_edx;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t7));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x40u));
-        t9 = (SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), 0x40u, t7, 0x40u, &pnx_callee_edx), 0u);
+        t9 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), 0x40u, t7, 0x40u, &pnx_callee_edx);
         eax = t9;
     }
 L_10037ee7: ;

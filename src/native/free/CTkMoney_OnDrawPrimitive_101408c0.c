@@ -45,7 +45,7 @@ uint32_t eax;
         *out_eax = t6;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t7 = (CTkMoney_DrawMoneyStringRA(t6, t5, t4, 1u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
+        t7 = CTkMoney_DrawMoneyStringRA(t6, t5, t4, 1u, eax, 0u, 0u, ecx, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx);
         t8 = machine_edx;
         eax = t7;
         edx = t8;

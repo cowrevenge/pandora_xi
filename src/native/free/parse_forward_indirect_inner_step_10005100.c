@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "parse_forward_indirect_inner_step_10005100.h"
 
-void parse_forward_indirect_inner_step(uint32_t *out_edx)
+uint32_t parse_forward_indirect_inner_step(uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -20,5 +20,6 @@ uint32_t t1;
     XI_GLOBAL(uint32_t, 0x10455b1cu) = (uint32_t)(t3);
 ;
     *out_edx = t2;
-    return;
+    return t3;
+    return 0u;
 }

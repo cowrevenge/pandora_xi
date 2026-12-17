@@ -80,7 +80,7 @@ double d5;
                             t7 = machine_edx;
                             xi_st32(pnx_sp0 + (-8), (uint32_t)(t6));
                             xi_st32(pnx_sp0 + (-12), (uint32_t)(0x40u));
-                            t8 = (SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), 0x40u, t6, 0x40u, &pnx_callee_edx), 0u);
+                            t8 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), 0x40u, t6, 0x40u, &pnx_callee_edx);
                             eax = t8;
                         }
                     }

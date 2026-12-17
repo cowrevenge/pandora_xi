@@ -869,7 +869,7 @@ E_100dab0f:
     *out_ebx = 0x65u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t45 = (StAvatarInfo_SendBytePairKind0(t44, 2u, t44, 0u, &pnx_callee_eax), 0u);
+    t45 = StAvatarInfo_SendBytePairKind0(t44, 2u, t44, 0u, &pnx_callee_eax);
     t46 = in_ecx;
     t47 = machine_edx;
     *out_ebx = 0x65u;
@@ -893,7 +893,7 @@ E_100dab3b:
     *out_ebx = 0x65u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t39 = (StAvatarInfo_SendBytePairKind0(ecx, 7u, t38, 0u, &pnx_callee_eax), 0u);
+    t39 = StAvatarInfo_SendBytePairKind0(ecx, 7u, t38, 0u, &pnx_callee_eax);
     t40 = in_ecx;
     t41 = machine_edx;
     *out_ebx = 0x65u;

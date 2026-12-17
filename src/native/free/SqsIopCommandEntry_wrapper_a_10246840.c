@@ -4,7 +4,7 @@
 #include "SqsIopCommandEntry_1024c080.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SqsIopCommandEntry_wrapper_a(uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t SqsIopCommandEntry_wrapper_a(uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -29,5 +29,6 @@ double d1;
     t4 = SqsIopCommandEntry(0u, 0xcu, t2, 0u, 0u, 0u, 0u, 0u, 0u, in_df, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t5 = machine_edx;
     *out_edx = t5;
-    return;
+    return t4;
+    return 0u;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Matrix_Copy(unsigned char *self, uint32_t arg1, uint32_t *out_edx);
+uint32_t Matrix_Copy(unsigned char *self, uint32_t arg1, uint32_t *out_edx);

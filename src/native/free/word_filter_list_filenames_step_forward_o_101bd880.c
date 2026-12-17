@@ -377,7 +377,7 @@ L_101be00d: ;
 E_101be00d:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16140), xi_ld32(pnx_sp0 + (-16148)));
-    t82 = (CTkMsgWinData_AddErrorString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16112)), &pnx_callee_eax), 0u);
+    t82 = CTkMsgWinData_AddErrorString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16112)), 0u, cf, 0u, eax, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     eax = t82;
 E_101be018:
     *out_ebx = in_ebx;

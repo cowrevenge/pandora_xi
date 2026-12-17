@@ -26,7 +26,7 @@ void screenshot_write_jpeg(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, u
     uVar2 = 0;
       uVar3 = (Camera_GetWord10(&pnx_callee_eax), 0u);
       uVar4 = (Camera_GetWord12(&pnx_callee_eax), 0u);
-      this = (uint32_t)(Mem_AllocDefault(3324u, 0u, 0u, &pnx_callee_edx), 0u);
+      this = (uint32_t)Mem_AllocDefault(3324u, 0u, 0u, &pnx_callee_edx);
       if (this != (uint32_t)0x0) {
         iVar5 = (YkJpeg_YkJpeg_ctor(this, 0u, 0u, &pnx_callee_eax), 0u);
         if (iVar5 != 0) {

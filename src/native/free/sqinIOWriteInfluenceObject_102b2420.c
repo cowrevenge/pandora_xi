@@ -101,7 +101,7 @@ E_102b2433:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-188), xi_ld32(pnx_sp0 + (-116)));
-    t1 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -110,7 +110,7 @@ E_102b2433:
 E_102b2447:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0x103bebacu));
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-120)));
-    (sq_debug_printf(0x103bebacu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    sq_debug_printf(0x103bebacu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_102b2451:
     *out_ebx = xi_ld32(pnx_sp0 + (-104));
     *out_esi = xi_ld32(pnx_sp0 + (-108));

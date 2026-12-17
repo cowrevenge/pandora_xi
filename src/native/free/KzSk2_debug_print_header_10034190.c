@@ -4,7 +4,7 @@
 #include "Font_QueueText_100384b0.h"
 #include "free_snprintf_10313507_10313507.h"
 
-void KzSk2_debug_print_header(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KzSk2_debug_print_header(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[1152];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -62,5 +62,6 @@ double d3;
     t9 = (Font_QueueText((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), arg1, cow_f2bits(d8), 0u, 0u), 0u);
     t10 = in_edx;
     *out_edx = t10;
-    return;
+    return t9;
+    return 0u;
 }

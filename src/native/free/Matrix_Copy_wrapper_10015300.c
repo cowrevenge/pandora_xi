@@ -10,7 +10,7 @@ void Matrix_Copy_wrapper(uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (Matrix_Copy(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x104568fcu)) + 0x1d4, &pnx_callee_edx), 0u);
+    Matrix_Copy(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x104568fcu)) + 0x1d4, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

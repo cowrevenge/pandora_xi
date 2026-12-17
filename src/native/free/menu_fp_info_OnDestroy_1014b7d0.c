@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_fp_info_OnDestroy_1014b7d0.h"
 #include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
+#include "CTkMenuMng_AddResourceHelp_101616d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void menu_fp_info_OnDestroy(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t menu_fp_info_OnDestroy(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
     uint32_t t2;
@@ -17,11 +19,12 @@ uint32_t t1;
     *out_edx = in_edx;
     t1 = (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(0u, 0u), 0u);
     t2 = machine_edx;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101616d0u)();
+    t3 = (CTkMenuMng_AddResourceHelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578448u))), (XI_GLOBAL(uint32_t, 0x10578448u)), t2, t2, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371a24u, 0u, 0u, &pnx_callee_edx), 0u);
     t6 = machine_edx;
     *out_edx = t6;
-    return;
+    return t5;
+    return 0u;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Mat4x4_Transpose(uint32_t arg1, uint32_t arg2, uint32_t *out_edx);
+uint32_t Mat4x4_Transpose(uint32_t arg1, uint32_t arg2, uint32_t *out_edx);

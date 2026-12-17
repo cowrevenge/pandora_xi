@@ -3,14 +3,18 @@
 #include "FsShortcutConfigMenu_OnDrawPrimitive_1019dac0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
+#include "FsGameConfigMenu_do_DrawButtonShape_10196b80.h"
 #include "FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate_1019df40.h"
 #include "aspect_ratio_label_4_3_10002f00.h"
+#include "draw_string_101c9780.h"
 
-void FsShortcutConfigMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsShortcutConfigMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -54,7 +58,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
     *out_edx = t4;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(1u, t4, t1, t3, 0x64u);
+    (FsGameConfigMenu_do_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, t4, t1, t3, 0x64u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(5u));
     t6 = xi_ld32(self + (64));
@@ -65,7 +69,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(4u));
     *out_edx = t8;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(4u, t8, t7, t6, 5u);
+    (FsGameConfigMenu_do_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)(self), 4u, t8, t7, t6, 5u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t9 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
@@ -89,7 +93,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t16));
     *out_eax = t16;
     *out_edx = t15;
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9780u)(t16, t15, t13);
+    t17 = (draw_string(t16, t15, t13, 0u, 0u, 0u), 0u);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(3u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(2u));
@@ -103,5 +107,6 @@ uint32_t t1;
     t22 = (uint32_t)(uintptr_t)((FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t21, 0u, 0u, &pnx_callee_edi), 0u));
     t23 = machine_edx;
     *out_edx = t23;
-    return;
+    return t22;
+    return 0u;
 }

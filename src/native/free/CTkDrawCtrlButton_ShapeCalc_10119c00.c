@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10119c00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawCtrlButton_ShapeCalc_10119c00.h"
+#include "CTkDrawCtrlButton_SetMenuCtrlID_10119970.h"
 #include "CTkDrawCtrlButton_fn_10119bc0_10119bc0.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
 #include "ShapeMng_FindShape_10120450.h"
@@ -136,7 +137,7 @@ E_10119c2e:
 E_10119c33:
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-56)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10119970u)(loc_3c);
+                (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, loc_3c), loc_3c, edx, &pnx_callee_edx), 0u);
                 t1 = machine_edx;
                 edx = t1;
             }
@@ -186,7 +187,7 @@ E_10119c65:
                 xi_st16(self + (40), (uint16_t)(0u));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10119970u)(0u);
+                (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, 0u), 0u, edx, &pnx_callee_edx), 0u);
                 t6 = machine_edx;
                 edx = t6;
                 loc_2c = xi_ld32(pnx_sp0 + (-44));
@@ -334,7 +335,7 @@ E_10119d56:
             xi_st32(pnx_sp0 + (-64), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u);
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t19 = (uint32_t)(uintptr_t)((CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
+    t19 = (uint32_t)(uintptr_t)(CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
             eax = t19;
             loc_2c = xi_ld32(pnx_sp0 + (-44));
             loc_30 = xi_ld32(pnx_sp0 + (-48));

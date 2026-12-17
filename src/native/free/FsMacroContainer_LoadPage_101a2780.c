@@ -3,11 +3,18 @@
 #include "FsMacroContainer_LoadPage_101a2780.h"
 #include "FsMacroContainer_fn_101a2610_101a2610.h"
 #include "FsUserData_dtor_101b9a00.h"
+#include "FsUserData_load_101b9bc0.h"
 #include "TextInputFiles_DatEntryCtor_101b9880.h"
 
-void FsMacroContainer_LoadPage(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsMacroContainer_LoadPage(uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[452];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 412;
@@ -39,11 +46,12 @@ uint32_t t1;
     t3 = in_edx;
     xi_st32(pnx_sp0 + (-356), (uint32_t)(0u));
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b9bc0u)(0u);
+    t4 = FsUserData_load(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288))), 0u, in_af, in_cf, in_df, in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288)), in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t5 = in_edx;
     *out_edx = t5;
     t6 = (FsUserData_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288)))), 0u);
     t7 = in_edx;
     *out_edx = t7;
-    return;
+    return t6;
+    return 0u;
 }

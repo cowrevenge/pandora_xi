@@ -24,7 +24,7 @@ void CXiAtelActor_ConstructAtelSubObject_step_free_buffer(uint32_t param_1, uint
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_edi);
         xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
       }
-      iVar1 = (Mem_AllocDefault(104u, 0u, 0u, &pnx_callee_edx), 0u);
+      iVar1 = Mem_AllocDefault(104u, 0u, 0u, &pnx_callee_edx);
       if (iVar1 == 0) {
         uVar2 = 0;
       }

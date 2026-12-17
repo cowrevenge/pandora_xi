@@ -68,7 +68,7 @@ E_1014b5bd:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-                t8 = (XiStrSnprintfStr(0x105782e0u, 0x100u, 0xau, 0x74u, 1u, edx, &pnx_callee_edx), 0u);
+                t8 = XiStrSnprintfStr(0x105782e0u, 0x100u, 0xau, 0x74u, 1u, eax, 0u, 0u, edi, edx, 0u, &pnx_callee_edx);
                 t9 = machine_edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
                 menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10578438u))), 0x1014b610u, arg1, 0x105782e0u, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);

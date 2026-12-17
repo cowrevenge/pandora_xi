@@ -455,7 +455,7 @@ E_101cdc3e:
                             xi_stf32(pnx_sp0 + (-12), (float)((float)(double)(float)d58));
                             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
                             *out_edx = t60;
-                            t61 = (fn_10026e90(t59, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx), 0u);
+                            t61 = fn_10026e90(t59, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx);
                             t62 = machine_edx;
                             *out_edx = t62;
                             t63 = xi_ld32(self + (100));
@@ -465,7 +465,7 @@ E_101cdc3e:
                             xi_st32(pnx_sp0 + (-36), (uint32_t)(t64 + 0x44u));
                             xi_st32(pnx_sp0 + (-40), (uint32_t)(t63 + 0x44u));
                             *out_eax = t64 + 0x44u;
-                            t67 = (fn_10026e90(t63 + 0x44u, t64 + 0x44u, &pnx_callee_edx), 0u);
+                            t67 = fn_10026e90(t63 + 0x44u, t64 + 0x44u, &pnx_callee_edx);
                             d68 = (double)xi_ldf32(XI_PTR(unsigned char *, t63) + (68));
                             if ((xi_fsw(d68, (double)(XI_GLOBAL(float, 0x10337e24u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
                             {

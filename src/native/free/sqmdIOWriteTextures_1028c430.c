@@ -141,7 +141,7 @@ E_1028c4c5:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-                    t18 = (sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                    t18 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t19 = in_ecx;
                     t20 = machine_edx;
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
@@ -150,7 +150,7 @@ E_1028c4c5:
                     *out_ecx = t19;
                     *out_edx = t20;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-                    (sq_debug_printf(0x103b9b38u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                    sq_debug_printf(0x103b9b38u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t21 = in_ecx;
                     t22 = machine_edx;
                     xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));

@@ -588,7 +588,7 @@ E_1002af70:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-        t48 = (Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-176)), edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t48 = Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-176)), edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
         t49 = machine_edx;
         eax = t48;
         edx = t49;

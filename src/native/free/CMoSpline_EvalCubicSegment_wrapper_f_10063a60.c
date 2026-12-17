@@ -3,7 +3,7 @@
 #include "CMoSpline_EvalCubicSegment_wrapper_f_10063a60.h"
 #include "CMoSpline_EvalCubicSegment_10063890.h"
 
-void CMoSpline_EvalCubicSegment_wrapper_f(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t CMoSpline_EvalCubicSegment_wrapper_f(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -38,5 +38,6 @@ double d11;
     d11 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(XI_PTR(unsigned char *, arg2) + (8), (float)((float)d11));
     *out_edx = t10;
-    return;
+    return t9;
+    return 0u;
 }

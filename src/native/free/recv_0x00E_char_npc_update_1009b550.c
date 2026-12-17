@@ -525,7 +525,7 @@ E_1009b598:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
-        t4 = (Mem_AllocDefault(0x2acu, edx, edx, &pnx_callee_edx), 0u);
+        t4 = Mem_AllocDefault(0x2acu, edx, edx, &pnx_callee_edx);
         t5 = machine_edx;
         if (t4 == 0u)
         {

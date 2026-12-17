@@ -3561,7 +3561,7 @@ E_10165bdf:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t417 = (TargetMenu_LoadTable(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578768u))), eax, (XI_GLOBAL(uint32_t, 0x10578768u)), edi, edx, esi, edx, &pnx_callee_edx), 0u);
+    t417 = TargetMenu_LoadTable(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578768u))), eax, (XI_GLOBAL(uint32_t, 0x10578768u)), edi, edx, esi, edx, &pnx_callee_edx);
     t418 = machine_edx;
     eax = t417;
     edx = t418;
