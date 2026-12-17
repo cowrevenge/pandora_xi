@@ -4865,6 +4865,11 @@ def adopt_hand_model(entry, txt, registry=None):
 # ret=void, the adapter writes `const uint32_t r = cow_fn_<e>(g)` and hands r to rt_return), and the harness
 # compares eax. Only a straight-line body is promoted, so the returned local is unconditionally assigned.
 VOIDRET230 = (os.environ.get('PNX_VOIDRET230') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+# PASS 231: a bridge call hands the callee the register values the bridge site names. The bridge carries ecx/edx/eax
+# and this file already reads them for the POSITIONAL parameters (:8072); the filler that supplies the callee's
+# declared `in_<reg>` parameters was never given them, so those positions fell back to a typed zero. The direct call
+# path has always passed regvals (:7462). See build/patch_bridgereg231.py for the measurement.
+BRIDGEREGS231 = (os.environ.get('PNX_BRIDGEREGS231') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
 _VOIDRET_FLOW230 = re.compile(r'\b(?:if|goto|switch|for|while|do)\b|\?')
 _VOIDRET_WANTS230 = re.compile(r'=\s*cow_fn_[0-9a-fA-F]{1,8}\s*\(')
 _VOIDRET_TAIL230 = re.compile(r'return\s+([A-Za-z_]\w*)\s*;\s*\}\s*$')
@@ -8278,9 +8283,29 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # though the words were in the call site. A tail bridge keeps `[]`: a jmp leaves the caller's frame
         # standing, and pass 78/93 read it from there. Pass 58 still refuses, with its own reason, when the
         # site does not carry that many words - so a row that ships today cannot move.
+        # PASS 231: hand the filler the register slots this bridge carries. `regs` is the site's own
+        # (ecx, edx, eax) - the same three values the arithmetic above spends on positional parameters - and
+        # fill_reg_tail names a callee's declared in_<reg> from regvals, which until now it could only do for
+        # the direct helpers. A slot the site itself writes as 0u is left alone (the filler would put 0u there
+        # anyway, so the text does not move and the row cannot change for the wrong reason), and for a method
+        # the ecx slot IS the object that was already handed above, so it must not also be passed as an input.
+        _rv231 = {}
+        if BRIDGEREGS231:
+            for _k231, _v231 in zip(('ecx', 'edx', 'eax'), [r.strip() for r in (regs or [])]):
+                if _v231 and _v231 not in ('0u', '0'):
+                    _rv231[_k231] = _v231
+            if ent.get('self'):
+                _rv231.pop('ecx', None)
+        if _rv231:
+            hazards.append(
+                'bridge target 0x%x: %d of the register slot(s) this bridge carries (%s) are handed to the '
+                'parameters the callee DECLARES as register inputs (%s), because that is what the guest put in '
+                'those registers here; until now they reached the callee as the filler\'s typed zero'
+                % (tgt, len(_rv231), ', '.join(sorted(_rv231)),
+                   ', '.join('in_' + k for k in sorted(_rv231))))
         _conv = conv_args(ent, supplied, tgt, 'bridge',
                           pushed=([] if is_tail else list(values)), tail_frame=bool(is_tail),
-                          reg_fallback=_machine_reg_input)
+                          reg_fallback=_machine_reg_input, regvals=(_rv231 or None))
         if _conv is None:
             problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
                             ': %s'
