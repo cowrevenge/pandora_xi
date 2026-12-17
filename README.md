@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 3.0% judged gold on the 32-bit judge (639 gold of 2,298 judged there), pass rate 27.8% (gold / judged). 631 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 3.0% judged gold on the 32-bit judge (645 gold of 2,302 judged there), pass rate 28.0% (gold / judged). 637 of that gold survived the sabotage control on that judge.
 
-Measured at commit 205bd694, 2026-12-17 12:27 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 7a391b8a, 2026-12-17 13:12 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (29,551 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,184 / 21,505 functions
-judged   #...................   3.0%  639 / 21,505  (32-bit judge; 2,298 rows judged there)
+judged   #...................   3.0%  645 / 21,505  (32-bit judge; 2,302 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,21 +27,21 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 639 |
-| of those, survived the sabotage control on THAT judge | 631 |
-| rows judged on the 32-bit judge so far | 2,298 |
-| gold rows re-proved against the bytes on disk this run | 639 of 639 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 645 |
+| of those, survived the sabotage control on THAT judge | 637 |
+| rows judged on the 32-bit judge so far | 2,302 |
+| gold rows re-proved against the bytes on disk this run | 645 of 645 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 5,176 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 2,297 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,020 units     537 gold     651 judged there   82.5%
-  makes calls to another unit by name         8,627 units      72 gold   1,185 judged there    6.1%
-  calls through a raw address                 5,176 units       0 gold     268 judged there    0.0%
-  has pnx_frame                               9,962 units       6 gold     895 judged there    0.7%
-  x87                                         1,790 units      30 gold     306 judged there    9.8%
+unit texts on disk this run; gold and judged are the 32-bit judge, 2,302 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,020 units     542 gold     652 judged there   83.1%
+  makes calls to another unit by name         8,627 units      72 gold   1,187 judged there    6.1%
+  calls through a raw address                 5,176 units       0 gold     270 judged there    0.0%
+  has pnx_frame                               9,962 units       7 gold     897 judged there    0.8%
+  x87                                         1,790 units      31 gold     307 judged there   10.1%
 
 Raw-address call sites left: 11,853 (in 5,176 units, 3,134 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
 Fixed-offset accesses left: 43,110 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,380 units) - counted this run
@@ -63,7 +63,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 227 | class: pass 227: the machinery buckets are not stale, they are failing today. 138 stored answers were error / nocompile / hang / timeout; re-asking 27 of them warm converted 3 to real verdicts and 24 came back the same machinery answer, so 135 rows are a live defect set in tools/judge_native.py, not queue dust. | group taken: Phase 1 / the queue, aimed at the buckets that are not verdicts: link_error 56, no_row_output 52, compile_blocked 12, hang 9, compile:C2197 5, timeout 2, harness_timeout 1, queue_missing 1 - 138 of the 2,281 rows the store calls judged. They are protected from the stale queue by the fingerprint rule (their bytes never moved), so a machinery answer booked last month is still being reported as a result today. Measured by build/machinery227.py. | rule changed: no station change: build/machinery227.py names the buckets and their smallest unit, and build/pool227.json re-asks all 138 through the drain (XREFRESH=1, one row per chunk, the standing queue stopped so the prover scratch is not shared). The one mechanism fact this pass establishes is that a cold isolated prover scratch produces the WRONG machinery answer: 1003de00 asked in a fresh PNX_X86_TAG scratch came back `no_adapter / no src/lifted file for this entry`, while the same row in the warm shared scratch is `COWDIFF PASS blocks=6/6 clean=100` = GOLD. A verdict from a cold scratch is not a verdict about the unit. | +0 native, +5 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
+Last pass: pass 227 (recorded at 205bd694; this board at 7a391b8a) | class: pass 227: the machinery buckets are not stale, they are failing today. 138 stored answers were error / nocompile / hang / timeout; re-asking 27 of them warm converted 3 to real verdicts and 24 came back the same machinery answer, so 135 rows are a live defect set in tools/judge_native.py, not queue dust. | group taken: Phase 1 / the queue, aimed at the buckets that are not verdicts: link_error 56, no_row_output 52, compile_blocked 12, hang 9, compile:C2197 5, timeout 2, harness_timeout 1, queue_missing 1 - 138 of the 2,281 rows the store calls judged. They are protected from the stale queue by the fingerprint rule (their bytes never moved), so a machinery answer booked last month is still being reported as a result today. Measured by build/machinery227.py. | rule changed: no station change: build/machinery227.py names the buckets and their smallest unit, and build/pool227.json re-asks all 138 through the drain (XREFRESH=1, one row per chunk, the standing queue stopped so the prover scratch is not shared). The one mechanism fact this pass establishes is that a cold isolated prover scratch produces the WRONG machinery answer: 1003de00 asked in a fresh PNX_X86_TAG scratch came back `no_adapter / no src/lifted file for this entry`, while the same row in the warm shared scratch is `COWDIFF PASS blocks=6/6 clean=100` = GOLD. A verdict from a cold scratch is not a verdict about the unit. | +0 native, +4 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 4 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

@@ -1,0 +1,32 @@
+Pass 228: 1,347 counted verdicts had no fingerprint - the queue stopped looking at them
+
+Correction to pass 227 first. It concluded 'the machinery buckets are not stale, they are failing today' from
+re-asking 27 of 138 rows and watching 24 repeat. That was too strong, in the OTHER direction. Three rows the
+store held as fail/st0 and error/no_row_output are GOLD when asked in the warm tree:
+
+  COWDIFF PASS 10027680 states=100 blocks=8/8 clean=100 grade=contract judge=2
+  COWDIFF PASS 1002c950 states=100 blocks=3/3 clean=100 grade=exact      judge=2
+  COWDIFF PASS 1003de00 states=133 blocks=6/6 clean=100 grade=exact      judge=2
+
+and the drain booked all three as gold with the sabotage control passed (verified True). So the probe path and
+the booking path agree - there is no drain bug - and a stored machinery answer can be stale after all. The
+honest statement: a verdict with no fingerprint is not evidence about this tree in either direction until it is
+re-asked.
+
+What the pass actually found. build/abpath228.py was built to hunt a drain-vs-probe bug and found something
+better: 1,347 rows in build/judge/verdicts_x86.json carry NO fp field. They were booked before pass 220 made the
+store carry a fingerprint over the unit, its header, the generated shim and the stub arm, and none has been
+re-proved since. Tiers: fail 1,235 | error 59 | noisy 28 | nocompile 11 | hang 8 | silver 3 | weak 3, stored
+gold 0. 1,235 of them are counted as judged-failed on the board right now, so they are not a number about this
+tree. This also settles a confusion in this grind: src in this store is the constant string native-x86, so
+fp/ts is the only way to tell a re-proved verdict from a fossil, and nobody had asked for the rows lacking both.
+
+What I did about it. The standing drain now works that population (build/pool228d.json, XREFRESH=1, XCHUNK=1 -
+a bigger chunk overflows the COW_LIFT_EXTRA_SRCS env cap - XBUDGET=21600), in the order the goal's queue clause
+implies: the 112 rows whose tier is a machinery answer first (those are not verdicts at all), then the 1,235
+fails, smallest unit first, because a re-ask can move a row to gold and passes 207, 219, 221, 222, 225 and 226
+each changed what the judge compiles without re-asking the rows they invalidated. No station change: this is
+measurement and queue hygiene, not a rule.
+
+Board: Pandora XI 98.5% native, 3.0% judged gold on the 32-bit judge (645 gold of 2,302 judged there), pass rate
+28.0%, 637 control-trusted. x64 and x86 errors 0, pointer-width 0, DLL LINKED. notes/WALL.md 4 groups.
