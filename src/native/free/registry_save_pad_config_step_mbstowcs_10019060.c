@@ -1,7 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10019060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "registry_save_pad_config_step_mbstowcs_10019060.h"
-#include "mbstowcs_103136b7.h"
+#include "fn_103136b7_103136b7.h"
 
 uint32_t registry_save_pad_config_step_mbstowcs(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -47,7 +47,7 @@ E_1001909d:
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))));
     xi_st32(pnx_sp0 + (-212), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-200)));
-    mbstowcs(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-192)), 0x40u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-192)), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0x40u, &pnx_callee_eax, &pnx_callee_edx);
+    fn_103136b7(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-192)), 0x40u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-192)), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0x40u, &pnx_callee_eax, &pnx_callee_edx);
     t3 = in_edx;
     xi_st32(pnx_sp0 + (-204), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));

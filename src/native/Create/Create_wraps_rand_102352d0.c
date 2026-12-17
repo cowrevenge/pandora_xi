@@ -13,6 +13,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
+
     t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, &pnx_callee_edx));
     t2 = xi_divs(t1, xi_ld32(XI_PTR(unsigned char *, 0x103873dcu + arg2 * 4u)));
     t3 = xi_mods(t1, xi_ld32(XI_PTR(unsigned char *, 0x103873dcu + arg2 * 4u)));

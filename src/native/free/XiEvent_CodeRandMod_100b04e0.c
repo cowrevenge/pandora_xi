@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeRandMod_100b04e0.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
 #include "rand_103149e0.h"
 
 void XiEvent_CodeRandMod(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -45,7 +46,7 @@ uint32_t eax;
         esi = t6;
     }
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1u, esi);
+    (XiEvent_setwork(1u, esi, eax, (uint32_t)(uintptr_t)(self), edx, esi), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 5u)));
     return;
 }

@@ -271,6 +271,11 @@ while QUEUE and ROUNDS < 20:
             # the gate passed, so the old files may go; delete by entry suffix so a renamed function cannot orphan
             for p in unit_files_for(e):
                 os.remove(p)
+            # PASS 225: the station caches its header index once per process. This loop WRITES headers (and a
+            # rename invents a file name the cache has never seen), so every later caller render in this same
+            # process would ask for a header it cannot find and die with 'no parameter list' - the exact break
+            # that stopped the pass-205 and pass-225 releases reaching a fixed point. Tell the cache the tree moved.
+            NZ.invalidate_header_index()
             outdir = os.path.join(NZ.NATIVE, cls if cls else 'free')
             os.makedirs(outdir, exist_ok=True)
             open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header or '')

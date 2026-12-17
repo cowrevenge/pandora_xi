@@ -1,14 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031d2b7.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_input_1031d2b7_1031d2b7.h"
+#include "fn_103147f1_103147f1.h"
 #include "fn_10316dd0_10316dd0.h"
+#include "fn_10324215_10324215.h"
 #include "free_allmul_10315c20_10315c20.h"
 #include "free_allshl_10312a60_10312a60.h"
 #include "free_inc_1031dd13_1031dd13.h"
 #include "free_inc_fragment_1031dd2d_1031dd2d.h"
 #include "free_isctype_10315180_10315180.h"
-#include "isspace_103147f1.h"
-#include "mbtowc_10324215.h"
 #include "scanf_is_digit_1031dcdc.h"
 
 uint32_t free_input_1031d2b7(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -713,7 +713,7 @@ E_1031d327:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-476)));
 
-        t11 = isspace(XI_CAST(unsigned char *, ecx), t10, edx, edx, &pnx_callee_edx);
+        t11 = fn_103147f1(XI_CAST(unsigned char *, ecx), t10, edx, edx, &pnx_callee_edx);
         t12 = in_ecx;
         t13 = machine_edx;
         eax = t11;
@@ -745,7 +745,7 @@ E_1031d339:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (476), xi_ld32(pnx_sp0 + (-468)));
 
-        t15 = isspace(XI_CAST(unsigned char *, ecx), t14, edx, edx, &pnx_callee_edx);
+        t15 = fn_103147f1(XI_CAST(unsigned char *, ecx), t14, edx, edx, &pnx_callee_edx);
         t16 = machine_edx;
         eax = t15;
         edx = t16;
@@ -2503,7 +2503,7 @@ E_1031d94c:
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-66));
             xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
 
-            t151 = mbtowc(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-66)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), (XI_GLOBAL(uint32_t, 0x103d023cu)), 0u, ecx, edi, edx, esi, edx, (XI_GLOBAL(uint32_t, 0x103d023cu)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+            t151 = fn_10324215(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-66)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), (XI_GLOBAL(uint32_t, 0x103d023cu)), 0u, ecx, edi, edx, esi, edx, (XI_GLOBAL(uint32_t, 0x103d023cu)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t152 = in_ecx;
             t153 = machine_edx;
             eax = t151;

@@ -2,8 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXImage_LoadPPM_102dc2b7.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "isdigit_1031479c.h"
-#include "isspace_103147f1.h"
+#include "fn_1031479c_1031479c.h"
+#include "fn_103147f1_103147f1.h"
 
 uint32_t CD3DXImage_LoadPPM(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -152,7 +152,7 @@ E_102dc333:
         *out_edx = edx;
         t9 = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-40)));
-        t10 = isspace(XI_CAST(unsigned char *, ecx), t9, edx, edx, &pnx_callee_edx);
+        t10 = fn_103147f1(XI_CAST(unsigned char *, ecx), t9, edx, edx, &pnx_callee_edx);
         t11 = machine_edx;
         if (t10 == 0u)
         {
@@ -236,7 +236,7 @@ E_102dc36a:
     *out_edx = edx;
     t12 = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t13 = isspace(XI_CAST(unsigned char *, ecx), t12, edx, edx, &pnx_callee_edx);
+    t13 = fn_103147f1(XI_CAST(unsigned char *, ecx), t12, edx, edx, &pnx_callee_edx);
     t14 = machine_edx;
     if (t13 != 0u)
     {
@@ -251,7 +251,7 @@ E_102dc378:
     *out_edx = edx;
     t15 = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t16 = isdigit(XI_CAST(unsigned char *, ecx), t15, edx, edx, &pnx_callee_edx);
+    t16 = fn_1031479c(XI_CAST(unsigned char *, ecx), t15, edx, edx, &pnx_callee_edx);
     t17 = machine_edx;
     if (t16 == 0u)
     {

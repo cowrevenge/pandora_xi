@@ -87,7 +87,7 @@ L_10206cac: ;
 L_10206cc3: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = (KoPlantCheck(in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t10 = (KoPlantCheck(0u, 0u, 0u, in_ecx, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t11 = machine_edx;
     *out_edx = t11;
     return;

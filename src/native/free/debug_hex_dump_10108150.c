@@ -4,7 +4,7 @@
 #include "NetCellFont_GetNextBlock_10108870.h"
 #include "fn_10312031_10312031.h"
 #include "fn_10312eed_10312eed.h"
-#include "isprint_1031486f.h"
+#include "fn_1031486f_1031486f.h"
 #include "operator_delete_10311bf0.h"
 
 void debug_hex_dump(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -205,7 +205,7 @@ E_1010821d:
                     xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-112)));
-                    t10 = isprint(XI_CAST(unsigned char *, ecx), edi);
+                    t10 = fn_1031486f(XI_CAST(unsigned char *, ecx), edi);
                     t11 = in_ecx;
                     eax = t10;
                     ecx = t11;

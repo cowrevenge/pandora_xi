@@ -1,7 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10077c30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "normalize_player_name_case_10077c30.h"
-#include "isalpha_1031471e.h"
+#include "fn_1031471e_1031471e.h"
 #include "tolower_103145e4.h"
 #include "toupper_10313bb4.h"
 
@@ -66,7 +66,7 @@ L_10077c61: ;
     t1 = (uint8_t)arg_0x4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (uint32_t)(uintptr_t)(isalpha((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, edx, edx, &pnx_callee_edx));
+    t2 = (uint32_t)(uintptr_t)(fn_1031471e((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, edx, edx, &pnx_callee_edx));
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 == 0u)
@@ -106,7 +106,7 @@ L_10077ca3: ;
     t9 = (uint8_t)arg_0x4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = isalpha(XI_CAST(unsigned char *, ecx), t9, edx, edx, &pnx_callee_edx);
+    t10 = fn_1031471e(XI_CAST(unsigned char *, ecx), t9, edx, edx, &pnx_callee_edx);
     t11 = in_ecx;
     t12 = machine_edx;
     if (t10 == 0u)

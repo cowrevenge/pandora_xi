@@ -10,6 +10,7 @@ uint32_t rand(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
+
     t1 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx));
     t2 = machine_edx;
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (20)) * 0x343fdu + 0x269ec3u;

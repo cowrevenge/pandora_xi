@@ -1,0 +1,9 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10312c1b.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "fn_10312c1b_10312c1b.h"
+#include "fn_1031a160_1031a160.h"
+
+void fn_10312c1b(uint32_t param_1)
+{
+fn_1031a160(XI_CAST(unsigned char *, param_1), 0x157u, 0x157u, 0u, 0u, 0u);
+}

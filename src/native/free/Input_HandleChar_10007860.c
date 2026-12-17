@@ -3,8 +3,8 @@
 #include "Input_HandleChar_10007860.h"
 #include "CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar_1015dd50.h"
 #include "CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar_a_1015dd70.h"
+#include "fn_10312c1b_10312c1b.h"
 #include "free_allshl_fragment_10312b13_10312b13.h"
-#include "iswprint_10312c1b.h"
 
 void Input_HandleChar(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -112,7 +112,7 @@ E_10007896:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(arg1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-264)));
-    t4 = (iswprint(arg1), 0u);
+    t4 = (fn_10312c1b(arg1), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 != 0u)

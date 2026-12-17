@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103209e4.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_CxxUnhandledExceptionFilter_103209e4_103209e4.h"
+#include "fn_1032181c_1032181c.h"
 #include "free_ValidateExecute_10324cbe_10324cbe.h"
-#include "terminate_1032181c.h"
 
 uint32_t free_CxxUnhandledExceptionFilter_103209e4(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -51,7 +51,7 @@ E_10320a02:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     *out_esi = arg1;
-    return (uint32_t)(uintptr_t)((terminate(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fs_base, in_ebx, in_edi, in_edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)), *out_eax));
+    return (uint32_t)(uintptr_t)((fn_1032181c(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fs_base, in_ebx, in_edi, in_edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)), *out_eax));
 L_10320a07: ;
 E_10320a07:
     if ((XI_GLOBAL(uint32_t, 0x109b28c8u)) == 0u)

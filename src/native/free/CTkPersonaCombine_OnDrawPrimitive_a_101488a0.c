@@ -2,10 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaCombine_OnDrawPrimitive_a_101488a0.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
+#include "CTkMsgWinData_fn_101d29c0_101d29c0.h"
+#include "CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.h"
+#include "YmMenuShape_Draw_1011fb60.h"
+#include "draw_string_right_101c9b50.h"
 #include "fn_10312031_10312031.h"
+#include "get_font_by_index_101c8c30.h"
 #include "rand_103149e0.h"
 
-void CTkPersonaCombine_OnDrawPrimitive_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkPersonaCombine_OnDrawPrimitive_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,6 +19,8 @@ void CTkPersonaCombine_OnDrawPrimitive_a(uint32_t pnx_entry, unsigned char *self
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 144;
@@ -104,7 +111,7 @@ E_101488a0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-116), xi_ld32(pnx_sp0 + (-60)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10146310u)();
+    t1 = CTkPersonaBattle_wraps_player_can_use_item_gate();
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)
@@ -127,7 +134,7 @@ E_101488b7:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+        t4 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t4));
@@ -193,7 +200,7 @@ E_1014893b:
                 t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
                 t11 = xi_ld32(XI_PTR(unsigned char *, edx + xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
                 xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-72)));
-                t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(t9, (uint32_t)(int16_t)ecx, 0x80808080u, 0u, 0u);
+                t12 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t11), t9, (uint32_t)(int16_t)ecx, 0x80808080u, 0u, 0u, ebp, ebx, t11, edi, edx, esi, in_fswx, ebp, ebx, edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t13 = in_ecx;
                 t14 = machine_edx;
                 if ((ebx & 0x1fu) >= 0x10u)
@@ -214,7 +221,7 @@ E_1014897a:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-                    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d29c0u)(1u, 0u);
+                    t15 = (CTkMsgWinData_fn_101d29c0(1u, 0u, eax, &pnx_callee_eax), 0u);
                     t16 = machine_edx;
                     if ((uint8_t)t15 != 0u)
                     {
@@ -296,7 +303,7 @@ E_101489ec:
                     t21 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(pnx_sp0 + (-44)) + 0x1cu));
                     t22 = xi_ld32(pnx_sp0 + (-44));
                     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-                    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(loc_5c, loc_58, loc_54, 0u, 0u);
+                    t23 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t21), loc_5c, loc_58, loc_54, 0u, 0u, ebp, ebx, t21, edi, edx, esi, in_fswx, ebp, ebx, edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t24 = in_ecx;
                     eax = t23;
                     ecx = t24;
@@ -322,7 +329,7 @@ E_101489f9:
                 t28 = xi_ld32(pnx_sp0 + (-30));
                 xi_st32(pnx_sp0 + (-112), (uint32_t)(t28));
                 xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-84)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9b50u)(t28, t27, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0x80808080u, 1u, 0x3f800000u, 0x3f800000u);
+                draw_string_right(0u, XI_CAST(unsigned char *, t28), t28, t27, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, ebx, t28, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, ebp, ebx, edi, esi, t28, t27, 0x80808080u, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(t27 + 0xeu));
                 t29 = xi_ld32(pnx_sp0 + (-48)) + 1u;
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(t29));

@@ -4,12 +4,12 @@
 #include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "fn_10317480_10317480.h"
+#include "fn_10323bf7_10323bf7.h"
 #include "free_aulldiv_10316970_10316970.h"
 #include "free_aullrem_103168f0_103168f0.h"
 #include "get_int64_arg_103194e7.h"
 #include "get_int_arg_103194da.h"
 #include "get_short_arg_103194f7.h"
-#include "wctomb_10323bf7.h"
 #include "write_char_1031943c.h"
 #include "write_string_103194a2.h"
 
@@ -1014,7 +1014,7 @@ E_10319391:
         xi_st32(pnx_sp0 + (-612), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72));
         xi_st32(pnx_sp0 + (596), xi_ld32(pnx_sp0 + (-604)));
-        t51 = wctomb(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72)), t50, 0u, ecx, edi, edx, esi, edx, t50, &pnx_callee_eax, &pnx_callee_edx);
+        t51 = fn_10323bf7(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72)), t50, 0u, ecx, edi, edx, esi, edx, t50, &pnx_callee_eax, &pnx_callee_edx);
         t52 = machine_edx;
         if ((int32_t)t51 <= 0)
         {
@@ -1387,7 +1387,7 @@ E_10318f7b:
         xi_st32(pnx_sp0 + (-616), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-592))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-592));
         xi_st32(pnx_sp0 + (604), xi_ld32(pnx_sp0 + (-608)));
-        t8 = wctomb(XI_CAST(unsigned char *, t6), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-592)), t5, 0u, t6, edi, t7, esi, t7, t5, &pnx_callee_eax, &pnx_callee_edx);
+        t8 = fn_10323bf7(XI_CAST(unsigned char *, t6), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-592)), t5, 0u, t6, edi, t7, esi, t7, t5, &pnx_callee_eax, &pnx_callee_edx);
         t9 = in_ecx;
         t10 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t8));

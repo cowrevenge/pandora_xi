@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031ac91.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_hextodec_1031ac91_1031ac91.h"
+#include "fn_1031a160_1031a160.h"
 #include "free_isctype_10315180_10315180.h"
-#include "iswctype_1031a160.h"
 
 uint32_t free_hextodec_1031ac91(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -47,7 +47,7 @@ uint32_t eax;
     return (eax & 0xffff0000u) | (uint16_t)arg1;
 L_1031acd5: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = iswctype(XI_CAST(unsigned char *, ecx), arg1, 2u, in_eax, 0u, edx);
+    t3 = fn_1031a160(XI_CAST(unsigned char *, ecx), arg1, 2u, in_eax, 0u, edx);
     if (t3 != 0u)
     {
         eax = arg1 - 0x27u;

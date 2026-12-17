@@ -3,8 +3,8 @@
 #include "TextInputFiles_do_iswspace_101bcf80.h"
 #include "TextInputFiles_do_wcsstr_101bd360.h"
 #include "TextInputFiles_do_wcsstr_a_101bd1e0.h"
+#include "fn_10312bee_10312bee.h"
 #include "fulllog_menu_tell_or_target_selected_shared_step_1011dee0.h"
-#include "iswspace_10312bee.h"
 #include "word_filter_list_filenames_step_forward_o_shared_step_101be0b0.h"
 #include "word_filter_list_filenames_step_forward_o_shared_step_a_101be030.h"
 
@@ -184,7 +184,7 @@ L_101bd093: ;
         xi_st32(pnx_sp0 + (-8284), (uint32_t)(eax));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8280), xi_ld32(pnx_sp0 + (-8272)));
-        t10 = (iswspace(eax), 0u);
+        t10 = (fn_10312bee(eax), 0u);
         t11 = in_edx;
         if (t10 == 0u)
         {

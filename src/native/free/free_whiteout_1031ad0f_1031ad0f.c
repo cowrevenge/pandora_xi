@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031ad0f.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_whiteout_1031ad0f_1031ad0f.h"
+#include "fn_10312bee_10312bee.h"
 #include "free_hextodec_fragment_1031aceb_1031aceb.h"
-#include "iswspace_10312bee.h"
 
 uint32_t free_whiteout_1031ad0f(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx)
 {
@@ -28,7 +28,7 @@ L_1031ad15: ;
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (iswspace(t1), 0u);
+    t4 = (fn_10312bee(t1), 0u);
     t5 = machine_edx;
     if (t4 != 0u)
     {

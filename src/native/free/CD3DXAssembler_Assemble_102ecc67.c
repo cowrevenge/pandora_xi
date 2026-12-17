@@ -9,8 +9,8 @@
 #include "CD3DXSzStack_GenerateStringBuffer_102f5410.h"
 #include "CD3DXSzStack_Push_102f5321.h"
 #include "fn_10312eed_10312eed.h"
+#include "fn_103178f0_103178f0.h"
 #include "free_strdup_103178c5_103178c5.h"
-#include "setlocale_103178f0.h"
 
 uint32_t CD3DXAssembler_Assemble(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -442,7 +442,7 @@ E_102ecd2f:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-60)));
 
-    t9 = setlocale(ecx, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-72))), xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), 0u, 0u, ecx, edi, edx, esi, zf, in_eax, 0u, edi, edx, esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t9 = fn_103178f0(ecx, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-72))), xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), 0u, 0u, ecx, edi, edx, esi, zf, in_eax, 0u, edi, edx, esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t10 = in_ecx;
     t11 = machine_edx;
     eax = t9;
@@ -485,7 +485,7 @@ E_102ecd66:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-60)));
 
-    t15 = setlocale(ecx, XI_CAST(unsigned char *, 4u), 0x10346b04u, xi_ld32(pnx_sp0 + (-64)), 0u, 0u, ecx, edi, edx, esi, zf, in_eax, 0u, edi, edx, esi, 4u, 0x10346b04u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t15 = fn_103178f0(ecx, XI_CAST(unsigned char *, 4u), 0x10346b04u, xi_ld32(pnx_sp0 + (-64)), 0u, 0u, ecx, edi, edx, esi, zf, in_eax, 0u, edi, edx, esi, 4u, 0x10346b04u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t16 = machine_edx;
     eax = t15;
     edx = t16;
@@ -538,7 +538,7 @@ E_102ecda1:
             *out_eax = 0u;
             xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-60)));
 
-            t22 = setlocale(ecx, XI_CAST(unsigned char *, 4u), t21, xi_ld32(pnx_sp0 + (-64)), 0u, 0u, ecx, edi, edx, esi, zf, in_eax, 0u, edi, edx, esi, 4u, t21, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            t22 = fn_103178f0(ecx, XI_CAST(unsigned char *, 4u), t21, xi_ld32(pnx_sp0 + (-64)), 0u, 0u, ecx, edi, edx, esi, zf, in_eax, 0u, edi, edx, esi, 4u, t21, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t23 = machine_edx;
             eax = t22;
             edx = t23;

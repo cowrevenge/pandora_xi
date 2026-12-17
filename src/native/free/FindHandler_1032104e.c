@@ -4,11 +4,11 @@
 #include "CatchIt_103213bc.h"
 #include "FindHandlerForForeignException_10321201.h"
 #include "TypeMatch_103212ab.h"
+#include "fn_1032181c_1032181c.h"
 #include "free_GetRangeOfTrysToCheck_1031652b_1031652b.h"
 #include "free_ValidateRead_10324c86_10324c86.h"
 #include "free_getptd_1031a04d_1031a04d.h"
 #include "free_inconsistency_10321895_10321895.h"
-#include "terminate_1032181c.h"
 
 void FindHandler(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -603,6 +603,6 @@ E_103211fc:
     *out_edi = 0x19930520u;
     *out_ebp = ebp;
     *out_edx = edx;
-    terminate(0u, XI_CAST(unsigned char *, ecx), eax, ebp, ebx, ecx, edi, edx, esi, in_fs_base, ebx, edi, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    fn_1032181c(0u, XI_CAST(unsigned char *, ecx), eax, ebp, ebx, ecx, edi, edx, esi, in_fs_base, ebx, edi, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
     return;
 }

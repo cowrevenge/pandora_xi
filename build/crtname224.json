@@ -3,65 +3,14 @@
  "defined_count": 2382,
  "unit_names": 21280,
  "collisions": {
-  "isalnum": [
-   "10314841"
-  ],
-  "isalpha": [
-   "1031471e"
-  ],
-  "isdigit": [
-   "1031479c"
-  ],
-  "islower": [
-   "1031474c"
-  ],
-  "isprint": [
-   "1031486f"
-  ],
-  "isspace": [
-   "103147f1"
-  ],
-  "iswctype": [
-   "1031a160"
-  ],
-  "iswprint": [
-   "10312c1b"
-  ],
-  "iswspace": [
-   "10312bee"
-  ],
-  "mbstowcs": [
-   "103136b7"
-  ],
-  "mbtowc": [
-   "10324215"
-  ],
-  "raise": [
-   "103185ec"
-  ],
   "rand": [
    "103149e0"
-  ],
-  "setlocale": [
-   "103178f0"
-  ],
-  "signal": [
-   "10318408"
-  ],
-  "srand": [
-   "103149d3"
-  ],
-  "terminate": [
-   "1032181c"
   ],
   "tolower": [
    "103145e4"
   ],
   "toupper": [
    "10313bb4"
-  ],
-  "wctomb": [
-   "10323bf7"
   ]
  }
 }

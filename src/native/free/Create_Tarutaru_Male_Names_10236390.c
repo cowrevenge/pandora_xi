@@ -2,12 +2,22 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Create_Tarutaru_Male_Names_10236390.h"
 #include "Calculate_Chances_102361b0.h"
+#include "Create_Tarutaru_Male_Name_one_10236450.h"
+#include "Tarutaru_Male_Three_by_Two_Syllable_Name_10236da0.h"
+#include "Tarutaru_Male_Two_by_Three_Syllable_Name_10236ba0.h"
+#include "Tarutaru_Male_Two_by_Two_Syllable_Name_10236a60.h"
 #include "fn_10312090_10312090.h"
 #include "rand_103149e0.h"
 
-void Create_Tarutaru_Male_Names(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Create_Tarutaru_Male_Names(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -95,7 +105,7 @@ E_102363cc:
                 *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10236da0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-28)));
+                (Tarutaru_Male_Three_by_Two_Syllable_Name(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), af, cf, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), 0u);
                 t11 = in_ecx;
                 t12 = machine_edx;
                 ecx = t11;
@@ -109,7 +119,7 @@ E_102363bb:
             *out_ecx = 0x64u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10236ba0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-28)));
+            (Tarutaru_Male_Two_by_Three_Syllable_Name(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), af, cf, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), 0u);
             t9 = in_ecx;
             t10 = machine_edx;
             ecx = t9;
@@ -124,7 +134,7 @@ E_102363aa:
         *out_ecx = 0x64u;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10236a60u)((uint32_t)(uintptr_t)(pnx_sp0 + (-28)));
+        (Tarutaru_Male_Two_by_Two_Syllable_Name(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), af, cf, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, of, pf, sf, zf, in_ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), 0u);
         t7 = in_ecx;
         t8 = machine_edx;
         ecx = t7;
@@ -157,7 +167,7 @@ E_102363fa:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10236da0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-28)));
+        (Tarutaru_Male_Three_by_Two_Syllable_Name(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), af, cf, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), 0u);
         t15 = in_ecx;
         t16 = machine_edx;
         edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
@@ -184,7 +194,7 @@ E_1023641a:
             *out_eax = eax;
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10236450u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)));
+            t17 = (Create_Tarutaru_Male_Name_one(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), af, cf, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, of, pf, sf, zf, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
             t18 = in_ecx;
             eax = t17;
             ecx = t18;

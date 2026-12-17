@@ -1,0 +1,46 @@
+Pass 225: the station could not see headers it had just written, so no release had ever reached a proven fixed point
+
+Group taken: the release lane - pass 205 s named reopen condition - taken to release the 20 CRT-name renames that
+pass 224 priced and held back.
+
+Measured cause. callee_params() and four sibling lookups read a callee s declared parameter names through
+_header_index(), which walks src/native ONCE per process. A release that renames a unit writes a header name the
+cache has never seen and then, in the same process, renders that callee s callers: they get None and die with "the
+registry declares register effects for it but no parameter list". build/why225.py proves it is the cache and not the
+signature - seven real callers render fine with PNX_CRTNAME224=0 and refuse with it on, while the callee record is
+otherwise byte-identical (same n_in, n_outs, arg_types; only name and header moved).
+
+Rule (tools/nativeize.py, build/patch_hdrindex225.py): invalidate_header_index() for writers plus _header_path_225()
+at all five lookups, which rebuilds the index on a name it has NEVER held (bounded by PNX_HEADER_HEAL_LIMIT, 64 per
+write generation) and still returns None for a cached name whose file is gone, so a real dangling include stays
+visible. PNX_HEADER_INDEX225=0 restores the old behaviour word for word. build/reship_184.py and
+build/install_127.py invalidate after they replace a row.
+
+Control build/control_hdrindex225.py, OFF = git show HEAD:tools/nativeize.py as a second module, replaying the
+release against the tree the release left with the caches warmed BEFORE those writes. Seven arms PASS: population 49
+caller rows gained, 1 held with a named reason, 0 worse; attributable 49/49 explained by a renamed callee in the
+row s own vendor text; shape 0 of 60; predicate ON heals and OFF is blind, both still say NO; can-fail 0 of 40;
+no-drift 0 of 40 gold renders and product files moved ""; compile 25 of 25 at x64 AND x86.
+
+Release, and the one rename it gave up by rule. 17 of the 20 CRT-colliding units are renamed. gcCacheInit (100e1470)
+still includes rand_103149e0.h and the station refuses to re-render it (guest plumbing left after rewrite), so pass
+203 s rule - a rename is admissible only when every installed caller can still render - withheld the rename of
+0x103149e0; the station rendered it back with the naming rule off. toupper and tolower keep their CRT names because
+they do not render at all. All three are in notes/BLOCKED.csv with the reopen condition, re-measured by
+build/block225.py rather than copied from this message. My first withhold did nothing: the sticky naming rule
+(pass 206) re-used the registry s self-consistent fn_103149e0, so a withhold must clear PNX_NAMESTABLE206 too, and
+now prints the name it restored.
+
+Fixed point, proven by the compiler. build/rel225.py releases, then compiles every unit and re-renders exactly the
+rows the compiler named, and will not report success on a round that did not compile; loop_decision is factored out
+and --selftest carries 8 known answers including the one that makes it say NO. Baseline before the release: x64
+21280 ok / 0 fail and x86 21280 ok / 0 fail, pointer-width 0. After the release and the withhold: FIXED POINT, same
+numbers. Pass 205 s reopen condition is met with no manual callers round, which unblocks the rest of the CRT
+renames and the already-written PNX_UNDERCALL205 raw-call rule.
+
+Choice, per never ask and wait: released 17 not 20 and withheld rand by rule rather than hand-editing 100e1470 s
+include or freezing an un-renderable caller - a hand-edited unit is not reproducible from the station.
+
+Judged gold is the goal number and it moves with the drain, not with this pass: 631 gold of 2,269 judged on the
+32-bit judge, 623 control-trusted, and the drain restarts on the stale pool right after this push to re-prove the
+rows the release rewrote, including 101c49a0 / 101c49b0, which died on libucrt.lib(wctomb.obj) LNK2005.

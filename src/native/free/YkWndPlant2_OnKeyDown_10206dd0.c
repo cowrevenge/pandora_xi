@@ -6,6 +6,8 @@
 #include "MyRoom_StartWithCallbackOnce_101d6c90.h"
 #include "YkWndItem_Open_101f23a0.h"
 #include "YkWndList_SetCurPos_101f7080.h"
+#include "YkWndPlant_OpenYesno_10206ad0.h"
+#include "YkWndPlant_ask_stop_confirm_10206a90.h"
 
 void YkWndPlant2_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -87,7 +89,7 @@ L_10206df7: ;
 E_10206df7:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = (KoPlantCheck(in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t12 = (KoPlantCheck(0u, 0u, 0u, in_ecx, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     *out_edx = t13;
     return;
@@ -113,7 +115,7 @@ E_10206e16:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10206a90u)();
+    t6 = (YkWndPlant_ask_stop_confirm(ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     *out_edx = t7;
     t8 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037e2b0u, edx, 0u, &pnx_callee_edx), 0u);
@@ -125,7 +127,7 @@ E_10206e2d:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10206ad0u)();
+    t2 = (YkWndPlant_OpenYesno(ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     *out_edx = t3;
     t4 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037e2b0u, edx, 0u, &pnx_callee_edx), 0u);

@@ -57,11 +57,11 @@
 #include "camera_manager_set_scheduler_target_10014f20.h"
 #include "clearmenuall_1023ac60.h"
 #include "config_get_value_10193850.h"
+#include "fn_103149d3_103149d3.h"
 #include "free_IwGetPolIrcStts_1023e4c0_1023e4c0.h"
 #include "gcLoginGetXiError_100ef920.h"
 #include "menu_keytops3_fn_10239480_10239480.h"
 #include "sqGetLocalTime_10310b0d.h"
-#include "srand_103149d3.h"
 
 uint32_t CharMakeProcess(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -1566,7 +1566,7 @@ E_10239c45:
         xi_st32(pnx_sp0 + (-2192), (uint32_t)(t108));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-        t109 = (srand(t108, in_eax, ecx, t108), 0u);
+        t109 = (fn_103149d3(t108, in_eax, ecx, t108), 0u);
         t110 = in_edx;
         eax = t109;
         edx = t110;

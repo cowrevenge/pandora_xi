@@ -1,11 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032435e.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_getwc_lk_1032435e_1032435e.h"
+#include "fn_10324215_10324215.h"
 #include "fn_10324641_10324641.h"
 #include "free_errno_10319c89_10319c89.h"
 #include "free_filbuf_10319505_10319505.h"
 #include "free_filwbuf_10326275_10326275.h"
-#include "mbtowc_10324215.h"
 
 uint32_t free_getwc_lk_1032435e(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x6, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -210,7 +210,7 @@ E_10324409:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t17 = mbtowc(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi, 0u, ecx, edi, edx, esi, edx, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t17 = fn_10324215(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi, 0u, ecx, edi, edx, esi, edx, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t18 = in_ecx;
     t19 = machine_edx;
     eax = t17;

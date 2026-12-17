@@ -101,6 +101,10 @@ for e in ENTRIES:
             REG[e] = sig
         NEW_HAZ.extend([[e, c, h, 'pointer width: 32-bit guest code moved addresses in ints']
                         for (c_ens, c, h) in NZ.UNIT_HAZARDS if c_ens == e])
+        # PASS 225: this just wrote a header the station's per-process header index has never seen. Without this,
+        # a later row in the same batch that calls it asks for that header, is told 'no parameter list', and is
+        # refused for a reason that is only true of the cache. (The reader self-heals too; this says it properly.)
+        NZ.invalidate_header_index()
 
 if WRITE and released:
     json.dump(REG, open(REGPATH, 'w'), indent=1, sort_keys=True)
