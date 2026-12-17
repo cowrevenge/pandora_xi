@@ -1,0 +1,1391 @@
+{
+ "callees_x87_only": [],
+ "rows_x87_only": [
+  [
+   "1001c260",
+   "error",
+   "no_row_output",
+   [
+    [
+     "10014cf0",
+     "return kind f64"
+    ],
+    [
+     "10027530",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "10010890",
+   "error",
+   "link_error",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10017160",
+   "error",
+   "no_row_output",
+   [
+    [
+     "100171b0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10021d90",
+   "error",
+   "no_row_output",
+   [
+    [
+     "1001e780",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10027660",
+   "error",
+   "no_row_output",
+   [
+    [
+     "100275a0",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "100310a0",
+   "error",
+   "no_row_output",
+   [
+    [
+     "103134c6",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100364e0",
+   "error",
+   "link_error",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ],
+    [
+     "100363b0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10036f50",
+   "error",
+   "no_row_output",
+   [
+    [
+     "10038330",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1003e3a0",
+   "error",
+   "link_error",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1003e450",
+   "error",
+   "link_error",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1003e500",
+   "error",
+   "link_error",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1003e660",
+   "error",
+   "link_error",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1003e9a0",
+   "error",
+   "link_error",
+   [
+    [
+     "103134c6",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1012e5b0",
+   "fail",
+   "callee-saved register",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "101398e0",
+   "fail",
+   "callee-saved register",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1014c800",
+   "fail",
+   "callee-saved register",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10151100",
+   "fail",
+   "callee-saved register",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10002e60",
+   "fail",
+   "fault",
+   [
+    [
+     "10002e80",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10015480",
+   "fail",
+   "fault",
+   [
+    [
+     "10015490",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10062ff0",
+   "fail",
+   "fault",
+   [
+    [
+     "1005fe30",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "100929a0",
+   "fail",
+   "fault",
+   [
+    [
+     "10092c20",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "100013c0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10002b20",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100031f0",
+   "fail",
+   "no clean state",
+   [
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10181590",
+   "fail",
+   "fault",
+   [
+    [
+     "101693b0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "101815b0",
+   "fail",
+   "fault",
+   [
+    [
+     "10169140",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "101d6b10",
+   "fail",
+   "fault",
+   [
+    [
+     "10037bf0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10211340",
+   "fail",
+   "fault",
+   [
+    [
+     "10037bf0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1000bb90",
+   "fail",
+   "call count",
+   [
+    [
+     "1000d660",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000bf30",
+   "fail",
+   "fault",
+   [
+    [
+     "1000be50",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1000c0b0",
+   "fail",
+   "fault",
+   [
+    [
+     "1000a5a0",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "1000d660",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000cf20",
+   "fail",
+   "fault",
+   [
+    [
+     "10027e90",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1000d3e0",
+   "fail",
+   "memory",
+   [
+    [
+     "1000d400",
+     "return kind u64"
+    ]
+   ]
+  ],
+  [
+   "10010350",
+   "fail",
+   "fault",
+   [
+    [
+     "103134c6",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10014350",
+   "fail",
+   "fault",
+   [
+    [
+     "10014390",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "100153d0",
+   "fail",
+   "fault",
+   [
+    [
+     "10015490",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10015430",
+   "fail",
+   "fault",
+   [
+    [
+     "10015490",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "100185a0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ],
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001a8e0",
+   "fail",
+   "fault",
+   [
+    [
+     "10014cf0",
+     "return kind f64"
+    ],
+    [
+     "1001b590",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1001b2e0",
+   "fail",
+   "fault",
+   [
+    [
+     "1001b5d0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1001b5d0",
+   "fail",
+   "eax",
+   [
+    [
+     "10014cf0",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "1001e590",
+   "fail",
+   "fault",
+   [
+    [
+     "1001e4f0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1001eaf0",
+   "fail",
+   "fault",
+   [
+    [
+     "10021c10",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10027680",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "1001ebb0",
+   "fail",
+   "fault",
+   [
+    [
+     "10021c10",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10027680",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "10001000",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10001e10",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10001e30",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10001e70",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ],
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10002480",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ],
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100024f0",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10002760",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100027d0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100030a0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100030c0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10003610",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100036a0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10004eb0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10007ae0",
+   "fail",
+   "fault",
+   [
+    [
+     "10014cf0",
+     "return kind f64"
+    ],
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1000a550",
+   "fail",
+   "fault",
+   [
+    [
+     "1000a5a0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1000be50",
+   "fail",
+   "call count",
+   [
+    [
+     "10017100",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1000ca00",
+   "fail",
+   "fault",
+   [
+    [
+     "1000d660",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000d320",
+   "fail",
+   "eax",
+   [
+    [
+     "1000d180",
+     "return kind u64"
+    ]
+   ]
+  ],
+  [
+   "1000d340",
+   "fail",
+   "edx",
+   [
+    [
+     "1000d230",
+     "return kind u64"
+    ]
+   ]
+  ],
+  [
+   "1000d630",
+   "fail",
+   "memory",
+   [
+    [
+     "1000d660",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000d950",
+   "fail",
+   "fault",
+   [
+    [
+     "10312fd6",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000da80",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000df30",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000f5a0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000fee0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ],
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1000ffb0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10016150",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ],
+    [
+     "10311bfb",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10016870",
+   "fail",
+   "fault",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10017070",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100171b0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10312cd0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100172d0",
+   "fail",
+   "fault",
+   [
+    [
+     "10017310",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10017880",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10018370",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10018470",
+   "fail",
+   "edx",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10018570",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10018ae0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10018b50",
+   "fail",
+   "call count",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10018c80",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10018e70",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001d1d0",
+   "fail",
+   "fault",
+   [
+    [
+     "10311bf0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001d240",
+   "fail",
+   "fault",
+   [
+    [
+     "1000d660",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001d940",
+   "fail",
+   "fault",
+   [
+    [
+     "10039810",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001e0a0",
+   "fail",
+   "memory",
+   [
+    [
+     "10311c6c",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1001e320",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001e380",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001e3b0",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001e4f0",
+   "fail",
+   "memory",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001e6d0",
+   "fail",
+   "memory",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ],
+    [
+     "100274b0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1001e760",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001e780",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ],
+    [
+     "10027600",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "1001ec90",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "1001ecb0",
+   "fail",
+   "eax",
+   [
+    [
+     "10026eb0",
+     "return kind strict"
+    ],
+    [
+     "100274b0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1001edf0",
+   "fail",
+   "fault",
+   [
+    [
+     "1001ed40",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10021110",
+   "fail",
+   "fault",
+   [
+    [
+     "10014cf0",
+     "return kind f64"
+    ],
+    [
+     "10020ba0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10021520",
+   "fail",
+   "eax",
+   [
+    [
+     "1001e780",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "100274b0",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10021b70",
+   "fail",
+   "fault",
+   [
+    [
+     "10021c10",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10021d50",
+   "fail",
+   "fault",
+   [
+    [
+     "100152c0",
+     "return kind f64"
+    ],
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "100224d0",
+   "fail",
+   "fault",
+   [
+    [
+     "1000bf30",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10023290",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10023290",
+   "fail",
+   "fault",
+   [
+    [
+     "100235c0",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10023620",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10023700",
+   "fail",
+   "fault",
+   [
+    [
+     "10023bd0",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10026eb0",
+     "return kind strict"
+    ]
+   ]
+  ],
+  [
+   "10024330",
+   "fail",
+   "st0",
+   [
+    [
+     "10027530",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "100243c0",
+   "fail",
+   "fault",
+   [
+    [
+     "10027530",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "10024410",
+   "fail",
+   "call count",
+   [
+    [
+     "100274b0",
+     "x87/frame parameter pnx_st"
+    ],
+    [
+     "10027530",
+     "return kind f64"
+    ]
+   ]
+  ],
+  [
+   "10024a70",
+   "fail",
+   "out-of-region write",
+   [
+    [
+     "10027550",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10024b60",
+   "fail",
+   "memory",
+   [
+    [
+     "10027550",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10024c50",
+   "fail",
+   "out-of-region write",
+   [
+    [
+     "10027550",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10024e30",
+   "fail",
+   "out-of-region write",
+   [
+    [
+     "10027550",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "1017ad80",
+   "fail",
+   "fault",
+   [
+    [
+     "10174830",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10181510",
+   "fail",
+   "fault",
+   [
+    [
+     "10175910",
+     "return kind f32"
+    ]
+   ]
+  ],
+  [
+   "10181520",
+   "fail",
+   "eax",
+   [
+    [
+     "10175bb0",
+     "return kind f32"
+    ]
+   ]
+  ],
+  [
+   "10181540",
+   "fail",
+   "fault",
+   [
+    [
+     "101760f0",
+     "return kind f32"
+    ]
+   ]
+  ],
+  [
+   "10181560",
+   "fail",
+   "fault",
+   [
+    [
+     "10176620",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ],
+  [
+   "10181a60",
+   "fail",
+   "fault",
+   [
+    [
+     "10168f40",
+     "x87/frame parameter pnx_st"
+    ]
+   ]
+  ]
+ ],
+ "reasons": {
+  "": 142
+ }
+}
