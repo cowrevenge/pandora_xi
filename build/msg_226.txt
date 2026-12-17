@@ -1,0 +1,47 @@
+Pass 226: the reference stub now marshals the guest state a callee declares, not just its registers
+
+Group taken: Phase 3's biggest failed cell, why=fault with clean=0 (717 of the 1,121 fault rows). notes/WALL.md
+forbids another call-shape rule on this family until the sub-population is named, so build/faultsplit226.py split it
+first (clean=0 717, clean low 269, clean high with blocks partial 97, clean high with blocks full 38) and
+build/whyfault226.py plus build/price226.py priced rules at ROW level against the SHIPPING stub decision - a rule only
+helps a row when it answers EVERY refusal in that row. 26 rows are blocked by nothing but
+"parameter in_fswx / in_df / in_af / in_zf / in_cf is outside the vocabulary".
+
+Rule (tools/judge_stubs.py, build/patch_statein226.py): a stub parameter named in_<field>, where <field> is a SCALAR
+member of the vendor Guest struct, now becomes g-><field> = (uint32_t)<param>; before the vendor call. That is pass
+221 s mechanism for registers extended over the state the struct really has, and the caller s own shim proves the
+direction - it already writes const uint32_t in_df = g->df;. The field list is PARSED from the read-only
+runtime/guest.h (comment-stripped, taking the last "} Guest;" whose body has a stack pointer because "} GuestXmm;"
+also starts with "} Guest", and only scalar uint8/16/32/64 members), so st[8], mm[8] and xmm[8] stay refused:
+assigning an array is a type error and a stub that guesses the shape of guest state produces a verdict that looks
+real. Registers keep their own path and esp/eip are excluded because the helper owns the callee frame. If the header
+cannot be parsed the set is EMPTY and the rule is inert - an unavailable authority is not a licence to guess.
+PNX_STUB_STATEIN226=0 restores the pre-pass decision word for word.
+
+Control build/control_statein226.py, OFF = tools/judge_stubs.py.bak226 as a second module. Seven arms PASS:
+population 16 of 26 rows fully stubbable, 10 held by a SECOND named reason (out_df, stack word arg_0xc is float,
+x87/frame parameter pnx_st), 0 worse; attributable 16/16; shape 0 violations over 98 callee decisions; predicate 6/6
+with the NO cases (in_st, in_eip, in_bogus, a float ctype, in_esp); can-fail 80 outside rows, 6 moved and all 6
+explained; no-drift 0 of 632 gold rows changed their decision and 0 gold stub TEXTS moved, because the rule can only
+ADD a stub, never edit one; product files moved "" (it is judge-side, so no unit byte changed).
+
+What it earned, said out loud: the acceptance run (build/pool226g.json, XREFRESH=1, one row per chunk, drain stopped)
+re-judged 28 rows - the 16 newly unblocked plus 12 gold controls - and gained ZERO gold while LOSING NONE (all 12
+controls came back gold at clean=100). Two rows moved fail -> error/no_row_output, a NO_ANSWER machinery class that
+the stale queue re-asks, not a verdict. So this is booked as PHASE 1 FIDELITY: 16 more rows now judge on their own
+body instead of running another native unit s body beside them, which is the property the goal asked for. Same call as
+pass 224 s narrow-width global rule: shipped as a proven infidelity removed, with the number it did not move
+printed next to it. Store: 632 gold of 2,269 judged on the 32-bit judge, 624 control-trusted.
+
+The other priced candidate is dead and is recorded as dead: 57 rows blocked only by "no rt_return cleanup in the
+shim" - build/cleanup226.py read those callees own vendor text and 0 of 25 state a cleanup, because they are TAIL
+entries (TAIL CALL: this entry ends in jmp, no epilogue). That is the walled tail lane, not a stub rule. What is left
+in the cell is x87/frame parameter pnx_st (72), return kind strict (57) and return kind f64 (19): one x87/float lane,
+not three rules.
+
+Instruments corrected before their numbers were quoted: the Guest parser reported 0 fields twice (a brace in a
+comment, and [^}]* stopping at the first close) while printing "candidate A answers 0 rows"; the stub-reason counter
+treated the success string "stubbed X via cow_cdecl" as a refusal; the can-fail arm demanded a row GAIN a stub and
+scored "the next gate now reports" as unexplained; and the predicate arm insisted in_esp should be accepted when pass
+221 deliberately leaves esp to the helper. price226.py now asserts the eight registers are present and refuses to be
+believed below 12 fields.

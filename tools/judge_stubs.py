@@ -38,6 +38,55 @@ GPR = ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
 RET_OK = ('void', 'u32', 'u8', 'u16')
 MAX_WORDS = 16                      # COW_CALL_MAX_ARGS in vendor layout/cow_call.h
 
+# PASS 226: the guest state a reference stub may marshal, read out of the read-only vendor Guest struct.
+STUB_STATE_IN226 = (os.environ.get('PNX_STUB_STATEIN226') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_GUEST_H = os.path.join(os.environ.get('COW_VENDOR_WORKING')
+                        or r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything', 'runtime', 'guest.h')
+_GUEST_SCALAR226_CACHE = None
+
+
+def guest_scalar_fields():
+    """Scalar member names of `typedef struct { ... } Guest;`, or an empty set.
+
+    Arrays are excluded on purpose: `st[8]`, `mm[8]`, `xmm[8]` cannot be handed by assignment, and a stub that
+    guessed their shape would produce a verdict that looks real and is not. Comments are stripped first because
+    guest.h puts braces in prose, and the parse takes the LAST '} Guest;' whose body has a stack pointer, because
+    '} GuestXmm;' also starts with '} Guest'.
+    """
+    global _GUEST_SCALAR226_CACHE
+    if _GUEST_SCALAR226_CACHE is not None:
+        return _GUEST_SCALAR226_CACHE
+    fields = set()
+    try:
+        raw = open(_GUEST_H, encoding='utf-8', errors='replace').read()
+        txt = re.sub(r'/\*.*?\*/', '', raw, flags=re.S)
+        txt = re.sub(r'//[^\n]*', '', txt)
+        block = ''
+        for m in re.finditer(r'\}\s*Guest\s*;', txt):
+            i = txt.rfind('typedef struct', 0, m.start())
+            if i < 0:
+                continue
+            cand = txt[txt.find('{', i):m.start()]
+            if 'esp' in cand and len(cand) > len(block):
+                block = cand
+        for m in re.finditer(r'\b(?:uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t'
+                             r'|unsigned|signed|bool)\s+([\w,\s]+?)\s*;', block):
+            for nm in m.group(1).split(','):
+                nm = nm.strip()
+                if re.fullmatch(r'[A-Za-z_]\w*', nm or ''):
+                    fields.add(nm)
+    except OSError:
+        fields = set()
+    fields -= set(GPR) | {'esp', 'eip'}    # registers have their own path; esp/eip belong to the helper's frame, and a
+    # stub that wrote g->esp would corrupt the very frame the vendor call is standing in (pass 221 owns that rule)
+    if len(fields) < 12:                     # a struct with registers and flags cannot be this small
+        fields = set()                       # fail closed: an unavailable authority is not a licence to guess
+    _GUEST_SCALAR226_CACHE = frozenset(fields)
+    return _GUEST_SCALAR226_CACHE
+
+
+_STATE_RE = re.compile(r'in_(\w+)$')
+
 _REG = None
 _INDEX = None
 
@@ -142,6 +191,7 @@ def _is_int_type(ctype):
 def classify(params):
     """(words, reg_in, reg_out, self_name, reason). words = [(offset, pname)] ascending."""
     words, reg_in, reg_out, self_name = [], [], [], None
+    state_in = []                                 # PASS 226: in_<scalar Guest field>
     ecx_from = None
     for (ctype, pname) in params:
         pointer = ctype.endswith('*')
@@ -189,6 +239,16 @@ def classify(params):
                 return None, 'out_%s is not a pointer (%s)' % (m.group(1), ctype)
             reg_out.append((m.group(1), pname))
             continue
+        ms = _STATE_RE.match(pname)
+        if STUB_STATE_IN226 and ms and ms.group(1) in guest_scalar_fields():
+            # PASS 226: the caller's own shim says `const uint32_t in_df = g->df;`, so this parameter IS a value the
+            # caller took out of Guest. The stub reads the fact backwards and writes it before the vendor call.
+            if not _is_int_type(ctype):
+                return None, '%s is %s' % (pname, ctype)
+            if any(f == ms.group(1) for (f, _n) in state_in):
+                continue                          # one assignment per field; first claimant wins (pass 221's rule)
+            state_in.append((ms.group(1), pname))
+            continue
         if pname == 'pnx_entry':
             # NOT guest state: our own harness parameter, which the station adds so a block-entry unit knows the
             # entry it models. The ORIGINAL at that address never takes it, so the stub drops it - that is the
@@ -206,7 +266,7 @@ def classify(params):
         return None, 'two stack words at the same offset'
     if sorted(offs) != offs:
         words = sorted(words)
-    return (words, reg_in, reg_out, self_name), None
+    return (words, reg_in, reg_out, self_name, state_in), None
 
 
 LIFTED_DIRS = [os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly', 'src', 'lifted'),
@@ -340,7 +400,7 @@ def stub_for(entry, want_name=None):
     cls, why = classify(params)
     if cls is None:
         return None, why
-    (words, reg_in, reg_out, self_name) = cls
+    (words, reg_in, reg_out, self_name, state_in) = cls
     # PASS 187: the stub calls the ORIGINAL machine code, so it must supply what the ORIGINAL consumes - and that is
     # not what OUR body consumed. Our prototype only names the registers and stack words our native body happened to
     # need, so a stub built from it can reach the original with a stale g->ecx and fault (measured: 101cc4c0 is gold
@@ -375,6 +435,11 @@ def stub_for(entry, want_name=None):
     missw = sorted(w for w in need_words if w not in offs)
     if missw:
         return None, 'original reads [esp+0x%x] which the signature does not supply' % missw[0]
+    # PASS 226: the caller handed the callee a value it read out of Guest, so the stub must restore that state
+    # before the vendor call. Record the claim here; the write itself goes in the same loop as pass 221's register
+    # writes (that loop is where `lines` exists - appending here would be a NameError at the first stub built).
+    for (_fld, _pn) in (state_in or []):
+        supplied.add(_fld)
     cleanup = cleanup_bytes(entry)
     if cleanup is None:
         return None, 'no rt_return cleanup in the shim'
@@ -397,7 +462,7 @@ def stub_for(entry, want_name=None):
     retctype = 'uint32_t' if ret != 'void' else 'void'
     lines.append('%s %s(%s) {' % (retctype, name, prot))
     lines.append('    Guest *g = pnx_ref_guest;   /* the guest the unit under test is running */')
-    for (regname, pname) in (list(reg_in) + list(extra_reg_in)):
+    for (regname, pname) in (list(reg_in) + list(extra_reg_in) + list(state_in or [])):
         lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
     args = ', '.join('(uint32_t)%s' % n for (_o, n) in words)
     if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):

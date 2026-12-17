@@ -1,11 +1,11 @@
 {
- "failed": 1637,
+ "failed": 1638,
  "missing_text": 0,
  "groups": [
   {
    "kind": "frame",
    "why": "fault",
-   "rows": 453,
+   "rows": 454,
    "smallest": "1000d950",
    "smallest_bytes": 686
   },
@@ -19,7 +19,7 @@
   {
    "kind": "raw",
    "why": "fault",
-   "rows": 197,
+   "rows": 198,
    "smallest": "1003c720",
    "smallest_bytes": 436
   },
@@ -59,13 +59,6 @@
    "smallest_bytes": 668
   },
   {
-   "kind": "frame",
-   "why": "link_error",
-   "rows": 21,
-   "smallest": "1003e660",
-   "smallest_bytes": 1380
-  },
-  {
    "kind": "leaf",
    "why": "fault",
    "rows": 21,
@@ -78,6 +71,13 @@
    "rows": 21,
    "smallest": "1001b4e0",
    "smallest_bytes": 692
+  },
+  {
+   "kind": "frame",
+   "why": "link_error",
+   "rows": 20,
+   "smallest": "1003e660",
+   "smallest_bytes": 1380
   },
   {
    "kind": "leaf",
@@ -101,18 +101,18 @@
    "smallest_bytes": 688
   },
   {
+   "kind": "calls",
+   "why": "memory",
+   "rows": 18,
+   "smallest": "10018410",
+   "smallest_bytes": 443
+  },
+  {
    "kind": "leaf",
    "why": "eax",
    "rows": 18,
    "smallest": "1003ef90",
    "smallest_bytes": 291
-  },
-  {
-   "kind": "calls",
-   "why": "memory",
-   "rows": 17,
-   "smallest": "10018410",
-   "smallest_bytes": 443
   },
   {
    "kind": "calls",
@@ -131,9 +131,9 @@
   {
    "kind": "raw",
    "why": "link_error",
-   "rows": 10,
-   "smallest": "100013a0",
-   "smallest_bytes": 1298
+   "rows": 9,
+   "smallest": "1003e8e0",
+   "smallest_bytes": 1673
   },
   {
    "kind": "raw",
