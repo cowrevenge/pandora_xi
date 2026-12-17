@@ -110,8 +110,77 @@ def units_on_disk():
     return out
 
 
+_SIZES234 = None
+_RE234 = re.compile(r'_([0-9a-f]{8})\.c$')
+
+
+def unit_sizes():
+    """entry -> generated unit size in bytes, cached for the process. The registry does not move during a drain run, and reading
+    all 21,505 records per relaunch cost more than the queue's own bookkeeping (it blew a 240 s shell cap in the
+    pass-234 gate). Empty on failure: the sort then falls back to entry order, which is still a queue, not a lie.
+    """
+    global _SIZES234
+    if _SIZES234 is None:
+        out = {}
+        try:
+            # Do NOT `import build` here: this file lives in build/, so that name binds the build DIRECTORY as a
+            # namespace package and the read silently yields nothing (measured: 21,280 by hand, 0 through the
+            # function). units_on_disk() is this file's own authority on which units exist.
+            for _e, _p in units_on_disk().items():
+                out[_e] = os.path.getsize(_p)
+        except Exception:                          # noqa: BLE001 - a sort key is not worth losing the pool
+            out = {}
+        _SIZES234 = out
+    return _SIZES234
+
+
+def noanswer_reasons():
+    """Reasons that mean 'the machinery did not answer', not 'the judge said no'.
+
+    The drain's OWN NO_ANSWER name - the same tuple the single-row retry already uses - so this file does not
+    grow a second copy of a set that must agree with the prover (pass 224's stranded rows came from exactly
+    that drift; the apply gate asserts the two are equal). Empty when the switch is off.
+    """
+    if os.environ.get('PNX_DRAIN_NOANSWER', '1').strip().lower() in ('0', 'off', 'no', 'false'):
+        return ()
+    return NO_ANSWER
+
+
+def unanswered(have, e):
+    """May the drain still ask row e?
+
+    A row the store holds only as a no-answer has NEVER been judged: there was no side A against side B, only a
+    build or a link that gave up. Every queue position in this file has to agree, because a filter written for
+    genuinely-judged rows silently froze 373 of them as non-gold. A row is re-asked at most
+    PNX_DRAIN_NOANSWER_MAX times so a unit that will never link cannot occupy a core forever.
+    """
+    if e not in have:
+        return True
+    v = have.get(e) or {}
+    reasons = noanswer_reasons()
+    if not reasons or v.get('tier') != 'error' or v.get('why') not in reasons:
+        return False
+    tries = int(v.get('na') or 0)
+    return tries < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '2'))
+
+
 def pool(have):
     mode = os.environ.get('XPOOL', 'todo')
+    if mode == 'noanswer':
+        # PASS 234: the rows the predicate above still allows. SMALLEST generated unit FIRST: this pool exists
+        # to turn a machinery no-answer into a verdict, so the objective is verdicts per hour on a shared core,
+        # and the giants are exactly the rows that failed the machinery (a link that cannot finish, a chunk over
+        # the environment cap). The goal's Phase 3 tie-break agrees - 'take the group's SMALLEST unit' - because
+        # that is where a mechanism is legible. The big ones sink to the end of the same pool and the re-ask cap
+        # keeps any of them from owning a core.
+        rows = [e for e, v in sorted((have or {}).items())
+                if v and v.get('tier') == 'error' and v.get('why') in noanswer_reasons()
+                and int(v.get('na') or 0) < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '2'))]
+        sizes = unit_sizes()
+        rows.sort(key=lambda e: (sizes.get(e, 0), e))
+        print('  noanswer: %d rows hold a reason the prover itself does not call an answer (%s)'
+              % (len(rows), ','.join(noanswer_reasons()) or 'switch off'), flush=True)
+        return rows
     if mode == 'stale':
         # PASS 220: the goal is that judged gold is the REAL number. A gold row whose bytes moved since it was
         # proved is not a claim about this tree, so ask it again. The fingerprint comes from the shipping judge
@@ -143,7 +212,7 @@ def pool(have):
         # restart re-asks the rows it already judged (it burned 330 rows of work and reported no growth,
         # because the printed 'judged' count and the pool both ignored the store). XREFRESH=1 re-asks anyway.
         if os.environ.get('XREFRESH', '') != '1':
-            rows = [e for e in rows if e not in have]
+            rows = [e for e in rows if unanswered(have, e)]      # PASS 234: a no-answer is still askable
         return rows
     u = units_on_disk()                                # only rows we can actually judge
     if mode == 'changed':
@@ -242,6 +311,12 @@ def main():
                 print('  fp(%s) failed %r' % (e, exc), flush=True)
                 r['fp'] = None
             r['ts'] = time.strftime('%Y-%m-%dT%H:%M:%S%z')
+            old = cur.get(e) or {}
+            if (old.get('tier') == 'error' and old.get('why') in NO_ANSWER
+                    and r.get('why') in NO_ANSWER):
+                # PASS 234: a row re-asked because it never answered, that failed to answer again. Counting it is
+                # what lets the queue spend a core on it ONCE and then stop, instead of looping on it forever.
+                r['na'] = int(old.get('na') or 0) + 1
             cur[e] = r
         gold = [e for e in batch if (cur.get(e) or {}).get('tier') == 'gold']
         prev = json.load(open(MIRROR, encoding='utf-8')) if os.path.isfile(MIRROR) else {}

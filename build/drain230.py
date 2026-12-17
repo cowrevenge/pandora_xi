@@ -141,7 +141,7 @@ def shards(n):
         except Exception as exc:                                 # noqa: BLE001
             print('  pool %s failed: %r' % (spec, exc), flush=True)
             pool = []
-        pool = [e for e in pool if e not in have] if spec.endswith('.json') else pool
+        pool = [e for e in pool if Q.unanswered(have, e)] if spec.endswith('.json') else pool
         total += len(pool)
         if not pool:
             print('  pool %s: empty' % spec, flush=True)
@@ -242,6 +242,15 @@ def alive(i):
 def supervisor(n, budget, chunk, minutes):
     os.makedirs(WORKDIR, exist_ok=True)
     files, total = shards(n)
+    try:
+        # the shared plan: everything every pool intended to ask, so a drained worker keeps the core busy
+        _plan = []
+        for (fp, _c) in files:
+            if fp and os.path.isfile(fp):
+                _plan += json.load(open(fp, encoding='utf-8'))
+        print('  reservoir holds %d rows' % write_reservoir(_plan), flush=True)
+    except (OSError, ValueError):
+        pass
     print('drain230: pool %d rows across %d workers' % (total, n), flush=True)
     for i in range(n):
         print('   worker %d: %d rows -> %s' % (i, files[i][1], os.path.basename(files[i][0])), flush=True)
@@ -279,15 +288,65 @@ def supervisor(n, budget, chunk, minutes):
     print('drain230 window over', flush=True)
 
 
+RESERVOIR = (os.environ.get('DRAIN_RESERVOIR') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+RES_FILE = os.path.join(WORKDIR, 'shared.json')
+RES_ROWS = 400            # how many rows a relaunched worker takes from the reservoir at a time
+
+
+def write_reservoir(rows):
+    """The union of every pool's plan, kept so a drained worker still has something to do.
+
+    It is a PLAN, not a queue position: _remaining filters it by the stores every time, so a row answered by
+    another worker is never handed out again, and rows a live worker is holding are excluded too (two workers on
+    one row is wasted compute, not a wrong verdict - the merge keeps the newest timestamp).
+    """
+    try:
+        os.makedirs(WORKDIR, exist_ok=True)
+        json.dump(sorted(set(rows)), open(RES_FILE, 'w', encoding='utf-8'), indent=0)
+        return len(set(rows))
+    except OSError:
+        return 0
+
+
+def _reservoir_slice(i, have):
+    if not RESERVOIR or not os.path.isfile(RES_FILE):
+        return []
+    try:
+        pool = json.load(open(RES_FILE, encoding='utf-8'))
+    except (OSError, ValueError):
+        return []
+    held = set()
+    for f in os.listdir(WORKDIR):
+        m = re.match(r'pool_w(\d+)(_r\d+)?\.json$', f)
+        if not m or int(m.group(1)) == i:
+            continue
+        try:
+            held |= set(json.load(open(os.path.join(WORKDIR, f), encoding='utf-8')))
+        except (OSError, ValueError):
+            pass
+    free = [e for e in pool if e not in have and e not in held]
+    return free[:RES_ROWS]
+
+
 def _remaining(i):
     """Re-slice worker i's shard from the rows still unanswered (used when relaunching)."""
     have = load(STORE)
     for (k, v) in all_worker_rows().items():
         have.setdefault(k, v)
     src = os.path.join(WORKDIR, 'pool_w%d.json' % i)
-    if not os.path.isfile(src):
-        return None
-    rows = [e for e in json.load(open(src, encoding='utf-8')) if e not in have]
+    rows = []
+    if os.path.isfile(src):
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        sys.path.insert(0, HERE)
+        import queue32 as _Q                                       # noqa: E402
+        # PASS 234: the workers' own predicate, so a re-slice cannot drop a no-answer the store still holds.
+        rows = [e for e in json.load(open(src, encoding='utf-8')) if _Q.unanswered(have, e)]
+    if not rows:
+        # PASS 234: the worker's own pool ran dry. Before, this returned None and the supervisor left a core idle
+        # while another pool still held thousands of rows; now it draws from the shared plan.
+        rows = _reservoir_slice(i, have)
+        if rows:
+            print('  worker %d drained its shard - drawing %d rows from the reservoir' % (i, len(rows)), flush=True)
     if not rows:
         return None
     fp = os.path.join(WORKDIR, 'pool_w%d_r%d.json' % (i, int(time.time())))

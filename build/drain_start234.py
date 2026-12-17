@@ -1,0 +1,47 @@
+"""Pass 234: restart the drain with the no-answer pool at the head of the queue list.
+
+DRAIN_POOLS becomes 'noanswer,stale,pool195.json'. noanswer is first because those 354 rows are counted as judged
+on the board while no judge ever compared two sides, and the measured conversion on the smallest 30 was 30 real
+verdicts and 26 gold - the best yield per row of any pool in this project. Workers are distributed round-robin and
+the shared reservoir means a drained worker still keeps its core busy.
+"""
+import json
+import os
+import subprocess
+import sys
+import time
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(R)
+POOLS = os.environ.get('POOLS', 'noanswer,stale,pool195.json')
+WORKERS = os.environ.get('WORKERS', '12')
+
+
+def main():
+    if '--stop' in sys.argv:
+        subprocess.run([sys.executable, os.path.join(R, 'build', 'drain230.py'), '--pause'], cwd=R)
+        subprocess.run([sys.executable, os.path.join(R, 'build', 'drainkill231.py')], cwd=R)
+        print('stopped')
+        return 0
+    env = dict(os.environ)
+    env.update({'DRAIN_POOLS': POOLS, 'DRAIN_WORKERS': WORKERS, 'XCHUNK': '3', 'XBUDGET': '1800',
+                'DRAIN_MINUTES': '900'})
+    log = os.path.join(R, 'build', 'drain234.log')
+    pidf = os.path.join(R, 'build', 'drain234.pid')
+    if os.path.isfile(log):
+        try:
+            os.remove(log)
+        except OSError:
+            log = os.path.join(R, 'build', 'drain234b.log')
+    fh = open(log, 'wb')
+    p = subprocess.Popen([sys.executable, os.path.join(R, 'build', 'drain230.py'), '--supervise'],
+                         cwd=R, stdout=fh, stderr=subprocess.STDOUT, env=env,
+                         creationflags=0x08000000)
+    json.dump({'pid': p.pid, 'pools': POOLS, 'workers': WORKERS,
+               'started': time.strftime('%Y-%m-%dT%H:%M:%S%z')}, open(pidf, 'w'))
+    print('supervisor pid %d pools %s log %s' % (p.pid, POOLS, log))
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
