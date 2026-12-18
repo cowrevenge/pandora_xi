@@ -1,0 +1,97 @@
+machine nocompile rows: 45
+fingerprint vs the bytes on disk: moved 42, SAME 0, no stored fp 3
+  -> rows the stale pool will ask: 42 ; rows FROZEN on a verdict it will never revisit: 3
+  tree: 1 entries, 10 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32240ac000: 0/1 pass  (302s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 304s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  edx                                  1
+
+one example per pattern:
+  edx                          0x10030f30  7 mismatch(es), first at state 194 (edx) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=edx #/# esp=#/# clean=435 a
+  x86 verdicts: {'fail': 1}
+  10030f30 stored nocompile compile:C1083    || today fail      edx              blocks=31/35 clean=435
+  tree: 1 entries, 10 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32240ac000: 0/1 pass  (3s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  eax                                  1
+
+one example per pattern:
+  eax                          0x100673b0  10 mismatch(es), first at state 48 (eax) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=eax #/# esp=#/# clean=50 af
+  x86 verdicts: {'fail': 2}
+  100673b0 stored nocompile compile_blocked  || today fail      eax              blocks=3/3 clean=50
+  tree: 1 entries, 10 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32240ac000: 0/1 pass  (3s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  fault                                1
+
+one example per pattern:
+  fault                        0x10095430  10 mismatch(es), first at state 49 (fault) fault 0/-# @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=29 a
+  x86 verdicts: {'fail': 3}
+  10095430 stored nocompile compile_blocked  || today fail      fault            blocks=74/74 clean=29
+  tree: 1 entries, 10 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32240ac000: 0/1 pass  (27s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 37s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x100d7450  10 mismatch(es), first at state 117 (memory) fault 0/0 @# #/# x4 stack store=extra A:0/# B:3/# reg=- #/# esp=#/# clean=3
+  x86 verdicts: {'fail': 4}
+  100d7450 stored nocompile compile_error    || today fail      memory           blocks=74/74 clean=318
+  tree: 1 entries, 10 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32240ac000: 1/1 pass  (6s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 6s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'fail': 4, 'gold': 1}
+  100d8520 stored nocompile compile:C1083    || today gold                       blocks=360/360 clean=0
+
+transitions: {'nocompile -> fail/edx': 1, 'nocompile -> fail/eax': 1, 'nocompile -> fail/fault': 1, 'nocompile -> fail/memory': 1, 'nocompile -> gold/': 1}

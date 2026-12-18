@@ -1,0 +1,112 @@
+D:\Projects\Working\cowrevenge\pandora_xi\build\seam3_240.py:13: SyntaxWarning: invalid escape sequence '\s'
+  python build\seam3_240.py
+=== 10043e40 stored tier=gold why= blocks=3/3 clean=100 verified=True tail_seam=10043f00 kind=None
+=== 1005e300 stored tier=gold why= blocks=3/3 clean=100 verified=True tail_seam=10081550 kind=None
+=== 1011d970 stored tier=gold why= blocks=4/4 clean=100 verified=True tail_seam=1011d440 kind=None
+  tree: 1 entries, 14 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk seam240offc000: 1/1 pass  (253s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 253s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 3}
+  [off] 10043e40 tier=gold     why=                       blocks=3/3 clean=100 afault=None samecrash=None judge=None
+  tree: 1 entries, 18 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk seam240offc000: 1/1 pass  (2s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 2s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 3}
+  [off] 1005e300 tier=gold     why=                       blocks=3/3 clean=100 afault=None samecrash=None judge=None
+  tree: 1 entries, 24 files
+  link_closure: registry candidates: 21505
+  link_closure: +6 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 6 admitted source(s) into the tree
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk seam240offc000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 3}
+  [off] 1011d970 tier=gold     why=                       blocks=4/4 clean=100 afault=None samecrash=None judge=None
+  tree: 1 entries, 14 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+
+TIERS  error 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 247s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  no_adapter                           1
+
+one example per pattern:
+  no_adapter                   0x10043e40  no src/lifted file for this entry
+  x86 verdicts: {'error': 3}
+  [on] 10043e40 tier=error    why=no_adapter             blocks=None clean=None afault=None samecrash=None judge=None
+  tree: 1 entries, 18 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+
+TIERS  error 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 0s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  no_adapter                           1
+
+one example per pattern:
+  no_adapter                   0x1005e300  no src/lifted file for this entry
+  x86 verdicts: {'error': 3}
+  [on] 1005e300 tier=error    why=no_adapter             blocks=None clean=None afault=None samecrash=None judge=None
+  tree: 1 entries, 24 files
+  link_closure: registry candidates: 21504
+  link_closure: +6 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 6 admitted source(s) into the tree
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk seam240offc000: LINK FAIL -> D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build/lift_seam240_on\compile_seam240offc000.log
+   cow_1011d970.obj : error LNK2019: unresolved external symbol _NetCellFont_MeasureTextWidthAll referenced in function _pnx_seam_real_1011d970
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_seam240_on\lift_seam240offc000.exe : fatal error LNK1120: 1 unresolved externals
+   
+
+TIERS  error 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  link_error                           1
+
+one example per pattern:
+  link_error                   0x1011d970  D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build/lift_seam240_on\compile_seam240offc000.log
+  x86 verdicts: {'error': 3}
+  [on] 1011d970 tier=error    why=link_error             blocks=None clean=None afault=None samecrash=None judge=None

@@ -1,0 +1,36 @@
+Pass 240: the seam stub is not machinery-broken - my reading was shared-scratch noise; walled with a named reopen condition
+
+Group taken: the named gate on the reference-stub seam (PNX_STUB_SEAM222), which pass 222 shut off after
+it took three proven-gold rows down (10043e40, 1005e300 -> callee-saved register; 1011d970 -> fault).
+
+Measured (build/seam3_240.py, private scratch, drain undisturbed): with the switch OFF all three are gold
+(3/3, 3/3, 4/4 blocks, clean=100, each verified) so the stored verdicts reproduce against the current
+tree; with it ON, 10043e40 reaches fail / callee-saved register, blocks=3/3 clean=0 - the same symptom
+pass 222 recorded, unchanged by everything since.
+
+RETRACTION: my first ON-arm run returned no_adapter twice and link_error once, and I started writing this
+pass as "the arm has been machinery-broken since pass 237". Those are NO_ANSWER classes produced by
+sharing the prover scratch with the 12 live drain workers. With a private tag/tree/judge_src the row
+judges. The defect is real but it is a fidelity defect, not a link defect.
+
+Also refuted my next guess with the source: cow_thiscall_cdecl is static inline in layout/cow_call.h, so
+the stub's helper is always available - my "symbol not in the compiled set" reading came from scanning
+the two files link_files_for returns instead of the chunk the linker sees (build/seamstub240.py,
+build/whocalls240.py). build/seamwhat240.py shows the switch does not change the shim text at all, so the
+difference is in what the link set admits.
+
+Decision, written rather than shipped: the switch stays off. Shipping it now takes three gold rows to
+fail, and a change that makes any gold non-gold is not pushed until the rule is fixed. notes/WALL.md gains
+the group with a three-step reopen condition: get the harness line for the other two rows, decide whether
+the station's tail_seam wrapper or the pasted stub is the code that runs on side B (if the harness answers
+the seam first, the stub can never restore callee-saved registers and the fix belongs to the wrapper, not
+to judge_stubs.py), then re-judge the three rows plus the 72 that carry a tail_seam and flip only if gold
+lost is zero.
+
+Also measured, no rule needed: 42 of the machine tier's 45 nocompile rows have MOVED fingerprints and 0
+have the same one, so the stale pool will re-ask all of them (build/machnc240.py) - pass 239's fixes are
+sufficient there.
+
+Drain gains, not credited to a rule: 2,121 -> 2,166 gold of 8,620 judged on the counted 32-bit judge,
+2,112 control-trusted. Native 99.8%, x64 0 errors, x86 0 errors, DLL LINKED, notes/WALL.md 6 groups,
+judge id 1650084a7206 untouched.

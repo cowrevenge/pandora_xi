@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 99.8% native, 9.9% judged gold on the 32-bit judge (2,121 gold of 8,590 judged there), pass rate 24.7% (gold / judged). 2,071 of that gold survived the sabotage control on that judge.
+## Pandora XI: 99.8% native, 10.1% judged gold on the 32-bit judge (2,166 gold of 8,620 judged there), pass rate 25.1% (gold / judged). 2,112 of that gold survived the sabotage control on that judge.
 
-Measured at commit 45edcc582, 2026-12-18 14:00 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit a1ac39f94, 2026-12-18 14:53 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (32,234 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
 
 ```
 native   ####################  99.8%  21,457 / 21,505 functions
-judged   ##..................   9.9%  2,121 / 21,505  (32-bit judge; 8,590 rows judged there)
+judged   ##..................  10.1%  2,166 / 21,505  (32-bit judge; 8,620 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,24 +27,24 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 2,121 |
-| of those, survived the sabotage control on THAT judge | 2,071 |
-| rows judged on the 32-bit judge so far | 8,590 |
-| gold rows re-proved against the bytes on disk this run | 2,065 of 2,121 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 2,166 |
+| of those, survived the sabotage control on THAT judge | 2,112 |
+| rows judged on the 32-bit judge so far | 8,620 |
+| gold rows re-proved against the bytes on disk this run | 2,106 of 2,166 |
 | machine-model tier (guess until the 32-bit judge says gold) | 270 |
 |   pnxm_ externs the x64 link leaves unresolved | pnxm_rt_call_indirect, pnxm_rt_cpuid |
-| gold rows still current against the code they LINKED | 2,102 of 2,121 (19 re-ask pending) |
+| gold rows still current against the code they LINKED | 2,143 of 2,166 (23 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 4,775 |
 | not converted (no unit on disk) | 0 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 8,590 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,287 units   1,929 gold   3,116 judged there   61.9%
-  makes calls to another unit by name         8,988 units      77 gold   3,328 judged there    2.3%
-  calls through a raw address                 4,775 units       0 gold   1,584 judged there    0.0%
-  has pnx_frame                               9,920 units      34 gold   3,463 judged there    1.0%
-  x87                                         1,789 units     103 gold     819 judged there   12.6%
+unit texts on disk this run; gold and judged are the 32-bit judge, 8,620 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,287 units   1,973 gold   3,121 judged there   63.2%
+  makes calls to another unit by name         8,988 units      77 gold   3,342 judged there    2.3%
+  calls through a raw address                 4,775 units       0 gold   1,594 judged there    0.0%
+  has pnx_frame                               9,920 units      34 gold   3,479 judged there    1.0%
+  x87                                         1,789 units     104 gold     819 judged there   12.7%
 
 Raw-address call sites left: 11,145 (in 4,775 units, 2,905 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
 Fixed-offset accesses left: 43,198 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,397 units) - counted this run
@@ -66,7 +66,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 238 (recorded at 094bc925c; this board at 45edcc582) | class: pass 238: make the machine tier gold REAL - the sabotage control was being erased by my own pass-237b rule (assemble() re-synthesised the machine shim every run and deleted the scribble), so 12 of 12 machine gold rows survived a sabotage they should have failed; now assemble() leaves the shim alone while PNX_POISON_INFLIGHT=1 and 40 of 40 flip to fail. And queue_missing - this file's own name for "the judge returned no record" - was not in the re-ask set, so 887 rows repo-wide were counted as judged forever (44 in this tier, machine gold 37 -> 47). | group taken: the machine tier (270 rows): its gold had neither a real verdict nor a working control. Residual machinery named for the next pass: compile_blocked 28 (a sibling in the chunk fails, the row is innocent), compile:C1083 11, no_adapter 9. | rule changed: tools/judge_native.py assemble() honours PNX_POISON_INFLIGHT (switch PNX_MACHINE_POISON238) and build/queue32.py poison_x86 declares itself in flight; build/queue32.py NO_ANSWER gains queue_missing and its invariant with the prover is now a SUBSET test. build/drain230.py: a worker with no shard gets the reservoir instead of crashing the supervisor on os.path.basename(None). | +270 native, +100 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 5 (level-2 headings)
+Last pass: pass 239 (recorded at 094bc925c; this board at a1ac39f94) | class: pass 239: the drain had NO gold protection at all. drain230.merge() computed real_new/real_old as "(tier) not in NO_ANSWER" while NO_ANSWER holds REASONS, so both were always True, the branch that keeps a verdict over a machinery no-answer could never fire, and 18 rows the judge had PROVEN gold were buried by link_error/no_adapter records carrying no fingerprint. Found only by driving merge() itself - every text arm had passed. | group taken: the machine tier and the drain that judges it (goal number first). Residual: machine tier compile_blocked 27 and compile:C1083 11; 658 rows repo-wide still hold queue_missing and are re-askable; the machine tier still shows 5 error and 45 nocompile. | rule changed: build/drain230.py: one helper _noanswer_239(rec) asks the field that holds the reason, used on both sides, plus a no-answer with NO fingerprint is absence of evidence not evidence the bytes moved (switch PNX_DRAIN_GOLDSAFE239). build/queue32.py: the single-row retry waits for LNK1104 cannot-open-file (a lock on the harness exe, XLOCKWAIT) and the pass-238 poison marker that had been written three times is deduped. tools/judge_native.py: a synthesised machine shim is published to the shared build/judge_src, never while a control is in flight (PNX_MACHINE_PUBLISH239). build/restore239.py restored 14 gold rows only where the pass-220 fingerprint still matches the bytes on disk. | +270 native, +100 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 6 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
