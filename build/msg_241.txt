@@ -1,0 +1,35 @@
+Pass 241: machine tier fault cell - the import-thunk theory is refuted, with the numbers
+
+Group taken: the machine tier's biggest failed cell. build/machfail241.py over the counted store: 270
+machine rows, 145 fail, cells fault 63 | eax 24 | edx 15 | call count 13 | memory 9 | out-of-region write
+9 | no clean state 5 | callee-saved 2 | st0 2 | call args 2. Smallest unit in the biggest cell is
+1011df80 (1,494 B, blocks=10/10, clean=40): full coverage, so it goes everywhere and disagrees somewhere.
+
+The harness's own line for it (private scratch, drain undisturbed, self control says not harness noise):
+first mismatch at state 48 (fault) fault 0/-1073741819 @00000000, esp=0fbc37d4/0fbc37a0 - side A
+completes and side B takes an access violation at zero.
+
+Tested and killed: that the targets are MSVC import thunks (ff 25 rva), which would make an unbound side B
+jump to 0 for the whole cell. build/machtgt241.py reads the real bytes from
+generated/FFXiMain.unpacked.dll (the shipped FFXiMain.dll is protected: .text SizeOfRawData=0 and would
+have 'proved' everything is zeros) and classifies every call target of every machine row whose first
+mismatch is fault: rows calling at least one import thunk: 2 (10179430, 10245e00); 33 rows all-code; 10
+rows with no call target in the text. 2 of 63 - the explanation is dead for this cell.
+
+Two bugs in my own instrument, both caught before any number was quoted: I compared absolute addresses
+against the section table's RVAs (so every target came back unmapped, including one plainly in .text), and
+I read the 64-bit ImageBase field from a PE32 image and got 0x00329000, which is really SizeOfImage. Ask
+Magic first; subtract ImageBase before the lookup; and the instrument now carries a known answer (0x100014a0
+must map and must not be zeros).
+
+Also shipped (board honesty): tools/status.py read m['last']['sha'] for the 'recorded at' provenance while
+every build/record_NNN.py writes 'commit', so the line that exists to say which commit the board describes
+was naming an older one (build/patch_boardsha241.py; commit preferred, sha fallback, ? when neither).
+
+No rule shipped for the cell: the call helpers are faithful ports (pnxm_cow_frame vs layout/cow_call.h:158,
+pnxm_cow_thiscall vs :87), the thunk theory is dead, and a guess touching 145 rows is the expensive kind.
+One attempt spent, evidence written here and in docs/WORKLOG.md; the user has assigned the next pass.
+
+Drain gains, not credited to a rule: 2,240 gold of 8,641 judged on the counted 32-bit judge (2,185 control
+trusted), machine tier 47 gold / 10 silver / 13 weak / 145 fail / 45 nocompile / 5 error. Native 99.8%, x64
+0 errors, x86 0 errors, DLL LINKED, notes/WALL.md 6 groups, judge id 1650084a7206 untouched.

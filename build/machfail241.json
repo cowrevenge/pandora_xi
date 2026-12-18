@@ -1,0 +1,1017 @@
+[
+ {
+  "why": "st0",
+  "size": 1323,
+  "entry": "1004e200",
+  "blocks": "5/5",
+  "clean": 105
+ },
+ {
+  "why": "eax",
+  "size": 1457,
+  "entry": "10313820",
+  "blocks": "7/7",
+  "clean": 105
+ },
+ {
+  "why": "call count",
+  "size": 1461,
+  "entry": "102d67e4",
+  "blocks": "4/4",
+  "clean": 96
+ },
+ {
+  "why": "edx",
+  "size": 1485,
+  "entry": "10316e30",
+  "blocks": "7/7",
+  "clean": 105
+ },
+ {
+  "why": "fault",
+  "size": 1494,
+  "entry": "1011df80",
+  "blocks": "10/10",
+  "clean": 40
+ },
+ {
+  "why": "fault",
+  "size": 1514,
+  "entry": "101005f0",
+  "blocks": "6/6",
+  "clean": 56
+ },
+ {
+  "why": "call count",
+  "size": 1516,
+  "entry": "100a36a0",
+  "blocks": "7/7",
+  "clean": 105
+ },
+ {
+  "why": "fault",
+  "size": 1553,
+  "entry": "10200bb0",
+  "blocks": "8/8",
+  "clean": 35
+ },
+ {
+  "why": "fault",
+  "size": 1567,
+  "entry": "10071bf0",
+  "blocks": "9/12",
+  "clean": 18
+ },
+ {
+  "why": "no clean state",
+  "size": 1604,
+  "entry": "10315da2",
+  "blocks": "4/4",
+  "clean": 0
+ },
+ {
+  "why": "eax",
+  "size": 1843,
+  "entry": "10116fe0",
+  "blocks": "10/10",
+  "clean": 105
+ },
+ {
+  "why": "eax",
+  "size": 1844,
+  "entry": "1006ca20",
+  "blocks": "21/23",
+  "clean": 105
+ },
+ {
+  "why": "call count",
+  "size": 1857,
+  "entry": "102d9338",
+  "blocks": "4/4",
+  "clean": 90
+ },
+ {
+  "why": "fault",
+  "size": 1860,
+  "entry": "10044ac0",
+  "blocks": "13/13",
+  "clean": 232
+ },
+ {
+  "why": "fault",
+  "size": 1860,
+  "entry": "10228c10",
+  "blocks": "25/25",
+  "clean": 69
+ },
+ {
+  "why": "call count",
+  "size": 1882,
+  "entry": "102d7448",
+  "blocks": "4/4",
+  "clean": 86
+ },
+ {
+  "why": "call count",
+  "size": 1941,
+  "entry": "102d8ec7",
+  "blocks": "4/4",
+  "clean": 82
+ },
+ {
+  "why": "call count",
+  "size": 1944,
+  "entry": "1026cfc0",
+  "blocks": "35/35",
+  "clean": 28
+ },
+ {
+  "why": "call count",
+  "size": 1948,
+  "entry": "102d8d52",
+  "blocks": "4/4",
+  "clean": 111
+ },
+ {
+  "why": "call count",
+  "size": 1993,
+  "entry": "102d6491",
+  "blocks": "4/4",
+  "clean": 88
+ },
+ {
+  "why": "eax",
+  "size": 2001,
+  "entry": "100340c0",
+  "blocks": "13/13",
+  "clean": 105
+ },
+ {
+  "why": "edx",
+  "size": 2025,
+  "entry": "102174d0",
+  "blocks": "6/6",
+  "clean": 233
+ },
+ {
+  "why": "fault",
+  "size": 2026,
+  "entry": "10082c60",
+  "blocks": "11/11",
+  "clean": 37
+ },
+ {
+  "why": "edx",
+  "size": 2026,
+  "entry": "10123eb0",
+  "blocks": "15/15",
+  "clean": 85
+ },
+ {
+  "why": "fault",
+  "size": 2060,
+  "entry": "101c4860",
+  "blocks": "8/8",
+  "clean": 0
+ },
+ {
+  "why": "fault",
+  "size": 2076,
+  "entry": "1013c110",
+  "blocks": "7/7",
+  "clean": 41
+ },
+ {
+  "why": "fault",
+  "size": 2151,
+  "entry": "1012c980",
+  "blocks": "28/28",
+  "clean": 39
+ },
+ {
+  "why": "memory",
+  "size": 2163,
+  "entry": "100d7510",
+  "blocks": "28/28",
+  "clean": 69
+ },
+ {
+  "why": "eax",
+  "size": 2195,
+  "entry": "10327dbb",
+  "blocks": "3/3",
+  "clean": 55
+ },
+ {
+  "why": "fault",
+  "size": 2222,
+  "entry": "101c48c0",
+  "blocks": "8/8",
+  "clean": 23
+ },
+ {
+  "why": "edx",
+  "size": 2235,
+  "entry": "102f379c",
+  "blocks": "11/11",
+  "clean": 39
+ },
+ {
+  "why": "edx",
+  "size": 2258,
+  "entry": "102bea3f",
+  "blocks": "29/29",
+  "clean": 73
+ },
+ {
+  "why": "fault",
+  "size": 2258,
+  "entry": "10328599",
+  "blocks": "3/3",
+  "clean": 54
+ },
+ {
+  "why": "fault",
+  "size": 2290,
+  "entry": "10327b03",
+  "blocks": "3/3",
+  "clean": 49
+ },
+ {
+  "why": "eax",
+  "size": 2347,
+  "entry": "10117000",
+  "blocks": "10/10",
+  "clean": 105
+ },
+ {
+  "why": "no clean state",
+  "size": 2364,
+  "entry": "10317730",
+  "blocks": "0/11",
+  "clean": 0
+ },
+ {
+  "why": "call count",
+  "size": 2466,
+  "entry": "102d95a4",
+  "blocks": "4/4",
+  "clean": 133
+ },
+ {
+  "why": "no clean state",
+  "size": 2487,
+  "entry": "10321868",
+  "blocks": "6/6",
+  "clean": 0
+ },
+ {
+  "why": "no clean state",
+  "size": 2492,
+  "entry": "103218d6",
+  "blocks": "6/6",
+  "clean": 0
+ },
+ {
+  "why": "fault",
+  "size": 2493,
+  "entry": "10266f30",
+  "blocks": "6/6",
+  "clean": 25
+ },
+ {
+  "why": "fault",
+  "size": 2502,
+  "entry": "1027c8d0",
+  "blocks": "32/32",
+  "clean": 172
+ },
+ {
+  "why": "fault",
+  "size": 2572,
+  "entry": "10266dd0",
+  "blocks": "6/6",
+  "clean": 27
+ },
+ {
+  "why": "eax",
+  "size": 2817,
+  "entry": "1006bf60",
+  "blocks": "14/14",
+  "clean": 111
+ },
+ {
+  "why": "fault",
+  "size": 2818,
+  "entry": "103280f5",
+  "blocks": "3/3",
+  "clean": 33
+ },
+ {
+  "why": "eax",
+  "size": 2866,
+  "entry": "1031454a",
+  "blocks": "65/66",
+  "clean": 885
+ },
+ {
+  "why": "fault",
+  "size": 2884,
+  "entry": "10272630",
+  "blocks": "15/15",
+  "clean": 58
+ },
+ {
+  "why": "fault",
+  "size": 2959,
+  "entry": "102bc740",
+  "blocks": "7/12",
+  "clean": 0
+ },
+ {
+  "why": "fault",
+  "size": 2963,
+  "entry": "101f68f0",
+  "blocks": "25/25",
+  "clean": 42
+ },
+ {
+  "why": "edx",
+  "size": 2967,
+  "entry": "102f55e4",
+  "blocks": "12/12",
+  "clean": 44
+ },
+ {
+  "why": "out-of-region write",
+  "size": 3167,
+  "entry": "1031af50",
+  "blocks": "31/31",
+  "clean": 477
+ },
+ {
+  "why": "fault",
+  "size": 3362,
+  "entry": "1011ed70",
+  "blocks": "29/36",
+  "clean": 0
+ },
+ {
+  "why": "fault",
+  "size": 3406,
+  "entry": "10285f20",
+  "blocks": "15/15",
+  "clean": 54
+ },
+ {
+  "why": "fault",
+  "size": 3418,
+  "entry": "101232e0",
+  "blocks": "32/32",
+  "clean": 33
+ },
+ {
+  "why": "fault",
+  "size": 3463,
+  "entry": "100dc120",
+  "blocks": "3/3",
+  "clean": 76
+ },
+ {
+  "why": "fault",
+  "size": 3466,
+  "entry": "100dc130",
+  "blocks": "3/3",
+  "clean": 70
+ },
+ {
+  "why": "fault",
+  "size": 3467,
+  "entry": "100dc140",
+  "blocks": "3/3",
+  "clean": 73
+ },
+ {
+  "why": "out-of-region write",
+  "size": 3635,
+  "entry": "1031f6a5",
+  "blocks": "69/73",
+  "clean": 85
+ },
+ {
+  "why": "fault",
+  "size": 3836,
+  "entry": "1027dd90",
+  "blocks": "7/7",
+  "clean": 136
+ },
+ {
+  "why": "fault",
+  "size": 3846,
+  "entry": "10156c30",
+  "blocks": "49/52",
+  "clean": 58
+ },
+ {
+  "why": "fault",
+  "size": 3944,
+  "entry": "100da580",
+  "blocks": "13/13",
+  "clean": 60
+ },
+ {
+  "why": "fault",
+  "size": 4055,
+  "entry": "10072e00",
+  "blocks": "58/58",
+  "clean": 129
+ },
+ {
+  "why": "memory",
+  "size": 4212,
+  "entry": "102abee0",
+  "blocks": "22/97",
+  "clean": 5
+ },
+ {
+  "why": "fault",
+  "size": 4221,
+  "entry": "1019f960",
+  "blocks": "63/63",
+  "clean": 55
+ },
+ {
+  "why": "eax",
+  "size": 4263,
+  "entry": "10056400",
+  "blocks": "68/68",
+  "clean": 61
+ },
+ {
+  "why": "no clean state",
+  "size": 4431,
+  "entry": "1031b22b",
+  "blocks": "0/17",
+  "clean": 0
+ },
+ {
+  "why": "fault",
+  "size": 4479,
+  "entry": "101dd650",
+  "blocks": "73/73",
+  "clean": 67
+ },
+ {
+  "why": "fault",
+  "size": 4563,
+  "entry": "102ac050",
+  "blocks": "84/84",
+  "clean": 249
+ },
+ {
+  "why": "fault",
+  "size": 4649,
+  "entry": "103285e0",
+  "blocks": "3/3",
+  "clean": 43
+ },
+ {
+  "why": "fault",
+  "size": 4797,
+  "entry": "101303e0",
+  "blocks": "66/66",
+  "clean": 530
+ },
+ {
+  "why": "out-of-region write",
+  "size": 4921,
+  "entry": "102d92ad",
+  "blocks": "59/59",
+  "clean": 70
+ },
+ {
+  "why": "fault",
+  "size": 5089,
+  "entry": "100b7af0",
+  "blocks": "77/77",
+  "clean": 72
+ },
+ {
+  "why": "fault",
+  "size": 5148,
+  "entry": "10127fa0",
+  "blocks": "64/64",
+  "clean": 69
+ },
+ {
+  "why": "fault",
+  "size": 5303,
+  "entry": "1032433b",
+  "blocks": "16/16",
+  "clean": 36
+ },
+ {
+  "why": "fault",
+  "size": 5536,
+  "entry": "100294b0",
+  "blocks": "33/62",
+  "clean": 0
+ },
+ {
+  "why": "fault",
+  "size": 5565,
+  "entry": "102aa5a0",
+  "blocks": "32/40",
+  "clean": 47
+ },
+ {
+  "why": "memory",
+  "size": 6414,
+  "entry": "101a1580",
+  "blocks": "68/68",
+  "clean": 175
+ },
+ {
+  "why": "eax",
+  "size": 6631,
+  "entry": "10148d00",
+  "blocks": "118/118",
+  "clean": 1733
+ },
+ {
+  "why": "fault",
+  "size": 6777,
+  "entry": "102dad00",
+  "blocks": "42/42",
+  "clean": 68
+ },
+ {
+  "why": "edx",
+  "size": 7264,
+  "entry": "1031b43c",
+  "blocks": "49/50",
+  "clean": 107
+ },
+ {
+  "why": "fault",
+  "size": 8049,
+  "entry": "1031b269",
+  "blocks": "58/58",
+  "clean": 1313
+ },
+ {
+  "why": "eax",
+  "size": 8777,
+  "entry": "103224e3",
+  "blocks": "126/126",
+  "clean": 140
+ },
+ {
+  "why": "fault",
+  "size": 8993,
+  "entry": "102b7ed0",
+  "blocks": "37/81",
+  "clean": 51
+ },
+ {
+  "why": "out-of-region write",
+  "size": 9076,
+  "entry": "10326a91",
+  "blocks": "0/41",
+  "clean": 0
+ },
+ {
+  "why": "call count",
+  "size": 9292,
+  "entry": "100fa050",
+  "blocks": "77/77",
+  "clean": 61
+ },
+ {
+  "why": "fault",
+  "size": 9690,
+  "entry": "102ac130",
+  "blocks": "129/129",
+  "clean": 47
+ },
+ {
+  "why": "call count",
+  "size": 9795,
+  "entry": "10178250",
+  "blocks": "156/156",
+  "clean": 87
+ },
+ {
+  "why": "edx",
+  "size": 10193,
+  "entry": "10030f30",
+  "blocks": "31/35",
+  "clean": 435
+ },
+ {
+  "why": "eax",
+  "size": 10572,
+  "entry": "1031efb2",
+  "blocks": "8/36",
+  "clean": 102
+ },
+ {
+  "why": "callee-saved register",
+  "size": 10633,
+  "entry": "1000de80",
+  "blocks": "73/75",
+  "clean": 97
+ },
+ {
+  "why": "fault",
+  "size": 10723,
+  "entry": "1011ff70",
+  "blocks": "48/49",
+  "clean": 80
+ },
+ {
+  "why": "fault",
+  "size": 11193,
+  "entry": "102c8522",
+  "blocks": "59/59",
+  "clean": 54
+ },
+ {
+  "why": "fault",
+  "size": 12268,
+  "entry": "10253870",
+  "blocks": "67/67",
+  "clean": 35
+ },
+ {
+  "why": "fault",
+  "size": 12304,
+  "entry": "100161b0",
+  "blocks": "107/107",
+  "clean": 48
+ },
+ {
+  "why": "memory",
+  "size": 12542,
+  "entry": "103161a8",
+  "blocks": "43/43",
+  "clean": 194
+ },
+ {
+  "why": "eax",
+  "size": 12545,
+  "entry": "1031f3d8",
+  "blocks": "155/199",
+  "clean": 97
+ },
+ {
+  "why": "edx",
+  "size": 12615,
+  "entry": "1031fc0a",
+  "blocks": "188/190",
+  "clean": 179
+ },
+ {
+  "why": "out-of-region write",
+  "size": 13079,
+  "entry": "1011d640",
+  "blocks": "61/61",
+  "clean": 68
+ },
+ {
+  "why": "st0",
+  "size": 13915,
+  "entry": "10316e4d",
+  "blocks": "48/50",
+  "clean": 282
+ },
+ {
+  "why": "eax",
+  "size": 14446,
+  "entry": "1031383d",
+  "blocks": "50/52",
+  "clean": 316
+ },
+ {
+  "why": "eax",
+  "size": 14469,
+  "entry": "102da847",
+  "blocks": "42/78",
+  "clean": 107
+ },
+ {
+  "why": "fault",
+  "size": 15557,
+  "entry": "10245e00",
+  "blocks": "47/82",
+  "clean": 483
+ },
+ {
+  "why": "edx",
+  "size": 16005,
+  "entry": "102fb8c0",
+  "blocks": "96/96",
+  "clean": 176
+ },
+ {
+  "why": "memory",
+  "size": 16505,
+  "entry": "101b3b50",
+  "blocks": "38/63",
+  "clean": 138
+ },
+ {
+  "why": "fault",
+  "size": 18399,
+  "entry": "102f7fe0",
+  "blocks": "51/54",
+  "clean": 43
+ },
+ {
+  "why": "call count",
+  "size": 18728,
+  "entry": "102197f0",
+  "blocks": "261/261",
+  "clean": 160
+ },
+ {
+  "why": "eax",
+  "size": 23054,
+  "entry": "102dfeb9",
+  "blocks": "89/91",
+  "clean": 127
+ },
+ {
+  "why": "fault",
+  "size": 23937,
+  "entry": "10157fa0",
+  "blocks": "116/148",
+  "clean": 100
+ },
+ {
+  "why": "memory",
+  "size": 24880,
+  "entry": "101a1fe0",
+  "blocks": "243/243",
+  "clean": 59
+ },
+ {
+  "why": "fault",
+  "size": 25172,
+  "entry": "1031edea",
+  "blocks": "82/92",
+  "clean": 98
+ },
+ {
+  "why": "eax",
+  "size": 25852,
+  "entry": "10312cf2",
+  "blocks": "122/128",
+  "clean": 1087
+ },
+ {
+  "why": "out-of-region write",
+  "size": 29555,
+  "entry": "1031b30c",
+  "blocks": "112/115",
+  "clean": 1961
+ },
+ {
+  "why": "eax",
+  "size": 29631,
+  "entry": "1000d6e0",
+  "blocks": "115/172",
+  "clean": 198
+ },
+ {
+  "why": "call args",
+  "size": 29662,
+  "entry": "102a2210",
+  "blocks": "97/193",
+  "clean": 149
+ },
+ {
+  "why": "fault",
+  "size": 29982,
+  "entry": "101d0c70",
+  "blocks": "143/150",
+  "clean": 53
+ },
+ {
+  "why": "eax",
+  "size": 30303,
+  "entry": "1003d9a0",
+  "blocks": "42/125",
+  "clean": 248
+ },
+ {
+  "why": "fault",
+  "size": 31408,
+  "entry": "102f8262",
+  "blocks": "53/110",
+  "clean": 0
+ },
+ {
+  "why": "fault",
+  "size": 31434,
+  "entry": "1000fa80",
+  "blocks": "122/126",
+  "clean": 138
+ },
+ {
+  "why": "out-of-region write",
+  "size": 31748,
+  "entry": "1027ddb0",
+  "blocks": "120/123",
+  "clean": 50
+ },
+ {
+  "why": "call args",
+  "size": 31896,
+  "entry": "10287fd0",
+  "blocks": "565/565",
+  "clean": 115
+ },
+ {
+  "why": "eax",
+  "size": 34288,
+  "entry": "1014e7b0",
+  "blocks": "67/201",
+  "clean": 1970
+ },
+ {
+  "why": "eax",
+  "size": 35874,
+  "entry": "1019fd50",
+  "blocks": "235/344",
+  "clean": 1959
+ },
+ {
+  "why": "eax",
+  "size": 37089,
+  "entry": "10325a60",
+  "blocks": "88/124",
+  "clean": 790
+ },
+ {
+  "why": "fault",
+  "size": 37180,
+  "entry": "10001520",
+  "blocks": "59/119",
+  "clean": 79
+ },
+ {
+  "why": "edx",
+  "size": 37495,
+  "entry": "1000fbf0",
+  "blocks": "72/147",
+  "clean": 498
+ },
+ {
+  "why": "memory",
+  "size": 38301,
+  "entry": "1003db60",
+  "blocks": "46/178",
+  "clean": 534
+ },
+ {
+  "why": "call count",
+  "size": 39667,
+  "entry": "1012b880",
+  "blocks": "28/280",
+  "clean": 240
+ },
+ {
+  "why": "fault",
+  "size": 41074,
+  "entry": "102429a0",
+  "blocks": "236/236",
+  "clean": 109
+ },
+ {
+  "why": "out-of-region write",
+  "size": 42261,
+  "entry": "101b36f0",
+  "blocks": "59/148",
+  "clean": 98
+ },
+ {
+  "why": "edx",
+  "size": 51190,
+  "entry": "10322961",
+  "blocks": "156/198",
+  "clean": 172
+ },
+ {
+  "why": "eax",
+  "size": 52335,
+  "entry": "101c60e0",
+  "blocks": "138/142",
+  "clean": 220
+ },
+ {
+  "why": "fault",
+  "size": 57825,
+  "entry": "1000ef30",
+  "blocks": "119/320",
+  "clean": 315
+ },
+ {
+  "why": "edx",
+  "size": 64738,
+  "entry": "102d4efb",
+  "blocks": "28/194",
+  "clean": 220
+ },
+ {
+  "why": "fault",
+  "size": 68958,
+  "entry": "102c4e6e",
+  "blocks": "53/341",
+  "clean": 126
+ },
+ {
+  "why": "callee-saved register",
+  "size": 83935,
+  "entry": "1000dad0",
+  "blocks": "54/288",
+  "clean": 66
+ },
+ {
+  "why": "eax",
+  "size": 84571,
+  "entry": "10314273",
+  "blocks": "213/258",
+  "clean": 125
+ },
+ {
+  "why": "fault",
+  "size": 108060,
+  "entry": "10080dc0",
+  "blocks": "168/326",
+  "clean": 153
+ },
+ {
+  "why": "fault",
+  "size": 111013,
+  "entry": "10236fe0",
+  "blocks": "188/350",
+  "clean": 51
+ },
+ {
+  "why": "out-of-region write",
+  "size": 121563,
+  "entry": "101bc100",
+  "blocks": "140/317",
+  "clean": 1163
+ },
+ {
+  "why": "memory",
+  "size": 129002,
+  "entry": "1016e930",
+  "blocks": "184/543",
+  "clean": 60
+ },
+ {
+  "why": "fault",
+  "size": 130035,
+  "entry": "10179430",
+  "blocks": "879/925",
+  "clean": 287
+ },
+ {
+  "why": "fault",
+  "size": 150152,
+  "entry": "102435f0",
+  "blocks": "481/598",
+  "clean": 182
+ },
+ {
+  "why": "edx",
+  "size": 167520,
+  "entry": "102d320f",
+  "blocks": "26/646",
+  "clean": 352
+ },
+ {
+  "why": "fault",
+  "size": 170096,
+  "entry": "102ec7ae",
+  "blocks": "184/300",
+  "clean": 59
+ },
+ {
+  "why": "edx",
+  "size": 193732,
+  "entry": "102756c0",
+  "blocks": "375/382",
+  "clean": 96
+ },
+ {
+  "why": "memory",
+  "size": 331012,
+  "entry": "100cbde0",
+  "blocks": "105/1155",
+  "clean": 427
+ }
+]

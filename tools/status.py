@@ -767,7 +767,11 @@ def render(m):
         elif not _lp:
             _lp = _mm208.group(1) if _mm208 else '(unlabelled)'
 
-        _lsha = m['last'].get('sha') or '?'
+        # PASS 241: build/record_NNN.py writes d['commit']; only record_pass_82 writes 'sha'. Reading
+        # just 'sha' made the board print a provenance from an OLDER record ('recorded at 094bc925c' while
+        # last_pass.json said pass 240 at 5dc622b55) - the line that exists to say which commit the board
+        # describes was describing a different one. Accept either name; '?' when neither is present.
+        _lsha = m['last'].get('commit') or m['last'].get('sha') or '?'
         _where = '' if _lsha in ('?', m['sha']) else ' (recorded at %s; this board at %s)' % (_lsha, m['sha'])
         ap('Last pass: pass %s%s | class: %s | group taken: %s | rule changed: %s | %s native, %s gold, '
            'x64 errors %s -> %s%s'
