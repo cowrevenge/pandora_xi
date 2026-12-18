@@ -46,10 +46,10 @@ mach_judged = [e for e in mach if st32.get(e)]
 mach_gold = [e for e in mach_judged if (st32.get(e) or {}).get('tier') == 'gold']
 
 d['pass'] = 237
-d['class'] = ('pass 237: apply BRIEF_MACHINE_TIER.md - the machine-model tier. 318 units (the handoff said 322; four '
-              'entries have since gained real units and were NOT overwritten) from tools/pnx_mach_gen.py, judged on '
-              'the counted 32-bit harness through a synthesised shim. Guess tier until the judge says gold. Switch '
-              'PNX_MACHINE237.')
+d['class'] = ('pass 237: apply BRIEF_MACHINE_TIER.md - the machine-model tier. 270 units installed (the handoff said '
+              '322; four entries have since gained real units and were not overwritten, and 48 are deferred because an '
+              'installed native caller still needs their old header), judged on the counted 32-bit harness through a '
+              'synthesised shim. Guess tier until the judge says gold. Switch PNX_MACHINE237.')
 d['native_delta'] = len(mach)
 d['gold_delta'] = gold32 - prev
 d['group'] = ('A user handoff, not a Phase 3 cell: the last 1.5 per cent of units that were never native. They are '

@@ -3,22 +3,21 @@
   "native": 21457,
   "universe": 21505,
   "native_pct": 99.8,
-  "judged_gold": 1773,
+  "judged_gold": 1855,
   "dll": "LINKED (32,234 objects)",
   "x64_errors": 0,
   "ptrw_warnings": 0,
-  "x86_errors": 0,
-  "units_on_disk": 21505
+  "x86_errors": 0
  },
- "class": "pass 237: apply BRIEF_MACHINE_TIER.md - the machine-model tier. 318 units (the handoff said 322; four entries have since gained real units and were NOT overwritten) from tools/pnx_mach_gen.py, judged on the counted 32-bit harness through a synthesised shim. Guess tier until the judge says gold. Switch PNX_MACHINE237.",
+ "class": "pass 237: apply BRIEF_MACHINE_TIER.md - the machine-model tier. 270 units installed (the handoff said 322; four entries have since gained real units and were not overwritten, and 48 are deferred because an installed native caller still needs their old header), judged on the counted 32-bit harness through a synthesised shim. Guess tier until the judge says gold. Switch PNX_MACHINE237.",
  "commit": "a02cab4f",
- "gold_delta": 532,
+ "gold_delta": 100,
  "group": "A user handoff, not a Phase 3 cell: the last 1.5 per cent of units that were never native. They are NOT typed C - each keeps the vendor semantics on a LOCAL machine model, PnxMach, produced from the vendor Guest by renaming, so a judge shim hands the unit the very machine the harness runs by casting Guest* to PnxMach*. The brief claims were measured before trusting: pnx_mach.h byte-identical to the handoff (the vendor tree had not moved), guest-tell histogram EMPTY over all 318 (so counting them inside native is honest), and the open-extern claim needed two passes: 0 undefined at compile time because the generator emits per-entry bridges as static inline inside each unit, and exactly 0 declared-not-defined names that the linker still needs, both covered by runtime/pnx_mach_judge.c. ['pnxm_rt_call_indirect', 'pnxm_rt_cpuid']",
  "measured": {
   "pass237_installed": "318 machine units + 318 headers copied, 186 replaced files removed (93 guest-shaped pairs), registry 21,280 -> 21,505 rows (21,187 native + 270 machine). Four handoff entries that have since gained units were left alone: ['100dbeb0', '100dbfe0', '100dc1b0', '102d9502']",
-  "pass237_judged": "the tier is judgeable, not just buildable: through the counted 32-bit harness with a private scratch and one row per call, 10052800 came back gold blocks=8/8 clean=100 and 10044ac0 a real fail. Since the drain started again, 9 of the 270 machine rows have a verdict and 0 are gold.",
+  "pass237_judged": "the tier is judgeable, not just buildable: through the counted 32-bit harness with a private scratch and one row per call, 10052800 came back gold blocks=8/8 clean=100 and 10044ac0 a real fail. Since the drain started again, 204 of the 270 machine rows have a verdict and 14 are gold.",
   "pass237_x64": "x64 stays honest: the board now prints NOT LINKED with the 2 pnxm_ forwards the machine tier leaves unresolved (pnxm_rt_call_indirect, pnxm_rt_cpuid) and says the judge runtime is 32-bit only, instead of a bare not linked. x64 and x86 COMPILE errors are reported separately from that link state.",
-  "pass237_store": "counted 32-bit judge: 1836 gold of 6958 judged, 1809 control-trusted (delta +532 since the previous record; the machine rows are newly queueable so part of this is the tier). x64 backlog store 12446 rows / 4882 gold."
+  "pass237_store": "counted 32-bit judge: 1873 gold of 7456 judged, 1837 control-trusted (delta +100 since the previous record; the machine rows are newly queueable so part of this is the tier). x64 backlog store 12446 rows / 4882 gold."
  },
  "native_delta": 270,
  "next": "(1) Make the release caller closure iterate to a fixed point for HEADER changes (the reopen condition), then land the pass-205 rule (already written and controlled). (2) Keep the standing drain running - the biggest lever on judged gold. (3) pnx_frame x fault fix 2 is the seam-answered esp/return discipline named in pass 204. (4) Phase 2 raw-call targets, 0x10152ef0 (1,129) first. (5) Phase 1 stub fidelity 101cc4c0. (6) Phase 4 after Phase 3.",
@@ -32,6 +31,6 @@
  "x64_after": 0,
  "x64_before": 0,
  "base_commit": "7065fc50",
- "sha": "87171394c",
+ "sha": "094bc925c",
  "wall_groups": 1
 }
