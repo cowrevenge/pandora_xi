@@ -1,0 +1,30 @@
+{
+ "lost": [
+  {
+   "entry": "10129c20",
+   "tier": "error",
+   "why": "link_error"
+  },
+  {
+   "entry": "10129f80",
+   "tier": "error",
+   "why": "no_adapter"
+  },
+  {
+   "entry": "1012a300",
+   "tier": "nocompile",
+   "why": "compile:C1083"
+  },
+  {
+   "entry": "1012a400",
+   "tier": "error",
+   "why": "no_adapter"
+  }
+ ],
+ "machinery": [
+  "10129c20",
+  "10129f80",
+  "1012a300",
+  "1012a400"
+ ]
+}

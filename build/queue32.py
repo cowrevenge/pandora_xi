@@ -70,6 +70,10 @@ if WORKER != '':
                 pass
 BUDGET = float(os.environ.get('XBUDGET', '1500'))
 CHUNK = int(os.environ.get('XCHUNK', '8'))
+# PASS 239: see the booking site - a no-answer must not replace a still-valid gold record.
+GOLDSAFE239 = (os.environ.get('PNX_DRAIN_GOLDSAFE239') or '1').strip().lower() in (
+    '1', 'on', 'yes', 'true')
+
 NO_ANSWER = ('compile_blocked', 'link_error', 'harness_timeout', 'build_exception',
              'no_adapter', 'no_row_output', 'no_generated_body', 'awaiting_solo',
              # PASS 238: this file's OWN name for "the judge returned no record for the row" (booked
@@ -347,6 +351,28 @@ def pool(have):
     return [e for e in sorted(u) if e not in done]
 
 
+def _lock_in_log_239(JN):
+    """True when the newest prover log in THIS worker's scratch says LNK1104 'cannot open file'.
+
+    Only that message. A real undefined symbol is not a timing problem and must stay an error.
+    """
+    try:
+        bd = getattr(JN, 'X86_BUILD_DIR', None) or os.path.join(
+            JN.VENDOR_WORKING, 'build', 'lift_pnx32_x86')
+        if not bd or not os.path.isdir(bd):
+            return False
+        logs = [os.path.join(bd, f) for f in os.listdir(bd) if f.endswith('.log')]
+        if not logs:
+            return False
+        newest = max(logs, key=os.path.getmtime)
+        if time.time() - os.path.getmtime(newest) > 120:
+            return False
+        txt = open(newest, encoding='utf-8', errors='replace').read(200000)
+        return 'LNK1104' in txt and 'cannot open file' in txt
+    except Exception:                                           # noqa: BLE001
+        return False
+
+
 def poison_x86(JN, entries):
     """Sabotage, on the 32-bit judge. A PASS is not a PASS until this makes it fail."""
     if not entries:
@@ -370,14 +396,6 @@ def poison_x86(JN, entries):
                 return False
             open(p, 'w', encoding='utf-8').write(
                 txt[:m.start()] + '    wr32(0x10485699u, 0xDEADBEEFu); /* POISON */\n' + txt[m.start():])
-        # PASS 238: assemble() re-synthesises a machine row's shim every run, which would delete the
-        # scribble written above before the poisoned run started. Declare the control in flight so the
-        # file I just edited survives into the run that is supposed to fail.
-        os.environ['PNX_POISON_INFLIGHT'] = '1'
-        # PASS 238: assemble() re-synthesises a machine row's shim every run, which would delete the
-        # scribble written above before the poisoned run started. Declare the control in flight so the
-        # file I just edited survives into the run that is supposed to fail.
-        os.environ['PNX_POISON_INFLIGHT'] = '1'
         # PASS 238: assemble() re-synthesises a machine row's shim every run, which would delete the
         # scribble written above before the poisoned run started. Declare the control in flight so the
         # file I just edited survives into the run that is supposed to fail.
@@ -427,6 +445,15 @@ def main():
             print('  chunk of %d raised %r' % (len(batch), exc), flush=True)
             v = {}
         for e in [x for x in batch if (v.get(x) or {}).get('why') in NO_ANSWER]:
+            # PASS 239b: the link_error population of the drain is dominated by LNK1104 'cannot open
+            # file <...>.exe' - the harness exe is still held by a child that has not exited. That is a
+            # LOCK, not a link failure, and waiting a moment before asking again turns it into a verdict
+            # instead of a fake error the merge guard then has to defend.
+            try:
+                if _lock_in_log_239(JN):
+                    time.sleep(float(os.environ.get('XLOCKWAIT', '5')))
+            except Exception:                                   # noqa: BLE001
+                pass
             try:
                 one = JN.judge_x86([e]) or {}
                 if one.get(e):
@@ -458,6 +485,26 @@ def main():
                 # PASS 234: a row re-asked because it never answered, that failed to answer again. Counting it is
                 # what lets the queue spend a core on it ONCE and then stop, instead of looping on it forever.
                 r['na'] = int(old.get('na') or 0) + 1
+            # PASS 239: a MACHINERY no-answer may not un-prove gold. link_error / no_adapter / C1083
+            # mean the PROVER failed to answer (lift_proof refuses to 'blame 400 entries to a single bad
+            # one'); this file used to book them onto the row and REPLACE the record, so a sibling's
+            # failure deleted a proven gold - and because the bytes never moved, the fingerprint rule
+            # then protected that bad verdict forever. A real FAIL always overwrites: that is evidence.
+            # If the bytes moved, the old gold no longer describes them and the no-answer may in.
+            if (GOLDSAFE239 and (old or {}).get('tier') == 'gold'
+                    and r.get('why') in NO_ANSWER):
+                try:
+                    _same = bool(r.get('fp')) and r.get('fp') == old.get('fp')
+                except Exception:                               # noqa: BLE001
+                    _same = False
+                if _same:
+                    old = dict(old)
+                    old['na'] = int(old.get('na') or 0) + 1
+                    old['shadow'] = '%s/%s' % (r.get('tier'), r.get('why'))
+                    cur[e] = old                                # keep the proven verdict
+                    print('  gold kept despite %s/%s for %s (same bytes; re-ask %s)'
+                          % (r.get('tier'), r.get('why'), e, old['na']), flush=True)
+                    continue
             cur[e] = r
         gold = [e for e in batch if (cur.get(e) or {}).get('tier') == 'gold']
         prev = json.load(open(MIRROR, encoding='utf-8')) if os.path.isfile(MIRROR) else {}

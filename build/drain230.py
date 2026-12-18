@@ -40,10 +40,28 @@ WORKDIR = os.path.join(ROOT, 'build', 'drain230')
 SUP_LOG = os.path.join(HERE, 'drain230_supervisor.log')
 SUP_PID = os.path.join(HERE, 'drain230_supervisor.pid')
 PAUSE = os.path.join(HERE, 'drain.pause')
+
+# PASS 239b: see merge() - an un-fingerprinted no-answer may not replace a real verdict.
+GOLDSAFE239 = (os.environ.get('PNX_DRAIN_GOLDSAFE239') or '1').strip().lower() in (
+    '1', 'on', 'yes', 'true')
 NO_ANSWER = ('compile_blocked', 'link_error', 'harness_timeout', 'build_exception',
              'no_adapter', 'no_row_output', 'no_generated_body', 'awaiting_solo',
              'queue_missing')
 REAL = ('gold', 'fail', 'silver', 'weak', 'noisy', 'timeout', 'hang', 'nocompile', 'error')
+
+
+def _noanswer_239(rec):
+    """Did the MACHINERY fail to answer, or did the judge say no?
+
+    The reason lives in 'why'; 'tier' is 'error'/'nocompile' for both a machinery failure and (in this
+    store) some real outcomes, so any test that reads the tier is not asking the question it names.
+    """
+    rec = rec or {}
+    why = rec.get('why')
+    if why in NO_ANSWER:
+        return True
+    # a record with no reason at all and an error tier is the prover giving up, not a judgement
+    return rec.get('tier') in ('error', 'nocompile') and not why
 
 
 def load(path):
@@ -177,10 +195,24 @@ def merge():
             added += 1
             continue
         same_fp = (r.get('fp') or '') == (old.get('fp') or '') and r.get('fp')
-        real_new = (r.get('tier') or '') not in NO_ANSWER
-        real_old = (old.get('tier') or '') not in NO_ANSWER
+        # PASS 239c: these two compared a TIER to a set of REASONS, so they were always True and the
+        # branch below could never fire - which is how link_error records with no fingerprint buried 12
+        # rows the judge had proved. Ask the field that holds the reason, on both sides, through one
+        # helper so the two cannot drift apart again.
+        real_new = not _noanswer_239(r)
+        real_old = not _noanswer_239(old)
         if same_fp and not real_new and real_old:
             kept += 1                           # bytes unchanged: do not trade a verdict for a machinery answer
+            continue
+        # PASS 239b: a NO_ANSWER with no fingerprint at all proves nothing about the bytes - the
+        # booking stores fp=None when the fingerprint call raises, precisely so provenance cannot lose
+        # a verdict. Treat that as ABSENCE of evidence, not as evidence that the bytes moved; otherwise
+        # a prover that failed to answer deletes a real verdict (measured: 12 gold rows buried this way,
+        # each still gold in a worker store and each with a stored record carrying no fp and no ts).
+        if (not real_new) and real_old and not r.get('fp') and GOLDSAFE239:
+            kept += 1
+            print('  kept %s (%s/%s) over an un-fingerprinted %s/%s'
+                  % (e, old.get('tier'), old.get('why'), r.get('tier'), r.get('why')), flush=True)
             continue
         if old.get('tier') == 'gold' and r.get('tier') != 'gold' and not same_fp:
             cur[e] = r                          # bytes moved: the gold claim is stale, replace it

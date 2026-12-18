@@ -1,0 +1,32 @@
+Pass 239: the drain had no gold protection at all - merge() compared a tier to a set of reasons
+
+Group taken: still the machine tier and the drain that judges it, because judged gold was going DOWN
+with no judgement behind it.
+
+Measured (build/goldloss239.py --git 28be2023, goldloss_cause239.py, whyburied239.py): 18 rows the
+counted judge had PROVEN gold were booked as machinery no-answers (13 link_error, 4 no_adapter, 1
+compile:C1083) with no unit changed; the buried rows are still gold in the worker stores and the
+counted records carry fp=None and ts=None; 220 synthesised machine shims never reached the shared
+build/judge_src because assemble() writes JUDGE_SRC, which in worker mode is the worker's copy.
+
+THE BUG (found only by the behavioural arm, after every text arm passed): drain230.merge() computed
+real_new/real_old as '(tier) not in NO_ANSWER', but NO_ANSWER holds REASONS and a machinery record's
+tier is error/nocompile - so both were always True, the same_fp branch could never fire, and 'kept'
+counted an unreachable line. The drain has had no gold protection since it was written.
+
+Rules (all unhashed): patch_mergepred239c.py puts the decision behind one helper _noanswer_239(rec)
+that asks the field holding the reason, on both sides; patch_mergeguard239b.py adds that a no-answer
+with NO fingerprint is absence of evidence, not evidence the bytes moved, and makes the single-row
+retry wait for LNK1104 'cannot open file' (a lock on the harness exe, the message that dominates these
+link_error rows); patch_goldprotect239.py publishes a synthesised machine shim to the shared dir, never
+while a sabotage control is in flight (PNX_MACHINE_PUBLISH239, PNX_DRAIN_GOLDSAFE239). The pass-238
+poison marker had been written three times because that patch's before text is a prefix of its own
+after; deduped.
+
+Repairs: build/restore239.py restored 14 of the 18 only where the pass-220 fingerprint still matches
+the bytes on disk (4 refused fail-closed - three gold records predate the fp field and stay in the
+noanswer lane, one genuinely moved and must be re-judged).
+
+Counted 32-bit judge now 2,121 gold of 8,590 judged (1,872 at the pass-237 baseline), 2,071 control
+trusted, 2,102 of 2,121 gold still current against the code they linked. Native 99.8%, x64 0 errors,
+x86 0 errors, DLL LINKED, WALL 5 groups, judge id 1650084a7206 untouched.

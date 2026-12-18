@@ -312,11 +312,8 @@ MACHINE_ON237 = (os.environ.get('PNX_MACHINE237') or '1').strip().lower() in ('1
 # PASS 238: let a running sabotage control own the shim file it just edited (see assemble()).
 MACHINE_POISON238 = (os.environ.get('PNX_MACHINE_POISON238') or '1').strip().lower() in (
     '1', 'on', 'yes', 'true')
-# PASS 238: let a running sabotage control own the shim file it just edited (see assemble()).
-MACHINE_POISON238 = (os.environ.get('PNX_MACHINE_POISON238') or '1').strip().lower() in (
-    '1', 'on', 'yes', 'true')
-# PASS 238: let a running sabotage control own the shim file it just edited (see assemble()).
-MACHINE_POISON238 = (os.environ.get('PNX_MACHINE_POISON238') or '1').strip().lower() in (
+# PASS 239: publish a synthesised machine shim to the shared judge_src so other workers can see it.
+MACHINE_PUBLISH239 = (os.environ.get('PNX_MACHINE_PUBLISH239') or '1').strip().lower() in (
     '1', 'on', 'yes', 'true')
 MACHINE_HDR237 = os.path.join(NATIVE, 'include', 'pnx_mach.h')
 MACHINE_JUDGE237 = os.path.join(ROOT, 'runtime', 'pnx_mach_judge.c')
@@ -662,6 +659,22 @@ def assemble(entries):
             if not (MACHINE_POISON238 and os.environ.get('PNX_POISON_INFLIGHT') == '1'
                     and os.path.exists(shim)):
                 open(shim, 'w', encoding='utf-8').write(_ms237)
+                # PASS 239: in worker mode JUDGE_SRC is the worker's PRIVATE copy, so a shim generated
+                # here was invisible to every other worker - measured: 220 machine shims existed only in
+                # worker-private directories, and a worker that had never seen the entry reported 'no
+                # adapter', which the drain then booked as a verdict. The text is deterministic from the
+                # registry, so publishing it is a cache fill, not a special case. Never while a sabotage
+                # control is in flight, so no poisoned text can leak to another worker.
+                if MACHINE_PUBLISH239 and not os.environ.get('PNX_POISON_INFLIGHT'):
+                    try:
+                        _shared = os.path.join(ROOT, 'build', 'judge_src')
+                        if os.path.abspath(_shared) != os.path.abspath(JUDGE_SRC):
+                            os.makedirs(_shared, exist_ok=True)
+                            _sp = os.path.join(_shared, 'cow_%s.c' % e)
+                            if not os.path.exists(_sp) or open(_sp, encoding='utf-8', errors='replace').read() != _ms237:
+                                open(_sp, 'w', encoding='utf-8').write(_ms237)
+                    except OSError as _exc:                     # a cache fill must never fail a row
+                        print('  (machine shim publish skipped: %r)' % _exc, flush=True)
         elif not os.path.exists(shim):
             # PASS 237: a machine-model row with the switch off, or any row without a shim, is skipped as before
             _ms237 = machine_shim_237(e) if MACHINE_ON237 else None
