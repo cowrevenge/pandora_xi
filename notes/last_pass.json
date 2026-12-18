@@ -1,35 +1,37 @@
 {
  "board": {
-  "native": 21187,
+  "native": 21457,
   "universe": 21505,
-  "native_pct": 98.5,
-  "judged_gold": 1304,
-  "dll": "LINKED (31,916 objects)",
+  "native_pct": 99.8,
+  "judged_gold": 1773,
+  "dll": "LINKED (32,234 objects)",
   "x64_errors": 0,
   "ptrw_warnings": 0,
-  "x86_errors": 0
+  "x86_errors": 0,
+  "units_on_disk": 21505
  },
- "class": "pass 236: composition check with the pass-235 callee scan. 25 gold callers whose callees are all gold rejudged with REAL callees instead of stubs; 25 of 25 gold in both arms, so no gold depends on a stub. notes/COMPOSITION.csv.",
+ "class": "pass 237: apply BRIEF_MACHINE_TIER.md - the machine-model tier. 318 units (the handoff said 322; four entries have since gained real units and were NOT overwritten) from tools/pnx_mach_gen.py, judged on the counted 32-bit harness through a synthesised shim. Guess tier until the judge says gold. Switch PNX_MACHINE237.",
  "commit": "a02cab4f",
- "gold_delta": 119,
- "group": "The goal composition check, due every 10 passes (last run pass 230 on 21 rows). Selection now calls judge_native.callees_of_235, the same scan the callee stamp uses, because an include-only match is blind to a callee reached through the shim pnx_tail_/pnx_call_ seam. Population is 25 (the whole set of gold rows on the counted judge that call an installed unit whose callees are all gold), so the sample is capped by the data, not by the 200 ceiling. The seam arm of my own control measured 0 rows enlarged, reported rather than dressed up.",
+ "gold_delta": 532,
+ "group": "A user handoff, not a Phase 3 cell: the last 1.5 per cent of units that were never native. They are NOT typed C - each keeps the vendor semantics on a LOCAL machine model, PnxMach, produced from the vendor Guest by renaming, so a judge shim hands the unit the very machine the harness runs by casting Guest* to PnxMach*. The brief claims were measured before trusting: pnx_mach.h byte-identical to the handoff (the vendor tree had not moved), guest-tell histogram EMPTY over all 318 (so counting them inside native is honest), and the open-extern claim needed two passes: 0 undefined at compile time because the generator emits per-entry bridges as static inline inside each unit, and exactly 0 declared-not-defined names that the linker still needs, both covered by runtime/pnx_mach_judge.c. ['pnxm_rt_call_indirect', 'pnxm_rt_cpuid']",
  "measured": {
-  "pass236_composition": "25 rows checked, 25 gold in BOTH arms, 1 where the stub arm actually replaced a callee. All 25 recorded in notes/COMPOSITION.csv with both arms side by side; the 25 flagged rows are the seam rows, not failures.",
-  "pass236_reopen": "build/seamarm236.py re-judged the population with PNX_STUB_SEAM222=1, one row per judge_x86 call, in a private scratch: 8 of 8 stayed gold. That satisfies the reopen condition for THIS family, but the switch stays off: flipping a judge-side default on 8 rows while pass 222 three counter-examples (10043e40, 1005e300, 1011d970) sit unrechecked is how gold quietly moves. The next pass touching the stub lane re-runs those three first.",
-  "pass236_store": "counted 32-bit judge: 1417 gold of 5432 judged, 1388 control-trusted (delta +119 since the previous record, all of it the drain). x64 backlog store 12446 rows / 4882 gold."
+  "pass237_installed": "318 machine units + 318 headers copied, 186 replaced files removed (93 guest-shaped pairs), registry 21,280 -> 21,505 rows (21,187 native + 270 machine). Four handoff entries that have since gained units were left alone: ['100dbeb0', '100dbfe0', '100dc1b0', '102d9502']",
+  "pass237_judged": "the tier is judgeable, not just buildable: through the counted 32-bit harness with a private scratch and one row per call, 10052800 came back gold blocks=8/8 clean=100 and 10044ac0 a real fail. Since the drain started again, 9 of the 270 machine rows have a verdict and 0 are gold.",
+  "pass237_x64": "x64 stays honest: the board now prints NOT LINKED with the 2 pnxm_ forwards the machine tier leaves unresolved (pnxm_rt_call_indirect, pnxm_rt_cpuid) and says the judge runtime is 32-bit only, instead of a bare not linked. x64 and x86 COMPILE errors are reported separately from that link state.",
+  "pass237_store": "counted 32-bit judge: 1836 gold of 6958 judged, 1809 control-trusted (delta +532 since the previous record; the machine rows are newly queueable so part of this is the tier). x64 backlog store 12446 rows / 4882 gold."
  },
- "native_delta": 0,
+ "native_delta": 270,
  "next": "(1) Make the release caller closure iterate to a fixed point for HEADER changes (the reopen condition), then land the pass-205 rule (already written and controlled). (2) Keep the standing drain running - the biggest lever on judged gold. (3) pnx_frame x fault fix 2 is the seam-answered esp/return discipline named in pass 204. (4) Phase 2 raw-call targets, 0x10152ef0 (1,129) first. (5) Phase 1 stub fidelity 101cc4c0. (6) Phase 4 after Phase 3.",
- "pass": 236,
+ "pass": 237,
  "recorded_at": "2026-12-15 14:59 JST",
  "recorded_at_commit": "7ad6c22d",
  "rows_asked": 64,
- "rule": "No station rule this pass; it is a verification pass with one finding. build/stubwhy236.py asked the SHIPPING decision function (tools/judge_stubs.stub_for) about the 9 distinct callees: 9 of 9 are buildable, so the stub lane is not refusing them. build/stubfired236.py then read the artifact the prover compiled (the shim in the run private JUDGE_SRC) instead of trusting LAST_STUBBED, which pass 222 proved is cleared when assemble() runs twice inside a row: the shims contain pnx_seam and the callee native name and NO stub text. So these rows reach the callee through the harness seam while PNX_STUB_SEAM222 is off by default (pass 222 turned it off after 3 gold losses) - the two arms are identical by construction, recorded as stub_arm_replaced=NONE rather than smoothed to ok.",
+ "rule": "tools/judge_native.py (build/patch_machinejudge237 + patch_machineshim237 + patch_machineinclude237) and tools/status.py (patch_machineboard237), switch PNX_MACHINE237 default on and off restoring today behaviour word for word. assemble() used to continue when a row had no shim, which is exactly what made the whole tier invisible because a machine row never goes through the station; it now synthesises the trivial shim cow_adapter_<entry>(Guest*) -> pnxm_u<entry>_cow_adapter_<entry>((PnxMach*)g). Two bugs found by judging one row: (1) the 93 replaced units still carried the STATION shim and my code only wrote when none existed, so the stale shim called the deleted unit (nocompile, C4013 YmElem_IsNever undefined) - for a machine row the synthesised shim is now written EVERY run, and a native row shim text is asserted unchanged so no existing fingerprint moves; (2) the link then failed with one unresolved symbol because link_closure excludes the chunk own unit on the invariant that the shim #includes it (that exclusion prevents LNK2005) and my shim only declared the adapter, so the machine shim now #includes its unit and honours the invariant. Judge runtime linked into the 32-bit chunk only; x64 gets no stubs.",
  "units_released": 0,
  "withdrawn": 0,
  "x64_after": 0,
  "x64_before": 0,
  "base_commit": "7065fc50",
- "sha": "0abb9cb2",
+ "sha": "87171394c",
  "wall_groups": 1
 }
