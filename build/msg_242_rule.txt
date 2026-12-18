@@ -1,0 +1,52 @@
+Pass 242 rule: REGWORD + ARGWORD - one storage per machine word (kit installed, controlled)
+
+User handoff Pandora_XI_RegWord_ArgWord_v1-121 (BRIEF_REGWORD_ARGWORD.md), installed as its own pass.
+
+Base verified before trusting either install route: tools/nativeize.py working tree == HEAD == sha256
+02d5e70aa5d60ac9..., exactly the brief's stated base, so the kit file was copied (the patch also applies
+clean: git apply --check rc=0). Kit vs HEAD: 9 regions, net +50 lines, and every rule shipped since pass
+184 is still in it (thunk184, shimorder202, namecollide203, narrowword209, floatglobal211, floatstore212,
+bridge align/mixed-ceil, OVERSUPPLY_MAX, callee_param_frame_offset, inreg181) - copying deleted nothing.
+
+Two rules, both default on, both with a word-for-word switch back:
+ - REGWORD (PNX_REGWORD): a unit that WRITES g->eax/ecx/edx, or reads ecx/edx after a call, keeps that
+   word in ONE place - the out_<reg> slot the shim seeds from the Guest and copies back - so an inline read
+   sees the current register instead of the entry value. A callee that declares out_<reg> is handed our
+   pointer, so what it leaves is what the next read sees.
+ - ARGWORD (PNX_ARGWORD): an incoming argument word the unit also stores through is a PARAMETER
+   (arg_0xN), not a read of the unit's own zeroed pnx_frame; and the parameter may be added even when the
+   unit has installed callers (the fixed-point tool re-renders them).
+
+Control (build/control_regword242.py), every arm gated IN PROCESS against the shipping transpile, OFF a
+separate module instance because these switches are read at import:
+  1 attributable  OFF == HEAD on 400/400 renders PASS
+  2 population    246/400 movers; 230 now read (*out_reg); the kit-OFF form of those was in_<reg>
+  3 shape         0 added lines outside the allowed forms ( (*out_reg) / out_<reg> / arg_0xN )
+  4 predicate     the brief's known answers, both ways: 10057c00 gains (*out_edx) where OFF had in_edx;
+                  10028700 gains arg_0x4 where OFF read xi_ld32(pnx_sp0+(4)) from the zeroed buffer.
+                  AND it can say NO: 4/4 non-uint32_t slot types still keep the buffer; 12/12 real lifts
+                  that read eax after a call without writing it are untouched by REGWORD.
+  5 can-fail      149 unchanged units carry neither form - the rule is not a global rewrite
+  6 no-drift      11/80 installed GOLD rows move, all explained by the rule, 0 unexplained
+  7 compile       40 movers gated RELATIVE (OFF ok, ON fail = attributable): 39 ok both ways, 0
+                  attributable failures, 1 already failing at OFF (pre-existing) PASS
+
+Three bugs in my own instruments, caught before any number was quoted - all the same family:
+ - arm 7 filtered machine rows AFTER the slice, so all 40 sampled movers were machine rows and the arm
+   gated nothing while printing a pass.
+ - the candidate pool required registry 'file'; measured, only the 270 machine rows have that field
+   (21,235 native rows have name/header), so the pool was empty and arm 1 reported 'OFF == HEAD on 0/0
+   renders PASS'. An arm that cannot fail is worse than no arm.
+ - the driver's stale-pair rule keyed on 'file' too; it now derives the current stem from header/name and
+   deletes nothing when the registry says nothing usable. Dry run on the consistent tree: 0 removals.
+ - arm 7's absolute gate was the wrong question: 10123eb0/10127990 fail at head, kit-OFF and kit-ON alike,
+   because their callee is a machine row whose header declares only a PnxMach adapter. The brief claims 'no
+   NEW failures', so the arm compares OFF to ON.
+
+Also installed: tools/pnx_fixpoint.py (the brief's fixed-point driver) plus build/fx242.py, which adds the
+two things the handoff's tool lacks for THIS tree: frozen-row protection (build/ent207withheld.json,
+voidret_withheld) and exclusion of the 270 machine rows - nativeize.py has no idea kind='machine' exists
+(git grep: no hits), and the brief's sandbox was cut from main at pass 236 before the tier existed. Dry run:
+21,224 to render, 281 held (11 frozen + 270 machine).
+
+Nothing released yet in this commit: the fixed point and the re-judge follow.

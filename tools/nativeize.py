@@ -2444,6 +2444,13 @@ def unmapped_callee_param_proof(callee, entry, name):
 
 
 
+# ARGWORD PASS: one storage for an incoming argument word. ON by default; PNX_ARGWORD=0 restores pass 199's
+# behaviour (no new parameter on a unit that has installed callers, no parameter for a written slot).
+# With it on, a unit may GAIN a stack parameter, so its callers must be re-rendered in the same pass:
+# tools/pnx_fixpoint.py does that (signature changed -> callers -> re-render, until nothing moves).
+ARGWORD = (os.environ.get('PNX_ARGWORD') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
 def frame_input_197(frame_args, text, off, entry=None):
     """Register an INVENTED above-sp0 callee word as a marshalled input, or return None.
 
@@ -2468,7 +2475,7 @@ def frame_input_197(frame_args, text, off, entry=None):
         return None
     if not isinstance(frame_args, dict):
         return None
-    if entry is not None and installed_callers_197(str(entry)) > 0:
+    if (entry is not None and not ARGWORD) and installed_callers_197(str(entry)) > 0:
         # PASS 199: this would add a parameter to a function somebody already calls. Re-render the
         # callers in the same pass, or keep the buffer read - the board is not the place to find out.
         return None
@@ -2477,8 +2484,14 @@ def frame_input_197(frame_args, text, off, entry=None):
     ent = frame_args.get(off)
     if ent is not None:
         _nm, _ty, _wrote = ent
-        if _wrote or _ty != 'uint32_t':
+        if _ty != 'uint32_t':
+            return None                      # crosses as another type: keep the buffer
+        if _wrote and not ARGWORD:
             return None                      # the unit stores through that slot: keep the buffer
+        # ARGWORD PASS: a written slot is still ONE word. The frame pass sends every store to that slot into
+        # this parameter (`arg_0x4 = t1`), so the parameter IS the slot's current value; the buffer at the
+        # same address was never written and holds the memset zero. 0x10028700 YmFreeMem_prefixed:
+        # side A stores [sp0+4]-4 and tail-jumps with that word; the buffer read handed free() a 0.
         return _nm
     _name = 'arg_0x%x' % off
     if any(_n == _name for _n, _c, _w in frame_args.values()):
@@ -3168,6 +3181,8 @@ def rebind_int_expr(e, types, depth=0):
         return True
     if _INT_OK_LOAD.match(s):
         return True
+    if re.fullmatch(r'\(\*out_(?:eax|ecx|edx)\)', s):
+        return True                                # REGWORD PASS: the register word, a uint32_t slot
     if re.fullmatch(r'[A-Za-z_]\w*', s):
         return (types or {}).get(s) == 'uint32_t'
     # one balanced pair of outer parentheses, and only if it really wraps the whole expression
@@ -5089,8 +5104,25 @@ def tail_stack_effect_198(target):
     return out
 
 
+# REGWORD PASS: ONE REGISTER WORD. A lift reads g->ecx / g->edx / g->eax again after the unit wrote it or after a
+# call, and the machine answers that read with what is in the register NOW - the unit's own write, or what the
+# callee left there. The read pass below used to answer every inline read with the ENTRY value (in_<reg>),
+# which is right only before the first write and the first call. Measured on the 32-bit judge (pass 234
+# store): units that read in_eax/in_ecx/in_edx after a call were 21 gold of 1,408 judged, against 46% for
+# the rest; 0x10057c00 YmSchedulerTask_IncTag is the smallest proof (vendor: g->edx = self; stdcall;
+# t3 = g->edx  - ours: *out_edx = self; call; t3 = in_edx).
+# The rule: such a register lives in ONE word, the out_<reg> slot the shim already seeds from the Guest at
+# entry and copies back at exit (nativeize.py `out_%s_v = g->%s`). Every inline read becomes (*out_<reg>),
+# every write already goes there (_w), and a callee that declares out_<reg> is handed our pointer instead of
+# a scratch, so what it leaves is what the next read sees. A callee that declares no out_<reg> leaves the
+# word as it was, which is what its own text says it does to that register.
+REGWORD = (os.environ.get('PNX_REGWORD') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_SHARED_RW = set()
+
+
 def transpile(entry, txt, layout, names, cls, registry=None):
     """-> (native_src, header_src, shim_src, why) ; why non-empty means refused."""
+    _SHARED_RW.clear()
     body, adapter = split_body(txt)
     if body is None:
         # PASS 107: before refusing for the shape of a RISE lift, ask whether this is a hand-written typed-C
@@ -6120,6 +6152,22 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # inline reads of the machine: `if (g->eax == 0)` never got a binding line. Turn each one
     # into a parameter and let the shim fill it from the Guest, so the native unit still has no g->.
     regs_read = set(re.findall(r'g->(' + _mach + r')', rest))
+    if REGWORD:
+        _calls_rw = bool(re.search(r'\bcow_(?:thiscall_cdecl|thiscall|cdecl|stdcall|fastcall|call_regs|tailcall'
+                                   r'|tailcall_away|bridge_\w+)\s*\(|\brt_call_indirect\s*\(', rest))
+        for _r_rw in sorted(regs_read & {'eax', 'ecx', 'edx'}):
+            # eax after a call is the call's own value, which the lift already names; only a unit that
+            # WRITES eax and reads it back is this rule's. ecx and edx: a write or any call.
+            if _r_rw in out_regs or (_r_rw != 'eax' and _calls_rw):
+                out_regs.add(_r_rw)
+                _SHARED_RW.add(_r_rw)
+                rest = re.sub(r'g->%s\b' % _r_rw, '(*out_%s)' % _r_rw, rest)
+        if _SHARED_RW:
+            hazards_frame.append('keeps %s in ONE word, the out_ slot the shim seeds from the Guest and copies '
+                                 'back: reads after a write or a call see what is in the register now, and a '
+                                 'callee that declares out_<reg> writes that word (regword pass)'
+                                 % '/'.join(sorted(_SHARED_RW)))
+        regs_read = set(re.findall(r'g->(' + _mach + r')', rest))
     for r in sorted(regs_read):
         pname = 'in_' + r
         if pname in (set(in_regs) | {self_var} | set(param_names) | set(types)
@@ -7466,7 +7514,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # resolve against the call site and nothing else.
         _conv = conv_args(ent, supplied, tgt, helper, regvals, selector_present=_selector_present,
                           reg_fallback=_machine_reg_input, pushed=list(explicit),
-                          tail_outs=_tail_outs,
+                          tail_outs=(_tail_outs | {r for r in _SHARED_RW
+                                                   if ('out_%s' % r) in set(callee_params(ent.get('header'), ent.get('name')) or [])})
+                          if REGWORD else _tail_outs,
                           # PASS 93: this is the path that made a tail call and never told the filler it
                           # was one, so the frame route pass 78 built for tail bridges could not fire here
                           # and an arg_0xN position died at 'no pushed word behind it' with zero words to
