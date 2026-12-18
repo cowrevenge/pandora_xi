@@ -134,6 +134,84 @@ def unit_sizes():
     return _SIZES234
 
 
+def _ts235(iso):
+    """The booking time as a comparable number, or 0 when the row does not say. 0 means 'unknown', and the
+    caller treats unknown as 'ask' - absence of provenance is not proof."""
+    try:
+        return time.mktime(time.strptime((iso or '')[:19], '%Y-%m-%dT%H:%M:%S'))
+    except Exception:                              # noqa: BLE001
+        return 0.0
+
+
+def _paths_of_235(entry):
+    """Every file that decides what this callee contributes to a link: its unit, its header, its shim."""
+    out = []
+    try:
+        for p in _J235_native_files_for(entry):
+            if p:
+                out.append(p)
+        rec = _registry235().get(entry) or {}
+        up = _unit_paths_235().get(entry)
+        if up and rec.get('name'):
+            hp = os.path.join(os.path.dirname(up), '%s_%s.h' % (rec.get('name'), entry))
+            out.append(hp)
+        out.append(os.path.join(ROOT, 'build', 'judge_src', 'cow_%s.c' % entry))
+    except Exception:                              # noqa: BLE001
+        pass
+    return out
+
+
+def _registry235():
+    global _REG235
+    if _REG235 is None:
+        try:
+            _REG235 = json.load(open(os.path.join(ROOT, 'notes', 'native_registry.json'), encoding='utf-8'))
+        except Exception:                          # noqa: BLE001
+            _REG235 = {}
+    return _REG235
+
+
+def _J235_native_files_for(entry):
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import judge_native as _JN
+        return _JN.native_files_for(entry)
+    except Exception:                              # noqa: BLE001
+        return []
+
+
+_REG235 = None
+
+
+def linked_is_current(JN, e, v, cfp_on=True):
+    """Is the code this row LINKED still the code it was proved against?
+
+    One definition, used by the stale selector AND by the board's re-proved row: a board number that re-implements
+    the queue's predicate is a number that will quietly disagree with it.
+
+    With a stored cfp this is exact. Without one - every row booked before pass 235 - the alternative is not to
+    assume staleness (that re-asked 4,659 rows and 1,214 gold claims on the strength of an absent field); it is to
+    ask the question with the data that exists: did any file the row links change after it was booked. No booking
+    time means no answer, and no answer means ask.
+    """
+    if not cfp_on:
+        return True
+    stored = (v or {}).get('cfp')
+    if stored:
+        return stored == JN.callee_fingerprint_235(e)
+    booked = _ts235((v or {}).get('ts'))
+    if not booked:
+        return False
+    for c in (JN.callees_of_235(e) or []):
+        for p in _paths_of_235(c):
+            try:
+                if os.path.getmtime(p) > booked:
+                    return False
+            except OSError:
+                return False                     # unreadable: doubt re-asks
+    return True
+
+
 def noanswer_reasons():
     """Reasons that mean 'the machinery did not answer', not 'the judge said no'.
 
@@ -193,19 +271,38 @@ def pool(have):
         # 219 the stub translation unit, 221 the consumed-register rule, 222 the seam stub) changed what the judge
         # compiles. The goal's queue order is honoured by SORTING, not by dropping rows: gold first so the headline
         # cannot quietly drift, then everything else.
-        gold, other = [], []
+        # PASS 235: the row's own bytes are not the whole claim. A release that re-renders a CALLEE leaves every
+        # caller's fp current while the exe that produced that verdict contained different code, so stale must ask
+        # on the callee stamp too. Rows the pass-235 probe PROVED have a moved callee go first (that is the
+        # evidence, not a guess), then gold (the headline must not drift), then everything else.
+        moved = set()
+        try:
+            _cf = os.path.join(ROOT, 'build', 'cfp235.json')
+            if os.path.isfile(_cf):
+                moved = set(json.load(open(_cf, encoding='utf-8')).get('suspects') or {})
+        except Exception:                          # noqa: BLE001 - the ordering hint is not a correctness input
+            moved = set()
+        cfp_on = (os.environ.get('PNX_CALLEEFINGERPRINT235') or '1').strip().lower() not in (
+            '0', 'off', 'no', 'false')
+
+        gold, other, linked = [], [], []
         for e, v in sorted((have or {}).items()):
             if not v:
                 continue
             try:
-                if v.get('fp') == _J.verdict_fingerprint_220(e):
-                    continue                     # proved against the bytes we have; nothing to ask
-            except Exception:                    # noqa: BLE001 - an unreadable row must be re-asked, not trusted
+                if v.get('fp') == _J.verdict_fingerprint_220(e) and linked_is_current(_J, e, v, cfp_on):
+                    continue                     # proved against the bytes AND the links we have
+            except Exception:                      # noqa: BLE001 - an unreadable row must be re-asked, not trusted
                 pass
-            (gold if v.get('tier') == 'gold' else other).append(e)
-        print('  stale: %d gold + %d non-gold rows have no current fingerprint - asking gold first'
-              % (len(gold), len(other)), flush=True)
-        return gold + other
+            if e in moved:
+                linked.append(e)
+            elif v.get('tier') == 'gold':
+                gold.append(e)
+            else:
+                other.append(e)
+        print('  stale: %d rows had a callee proven to move, %d gold, %d other to re-ask (callee stamp %s)'
+              % (len(linked), len(gold), len(other), 'on' if cfp_on else 'off'), flush=True)
+        return linked + gold + other
     if mode.endswith('.json') and os.path.isfile(os.path.join(HERE, mode)):
         rows = sorted(json.load(open(os.path.join(HERE, mode), encoding='utf-8')))
         # filter by what the store already holds. The file is a PLAN, not a queue position: without this a
@@ -310,6 +407,13 @@ def main():
             except Exception as exc:                          # noqa: BLE001 - provenance must not lose a verdict
                 print('  fp(%s) failed %r' % (e, exc), flush=True)
                 r['fp'] = None
+            # PASS 235: what the row LINKED, not only what it compiled. A callee re-rendered by a later release is
+            # invisible to fp, and 395 judged rows were proved against callee code that has since moved.
+            try:
+                r['cfp'] = JN.callee_fingerprint_235(e) if hasattr(JN, 'callee_fingerprint_235') else None
+            except Exception as exc:                          # noqa: BLE001 - same rule: never lose a verdict here
+                print('  cfp(%s) failed %r' % (e, exc), flush=True)
+                r['cfp'] = None
             r['ts'] = time.strftime('%Y-%m-%dT%H:%M:%S%z')
             old = cur.get(e) or {}
             if (old.get('tier') == 'error' and old.get('why') in NO_ANSWER

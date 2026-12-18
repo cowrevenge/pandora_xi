@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 5.3% judged gold on the 32-bit judge (1,143 gold of 4,085 judged there), pass rate 28.0% (gold / judged). 1,120 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 6.0% judged gold on the 32-bit judge (1,298 gold of 4,971 judged there), pass rate 26.1% (gold / judged). 1,270 of that gold survived the sabotage control on that judge.
 
-Measured at commit 8ae1253b, 2026-12-18 08:07 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 969b9e33, 2026-12-18 09:24 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (31,916 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,187 / 21,505 functions
-judged   #...................   5.3%  1,143 / 21,505  (32-bit judge; 4,085 rows judged there)
+judged   #...................   6.0%  1,298 / 21,505  (32-bit judge; 4,971 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,21 +27,22 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 1,143 |
-| of those, survived the sabotage control on THAT judge | 1,120 |
-| rows judged on the 32-bit judge so far | 4,085 |
-| gold rows re-proved against the bytes on disk this run | 1,137 of 1,143 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 1,298 |
+| of those, survived the sabotage control on THAT judge | 1,270 |
+| rows judged on the 32-bit judge so far | 4,971 |
+| gold rows re-proved against the bytes on disk this run | 1,292 of 1,298 |
+| gold rows still current against the code they LINKED | 1,287 of 1,298 (11 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 4,800 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 4,085 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,020 units     983 gold   1,344 judged there   73.1%
-  makes calls to another unit by name         9,003 units      74 gold   1,750 judged there    4.2%
-  calls through a raw address                 4,800 units       0 gold     603 judged there    0.0%
-  has pnx_frame                               9,961 units      22 gold   1,639 judged there    1.3%
-  x87                                         1,790 units      81 gold     561 judged there   14.4%
+unit texts on disk this run; gold and judged are the 32-bit judge, 4,971 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,020 units   1,133 gold   1,718 judged there   65.9%
+  makes calls to another unit by name         9,003 units      74 gold   2,059 judged there    3.6%
+  calls through a raw address                 4,800 units       0 gold     769 judged there    0.0%
+  has pnx_frame                               9,961 units      23 gold   1,986 judged there    1.2%
+  x87                                         1,790 units      86 gold     636 judged there   13.5%
 
 Raw-address call sites left: 11,182 (in 4,800 units, 2,919 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
 Fixed-offset accesses left: 43,206 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,400 units) - counted this run
@@ -63,7 +64,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 234 | class: pass 234: the drain stops treating a machinery failure as a verdict. One definition, queue32.unanswered(have, e), lets todo, the shard branch and the new XPOOL=noanswer re-ask rows booked as link_error / no_adapter / no_row_output / ..., capped at PNX_DRAIN_NOANSWER_MAX re-asks. Switch PNX_DRAIN_NOANSWER. | group taken: Not a Phase 3 cell (5 groups walled in notes/WALL.md) and not a Phase 4 class: the Phase 1 obligation that a queue must never mistake a build failure for a judgement. 373 counted rows were booked as error with a fingerprint that still matches, so todo skipped them (seen) and stale skipped them (unmoved) - frozen as non-gold forever while the pass rate divided by them, and every one of those failures predates the plumbing that has since landed (219 stubs default on, 202 the env cap, 232 the x87 view, 233 the return kinds, 231 the caller re-renders). | rule changed: build/queue32.py (build/patch_noanswer234.py + patch_nasize234/patch_nasize_fix234/patch_nasize2_fix234/patch_naorder234): unanswered(have, e) is askable if the store does not hold the row, or holds it only with a reason the prover itself does not call an answer, and the re-ask count na has not reached PNX_DRAIN_NOANSWER_MAX (2). XPOOL=todo, the shard-file branch and the new XPOOL=noanswer all route through it, and build/drain230.py re-slices a worker shard with the same predicate (two sites that were both `e not in have`). The reason set is NOT a second copy: the drain reuses its own NO_ANSWER name and the apply gate ASSERTS it equals lift_proof.NO_ANSWER in the vendor tree, because pass 224 stranded rows project-wide when a hand-copied list drifted. Also fixed: the drain left cores idle when a shard drained (a shared reservoir, build/drain230/shared.json), and build/drainhard234.py kills supervisors before workers because the old supervisor respawned its workers and gave the tree two of them. | +0 native, +191 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 5 (level-2 headings)
+Last pass: pass 234 (recorded at 8ae1253b; this board at 969b9e33) | class: pass 234: the drain stops treating a machinery failure as a verdict. One definition, queue32.unanswered(have, e), lets todo, the shard branch and the new XPOOL=noanswer re-ask rows booked as link_error / no_adapter / no_row_output / ..., capped at PNX_DRAIN_NOANSWER_MAX re-asks. Switch PNX_DRAIN_NOANSWER. | group taken: Not a Phase 3 cell (5 groups walled in notes/WALL.md) and not a Phase 4 class: the Phase 1 obligation that a queue must never mistake a build failure for a judgement. 373 counted rows were booked as error with a fingerprint that still matches, so todo skipped them (seen) and stale skipped them (unmoved) - frozen as non-gold forever while the pass rate divided by them, and every one of those failures predates the plumbing that has since landed (219 stubs default on, 202 the env cap, 232 the x87 view, 233 the return kinds, 231 the caller re-renders). | rule changed: build/queue32.py (build/patch_noanswer234.py + patch_nasize234/patch_nasize_fix234/patch_nasize2_fix234/patch_naorder234): unanswered(have, e) is askable if the store does not hold the row, or holds it only with a reason the prover itself does not call an answer, and the re-ask count na has not reached PNX_DRAIN_NOANSWER_MAX (2). XPOOL=todo, the shard-file branch and the new XPOOL=noanswer all route through it, and build/drain230.py re-slices a worker shard with the same predicate (two sites that were both `e not in have`). The reason set is NOT a second copy: the drain reuses its own NO_ANSWER name and the apply gate ASSERTS it equals lift_proof.NO_ANSWER in the vendor tree, because pass 224 stranded rows project-wide when a hand-copied list drifted. Also fixed: the drain left cores idle when a shard drained (a shared reservoir, build/drain230/shared.json), and build/drainhard234.py kills supervisors before workers because the old supervisor respawned its workers and gave the tree two of them. | +0 native, +191 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 5 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

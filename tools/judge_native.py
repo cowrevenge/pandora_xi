@@ -40,6 +40,207 @@ VENDOR_WORKING = os.environ.get(
     'COW_VENDOR_WORKING', r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything')
 
 
+CALLEE_STAMP_OFF235 = 'off235'
+
+
+def _own_files_235(entry):
+    """The entry's own generated files, from the cached path map - without the full-tree walk.
+
+    native_files_for() is the authority and this must agree with it, so the first call for an entry compares the two
+    and, on any disagreement, uses the shipping answer and remembers that (a private re-implementation of the
+    authority is how pass 208 got a wrong number).
+    """
+    hit = _OWN_FILES235.get(entry)
+    if hit is not None:
+        return hit
+    mine = []
+    try:
+        up = _unit_paths_235().get(entry)
+        if up:
+            mine.append(up)
+            rec = _registry().get(entry) or {}
+            hp = os.path.join(os.path.dirname(up), '%s_%s.h' % (rec.get('name'), entry))
+            if os.path.isfile(hp):
+                mine.append(hp)
+    except Exception:                                             # noqa: BLE001
+        mine = []
+    try:
+        theirs = native_files_for(entry)
+    except Exception:                                             # noqa: BLE001
+        theirs = None
+    if theirs is None or sorted(mine) != sorted(theirs):
+        _OWN_FILES235[entry] = list(theirs) if theirs is not None else list(mine)
+    else:
+        _OWN_FILES235[entry] = list(mine)
+    return _OWN_FILES235[entry]
+
+
+def callees_of_235(entry):
+    """The installed entries this row links against, by NAME.
+
+    One implementation, shared by the stamp and by the queue: an #include of another unit's header, plus the
+    pnx_tail_/pnx_call_ seams which the unit text never names (pass 208: a seam is invisible unless you read the
+    shim too). Returns None when the inputs cannot be read, so a caller fails closed the same way the stamp does.
+    """
+    try:
+        import re as _re
+        reg = _registry()
+        disk = _unit_paths_235()
+        name_to_entry = {}
+        for (_e235, _rec235) in reg.items():
+            _nm235 = _rec235.get('name')
+            if _nm235:
+                name_to_entry.setdefault(_nm235, _e235)
+        texts = []
+        for _p in _own_files_235(entry):
+            _t235 = _text235(_p)
+            if _t235 is not None:
+                texts.append(_t235)
+        _shim235 = os.path.join(JUDGE_SRC, 'cow_%s.c' % entry)
+        _stxt = _text235(_shim235)
+        if _stxt is not None:
+            texts.append(_stxt)
+        callees = set()
+        for _t in texts:
+            for (_nm, _ce) in _re.findall(r'#\s*include\s+"([A-Za-z0-9_]+_([0-9a-f]{8})\.h)"', _t):
+                if _ce != entry and _ce in disk:
+                    callees.add(_ce)
+            for _m in _re.finditer(r'\b(?:pnx_tail_|pnx_call_)(?:([A-Za-z0-9_]+?)_)?([0-9a-f]{8})_', _t):
+                for _c in ([name_to_entry.get(_m.group(1))] if _m.group(1) else []) + [_m.group(2)]:
+                    if _c and _c != entry and _c in disk:
+                        callees.add(_c)
+        return sorted(callees)
+    except Exception:                                              # noqa: BLE001
+        return None
+
+
+def callee_fingerprint_235(entry):
+    """A stamp over the code this row LINKED: each installed callee's unit .c and published header.
+
+    Separate from verdict_fingerprint_220 on purpose - that one is about the row's own bytes, this one is about
+    the bytes of the functions it calls, which a release can move underneath a stored verdict. Fail-closed: any
+    unreadable input returns something a stored row can never match, so the doubt re-asks rather than trusting.
+    """
+    if (os.environ.get('PNX_CALLEEFINGERPRINT235') or '1').strip().lower() in ('0', 'off', 'no', 'false'):
+        return CALLEE_STAMP_OFF235
+    try:
+        import re as _re
+        import hashlib as _hl
+        reg = _registry()
+        disk = _unit_paths_235()
+        name_to_entry = {}
+        for (_e235, _rec235) in reg.items():
+            _nm235 = _rec235.get('name')
+            if _nm235:
+                name_to_entry.setdefault(_nm235, _e235)
+        _shim235 = os.path.join(JUDGE_SRC, 'cow_%s.c' % entry)
+        _stxt = _text235(_shim235)
+        stubbed = (_stxt is not None and ('pnx_ref_' in _stxt)) or (
+            (os.environ.get('PNX_REF_STUBS') or '').strip().lower() in ('0', 'off', 'no', 'false'))
+        callees = callees_of_235(entry)
+        if callees is None:
+            return 'error235'                                    # doubt re-asks
+        callees = set(callees)
+        parts = []
+        for _c in sorted(callees):
+            _rec = reg.get(_c) or {}
+            # What a caller LINKS of its callee depends on the stub arm. When the callee is stubbed the stub
+            # calls the VENDOR original, so the callee's own native .c is NOT in this row's exe - only its header
+            # (which generated the stub's signature) and its shim (which generated the stub's body) are. Hashing
+            # the unit anyway would re-ask every caller each time a file that row never linked was edited.
+            _up235 = disk.get(_c)
+            _hp235 = os.path.join(os.path.dirname(_up235 or ''), '%s_%s.h' % (_rec.get('name'), _c))
+            _paths235 = [_hp235] if stubbed else [_up235, _hp235]
+            for _p in _paths235:
+                _ct = _digest235(_p) if _p else None
+                if _ct is not None:
+                    parts.append(_p + '\x00' + _ct)
+                else:
+                    return 'unreadable235:%s' % _c                    # doubt re-asks
+            # the callee's shim: the adapter that runs when we link its body, and the authority the stub body was
+            # generated from when we do not - so it belongs to the stamp in both arms
+            _cs = os.path.join(JUDGE_SRC, 'cow_%s.c' % _c)
+            _cst = _digest235(_cs)
+            if _cst is not None:
+                parts.append(_cs + '\x00' + _cst)
+        if not parts:
+            return 'none235'                                           # a leaf: a real fact, not a gap
+        return _hl.sha1(('\x01'.join(parts) + '|cfp235').encode('utf-8')).hexdigest()[:16]
+    except Exception:                                                  # noqa: BLE001
+        return 'error235'
+
+
+_BYTES235 = {}                                   # (path, size, mtime_ns) -> text
+_HASHES235 = {}
+_OWN_FILES235 = {}                             # entry -> its own generated files, cross-checked once against native_files_for                                  # the same identity -> sha1, so it is hashed once too                                   # (path, size, mtime_ns) -> text, so 229 callers of one callee read it once
+_UNIT_PATHS235 = None
+
+
+def _text235(path):
+    """Read a file once per (path, size, mtime_ns).
+
+    The key carries the identity the stamp is trying to detect, so a release that rewrites the file cannot be
+    served from cache; a caller re-asking the same callee is.
+    """
+    try:
+        st = os.stat(path)
+        key = (path, st.st_size, st.st_mtime_ns)
+    except OSError:
+        return None
+    hit = _BYTES235.get(key)
+    if hit is not None:
+        return hit
+    try:
+        txt = open(path, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return None
+    _BYTES235[key] = txt
+    return txt
+
+
+def _digest235(path):
+    """sha1 of a file's bytes, cached by (path, size, mtime_ns).
+
+    A caller's stamp combines its callees' digests, so without this the same source is hashed once per caller
+    (1015e350 alone has 229, and one unit is 1.2 MB) and the stale selector costs minutes per start.
+    """
+    try:
+        st = os.stat(path)
+        key = (path, st.st_size, st.st_mtime_ns)
+    except OSError:
+        return None
+    hit = _HASHES235.get(key)
+    if hit is not None:
+        return hit
+    try:
+        h = __import__('hashlib').sha1(open(path, 'rb').read()).hexdigest()[:16]
+    except OSError:
+        return None
+    _HASHES235[key] = h
+    return h
+
+
+def _unit_paths_235():
+    """entry -> installed unit path, cached for the process.
+
+    The registry record has NO 'path' key (a mistake already recorded from pass 211), so reading it always fell
+    through to a 21,280-file walk - once PER CALL, which timed out the pass-235 gate at 290 s. The tree does not
+    move while a drain process runs, so the walk happens once.
+    """
+    global _UNIT_PATHS235
+    if _UNIT_PATHS235 is not None:
+        return _UNIT_PATHS235
+    out = {}
+    for (_dp, _d, _fs) in os.walk(NATIVE):
+        for _f in _fs:
+            if _f.endswith('.c'):
+                _m = __import__('re').fullmatch(r'.*_([0-9a-f]{8})\.c', _f)
+                if _m:
+                    out[_m.group(1)] = os.path.join(_dp, _f)
+    _UNIT_PATHS235 = out
+    return out
+
+
 def verdict_fingerprint_220(entry):
     """sha1 over the files a 32-bit verdict for ENTRY was produced from. STUB mode included.
 
@@ -250,6 +451,8 @@ def callee_closure(entry, depth=3, cap=24):
     return out
 
 
+_NATIVE_WALKED235 = 0.0                     # PASS 235: when the index last re-counted the tree
+
 def native_files_for(entry):
     """Every generated file belonging to one entry: <name>_<entry>.{c,h}.
 
@@ -258,9 +461,28 @@ def native_files_for(entry):
     index is rebuilt if the number of files changes, so a regeneration in the same process cannot
     serve a stale list.
     """
-    global _NATIVE_INDEX, _NATIVE_COUNT
-    total = sum(len(f) for _d, _dd, f in os.walk(NATIVE))
-    if _NATIVE_INDEX is None or total != _NATIVE_COUNT:
+    global _NATIVE_INDEX, _NATIVE_COUNT, _NATIVE_WALKED235
+    # PASS 235: this guard is what made the queue slow. It walks all 21,280 files to count them, and it is called
+    # once PER ROW by verdict_fingerprint_220 and by callee_fingerprint_235 - 4,181 judged rows cost ~7 minutes of
+    # walking before any judging happens (measured: build/profile_cfp235.py, 90% of the stamp's time here). The
+    # intent is "a regeneration in this process must not serve a stale list", so keep the walk but bound its rate;
+    # a release runs in another process and the drain is restarted for a release. 0 restores the per-call walk.
+    _now235 = __import__('time').monotonic()
+    try:
+        _gap235 = float(os.environ.get('PNX_NATIVE_INDEX_SECS235', '10'))
+    except Exception:                                              # noqa: BLE001
+        _gap235 = 10.0
+    if _NATIVE_INDEX is None or (_now235 - _NATIVE_WALKED235) >= _gap235:
+        total = sum(len(f) for _d, _dd, f in os.walk(NATIVE))
+        _NATIVE_WALKED235 = _now235
+        if _NATIVE_INDEX is None or total != _NATIVE_COUNT:
+            _NATIVE_INDEX, _NATIVE_COUNT = {}, total
+            for dirpath, _d, files in os.walk(NATIVE):
+                for fn in files:
+                    m = re.search(r'_([0-9a-f]{8})\.(c|h)$', fn)
+                    if m:
+                        _NATIVE_INDEX.setdefault(m.group(1), []).append(os.path.join(dirpath, fn))
+    if _NATIVE_INDEX is None:
         _NATIVE_INDEX, _NATIVE_COUNT = {}, total
         for dirpath, _d, files in os.walk(NATIVE):
             for fn in files:

@@ -586,6 +586,33 @@ def render(m):
                 pass
         ap('| gold rows re-proved against the bytes on disk this run | %s of %s |'
            % (n(_cur220), n(len(_g32))))
+    # PASS 235: a verdict also depends on the code the row LINKED. Ask the queue's own predicate - a board copy of
+    # it would drift from the work the queue is actually doing. NOT MEASURED if either authority is unavailable.
+    _link_cur = None
+    _link_bad = None
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'build'))
+        import queue32 as _Q235
+        _link_cur = getattr(_Q235, 'linked_is_current', None)
+    except Exception:                                           # noqa: BLE001 - the board degrades, never lies
+        _link_cur = None
+    if _link_cur is None or _fp_now is None:
+        ap('| gold rows still current against the code they LINKED | NOT MEASURED |')
+    else:
+        _cur235 = 0
+        _bad235 = 0
+        for _e235, _v235 in _x86.items():
+            if not isinstance(_v235, dict) or _v235.get('tier') != 'gold':
+                continue
+            try:
+                if _link_cur(_JN220, _e235, _v235):
+                    _cur235 += 1
+                else:
+                    _bad235 += 1
+            except Exception:                                   # noqa: BLE001 - an unreadable row is not current
+                _bad235 += 1
+        ap('| gold rows still current against the code they LINKED | %s of %s (%s re-ask pending) |'
+           % (n(_cur235), n(len(_g32)), n(_bad235)))
     _b189 = os.path.join(ROOT, 'build', 'board189.json')
     if os.path.exists(_b189):
         try:
