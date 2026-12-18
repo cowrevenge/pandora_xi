@@ -444,6 +444,32 @@ def _header_index():
     return _NATIVE_HEADERS
 
 
+MCALLEE243 = (os.environ.get('PNX_MCALLEE243') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_MCALLEE_SEEN_243 = set()
+
+
+def callee_record_243(registry, tgt):
+    """The registry record for a call target, or None when it may not be called by name.
+
+    The machine tier (pass 237) files a unit as `pnxm_u<e>_cow_fn_<e>(PnxMach*, ...)` under
+    src/native/machine/; the plain C name the vendor lift uses is defined by NOTHING in this tree, so a
+    native caller that converts a constant-address call into a typed by-name call has no declaration to
+    compile against and no symbol to link. Until the machine-callee CROSSING lane lands, a machine row is
+    simply not an installed callee: the caller keeps the shape the station gave it at HEAD. Fail closed - an
+    unreadable or record-less target is also 'not installed'.
+    """
+    try:
+        rec = registry.get('%08x' % int(tgt))
+    except Exception:
+        return None
+    if rec is None:
+        return None
+    if MCALLEE243 and (rec.get('kind') or '') == 'machine':
+        _MCALLEE_SEEN_243.add('%08x' % int(tgt))
+        return None
+    return rec
+
+
 def _header_path_225(name):
     """The path of a generated header, or None. THE FIX for the blind cache: on a name the index has NEVER
     held, rebuild it and look again. A name it knows whose file is gone still returns None - that is a real
@@ -6752,7 +6778,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # named, so the queue shrinks as the tree gets native.
     def call0_sub(m):
         helper, tgt = m.group(1), int(m.group(2), 16)
-        ent = registry.get('%08x' % tgt)
+        ent = callee_record_243(registry, tgt)
         if not ent:
             problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
             return m.group(0)
@@ -7100,7 +7126,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                    else 'no argument needed a crossing'))
             return '((uint32_t (*)(%s))(uintptr_t)(%s))(%s)' % (
                 _proto82, tgt, ', '.join(_x82))
-        ent = registry.get('%08x' % tgt)
+        ent = callee_record_243(registry, tgt)
         if not ent:
             # PASS 184: if this address is a jmp thunk the guest never runs anything of its own there - it
             # forwards. Answer the call where it forwards to, which is code this generator has already made
@@ -7109,7 +7135,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # and then to the refusal, exactly as it does today.
             _t184 = thunk_target_184(tgt)
             if _t184 is not None:
-                _e184 = registry.get('%08x' % _t184)
+                _e184 = callee_record_243(registry, _t184)
                 if _e184 is not None:
                     hazards.append('0x%x is a jmp thunk (the vendor ledger marks it thunk/status=thunk and the '
                                    'bytes at that address in generated/FFXiMain.unpacked.dll are E9 rel32) '
@@ -7888,7 +7914,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 _r55 = None
                 _ent55 = None
                 if _direct[1].startswith('no load'):
-                    _ent55 = registry.get('%08x' % addr)
+                    _ent55 = callee_record_243(registry, addr)
                     if _ent55:
                         _pmark55, _hmark55 = len(problems), len(hazards)
                         try:
@@ -8083,7 +8109,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                    (' (%s)' % ', '.join(_bslots80)[:120]) if _bslots80 else '', _bcross80))
             return '((uint32_t (*)(%s))(uintptr_t)(%s))(%s)' % (
                 _bproto80, tgt, ', '.join(_bargs80))
-        ent = registry.get('%08x' % tgt)
+        ent = callee_record_243(registry, tgt)
         if not ent:
             # pass 42: the call paths emit a raw call to a non-native constant address and record what did not
             # travel; the bridge path refused the whole unit for the same situation. Same compromise, same
