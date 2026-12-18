@@ -1,0 +1,17 @@
+Pass 236: composition check - 25 of 25 gold callers stay gold with the REAL callees linked
+
+Counted 32-bit judge at this board: 1417 gold of 5432 judged, 1389 survived the sabotage control, 98.5% native, x64 errors 0, x86 errors 0, DLL LINKED.
+
+The goal composition check, due every 10 passes (last run pass 230 on 21 rows): take gold callers whose callees are all gold and rejudge them with the real callees linked instead of stubs. Selection now calls judge_native.callees_of_235, the same scan the callee stamp uses, because pass 235 proved an include-only match is blind to a callee reached through the shim pnx_tail_/pnx_call_ seam. Population is 25, the whole set of gold rows on the counted judge that call an installed unit whose callees are all gold, so the sample is capped by the data and not by the 200 ceiling; my own seam control measured 0 rows enlarged by the new scan this time, reported rather than dressed up.
+
+RESULT: 25 of 25 gold in BOTH arms, so the worst case this check exists to catch, gold that only exists because the callee was replaced by a stub, is absent from this population. notes/COMPOSITION.csv holds both arms side by side.
+
+THE FINDING THAT MATTERS MORE: every row is recorded stub_arm_replaced=NONE with the verdict stub arm did not fire, recorded and not smoothed to ok, because two arms that link the same body test nothing about stub fidelity. build/stubwhy236.py asked the SHIPPING decision function (tools/judge_stubs.stub_for) about the 9 distinct callees: 9 of 9 are BUILDABLE, so the stub lane is not refusing them. build/stubfired236.py then read the artifact the prover actually compiled, the shim in the run private JUDGE_SRC, instead of trusting LAST_STUBBED which pass 222 proved is cleared when assemble() runs twice inside a row: the shims contain pnx_seam and the callee native name and no stub text. These rows reach their callee through the harness SEAM while PNX_STUB_SEAM222 is off by default, since pass 222 turned it off after 3 gold losses, so the two arms were identical by construction.
+
+REOPEN EVIDENCE RECORDED, NOT ACTED ON: build/seamarm236.py re-judged the population with PNX_STUB_SEAM222=1, one row per judge_x86 call, private scratch so the counted store and the drain were untouched: 8 of 8 stayed gold. That satisfies the reopen condition for this family, but the switch stays off deliberately: flipping a judge-side default on 8 rows while pass 222 three counter-examples (10043e40, 1005e300, 1011d970) sit unrechecked is how gold quietly moves. The next pass touching the stub lane re-runs those three first.
+
+CHOICE WRITTEN DOWN INSTEAD OF ASKED: the composition run pauses the drain because it copies unit texts into its scratch tree; a stale read of a half-written tree would book verdicts against code that no longer exists (the pass-225 lesson). Its arms use private PNX_X86_TAG, PNX_X86_BUILD, TREE, JUDGE_SRC and VERDICTS and it never writes the counted store.
+
+Instruments added: build/comp_select236.py, composition236.py, comp_run236.py, stubwhy236.py, stubfired236.py, seamarm236.py.
+
+Next: the user handoff, apply BRIEF_MACHINE_TIER.md as pass 237, 322 machine-model units generated from the vendor lifts, a guess tier until the 32-bit judge says gold, on its own board row.

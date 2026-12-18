@@ -7,6 +7,7 @@ entry,callees,stub_tier,stub_why,stub_blocks,stub_clean,real_tier,real_why,real_
 100194e0,10019270,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 1001a650,10032a70,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 1001e6c0,100279a0,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10023010,10022fd0,gold,,72/72,100,gold,,72/72,100,72/72,100,10022fd0,ok,True
 100298e0,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029900,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029920,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
@@ -19,3 +20,7 @@ entry,callees,stub_tier,stub_why,stub_blocks,stub_clean,real_tier,real_why,real_
 10029a40,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10033620,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10033670,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10081780,100814a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+100a5660,100814a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+100a56b0,100814a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+100a5700,100a5730,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True

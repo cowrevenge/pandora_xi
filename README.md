@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.5% native, 6.1% judged gold on the 32-bit judge (1,304 gold of 5,095 judged there), pass rate 25.6% (gold / judged). 1,275 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 6.7% judged gold on the 32-bit judge (1,432 gold of 5,509 judged there), pass rate 26.0% (gold / judged). 1,404 of that gold survived the sabotage control on that judge.
 
-Measured at commit f68d61e6, 2026-12-18 09:28 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 0abb9cb2, 2026-12-18 10:09 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (31,916 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.5%  21,187 / 21,505 functions
-judged   #...................   6.1%  1,304 / 21,505  (32-bit judge; 5,095 rows judged there)
+judged   #...................   6.7%  1,432 / 21,505  (32-bit judge; 5,509 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,22 +27,22 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 1,304 |
-| of those, survived the sabotage control on THAT judge | 1,275 |
-| rows judged on the 32-bit judge so far | 5,095 |
-| gold rows re-proved against the bytes on disk this run | 1,298 of 1,304 |
-| gold rows still current against the code they LINKED | 1,293 of 1,304 (11 re-ask pending) |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 1,432 |
+| of those, survived the sabotage control on THAT judge | 1,404 |
+| rows judged on the 32-bit judge so far | 5,509 |
+| gold rows re-proved against the bytes on disk this run | 1,429 of 1,432 |
+| gold rows still current against the code they LINKED | 1,424 of 1,432 (8 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 4,800 |
 | not converted (no unit on disk) | 225 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 5,095 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,020 units   1,139 gold   1,764 judged there   64.6%
-  makes calls to another unit by name         9,003 units      74 gold   2,113 judged there    3.5%
-  calls through a raw address                 4,800 units       0 gold     788 judged there    0.0%
-  has pnx_frame                               9,961 units      23 gold   2,038 judged there    1.1%
-  x87                                         1,790 units      86 gold     652 judged there   13.2%
+unit texts on disk this run; gold and judged are the 32-bit judge, 5,509 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,020 units   1,261 gold   1,909 judged there   66.1%
+  makes calls to another unit by name         9,003 units      74 gold   2,281 judged there    3.2%
+  calls through a raw address                 4,800 units       0 gold     876 judged there    0.0%
+  has pnx_frame                               9,961 units      24 gold   2,229 judged there    1.1%
+  x87                                         1,790 units      92 gold     702 judged there   13.1%
 
 Raw-address call sites left: 11,182 (in 4,800 units, 2,919 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
 Fixed-offset accesses left: 43,206 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,400 units) - counted this run
@@ -64,7 +64,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 235 | class: pass 235: a verdict is only as current as what the row LINKED. callee_fingerprint_235 + callees_of_235 in the shipping judge, cfp booked beside fp, and XPOOL=stale asks on the callee axis too. Switches PNX_CALLEEFINGERPRINT235, PNX_NATIVE_INDEX_SECS235. | group taken: Phase 1 honesty, not a Phase 3 cell: verdict_fingerprint_220 hashes only the row OWN unit, header, shim and stub arm, so when a release re-renders a CALLEE every caller keeps a current fingerprint and stale walks past it although the exe that produced that verdict contained different code. Measured before touching anything: 395 of the judged rows were proved against a callee file written after they were booked, and only 5 of those are gold, so the fix is cheap in headline risk and releases ~395 frozen rows. | rule changed: tools/judge_native.py (build/patch_cfp235, patch_cfpcache235, patch_cfpdigest235, patch_cfpwalk235, patch_index235, patch_calleesof235) + build/queue32.py (patch_cfevidence235, patch_liftpred235, patch_board235): callee_fingerprint_235(entry) is deliberately SEPARATE from verdict_fingerprint_220 (folding callee bytes in would invalidate all stored fingerprints at once and conflate my unit moved with someone I call moved). It FOLLOWS THE STUB ARM because that is what the link contains: a stubbed callee calls the vendor original, so its own native .c is not in the row exe - only the header that generated the stub signature and the shim that generated the stub body are; unstubbed it is unit + header + shim; unreadable fails closed to a re-ask. A row booked BEFORE the stamp is judged on evidence, not on the missing field: with a stored cfp the test is exact, without one it asks whether any file the row links changed after it was booked (the first wiring re-asked 4,659 of 4,854 rows including 1,214 gold purely because cfp was absent). build/profile_cfp235.py found the real cost was NOT the hashes but native_files_for, whose staleness guard re-walks 21,280 files per call, so the EXISTING stale pool already paid ~7 minutes per start; the re-count is now bounded to 10 s and tested both ways (create, delete, and serve the deleted path while the window is open). 0.0026 s/row warm. | +0 native, +213 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 5 (level-2 headings)
+Last pass: pass 236 | class: pass 236: composition check with the pass-235 callee scan. 25 gold callers whose callees are all gold rejudged with REAL callees instead of stubs; 25 of 25 gold in both arms, so no gold depends on a stub. notes/COMPOSITION.csv. | group taken: The goal composition check, due every 10 passes (last run pass 230 on 21 rows). Selection now calls judge_native.callees_of_235, the same scan the callee stamp uses, because an include-only match is blind to a callee reached through the shim pnx_tail_/pnx_call_ seam. Population is 25 (the whole set of gold rows on the counted judge that call an installed unit whose callees are all gold), so the sample is capped by the data, not by the 200 ceiling. The seam arm of my own control measured 0 rows enlarged, reported rather than dressed up. | rule changed: No station rule this pass; it is a verification pass with one finding. build/stubwhy236.py asked the SHIPPING decision function (tools/judge_stubs.stub_for) about the 9 distinct callees: 9 of 9 are buildable, so the stub lane is not refusing them. build/stubfired236.py then read the artifact the prover compiled (the shim in the run private JUDGE_SRC) instead of trusting LAST_STUBBED, which pass 222 proved is cleared when assemble() runs twice inside a row: the shims contain pnx_seam and the callee native name and NO stub text. So these rows reach the callee through the harness seam while PNX_STUB_SEAM222 is off by default (pass 222 turned it off after 3 gold losses) - the two arms are identical by construction, recorded as stub_arm_replaced=NONE rather than smoothed to ok. | +0 native, +119 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 5 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
