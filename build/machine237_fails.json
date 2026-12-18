@@ -1,0 +1,170 @@
+[
+ [
+  "CTkMenuCtrlData/CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkMenuCtrlData\\CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.c:6:10: fatal error: 'CTkMenuCtrlData_fn_101185e0_101185e0.h' file not found"
+  ]
+ ],
+ [
+  "CTkMenuMng/CTkMenuMng_CTkMenuMng_OnCalc_1015fa00.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkMenuMng\\CTkMenuMng_CTkMenuMng_OnCalc_1015fa00.c:15:10: fatal error: 'CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h' file not found"
+  ]
+ ],
+ [
+  "CTkMenuMng/CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkMenuMng\\CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.c:11:10: fatal error: 'CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h' file not found"
+  ]
+ ],
+ [
+  "free/CD3DXAssembler_Error_102ea931.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CD3DXAssembler_Error_102ea931.c:5:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/CTkInspect_OnDestroyPrimitive_101336d0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkInspect_OnDestroyPrimitive_101336d0.c:11:10: fatal error: 'YkWndBazarMessage_fn_101ddac0_101ddac0.h' file not found"
+  ]
+ ],
+ [
+  "free/D3DXGetErrorStringA_102daa91.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\D3DXGetErrorStringA_102daa91.c:4:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/Frame_Render_10011a00.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Frame_Render_10011a00.c:102:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/KzCib_debug_print_10021dd0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\KzCib_debug_print_10021dd0.c:5:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/KzMo2_debug_print_header_1001a2b0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\KzMo2_debug_print_header_1001a2b0.c:5:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/KzSk2_debug_print_header_10034190.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\KzSk2_debug_print_header_10034190.c:5:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/MenuPanels_DrawTargetEntryIcons_10228440.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\MenuPanels_DrawTargetEntryIcons_10228440.c:8:10: fatal error: 'CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h' file not found"
+  ]
+ ],
+ [
+  "free/Shader_do__snprintf_10017b00.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Shader_do__snprintf_10017b00.c:6:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/Shader_do__snprintf_a_100179e0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Shader_do__snprintf_a_100179e0.c:7:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/UI_DockReset_1015f760.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\UI_DockReset_1015f760.c:5:10: fatal error: 'CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h' file not found"
+  ]
+ ],
+ [
+  "free/XiAtelBuff_CheckReadMotion_1008b460.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiAtelBuff_CheckReadMotion_1008b460.c:33:10: fatal error: 'XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h' file not found"
+  ]
+ ],
+ [
+  "free/XiAtelMess_MesDecode_100c1650.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiAtelMess_MesDecode_100c1650.c:12:10: fatal error: 'XiAtelMess_XiAtelMess_MesDecode_inner_step_b_100bda10.h' file not found"
+  ]
+ ],
+ [
+  "free/YkWndBazarMessage_SetMessage_101ddae0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YkWndBazarMessage_SetMessage_101ddae0.c:4:10: fatal error: 'YkWndBazarMessage_fn_101ddac0_101ddac0.h' file not found"
+  ]
+ ],
+ [
+  "free/fn_100d8250_100d8250.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\fn_100d8250_100d8250.c:5:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/fn_100da440_100da440.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\fn_100da440_100da440.c:4:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/gcPMsgDbg_do_fgets_1006b850.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcPMsgDbg_do_fgets_1006b850.c:4:10: fatal error: 'fn_10313fa8_10313fa8.h' file not found"
+  ]
+ ],
+ [
+  "free/music_resolve_bgw_path_10018850.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\music_resolve_bgw_path_10018850.c:17:10: fatal error: 'free_snprintf_10313507_10313507.h' file not found"
+  ]
+ ],
+ [
+  "free/png_build_gamma_table_102c20d9.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\png_build_gamma_table_102c20d9.c:4:10: fatal error: 'free_CIpow_fragment_10312ce9_10312ce9.h' file not found"
+  ]
+ ],
+ [
+  "free/sqParserLoad_102b0330.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\sqParserLoad_102b0330.c:4:10: fatal error: 'fn_10313fa8_10313fa8.h' file not found"
+  ]
+ ],
+ [
+  "free/sqinIOParseSkinText_102b1a20.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\sqinIOParseSkinText_102b1a20.c:10:10: fatal error: 'fn_10313fa8_10313fa8.h' file not found"
+  ]
+ ],
+ [
+  "free/sqinIOParseSkinText_in_file_sqinIO_102b1fd0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\sqinIOParseSkinText_in_file_sqinIO_102b1fd0.c:4:10: fatal error: 'fn_10313fa8_10313fa8.h' file not found"
+  ]
+ ],
+ [
+  "free/sqinIOReadInfluenceObject_102b2670.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\sqinIOReadInfluenceObject_102b2670.c:7:10: fatal error: 'fn_10313fa8_10313fa8.h' file not found"
+  ]
+ ],
+ [
+  "free/sqskSkeletonReadText_1027ba20.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\sqskSkeletonReadText_1027ba20.c:8:10: fatal error: 'fn_10313fa8_10313fa8.h' file not found"
+  ]
+ ],
+ [
+  "XiAtelBuff/XiAtelBuff_fn_100973f0_100973f0.c",
+  [
+   "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\XiAtelBuff\\XiAtelBuff_fn_100973f0_100973f0.c:5:10: fatal error: 'XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h' file not found"
+  ]
+ ]
+]

@@ -252,6 +252,37 @@ def refusal_source():
 BLOCKER_SOURCE = [None]
 
 
+def machine_unresolved_237(machine_entries):
+    """pnxm_ names the x64 link cannot satisfy for the machine tier, counted from the tree.
+
+    A name is unresolved when pnx_mach.h DECLARES it but does not define it, no machine unit defines it, and at
+    least one machine unit calls it. That is exactly the set runtime/pnx_mach_judge.c exists to answer on the
+    32-bit judge, so the board's number and the judge's need are the same measurement, not two guesses.
+    """
+    try:
+        hdr_p = os.path.join(ROOT, 'src', 'native', 'include', 'pnx_mach.h')
+        if not os.path.isfile(hdr_p):
+            return []
+        hdr = open(hdr_p, encoding='utf-8', errors='replace').read()
+        provided = set(re.findall(r'#\s*define\s+(pnxm_\w+)', hdr))
+        provided |= set(re.findall(r'\b(pnxm_\w+)\s*\([^;{]*\)\s*\{', hdr, re.S))
+        declared = set(re.findall(r'\b(pnxm_\w+)\s*\([^;{]*\)\s*;', hdr, re.S))
+        need = declared - provided
+        used, own = set(), set()
+        reg = json.load(open(REGISTRY, encoding='utf-8'))
+        for e in machine_entries:
+            p = os.path.join(ROOT, (reg.get(e) or {}).get('file', '').replace('/', os.sep))
+            if not os.path.isfile(p):
+                continue
+            txt = open(p, encoding='utf-8', errors='replace').read()
+            own |= set(re.findall(r'\b(pnxm_\w+)\s*\([^;{]*\)\s*\{', txt, re.S))
+            own |= set(re.findall(r'#\s*define\s+(pnxm_\w+)', txt))
+            used |= set(re.findall(r'\b(pnxm_[a-z0-9_]+)\s*\(', txt))
+        return sorted(n for n in need if n in used and n not in own)
+    except Exception:                                           # noqa: BLE001 - a board count, never a lie
+        return []
+
+
 def blocker_classes():
     c = collections.Counter()
     src = refusal_source()
@@ -360,6 +391,21 @@ def measure(build=True, archs=('x64', 'x86')):
     judged = {e for e in gold_all if v[e].get('verified')}
     failed = {e for e, x in v.items()
               if isinstance(x, dict) and x.get('tier') not in (None, 'gold')}
+    # PASS 237: the machine tier. Counted from the registry's kind='machine' rows whose file is on disk - the
+    # board must not carry this number forward from an earlier run either.
+    mach237 = []
+    try:
+        _reg237 = json.load(open(REGISTRY, encoding='utf-8'))
+        for _e237, _r237 in _reg237.items():
+            if (_r237 or {}).get('kind') != 'machine':
+                continue
+            _p237 = os.path.join(ROOT, (_r237.get('file') or '').replace('/', os.sep))
+            if os.path.isfile(_p237):
+                mach237.append(_e237)
+        mach237.sort()
+    except Exception:                                           # noqa: BLE001 - counted here, never carried
+        mach237 = []
+    unres237 = machine_unresolved_237(mach237)
     built = full_build(unit_paths, archs=archs, build=build)
     dll = os.path.join(B.BUILD, 'pandora_xi_x64.dll')
     objs = 0
@@ -381,7 +427,10 @@ def measure(build=True, archs=('x64', 'x86')):
         'gold_all': len(gold_all), 'judged': len(judged),
         'native_judged': len(judged & native_entries), 'failed': len(failed),
         'built': built, 'dll': ('LINKED (%s objects)' % n(objs)) if os.path.exists(dll)
-        else 'not linked', 'objs': objs,
+        else ('NOT LINKED: %d unresolved (%s) - machine-tier forwards, and runtime/pnx_mach_judge.c is linked into '
+              'the 32-bit judge only (the honest state; the x64 build is not stubbed to hide it)'
+              % (len(unres237), ', '.join(unres237[:5]) if unres237 else 'no machine externs named')),
+        'objs': objs, 'machine_tier': len(mach237), 'machine_unresolved': unres237,
         'typed': typed_tables(), 'blockers': blockers, 'items': open_items(), 'last': last,
         'build_mode': 'full build' if build else 'existing objects on disk',
     }
@@ -611,7 +660,10 @@ def render(m):
                     _bad235 += 1
             except Exception:                                   # noqa: BLE001 - an unreadable row is not current
                 _bad235 += 1
-        ap('| gold rows still current against the code they LINKED | %s of %s (%s re-ask pending) |'
+        ap('| machine-model tier (guess until the 32-bit judge says gold) | %s |' % n(m.get('machine_tier')))
+    ap('|   pnxm_ externs the x64 link leaves unresolved | %s |'
+       % (', '.join(m.get('machine_unresolved') or []) or 'none'))
+    ap('| gold rows still current against the code they LINKED | %s of %s (%s re-ask pending) |'
            % (n(_cur235), n(len(_g32)), n(_bad235)))
     _b189 = os.path.join(ROOT, 'build', 'board189.json')
     if os.path.exists(_b189):

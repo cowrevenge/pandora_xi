@@ -1,0 +1,11 @@
+{
+ "need": [
+  "pnxm_rt_call_indirect",
+  "pnxm_rt_cpuid"
+ ],
+ "covered": [
+  "pnxm_rt_call_indirect",
+  "pnxm_rt_cpuid"
+ ],
+ "missing": []
+}

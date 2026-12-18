@@ -301,6 +301,66 @@ def x86_scratch_220():
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import judge_stubs as STUBS                                        # noqa: E402
+# PASS 237: the machine-model tier (BRIEF_MACHINE_TIER.md). Units under src/native/machine are NOT typed C: they
+# keep the vendor semantics on a LOCAL machine model, PnxMach, which tools/pnx_mach_gen.py produced from the vendor
+# Guest by RENAMING (same bytes, same layout), so a judge shim can hand the unit the very machine the harness runs by
+# casting Guest* to PnxMach*. The tier is a GUESS until the 32-bit judge says gold. It is registered with
+# kind='machine' so (a) the board counts it on its own row and (b) nobody treats it as a native CALLEE - a caller's
+# exe must not contain a guessed body, which is Phase 1's premise ('the unit under test never runs another unit's
+# body'; a machine model is a weaker thing than another unit's body).
+MACHINE_ON237 = (os.environ.get('PNX_MACHINE237') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+MACHINE_HDR237 = os.path.join(NATIVE, 'include', 'pnx_mach.h')
+MACHINE_JUDGE237 = os.path.join(ROOT, 'runtime', 'pnx_mach_judge.c')
+_MREG237 = {'r': None}
+
+
+def machine_registry_237():
+    if _MREG237['r'] is None:
+        _MREG237['r'] = _registry()
+    return _MREG237['r']
+
+
+def is_machine_237(entry):
+    """True when the registry says this entry is a machine-model unit (kind='machine' with an adapter symbol)."""
+    if not MACHINE_ON237:
+        return False
+    try:
+        rec = machine_registry_237().get(entry) or {}
+    except Exception:                                          # noqa: BLE001
+        return False
+    return bool(rec.get('kind') == 'machine') and bool(rec.get('adapter'))
+
+
+def machine_shim_237(entry):
+    """The trivial shim the brief promises: the harness entry on the vendor Guest, forwarded to the ported adapter.
+
+    The prover's table (tools/cow/ghidra/lift_proof.py) links `cow_adapter_<entry>(Guest*)` as side B, and the
+    machine unit defines the SAME adapter body renamed to `pnxm_u<entry>_cow_adapter_<entry>(PnxMach*)` - it is the
+    vendor COW_ADAPTER block. PnxMach is the vendor Guest by construction, and runtime/pnx_mach_judge.c carries the
+    _Static_asserts that say so, so the cast is a no-op and all marshalling stays the vendor's. This binds two
+    names; it does not interpret the unit.
+    """
+    try:
+        rec = machine_registry_237().get(entry) or {}
+        adapter = rec.get('adapter')
+        if not adapter:
+            return None
+        return ('/* generated shim (machine tier, pass 237): the harness entry on the vendor Guest forwards to the\n'
+                '   ported vendor adapter, which runs the unit on PnxMach - the same bytes as Guest\n'
+                '   (runtime/pnx_mach_judge.c asserts it). The unit is compiled from src/native/machine. */\n'
+                '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "pnx_mach.h"\n'
+                # link_closure() EXCLUDES a chunk's own unit from the compile list on the invariant that the shim
+                # already #includes it (that exclusion is what stops LNK2005 'already defined'). A shim that only
+                # DECLARED the adapter broke the invariant and the link died with one unresolved external, so the
+                # machine shim includes its unit exactly like the station's shim does. The stem comes from the
+                # registry, so a tree/registry disagreement fails loudly as 'file not found'.
+                '#include "%s_%s.c"\n\n'
+                'void %s(PnxMach *m);\n\nvoid cow_adapter_%s(Guest *g)\n{\n    %s((PnxMach *)g);\n}\n'
+                % (rec.get('name'), entry, adapter, entry, adapter))
+    except Exception:                                          # noqa: BLE001 - a missing shim is a skipped row
+        return None
+
+
 REF_STUBS = (os.environ.get('PNX_REF_STUBS', '1').strip().lower()   # PASS 219: on by default, measured
              in ('1', 'on', 'yes', 'true'))
 LAST_STUBBED = set()
@@ -569,11 +629,30 @@ def assemble(entries):
         shutil.copy(src, TREE)
     shutil.copy(os.path.join(ROOT, 'types', 'classes.h'), TREE)
     shutil.copy(os.path.join(NATIVE, 'include', 'xi_native.h'), TREE)
+    if MACHINE_ON237 and os.path.isfile(MACHINE_HDR237):
+        # the machine units #include "pnx_mach.h" and the prover compiles a FLAT tree, so the header has to be in it
+        shutil.copy(MACHINE_HDR237, TREE)
     n = 0
     for e in entries:
         shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % e)
-        if not os.path.exists(shim):
-            continue
+        if MACHINE_ON237 and is_machine_237(e):
+            # PASS 237b: the 93 replaced guest-shaped units still have the shim the STATION wrote for them, and that
+            # shim calls a function whose .c this tier deleted (measured: nocompile / C4013 'YmElem_IsNever'
+            # undefined). For a machine row the synthesised shim is authoritative and is written EVERY run - a stale
+            # copy of a file we generate is a wrong input, not a cache. Non-machine rows below keep today's path, so
+            # no native row's shim text moves and no native fingerprint is disturbed.
+            _ms237 = machine_shim_237(e)
+            if not _ms237:
+                continue
+            os.makedirs(JUDGE_SRC, exist_ok=True)
+            open(shim, 'w', encoding='utf-8').write(_ms237)
+        elif not os.path.exists(shim):
+            # PASS 237: a machine-model row with the switch off, or any row without a shim, is skipped as before
+            _ms237 = machine_shim_237(e) if MACHINE_ON237 else None
+            if not _ms237:
+                continue
+            os.makedirs(JUDGE_SRC, exist_ok=True)
+            open(shim, 'w', encoding='utf-8').write(_ms237)
         shim_txt = open(shim, encoding='utf-8', errors='replace').read()
         if REF_STUBS:
             caller_txt = ''
@@ -1016,6 +1095,18 @@ def judge_x86(entries):
             _keep194.append(p)
         _extras = _keep194
 
+    if MACHINE_ON237 and any(is_machine_237(e) for e in entries) and os.path.isfile(MACHINE_JUDGE237):
+        # PASS 237: the tier leaves a few pnxm_ names declared-not-defined (rt_cpuid, rt_call_indirect, the call and
+        # bridge forwards). runtime/pnx_mach_judge.c defines them by forwarding to the VENDOR runtime on the shared
+        # Guest. 32-bit judge ONLY: the x64 DLL keeps them unresolved, which is the honest state the goal asked for
+        # and the number the board reports as N unresolved.
+        _mj237 = os.path.join(TREE, 'pnx_mach_judge.c')
+        try:
+            shutil.copyfile(MACHINE_JUDGE237, _mj237)
+            if _mj237 not in _extras:
+                _extras = list(_extras) + [_mj237]
+        except OSError as exc237:
+            print('  machine runtime copy failed: %r' % exc237, flush=True)
     os.environ['COW_LIFT_EXTRA_SRCS'] = extra_srcs_env(_extras)
     os.environ['COW_LIFT_SRC'] = TREE
     _x220_tag, _x220_build = x86_scratch_220()

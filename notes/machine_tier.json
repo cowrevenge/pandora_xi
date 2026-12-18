@@ -1,0 +1,2578 @@
+[
+ {
+  "entry": "10001520",
+  "file": "src/native/machine/CApp_RunMainLoop_10001520.c",
+  "header": "src/native/machine/CApp_RunMainLoop_10001520.h",
+  "adapter": "pnxm_u10001520_cow_adapter_10001520",
+  "name": "CApp_RunMainLoop",
+  "replaces": null
+ },
+ {
+  "entry": "100058f0",
+  "file": "src/native/machine/DirectInput_Create_100058f0.c",
+  "header": "src/native/machine/DirectInput_Create_100058f0.h",
+  "adapter": "pnxm_u100058f0_cow_adapter_100058f0",
+  "name": "DirectInput_Create",
+  "replaces": null
+ },
+ {
+  "entry": "100083b0",
+  "file": "src/native/machine/incr_counter_if_active_100083b0.c",
+  "header": "src/native/machine/incr_counter_if_active_100083b0.h",
+  "adapter": "pnxm_u100083b0_cow_adapter_100083b0",
+  "name": "incr_counter_if_active",
+  "replaces": null
+ },
+ {
+  "entry": "1000d6e0",
+  "file": "src/native/machine/cpu_do_malloc_wrapper_1000d6e0.c",
+  "header": "src/native/machine/cpu_do_malloc_wrapper_1000d6e0.h",
+  "adapter": "pnxm_u1000d6e0_cow_adapter_1000d6e0",
+  "name": "cpu_do_malloc_wrapper",
+  "replaces": null
+ },
+ {
+  "entry": "1000dad0",
+  "file": "src/native/machine/malloc_do_call_CoTaskMemAlloc_1000dad0.c",
+  "header": "src/native/machine/malloc_do_call_CoTaskMemAlloc_1000dad0.h",
+  "adapter": "pnxm_u1000dad0_cow_adapter_1000dad0",
+  "name": "malloc_do_call_CoTaskMemAlloc",
+  "replaces": null
+ },
+ {
+  "entry": "1000de80",
+  "file": "src/native/machine/malloc_do_call_CoTaskMemAlloc_inner_step_c_1000de80.c",
+  "header": "src/native/machine/malloc_do_call_CoTaskMemAlloc_inner_step_c_1000de80.h",
+  "adapter": "pnxm_u1000de80_cow_adapter_1000de80",
+  "name": "malloc_do_call_CoTaskMemAlloc_inner_step_c",
+  "replaces": null
+ },
+ {
+  "entry": "1000ef30",
+  "file": "src/native/machine/com_registrar_update_typelib_keys_step_call_CharNextA_1000ef30.c",
+  "header": "src/native/machine/com_registrar_update_typelib_keys_step_call_CharNextA_1000ef30.h",
+  "adapter": "pnxm_u1000ef30_cow_adapter_1000ef30",
+  "name": "com_registrar_update_typelib_keys_step_call_CharNextA",
+  "replaces": null
+ },
+ {
+  "entry": "1000f870",
+  "file": "src/native/machine/com_do_com_get_module_tlb_path_1000f870.c",
+  "header": "src/native/machine/com_do_com_get_module_tlb_path_1000f870.h",
+  "adapter": "pnxm_u1000f870_cow_adapter_1000f870",
+  "name": "com_do_com_get_module_tlb_path",
+  "replaces": null
+ },
+ {
+  "entry": "1000fa80",
+  "file": "src/native/machine/com_get_module_tlb_path_1000fa80.c",
+  "header": "src/native/machine/com_get_module_tlb_path_1000fa80.h",
+  "adapter": "pnxm_u1000fa80_cow_adapter_1000fa80",
+  "name": "com_get_module_tlb_path",
+  "replaces": null
+ },
+ {
+  "entry": "1000fbf0",
+  "file": "src/native/machine/com_unregister_typelib_1000fbf0.c",
+  "header": "src/native/machine/com_unregister_typelib_1000fbf0.h",
+  "adapter": "pnxm_u1000fbf0_cow_adapter_1000fbf0",
+  "name": "com_unregister_typelib",
+  "replaces": null
+ },
+ {
+  "entry": "100161b0",
+  "file": "src/native/machine/XiHardInitialize_create_managers_100161b0.c",
+  "header": "src/native/machine/XiHardInitialize_create_managers_100161b0.h",
+  "adapter": "pnxm_u100161b0_cow_adapter_100161b0",
+  "name": "XiHardInitialize_create_managers",
+  "replaces": null
+ },
+ {
+  "entry": "100294b0",
+  "file": "src/native/machine/KzObject_SendTexture_P16KzObjectDrawInfo_100294b0.c",
+  "header": "src/native/machine/KzObject_SendTexture_P16KzObjectDrawInfo_100294b0.h",
+  "adapter": "pnxm_u100294b0_cow_adapter_100294b0",
+  "name": "KzObject_SendTexture_P16KzObjectDrawInfo",
+  "replaces": null
+ },
+ {
+  "entry": "10030f30",
+  "file": "src/native/machine/CYyOsmTask_global_state_virtual_call_routine_10030f30.c",
+  "header": "src/native/machine/CYyOsmTask_global_state_virtual_call_routine_10030f30.h",
+  "adapter": "pnxm_u10030f30_cow_adapter_10030f30",
+  "name": "CYyOsmTask_global_state_virtual_call_routine",
+  "replaces": null
+ },
+ {
+  "entry": "1003d9a0",
+  "file": "src/native/machine/Sky_DrawDome_1003d9a0.c",
+  "header": "src/native/machine/Sky_DrawDome_1003d9a0.h",
+  "adapter": "pnxm_u1003d9a0_cow_adapter_1003d9a0",
+  "name": "Sky_DrawDome",
+  "replaces": null
+ },
+ {
+  "entry": "1003db60",
+  "file": "src/native/machine/Sky_DrawDomeViewCentered_1003db60.c",
+  "header": "src/native/machine/Sky_DrawDomeViewCentered_1003db60.h",
+  "adapter": "pnxm_u1003db60_cow_adapter_1003db60",
+  "name": "Sky_DrawDomeViewCentered",
+  "replaces": null
+ },
+ {
+  "entry": "10046550",
+  "file": "src/native/machine/YmElem_apply_device_states_10046550.c",
+  "header": "src/native/machine/YmElem_apply_device_states_10046550.h",
+  "adapter": "pnxm_u10046550_cow_adapter_10046550",
+  "name": "YmElem_apply_device_states",
+  "replaces": null
+ },
+ {
+  "entry": "1004a980",
+  "file": "src/native/machine/ElemIdle_11YmGeneraterFP6YmElem_1004a980.c",
+  "header": "src/native/machine/ElemIdle_11YmGeneraterFP6YmElem_1004a980.h",
+  "adapter": "pnxm_u1004a980_cow_adapter_1004a980",
+  "name": "ElemIdle_11YmGeneraterFP6YmElem",
+  "replaces": null
+ },
+ {
+  "entry": "10054d70",
+  "file": "src/native/machine/BeginEffectOffscreenPass_10054d70.c",
+  "header": "src/native/machine/BeginEffectOffscreenPass_10054d70.h",
+  "adapter": "pnxm_u10054d70_cow_adapter_10054d70",
+  "name": "BeginEffectOffscreenPass",
+  "replaces": null
+ },
+ {
+  "entry": "10056400",
+  "file": "src/native/machine/YmPointLightProgElem_OnDraw_10056400.c",
+  "header": "src/native/machine/YmPointLightProgElem_OnDraw_10056400.h",
+  "adapter": "pnxm_u10056400_cow_adapter_10056400",
+  "name": "YmPointLightProgElem_OnDraw",
+  "replaces": null
+ },
+ {
+  "entry": "1006bf60",
+  "file": "src/native/machine/Rand_NextModUnsigned_1006bf60.c",
+  "header": "src/native/machine/Rand_NextModUnsigned_1006bf60.h",
+  "adapter": "pnxm_u1006bf60_cow_adapter_1006bf60",
+  "name": "Rand_NextModUnsigned",
+  "replaces": null
+ },
+ {
+  "entry": "1006ca20",
+  "file": "src/native/machine/Occlusion_IsFloatClassAccepted_1006ca20.c",
+  "header": "src/native/machine/Occlusion_IsFloatClassAccepted_1006ca20.h",
+  "adapter": "pnxm_u1006ca20_cow_adapter_1006ca20",
+  "name": "Occlusion_IsFloatClassAccepted",
+  "replaces": null
+ },
+ {
+  "entry": "1006cce0",
+  "file": "src/native/machine/cpu_detect_vendor_b_1006cce0.c",
+  "header": "src/native/machine/cpu_detect_vendor_b_1006cce0.h",
+  "adapter": "pnxm_u1006cce0_cow_adapter_1006cce0",
+  "name": "cpu_detect_vendor_b",
+  "replaces": null
+ },
+ {
+  "entry": "10072e00",
+  "file": "src/native/machine/YmTask_GetDepthScale_step_empty_b_10072e00.c",
+  "header": "src/native/machine/YmTask_GetDepthScale_step_empty_b_10072e00.h",
+  "adapter": "pnxm_u10072e00_cow_adapter_10072e00",
+  "name": "YmTask_GetDepthScale_step_empty_b",
+  "replaces": null
+ },
+ {
+  "entry": "100745e0",
+  "file": "src/native/machine/YmResource_GetRenderFlags4_Bit1_100745e0.c",
+  "header": "src/native/machine/YmResource_GetRenderFlags4_Bit1_100745e0.h",
+  "adapter": "pnxm_u100745e0_cow_adapter_100745e0",
+  "name": "YmResource_GetRenderFlags4_Bit1",
+  "replaces": null
+ },
+ {
+  "entry": "10080dc0",
+  "file": "src/native/machine/chat_parse_command_line_10080dc0.c",
+  "header": "src/native/machine/chat_parse_command_line_10080dc0.h",
+  "adapter": "pnxm_u10080dc0_cow_adapter_10080dc0",
+  "name": "chat_parse_command_line",
+  "replaces": null
+ },
+ {
+  "entry": "10095430",
+  "file": "src/native/machine/ZoneSetUp_step_GetTableValue_10095430.c",
+  "header": "src/native/machine/ZoneSetUp_step_GetTableValue_10095430.h",
+  "adapter": "pnxm_u10095430_cow_adapter_10095430",
+  "name": "ZoneSetUp_step_GetTableValue",
+  "replaces": null
+ },
+ {
+  "entry": "100955d0",
+  "file": "src/native/machine/CallMotd_100955d0.c",
+  "header": "src/native/machine/CallMotd_100955d0.h",
+  "adapter": "pnxm_u100955d0_cow_adapter_100955d0",
+  "name": "CallMotd",
+  "replaces": null
+ },
+ {
+  "entry": "100b7af0",
+  "file": "src/native/machine/XiEvent_CodeChangeSoundVolume_100b7af0.c",
+  "header": "src/native/machine/XiEvent_CodeChangeSoundVolume_100b7af0.h",
+  "adapter": "pnxm_u100b7af0_cow_adapter_100b7af0",
+  "name": "XiEvent_CodeChangeSoundVolume",
+  "replaces": null
+ },
+ {
+  "entry": "100cbde0",
+  "file": "src/native/machine/PerActor_FourBucketStaggeredUpdate_100cbde0.c",
+  "header": "src/native/machine/PerActor_FourBucketStaggeredUpdate_100cbde0.h",
+  "adapter": "pnxm_u100cbde0_cow_adapter_100cbde0",
+  "name": "PerActor_FourBucketStaggeredUpdate",
+  "replaces": null
+ },
+ {
+  "entry": "100d7450",
+  "file": "src/native/machine/md5_update_second_copy_100d7450.c",
+  "header": "src/native/machine/md5_update_second_copy_100d7450.h",
+  "adapter": "pnxm_u100d7450_cow_adapter_100d7450",
+  "name": "md5_update_second_copy",
+  "replaces": null
+ },
+ {
+  "entry": "100d7510",
+  "file": "src/native/machine/md5_pad_and_finish_100d7510.c",
+  "header": "src/native/machine/md5_pad_and_finish_100d7510.h",
+  "adapter": "pnxm_u100d7510_cow_adapter_100d7510",
+  "name": "md5_pad_and_finish",
+  "replaces": null
+ },
+ {
+  "entry": "100d8520",
+  "file": "src/native/machine/net_socket_worker_thread_100d8520.c",
+  "header": "src/native/machine/net_socket_worker_thread_100d8520.h",
+  "adapter": "pnxm_u100d8520_cow_adapter_100d8520",
+  "name": "net_socket_worker_thread",
+  "replaces": null
+ },
+ {
+  "entry": "100da580",
+  "file": "src/native/machine/_snprintf_wrapper_100da580.c",
+  "header": "src/native/machine/_snprintf_wrapper_100da580.h",
+  "adapter": "pnxm_u100da580_cow_adapter_100da580",
+  "name": "_snprintf_wrapper",
+  "replaces": null
+ },
+ {
+  "entry": "100dbeb0",
+  "file": "src/native/machine/ntTimeProc_100dbeb0.c",
+  "header": "src/native/machine/ntTimeProc_100dbeb0.h",
+  "adapter": "pnxm_u100dbeb0_cow_adapter_100dbeb0",
+  "name": "ntTimeProc",
+  "replaces": null
+ },
+ {
+  "entry": "100dbfe0",
+  "file": "src/native/machine/ntTimeSync_100dbfe0.c",
+  "header": "src/native/machine/ntTimeSync_100dbfe0.h",
+  "adapter": "pnxm_u100dbfe0_cow_adapter_100dbfe0",
+  "name": "ntTimeSync",
+  "replaces": null
+ },
+ {
+  "entry": "100dc120",
+  "file": "src/native/machine/ntTimeNowGet_100dc120.c",
+  "header": "src/native/machine/ntTimeNowGet_100dc120.h",
+  "adapter": "pnxm_u100dc120_cow_adapter_100dc120",
+  "name": "ntTimeNowGet",
+  "replaces": null
+ },
+ {
+  "entry": "100dc130",
+  "file": "src/native/machine/ntTimeNowGetSec_100dc130.c",
+  "header": "src/native/machine/ntTimeNowGetSec_100dc130.h",
+  "adapter": "pnxm_u100dc130_cow_adapter_100dc130",
+  "name": "ntTimeNowGetSec",
+  "replaces": null
+ },
+ {
+  "entry": "100dc140",
+  "file": "src/native/machine/ntTimeNowGetMSec_100dc140.c",
+  "header": "src/native/machine/ntTimeNowGetMSec_100dc140.h",
+  "adapter": "pnxm_u100dc140_cow_adapter_100dc140",
+  "name": "ntTimeNowGetMSec",
+  "replaces": null
+ },
+ {
+  "entry": "100dc1b0",
+  "file": "src/native/machine/net_clock_set_drift_100dc1b0.c",
+  "header": "src/native/machine/net_clock_set_drift_100dc1b0.h",
+  "adapter": "pnxm_u100dc1b0_cow_adapter_100dc1b0",
+  "name": "net_clock_set_drift",
+  "replaces": null
+ },
+ {
+  "entry": "100dc210",
+  "file": "src/native/machine/advance_net_clock_tick_100dc210.c",
+  "header": "src/native/machine/advance_net_clock_tick_100dc210.h",
+  "adapter": "pnxm_u100dc210_cow_adapter_100dc210",
+  "name": "advance_net_clock_tick",
+  "replaces": null
+ },
+ {
+  "entry": "100fa050",
+  "file": "src/native/machine/gcZoneSysInit_100fa050.c",
+  "header": "src/native/machine/gcZoneSysInit_100fa050.h",
+  "adapter": "pnxm_u100fa050_cow_adapter_100fa050",
+  "name": "gcZoneSysInit",
+  "replaces": null
+ },
+ {
+  "entry": "10109180",
+  "file": "src/native/machine/text_from_int_10109180.c",
+  "header": "src/native/machine/text_from_int_10109180.h",
+  "adapter": "pnxm_u10109180_cow_adapter_10109180",
+  "name": "text_from_int",
+  "replaces": null
+ },
+ {
+  "entry": "1010e730",
+  "file": "src/native/machine/FDtHist_free_tail_node_1010e730.c",
+  "header": "src/native/machine/FDtHist_free_tail_node_1010e730.h",
+  "adapter": "pnxm_u1010e730_cow_adapter_1010e730",
+  "name": "FDtHist_free_tail_node",
+  "replaces": null
+ },
+ {
+  "entry": "10110f00",
+  "file": "src/native/machine/FDtNode_writeCommonSection_10110f00.c",
+  "header": "src/native/machine/FDtNode_writeCommonSection_10110f00.h",
+  "adapter": "pnxm_u10110f00_cow_adapter_10110f00",
+  "name": "FDtNode_writeCommonSection",
+  "replaces": null
+ },
+ {
+  "entry": "1011c080",
+  "file": "src/native/machine/FontGlyphs_FontGlyphs_DrawString_1011c080.c",
+  "header": "src/native/machine/FontGlyphs_FontGlyphs_DrawString_1011c080.h",
+  "adapter": "pnxm_u1011c080_cow_adapter_1011c080",
+  "name": "FontGlyphs_FontGlyphs_DrawString",
+  "replaces": null
+ },
+ {
+  "entry": "1011d640",
+  "file": "src/native/machine/NetCellFont_do_SjisFontTextSizeGetStrHSpace_1011d640.c",
+  "header": "src/native/machine/NetCellFont_do_SjisFontTextSizeGetStrHSpace_1011d640.h",
+  "adapter": "pnxm_u1011d640_cow_adapter_1011d640",
+  "name": "NetCellFont_do_SjisFontTextSizeGetStrHSpace",
+  "replaces": null
+ },
+ {
+  "entry": "1011ed70",
+  "file": "src/native/machine/menu_do_matrix44_rotate_z_1011ed70.c",
+  "header": "src/native/machine/menu_do_matrix44_rotate_z_1011ed70.h",
+  "adapter": "pnxm_u1011ed70_cow_adapter_1011ed70",
+  "name": "menu_do_matrix44_rotate_z",
+  "replaces": null
+ },
+ {
+  "entry": "1011ff70",
+  "file": "src/native/machine/Draw_do_GetHeadPosition_1011ff70.c",
+  "header": "src/native/machine/Draw_do_GetHeadPosition_1011ff70.h",
+  "adapter": "pnxm_u1011ff70_cow_adapter_1011ff70",
+  "name": "Draw_do_GetHeadPosition",
+  "replaces": null
+ },
+ {
+  "entry": "101232e0",
+  "file": "src/native/machine/getKeyboardDirHNoMenu_101232e0.c",
+  "header": "src/native/machine/getKeyboardDirHNoMenu_101232e0.h",
+  "adapter": "pnxm_u101232e0_cow_adapter_101232e0",
+  "name": "getKeyboardDirHNoMenu",
+  "replaces": null
+ },
+ {
+  "entry": "10123450",
+  "file": "src/native/machine/getKeyboardDirVNoMenu_10123450.c",
+  "header": "src/native/machine/getKeyboardDirVNoMenu_10123450.h",
+  "adapter": "pnxm_u10123450_cow_adapter_10123450",
+  "name": "getKeyboardDirVNoMenu",
+  "replaces": null
+ },
+ {
+  "entry": "10123970",
+  "file": "src/native/machine/input_action_value_get_10123970.c",
+  "header": "src/native/machine/input_action_value_get_10123970.h",
+  "adapter": "pnxm_u10123970_cow_adapter_10123970",
+  "name": "input_action_value_get",
+  "replaces": null
+ },
+ {
+  "entry": "10123eb0",
+  "file": "src/native/machine/send_heal_command_10123eb0.c",
+  "header": "src/native/machine/send_heal_command_10123eb0.h",
+  "adapter": "pnxm_u10123eb0_cow_adapter_10123eb0",
+  "name": "send_heal_command",
+  "replaces": null
+ },
+ {
+  "entry": "10127990",
+  "file": "src/native/machine/GetCallNum_10127990.c",
+  "header": "src/native/machine/GetCallNum_10127990.h",
+  "adapter": "pnxm_u10127990_cow_adapter_10127990",
+  "name": "GetCallNum",
+  "replaces": null
+ },
+ {
+  "entry": "10127fa0",
+  "file": "src/native/machine/NetCellFont_FormatHexRecord_10127fa0.c",
+  "header": "src/native/machine/NetCellFont_FormatHexRecord_10127fa0.h",
+  "adapter": "pnxm_u10127fa0_cow_adapter_10127fa0",
+  "name": "NetCellFont_FormatHexRecord",
+  "replaces": null
+ },
+ {
+  "entry": "1012b880",
+  "file": "src/native/machine/CTkBattleMode_OnKeyDown_1012b880.c",
+  "header": "src/native/machine/CTkBattleMode_OnKeyDown_1012b880.h",
+  "adapter": "pnxm_u1012b880_cow_adapter_1012b880",
+  "name": "CTkBattleMode_OnKeyDown",
+  "replaces": null
+ },
+ {
+  "entry": "101303e0",
+  "file": "src/native/machine/TkEnd_do_gcEquipLookStart_101303e0.c",
+  "header": "src/native/machine/TkEnd_do_gcEquipLookStart_101303e0.h",
+  "adapter": "pnxm_u101303e0_cow_adapter_101303e0",
+  "name": "TkEnd_do_gcEquipLookStart",
+  "replaces": null
+ },
+ {
+  "entry": "10139b00",
+  "file": "src/native/machine/CTkHandOver_OnDrawCalc_10139b00.c",
+  "header": "src/native/machine/CTkHandOver_OnDrawCalc_10139b00.h",
+  "adapter": "pnxm_u10139b00_cow_adapter_10139b00",
+  "name": "CTkHandOver_OnDrawCalc",
+  "replaces": null
+ },
+ {
+  "entry": "1013cec0",
+  "file": "src/native/machine/CTkItemInfo_OnDrawPrimitive_1013cec0.c",
+  "header": "src/native/machine/CTkItemInfo_OnDrawPrimitive_1013cec0.h",
+  "adapter": "pnxm_u1013cec0_cow_adapter_1013cec0",
+  "name": "CTkItemInfo_OnDrawPrimitive",
+  "replaces": null
+ },
+ {
+  "entry": "10148d00",
+  "file": "src/native/machine/CTkPersonaMain_OnKeyDown_a_10148d00.c",
+  "header": "src/native/machine/CTkPersonaMain_OnKeyDown_a_10148d00.h",
+  "adapter": "pnxm_u10148d00_cow_adapter_10148d00",
+  "name": "CTkPersonaMain_OnKeyDown_a",
+  "replaces": null
+ },
+ {
+  "entry": "1014e7b0",
+  "file": "src/native/machine/CTkSocial_OnKeyDown_1014e7b0.c",
+  "header": "src/native/machine/CTkSocial_OnKeyDown_1014e7b0.h",
+  "adapter": "pnxm_u1014e7b0_cow_adapter_1014e7b0",
+  "name": "CTkSocial_OnKeyDown",
+  "replaces": null
+ },
+ {
+  "entry": "10152150",
+  "file": "src/native/machine/CTkTrade_recvTradeRequest_10152150.c",
+  "header": "src/native/machine/CTkTrade_recvTradeRequest_10152150.h",
+  "adapter": "pnxm_u10152150_cow_adapter_10152150",
+  "name": "CTkTrade_recvTradeRequest",
+  "replaces": null
+ },
+ {
+  "entry": "101528a0",
+  "file": "src/native/machine/fs_free_owned_pointer_thunk_on_static_object_c_101528a0.c",
+  "header": "src/native/machine/fs_free_owned_pointer_thunk_on_static_object_c_101528a0.h",
+  "adapter": "pnxm_u101528a0_cow_adapter_101528a0",
+  "name": "fs_free_owned_pointer_thunk_on_static_object_c",
+  "replaces": null
+ },
+ {
+  "entry": "10155610",
+  "file": "src/native/machine/TargetMenuSubF_do_PickFormString_a_10155610.c",
+  "header": "src/native/machine/TargetMenuSubF_do_PickFormString_a_10155610.h",
+  "adapter": "pnxm_u10155610_cow_adapter_10155610",
+  "name": "TargetMenuSubF_do_PickFormString_a",
+  "replaces": null
+ },
+ {
+  "entry": "10156c30",
+  "file": "src/native/machine/YkWndYesno_do_WrapLine_10156c30.c",
+  "header": "src/native/machine/YkWndYesno_do_WrapLine_10156c30.h",
+  "adapter": "pnxm_u10156c30_cow_adapter_10156c30",
+  "name": "YkWndYesno_do_WrapLine",
+  "replaces": null
+ },
+ {
+  "entry": "10156cd0",
+  "file": "src/native/machine/TargetMenuSubH_do_WrapLine_10156cd0.c",
+  "header": "src/native/machine/TargetMenuSubH_do_WrapLine_10156cd0.h",
+  "adapter": "pnxm_u10156cd0_cow_adapter_10156cd0",
+  "name": "TargetMenuSubH_do_WrapLine",
+  "replaces": null
+ },
+ {
+  "entry": "10157fa0",
+  "file": "src/native/machine/CTkInputCtrl_CampCalc_10157fa0.c",
+  "header": "src/native/machine/CTkInputCtrl_CampCalc_10157fa0.h",
+  "adapter": "pnxm_u10157fa0_cow_adapter_10157fa0",
+  "name": "CTkInputCtrl_CampCalc",
+  "replaces": null
+ },
+ {
+  "entry": "10159ff0",
+  "file": "src/native/machine/CTkItemData_do_BitFilterCalc_a_10159ff0.c",
+  "header": "src/native/machine/CTkItemData_do_BitFilterCalc_a_10159ff0.h",
+  "adapter": "pnxm_u10159ff0_cow_adapter_10159ff0",
+  "name": "CTkItemData_do_BitFilterCalc_a",
+  "replaces": null
+ },
+ {
+  "entry": "1015b410",
+  "file": "src/native/machine/TargetMenu_WrapTextLines_1015b410.c",
+  "header": "src/native/machine/TargetMenu_WrapTextLines_1015b410.h",
+  "adapter": "pnxm_u1015b410_cow_adapter_1015b410",
+  "name": "TargetMenu_WrapTextLines",
+  "replaces": null
+ },
+ {
+  "entry": "1016e930",
+  "file": "src/native/machine/ZoneMapLoad_SweepSetupAndTest_1016e930.c",
+  "header": "src/native/machine/ZoneMapLoad_SweepSetupAndTest_1016e930.h",
+  "adapter": "pnxm_u1016e930_cow_adapter_1016e930",
+  "name": "ZoneMapLoad_SweepSetupAndTest",
+  "replaces": null
+ },
+ {
+  "entry": "10178250",
+  "file": "src/native/machine/bumpmap_shader_setup_10178250.c",
+  "header": "src/native/machine/bumpmap_shader_setup_10178250.h",
+  "adapter": "pnxm_u10178250_cow_adapter_10178250",
+  "name": "bumpmap_shader_setup",
+  "replaces": null
+ },
+ {
+  "entry": "10179430",
+  "file": "src/native/machine/VCalibrate2_es_anmo_10179430.c",
+  "header": "src/native/machine/VCalibrate2_es_anmo_10179430.h",
+  "adapter": "pnxm_u10179430_cow_adapter_10179430",
+  "name": "VCalibrate2_es_anmo",
+  "replaces": null
+ },
+ {
+  "entry": "1019f960",
+  "file": "src/native/machine/TextInputFiles_WaitThenHandleFileEvent_1019f960.c",
+  "header": "src/native/machine/TextInputFiles_WaitThenHandleFileEvent_1019f960.h",
+  "adapter": "pnxm_u1019f960_cow_adapter_1019f960",
+  "name": "TextInputFiles_WaitThenHandleFileEvent",
+  "replaces": null
+ },
+ {
+  "entry": "1019fb10",
+  "file": "src/native/machine/FsFileThreadManager_threadControlFunction_1019fb10.c",
+  "header": "src/native/machine/FsFileThreadManager_threadControlFunction_1019fb10.h",
+  "adapter": "pnxm_u1019fb10_cow_adapter_1019fb10",
+  "name": "FsFileThreadManager_threadControlFunction",
+  "replaces": null
+ },
+ {
+  "entry": "1019fd50",
+  "file": "src/native/machine/handleFileEvent_19FsFileThreadManagerF11FsFileEvent_1019fd50.c",
+  "header": "src/native/machine/handleFileEvent_19FsFileThreadManagerF11FsFileEvent_1019fd50.h",
+  "adapter": "pnxm_u1019fd50_cow_adapter_1019fd50",
+  "name": "handleFileEvent_19FsFileThreadManagerF11FsFileEvent",
+  "replaces": null
+ },
+ {
+  "entry": "101a1580",
+  "file": "src/native/machine/FsHistory_setString_101a1580.c",
+  "header": "src/native/machine/FsHistory_setString_101a1580.h",
+  "adapter": "pnxm_u101a1580_cow_adapter_101a1580",
+  "name": "FsHistory_setString",
+  "replaces": null
+ },
+ {
+  "entry": "101a1fe0",
+  "file": "src/native/machine/FsMacroContainer_loadCallback_101a1fe0.c",
+  "header": "src/native/machine/FsMacroContainer_loadCallback_101a1fe0.h",
+  "adapter": "pnxm_u101a1fe0_cow_adapter_101a1fe0",
+  "name": "FsMacroContainer_loadCallback",
+  "replaces": null
+ },
+ {
+  "entry": "101b36f0",
+  "file": "src/native/machine/TextInputFiles_OnChar_101b36f0.c",
+  "header": "src/native/machine/TextInputFiles_OnChar_101b36f0.h",
+  "adapter": "pnxm_u101b36f0_cow_adapter_101b36f0",
+  "name": "TextInputFiles_OnChar",
+  "replaces": null
+ },
+ {
+  "entry": "101b3ae0",
+  "file": "src/native/machine/FsTextInput_ime_cancel_composition_101b3ae0.c",
+  "header": "src/native/machine/FsTextInput_ime_cancel_composition_101b3ae0.h",
+  "adapter": "pnxm_u101b3ae0_cow_adapter_101b3ae0",
+  "name": "FsTextInput_ime_cancel_composition",
+  "replaces": null
+ },
+ {
+  "entry": "101b3b50",
+  "file": "src/native/machine/FsTextInput_ime_clear_composition_101b3b50.c",
+  "header": "src/native/machine/FsTextInput_ime_clear_composition_101b3b50.h",
+  "adapter": "pnxm_u101b3b50_cow_adapter_101b3b50",
+  "name": "FsTextInput_ime_clear_composition",
+  "replaces": null
+ },
+ {
+  "entry": "101b3f70",
+  "file": "src/native/machine/FsPs2TextInput_setCMode_101b3f70.c",
+  "header": "src/native/machine/FsPs2TextInput_setCMode_101b3f70.h",
+  "adapter": "pnxm_u101b3f70_cow_adapter_101b3f70",
+  "name": "FsPs2TextInput_setCMode",
+  "replaces": null
+ },
+ {
+  "entry": "101b3fc0",
+  "file": "src/native/machine/TextInputFiles_OpenInlineMenus_101b3fc0.c",
+  "header": "src/native/machine/TextInputFiles_OpenInlineMenus_101b3fc0.h",
+  "adapter": "pnxm_u101b3fc0_cow_adapter_101b3fc0",
+  "name": "TextInputFiles_OpenInlineMenus",
+  "replaces": null
+ },
+ {
+  "entry": "101b40d0",
+  "file": "src/native/machine/ime_sentence_pending_101b40d0.c",
+  "header": "src/native/machine/ime_sentence_pending_101b40d0.h",
+  "adapter": "pnxm_u101b40d0_cow_adapter_101b40d0",
+  "name": "ime_sentence_pending",
+  "replaces": null
+ },
+ {
+  "entry": "101b4140",
+  "file": "src/native/machine/ime_conversion_bit1_101b4140.c",
+  "header": "src/native/machine/ime_conversion_bit1_101b4140.h",
+  "adapter": "pnxm_u101b4140_cow_adapter_101b4140",
+  "name": "ime_conversion_bit1",
+  "replaces": null
+ },
+ {
+  "entry": "101b41a0",
+  "file": "src/native/machine/ime_is_open_101b41a0.c",
+  "header": "src/native/machine/ime_is_open_101b41a0.h",
+  "adapter": "pnxm_u101b41a0_cow_adapter_101b41a0",
+  "name": "ime_is_open",
+  "replaces": null
+ },
+ {
+  "entry": "101b41f0",
+  "file": "src/native/machine/ime_conversion_bit0_not_bit8_101b41f0.c",
+  "header": "src/native/machine/ime_conversion_bit0_not_bit8_101b41f0.h",
+  "adapter": "pnxm_u101b41f0_cow_adapter_101b41f0",
+  "name": "ime_conversion_bit0_not_bit8",
+  "replaces": null
+ },
+ {
+  "entry": "101b7d00",
+  "file": "src/native/machine/FsTextInput__setCurrentEnglishString_101b7d00.c",
+  "header": "src/native/machine/FsTextInput__setCurrentEnglishString_101b7d00.h",
+  "adapter": "pnxm_u101b7d00_cow_adapter_101b7d00",
+  "name": "FsTextInput__setCurrentEnglishString",
+  "replaces": null
+ },
+ {
+  "entry": "101b8660",
+  "file": "src/native/machine/FsTextInputDisplay__displayText_101b8660.c",
+  "header": "src/native/machine/FsTextInputDisplay__displayText_101b8660.h",
+  "adapter": "pnxm_u101b8660_cow_adapter_101b8660",
+  "name": "FsTextInputDisplay__displayText",
+  "replaces": null
+ },
+ {
+  "entry": "101bc100",
+  "file": "src/native/machine/FsWordCompletion_lookUp_101bc100.c",
+  "header": "src/native/machine/FsWordCompletion_lookUp_101bc100.h",
+  "adapter": "pnxm_u101bc100_cow_adapter_101bc100",
+  "name": "FsWordCompletion_lookUp",
+  "replaces": null
+ },
+ {
+  "entry": "101c4d80",
+  "file": "src/native/machine/fs_selftest_101c4d80.c",
+  "header": "src/native/machine/fs_selftest_101c4d80.h",
+  "adapter": "pnxm_u101c4d80_cow_adapter_101c4d80",
+  "name": "fs_selftest",
+  "replaces": null
+ },
+ {
+  "entry": "101c60e0",
+  "file": "src/native/machine/XiTextInputContext_displayText_101c60e0.c",
+  "header": "src/native/machine/XiTextInputContext_displayText_101c60e0.h",
+  "adapter": "pnxm_u101c60e0_cow_adapter_101c60e0",
+  "name": "XiTextInputContext_displayText",
+  "replaces": null
+ },
+ {
+  "entry": "101d0c70",
+  "file": "src/native/machine/screenshot_write_and_notify_101d0c70.c",
+  "header": "src/native/machine/screenshot_write_and_notify_101d0c70.h",
+  "adapter": "pnxm_u101d0c70_cow_adapter_101d0c70",
+  "name": "screenshot_write_and_notify",
+  "replaces": null
+ },
+ {
+  "entry": "101d4d90",
+  "file": "src/native/machine/YkMyroom_SysMove_101d4d90.c",
+  "header": "src/native/machine/YkMyroom_SysMove_101d4d90.h",
+  "adapter": "pnxm_u101d4d90_cow_adapter_101d4d90",
+  "name": "YkMyroom_SysMove",
+  "replaces": null
+ },
+ {
+  "entry": "101dd650",
+  "file": "src/native/machine/YkWndBazarMessage_Encode2_101dd650.c",
+  "header": "src/native/machine/YkWndBazarMessage_Encode2_101dd650.h",
+  "adapter": "pnxm_u101dd650_cow_adapter_101dd650",
+  "name": "YkWndBazarMessage_Encode2",
+  "replaces": null
+ },
+ {
+  "entry": "10200bb0",
+  "file": "src/native/machine/YkWndMessageList_dtor_10200bb0.c",
+  "header": "src/native/machine/YkWndMessageList_dtor_10200bb0.h",
+  "adapter": "pnxm_u10200bb0_cow_adapter_10200bb0",
+  "name": "YkWndMessageList_dtor",
+  "replaces": null
+ },
+ {
+  "entry": "102197f0",
+  "file": "src/native/machine/FaqWndMainW_beginFinalOperation_102197f0.c",
+  "header": "src/native/machine/FaqWndMainW_beginFinalOperation_102197f0.h",
+  "adapter": "pnxm_u102197f0_cow_adapter_102197f0",
+  "name": "FaqWndMainW_beginFinalOperation",
+  "replaces": null
+ },
+ {
+  "entry": "10236fe0",
+  "file": "src/native/machine/Tarutaru_Male_Three_by_Three_Syllable_Name_10236fe0.c",
+  "header": "src/native/machine/Tarutaru_Male_Three_by_Three_Syllable_Name_10236fe0.h",
+  "adapter": "pnxm_u10236fe0_cow_adapter_10236fe0",
+  "name": "Tarutaru_Male_Three_by_Three_Syllable_Name",
+  "replaces": null
+ },
+ {
+  "entry": "102429a0",
+  "file": "src/native/machine/CIwSelectMenu_CamMove_102429a0.c",
+  "header": "src/native/machine/CIwSelectMenu_CamMove_102429a0.h",
+  "adapter": "pnxm_u102429a0_cow_adapter_102429a0",
+  "name": "CIwSelectMenu_CamMove",
+  "replaces": null
+ },
+ {
+  "entry": "102435f0",
+  "file": "src/native/machine/SelectMenuProc_102435f0.c",
+  "header": "src/native/machine/SelectMenuProc_102435f0.h",
+  "adapter": "pnxm_u102435f0_cow_adapter_102435f0",
+  "name": "SelectMenuProc",
+  "replaces": null
+ },
+ {
+  "entry": "10245e00",
+  "file": "src/native/machine/sound_stream_thread_start_10245e00.c",
+  "header": "src/native/machine/sound_stream_thread_start_10245e00.h",
+  "adapter": "pnxm_u10245e00_cow_adapter_10245e00",
+  "name": "sound_stream_thread_start",
+  "replaces": null
+ },
+ {
+  "entry": "10247960",
+  "file": "src/native/machine/sound_stream_thread_10247960.c",
+  "header": "src/native/machine/sound_stream_thread_10247960.h",
+  "adapter": "pnxm_u10247960_cow_adapter_10247960",
+  "name": "sound_stream_thread",
+  "replaces": null
+ },
+ {
+  "entry": "102480e0",
+  "file": "src/native/machine/sound_stream_thread_second_102480e0.c",
+  "header": "src/native/machine/sound_stream_thread_second_102480e0.h",
+  "adapter": "pnxm_u102480e0_cow_adapter_102480e0",
+  "name": "sound_stream_thread_second",
+  "replaces": null
+ },
+ {
+  "entry": "10253870",
+  "file": "src/native/machine/icon_buffer_alloc_10253870.c",
+  "header": "src/native/machine/icon_buffer_alloc_10253870.h",
+  "adapter": "pnxm_u10253870_cow_adapter_10253870",
+  "name": "icon_buffer_alloc",
+  "replaces": null
+ },
+ {
+  "entry": "10253f80",
+  "file": "src/native/machine/Gfx_DrawSpriteAlphaTested_10253f80.c",
+  "header": "src/native/machine/Gfx_DrawSpriteAlphaTested_10253f80.h",
+  "adapter": "pnxm_u10253f80_cow_adapter_10253f80",
+  "name": "Gfx_DrawSpriteAlphaTested",
+  "replaces": null
+ },
+ {
+  "entry": "10260880",
+  "file": "src/native/machine/CBaseVideoRenderer_get_FramesDrawn_10260880.c",
+  "header": "src/native/machine/CBaseVideoRenderer_get_FramesDrawn_10260880.h",
+  "adapter": "pnxm_u10260880_cow_adapter_10260880",
+  "name": "CBaseVideoRenderer_get_FramesDrawn",
+  "replaces": null
+ },
+ {
+  "entry": "10265900",
+  "file": "src/native/machine/CBaseAllocator_query_interface_adjustor_4_10265900.c",
+  "header": "src/native/machine/CBaseAllocator_query_interface_adjustor_4_10265900.h",
+  "adapter": "pnxm_u10265900_cow_adapter_10265900",
+  "name": "CBaseAllocator_query_interface_adjustor_4",
+  "replaces": null
+ },
+ {
+  "entry": "10265910",
+  "file": "src/native/machine/CBaseAllocator_add_ref_adjustor_4_10265910.c",
+  "header": "src/native/machine/CBaseAllocator_add_ref_adjustor_4_10265910.h",
+  "adapter": "pnxm_u10265910_cow_adapter_10265910",
+  "name": "CBaseAllocator_add_ref_adjustor_4",
+  "replaces": null
+ },
+ {
+  "entry": "10265920",
+  "file": "src/native/machine/CBaseAllocator_release_adjustor_4_10265920.c",
+  "header": "src/native/machine/CBaseAllocator_release_adjustor_4_10265920.h",
+  "adapter": "pnxm_u10265920_cow_adapter_10265920",
+  "name": "CBaseAllocator_release_adjustor_4",
+  "replaces": null
+ },
+ {
+  "entry": "10266dd0",
+  "file": "src/native/machine/CMediaControl_GetIDsOfNames_10266dd0.c",
+  "header": "src/native/machine/CMediaControl_GetIDsOfNames_10266dd0.h",
+  "adapter": "pnxm_u10266dd0_cow_adapter_10266dd0",
+  "name": "CMediaControl_GetIDsOfNames",
+  "replaces": null
+ },
+ {
+  "entry": "10266f30",
+  "file": "src/native/machine/CMediaEvent_GetIDsOfNames_10266f30.c",
+  "header": "src/native/machine/CMediaEvent_GetIDsOfNames_10266f30.h",
+  "adapter": "pnxm_u10266f30_cow_adapter_10266f30",
+  "name": "CMediaEvent_GetIDsOfNames",
+  "replaces": null
+ },
+ {
+  "entry": "10271050",
+  "file": "src/native/machine/StAvatar_ApplyModes_10271050.c",
+  "header": "src/native/machine/StAvatar_ApplyModes_10271050.h",
+  "adapter": "pnxm_u10271050_cow_adapter_10271050",
+  "name": "StAvatar_ApplyModes",
+  "replaces": null
+ },
+ {
+  "entry": "102756c0",
+  "file": "src/native/machine/sqMemDumpBlocks_102756c0.c",
+  "header": "src/native/machine/sqMemDumpBlocks_102756c0.h",
+  "adapter": "pnxm_u102756c0_cow_adapter_102756c0",
+  "name": "sqMemDumpBlocks",
+  "replaces": null
+ },
+ {
+  "entry": "1027b670",
+  "file": "src/native/machine/sqskSkeletonPrint_1027b670.c",
+  "header": "src/native/machine/sqskSkeletonPrint_1027b670.h",
+  "adapter": "pnxm_u1027b670_cow_adapter_1027b670",
+  "name": "sqskSkeletonPrint",
+  "replaces": null
+ },
+ {
+  "entry": "1027c8d0",
+  "file": "src/native/machine/SqskSkeleton_in_file_sqskSkeleton_inner_step_1027c8d0.c",
+  "header": "src/native/machine/SqskSkeleton_in_file_sqskSkeleton_inner_step_1027c8d0.h",
+  "adapter": "pnxm_u1027c8d0_cow_adapter_1027c8d0",
+  "name": "SqskSkeleton_in_file_sqskSkeleton_inner_step",
+  "replaces": null
+ },
+ {
+  "entry": "1027dd90",
+  "file": "src/native/machine/Chn_ForwardIfFlag2_1027dd90.c",
+  "header": "src/native/machine/Chn_ForwardIfFlag2_1027dd90.h",
+  "adapter": "pnxm_u1027dd90_cow_adapter_1027dd90",
+  "name": "Chn_ForwardIfFlag2",
+  "replaces": null
+ },
+ {
+  "entry": "1027ddb0",
+  "file": "src/native/machine/sqmd_animation_channel_tick_1027ddb0.c",
+  "header": "src/native/machine/sqmd_animation_channel_tick_1027ddb0.h",
+  "adapter": "pnxm_u1027ddb0_cow_adapter_1027ddb0",
+  "name": "sqmd_animation_channel_tick",
+  "replaces": null
+ },
+ {
+  "entry": "10281850",
+  "file": "src/native/machine/sqgx_texture_acquire_10281850.c",
+  "header": "src/native/machine/sqgx_texture_acquire_10281850.h",
+  "adapter": "pnxm_u10281850_cow_adapter_10281850",
+  "name": "sqgx_texture_acquire",
+  "replaces": null
+ },
+ {
+  "entry": "10285f20",
+  "file": "src/native/machine/sqmdDMBAlignFileIfNeeded_10285f20.c",
+  "header": "src/native/machine/sqmdDMBAlignFileIfNeeded_10285f20.h",
+  "adapter": "pnxm_u10285f20_cow_adapter_10285f20",
+  "name": "sqmdDMBAlignFileIfNeeded",
+  "replaces": null
+ },
+ {
+  "entry": "10287fd0",
+  "file": "src/native/machine/sqmdDMBResolve_10287fd0.c",
+  "header": "src/native/machine/sqmdDMBResolve_10287fd0.h",
+  "adapter": "pnxm_u10287fd0_cow_adapter_10287fd0",
+  "name": "sqmdDMBResolve",
+  "replaces": null
+ },
+ {
+  "entry": "10291c80",
+  "file": "src/native/machine/sqhiNode_Dump_10291c80.c",
+  "header": "src/native/machine/sqhiNode_Dump_10291c80.h",
+  "adapter": "pnxm_u10291c80_cow_adapter_10291c80",
+  "name": "sqhiNode_Dump",
+  "replaces": null
+ },
+ {
+  "entry": "102a2210",
+  "file": "src/native/machine/sqgxDrawShadowVolume_102a2210.c",
+  "header": "src/native/machine/sqgxDrawShadowVolume_102a2210.h",
+  "adapter": "pnxm_u102a2210_cow_adapter_102a2210",
+  "name": "sqgxDrawShadowVolume",
+  "replaces": null
+ },
+ {
+  "entry": "102a2740",
+  "file": "src/native/machine/sqgx_draw_model_part_102a2740.c",
+  "header": "src/native/machine/sqgx_draw_model_part_102a2740.h",
+  "adapter": "pnxm_u102a2740_cow_adapter_102a2740",
+  "name": "sqgx_draw_model_part",
+  "replaces": null
+ },
+ {
+  "entry": "102a9f10",
+  "file": "src/native/machine/SqVtx_ClearEntries_102a9f10.c",
+  "header": "src/native/machine/SqVtx_ClearEntries_102a9f10.h",
+  "adapter": "pnxm_u102a9f10_cow_adapter_102a9f10",
+  "name": "SqVtx_ClearEntries",
+  "replaces": null
+ },
+ {
+  "entry": "102aa5a0",
+  "file": "src/native/machine/sqshTriStripCalcFaceNormals_102aa5a0.c",
+  "header": "src/native/machine/sqshTriStripCalcFaceNormals_102aa5a0.h",
+  "adapter": "pnxm_u102aa5a0_cow_adapter_102aa5a0",
+  "name": "sqshTriStripCalcFaceNormals",
+  "replaces": null
+ },
+ {
+  "entry": "102abee0",
+  "file": "src/native/machine/SqshTriStrip_ForEachTriangle_102abee0.c",
+  "header": "src/native/machine/SqshTriStrip_ForEachTriangle_102abee0.h",
+  "adapter": "pnxm_u102abee0_cow_adapter_102abee0",
+  "name": "SqshTriStrip_ForEachTriangle",
+  "replaces": null
+ },
+ {
+  "entry": "102ac050",
+  "file": "src/native/machine/SqshTriStrip_in_file_sqshTriStrip_b_102ac050.c",
+  "header": "src/native/machine/SqshTriStrip_in_file_sqshTriStrip_b_102ac050.h",
+  "adapter": "pnxm_u102ac050_cow_adapter_102ac050",
+  "name": "SqshTriStrip_in_file_sqshTriStrip_b",
+  "replaces": null
+ },
+ {
+  "entry": "102ac130",
+  "file": "src/native/machine/sqshTriStripLoad_102ac130.c",
+  "header": "src/native/machine/sqshTriStripLoad_102ac130.h",
+  "adapter": "pnxm_u102ac130_cow_adapter_102ac130",
+  "name": "sqshTriStripLoad",
+  "replaces": null
+ },
+ {
+  "entry": "102ac3c0",
+  "file": "src/native/machine/SqshTriStrip_in_file_sqshTriStrip_a_102ac3c0.c",
+  "header": "src/native/machine/SqshTriStrip_in_file_sqshTriStrip_a_102ac3c0.h",
+  "adapter": "pnxm_u102ac3c0_cow_adapter_102ac3c0",
+  "name": "SqshTriStrip_in_file_sqshTriStrip_a",
+  "replaces": null
+ },
+ {
+  "entry": "102b30b0",
+  "file": "src/native/machine/sqshDraw_in_file_sqshDraw_a_102b30b0.c",
+  "header": "src/native/machine/sqshDraw_in_file_sqshDraw_a_102b30b0.h",
+  "adapter": "pnxm_u102b30b0_cow_adapter_102b30b0",
+  "name": "sqshDraw_in_file_sqshDraw_a",
+  "replaces": null
+ },
+ {
+  "entry": "102b7ed0",
+  "file": "src/native/machine/sqshSuQuadMeshPrepareControlPoints_102b7ed0.c",
+  "header": "src/native/machine/sqshSuQuadMeshPrepareControlPoints_102b7ed0.h",
+  "adapter": "pnxm_u102b7ed0_cow_adapter_102b7ed0",
+  "name": "sqshSuQuadMeshPrepareControlPoints",
+  "replaces": null
+ },
+ {
+  "entry": "102bd9e5",
+  "file": "src/native/machine/png_read_end_102bd9e5.c",
+  "header": "src/native/machine/png_read_end_102bd9e5.h",
+  "adapter": "pnxm_u102bd9e5_cow_adapter_102bd9e5",
+  "name": "png_read_end",
+  "replaces": null
+ },
+ {
+  "entry": "102bea3f",
+  "file": "src/native/machine/png_set_gamma_102bea3f.c",
+  "header": "src/native/machine/png_set_gamma_102bea3f.h",
+  "adapter": "pnxm_u102bea3f_cow_adapter_102bea3f",
+  "name": "png_set_gamma",
+  "replaces": null
+ },
+ {
+  "entry": "102beba8",
+  "file": "src/native/machine/png_init_read_transformations_102beba8.c",
+  "header": "src/native/machine/png_init_read_transformations_102beba8.h",
+  "adapter": "pnxm_u102beba8_cow_adapter_102beba8",
+  "name": "png_init_read_transformations",
+  "replaces": null
+ },
+ {
+  "entry": "102bf6a6",
+  "file": "src/native/machine/png_do_read_transformations_102bf6a6.c",
+  "header": "src/native/machine/png_do_read_transformations_102bf6a6.h",
+  "adapter": "pnxm_u102bf6a6_cow_adapter_102bf6a6",
+  "name": "png_do_read_transformations",
+  "replaces": null
+ },
+ {
+  "entry": "102c4e6e",
+  "file": "src/native/machine/png_handle_cHRM_102c4e6e.c",
+  "header": "src/native/machine/png_handle_cHRM_102c4e6e.h",
+  "adapter": "pnxm_u102c4e6e_cow_adapter_102c4e6e",
+  "name": "png_handle_cHRM",
+  "replaces": null
+ },
+ {
+  "entry": "102c8522",
+  "file": "src/native/machine/png_set_sRGB_gAMA_and_cHRM_102c8522.c",
+  "header": "src/native/machine/png_set_sRGB_gAMA_and_cHRM_102c8522.h",
+  "adapter": "pnxm_u102c8522_cow_adapter_102c8522",
+  "name": "png_set_sRGB_gAMA_and_cHRM",
+  "replaces": null
+ },
+ {
+  "entry": "102ca6b0",
+  "file": "src/native/machine/atrac3_enc_cpu_detect_102ca6b0.c",
+  "header": "src/native/machine/atrac3_enc_cpu_detect_102ca6b0.h",
+  "adapter": "pnxm_u102ca6b0_cow_adapter_102ca6b0",
+  "name": "atrac3_enc_cpu_detect",
+  "replaces": null
+ },
+ {
+  "entry": "102cd4b0",
+  "file": "src/native/machine/atrac3_dec_cpu_detect_102cd4b0.c",
+  "header": "src/native/machine/atrac3_dec_cpu_detect_102cd4b0.h",
+  "adapter": "pnxm_u102cd4b0_cow_adapter_102cd4b0",
+  "name": "atrac3_dec_cpu_detect",
+  "replaces": null
+ },
+ {
+  "entry": "102ced70",
+  "file": "src/native/machine/atrac3_dec_channel_sound_unit_102ced70.c",
+  "header": "src/native/machine/atrac3_dec_channel_sound_unit_102ced70.h",
+  "adapter": "pnxm_u102ced70_cow_adapter_102ced70",
+  "name": "atrac3_dec_channel_sound_unit",
+  "replaces": null
+ },
+ {
+  "entry": "102d0250",
+  "file": "src/native/machine/atrac3_enc_bit_allocation_102d0250.c",
+  "header": "src/native/machine/atrac3_enc_bit_allocation_102d0250.h",
+  "adapter": "pnxm_u102d0250_cow_adapter_102d0250",
+  "name": "atrac3_enc_bit_allocation",
+  "replaces": null
+ },
+ {
+  "entry": "102d320f",
+  "file": "src/native/machine/fn_102d320f_102d320f.c",
+  "header": "src/native/machine/fn_102d320f_102d320f.h",
+  "adapter": "pnxm_u102d320f_cow_adapter_102d320f",
+  "name": "fn_102d320f",
+  "replaces": null
+ },
+ {
+  "entry": "102d481d",
+  "file": "src/native/machine/SaveTextureToFile_102d481d.c",
+  "header": "src/native/machine/SaveTextureToFile_102d481d.h",
+  "adapter": "pnxm_u102d481d_cow_adapter_102d481d",
+  "name": "SaveTextureToFile",
+  "replaces": null
+ },
+ {
+  "entry": "102d4efb",
+  "file": "src/native/machine/fn_102d4efb_102d4efb.c",
+  "header": "src/native/machine/fn_102d4efb_102d4efb.h",
+  "adapter": "pnxm_u102d4efb_cow_adapter_102d4efb",
+  "name": "fn_102d4efb",
+  "replaces": null
+ },
+ {
+  "entry": "102d7c47",
+  "file": "src/native/machine/c_D3DXMatrixRotationAxis_102d7c47.c",
+  "header": "src/native/machine/c_D3DXMatrixRotationAxis_102d7c47.h",
+  "adapter": "pnxm_u102d7c47_cow_adapter_102d7c47",
+  "name": "c_D3DXMatrixRotationAxis",
+  "replaces": null
+ },
+ {
+  "entry": "102d8019",
+  "file": "src/native/machine/D3DXMatrixLookAtRH_102d8019.c",
+  "header": "src/native/machine/D3DXMatrixLookAtRH_102d8019.h",
+  "adapter": "pnxm_u102d8019_cow_adapter_102d8019",
+  "name": "D3DXMatrixLookAtRH",
+  "replaces": null
+ },
+ {
+  "entry": "102d8161",
+  "file": "src/native/machine/D3DXMatrixLookAtLH_102d8161.c",
+  "header": "src/native/machine/D3DXMatrixLookAtLH_102d8161.h",
+  "adapter": "pnxm_u102d8161_cow_adapter_102d8161",
+  "name": "D3DXMatrixLookAtLH",
+  "replaces": null
+ },
+ {
+  "entry": "102d920a",
+  "file": "src/native/machine/c_D3DXQuaternionSquad_102d920a.c",
+  "header": "src/native/machine/c_D3DXQuaternionSquad_102d920a.h",
+  "adapter": "pnxm_u102d920a_cow_adapter_102d920a",
+  "name": "c_D3DXQuaternionSquad",
+  "replaces": null
+ },
+ {
+  "entry": "102d92ad",
+  "file": "src/native/machine/c_D3DXQuaternionBaryCentric_102d92ad.c",
+  "header": "src/native/machine/c_D3DXQuaternionBaryCentric_102d92ad.h",
+  "adapter": "pnxm_u102d92ad_cow_adapter_102d92ad",
+  "name": "c_D3DXQuaternionBaryCentric",
+  "replaces": null
+ },
+ {
+  "entry": "102d9502",
+  "file": "src/native/machine/c_D3DXPlaneFromPoints_102d9502.c",
+  "header": "src/native/machine/c_D3DXPlaneFromPoints_102d9502.h",
+  "adapter": "pnxm_u102d9502_cow_adapter_102d9502",
+  "name": "c_D3DXPlaneFromPoints",
+  "replaces": null
+ },
+ {
+  "entry": "102d9eeb",
+  "file": "src/native/machine/c_D3DXMatrixRotationYawPitchRoll_102d9eeb.c",
+  "header": "src/native/machine/c_D3DXMatrixRotationYawPitchRoll_102d9eeb.h",
+  "adapter": "pnxm_u102d9eeb_cow_adapter_102d9eeb",
+  "name": "c_D3DXMatrixRotationYawPitchRoll",
+  "replaces": null
+ },
+ {
+  "entry": "102da1d8",
+  "file": "src/native/machine/c_D3DXMatrixShadow_102da1d8.c",
+  "header": "src/native/machine/c_D3DXMatrixShadow_102da1d8.h",
+  "adapter": "pnxm_u102da1d8_cow_adapter_102da1d8",
+  "name": "c_D3DXMatrixShadow",
+  "replaces": null
+ },
+ {
+  "entry": "102da847",
+  "file": "src/native/machine/D3DXAssembleShaderFromFileW_102da847.c",
+  "header": "src/native/machine/D3DXAssembleShaderFromFileW_102da847.h",
+  "adapter": "pnxm_u102da847_cow_adapter_102da847",
+  "name": "D3DXAssembleShaderFromFileW",
+  "replaces": null
+ },
+ {
+  "entry": "102dad00",
+  "file": "src/native/machine/D3DXGetErrorStringW_102dad00.c",
+  "header": "src/native/machine/D3DXGetErrorStringW_102dad00.h",
+  "adapter": "pnxm_u102dad00_cow_adapter_102dad00",
+  "name": "D3DXGetErrorStringW",
+  "replaces": null
+ },
+ {
+  "entry": "102dd629",
+  "file": "src/native/machine/TF_SetupTriangle_102dd629.c",
+  "header": "src/native/machine/TF_SetupTriangle_102dd629.h",
+  "adapter": "pnxm_u102dd629_cow_adapter_102dd629",
+  "name": "TF_SetupTriangle",
+  "replaces": null
+ },
+ {
+  "entry": "102df604",
+  "file": "src/native/machine/CD3DXBlt_BltBox2D_102df604.c",
+  "header": "src/native/machine/CD3DXBlt_BltBox2D_102df604.h",
+  "adapter": "pnxm_u102df604_cow_adapter_102df604",
+  "name": "CD3DXBlt_BltBox2D",
+  "replaces": null
+ },
+ {
+  "entry": "102dfeb9",
+  "file": "src/native/machine/LF_SetupLinear_102dfeb9.c",
+  "header": "src/native/machine/LF_SetupLinear_102dfeb9.h",
+  "adapter": "pnxm_u102dfeb9_cow_adapter_102dfeb9",
+  "name": "LF_SetupLinear",
+  "replaces": null
+ },
+ {
+  "entry": "102e70d7",
+  "file": "src/native/machine/CD3DXFile_Open_102e70d7.c",
+  "header": "src/native/machine/CD3DXFile_Open_102e70d7.h",
+  "adapter": "pnxm_u102e70d7_cow_adapter_102e70d7",
+  "name": "CD3DXFile_Open",
+  "replaces": null
+ },
+ {
+  "entry": "102e71e7",
+  "file": "src/native/machine/CD3DXFile_Create_102e71e7.c",
+  "header": "src/native/machine/CD3DXFile_Create_102e71e7.h",
+  "adapter": "pnxm_u102e71e7_cow_adapter_102e71e7",
+  "name": "CD3DXFile_Create",
+  "replaces": null
+ },
+ {
+  "entry": "102e7421",
+  "file": "src/native/machine/_asm_isMMX_102e7421.c",
+  "header": "src/native/machine/_asm_isMMX_102e7421.h",
+  "adapter": "pnxm_u102e7421_cow_adapter_102e7421",
+  "name": "_asm_isMMX",
+  "replaces": null
+ },
+ {
+  "entry": "102e74df",
+  "file": "src/native/machine/isX3Dprocessor_102e74df.c",
+  "header": "src/native/machine/isX3Dprocessor_102e74df.h",
+  "adapter": "pnxm_u102e74df_cow_adapter_102e74df",
+  "name": "isX3Dprocessor",
+  "replaces": null
+ },
+ {
+  "entry": "102e7517",
+  "file": "src/native/machine/D3DX_isSSEprocessor_102e7517.c",
+  "header": "src/native/machine/D3DX_isSSEprocessor_102e7517.h",
+  "adapter": "pnxm_u102e7517_cow_adapter_102e7517",
+  "name": "D3DX_isSSEprocessor",
+  "replaces": null
+ },
+ {
+  "entry": "102e755d",
+  "file": "src/native/machine/D3DX_isSSEprocessor_cpuid_check_102e755d.c",
+  "header": "src/native/machine/D3DX_isSSEprocessor_cpuid_check_102e755d.h",
+  "adapter": "pnxm_u102e755d_cow_adapter_102e755d",
+  "name": "D3DX_isSSEprocessor_cpuid_check",
+  "replaces": null
+ },
+ {
+  "entry": "102e7f5a",
+  "file": "src/native/machine/CD3DXSprite_Draw_102e7f5a.c",
+  "header": "src/native/machine/CD3DXSprite_Draw_102e7f5a.h",
+  "adapter": "pnxm_u102e7f5a_cow_adapter_102e7f5a",
+  "name": "CD3DXSprite_Draw",
+  "replaces": null
+ },
+ {
+  "entry": "102eb2c8",
+  "file": "src/native/machine/CD3DXAssembler_DecodeRegister_102eb2c8.c",
+  "header": "src/native/machine/CD3DXAssembler_DecodeRegister_102eb2c8.h",
+  "adapter": "pnxm_u102eb2c8_cow_adapter_102eb2c8",
+  "name": "CD3DXAssembler_DecodeRegister",
+  "replaces": null
+ },
+ {
+  "entry": "102ec7ae",
+  "file": "src/native/machine/d3dxasm_parse_102ec7ae.c",
+  "header": "src/native/machine/d3dxasm_parse_102ec7ae.h",
+  "adapter": "pnxm_u102ec7ae_cow_adapter_102ec7ae",
+  "name": "d3dxasm_parse",
+  "replaces": null
+ },
+ {
+  "entry": "102f3ff0",
+  "file": "src/native/machine/get_feature_flags_102f3ff0.c",
+  "header": "src/native/machine/get_feature_flags_102f3ff0.h",
+  "adapter": "pnxm_u102f3ff0_cow_adapter_102f3ff0",
+  "name": "get_feature_flags",
+  "replaces": null
+ },
+ {
+  "entry": "102f4c8d",
+  "file": "src/native/machine/CD3DXText_DrawTextAW_102f4c8d.c",
+  "header": "src/native/machine/CD3DXText_DrawTextAW_102f4c8d.h",
+  "adapter": "pnxm_u102f4c8d_cow_adapter_102f4c8d",
+  "name": "CD3DXText_DrawTextAW",
+  "replaces": null
+ },
+ {
+  "entry": "102f5979",
+  "file": "src/native/machine/D3DX_IsMMX_102f5979.c",
+  "header": "src/native/machine/D3DX_IsMMX_102f5979.h",
+  "adapter": "pnxm_u102f5979_cow_adapter_102f5979",
+  "name": "D3DX_IsMMX",
+  "replaces": null
+ },
+ {
+  "entry": "102f7fe0",
+  "file": "src/native/machine/D3DX_png_crc_finish_102f7fe0.c",
+  "header": "src/native/machine/D3DX_png_crc_finish_102f7fe0.h",
+  "adapter": "pnxm_u102f7fe0_cow_adapter_102f7fe0",
+  "name": "D3DX_png_crc_finish",
+  "replaces": null
+ },
+ {
+  "entry": "102f8262",
+  "file": "src/native/machine/D3DX_png_handle_PLTE_102f8262.c",
+  "header": "src/native/machine/D3DX_png_handle_PLTE_102f8262.h",
+  "adapter": "pnxm_u102f8262_cow_adapter_102f8262",
+  "name": "D3DX_png_handle_PLTE",
+  "replaces": null
+ },
+ {
+  "entry": "102fb8c0",
+  "file": "src/native/machine/YGPAUD3DXQUATERNION_sse2_QuaternionSlerp__1_102fb8c0.c",
+  "header": "src/native/machine/YGPAUD3DXQUATERNION_sse2_QuaternionSlerp__1_102fb8c0.h",
+  "adapter": "pnxm_u102fb8c0_cow_adapter_102fb8c0",
+  "name": "YGPAUD3DXQUATERNION_sse2_QuaternionSlerp__1",
+  "replaces": null
+ },
+ {
+  "entry": "10306377",
+  "file": "src/native/machine/D3DX_jinit_color_deconverter_10306377.c",
+  "header": "src/native/machine/D3DX_jinit_color_deconverter_10306377.h",
+  "adapter": "pnxm_u10306377_cow_adapter_10306377",
+  "name": "D3DX_jinit_color_deconverter",
+  "replaces": null
+ },
+ {
+  "entry": "10306a9d",
+  "file": "src/native/machine/D3DX_update_box_10306a9d.c",
+  "header": "src/native/machine/D3DX_update_box_10306a9d.h",
+  "adapter": "pnxm_u10306a9d_cow_adapter_10306a9d",
+  "name": "D3DX_update_box",
+  "replaces": null
+ },
+ {
+  "entry": "10307b3c",
+  "file": "src/native/machine/D3DX_create_colormap_10307b3c.c",
+  "header": "src/native/machine/D3DX_create_colormap_10307b3c.h",
+  "adapter": "pnxm_u10307b3c_cow_adapter_10307b3c",
+  "name": "D3DX_create_colormap",
+  "replaces": null
+ },
+ {
+  "entry": "10312cf2",
+  "file": "src/native/machine/pow_10312cf2.c",
+  "header": "src/native/machine/pow_10312cf2.h",
+  "adapter": "pnxm_u10312cf2_cow_adapter_10312cf2",
+  "name": "pow",
+  "replaces": null
+ },
+ {
+  "entry": "10313820",
+  "file": "src/native/machine/_CIacos_10313820.c",
+  "header": "src/native/machine/_CIacos_10313820.h",
+  "adapter": "pnxm_u10313820_cow_adapter_10313820",
+  "name": "_CIacos",
+  "replaces": null
+ },
+ {
+  "entry": "1031383d",
+  "file": "src/native/machine/acos_1031383d.c",
+  "header": "src/native/machine/acos_1031383d.h",
+  "adapter": "pnxm_u1031383d_cow_adapter_1031383d",
+  "name": "acos",
+  "replaces": null
+ },
+ {
+  "entry": "1031418c",
+  "file": "src/native/machine/_logb_1031418c.c",
+  "header": "src/native/machine/_logb_1031418c.h",
+  "adapter": "pnxm_u1031418c_cow_adapter_1031418c",
+  "name": "_logb",
+  "replaces": null
+ },
+ {
+  "entry": "10314273",
+  "file": "src/native/machine/_nextafter_10314273.c",
+  "header": "src/native/machine/_nextafter_10314273.h",
+  "adapter": "pnxm_u10314273_cow_adapter_10314273",
+  "name": "_nextafter",
+  "replaces": null
+ },
+ {
+  "entry": "1031454a",
+  "file": "src/native/machine/_fpclass_1031454a.c",
+  "header": "src/native/machine/_fpclass_1031454a.h",
+  "adapter": "pnxm_u1031454a_cow_adapter_1031454a",
+  "name": "_fpclass",
+  "replaces": null
+ },
+ {
+  "entry": "10315136",
+  "file": "src/native/machine/_threadstart_seh_handler_10315136.c",
+  "header": "src/native/machine/_threadstart_seh_handler_10315136.h",
+  "adapter": "pnxm_u10315136_cow_adapter_10315136",
+  "name": "_threadstart_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "10315da2",
+  "file": "src/native/machine/_threadstartex_seh_handler_10315da2.c",
+  "header": "src/native/machine/_threadstartex_seh_handler_10315da2.h",
+  "adapter": "pnxm_u10315da2_cow_adapter_10315da2",
+  "name": "_threadstartex_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103161a8",
+  "file": "src/native/machine/longjmp_103161a8.c",
+  "header": "src/native/machine/longjmp_103161a8.h",
+  "adapter": "pnxm_u103161a8_cow_adapter_103161a8",
+  "name": "longjmp",
+  "replaces": null
+ },
+ {
+  "entry": "1031629f",
+  "file": "src/native/machine/_JumpToContinuation_1031629f.c",
+  "header": "src/native/machine/_JumpToContinuation_1031629f.h",
+  "adapter": "pnxm_u1031629f_cow_adapter_1031629f",
+  "name": "_JumpToContinuation",
+  "replaces": null
+ },
+ {
+  "entry": "103164b6",
+  "file": "src/native/machine/TranslatorGuardHandler_103164b6.c",
+  "header": "src/native/machine/TranslatorGuardHandler_103164b6.h",
+  "adapter": "pnxm_u103164b6_cow_adapter_103164b6",
+  "name": "TranslatorGuardHandler",
+  "replaces": null
+ },
+ {
+  "entry": "103165a8",
+  "file": "src/native/machine/_global_unwind2_103165a8.c",
+  "header": "src/native/machine/_global_unwind2_103165a8.h",
+  "adapter": "pnxm_u103165a8_cow_adapter_103165a8",
+  "name": "_global_unwind2",
+  "replaces": null
+ },
+ {
+  "entry": "10316e30",
+  "file": "src/native/machine/memset_fragment_10316e30.c",
+  "header": "src/native/machine/memset_fragment_10316e30.h",
+  "adapter": "pnxm_u10316e30_cow_adapter_10316e30",
+  "name": "memset_fragment",
+  "replaces": null
+ },
+ {
+  "entry": "10316e4d",
+  "file": "src/native/machine/exp_core_with_control_word_10316e4d.c",
+  "header": "src/native/machine/exp_core_with_control_word_10316e4d.h",
+  "adapter": "pnxm_u10316e4d_cow_adapter_10316e4d",
+  "name": "exp_core_with_control_word",
+  "replaces": null
+ },
+ {
+  "entry": "10317730",
+  "file": "src/native/machine/_EH_prolog_10317730.c",
+  "header": "src/native/machine/_EH_prolog_10317730.h",
+  "adapter": "pnxm_u10317730_cow_adapter_10317730",
+  "name": "_EH_prolog",
+  "replaces": null
+ },
+ {
+  "entry": "1031af50",
+  "file": "src/native/machine/_trandisp1_1031af50.c",
+  "header": "src/native/machine/_trandisp1_1031af50.h",
+  "adapter": "pnxm_u1031af50_cow_adapter_1031af50",
+  "name": "_trandisp1",
+  "replaces": null
+ },
+ {
+  "entry": "1031afb7",
+  "file": "src/native/machine/_trandisp2_1031afb7.c",
+  "header": "src/native/machine/_trandisp2_1031afb7.h",
+  "adapter": "pnxm_u1031afb7_cow_adapter_1031afb7",
+  "name": "_trandisp2",
+  "replaces": null
+ },
+ {
+  "entry": "1031b22b",
+  "file": "src/native/machine/_math_exit_1031b22b.c",
+  "header": "src/native/machine/_math_exit_1031b22b.h",
+  "adapter": "pnxm_u1031b22b_cow_adapter_1031b22b",
+  "name": "_math_exit",
+  "replaces": null
+ },
+ {
+  "entry": "1031b269",
+  "file": "src/native/machine/_check_range_exit_1031b269.c",
+  "header": "src/native/machine/_check_range_exit_1031b269.h",
+  "adapter": "pnxm_u1031b269_cow_adapter_1031b269",
+  "name": "_check_range_exit",
+  "replaces": null
+ },
+ {
+  "entry": "1031b30c",
+  "file": "src/native/machine/_powhlp_1031b30c.c",
+  "header": "src/native/machine/_powhlp_1031b30c.h",
+  "adapter": "pnxm_u1031b30c_cow_adapter_1031b30c",
+  "name": "_powhlp",
+  "replaces": null
+ },
+ {
+  "entry": "1031b43c",
+  "file": "src/native/machine/_d_inttype_1031b43c.c",
+  "header": "src/native/machine/_d_inttype_1031b43c.h",
+  "adapter": "pnxm_u1031b43c_cow_adapter_1031b43c",
+  "name": "_d_inttype",
+  "replaces": null
+ },
+ {
+  "entry": "1031dfe0",
+  "file": "src/native/machine/fdiv_main_routine_1031dfe0.c",
+  "header": "src/native/machine/fdiv_main_routine_1031dfe0.h",
+  "adapter": "pnxm_u1031dfe0_cow_adapter_1031dfe0",
+  "name": "fdiv_main_routine",
+  "replaces": null
+ },
+ {
+  "entry": "1031e7e6",
+  "file": "src/native/machine/_fprem_common_1031e7e6.c",
+  "header": "src/native/machine/_fprem_common_1031e7e6.h",
+  "adapter": "pnxm_u1031e7e6_cow_adapter_1031e7e6",
+  "name": "_fprem_common",
+  "replaces": null
+ },
+ {
+  "entry": "1031ea9e",
+  "file": "src/native/machine/fn_1031ea9e_1031ea9e.c",
+  "header": "src/native/machine/fn_1031ea9e_1031ea9e.h",
+  "adapter": "pnxm_u1031ea9e_cow_adapter_1031ea9e",
+  "name": "fn_1031ea9e",
+  "replaces": null
+ },
+ {
+  "entry": "1031edea",
+  "file": "src/native/machine/__crtLCMapStringA_1031edea.c",
+  "header": "src/native/machine/__crtLCMapStringA_1031edea.h",
+  "adapter": "pnxm_u1031edea_cow_adapter_1031edea",
+  "name": "__crtLCMapStringA",
+  "replaces": null
+ },
+ {
+  "entry": "1031eefe",
+  "file": "src/native/machine/__crtLCMapStringA_seh_handler_1031eefe.c",
+  "header": "src/native/machine/__crtLCMapStringA_seh_handler_1031eefe.h",
+  "adapter": "pnxm_u1031eefe_cow_adapter_1031eefe",
+  "name": "__crtLCMapStringA_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "1031efb2",
+  "file": "src/native/machine/__crtLCMapStringA_seh_handler_b_1031efb2.c",
+  "header": "src/native/machine/__crtLCMapStringA_seh_handler_b_1031efb2.h",
+  "adapter": "pnxm_u1031efb2_cow_adapter_1031efb2",
+  "name": "__crtLCMapStringA_seh_handler_b",
+  "replaces": null
+ },
+ {
+  "entry": "1031f3d8",
+  "file": "src/native/machine/ldexp_1031f3d8.c",
+  "header": "src/native/machine/ldexp_1031f3d8.h",
+  "adapter": "pnxm_u1031f3d8_cow_adapter_1031f3d8",
+  "name": "ldexp",
+  "replaces": null
+ },
+ {
+  "entry": "1031f6a5",
+  "file": "src/native/machine/_decomp_1031f6a5.c",
+  "header": "src/native/machine/_decomp_1031f6a5.h",
+  "adapter": "pnxm_u1031f6a5_cow_adapter_1031f6a5",
+  "name": "_decomp",
+  "replaces": null
+ },
+ {
+  "entry": "1031fc0a",
+  "file": "src/native/machine/_handle_exc_1031fc0a.c",
+  "header": "src/native/machine/_handle_exc_1031fc0a.h",
+  "adapter": "pnxm_u1031fc0a_cow_adapter_1031fc0a",
+  "name": "_handle_exc",
+  "replaces": null
+ },
+ {
+  "entry": "10320813",
+  "file": "src/native/machine/__crtGetStringTypeA_10320813.c",
+  "header": "src/native/machine/__crtGetStringTypeA_10320813.h",
+  "adapter": "pnxm_u10320813_cow_adapter_10320813",
+  "name": "__crtGetStringTypeA",
+  "replaces": null
+ },
+ {
+  "entry": "10320910",
+  "file": "src/native/machine/__crtGetStringTypeA_seh_handler_10320910.c",
+  "header": "src/native/machine/__crtGetStringTypeA_seh_handler_10320910.h",
+  "adapter": "pnxm_u10320910_cow_adapter_10320910",
+  "name": "__crtGetStringTypeA_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "10321379",
+  "file": "src/native/machine/__FrameUnwindToState_seh_handler_10321379.c",
+  "header": "src/native/machine/__FrameUnwindToState_seh_handler_10321379.h",
+  "adapter": "pnxm_u10321379_cow_adapter_10321379",
+  "name": "__FrameUnwindToState_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103214e6",
+  "file": "src/native/machine/CallCatchBlock_seh_handler_103214e6.c",
+  "header": "src/native/machine/CallCatchBlock_seh_handler_103214e6.h",
+  "adapter": "pnxm_u103214e6_cow_adapter_103214e6",
+  "name": "CallCatchBlock_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "10321738",
+  "file": "src/native/machine/BuildCatchObject_seh_handler_10321738.c",
+  "header": "src/native/machine/BuildCatchObject_seh_handler_10321738.h",
+  "adapter": "pnxm_u10321738_cow_adapter_10321738",
+  "name": "BuildCatchObject_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "10321740",
+  "file": "src/native/machine/_DestructExceptionObject_10321740.c",
+  "header": "src/native/machine/_DestructExceptionObject_10321740.h",
+  "adapter": "pnxm_u10321740_cow_adapter_10321740",
+  "name": "_DestructExceptionObject",
+  "replaces": null
+ },
+ {
+  "entry": "1032179f",
+  "file": "src/native/machine/_DestructExceptionObject_seh_handler_1032179f.c",
+  "header": "src/native/machine/_DestructExceptionObject_seh_handler_1032179f.h",
+  "adapter": "pnxm_u1032179f_cow_adapter_1032179f",
+  "name": "_DestructExceptionObject_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "10321868",
+  "file": "src/native/machine/terminate_seh_handler_10321868.c",
+  "header": "src/native/machine/terminate_seh_handler_10321868.h",
+  "adapter": "pnxm_u10321868_cow_adapter_10321868",
+  "name": "terminate_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103218d6",
+  "file": "src/native/machine/_inconsistency_seh_handler_103218d6.c",
+  "header": "src/native/machine/_inconsistency_seh_handler_103218d6.h",
+  "adapter": "pnxm_u103218d6_cow_adapter_103218d6",
+  "name": "_inconsistency_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103224e3",
+  "file": "src/native/machine/__init_numeric_103224e3.c",
+  "header": "src/native/machine/__init_numeric_103224e3.h",
+  "adapter": "pnxm_u103224e3_cow_adapter_103224e3",
+  "name": "__init_numeric",
+  "replaces": null
+ },
+ {
+  "entry": "10322961",
+  "file": "src/native/machine/__init_ctype_10322961.c",
+  "header": "src/native/machine/__init_ctype_10322961.h",
+  "adapter": "pnxm_u10322961_cow_adapter_10322961",
+  "name": "__init_ctype",
+  "replaces": null
+ },
+ {
+  "entry": "10323e15",
+  "file": "src/native/machine/__crtGetStringTypeW_10323e15.c",
+  "header": "src/native/machine/__crtGetStringTypeW_10323e15.h",
+  "adapter": "pnxm_u10323e15_cow_adapter_10323e15",
+  "name": "__crtGetStringTypeW",
+  "replaces": null
+ },
+ {
+  "entry": "10323f05",
+  "file": "src/native/machine/__crtGetStringTypeW_seh_handler_10323f05.c",
+  "header": "src/native/machine/__crtGetStringTypeW_seh_handler_10323f05.h",
+  "adapter": "pnxm_u10323f05_cow_adapter_10323f05",
+  "name": "__crtGetStringTypeW_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "10323f62",
+  "file": "src/native/machine/__crtGetStringTypeW_seh_handler_b_10323f62.c",
+  "header": "src/native/machine/__crtGetStringTypeW_seh_handler_b_10323f62.h",
+  "adapter": "pnxm_u10323f62_cow_adapter_10323f62",
+  "name": "__crtGetStringTypeW_seh_handler_b",
+  "replaces": null
+ },
+ {
+  "entry": "1032433b",
+  "file": "src/native/machine/fgetwc_1032433b.c",
+  "header": "src/native/machine/fgetwc_1032433b.h",
+  "adapter": "pnxm_u1032433b_cow_adapter_1032433b",
+  "name": "fgetwc",
+  "replaces": null
+ },
+ {
+  "entry": "10325a60",
+  "file": "src/native/machine/__getlocaleinfo_10325a60.c",
+  "header": "src/native/machine/__getlocaleinfo_10325a60.h",
+  "adapter": "pnxm_u10325a60_cow_adapter_10325a60",
+  "name": "__getlocaleinfo",
+  "replaces": null
+ },
+ {
+  "entry": "103266a5",
+  "file": "src/native/machine/__crtGetLocaleInfoW_103266a5.c",
+  "header": "src/native/machine/__crtGetLocaleInfoW_103266a5.h",
+  "adapter": "pnxm_u103266a5_cow_adapter_103266a5",
+  "name": "__crtGetLocaleInfoW",
+  "replaces": null
+ },
+ {
+  "entry": "10326762",
+  "file": "src/native/machine/__crtGetLocaleInfoW_seh_handler_10326762.c",
+  "header": "src/native/machine/__crtGetLocaleInfoW_seh_handler_10326762.h",
+  "adapter": "pnxm_u10326762_cow_adapter_10326762",
+  "name": "__crtGetLocaleInfoW_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103267b8",
+  "file": "src/native/machine/__crtGetLocaleInfoA_103267b8.c",
+  "header": "src/native/machine/__crtGetLocaleInfoA_103267b8.h",
+  "adapter": "pnxm_u103267b8_cow_adapter_103267b8",
+  "name": "__crtGetLocaleInfoA",
+  "replaces": null
+ },
+ {
+  "entry": "1032687b",
+  "file": "src/native/machine/__crtGetLocaleInfoA_seh_handler_1032687b.c",
+  "header": "src/native/machine/__crtGetLocaleInfoA_seh_handler_1032687b.h",
+  "adapter": "pnxm_u1032687b_cow_adapter_1032687b",
+  "name": "__crtGetLocaleInfoA_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103268d6",
+  "file": "src/native/machine/__crtCompareStringA_103268d6.c",
+  "header": "src/native/machine/__crtCompareStringA_103268d6.h",
+  "adapter": "pnxm_u103268d6_cow_adapter_103268d6",
+  "name": "__crtCompareStringA",
+  "replaces": null
+ },
+ {
+  "entry": "10326a91",
+  "file": "src/native/machine/__crtCompareStringA_seh_handler_10326a91.c",
+  "header": "src/native/machine/__crtCompareStringA_seh_handler_10326a91.h",
+  "adapter": "pnxm_u10326a91_cow_adapter_10326a91",
+  "name": "__crtCompareStringA_seh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "10326b00",
+  "file": "src/native/machine/__crtCompareStringA_seh_handler_b_10326b00.c",
+  "header": "src/native/machine/__crtCompareStringA_seh_handler_b_10326b00.h",
+  "adapter": "pnxm_u10326b00_cow_adapter_10326b00",
+  "name": "__crtCompareStringA_seh_handler_b",
+  "replaces": null
+ },
+ {
+  "entry": "10327b03",
+  "file": "src/native/machine/CBasePin_ctor_eh_handler_10327b03.c",
+  "header": "src/native/machine/CBasePin_ctor_eh_handler_10327b03.h",
+  "adapter": "pnxm_u10327b03_cow_adapter_10327b03",
+  "name": "CBasePin_ctor_eh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103280f5",
+  "file": "src/native/machine/SaveSurfaceToFile_eh_handler_103280f5.c",
+  "header": "src/native/machine/SaveSurfaceToFile_eh_handler_103280f5.h",
+  "adapter": "pnxm_u103280f5_cow_adapter_103280f5",
+  "name": "SaveSurfaceToFile_eh_handler",
+  "replaces": null
+ },
+ {
+  "entry": "103285e0",
+  "file": "src/native/machine/std_logic_error_copy_ctor_eh_unwind_103285e0.c",
+  "header": "src/native/machine/std_logic_error_copy_ctor_eh_unwind_103285e0.h",
+  "adapter": "pnxm_u103285e0_cow_adapter_103285e0",
+  "name": "std_logic_error_copy_ctor_eh_unwind",
+  "replaces": null
+ },
+ {
+  "entry": "1000ed20",
+  "file": "src/native/machine/com_registrar_update_typelib_keys_inner_step_c_1000ed20.c",
+  "header": "src/native/machine/com_registrar_update_typelib_keys_inner_step_c_1000ed20.h",
+  "adapter": "pnxm_u1000ed20_cow_adapter_1000ed20",
+  "name": "com_registrar_update_typelib_keys_inner_step_c",
+  "replaces": "src/native/free/com_registrar_update_typelib_keys_inner_step_c_1000ed20.c"
+ },
+ {
+  "entry": "100340c0",
+  "file": "src/native/machine/BoneShadow_Nop_wrapper_a_100340c0.c",
+  "header": "src/native/machine/BoneShadow_Nop_wrapper_a_100340c0.h",
+  "adapter": "pnxm_u100340c0_cow_adapter_100340c0",
+  "name": "BoneShadow_Nop_wrapper_a",
+  "replaces": "src/native/free/BoneShadow_Nop_wrapper_a_100340c0.c"
+ },
+ {
+  "entry": "10044ac0",
+  "file": "src/native/machine/YmElem_IsNever_10044ac0.c",
+  "header": "src/native/machine/YmElem_IsNever_10044ac0.h",
+  "adapter": "pnxm_u10044ac0_cow_adapter_10044ac0",
+  "name": "YmElem_IsNever",
+  "replaces": "src/native/free/YmElem_IsNever_10044ac0.c"
+ },
+ {
+  "entry": "1004e200",
+  "file": "src/native/machine/_CIfmod_wrapper_1004e200.c",
+  "header": "src/native/machine/_CIfmod_wrapper_1004e200.h",
+  "adapter": "pnxm_u1004e200_cow_adapter_1004e200",
+  "name": "_CIfmod_wrapper",
+  "replaces": "src/native/free/free_CIfmod_wrapper_1004e200_1004e200.c"
+ },
+ {
+  "entry": "10052800",
+  "file": "src/native/machine/GeneratorClone_Set3Dwords_10052800.c",
+  "header": "src/native/machine/GeneratorClone_Set3Dwords_10052800.h",
+  "adapter": "pnxm_u10052800_cow_adapter_10052800",
+  "name": "GeneratorClone_Set3Dwords",
+  "replaces": "src/native/free/GeneratorClone_Set3Dwords_10052800.c"
+ },
+ {
+  "entry": "100555b0",
+  "file": "src/native/machine/CMoOtTask_OnMove_shared_step_100555b0.c",
+  "header": "src/native/machine/CMoOtTask_OnMove_shared_step_100555b0.h",
+  "adapter": "pnxm_u100555b0_cow_adapter_100555b0",
+  "name": "CMoOtTask_OnMove_shared_step",
+  "replaces": "src/native/free/CMoOtTask_OnMove_shared_step_100555b0.c"
+ },
+ {
+  "entry": "1005e070",
+  "file": "src/native/machine/YmSchedulerTime_subtract_1005e070.c",
+  "header": "src/native/machine/YmSchedulerTime_subtract_1005e070.h",
+  "adapter": "pnxm_u1005e070_cow_adapter_1005e070",
+  "name": "YmSchedulerTime_subtract",
+  "replaces": "src/native/free/YmSchedulerTime_subtract_1005e070.c"
+ },
+ {
+  "entry": "100673b0",
+  "file": "src/native/machine/script_open_source_file_thunk_100673b0.c",
+  "header": "src/native/machine/script_open_source_file_thunk_100673b0.h",
+  "adapter": "pnxm_u100673b0_cow_adapter_100673b0",
+  "name": "script_open_source_file_thunk",
+  "replaces": "src/native/free/script_open_source_file_thunk_100673b0.c"
+ },
+ {
+  "entry": "10067bf0",
+  "file": "src/native/machine/script_eval_logical_expression_inner_step_a_10067bf0.c",
+  "header": "src/native/machine/script_eval_logical_expression_inner_step_a_10067bf0.h",
+  "adapter": "pnxm_u10067bf0_cow_adapter_10067bf0",
+  "name": "script_eval_logical_expression_inner_step_a",
+  "replaces": "src/native/free/script_eval_logical_expression_inner_step_a_10067bf0.c"
+ },
+ {
+  "entry": "1006b520",
+  "file": "src/native/machine/script_line_buffer_set_1006b520.c",
+  "header": "src/native/machine/script_line_buffer_set_1006b520.h",
+  "adapter": "pnxm_u1006b520_cow_adapter_1006b520",
+  "name": "script_line_buffer_set",
+  "replaces": "src/native/free/script_line_buffer_set_1006b520.c"
+ },
+ {
+  "entry": "10071bf0",
+  "file": "src/native/machine/CMoResType5F_ScalarDeletingDtor_10071bf0.c",
+  "header": "src/native/machine/CMoResType5F_ScalarDeletingDtor_10071bf0.h",
+  "adapter": "pnxm_u10071bf0_cow_adapter_10071bf0",
+  "name": "CMoResType5F_ScalarDeletingDtor",
+  "replaces": "src/native/YmScheduler/YmScheduler_fn_10071bf0_10071bf0.c"
+ },
+ {
+  "entry": "10082c60",
+  "file": "src/native/machine/XiActor_GetPrevItem_10082c60.c",
+  "header": "src/native/machine/XiActor_GetPrevItem_10082c60.h",
+  "adapter": "pnxm_u10082c60_cow_adapter_10082c60",
+  "name": "XiActor_GetPrevItem",
+  "replaces": "src/native/free/XiActor_GetPrevItem_10082c60.c"
+ },
+ {
+  "entry": "100a36a0",
+  "file": "src/native/machine/YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_100a36a0.c",
+  "header": "src/native/machine/YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_100a36a0.h",
+  "adapter": "pnxm_u100a36a0_cow_adapter_100a36a0",
+  "name": "YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a",
+  "replaces": "src/native/free/YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_100a36a0.c"
+ },
+ {
+  "entry": "100ae390",
+  "file": "src/native/machine/RecvGmScitem_forward_helper_100ae390.c",
+  "header": "src/native/machine/RecvGmScitem_forward_helper_100ae390.h",
+  "adapter": "pnxm_u100ae390_cow_adapter_100ae390",
+  "name": "RecvGmScitem_forward_helper",
+  "replaces": "src/native/free/RecvGmScitem_forward_helper_100ae390.c"
+ },
+ {
+  "entry": "100bd990",
+  "file": "src/native/machine/XiAtelMess_wraps_GetSingleton_100bd990.c",
+  "header": "src/native/machine/XiAtelMess_wraps_GetSingleton_100bd990.h",
+  "adapter": "pnxm_u100bd990_cow_adapter_100bd990",
+  "name": "XiAtelMess_wraps_GetSingleton",
+  "replaces": "src/native/XiAtelMess/XiAtelMess_XiAtelMess_wraps_GetSingleton_100bd990.c"
+ },
+ {
+  "entry": "100bda10",
+  "file": "src/native/machine/XiAtelMess_MesDecode_inner_step_b_100bda10.c",
+  "header": "src/native/machine/XiAtelMess_MesDecode_inner_step_b_100bda10.h",
+  "adapter": "pnxm_u100bda10_cow_adapter_100bda10",
+  "name": "XiAtelMess_MesDecode_inner_step_b",
+  "replaces": "src/native/XiAtelMess/XiAtelMess_XiAtelMess_MesDecode_inner_step_b_100bda10.c"
+ },
+ {
+  "entry": "100c1620",
+  "file": "src/native/machine/XiEvent_GetSingleton_wrapper_a_inner_step_100c1620.c",
+  "header": "src/native/machine/XiEvent_GetSingleton_wrapper_a_inner_step_100c1620.h",
+  "adapter": "pnxm_u100c1620_cow_adapter_100c1620",
+  "name": "XiEvent_GetSingleton_wrapper_a_inner_step",
+  "replaces": "src/native/free/XiEvent_GetSingleton_wrapper_a_inner_step_100c1620.c"
+ },
+ {
+  "entry": "100c3ce0",
+  "file": "src/native/machine/XiLiftActor_ResIDToDstFloor_100c3ce0.c",
+  "header": "src/native/machine/XiLiftActor_ResIDToDstFloor_100c3ce0.h",
+  "adapter": "pnxm_u100c3ce0_cow_adapter_100c3ce0",
+  "name": "XiLiftActor_ResIDToDstFloor",
+  "replaces": "src/native/free/XiLiftActor_ResIDToDstFloor_100c3ce0.c"
+ },
+ {
+  "entry": "100cf160",
+  "file": "src/native/machine/XiSkeletonActor_any_part_shown_100cf160.c",
+  "header": "src/native/machine/XiSkeletonActor_any_part_shown_100cf160.h",
+  "adapter": "pnxm_u100cf160_cow_adapter_100cf160",
+  "name": "XiSkeletonActor_any_part_shown",
+  "replaces": "src/native/XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.c"
+ },
+ {
+  "entry": "100eb940",
+  "file": "src/native/machine/gcItemMaxSpaceGet_100eb940.c",
+  "header": "src/native/machine/gcItemMaxSpaceGet_100eb940.h",
+  "adapter": "pnxm_u100eb940_cow_adapter_100eb940",
+  "name": "gcItemMaxSpaceGet",
+  "replaces": "src/native/free/gcItemMaxSpaceGet_100eb940.c"
+ },
+ {
+  "entry": "100f9780",
+  "file": "src/native/machine/recv_0x067_pet_sync_inner_step_b_100f9780.c",
+  "header": "src/native/machine/recv_0x067_pet_sync_inner_step_b_100f9780.h",
+  "adapter": "pnxm_u100f9780_cow_adapter_100f9780",
+  "name": "recv_0x067_pet_sync_inner_step_b",
+  "replaces": "src/native/free/recv_0x067_pet_sync_inner_step_b_100f9780.c"
+ },
+ {
+  "entry": "100f9920",
+  "file": "src/native/machine/recv_0x061_clistatus_inner_step_100f9920.c",
+  "header": "src/native/machine/recv_0x061_clistatus_inner_step_100f9920.h",
+  "adapter": "pnxm_u100f9920_cow_adapter_100f9920",
+  "name": "recv_0x061_clistatus_inner_step",
+  "replaces": "src/native/free/recv_0x061_clistatus_inner_step_100f9920.c"
+ },
+ {
+  "entry": "101005f0",
+  "file": "src/native/machine/item_bit_math_small_u_101005f0.c",
+  "header": "src/native/machine/item_bit_math_small_u_101005f0.h",
+  "adapter": "pnxm_u101005f0_cow_adapter_101005f0",
+  "name": "item_bit_math_small_u",
+  "replaces": "src/native/free/item_bit_math_small_u_101005f0.c"
+ },
+ {
+  "entry": "101006c0",
+  "file": "src/native/machine/item_bit_math_small_aa_101006c0.c",
+  "header": "src/native/machine/item_bit_math_small_aa_101006c0.h",
+  "adapter": "pnxm_u101006c0_cow_adapter_101006c0",
+  "name": "item_bit_math_small_aa",
+  "replaces": "src/native/free/item_bit_math_small_aa_101006c0.c"
+ },
+ {
+  "entry": "10107d50",
+  "file": "src/native/machine/FFWCaSetQueryRace_10107d50.c",
+  "header": "src/native/machine/FFWCaSetQueryRace_10107d50.h",
+  "adapter": "pnxm_u10107d50_cow_adapter_10107d50",
+  "name": "FFWCaSetQueryRace",
+  "replaces": "src/native/free/FFWCaSetQueryRace_10107d50.c"
+ },
+ {
+  "entry": "10116fe0",
+  "file": "src/native/machine/CTkMenuMng_empty_d_wrapper_10116fe0.c",
+  "header": "src/native/machine/CTkMenuMng_empty_d_wrapper_10116fe0.h",
+  "adapter": "pnxm_u10116fe0_cow_adapter_10116fe0",
+  "name": "CTkMenuMng_empty_d_wrapper",
+  "replaces": "src/native/YmScheduler/YmScheduler_fn_10116fe0_10116fe0.c"
+ },
+ {
+  "entry": "10117000",
+  "file": "src/native/machine/CTkMenuMng_empty_e_wrapper_10117000.c",
+  "header": "src/native/machine/CTkMenuMng_empty_e_wrapper_10117000.h",
+  "adapter": "pnxm_u10117000_cow_adapter_10117000",
+  "name": "CTkMenuMng_empty_e_wrapper",
+  "replaces": "src/native/YmScheduler/YmScheduler_fn_10117000_10117000.c"
+ },
+ {
+  "entry": "101185e0",
+  "file": "src/native/machine/NetCellFont_GetFocusedValueA_101185e0.c",
+  "header": "src/native/machine/NetCellFont_GetFocusedValueA_101185e0.h",
+  "adapter": "pnxm_u101185e0_cow_adapter_101185e0",
+  "name": "NetCellFont_GetFocusedValueA",
+  "replaces": "src/native/CTkMenuCtrlData/CTkMenuCtrlData_fn_101185e0_101185e0.c"
+ },
+ {
+  "entry": "10118a80",
+  "file": "src/native/machine/CTkMenuCtrlData_GetButtonShape_10118a80.c",
+  "header": "src/native/machine/CTkMenuCtrlData_GetButtonShape_10118a80.h",
+  "adapter": "pnxm_u10118a80_cow_adapter_10118a80",
+  "name": "CTkMenuCtrlData_GetButtonShape",
+  "replaces": "src/native/free/CTkMenuCtrlData_GetButtonShape_10118a80.c"
+ },
+ {
+  "entry": "1011df80",
+  "file": "src/native/machine/CMoMsbRes_register_shape_sheet_1011df80.c",
+  "header": "src/native/machine/CMoMsbRes_register_shape_sheet_1011df80.h",
+  "adapter": "pnxm_u1011df80_cow_adapter_1011df80",
+  "name": "CMoMsbRes_register_shape_sheet",
+  "replaces": "src/native/YmScheduler/YmScheduler_fn_1011df80_1011df80.c"
+ },
+ {
+  "entry": "101278b0",
+  "file": "src/native/machine/NetCellFont_FindChar_101278b0.c",
+  "header": "src/native/machine/NetCellFont_FindChar_101278b0.h",
+  "adapter": "pnxm_u101278b0_cow_adapter_101278b0",
+  "name": "NetCellFont_FindChar",
+  "replaces": "src/native/free/NetCellFont_FindChar_101278b0.c"
+ },
+ {
+  "entry": "1012c980",
+  "file": "src/native/machine/menu_holdtime_OnDrawPrimitive_1012c980.c",
+  "header": "src/native/machine/menu_holdtime_OnDrawPrimitive_1012c980.h",
+  "adapter": "pnxm_u1012c980_cow_adapter_1012c980",
+  "name": "menu_holdtime_OnDrawPrimitive",
+  "replaces": "src/native/free/menu_holdtime_OnDrawPrimitive_1012c980.c"
+ },
+ {
+  "entry": "1013c110",
+  "file": "src/native/machine/ItemDescriptionMenu_OnUpdatePrimitive_1013c110.c",
+  "header": "src/native/machine/ItemDescriptionMenu_OnUpdatePrimitive_1013c110.h",
+  "adapter": "pnxm_u1013c110_cow_adapter_1013c110",
+  "name": "ItemDescriptionMenu_OnUpdatePrimitive",
+  "replaces": "src/native/menu_iteminfo/menu_iteminfo_fn_1013c110_1013c110.c"
+ },
+ {
+  "entry": "1015b890",
+  "file": "src/native/machine/CTkItemData_dtor_1015b890.c",
+  "header": "src/native/machine/CTkItemData_dtor_1015b890.h",
+  "adapter": "pnxm_u1015b890_cow_adapter_1015b890",
+  "name": "CTkItemData_dtor",
+  "replaces": "src/native/free/CTkItemData_dtor_1015b890.c"
+ },
+ {
+  "entry": "1015e7e0",
+  "file": "src/native/machine/CTkMenuMng_SearchCurMCD_1015e7e0.c",
+  "header": "src/native/machine/CTkMenuMng_SearchCurMCD_1015e7e0.h",
+  "adapter": "pnxm_u1015e7e0_cow_adapter_1015e7e0",
+  "name": "CTkMenuMng_SearchCurMCD",
+  "replaces": "src/native/free/CTkMenuMng_SearchCurMCD_1015e7e0.c"
+ },
+ {
+  "entry": "1015eb60",
+  "file": "src/native/machine/NpcChoiceListMenu_close_1015eb60.c",
+  "header": "src/native/machine/NpcChoiceListMenu_close_1015eb60.h",
+  "adapter": "pnxm_u1015eb60_cow_adapter_1015eb60",
+  "name": "NpcChoiceListMenu_close",
+  "replaces": "src/native/free/NpcChoiceListMenu_close_1015eb60.c"
+ },
+ {
+  "entry": "1015f960",
+  "file": "src/native/machine/CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.c",
+  "header": "src/native/machine/CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h",
+  "adapter": "pnxm_u1015f960_cow_adapter_1015f960",
+  "name": "CTkMenuMng_call_helper_for_OpenDrawMenu",
+  "replaces": "src/native/CTkMenuMng/CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.c"
+ },
+ {
+  "entry": "10161250",
+  "file": "src/native/machine/MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_10161250.c",
+  "header": "src/native/machine/MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_10161250.h",
+  "adapter": "pnxm_u10161250_cow_adapter_10161250",
+  "name": "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step",
+  "replaces": "src/native/free/MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_10161250.c"
+ },
+ {
+  "entry": "10164130",
+  "file": "src/native/machine/CIwRaceMenu_OnUpdatePrimitive_10164130.c",
+  "header": "src/native/machine/CIwRaceMenu_OnUpdatePrimitive_10164130.h",
+  "adapter": "pnxm_u10164130_cow_adapter_10164130",
+  "name": "CIwRaceMenu_OnUpdatePrimitive",
+  "replaces": "src/native/CIwRaceMenu/CIwRaceMenu_CIwRaceMenu_OnUpdatePrimitive_10164130.c"
+ },
+ {
+  "entry": "1018c180",
+  "file": "src/native/machine/XiDateTime_GetCurrentDateTime_1018c180.c",
+  "header": "src/native/machine/XiDateTime_GetCurrentDateTime_1018c180.h",
+  "adapter": "pnxm_u1018c180_cow_adapter_1018c180",
+  "name": "XiDateTime_GetCurrentDateTime",
+  "replaces": "src/native/free/XiDateTime_GetCurrentDateTime_1018c180.c"
+ },
+ {
+  "entry": "1018c1b0",
+  "file": "src/native/machine/XiDateTime_GetCurrentDate_1018c1b0.c",
+  "header": "src/native/machine/XiDateTime_GetCurrentDate_1018c1b0.h",
+  "adapter": "pnxm_u1018c1b0_cow_adapter_1018c1b0",
+  "name": "XiDateTime_GetCurrentDate",
+  "replaces": "src/native/free/XiDateTime_GetCurrentDate_1018c1b0.c"
+ },
+ {
+  "entry": "101a0730",
+  "file": "src/native/machine/FsFileThreadManager_doGetStat_101a0730.c",
+  "header": "src/native/machine/FsFileThreadManager_doGetStat_101a0730.h",
+  "adapter": "pnxm_u101a0730_cow_adapter_101a0730",
+  "name": "FsFileThreadManager_doGetStat",
+  "replaces": "src/native/free/FsFileThreadManager_doGetStat_101a0730.c"
+ },
+ {
+  "entry": "101c4860",
+  "file": "src/native/machine/XiFileManager_forward_for_fs_selftest_b_101c4860.c",
+  "header": "src/native/machine/XiFileManager_forward_for_fs_selftest_b_101c4860.h",
+  "adapter": "pnxm_u101c4860_cow_adapter_101c4860",
+  "name": "XiFileManager_forward_for_fs_selftest_b",
+  "replaces": "src/native/XiFileManager/XiFileManager_XiFileManager_forward_for_fs_selftest_b_101c4860.c"
+ },
+ {
+  "entry": "101c48c0",
+  "file": "src/native/machine/XiFileManager_forward_d_101c48c0.c",
+  "header": "src/native/machine/XiFileManager_forward_d_101c48c0.h",
+  "adapter": "pnxm_u101c48c0_cow_adapter_101c48c0",
+  "name": "XiFileManager_forward_d",
+  "replaces": "src/native/XiFileManager/XiFileManager_XiFileManager_forward_d_101c48c0.c"
+ },
+ {
+  "entry": "101ddac0",
+  "file": "src/native/machine/CTkInspect_OnDestroyPrimitive_shared_step_101ddac0.c",
+  "header": "src/native/machine/CTkInspect_OnDestroyPrimitive_shared_step_101ddac0.h",
+  "adapter": "pnxm_u101ddac0_cow_adapter_101ddac0",
+  "name": "CTkInspect_OnDestroyPrimitive_shared_step",
+  "replaces": "src/native/YkWndBazarMessage/YkWndBazarMessage_fn_101ddac0_101ddac0.c"
+ },
+ {
+  "entry": "101df180",
+  "file": "src/native/machine/KaMenuMagicSortSubA_update_cursor_help_shared_step_101df180.c",
+  "header": "src/native/machine/KaMenuMagicSortSubA_update_cursor_help_shared_step_101df180.h",
+  "adapter": "pnxm_u101df180_cow_adapter_101df180",
+  "name": "KaMenuMagicSortSubA_update_cursor_help_shared_step",
+  "replaces": "src/native/free/KaMenuMagicSortSubA_update_cursor_help_shared_step_101df180.c"
+ },
+ {
+  "entry": "101f68f0",
+  "file": "src/native/machine/YkWndList_OnUpdatePrimitive_101f68f0.c",
+  "header": "src/native/machine/YkWndList_OnUpdatePrimitive_101f68f0.h",
+  "adapter": "pnxm_u101f68f0_cow_adapter_101f68f0",
+  "name": "YkWndList_OnUpdatePrimitive",
+  "replaces": "src/native/free/YkWndList_OnUpdatePrimitive_101f68f0.c"
+ },
+ {
+  "entry": "102174d0",
+  "file": "src/native/machine/FaqTopicMenu_close_wrapper_102174d0.c",
+  "header": "src/native/machine/FaqTopicMenu_close_wrapper_102174d0.h",
+  "adapter": "pnxm_u102174d0_cow_adapter_102174d0",
+  "name": "FaqTopicMenu_close_wrapper",
+  "replaces": "src/native/free/FaqTopicMenu_close_wrapper_102174d0.c"
+ },
+ {
+  "entry": "10221340",
+  "file": "src/native/machine/Help_UpdateFromFlags_inner_step_10221340.c",
+  "header": "src/native/machine/Help_UpdateFromFlags_inner_step_10221340.h",
+  "adapter": "pnxm_u10221340_cow_adapter_10221340",
+  "name": "Help_UpdateFromFlags_inner_step",
+  "replaces": "src/native/free/Help_UpdateFromFlags_inner_step_10221340.c"
+ },
+ {
+  "entry": "10221770",
+  "file": "src/native/machine/KaHelpMes_char_width_10221770.c",
+  "header": "src/native/machine/KaHelpMes_char_width_10221770.h",
+  "adapter": "pnxm_u10221770_cow_adapter_10221770",
+  "name": "KaHelpMes_char_width",
+  "replaces": "src/native/free/KaHelpMes_char_width_10221770.c"
+ },
+ {
+  "entry": "10228c10",
+  "file": "src/native/machine/MenuPanelsSubB_init_message_panel_10228c10.c",
+  "header": "src/native/machine/MenuPanelsSubB_init_message_panel_10228c10.h",
+  "adapter": "pnxm_u10228c10_cow_adapter_10228c10",
+  "name": "MenuPanelsSubB_init_message_panel",
+  "replaces": "src/native/free/MenuPanelsSubB_init_message_panel_10228c10.c"
+ },
+ {
+  "entry": "10228c50",
+  "file": "src/native/machine/MenuPanelsSubB_wraps_GetBlock2CFD8_10228c50.c",
+  "header": "src/native/machine/MenuPanelsSubB_wraps_GetBlock2CFD8_10228c50.h",
+  "adapter": "pnxm_u10228c50_cow_adapter_10228c50",
+  "name": "MenuPanelsSubB_wraps_GetBlock2CFD8",
+  "replaces": "src/native/free/MenuPanelsSubB_wraps_GetBlock2CFD8_10228c50.c"
+ },
+ {
+  "entry": "1022b040",
+  "file": "src/native/machine/YNCallBack_send_scenario_item_1022b040.c",
+  "header": "src/native/machine/YNCallBack_send_scenario_item_1022b040.h",
+  "adapter": "pnxm_u1022b040_cow_adapter_1022b040",
+  "name": "YNCallBack_send_scenario_item",
+  "replaces": "src/native/free/YNCallBack_send_scenario_item_1022b040.c"
+ },
+ {
+  "entry": "102554b0",
+  "file": "src/native/machine/std_string_Copy_102554b0.c",
+  "header": "src/native/machine/std_string_Copy_102554b0.h",
+  "adapter": "pnxm_u102554b0_cow_adapter_102554b0",
+  "name": "std_string_Copy",
+  "replaces": "src/native/free/std_string_Copy_102554b0.c"
+ },
+ {
+  "entry": "10263e80",
+  "file": "src/native/machine/CMediaSample_GetProperties_10263e80.c",
+  "header": "src/native/machine/CMediaSample_GetProperties_10263e80.h",
+  "adapter": "pnxm_u10263e80_cow_adapter_10263e80",
+  "name": "CMediaSample_GetProperties",
+  "replaces": "src/native/free/CMediaSample_GetProperties_10263e80.c"
+ },
+ {
+  "entry": "10268960",
+  "file": "src/native/machine/CBaseBasicVideo_GetIDsOfNames_10268960.c",
+  "header": "src/native/machine/CBaseBasicVideo_GetIDsOfNames_10268960.h",
+  "adapter": "pnxm_u10268960_cow_adapter_10268960",
+  "name": "CBaseBasicVideo_GetIDsOfNames",
+  "replaces": "src/native/free/CBaseBasicVideo_GetIDsOfNames_10268960.c"
+ },
+ {
+  "entry": "1026cd99",
+  "file": "src/native/machine/perror_do_nt_queue_push_1026cd99.c",
+  "header": "src/native/machine/perror_do_nt_queue_push_1026cd99.h",
+  "adapter": "pnxm_u1026cd99_cow_adapter_1026cd99",
+  "name": "perror_do_nt_queue_push",
+  "replaces": "src/native/free/perror_do_nt_queue_push_1026cd99.c"
+ },
+ {
+  "entry": "1026cfc0",
+  "file": "src/native/machine/ntTcpDLLRequestShutDown_step_nt_queue_push_1026cfc0.c",
+  "header": "src/native/machine/ntTcpDLLRequestShutDown_step_nt_queue_push_1026cfc0.h",
+  "adapter": "pnxm_u1026cfc0_cow_adapter_1026cfc0",
+  "name": "ntTcpDLLRequestShutDown_step_nt_queue_push",
+  "replaces": "src/native/free/ntTcpDLLRequestShutDown_step_nt_queue_push_1026cfc0.c"
+ },
+ {
+  "entry": "10272630",
+  "file": "src/native/machine/StAvatar_SetEntryPosition_wrapper_10272630.c",
+  "header": "src/native/machine/StAvatar_SetEntryPosition_wrapper_10272630.h",
+  "adapter": "pnxm_u10272630_cow_adapter_10272630",
+  "name": "StAvatar_SetEntryPosition_wrapper",
+  "replaces": "src/native/free/StAvatar_SetEntryPosition_wrapper_10272630.c"
+ },
+ {
+  "entry": "1028a040",
+  "file": "src/native/machine/sqxfXformMNew_shared_step_1028a040.c",
+  "header": "src/native/machine/sqxfXformMNew_shared_step_1028a040.h",
+  "adapter": "pnxm_u1028a040_cow_adapter_1028a040",
+  "name": "sqxfXformMNew_shared_step",
+  "replaces": "src/native/free/sqxfXformMNew_shared_step_1028a040.c"
+ },
+ {
+  "entry": "102915d0",
+  "file": "src/native/machine/sqskBone_set_translation_102915d0.c",
+  "header": "src/native/machine/sqskBone_set_translation_102915d0.h",
+  "adapter": "pnxm_u102915d0_cow_adapter_102915d0",
+  "name": "sqskBone_set_translation",
+  "replaces": "src/native/free/sqskBone_set_translation_102915d0.c"
+ },
+ {
+  "entry": "10291600",
+  "file": "src/native/machine/sqskBone_set_rotation_10291600.c",
+  "header": "src/native/machine/sqskBone_set_rotation_10291600.h",
+  "adapter": "pnxm_u10291600_cow_adapter_10291600",
+  "name": "sqskBone_set_rotation",
+  "replaces": "src/native/free/sqskBone_set_rotation_10291600.c"
+ },
+ {
+  "entry": "10291610",
+  "file": "src/native/machine/sqskBone_set_scale_10291610.c",
+  "header": "src/native/machine/sqskBone_set_scale_10291610.h",
+  "adapter": "pnxm_u10291610_cow_adapter_10291610",
+  "name": "sqskBone_set_scale",
+  "replaces": "src/native/free/sqskBone_set_scale_10291610.c"
+ },
+ {
+  "entry": "102a20d0",
+  "file": "src/native/machine/sqshDispListDestroy_inner_step_102a20d0.c",
+  "header": "src/native/machine/sqshDispListDestroy_inner_step_102a20d0.h",
+  "adapter": "pnxm_u102a20d0_cow_adapter_102a20d0",
+  "name": "sqshDispListDestroy_inner_step",
+  "replaces": "src/native/free/sqshDispListDestroy_inner_step_102a20d0.c"
+ },
+ {
+  "entry": "102a4990",
+  "file": "src/native/machine/sqmoMayaChannelDestroy_inner_step_102a4990.c",
+  "header": "src/native/machine/sqmoMayaChannelDestroy_inner_step_102a4990.h",
+  "adapter": "pnxm_u102a4990_cow_adapter_102a4990",
+  "name": "sqmoMayaChannelDestroy_inner_step",
+  "replaces": "src/native/free/sqmoMayaChannelDestroy_inner_step_102a4990.c"
+ },
+ {
+  "entry": "102acc30",
+  "file": "src/native/machine/sqObjectDestroy_wrapper_102acc30.c",
+  "header": "src/native/machine/sqObjectDestroy_wrapper_102acc30.h",
+  "adapter": "pnxm_u102acc30_cow_adapter_102acc30",
+  "name": "sqObjectDestroy_wrapper",
+  "replaces": "src/native/free/sqObjectDestroy_wrapper_102acc30.c"
+ },
+ {
+  "entry": "102afce0",
+  "file": "src/native/machine/sqmdParseFloat_102afce0.c",
+  "header": "src/native/machine/sqmdParseFloat_102afce0.h",
+  "adapter": "pnxm_u102afce0_cow_adapter_102afce0",
+  "name": "sqmdParseFloat",
+  "replaces": "src/native/free/sqmdParseFloat_102afce0.c"
+ },
+ {
+  "entry": "102bc5a0",
+  "file": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_j_102bc5a0.c",
+  "header": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_j_102bc5a0.h",
+  "adapter": "pnxm_u102bc5a0_cow_adapter_102bc5a0",
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_j",
+  "replaces": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_j_102bc5a0.c"
+ },
+ {
+  "entry": "102bc650",
+  "file": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_o_102bc650.c",
+  "header": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_o_102bc650.h",
+  "adapter": "pnxm_u102bc650_cow_adapter_102bc650",
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_o",
+  "replaces": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_o_102bc650.c"
+ },
+ {
+  "entry": "102bc740",
+  "file": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_v_102bc740.c",
+  "header": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_v_102bc740.h",
+  "adapter": "pnxm_u102bc740_cow_adapter_102bc740",
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_v",
+  "replaces": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_v_102bc740.c"
+ },
+ {
+  "entry": "102bc7a0",
+  "file": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_y_102bc7a0.c",
+  "header": "src/native/machine/sqshQuadMeshCalcVertexIndices_logic_small_y_102bc7a0.h",
+  "adapter": "pnxm_u102bc7a0_cow_adapter_102bc7a0",
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_y",
+  "replaces": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_y_102bc7a0.c"
+ },
+ {
+  "entry": "102c0140",
+  "file": "src/native/machine/png_do_gray_to_rgb_102c0140.c",
+  "header": "src/native/machine/png_do_gray_to_rgb_102c0140.h",
+  "adapter": "pnxm_u102c0140_cow_adapter_102c0140",
+  "name": "png_do_gray_to_rgb",
+  "replaces": "src/native/free/png_do_gray_to_rgb_102c0140.c"
+ },
+ {
+  "entry": "102c2784",
+  "file": "src/native/machine/png_get_valid_102c2784.c",
+  "header": "src/native/machine/png_get_valid_102c2784.h",
+  "adapter": "pnxm_u102c2784_cow_adapter_102c2784",
+  "name": "png_get_valid",
+  "replaces": "src/native/free/png_get_valid_102c2784.c"
+ },
+ {
+  "entry": "102d6491",
+  "file": "src/native/machine/init_D3DXVec2TransformNormal_102d6491.c",
+  "header": "src/native/machine/init_D3DXVec2TransformNormal_102d6491.h",
+  "adapter": "pnxm_u102d6491_cow_adapter_102d6491",
+  "name": "init_D3DXVec2TransformNormal",
+  "replaces": "src/native/free/init_D3DXVec2TransformNormal_102d6491.c"
+ },
+ {
+  "entry": "102d6746",
+  "file": "src/native/machine/init_D3DXVec3Transform_102d6746.c",
+  "header": "src/native/machine/init_D3DXVec3Transform_102d6746.h",
+  "adapter": "pnxm_u102d6746_cow_adapter_102d6746",
+  "name": "init_D3DXVec3Transform",
+  "replaces": "src/native/free/init_D3DXVec3Transform_102d6746.c"
+ },
+ {
+  "entry": "102d67e4",
+  "file": "src/native/machine/init_D3DXVec3TransformCoord_102d67e4.c",
+  "header": "src/native/machine/init_D3DXVec3TransformCoord_102d67e4.h",
+  "adapter": "pnxm_u102d67e4_cow_adapter_102d67e4",
+  "name": "init_D3DXVec3TransformCoord",
+  "replaces": "src/native/free/init_D3DXVec3TransformCoord_102d67e4.c"
+ },
+ {
+  "entry": "102d7448",
+  "file": "src/native/machine/init_D3DXMatrixInverse_102d7448.c",
+  "header": "src/native/machine/init_D3DXMatrixInverse_102d7448.h",
+  "adapter": "pnxm_u102d7448_cow_adapter_102d7448",
+  "name": "init_D3DXMatrixInverse",
+  "replaces": "src/native/free/init_D3DXMatrixInverse_102d7448.c"
+ },
+ {
+  "entry": "102d8d52",
+  "file": "src/native/machine/init_D3DXQuaternionMultiply_102d8d52.c",
+  "header": "src/native/machine/init_D3DXQuaternionMultiply_102d8d52.h",
+  "adapter": "pnxm_u102d8d52_cow_adapter_102d8d52",
+  "name": "init_D3DXQuaternionMultiply",
+  "replaces": "src/native/free/init_D3DXQuaternionMultiply_102d8d52.c"
+ },
+ {
+  "entry": "102d8ec7",
+  "file": "src/native/machine/init_D3DXQuaternionInverse_102d8ec7.c",
+  "header": "src/native/machine/init_D3DXQuaternionInverse_102d8ec7.h",
+  "adapter": "pnxm_u102d8ec7_cow_adapter_102d8ec7",
+  "name": "init_D3DXQuaternionInverse",
+  "replaces": "src/native/free/init_D3DXQuaternionInverse_102d8ec7.c"
+ },
+ {
+  "entry": "102d9338",
+  "file": "src/native/machine/init_D3DXPlaneNormalize_102d9338.c",
+  "header": "src/native/machine/init_D3DXPlaneNormalize_102d9338.h",
+  "adapter": "pnxm_u102d9338_cow_adapter_102d9338",
+  "name": "init_D3DXPlaneNormalize",
+  "replaces": "src/native/free/init_D3DXPlaneNormalize_102d9338.c"
+ },
+ {
+  "entry": "102d95a4",
+  "file": "src/native/machine/init_D3DXPlaneTransform_102d95a4.c",
+  "header": "src/native/machine/init_D3DXPlaneTransform_102d95a4.h",
+  "adapter": "pnxm_u102d95a4_cow_adapter_102d95a4",
+  "name": "init_D3DXPlaneTransform",
+  "replaces": "src/native/free/init_D3DXPlaneTransform_102d95a4.c"
+ },
+ {
+  "entry": "102da767",
+  "file": "src/native/machine/CD3DXSprite_scalar_deleting_dtor_102da767.c",
+  "header": "src/native/machine/CD3DXSprite_scalar_deleting_dtor_102da767.h",
+  "adapter": "pnxm_u102da767_cow_adapter_102da767",
+  "name": "CD3DXSprite_scalar_deleting_dtor",
+  "replaces": "src/native/free/CD3DXSprite_scalar_deleting_dtor_102da767.c"
+ },
+ {
+  "entry": "102daa2d",
+  "file": "src/native/machine/D3DXAssembleShader_102daa2d.c",
+  "header": "src/native/machine/D3DXAssembleShader_102daa2d.h",
+  "adapter": "pnxm_u102daa2d_cow_adapter_102daa2d",
+  "name": "D3DXAssembleShader",
+  "replaces": "src/native/free/D3DXAssembleShader_102daa2d.c"
+ },
+ {
+  "entry": "102f379c",
+  "file": "src/native/machine/D3DXEncodeDXT1_102f379c.c",
+  "header": "src/native/machine/D3DXEncodeDXT1_102f379c.h",
+  "adapter": "pnxm_u102f379c_cow_adapter_102f379c",
+  "name": "D3DXEncodeDXT1",
+  "replaces": "src/native/free/D3DXEncodeDXT1_102f379c.c"
+ },
+ {
+  "entry": "102f55e4",
+  "file": "src/native/machine/CD3DXBufferA16_scalar_deleting_dtor_102f55e4.c",
+  "header": "src/native/machine/CD3DXBufferA16_scalar_deleting_dtor_102f55e4.h",
+  "adapter": "pnxm_u102f55e4_cow_adapter_102f55e4",
+  "name": "CD3DXBufferA16_scalar_deleting_dtor",
+  "replaces": "src/native/free/CD3DXBufferA16_scalar_deleting_dtor_102f55e4.c"
+ },
+ {
+  "entry": "102f58f5",
+  "file": "src/native/machine/D3DX_jcopy_sample_rows_102f58f5.c",
+  "header": "src/native/machine/D3DX_jcopy_sample_rows_102f58f5.h",
+  "adapter": "pnxm_u102f58f5_cow_adapter_102f58f5",
+  "name": "D3DX_jcopy_sample_rows",
+  "replaces": "src/native/free/D3DX_jcopy_sample_rows_102f58f5.c"
+ },
+ {
+  "entry": "102f89fb",
+  "file": "src/native/machine/D3DX_crc32_102f89fb.c",
+  "header": "src/native/machine/D3DX_crc32_102f89fb.h",
+  "adapter": "pnxm_u102f89fb_cow_adapter_102f89fb",
+  "name": "D3DX_crc32",
+  "replaces": "src/native/free/D3DX_crc32_102f89fb.c"
+ },
+ {
+  "entry": "10305630",
+  "file": "src/native/machine/D3DX_noop_upsample_10305630.c",
+  "header": "src/native/machine/D3DX_noop_upsample_10305630.h",
+  "adapter": "pnxm_u10305630_cow_adapter_10305630",
+  "name": "D3DX_noop_upsample",
+  "replaces": "src/native/free/D3DX_noop_upsample_10305630.c"
+ },
+ {
+  "entry": "10312ce9",
+  "file": "src/native/machine/_CIpow_fragment_10312ce9.c",
+  "header": "src/native/machine/_CIpow_fragment_10312ce9.h",
+  "adapter": "pnxm_u10312ce9_cow_adapter_10312ce9",
+  "name": "_CIpow_fragment",
+  "replaces": "src/native/free/free_CIpow_fragment_10312ce9_10312ce9.c"
+ },
+ {
+  "entry": "10313507",
+  "file": "src/native/machine/_snprintf_10313507.c",
+  "header": "src/native/machine/_snprintf_10313507.h",
+  "adapter": "pnxm_u10313507_cow_adapter_10313507",
+  "name": "_snprintf",
+  "replaces": "src/native/free/free_snprintf_10313507_10313507.c"
+ },
+ {
+  "entry": "10313fa8",
+  "file": "src/native/machine/fgets_10313fa8.c",
+  "header": "src/native/machine/fgets_10313fa8.h",
+  "adapter": "pnxm_u10313fa8_cow_adapter_10313fa8",
+  "name": "fgets",
+  "replaces": "src/native/free/fn_10313fa8_10313fa8.c"
+ },
+ {
+  "entry": "10327dbb",
+  "file": "src/native/machine/CMemAllocator_ctor_eh_handler_10327dbb.c",
+  "header": "src/native/machine/CMemAllocator_ctor_eh_handler_10327dbb.h",
+  "adapter": "pnxm_u10327dbb_cow_adapter_10327dbb",
+  "name": "CMemAllocator_ctor_eh_handler",
+  "replaces": "src/native/free/CMemAllocator_ctor_eh_handler_10327dbb.c"
+ },
+ {
+  "entry": "10328599",
+  "file": "src/native/machine/CD3DXSzStack_GenerateStringBuffer_eh_handler_10328599.c",
+  "header": "src/native/machine/CD3DXSzStack_GenerateStringBuffer_eh_handler_10328599.h",
+  "adapter": "pnxm_u10328599_cow_adapter_10328599",
+  "name": "CD3DXSzStack_GenerateStringBuffer_eh_handler",
+  "replaces": "src/native/free/CD3DXSzStack_GenerateStringBuffer_eh_handler_10328599.c"
+ }
+]

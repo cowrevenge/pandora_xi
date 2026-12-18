@@ -1,0 +1,256 @@
+{
+ "deferred": {
+  "1015eb60": [
+   "CodeQUERY/XiEvent_close_query_menu_100ae3a0.c"
+  ],
+  "101185e0": [
+   "CTkMenuCtrlData/CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.c"
+  ],
+  "1015f960": [
+   "CTkMenuMng/CTkMenuMng_CTkMenuMng_OnCalc_1015fa00.c",
+   "CTkMenuMng/CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.c",
+   "free/MenuPanels_DrawTargetEntryIcons_10228440.c",
+   "free/UI_DockReset_1015f760.c"
+  ],
+  "1015e7e0": [
+   "CTkMenuMng/CTkMenuMng_CTkMenuMng_OnCalc_1015fa00.c",
+   "CTkMenuMng/CTkMenuMng_CTkMenuMng_ResetCurMCD_1015e830.c"
+  ],
+  "100eb940": [
+   "free/AbilitySortMenuSubC_OnInitialUpdatePrimitive_10134b20.c",
+   "free/CTkTrade_OnDrawPrimitive_101513d0.c",
+   "free/KmItem_SearchFree_1021cc60.c",
+   "free/UseItemIndex_1007ad70.c",
+   "free/YkWndBank_do_item_satchel_unlocked_101dbc20.c",
+   "free/menu_itmstora_OnInitialUpdatePrimitive_101f3c60.c"
+  ],
+  "10313507": [
+   "free/CD3DXAssembler_Error_102ea931.c",
+   "free/D3DXGetErrorStringA_102daa91.c",
+   "free/Frame_Render_10011a00.c",
+   "free/KzCib_debug_print_10021dd0.c",
+   "free/KzMo2_debug_print_header_1001a2b0.c",
+   "free/KzSk2_debug_print_header_10034190.c",
+   "free/Shader_do__snprintf_10017b00.c",
+   "free/Shader_do__snprintf_a_100179e0.c",
+   "free/fn_100d8250_100d8250.c",
+   "free/fn_100da440_100da440.c",
+   "free/music_resolve_bgw_path_10018850.c"
+  ],
+  "100555b0": [
+   "free/CMoOtTask_OnMove_10042020.c",
+   "YmElem/YmElem_YmElem_update_life_fade_100458f0.c"
+  ],
+  "100c3ce0": [
+   "free/CMoSchedularTask_Interpret_10057fb0.c"
+  ],
+  "1005e070": [
+   "free/CMoSchedularTask_Interpret_10057fb0.c"
+  ],
+  "101ddac0": [
+   "free/CTkInspect_OnDestroyPrimitive_101336d0.c",
+   "free/YkWndBazarMessage_SetMessage_101ddae0.c"
+  ],
+  "1018c180": [
+   "free/CharMakeProcess_10239720.c",
+   "free/SelectMenuChrInit_10242cd0.c",
+   "free/TextInputFiles_GetGameTimeValue_1018bde0.c",
+   "free/XiDateTime_GetDayOfWeek_1018bd90.c",
+   "free/XiEvent_CodeSetEventClock_100b8710.c",
+   "free/XiEvent_CodeSetGameTime_100bab50.c",
+   "free/free_JkJobChangeInit_1024cc50_1024cc50.c",
+   "free/lobby_set_time_10245b20.c",
+   "free/lobby_set_weather_and_time_10245a90.c"
+  ],
+  "102daa2d": [
+   "free/D3DXAssembleShader_wrapper_100177e0.c"
+  ],
+  "102da767": [
+   "free/D3DXCreateSprite_102dadca.c"
+  ],
+  "102f58f5": [
+   "free/D3DX_grayscale_convert_10305c5d.c",
+   "free/D3DX_h2v2_upsample_1030576c.c",
+   "free/D3DX_int_upsample_10305638.c",
+   "free/D3DX_merged_2v_upsample_1030655d.c"
+  ],
+  "102f89fb": [
+   "free/D3DX_png_reset_crc_102f20e1.c"
+  ],
+  "10052800": [
+   "free/ElemGenerate_11YmGeneraterFP6YmElem_native_1004e8d0.c"
+  ],
+  "10107d50": [
+   "free/FFWCaSetQueryRace_wrapper_10107e10.c",
+   "free/YkWndSearchMenuRace_OnKeyDown_1020d750.c"
+  ],
+  "10221340": [
+   "free/Help_UpdateFromFlags_100872c0.c"
+  ],
+  "10221770": [
+   "free/KaHelpMes_Exec_102213e0.c"
+  ],
+  "101df180": [
+   "free/KaMenuMagicSortSubA_update_cursor_help_101e01b0.c",
+   "free/menu_persona_OnCalc_101df730.c"
+  ],
+  "10228c50": [
+   "free/MenuPanelsSubB_OnKeyDown_10228ee0.c"
+  ],
+  "10161250": [
+   "free/MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_1014b580.c",
+   "free/YkWndListItem_DrawColor_101f4bb0.c",
+   "free/mojishadow_wrapper_b_1014a610.c",
+   "free/mojishadow_wrapper_f_1014afd0.c"
+  ],
+  "100ae390": [
+   "free/RecvGmScitem_10098610.c"
+  ],
+  "1015b890": [
+   "free/TkEnd_10166810.c"
+  ],
+  "100cf160": [
+   "free/XiAtelBuff_CheckReadMotion_1008b460.c",
+   "XiAtelBuff/XiAtelBuff_fn_100973f0_100973f0.c"
+  ],
+  "100bda10": [
+   "free/XiAtelMess_MesDecode_100c1650.c"
+  ],
+  "100bd990": [
+   "free/XiAtelMess_MesDecode_100c1650.c"
+  ],
+  "100c1620": [
+   "free/XiEvent_GetSingleton_wrapper_a_10096440.c"
+  ],
+  "1022b040": [
+   "free/YNCallBack_i_1022ae00.c"
+  ],
+  "10118a80": [
+   "free/YkPartyListBaseSubA_do_GetTargetCharID_10202110.c"
+  ],
+  "1000ed20": [
+   "free/com_registrar_update_typelib_keys_1000e250.c"
+  ],
+  "10313fa8": [
+   "free/gcPMsgDbg_do_fgets_1006b850.c",
+   "free/sqParserLoad_102b0330.c",
+   "free/sqinIOParseSkinText_102b1a20.c",
+   "free/sqinIOParseSkinText_in_file_sqinIO_102b1fd0.c",
+   "free/sqinIOReadInfluenceObject_102b2670.c",
+   "free/sqskSkeletonReadText_1027ba20.c"
+  ],
+  "10312ce9": [
+   "free/png_build_gamma_table_102c20d9.c"
+  ],
+  "100f9920": [
+   "free/recv_0x061_clistatus_100994a0.c"
+  ],
+  "100f9780": [
+   "free/recv_0x067_pet_sync_1009cee0.c"
+  ],
+  "10067bf0": [
+   "free/script_eval_logical_expression_10066160.c"
+  ],
+  "1006b520": [
+   "free/script_preprocess_file_10064db0.c",
+   "free/script_preprocess_file_wrapper_step_script_line_buffer_clear_10064c30.c",
+   "free/script_preprocess_skip_comments_and_includes_10064910.c"
+  ],
+  "102afce0": [
+   "free/sqmdParseFloat_wrapper_102afd10.c",
+   "free/sqmdParseShaderTag_1029d730.c",
+   "free/sqmdParseShapeTag_step_sqmdParseFloat_102afda0.c",
+   "free/sqmdParseSkeletonTag_step_sqmdParseFloat_102afd50.c",
+   "free/sqmdParseTextureTag_1029d3e0.c"
+  ],
+  "102a4990": [
+   "free/sqmoMayaChannelDestroy_102a4960.c"
+  ],
+  "102a20d0": [
+   "free/sqshDispListDestroy_102a20a0.c"
+  ],
+  "102acc30": [
+   "free/sqshPointsDestroy_102acc00.c"
+  ],
+  "102bc7a0": [
+   "free/sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_102b9120.c",
+   "free/sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_a_102b8b70.c"
+  ],
+  "102bc5a0": [
+   "free/sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_a_102b8b70.c",
+   "free/sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_b_102b8830.c",
+   "free/sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_c_102b85a0.c"
+  ],
+  "10291600": [
+   "free/sqskBuildBinary_1029af40.c",
+   "free/sqskSkeletonReadBinary_1027b7c0.c",
+   "free/sqskSkeletonReadText_1027ba20.c"
+  ],
+  "10291610": [
+   "free/sqskBuildBinary_1029af40.c",
+   "free/sqskSkeletonReadBinary_1027b7c0.c",
+   "free/sqskSkeletonReadText_1027ba20.c"
+  ],
+  "102915d0": [
+   "free/sqskBuildBinary_1029af40.c",
+   "free/sqskSkeletonReadBinary_1027b7c0.c",
+   "free/sqskSkeletonReadText_1027ba20.c"
+  ],
+  "1028a040": [
+   "free/sqxfXformMNew_1028a010.c"
+  ],
+  "101a0730": [
+   "XiFileImpl/XiFileImpl_XiFileImpl_request_named_file_write_101c2050.c"
+  ]
+ },
+ "restored": [
+  "1000ed20",
+  "10052800",
+  "100555b0",
+  "1005e070",
+  "10067bf0",
+  "1006b520",
+  "100ae390",
+  "100bd990",
+  "100bda10",
+  "100c1620",
+  "100c3ce0",
+  "100cf160",
+  "100eb940",
+  "100f9780",
+  "100f9920",
+  "10107d50",
+  "101185e0",
+  "10118a80",
+  "1015b890",
+  "1015e7e0",
+  "1015eb60",
+  "1015f960",
+  "10161250",
+  "1018c180",
+  "101a0730",
+  "101ddac0",
+  "101df180",
+  "10221340",
+  "10221770",
+  "10228c50",
+  "1022b040",
+  "1028a040",
+  "102915d0",
+  "10291600",
+  "10291610",
+  "102a20d0",
+  "102a4990",
+  "102acc30",
+  "102afce0",
+  "102bc5a0",
+  "102bc7a0",
+  "102da767",
+  "102daa2d",
+  "102f58f5",
+  "102f89fb",
+  "10312ce9",
+  "10313507",
+  "10313fa8"
+ ]
+}

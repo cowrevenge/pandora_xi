@@ -1,0 +1,177 @@
+{
+ "dangling": {
+  "CTkMenuCtrlData/CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.c": [
+   [
+    "CTkMenuCtrlData_fn_101185e0_101185e0.h",
+    "CTkMenuCtrlData_fn_101185e0_101185e0.h"
+   ]
+  ],
+  "CTkMenuMng/CTkMenuMng_CTkMenuMng_OnCalc_1015fa00.c": [
+   [
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h",
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h"
+   ]
+  ],
+  "CTkMenuMng/CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.c": [
+   [
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h",
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h"
+   ]
+  ],
+  "free/CD3DXAssembler_Error_102ea931.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/CTkInspect_OnDestroyPrimitive_101336d0.c": [
+   [
+    "YkWndBazarMessage_fn_101ddac0_101ddac0.h",
+    "YkWndBazarMessage_fn_101ddac0_101ddac0.h"
+   ]
+  ],
+  "free/D3DXGetErrorStringA_102daa91.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/Frame_Render_10011a00.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/KzCib_debug_print_10021dd0.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/KzMo2_debug_print_header_1001a2b0.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/KzSk2_debug_print_header_10034190.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/MenuPanels_DrawTargetEntryIcons_10228440.c": [
+   [
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h",
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h"
+   ]
+  ],
+  "free/Shader_do__snprintf_10017b00.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/Shader_do__snprintf_a_100179e0.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/UI_DockReset_1015f760.c": [
+   [
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h",
+    "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h"
+   ]
+  ],
+  "free/XiAtelBuff_CheckReadMotion_1008b460.c": [
+   [
+    "XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h",
+    "XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h"
+   ]
+  ],
+  "free/XiAtelMess_MesDecode_100c1650.c": [
+   [
+    "XiAtelMess_XiAtelMess_MesDecode_inner_step_b_100bda10.h",
+    "XiAtelMess_XiAtelMess_MesDecode_inner_step_b_100bda10.h"
+   ],
+   [
+    "XiAtelMess_XiAtelMess_wraps_GetSingleton_100bd990.h",
+    "XiAtelMess_XiAtelMess_wraps_GetSingleton_100bd990.h"
+   ]
+  ],
+  "free/YkWndBazarMessage_SetMessage_101ddae0.c": [
+   [
+    "YkWndBazarMessage_fn_101ddac0_101ddac0.h",
+    "YkWndBazarMessage_fn_101ddac0_101ddac0.h"
+   ]
+  ],
+  "free/fn_100d8250_100d8250.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/fn_100da440_100da440.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/gcPMsgDbg_do_fgets_1006b850.c": [
+   [
+    "fn_10313fa8_10313fa8.h",
+    "fn_10313fa8_10313fa8.h"
+   ]
+  ],
+  "free/music_resolve_bgw_path_10018850.c": [
+   [
+    "free_snprintf_10313507_10313507.h",
+    "free_snprintf_10313507_10313507.h"
+   ]
+  ],
+  "free/png_build_gamma_table_102c20d9.c": [
+   [
+    "free_CIpow_fragment_10312ce9_10312ce9.h",
+    "free_CIpow_fragment_10312ce9_10312ce9.h"
+   ]
+  ],
+  "free/sqParserLoad_102b0330.c": [
+   [
+    "fn_10313fa8_10313fa8.h",
+    "fn_10313fa8_10313fa8.h"
+   ]
+  ],
+  "free/sqinIOParseSkinText_102b1a20.c": [
+   [
+    "fn_10313fa8_10313fa8.h",
+    "fn_10313fa8_10313fa8.h"
+   ]
+  ],
+  "free/sqinIOParseSkinText_in_file_sqinIO_102b1fd0.c": [
+   [
+    "fn_10313fa8_10313fa8.h",
+    "fn_10313fa8_10313fa8.h"
+   ]
+  ],
+  "free/sqinIOReadInfluenceObject_102b2670.c": [
+   [
+    "fn_10313fa8_10313fa8.h",
+    "fn_10313fa8_10313fa8.h"
+   ]
+  ],
+  "free/sqskSkeletonReadText_1027ba20.c": [
+   [
+    "fn_10313fa8_10313fa8.h",
+    "fn_10313fa8_10313fa8.h"
+   ]
+  ],
+  "XiAtelBuff/XiAtelBuff_fn_100973f0_100973f0.c": [
+   [
+    "XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h",
+    "XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h"
+   ]
+  ]
+ },
+ "machine_bad": {}
+}
