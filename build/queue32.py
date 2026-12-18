@@ -71,7 +71,31 @@ if WORKER != '':
 BUDGET = float(os.environ.get('XBUDGET', '1500'))
 CHUNK = int(os.environ.get('XCHUNK', '8'))
 NO_ANSWER = ('compile_blocked', 'link_error', 'harness_timeout', 'build_exception',
-             'no_adapter', 'no_row_output', 'no_generated_body', 'awaiting_solo')
+             'no_adapter', 'no_row_output', 'no_generated_body', 'awaiting_solo',
+             # PASS 238: this file's OWN name for "the judge returned no record for the row" (booked
+             # below when v.get(e) is empty). The prover can never say it, so it was missing from the
+             # set this file copied from lift_proof - and 44 machine rows were counted as judged
+             # forever. A row with no verdict is not a verdict.
+             'queue_missing')
+
+# The invariant with the prover is a SUBSET test, not equality: every reason the PROVER books as
+# 'did not answer' must be askable here, and this file may add its own names for the same idea
+# (pass 234 asserted equality, which silently excluded the reasons only this file can produce).
+try:
+    _lp = os.path.join(os.environ.get('COW_VENDOR_WORKING') or
+                       r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything',
+                       'tools', 'cow', 'ghidra', 'lift_proof.py')
+    if os.path.isfile(_lp):
+        _txt = open(_lp, encoding='utf-8', errors='replace').read()
+        _m = re.search(r'NO_ANSWER = \((.*?)\)', _txt, re.S)
+        if _m:
+            _prover = set(x.strip().strip('"\'') for x in _m.group(1).split(',') if x.strip())
+            _missing = sorted(_prover - set(NO_ANSWER))
+            if _missing:
+                print('  warning: the prover calls these no-answer and this file does not: %s' % _missing,
+                      flush=True)
+except Exception as _exc:                                  # noqa: BLE001
+    print('  warning: the prover no-answer check did not run: %r' % _exc, flush=True)
 
 
 def load_judge(tag):
@@ -346,6 +370,18 @@ def poison_x86(JN, entries):
                 return False
             open(p, 'w', encoding='utf-8').write(
                 txt[:m.start()] + '    wr32(0x10485699u, 0xDEADBEEFu); /* POISON */\n' + txt[m.start():])
+        # PASS 238: assemble() re-synthesises a machine row's shim every run, which would delete the
+        # scribble written above before the poisoned run started. Declare the control in flight so the
+        # file I just edited survives into the run that is supposed to fail.
+        os.environ['PNX_POISON_INFLIGHT'] = '1'
+        # PASS 238: assemble() re-synthesises a machine row's shim every run, which would delete the
+        # scribble written above before the poisoned run started. Declare the control in flight so the
+        # file I just edited survives into the run that is supposed to fail.
+        os.environ['PNX_POISON_INFLIGHT'] = '1'
+        # PASS 238: assemble() re-synthesises a machine row's shim every run, which would delete the
+        # scribble written above before the poisoned run started. Declare the control in flight so the
+        # file I just edited survives into the run that is supposed to fail.
+        os.environ['PNX_POISON_INFLIGHT'] = '1'
         if not JN.assemble(entries):
             return False
         if os.path.exists(JN.VERDICTS):
@@ -358,6 +394,7 @@ def poison_x86(JN, entries):
         print('  poison(x86) raised %r - rows stay untrusted' % exc, flush=True)
         return False
     finally:
+        os.environ.pop('PNX_POISON_INFLIGHT', None)     # clean copies may be regenerated again
         for p, txt in backup.items():
             open(p, 'w', encoding='utf-8').write(txt)
         JN.VERDICTS = keep

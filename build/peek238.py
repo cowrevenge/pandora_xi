@@ -1,0 +1,17 @@
+import io, re, sys
+t = io.open(r'tools/judge_native.py', encoding='utf-8').read()
+i = t.find('MACHINE_ON237 and is_machine_237')
+print('--- judge_native.py assemble machine block ---')
+print(t[i-900:i+1400] if i > 0 else 'NOT FOUND')
+
+q = io.open(r'build/queue32.py', encoding='utf-8').read()
+j = q.find("NO_ANSWER = (")
+print('--- queue32 NO_ANSWER + assert ---')
+print(q[j:j+520])
+k = q.find('lift_proof.NO_ANSWER')
+print('--- assert site ---')
+print(q[max(0, k-1200):k+400] if k > 0 else 'no assert found')
+lp = io.open(r'D:/Projects/ffxi_disassembly/Cow_kuluu_xi_anything/tools/cow/ghidra/lift_proof.py', encoding='utf-8', errors='replace').read()
+m = re.search(r'NO_ANSWER = \((.*?)\)', lp, re.S)
+print('--- lift_proof.NO_ANSWER ---')
+print(m.group(0) if m else 'not found')

@@ -309,6 +309,15 @@ import judge_stubs as STUBS                                        # noqa: E402
 # exe must not contain a guessed body, which is Phase 1's premise ('the unit under test never runs another unit's
 # body'; a machine model is a weaker thing than another unit's body).
 MACHINE_ON237 = (os.environ.get('PNX_MACHINE237') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+# PASS 238: let a running sabotage control own the shim file it just edited (see assemble()).
+MACHINE_POISON238 = (os.environ.get('PNX_MACHINE_POISON238') or '1').strip().lower() in (
+    '1', 'on', 'yes', 'true')
+# PASS 238: let a running sabotage control own the shim file it just edited (see assemble()).
+MACHINE_POISON238 = (os.environ.get('PNX_MACHINE_POISON238') or '1').strip().lower() in (
+    '1', 'on', 'yes', 'true')
+# PASS 238: let a running sabotage control own the shim file it just edited (see assemble()).
+MACHINE_POISON238 = (os.environ.get('PNX_MACHINE_POISON238') or '1').strip().lower() in (
+    '1', 'on', 'yes', 'true')
 MACHINE_HDR237 = os.path.join(NATIVE, 'include', 'pnx_mach.h')
 MACHINE_JUDGE237 = os.path.join(ROOT, 'runtime', 'pnx_mach_judge.c')
 _MREG237 = {'r': None}
@@ -645,7 +654,14 @@ def assemble(entries):
             if not _ms237:
                 continue
             os.makedirs(JUDGE_SRC, exist_ok=True)
-            open(shim, 'w', encoding='utf-8').write(_ms237)
+            # PASS 238: re-writing this file every run is what beats the STALE shim the station left
+            # for the replaced units - but the sabotage control writes its poisoned copy here and then
+            # calls assemble(), so an unconditional re-write deletes the scribble and the control can
+            # never fail a machine row (measured: 12 of 12 still gold). While a control declares itself
+            # in flight, an existing shim is left alone; that is a cache rule, not a veto on an edit.
+            if not (MACHINE_POISON238 and os.environ.get('PNX_POISON_INFLIGHT') == '1'
+                    and os.path.exists(shim)):
+                open(shim, 'w', encoding='utf-8').write(_ms237)
         elif not os.path.exists(shim):
             # PASS 237: a machine-model row with the switch off, or any row without a shim, is skipped as before
             _ms237 = machine_shim_237(e) if MACHINE_ON237 else None

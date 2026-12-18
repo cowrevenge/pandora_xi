@@ -1,0 +1,34 @@
+Pass 238: make the machine tier's gold real - the sabotage was being erased, and queue_missing was a frozen verdict
+
+Group taken: the machine tier (270 rows installed in pass 237). Its gold had neither a real verdict
+nor a working control.
+
+Measured before any rule (build/machine_hist238.py, machine_static238.py, machine_cause238.py,
+machine_fp238.py, machine_ask238.py): 103 of 270 rows never had side A and side B compared, the
+biggest bucket being our own 'queue_missing' (44); the vendor lift exists for all of them, so it is
+not a no-lift lane; 94 of the 103 have a moved verdict fingerprint, so the verdicts are stale, not the
+units; re-judging 6 in a private scratch gave 3 real verdicts and one GOLD.
+
+RULE 1 (build/queue32.py, patch_qm238.py): 'queue_missing' is booked by this file when the judge
+returns NO RECORD, but the re-ask predicate only allows reasons copied from the prover, which can
+never say it - so 887 rows repo-wide were counted as judged forever. The invariant with the prover is
+now a SUBSET test and the reason is askable behind pass 234's switch. Machine error 59 -> 8,
+queue_missing 44 -> 3, machine gold 37 -> 47.
+
+RULE 2 (tools/judge_native.py + build/queue32.py, patch_machinepoison238.py): asked the SHIPPING
+control one row at a time and 12 of 12 machine gold rows stayed GOLD under the scribble. The
+placement is right (brace depth 1, inside cow_adapter before the forwarding call); the cause was my
+own pass-237b rule that re-synthesises a machine shim on EVERY assemble(), which deleted the poison
+before the poisoned run. assemble() now leaves an existing shim alone while PNX_POISON_INFLIGHT=1,
+which poison_x86 sets around its run. PNX_MACHINE_POISON238=0 restores the old behaviour. Acceptance:
+40 of 40 machine gold rows flip to fail under the scribble; 16 newly certified.
+
+Also: the drain died at start-up because a 9-row pool left a worker with no shard and a diagnostic
+print called os.path.basename(None) (patch_drainempty238.py - such a core now gets the reservoir).
+Choice written down: --book wrote the counted store from a start-of-run snapshot while the drain was
+alive and lost 9 rows, one GOLD; build/repair238.py restored from .pre238 and re-applied only the
+certifications (store 8,563 rows, gold 2,016, nothing demoted), and the booking path now re-reads the
+store at write time.
+
+Counted 32-bit judge: 2,016 gold of 8,563 judged. Native 99.8%, x64 0 errors, x86 0 errors, DLL
+LINKED, WALL 5 groups, judge id 1650084a7206 untouched (both rules live in tools/ and build/).

@@ -253,8 +253,24 @@ def supervisor(n, budget, chunk, minutes):
         pass
     print('drain230: pool %d rows across %d workers' % (total, n), flush=True)
     for i in range(n):
-        print('   worker %d: %d rows -> %s' % (i, files[i][1], os.path.basename(files[i][0])), flush=True)
-        launch(i, files[i][0], budget, chunk)
+        # PASS 238: a small targeted pool (a 9-row repair list) leaves some workers with NO shard of
+        # their own, and a diagnostic print must never be the reason the drain stops - it is a standing
+        # instruction that this keep running. Such a core still gets the reservoir.
+        _fp = files[i][0] if i < len(files) else None
+        if not _fp or not os.path.isfile(_fp):
+            _fp = RES_FILE if os.path.isfile(RES_FILE) else None
+            if _fp:
+                print('   worker %d: no shard of its own -> the reservoir' % i, flush=True)
+        if not _fp:
+            print('   worker %d: nothing to ask (pool drained and no reservoir) - not launched' % i,
+                  flush=True)
+            continue
+        try:
+            _rows = len(json.load(open(_fp, encoding='utf-8')))
+        except (OSError, ValueError):
+            _rows = -1
+        print('   worker %d: %d rows -> %s' % (i, _rows, os.path.basename(_fp)), flush=True)
+        launch(i, _fp, budget, chunk)
     t_end = time.time() + minutes * 60
     last = time.time()
     stats0 = _counters()
