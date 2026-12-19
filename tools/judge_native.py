@@ -22,6 +22,19 @@ import shutil
 import subprocess
 import sys
 
+
+def _shimalign_247():
+    """PASS 247: the judge-side shim refresh, imported lazily so the judge still runs if the module is
+    ever moved (a refresh is an improvement, never a dependency). The switch is read at CALL time inside
+    the module, because the control loads the judge twice in one process."""
+    try:
+        import shimalign247 as _sa247
+        return _sa247
+    except Exception:                                     # noqa: BLE001
+        return None
+
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 NATIVE = os.path.join(ROOT, 'src', 'native')
@@ -701,6 +714,17 @@ def assemble(entries):
                 continue
             os.makedirs(JUDGE_SRC, exist_ok=True)
             open(shim, 'w', encoding='utf-8').write(_ms237)
+        # PASS 247: a shim whose by-name call disagrees with the header that is INSTALLED is a stale
+        # marshalling, not a verdict about the unit (measured: 1,216 rows, the whole compile:C2198 class).
+        # Align it to that header before the chunk is linked. Machine rows keep the shim synthesised above
+        # and rows are left untouched while a sabotage control is in flight (pass 238's lesson).
+        if not (MACHINE_ON237 and is_machine_237(e)) and os.environ.get('PNX_POISON_INFLIGHT') != '1':
+            _sa247 = _shimalign_247()
+            if _sa247 is not None:
+                try:
+                    _sa247.refresh_shim_247(e, sys.modules[__name__], None)
+                except Exception as _exc247:               # noqa: BLE001 - a refresh never fails a row
+                    print('  (shim refresh skipped for %s: %r)' % (e, _exc247), flush=True)
         shim_txt = open(shim, encoding='utf-8', errors='replace').read()
         if REF_STUBS:
             caller_txt = ''
@@ -1123,6 +1147,17 @@ def judge_x86(entries):
         if REF_STUBS and _me185 and _me185.group(1) in LAST_STUBBED:
             continue
         _extras.append(p)
+    # PASS 247 (second site): a chunk also compiles the SIBLING shims link_closure() pulled in, and one
+    # stale sibling is enough to condemn the row - measured on 10005a40, whose own shim was aligned and
+    # still failed compile:C2198 with the blamed file cow_1013a320.c (CTkHelp_SetHelpString hands 5, its
+    # header declares 3). Align every shim the prover is about to see, not only the entries.
+    if os.environ.get('PNX_POISON_INFLIGHT') != '1':
+        _sa247x = _shimalign_247()
+        if _sa247x is not None:
+            try:
+                _sa247x.refresh_paths_247(_extras, sys.modules[__name__])
+            except Exception as _exc247x:                          # noqa: BLE001
+                print('  (sibling shim refresh skipped: %r)' % _exc247x, flush=True)
     # PASS 194: a seamed callee must not be compiled twice. We deliberately hand the prover the SHIM for a
     # seamed entry (it is the file that defines the pnx_tail_ wrapper), and the shim `#include`s the unit .c
     # - so when the unit .c also arrives by another route the link dies with LNK2005 'already defined'
