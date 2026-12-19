@@ -1,0 +1,34 @@
+Pass 251 release: PNX_COPYBACK250 default ON - the shim publishes only registers the unit claimed
+
+One hunk in tools/nativeize.py (build/patch_copyback_on251.py): the switch that pass 250 wrote gated OFF is
+now the default, and PNX_COPYBACK250=0 restores pass-249 behaviour word for word. Known answers inside the
+apply gate: default ON, =0 restores it, it comes back on, a casted no-op restore is still not a claim, a real
+assignment still is.
+
+Why flipping a default IS the release: the fixed point (build/runfx251.py over build/ent250.txt, 1,392 rows)
+rendered 1,322 rows and moved 0 prototypes, because the rule changes the generated SHIM, not the unit text -
+`git diff -- src/native` after it is empty. Counting the artefacts the judge compiles instead: 1,322 of the
+1,392 shims now drop at least one copy-back (the entry seed `uint32_t out_edx_v = g->edx;` stays, the
+publish `g->edx = out_edx_v;` is gone), 70 untouched, 0 shims missing. A shim-only release has nowhere else
+to be recorded, so with the switch left OFF any later re-render would have quietly restored the buggy shim
+and the drain would have re-asked those rows back to their old verdicts.
+
+Acceptance, run before the push rather than after. The 128 gold rows carrying the shape were snapshotted
+(build/gold250_now.json) and put at the HEAD of the drain as their own pool - build/mkpool250.py had
+originally appended them at the END, which would have spent the whole re-ask before answering whether gold
+survives. With XREFRESH=1 the drain re-asked 128 of 128 gold and 1,264 of 1,264 failed rows:
+
+    exposed gold rows 128 -> still gold 128 ; LOST 0 ; no record yet 0
+    release population 1264 ; re-asked 1264 ; NEW GOLD 1
+
+Pushed under the goal's own clause: a proven infidelity removed (the two raw harness lines of pass 250 are
+the proof), gold added (1, not zero), and no gold turned non-gold. Counted store after: 3,249 gold of 11,576
+judged, 100.0 per cent native, x64 and x86 both 21,505 ok / 0 fail, pointer-width 0.
+
+What it did NOT do, so nobody re-sells it: the 1,264 rows did not turn gold. Their reasons after the fix are
+fault 928, eax 99, edx 56, memory 48, call count 33, call args 30, callee-saved register 28, out-of-region
+write 13 - mostly walled territory. The honest reading is these units were never blocked on this line; fixing
+it exposed the next divergence underneath. The residue worth chasing is edx 56: those rows no longer restore
+edx from the entry and STILL disagree on it, which is pass 252's starting point with this explanation removed.
+
+Drain back on its standing pools with XREFRESH cleared, so it is not re-asking rows whose bytes never moved.

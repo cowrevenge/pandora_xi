@@ -826,8 +826,14 @@ GCALL = (os.environ.get('PNX_GCALL') or '1').strip().lower() in ('1', 'on', 'yes
 # Module level so a control can ask the SHIPPING predicate instead of re-implementing it (the pass-146 and
 # pass-246 lesson: a probe that re-solves the question is a second implementation, and it drifts).
 def copyback250_on():
-    """The switch, read at CALL time so a control can flip it between renders in one process."""
-    return (os.environ.get('PNX_COPYBACK250') or '0').strip().lower() in ('1', 'on', 'yes', 'true')
+    """The switch, read at CALL time so a control can flip it between renders in one process.
+
+    PASS 251 RELEASED IT: the default is now ON. The rule changed the generated SHIM (the copy-back of an
+    output the unit never claimed), not the unit text, so `git diff -- src/native` was empty after the fixed
+    point rendered 1,322 rows - the only way the release is recorded anywhere is this default. PNX_COPYBACK250=0
+    restores pass-249 behaviour word for word and is what the control arms compare against.
+    """
+    return (os.environ.get('PNX_COPYBACK250') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
 
 
 def _cb250_write_pat(rr):
