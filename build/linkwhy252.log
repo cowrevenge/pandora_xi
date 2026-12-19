@@ -1,0 +1,54 @@
+
+===== 1000d3d0
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+    cl failed (1 source(s)): D:\Projects\Working\cowrevenge\pandora_xi\build\lift_pnx_q252\bridges_v4\lifted_bridges.c : fatal error C1083: Cannot open compiler generated file: 'D:\Projects\Working\cowrevenge\pandora_xi\build\lift_pnx_q252\bridges_obj\4bf6e6cd86a1.tmp\lifted_bridges.obj': Permission denied
+chunk q252c000 (1 entries): COMPILE FAIL -> D:\Projects\Working\cowrevenge\pandora_xi\build\lift_pnx_q252\bridges_obj\4bf6e6cd86a1.tmp\lifted_bridges.log
+
+TIERS  nocompile 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 14s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  compile_blocked                      1
+
+one example per pattern:
+  compile_blocked              0x1000d3d0  not named by the compiler; a sibling in this chunk failed
+  x86 verdicts: {'nocompile': 1}
+  tier=nocompile why=compile_blocked clean=None blocks=None verified=None
+  shim D:\Projects\Working\cowrevenge\pandora_xi\build\judge_src\cow_1000d3d0.c (2466 bytes)
+    CEnv_Nop();
+    g->esp += 4u;   /* we ran the target ourselves, so we pop its return-address slot the way its ret would have */
+    cow_stub_call(pnx_seam_g_1000d3d0, 0x1000d620u, pnx_seam_real_1000d3d0);
+    CEnv_ctor_alt(XI_PTR(uint32_t *, param_1), in_eax, &out_ecx_v, &out_edx_v);
+    cow_lift_1000d3d0(g, param_1);
+
+===== 100194e0
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk q252c000: 0/1 pass  (24s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 25s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  out-of-region write                  1
+
+one example per pattern:
+  out-of-region write          0x100194e0  4 mismatch(es), first at state 27 (out-of-region write) fault 0/0 @# #/# x0 other store=missing A:0/# B:0/# reg=- #/# es
+  x86 verdicts: {'error': 1, 'fail': 1}
+  tier=fail why=out-of-region write clean=1620 blocks=3/3 verified=None
+  shim D:\Projects\Working\cowrevenge\pandora_xi\build\judge_src\cow_100194e0.c (2612 bytes)
+    CXiTimer_ctor_alt((uint32_t *)(uintptr_t)pnx_seam_a0_100194e0);
+    g->esp += 4u;   /* we ran the target ourselves, so we pop its return-address slot the way its ret would have */
+    cow_stub_call(pnx_seam_g_100194e0, 0x10019270u, pnx_seam_real_100194e0);
+    CXiTimerLow_ctor_alt(XI_PTR(uint32_t *, param_1), in_eax, &out_ecx_v, &out_edx_v);
+    cow_lift_100194e0(g, param_1);

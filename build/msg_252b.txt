@@ -1,0 +1,24 @@
+Pass 252 board + record + stores: 3,247 judged gold of 11,735; the three gold falls are stale claims the pass-251 shim release correctly invalidated
+
+Board measured at 478f91616 and 'Last pass' names pass 252 at that commit. Counted 32-bit judge 3,247 gold of
+11,735 judged, pass rate 27.7%, 3,185 control-trusted; native 100.0%; x64 21,505 ok / 0 fail, x86 21,505 ok /
+0 fail, pointer-width 0, DLL LINKED; typed 462/514; 8 groups in notes/WALL.md.
+
+Stores copied with the push (build/savestores215.py, which refuses unless the copy parses): the counted 32-bit
+store 11,735 rows / 3,247 gold, and the x64 backlog 12,446 rows / 4,882 gold.
+
+Why gold moved DOWN three rows and why that is not a regression (build/goldcheck252.py checked it BEFORE the
+push, because a gold fall vetoes a release): 1000d3d0, 100194e0 and 100252f0 are booked gold in the committed
+mirror (22:24-00:40 the previous evening), none is in the pass-252 release, none had its own bytes change in
+the commit, and all three have a stored fingerprint that no longer matches the bytes on disk - the pass-251
+copy-back release landed at 05:21 and the verdict fingerprint hashes the GENERATED SHIM, so those claims were
+correctly invalidated and re-asked. Re-proved one at a time on a private scratch: 100252f0 is gold again
+(20/20, clean 100), 1000d3d0 is compile_blocked which is a NO_ANSWER the drain will re-ask, and 100194e0 is an
+honest fail on out-of-region write (blocks 3/3, clean 1620, first mismatch at state 27) - a stale gold claim
+turned into a real verdict by the check that exists to do that. So the drain owns any gold movement here and
+pass 252 still claims none.
+
+Also queued by this commit: build/pool252moved.json (742 of the 957 population rows whose fingerprint moved, so
+their stored fail describes bytes that no longer exist - a fail booked on vanished bytes is not a real number
+either; built by asking the SHIPPING verdict_fingerprint_220 with the known answer asserted inside the scan),
+now at the head of the standing drain pools together with the three re-ask rows.
