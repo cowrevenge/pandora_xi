@@ -47,7 +47,7 @@ E_100a40a9:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x82u);
+    t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x82u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -81,7 +81,7 @@ E_100a40e1:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x83u);
+    t5 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x83u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

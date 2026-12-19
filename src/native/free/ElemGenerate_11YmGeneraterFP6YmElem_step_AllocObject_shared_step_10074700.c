@@ -8,7 +8,7 @@ void ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_shared_step(uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_edx) + (164))))(in_eax);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_edx) + (164))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_eax));
       return;
 /* COW_LIFTED END */
 }

@@ -33,7 +33,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         }
 
         if (bl & 1) {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp);
+            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
         }
 
         *out_edx = (*out_edx); /* edx untouched by this path beyond what calls leave */
@@ -43,7 +43,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         (free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0(0u, XI_CAST(unsigned char *, esi), edi, 0, esi, in_fswx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
         if (bl & 1) {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(esi);
+            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         }
 
         return esi;      /* mov eax,esi */

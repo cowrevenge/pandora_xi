@@ -94,7 +94,7 @@ L_10136aeb: ;
             *out_ecx = ebp;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t12 = ((uint32_t (*)(void))(uintptr_t)0x10136940u)();
+            t12 = pnx_gcall(0x10136940u, 0x0u, 0u, 0u, 0u, 0u);
             t13 = (*out_ecx);
             t14 = (*out_edx);
             xi_st32(pnx_sp0 + (-24), (uint32_t)(ebp));

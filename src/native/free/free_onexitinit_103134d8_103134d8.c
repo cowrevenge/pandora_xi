@@ -35,7 +35,7 @@ E_103134e2:
 E_103134ec:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(0x18u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x18u);
     XI_TRAP(0x103134eeu, "no way on");
     return;
 L_103134f9: ;

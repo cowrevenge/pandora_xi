@@ -299,7 +299,7 @@ E_1001aa11:
         *out_edx = edx;
         t30 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t30) + (508))))(arg1, 1u);
+        t31 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t30) + (508))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 1u);
         t32 = (*out_edx);
         eax = t31;
         edx = t32;
@@ -408,7 +408,7 @@ E_1001aadc:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t42 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t42) + (508))))(arg1, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t42) + (508))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 1u);
         t43 = (*out_edx);
         edx = t43;
     }

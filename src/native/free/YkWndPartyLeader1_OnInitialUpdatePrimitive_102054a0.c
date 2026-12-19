@@ -57,7 +57,7 @@ uint32_t eax;
     *out_eax = arg3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, arg3);
+    t7 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, (uint32_t)(uintptr_t)(arg3));
     t8 = (*out_edx);
     *out_edi = arg1;
     (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), arg1, t7, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);

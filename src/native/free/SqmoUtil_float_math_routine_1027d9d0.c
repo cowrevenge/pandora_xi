@@ -111,7 +111,7 @@ E_1027d9f6:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
 
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10295b90u)(esi, edi);
+    t8 = pnx_gcall(0x10295b90u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi));
     t9 = (*out_ecx);
     eax = t8;
     ecx = t9;

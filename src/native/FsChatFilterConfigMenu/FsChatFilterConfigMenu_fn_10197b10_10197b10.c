@@ -20,7 +20,7 @@ const uint32_t vtable = ((uint32_t)(uintptr_t)self->field_0x0);
      */
     const uint32_t arg0 = arg_0x4;
 
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))((uint32_t)(uintptr_t)(self), arg0);
+    const uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg0));
 
     /*
      * The thunk itself does not restore edx; whatever the target leaves there is

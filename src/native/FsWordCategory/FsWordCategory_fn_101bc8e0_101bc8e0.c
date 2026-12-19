@@ -21,7 +21,7 @@ E_101bc8e0:
     *out_eax = ((uint32_t)(uintptr_t)self->field_0x0);
     *out_edx = arg1;
     t2 = ((uint32_t)(uintptr_t)self->field_0x0);
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (4))))((uint32_t)(uintptr_t)(self), arg1, t1);
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (4))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

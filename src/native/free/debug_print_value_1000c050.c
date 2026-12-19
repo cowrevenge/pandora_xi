@@ -27,7 +27,7 @@ double d5;
     *out_eax = t1;
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     xi_st32(pnx_sp0 + (-300), xi_ld32(pnx_sp0 + (-264)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (16))))(t2, t1);
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (16))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
     t4 = (*out_ecx);
     xi_st32(pnx_sp0 + (-264), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-260), (uint32_t)(0u));

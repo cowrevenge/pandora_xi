@@ -108,7 +108,7 @@ E_100ad232:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (384))))(eax);
+        t10 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (384))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

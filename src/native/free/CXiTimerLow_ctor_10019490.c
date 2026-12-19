@@ -21,7 +21,7 @@ uint32_t t1;
     t3 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032a118u));
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))))(t2);
+    t4 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));
     t5 = (*out_edx);
     xi_st32(self + (12), (uint32_t)(t4));
     xi_st32(self + (20), (uint32_t)(0u));

@@ -10,14 +10,14 @@ void com_registrar_update_typelib_keys_inner_step_c(unsigned char *self, uint32_
 const unsigned char *phKey = pnx_sp0 - (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
 
-    const uint32_t status = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032901cu)))(hKey, lpSubKey, 0u, samDesired, (uint32_t)(uintptr_t)(phKey));
+    const uint32_t status = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032901cu)), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(hKey), (uint32_t)(uintptr_t)(lpSubKey), 0u, (uint32_t)(uintptr_t)(samDesired), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(phKey)));
 
     if (status == 0u)
     {
         const uint32_t oldKey = xi_ld32(self + (0));
         if (oldKey != 0u)
         {
-            ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329024u)))(oldKey);
+            pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329024u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(oldKey));
             xi_st32(self + (0), (uint32_t)(0u));
         }
 

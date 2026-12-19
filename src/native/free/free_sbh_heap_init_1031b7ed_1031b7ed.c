@@ -14,7 +14,7 @@ uint32_t eax;
     default: break;
     }
 E_1031b7ed:
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032928cu)))((XI_GLOBAL(uint32_t, 0x109f8404u)), 0u, 0x140u);   /* kernel32.dll!HeapAlloc */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032928cu)), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109f8404u))), 0u, 0x140u);   /* kernel32.dll!HeapAlloc */
     XI_GLOBAL(uint32_t, 0x109f83fcu) = (uint32_t)(t1);
 ;
     if (t1 != 0u)

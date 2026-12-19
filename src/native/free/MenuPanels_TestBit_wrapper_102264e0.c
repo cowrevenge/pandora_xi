@@ -6,7 +6,7 @@
 uint32_t MenuPanels_TestBit_wrapper(uint32_t arg, uint32_t eax)
 {
     uint32_t pnx_callee_eax = 0u;
-uint32_t r1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e61d0u)(arg);
+uint32_t r1 = pnx_gcall(0x100e61d0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
     uint32_t r2 = (MenuPanels_TestBit(r1, arg, &pnx_callee_eax), 0u);
 
     /*

@@ -74,7 +74,7 @@ E_1020f8cd:
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a3540u)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), in_edi, in_esi);
+    t4 = pnx_gcall(0x100a3540u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     eax = t4;
 E_1020f8df:
     if ((uint8_t)eax != 0u) goto L_1020f8f2;

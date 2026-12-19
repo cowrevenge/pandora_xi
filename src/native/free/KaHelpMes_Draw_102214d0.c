@@ -173,7 +173,7 @@ E_102215af:
                     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-76)));
-                    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011d050u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), xi_ld32(pnx_sp0 + (-84)), xi_ld32(pnx_sp0 + (-80)));
+                    t15 = pnx_gcall(0x1011d050u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-84))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))));
                     xi_st32(pnx_sp0 + (-88), (uint32_t)(0x3f800000u));
                     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x3f800000u));
                     t16 = xi_ld32(pnx_sp0 + (-64));

@@ -148,7 +148,7 @@ L_102049f0: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-            t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cbc10u)(eax, 0u, 0x80808080u, in_ebp);
+            t13 = pnx_gcall(0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_ebp));
             t14 = (*out_edx);
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
             t15 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 0x23u, t13, 0x80808080u, t14, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -8,7 +8,7 @@ void XiActor_fn_100847c0(uint32_t param_1, uint32_t param_2, uint32_t in_eax, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (264))))(0u, (*out_edx));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (264))), 0x10u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)((*out_edx)));
       return;
 /* COW_LIFTED END */
 }

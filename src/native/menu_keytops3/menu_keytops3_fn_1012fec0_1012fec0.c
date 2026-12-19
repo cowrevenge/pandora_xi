@@ -24,7 +24,7 @@ void menu_keytops3_fn_1012fec0(uint32_t param_1, uint32_t in_eax, uint32_t *out_
         pcVar3 = pcVar3 + 0x34;
         iVar2 = iVar2 + -1;
       } while (iVar2 != 0);
-      uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 46u);
+      uVar1 = pnx_gcall(0x10152ef0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 9u, 46u);
       (CTkStringDlg_SetCaptionString(XI_CAST(unsigned char *, (*out_ecx)), uVar1, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578470u))) + (348), (uint16_t)(0));
       (CTkStringDlg_SetMode(XI_CAST(uint32_t *, (*out_ecx)), 1u, in_eax, &pnx_callee_edx), 0u);

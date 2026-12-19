@@ -125,7 +125,7 @@ L_101a67ec: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t14));
     *out_edx = t15;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-28)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c60e0u)(t14, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), 0x4bu, 1u);
+    t16 = pnx_gcall(0x101c60e0u, 0x2u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (32))), 0u, 6u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), 0x4bu, 1u);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;

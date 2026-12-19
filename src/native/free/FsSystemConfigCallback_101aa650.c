@@ -198,7 +198,7 @@ E_101aa698:
 E_101aa69d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10035ec0u)(0x3f800000u);
+    pnx_gcall(0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
     t54 = (*out_edx);
     edx = t54;
 E_101aa6aa:

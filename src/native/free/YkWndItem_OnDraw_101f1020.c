@@ -129,7 +129,7 @@ E_101f108c:
             *out_edx = xi_ld32(self + (0));
             t8 = xi_ld32(self + (0));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-    t9 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (24))))((uint32_t)(uintptr_t)(self)));
+    t9 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (24))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
             t10 = (*out_ecx);
             t11 = (*out_edx);
             if ((uint8_t)t9 == 0u)

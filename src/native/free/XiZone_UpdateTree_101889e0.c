@@ -38,7 +38,7 @@ L_101889f6: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x1018a320u)();
+    t3 = pnx_gcall(0x1018a320u, 0x0u, 0u, 0u, 0u, 0u);
     t4 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) != 0u)
     {

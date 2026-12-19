@@ -53,7 +53,7 @@ E_10114250:
     *out_edx = in_edx;
     t1 = ((uint32_t)(uintptr_t)self->field_0x0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)))(t1, 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
     t3 = (*out_edx);
     if (t2 == 0xffffffffu)
     {
@@ -164,7 +164,7 @@ E_10114307:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291ccu))))(eax, t16, edx); return;
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291ccu))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(edx)); return;
     return;
 L_10114314: ;
 E_10114314:

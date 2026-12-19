@@ -12,7 +12,7 @@ if (param != 0u)
         (FreeMediaType(XI_CAST(unsigned char *, param), param, 0u, &pnx_callee_edx), 0u);
 
         const uint32_t target = (XI_GLOBAL(uint32_t, 0x103294a8u));
-        ((uint32_t (*)(uint32_t))(uintptr_t)target)(param);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
 
         *out_ebx = saved_ebx;
         *out_esi = saved_esi;

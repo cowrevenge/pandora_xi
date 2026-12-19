@@ -209,7 +209,7 @@ E_101a04c0:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg68));
         *out_edx = arg68;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(arg72))(arg68, esi, arg73);
+        pnx_gcall((uint32_t)(uintptr_t)(arg72), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg68), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg73));
         t19 = (*out_edx);
         edx = t19;
 E_101a04d3: ;

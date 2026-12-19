@@ -37,7 +37,7 @@ uint32_t eax;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10118830u)();
+    t1 = pnx_gcall(0x10118830u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) != 0xeu)

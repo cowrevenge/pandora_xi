@@ -101,7 +101,7 @@ L_100e671e: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104df770u));
     t6 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6760u)(t5, t4, in_edi, in_esi);
+    t7 = pnx_gcall(0x100e6760u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t8 = (*out_edx);
     t9 = (t8 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax * 2u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x148u));
     *out_edx = t9;

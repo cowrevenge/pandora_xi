@@ -59,10 +59,10 @@ L_1010d384: ;
     *out_ebx = 0u;
     *out_ebp = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x1010e730u)();
+    t3 = pnx_gcall(0x1010e730u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edx), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(esi);
+    pnx_gcall(0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     xi_st16(self + (10), (uint16_t)((uint16_t)(xi_ld16(self + (10)) - 1u)));
 L_1010d3bf: ;
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) != 0u)

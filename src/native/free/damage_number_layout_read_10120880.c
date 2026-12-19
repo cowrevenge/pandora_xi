@@ -93,7 +93,7 @@ L_101208cd: ;
             xi_st32(pnx_sp0 + (-60), (uint32_t)(eax + 0x32u));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-40)));
-            t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(eax + 0x32u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0x10u, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)));
+            t10 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(eax + 0x32u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
             t11 = (*out_edx);
             if (t10 == 0u) goto L_10120934;
             edx = t11;

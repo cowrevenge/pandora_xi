@@ -87,7 +87,7 @@ E_10007860:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(arg1));
     t1 = (XI_GLOBAL(uint32_t, 0x10662d40u));
     xi_st32(pnx_sp0 + (-284), xi_ld32(pnx_sp0 + (-272)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101b36f0u)(arg1);
+    pnx_gcall(0x101b36f0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edx), 1u, (uint32_t)(uintptr_t)(arg1));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10578490u)) == 0u)
@@ -170,7 +170,7 @@ E_100078fe:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-280), (uint32_t)(edx));
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)(edx, eax);
+    pnx_gcall(0x10080dc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(eax));
     goto L_100078ba;
 L_1000790a: ;
 E_1000790a:

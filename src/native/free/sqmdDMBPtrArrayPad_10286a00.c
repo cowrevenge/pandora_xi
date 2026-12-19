@@ -67,7 +67,7 @@ L_10286a65: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10285fb0u)(0xefbeddbau, arg2);
+    t10 = pnx_gcall(0x10285fb0u, 0x0u, 0u, 0u, 0u, 2u, 0xefbeddbau, (uint32_t)(uintptr_t)(arg2));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (esi != 1u)

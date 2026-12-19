@@ -28,7 +28,7 @@ uint32_t free_NLG_Notify1_10316675(unsigned char *ecx_arg, uint32_t ebx, uint32_
     *out_ebx = 0x103d0370u;
 
     /* Tail call to __NLG_Notify1.  It is stdcall-like with one word popped. */
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10316688u)((uint32_t)(uintptr_t)(ecx_arg));
+    pnx_gcall(0x10316688u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(ecx_arg)));
 
     /*
        The target restores the caller's EBX (as seen by the judge).

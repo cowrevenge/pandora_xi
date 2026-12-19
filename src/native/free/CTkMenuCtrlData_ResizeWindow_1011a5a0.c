@@ -171,7 +171,7 @@ E_1011a608:
                 t11 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-8))) + (26));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(t11));
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10119ad0u)(t11, t10, t9);
+                pnx_gcall(0x10119ad0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(t9));
                 t12 = in_ecx;
                 t13 = machine_edx;
                 ecx = t12;

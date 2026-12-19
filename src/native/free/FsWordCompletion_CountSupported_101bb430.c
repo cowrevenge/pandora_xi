@@ -44,7 +44,7 @@ uint32_t eax;
     }
 E_101bb430:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10153ff0u)();
+    t1 = pnx_gcall(0x10153ff0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     *out_edx = t2;
     t3 = (TargetMenu_GetCount(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);

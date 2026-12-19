@@ -10,7 +10,7 @@ uint32_t t1;
 
     t1 = xi_ld32(self + (4));
     *out_eax = arg1;
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))))(t1, t1, arg1);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg1));
     t3 = (t2 != 0xffffffffu) * 2u - 1u;
     *out_edx = t3;
     return t3;

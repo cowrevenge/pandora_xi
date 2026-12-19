@@ -44,7 +44,7 @@ L_10154879: ;
     t4 = machine_edx;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c4a10u)(t3, t2, t1);
+    t5 = pnx_gcall(0x101c4a10u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
     t6 = machine_edx;
     eax = t5;
     edx = t6;

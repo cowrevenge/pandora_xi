@@ -674,7 +674,7 @@ E_100797c2:
     *out_ebx = 2u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1136), xi_ld32(pnx_sp0 + (-1132)));
-    ((uint32_t (*)(void))(uintptr_t)0x100a1ab0u)();
+    pnx_gcall(0x100a1ab0u, 0x0u, 0u, 0u, 0u, 0u);
     t5 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-1120));
     *out_esi = xi_ld32(pnx_sp0 + (-1124));

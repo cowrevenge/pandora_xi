@@ -133,7 +133,7 @@ E_100ec26c:
         *out_eax = eax;
         *out_edx = ecx + 0x3c01cu;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t6, t6, ecx + 0x3c01cu);
+        t7 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(ecx + 0x3c01cu));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;

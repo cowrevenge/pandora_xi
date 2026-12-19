@@ -93,7 +93,7 @@ E_10200391:
     *out_eax = t3;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e68a0u)(1u, t5, t4, t3);
+    t6 = pnx_gcall(0x100e68a0u, 0x0u, 0u, 0u, 0u, 4u, 1u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
     t7 = (*out_edx);
     if ((int32_t)t6 >= 0)
     {
@@ -157,7 +157,7 @@ E_102003f1:
     t28 = (*out_ecx);
     t29 = (*out_edx);
     *out_edx = t29;
-    t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(7u, 0x73u);
+    t30 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
     t31 = (*out_edx);
     *out_edx = t31;
     t32 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t30, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -168,7 +168,7 @@ E_102003f1:
     t36 = (*out_ecx);
     t37 = (*out_edx);
     *out_edx = t37;
-    t38 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(7u, 0x73u);
+    t38 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
     t39 = (*out_edx);
     *out_edx = t39;
     t40 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t38, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -189,7 +189,7 @@ E_10200445:
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_edx = t13;
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(7u, 0x73u);
+    t14 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
     t15 = (*out_edx);
     *out_edx = t15;
     t16 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t14, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -200,7 +200,7 @@ E_10200445:
     t20 = (*out_ecx);
     t21 = (*out_edx);
     *out_edx = t21;
-    t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(7u, 0x73u);
+    t22 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
     t23 = (*out_edx);
     *out_edx = t23;
     t24 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t22, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);

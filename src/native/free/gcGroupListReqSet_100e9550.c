@@ -24,7 +24,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x76u, 1u, 1u);
+    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x76u, 1u, 1u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -44,7 +44,7 @@ L_100e956e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(eax, 6u, 0u);
+    t4 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 6u, 0u);
     t5 = (*out_edx);
     *out_edx = t5;
     return (t4 & 0xffffff00u) | 1u;

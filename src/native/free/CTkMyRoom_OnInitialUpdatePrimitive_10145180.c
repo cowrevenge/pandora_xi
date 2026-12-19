@@ -111,7 +111,7 @@ L_101451a7: ;
     t17 = (*out_ecx);
     t18 = (*out_edx);
     *out_edx = t18;
-    t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2bu);
+    t19 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2bu);
     t20 = (*out_edx);
     *out_edx = t20;
     t21 = xi_ld32(self + (8));

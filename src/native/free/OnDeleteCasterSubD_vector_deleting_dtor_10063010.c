@@ -189,7 +189,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
                                          // However, we need to ensure we don't lose track of our own state if needed.
                                          // The judge compares final eax and edx.
                                          
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp);
+            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
         }
         
         return ebp;
@@ -208,7 +208,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             // call 0x10028710
             // add esp, 4
             
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(esi);
+            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         }
         
         return esi;

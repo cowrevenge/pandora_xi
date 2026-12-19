@@ -50,7 +50,7 @@ L_10317110: ;
         {
             edx = t4;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(0x1au);
+            pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x1au);
         }
     }
     eax = 0x103d03a0u;

@@ -17,7 +17,7 @@ uint32_t eax;
     arg_0x8 = (uint32_t)(0u);
     arg_0x4 = (uint32_t)(0x10376384u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10080dc0u)(eax, (uint32_t)(uintptr_t)(self), in_edx));
+    return (uint32_t)(uintptr_t)(pnx_gcall(0x10080dc0u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u));
 L_101608ad: ;
     return eax;
     return eax;

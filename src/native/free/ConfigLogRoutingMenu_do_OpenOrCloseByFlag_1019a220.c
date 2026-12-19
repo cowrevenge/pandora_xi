@@ -18,13 +18,13 @@ void ConfigLogRoutingMenu_do_OpenOrCloseByFlag(uint32_t param_1, uint32_t in_ebx
       case 0xba:
         (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 0, (*out_edx), in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 1, (*out_edx), in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        ((uint32_t (*)(void))(uintptr_t)0x10162e90u)();
+        pnx_gcall(0x10162e90u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
         *out_eax = (uint32_t)(1); return;
       case 0xbb:
       case 0xbc:
         (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x10621940u)), 0, (*out_edx), in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x10621940u)), 1, (*out_edx), in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        ((uint32_t (*)(void))(uintptr_t)0x10162e90u)();
+        pnx_gcall(0x10162e90u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

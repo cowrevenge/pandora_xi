@@ -52,7 +52,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x1047b980u));
         edx = t4;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         XI_GLOBAL(uint32_t, 0x1047b980u) = (uint32_t)(0u);
 ;
     }
@@ -84,7 +84,7 @@ L_1003c900: ;
     t10 = (*out_edx);
     *out_edx = t10;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xc8u, 4u);
+    t11 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xc8u, 4u);
     t12 = (*out_edx);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
     t13 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t11), t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);

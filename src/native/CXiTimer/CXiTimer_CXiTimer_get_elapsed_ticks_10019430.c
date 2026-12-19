@@ -21,7 +21,7 @@ E_10019430:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291acu)))((uint32_t)(uintptr_t)(pnx_sp0 + (-8)));   /* kernel32.dll!QueryPerformanceCounter */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291acu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-8))));   /* kernel32.dll!QueryPerformanceCounter */
 E_10019441:
     t1 = xi_ld32(pnx_sp0 + (-8)) - (self->field_0x60) - (self->field_0x20);
     t2 = xi_ld32(pnx_sp0 + (-8));

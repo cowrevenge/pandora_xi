@@ -12,7 +12,7 @@ void AtelIdle_wraps_ResetHelpAndTitle_thunk(uint32_t param_1, uint32_t param_2, 
          ) {
         xi_st32(XI_PTR(unsigned char *, param_1 + 0x1c + param_2 * 4), (uint32_t)(0));
         xi_st32(XI_PTR(unsigned char *, param_1 + 0x20 + param_2 * 4), (uint32_t)(0));
-        ((uint32_t (*)(void))(uintptr_t)0x10139fe0u)();
+        pnx_gcall(0x10139fe0u, 0x7u, (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       }
       return;
 /* COW_LIFTED END */

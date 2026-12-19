@@ -49,7 +49,7 @@ uint32_t eax;
     }
     edx = t6;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118260u)(arg1);
+    t7 = pnx_gcall(0x10118260u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
     if (t7 == 0u) goto L_1015dd46;
     eax = t7;
     return eax;
@@ -57,7 +57,7 @@ L_1015dd37: ;
     if ((uint16_t)arg1 == 7u)
     {
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x1015ee40u)();
+        pnx_gcall(0x1015ee40u, 0x0u, 0u, 0u, 0u, 0u);
     }
 L_1015dd46: ;
     return 0u;

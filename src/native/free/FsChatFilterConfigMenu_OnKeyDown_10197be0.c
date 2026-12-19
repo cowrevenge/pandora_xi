@@ -284,7 +284,7 @@ L_10197d00: ;
     t50 = xi_ld32(self + (0));
     t51 = xi_ld32(self + (24));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t52 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t50) + (76))))((uint32_t)(uintptr_t)(self), t49));
+    t52 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t50) + (76))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t49)));
     t53 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edi = in_edi;

@@ -59,7 +59,7 @@ E_102153a0:
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (140))) + (36));
     xi_st32(pnx_sp0 + (-184), xi_ld32(pnx_sp0 + (-164)));
 
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))))(t4);
+    t7 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;

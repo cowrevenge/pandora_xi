@@ -39,7 +39,7 @@ uint32_t eax;
     {
         ecx = xi_ld32(self + (36));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10074890u)();
+        pnx_gcall(0x10074890u, 0x0u, 0u, 0u, 0u, 0u);
         t3 = machine_edx;
         edx = t3;
     }

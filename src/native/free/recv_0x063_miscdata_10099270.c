@@ -131,7 +131,7 @@ E_1009931a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (185872))))(esi);
+    t7 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (185872))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((int32_t)(esi + 1u) <= 22)

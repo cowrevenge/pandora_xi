@@ -15,7 +15,7 @@ uint32_t t1;
     uint32_t t2;
     t1 = ((uint32_t)(uintptr_t)self->field_0xc);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (244))))(xi_ld32(XI_PTR(unsigned char *, t1) + (0)), t1, 0u, 0u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1), 0u, 0u);
     *out_edx = arg2;
     (KO_MapLocation_HideIndoorParts(0u, XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), in_edi, (*out_edx), in_esi, arg1, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_edx);

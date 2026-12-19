@@ -120,7 +120,7 @@ L_100f7812: ;
 E_100f7812:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x100f1920u)();
+    t7 = pnx_gcall(0x100f1920u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t7;
 E_100f7817:
     t8 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -130,7 +130,7 @@ E_100f7817:
     xi_st32(XI_PTR(unsigned char *, t10) + (0), (uint32_t)(t9));
     *out_eax = t10;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x100f1910u)();
+    t11 = pnx_gcall(0x100f1910u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t11;
 E_100f782f:
     t12 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -140,7 +140,7 @@ E_100f782f:
     xi_st32(XI_PTR(unsigned char *, t14) + (4), (uint32_t)(t13));
     *out_eax = t14;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x100f1940u)();
+    t15 = pnx_gcall(0x100f1940u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t15;
 E_100f7848:
     t16 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -150,7 +150,7 @@ E_100f7848:
     xi_st32(XI_PTR(unsigned char *, t18) + (8), (uint32_t)(t17));
     *out_eax = t18;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x100f1930u)();
+    t19 = pnx_gcall(0x100f1930u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t19;
 E_100f7861:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (36), (uint32_t)(eax));

@@ -203,7 +203,7 @@ E_101789c6:
                 *out_eax = t11;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc680u)(1u, t11);
+                t12 = pnx_gcall(0x100fc680u, 0x0u, 0u, 0u, 0u, 2u, 1u, (uint32_t)(uintptr_t)(t11));
                 t13 = (*out_edx);
                 XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)((uint8_t)t12);
 ;

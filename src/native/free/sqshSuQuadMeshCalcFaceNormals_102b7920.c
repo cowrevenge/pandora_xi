@@ -87,6 +87,6 @@ L_102b7958: ;
     return;
 L_102b7993: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b79b0u)(esi + 8u, esi + 0x254u, xi_ld32(XI_PTR(unsigned char *, esi) + (0)));
+    pnx_gcall(0x102b79b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi + 8u), (uint32_t)(uintptr_t)(esi + 0x254u), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
     return;
 }

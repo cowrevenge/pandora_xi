@@ -31,7 +31,7 @@ uint32_t eax;
 L_100f7ade: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (60));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f15f0u)(t2);
+    t3 = pnx_gcall(0x100f15f0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));
     t4 = (XI_GLOBAL(uint32_t, 0x104df90cu));
     xi_st8(XI_PTR(unsigned char *, t4) + (68), (uint8_t)(0u));
     eax = t3;

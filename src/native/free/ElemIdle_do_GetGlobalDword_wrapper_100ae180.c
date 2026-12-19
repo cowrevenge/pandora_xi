@@ -103,7 +103,7 @@ L_100ae199: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(esi))(ecx, 1u);
+    t15 = pnx_gcall((uint32_t)(uintptr_t)(esi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;

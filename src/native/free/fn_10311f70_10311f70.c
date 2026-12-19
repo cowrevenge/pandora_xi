@@ -22,14 +22,14 @@ uint32_t edi;
     {
         *out_ecx = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x103171adu)(arg1);
+        pnx_gcall(0x103171adu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
         t1 = in_ecx;
         t2 = machine_edx;
         *out_edi = 0xffffffffu;
         *out_ecx = t1;
         *out_edx = t2;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311fa1u)(arg1, arg1, in_edi);
+        t3 = pnx_gcall(0x10311fa1u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_edi));
         t4 = in_ecx;
         t5 = machine_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));

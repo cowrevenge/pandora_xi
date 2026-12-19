@@ -67,7 +67,7 @@ L_10135f16: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
+    t4 = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(self + (188), (uint32_t)(t4));

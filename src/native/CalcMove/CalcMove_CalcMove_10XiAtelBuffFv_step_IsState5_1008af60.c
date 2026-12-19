@@ -88,7 +88,7 @@ double d15;
     if ((int32_t)ecx <= 512) goto L_1008b04c;
     t19 = ((uint32_t)(uintptr_t)self->field_0xa0);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t19) + (0))) + (664))))(t19, 0x306c7440u, t19, 0u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t19) + (0))) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t19), 0x306c7440u, (uint32_t)(uintptr_t)(t19), 0u);
     return;
 L_1008b028: ;
     if ((int32_t)(eax - esi & 0xfffu) > 512)
@@ -96,7 +96,7 @@ L_1008b028: ;
         eax = eax - esi & 0xfffu;
         t20 = ((uint32_t)(uintptr_t)self->field_0xa0);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t20) + (0))) + (664))))(t20, 0x30727440u, t20, 0u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t20) + (0))) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t20), 0x30727440u, (uint32_t)(uintptr_t)(t20), 0u);
     }
 L_1008b04c: ;
     return;

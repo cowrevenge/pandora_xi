@@ -83,7 +83,7 @@ E_1019d02d:
     t10 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (40))))(t9, 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
+    t11 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t9), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;

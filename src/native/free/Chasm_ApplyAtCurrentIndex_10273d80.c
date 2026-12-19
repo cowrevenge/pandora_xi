@@ -13,7 +13,7 @@ void Chasm_ApplyAtCurrentIndex(uint32_t param_1, uint32_t param_2, uint32_t para
       if ((iVar1 < 0) || (((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (24))) <= (int32_t)(iVar1)))) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      uVar2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274390u)(param_1, iVar1, param_2, param_3);
+      uVar2 = pnx_gcall(0x10274390u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(iVar1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3));
       *out_eax = (uint32_t)(uVar2); return;
 /* COW_LIFTED END */
 }

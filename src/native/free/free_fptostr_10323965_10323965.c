@@ -136,7 +136,7 @@ E_103239c5:
         loc_14 = edi;
 E_103239cb:
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(esi, edi, eax + 1u, loc_14, in_edi);
+        pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax + 1u), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(in_edi));
 E_103239d4: ;
     }
     else

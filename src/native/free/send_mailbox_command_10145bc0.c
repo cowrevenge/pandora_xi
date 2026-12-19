@@ -11,7 +11,7 @@ void send_mailbox_command(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) == 0) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)(272045660u, 0u);
+        pnx_gcall(0x10080dc0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 272045660u, 0u);
       }
       else if (xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) == 1) {
         SendReq_Post_Delivery_Control(14u, &pnx_callee_eax);

@@ -13,7 +13,7 @@ void FsTextInput_clearWorkingString(uint32_t param_1, uint32_t param_2, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (62192), (uint32_t)(0));
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x101b3b50u)(param_2);
+      pnx_gcall(0x101b3b50u, 0x7u, (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(param_2));
       xi_st8(XI_PTR(unsigned char *, param_1) + (61728), (uint8_t)(0));
       (FsTextInput_reset_working_state(XI_CAST(uint32_t *, 0u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;

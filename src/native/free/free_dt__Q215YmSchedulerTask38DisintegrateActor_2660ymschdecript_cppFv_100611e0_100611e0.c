@@ -58,7 +58,7 @@ E_100611fc:
         t4 = xi_ld32(self + (124));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (92))))(t3, t4);
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t4));
         t7 = (*out_edx);
         d8 = (double)xi_ldf32(self + (124));
         if (d8 != (double)(XI_GLOBAL(float, 0x103295d8u)))
@@ -76,7 +76,7 @@ E_1006121e:
             t9 = (YmSchedulerTask_GetCaster_a(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
             t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
-            t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (80))))(t9, 2u);
+            t11 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (80))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t9), 2u);
             t12 = (*out_edx);
             eax = t11;
             edx = t12;

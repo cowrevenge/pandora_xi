@@ -11,7 +11,7 @@ uint32_t t1;
     t1 = arg1 + arg2 * 4u;
     *out_eax = arg2;
     *out_edx = t1;
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100286b0u)(t1, 3u);
+    t2 = pnx_gcall(0x100286b0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), 3u);
     t3 = in_edx;
     *out_edx = t3;
     return t2;

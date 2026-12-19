@@ -67,7 +67,7 @@ E_10204c7c:
                 t10 = (*out_edx);
                 *out_edx = t10;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-                t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0x13u);
+                t11 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0x13u);
                 t12 = (*out_edx);
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
                 (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t11, 2u, eax, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);

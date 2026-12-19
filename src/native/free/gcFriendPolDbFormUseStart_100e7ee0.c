@@ -59,7 +59,7 @@ E_100e7f0e:
     xi_st32(XI_PTR(unsigned char *, eax) + (1520), (uint32_t)(1u));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     xi_st32(pnx_sp0 + (-552), xi_ld32(pnx_sp0 + (-512)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ff10u)(0x14u, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u, 0u);
+    pnx_gcall(0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 0x14u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-512))), 0x200u, 0u);
     t1 = (*out_ecx);
     ecx = t1;
 E_100e7f2b:

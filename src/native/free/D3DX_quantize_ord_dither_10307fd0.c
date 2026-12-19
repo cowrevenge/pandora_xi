@@ -77,7 +77,7 @@ E_1030800a:
         *out_edx = edx;
         t3 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-56)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102f595eu)(t3, loc_10, in_edi);
+        pnx_gcall(0x102f595eu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(in_edi));
         t4 = (*out_edx);
         t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (48));
         arg_0x4 = (uint32_t)(0u);

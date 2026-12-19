@@ -66,7 +66,7 @@ L_1022d573: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10086fd0u)(eax);
+    t4 = pnx_gcall(0x10086fd0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((uint16_t)t4 == 0u)

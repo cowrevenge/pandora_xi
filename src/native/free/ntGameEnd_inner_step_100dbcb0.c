@@ -42,10 +42,10 @@ L_100dbce3: ;
         t1 = xi_ld32(XI_PTR(unsigned char *, eax + esi * 4u));
         *out_eax = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(edi))(ecx, t1, 0x1388u);
+        t2 = pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t1), 0x1388u);
         t3 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (XI_GLOBAL(uint32_t, 0x10492db4u))));
         *out_edx = t3;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebx))((XI_GLOBAL(uint32_t, 0x10492db4u)), t3);
+        pnx_gcall((uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10492db4u))), (uint32_t)(uintptr_t)(t3));
         t4 = (*out_edx);
         if ((int32_t)(esi + 1u) < (int32_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492db4u))) + (12000)))
         {

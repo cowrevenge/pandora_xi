@@ -10,10 +10,10 @@ void CTkMenuMng_fn_10126700(uint32_t param_1, uint32_t param_2, uint32_t param_3
     int iVar1;
     uint32_t piVar2;
     if (param_2 == (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10126480u)(param_3);
+        pnx_gcall(0x10126480u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_3));
         return;
       }
-      piVar2 = (uint32_t)((uint32_t (*)(void))(uintptr_t)0x101263b0u)();
+      piVar2 = (uint32_t)pnx_gcall(0x101263b0u, 0x0u, 0u, 0u, 0u, 0u);
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_2) + (0));
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) == param_2) {
         xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(piVar2));

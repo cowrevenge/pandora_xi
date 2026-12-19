@@ -24,7 +24,7 @@ uint32_t eax;
     xi_st8(XI_PTR(unsigned char *, t1) + (116), (uint8_t)((uint8_t)(t2 | 1u)));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = (in_edx & 0xffffff00u) | t2 | 1u;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (76))))((uint32_t)(uintptr_t)(xi_ld32(self + (0))), (uint32_t)(uintptr_t)(self), (in_edx & 0xffffff00u) | t2 | 1u); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (76))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (0)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((in_edx & 0xffffff00u) | t2 | 1u))); return;
 L_1013166c: ;
     t3 = (XI_GLOBAL(uint32_t, 0x1057876cu));
     xi_st8(XI_PTR(unsigned char *, t3) + (116), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t3) + (116)) & 0xfeu));

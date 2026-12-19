@@ -85,7 +85,7 @@ E_10014047:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10010370u)();
+    t11 = pnx_gcall(0x10010370u, 0x0u, 0u, 0u, 0u, 0u);
     t12 = machine_edx;
     *out_edx = t12;
     t13 = (menu_keytops3_fn_10239480(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10668fd8u))), 2u), 0u);
@@ -99,7 +99,7 @@ E_10014047:
     t19 = in_ecx;
     t20 = machine_edx;
     *out_edx = t20;
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10093720u)();
+    t21 = pnx_gcall(0x10093720u, 0x0u, 0u, 0u, 0u, 0u);
     t22 = machine_edx;
     if ((uint8_t)t21 != 0u)
     {

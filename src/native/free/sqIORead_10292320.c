@@ -77,7 +77,7 @@ L_10292381: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292150u)(arg1, arg2, arg3);
+            pnx_gcall(0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3));
             t10 = (*out_ecx);
             t11 = (*out_edx);
             ecx = t10;

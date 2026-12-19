@@ -95,7 +95,7 @@ E_101be5f1:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290f8u)))(0u);   /* kernel32.dll!Sleep */
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290f8u)), 0x10u, 0u, 0u, 0u, 1u, 0u);   /* kernel32.dll!Sleep */
     t6 = in_ecx;
     t7 = in_edx;
     eax = t5;

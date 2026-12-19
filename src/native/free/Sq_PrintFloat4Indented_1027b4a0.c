@@ -28,7 +28,7 @@ double d3;
 E_1027b4a0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a0d0u)(arg3);
+    pnx_gcall(0x1028a0d0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg3));
     t1 = in_ecx;
     t2 = machine_edx;
     ecx = t1;

@@ -208,7 +208,7 @@ E_101ce81b:
     t22 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_third_actor_model((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t22) + (0));
         t23 = xi_ld32(XI_PTR(unsigned char *, t22) + (0));
-        t24 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (484))))(t22);
+        t24 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (484))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t22));
         t25 = (*out_edx);
         if ((uint8_t)t24 == 0u)
         {

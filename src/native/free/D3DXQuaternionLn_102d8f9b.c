@@ -6,6 +6,6 @@ uint32_t D3DXQuaternionLn(uint32_t eax, uint32_t edx)
 {
 /* 0x102d8f9b: jmp dword ptr [0x103cc4ec] - read the slot the loader filled, jump there and let
        it return for us. No register is edited on the way out, so eax and edx are what it left. */
-    ((uint32_t (*)(void))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4ecu))))();
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4ecu))), 0x10u, 0u, 0u, 0u, 0u);
     return 0u;
 }

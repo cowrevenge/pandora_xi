@@ -98,7 +98,7 @@ E_10244693:
     *out_ecx = t5;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000d230u)(t8, t7, t2, t1, in_edi, in_esi, in_ebp, in_ebx);
+    t9 = pnx_gcall(0x1000d230u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t3) + (8), (uint32_t)(t9));

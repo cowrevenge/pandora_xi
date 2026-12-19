@@ -173,23 +173,23 @@ E_10124c09:
         *out_edx = t4;
         t5 = (XI_GLOBAL(uint32_t, 0x103d3c64u));
         xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293e4u)))(t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));   /* user32.dll!GetWindowRect */
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293e4u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));   /* user32.dll!GetWindowRect */
         t7 = (*out_ecx);
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-52), (uint32_t)(0x20u));
         *out_ecx = t7;
         *out_edx = t8;
         t9 = (XI_GLOBAL(uint32_t, 0x103293a0u));
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)(t9))(0x20u);   /* user32.dll!GetSystemMetrics */
+        t10 = pnx_gcall((uint32_t)(uintptr_t)(t9), 0x10u, 0u, 0u, 0u, 1u, 0x20u);   /* user32.dll!GetSystemMetrics */
         t11 = (*out_ecx);
         t12 = (*out_edx);
         xi_st32(pnx_sp0 + (-52), (uint32_t)(0x21u));
         *out_edx = t12;
-        t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t9))(t11, 0x21u);
+        t13 = pnx_gcall((uint32_t)(uintptr_t)(t9), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), 0x21u);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         xi_st32(pnx_sp0 + (-52), (uint32_t)(4u));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t9))(t14, 4u);
+        pnx_gcall((uint32_t)(uintptr_t)(t9), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t14), 4u);
         if ((XI_GLOBAL(uint32_t, 0x10456a7cu)) != 3u)
         {
             ebp = t13;

@@ -275,7 +275,7 @@ L_1028d071: ;
                         *out_ecx = t51;
                         *out_edx = t52;
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (0)));
-                        t54 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279f60u)(arg1, t53, t52, in_edi, in_esi, in_ebp, in_ebx);
+                        t54 = pnx_gcall(0x10279f60u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t53), (uint32_t)(uintptr_t)(t52), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
                         t55 = (*out_ecx);
                         t56 = (*out_edx);
                         *out_ecx = t55;

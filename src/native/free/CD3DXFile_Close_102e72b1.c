@@ -26,7 +26,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329250u)))(eax);   /* kernel32.dll!UnmapViewOfFile */
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329250u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* kernel32.dll!UnmapViewOfFile */
         t1 = (*out_ecx);
         t2 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(0u));
@@ -44,7 +44,7 @@ uint32_t eax;
         edi = (XI_GLOBAL(uint32_t, 0x10329104u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, eax);
+        pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         xi_st32(self + (4), (uint32_t)(0xffffffffu));
@@ -55,7 +55,7 @@ uint32_t eax;
     {
         eax = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, eax);
+        pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
         xi_st32(self + (0), (uint32_t)(0xffffffffu));
     }
     return 0u;

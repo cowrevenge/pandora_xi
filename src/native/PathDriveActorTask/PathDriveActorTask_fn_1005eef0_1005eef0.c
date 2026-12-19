@@ -503,7 +503,7 @@ E_1005f041:
     t20 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t20) + (0));
     t21 = xi_ld32(XI_PTR(unsigned char *, t20) + (0));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (444))))(t20);
+    t22 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t20));
     t23 = (*out_edx);
     d24 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-48)) + (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (0)));
     xi_stf32(pnx_sp0 + (-48), (float)((float)(double)(float)d24));

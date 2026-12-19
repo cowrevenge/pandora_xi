@@ -49,7 +49,7 @@ uint32_t eax;
     t6 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t6) + (0));
         t7 = xi_ld32(XI_PTR(unsigned char *, t6) + (0));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (356))))(t6);
+        t8 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (356))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t6));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;

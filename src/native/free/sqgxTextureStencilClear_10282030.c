@@ -8,7 +8,7 @@ void sqgxTextureStencilClear(uint32_t param_1, uint32_t in_eax, uint32_t *out_ec
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (144))))(in_eax, 0u, 0u, 4u, 0u, 0u, (*out_edx));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (144))), 0x10u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(in_eax), 0u, 0u, 4u, 0u, 0u, (uint32_t)(uintptr_t)((*out_edx)));
       return;
 /* COW_LIFTED END */
 }

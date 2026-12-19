@@ -14,7 +14,7 @@ uint32_t eax;
     *out_eax = arg8;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x1au, arg8, 0u);
+    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1au, (uint32_t)(uintptr_t)(arg8), 0u);
     t2 = (*out_ecx);
     if (t1 == 0u)
     {
@@ -31,7 +31,7 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(arg6));
     xi_st32(XI_PTR(unsigned char *, eax) + (24), (uint32_t)(arg7));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(eax, 0x1cu, 0u);
+    pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
     return 0u;
 L_1007812c: ;
     return 0xffffffffu;

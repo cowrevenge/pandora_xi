@@ -45,7 +45,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0xc4u, 0u, 0u);
+    t4 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xc4u, 0u, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)
@@ -75,7 +75,7 @@ L_100e962a: ;
     xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)((uint16_t)((uint8_t)(arg7 << 4u ^ (arg6 & 0xff0fu)) | (arg8 << 8u >> 8u | 0xf0u) << 8u)));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(eax, 0x1cu, 0u);
+    t11 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
     if ((uint8_t)arg4 == 0u)
     {
         eax = t11;

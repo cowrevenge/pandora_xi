@@ -150,7 +150,7 @@ unsigned af;
     *out_ecx = t16;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-260)));
-    t17 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9780u)(t16, t15, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u), 0x80808080u, xi_ld32(pnx_sp0 + (-280)), xi_ld32(pnx_sp0 + (-276)), xi_ld32(pnx_sp0 + (-272)), xi_ld32(pnx_sp0 + (-268)), xi_ld32(pnx_sp0 + (-264))));
+    t17 = (uint32_t)(uintptr_t)(pnx_gcall(0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u)), 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-280))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-276))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-272))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-268))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-264)))));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     *out_ecx = t18;

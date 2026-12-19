@@ -17,6 +17,6 @@ uint32_t t1;
     *out_eax = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
     t2 = CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, (*out_ecx)), t1, arg17, t1, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10162140u)(arg1, arg6, t2);
+    pnx_gcall(0x10162140u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(t2));
     return;
 }

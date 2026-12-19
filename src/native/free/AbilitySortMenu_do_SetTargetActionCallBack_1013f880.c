@@ -81,7 +81,7 @@ E_1013f8a4:
     t9 = (*out_edx);
     *out_edx = t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0xbu);
+    t10 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0xbu);
     t11 = (*out_edx);
     *out_edx = t11;
     t12 = (XI_GLOBAL(uint32_t, 0x1057847cu));
@@ -91,7 +91,7 @@ E_1013f8a4:
     t15 = (*out_edx);
     *out_edx = t15;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2eu);
+    t16 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2eu);
     t17 = (*out_edx);
     *out_edx = t17;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));

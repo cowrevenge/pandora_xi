@@ -40,7 +40,7 @@ uint32_t eax;
         xi_st16(self + (30), (uint16_t)((uint16_t)eax));
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x101f66b0u)();
+    pnx_gcall(0x101f66b0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (8)) == 0u)
@@ -69,7 +69,7 @@ uint32_t eax;
         *out_eax = t5;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101f6720u)(t5);
+        t6 = pnx_gcall(0x101f6720u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
         t7 = machine_edx;
         eax = t6;
         edx = t7;

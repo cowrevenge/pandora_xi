@@ -130,7 +130,7 @@ L_1024188d: ;
                         *out_edx = xi_ld32(self + (0));
                         t14 = xi_ld32(self + (0));
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t15 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (24))))((uint32_t)(uintptr_t)(self), 8u, 0u));
+    t15 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 8u, 0u));
                         t16 = (*out_edx);
                         eax = t15;
                         edx = t16;

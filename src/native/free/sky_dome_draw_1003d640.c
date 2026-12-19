@@ -320,7 +320,7 @@ E_1003d88d:
             xi_st32(XI_PTR(unsigned char *, eax) + (28), (uint32_t)(t54));
             *out_edx = t54;
             xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-            ((uint32_t (*)(void))(uintptr_t)0x100441a0u)();
+            pnx_gcall(0x100441a0u, 0x0u, 0u, 0u, 0u, 0u);
             t55 = (*out_edx);
             if ((int32_t)(XI_GLOBAL(uint32_t, 0x1065cb08u)) <= 20)
             {

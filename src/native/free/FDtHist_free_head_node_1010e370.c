@@ -81,7 +81,7 @@ E_1010e39f:
     {
 E_1010e3a6:
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)((uint32_t)(uintptr_t)(self));
+        pnx_gcall(0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     }
 E_1010e3af:
     *out_esi = in_esi;

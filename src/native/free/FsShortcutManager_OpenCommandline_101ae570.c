@@ -96,7 +96,7 @@ E_101ae595:
     t13 = (XI_GLOBAL(uint32_t, 0x10662d40u));
     t14 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (1020), xi_ld32(pnx_sp0 + (-1024)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (36))))(t13, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)));
+    t15 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024))));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     *out_edx = t17;

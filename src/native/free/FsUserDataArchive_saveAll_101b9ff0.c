@@ -23,7 +23,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t1 = ((uint32_t (*)(void))(uintptr_t)0x101b9a10u)();
+            t1 = pnx_gcall(0x101b9a10u, 0x0u, 0u, 0u, 0u, 0u);
             t2 = machine_edx;
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (288)) == 0u) goto L_101ba024;
             eax = t1;
@@ -33,7 +33,7 @@ L_101ba013: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t3 = ((uint32_t (*)(void))(uintptr_t)0x101b9a10u)();
+            t3 = pnx_gcall(0x101b9a10u, 0x0u, 0u, 0u, 0u, 0u);
             t4 = machine_edx;
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (288)) != 0u)
             {

@@ -239,7 +239,7 @@ E_101f0122:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     *out_eax = arg2;
     *out_edx = esi + 0x1b4u;
-    t26 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662f60u))))(t25, arg2, esi + 0x1b4u, t24);
+    t26 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662f60u))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t25), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(esi + 0x1b4u), (uint32_t)(uintptr_t)(t24));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     if ((uint8_t)t26 != 0u)

@@ -36,7 +36,7 @@ uint32_t eax;
     t2 = (config_get_value(3u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (60))))((uint32_t)(uintptr_t)(self), t2);
+    t4 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (60))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t2));
     t5 = (*out_edx);
     if ((self->field_0xf0ec) != 0u)
     {

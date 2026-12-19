@@ -32,12 +32,12 @@ E_1026509d:
     }
 E_102650a4:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(edi);   /* kernel32.dll!EnterCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));   /* kernel32.dll!EnterCriticalSection */
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) + xi_ld32(XI_PTR(unsigned char *, arg1) + (44)) - xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
     *out_edx = arg2;
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(edi);   /* kernel32.dll!LeaveCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));   /* kernel32.dll!LeaveCriticalSection */
     t3 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

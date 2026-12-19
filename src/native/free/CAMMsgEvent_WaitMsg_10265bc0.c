@@ -71,7 +71,7 @@ E_10265bdc:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-48)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)))();   /* winmm.dll!timeGetTime */
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;
@@ -98,7 +98,7 @@ E_10265bec:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, 1u, (uint32_t)(uintptr_t)(self), 0u, esi, 0x40u));
+    t4 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ecx), 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(esi), 0x40u));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -116,7 +116,7 @@ E_10265bfb:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293e8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), 0u, 0u, 0u, 0u);   /* user32.dll!PeekMessageA */
+    t7 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293e8u)), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), 0u, 0u, 0u, 0u);   /* user32.dll!PeekMessageA */
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -138,7 +138,7 @@ E_10265c13:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t10 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)))();   /* winmm.dll!timeGetTime */
+        t10 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;

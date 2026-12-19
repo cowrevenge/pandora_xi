@@ -70,7 +70,7 @@ L_10278c64: ;
         *out_edx = edx;
         t9 = xi_ld32(XI_PTR(unsigned char *, edi) + (156));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028f450u)(ebp, t8, in_ebp);
+        t10 = pnx_gcall(0x1028f450u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(in_ebp));
         t11 = machine_edx;
         xi_st8(XI_PTR(unsigned char *, t10) + (29), (uint8_t)(0xffu));
         xi_st8(XI_PTR(unsigned char *, t10) + (28), (uint8_t)(0xffu));

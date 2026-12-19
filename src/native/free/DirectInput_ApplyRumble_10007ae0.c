@@ -374,7 +374,7 @@ E_10007c5c:
     *out_eax = (XI_GLOBAL(uint32_t, 0x10455c28u));
     t35 = (XI_GLOBAL(uint32_t, 0x10455c28u));
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-80)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t35) + (0))) + (24))))(xi_ld32(XI_PTR(unsigned char *, t35) + (0)), t35, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)), 0x20000140u);
+    t36 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t35) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t35) + (0))), (uint32_t)(uintptr_t)(t35), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))), 0x20000140u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

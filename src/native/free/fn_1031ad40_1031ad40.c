@@ -39,7 +39,7 @@ E_1031ad4d:
     *out_edx = edx;
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xin0 * log2(x1)));
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031ad5eu)(eax, ecx, edx);
+    return pnx_gcall(0x1031ad5eu, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 0u);
 L_1031ad96: ;
 E_1031ad96:
     *out_ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff00ffu) | (uint32_t)(uint8_t)((uint32_t)(uintptr_t)(self) >> 8u) << 8u);

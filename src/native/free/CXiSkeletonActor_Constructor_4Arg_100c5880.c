@@ -234,7 +234,7 @@ E_100c5996:
     edx = t35;
 E_100c59a2:
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x10093db0u)();
+    pnx_gcall(0x10093db0u, 0x0u, 0u, 0u, 0u, 0u);
 E_100c59a7:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

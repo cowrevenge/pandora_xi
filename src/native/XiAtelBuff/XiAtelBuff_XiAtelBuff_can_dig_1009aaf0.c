@@ -9,7 +9,7 @@ void XiAtelBuff_XiAtelBuff_can_dig(uint32_t param_1, uint32_t in_eax, uint32_t i
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint8_t bVar2;
-    cVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(255u);
+    cVar1 = pnx_gcall(0x100956a0u, 0x0u, 0u, 0u, 0u, 1u, 255u);
       if (cVar1 != '\0') {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }

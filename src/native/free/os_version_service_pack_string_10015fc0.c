@@ -43,7 +43,7 @@ E_10015fc0:
     xi_st32(pnx_sp0 + (-148), (uint32_t)(0x94u));
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148))));
     xi_st32(pnx_sp0 + (-168), xi_ld32(pnx_sp0 + (-156)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)))((uint32_t)(uintptr_t)(pnx_sp0 + (-148)));   /* kernel32.dll!GetVersionExA */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-148))));   /* kernel32.dll!GetVersionExA */
     if (xi_ld32(pnx_sp0 + (-132)) != 1u)
     {
         eax = xi_ld32(pnx_sp0 + (-132));

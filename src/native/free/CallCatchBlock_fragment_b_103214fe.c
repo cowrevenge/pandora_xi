@@ -7,7 +7,7 @@ uint32_t CallCatchBlock_fragment_b(uint32_t ebp, uint32_t in_eax, uint32_t *out_
 *out_esi = xi_ld32(XI_PTR(unsigned char *, ebp) + (12));
     *out_edi = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
     /* Tail call to 0x10321504 - use cdecl since it's a plain jump/call with no specific convention indicated */
-    ((uint32_t (*)(void))(uintptr_t)0x10321504u)();
+    pnx_gcall(0x10321504u, 0x0u, 0u, 0u, 0u, 0u);
     return in_eax;
     return 0u;
 }

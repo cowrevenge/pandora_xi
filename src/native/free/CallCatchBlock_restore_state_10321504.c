@@ -100,7 +100,7 @@ E_10321543:
 E_10321548:
                         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-                        ((uint32_t (*)(uint32_t))(uintptr_t)0x10321740u)(in_edi);
+                        pnx_gcall(0x10321740u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 1u, (uint32_t)(uintptr_t)(in_edi));
                         loc_4 = eax;
 E_1032154f: ;
                     }

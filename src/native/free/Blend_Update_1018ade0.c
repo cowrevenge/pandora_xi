@@ -91,7 +91,7 @@ E_1018ae1b:
             t7 = (*out_ecx);
             t8 = (*out_edx);
             *out_edx = t8;
-            t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(edi);
+            t9 = pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
             t10 = (*out_edx);
             xi_st32(self + (8), (uint32_t)(0u));
             eax = t9;

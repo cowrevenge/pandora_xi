@@ -36,7 +36,7 @@ L_100eb0cd: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+    t4 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 - xi_ld32(XI_PTR(unsigned char *, esi) + (1028)) >= 5u)
@@ -49,11 +49,11 @@ L_100eb0cd: ;
 L_100eb0e5: ;
     if ((uint8_t)arg1 != 0u) goto L_100eb0f3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x100eb100u)();
+    pnx_gcall(0x100eb100u, 0x0u, 0u, 0u, 0u, 0u);
     return 0u;
 L_100eb0f3: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x100eb130u)();
+    pnx_gcall(0x100eb130u, 0x0u, 0u, 0u, 0u, 0u);
     return 0u;
     return 0u;
 }

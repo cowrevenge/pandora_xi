@@ -40,7 +40,7 @@ E_1027cb4f:
     t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (100));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(arg3))(t1);
+    pnx_gcall((uint32_t)(uintptr_t)(arg3), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     ecx = t2;

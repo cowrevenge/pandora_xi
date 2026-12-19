@@ -8,7 +8,7 @@ uint32_t eax;
     uint32_t edx;
 
     /* Original pushes 1, then size, then calls __nh_malloc(size, 1) as cdecl. */
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10312fe8u)(size, 1u);
+    pnx_gcall(0x10312fe8u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(size), 1u);
 
     /* The original leaves eax and edx exactly as the callee left them. */
     eax = in_eax;

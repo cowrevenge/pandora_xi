@@ -258,7 +258,7 @@ E_1020a1b9:
             t33 = (*out_edx);
             *out_ecx = t32;
             *out_edx = t33;
-            t34 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101039e0u)(0x80808080u);
+            t34 = pnx_gcall(0x101039e0u, 0x0u, 0u, 0u, 0u, 1u, 0x80808080u);
             t35 = (*out_ecx);
             t36 = (*out_edx);
             *out_edx = t36;

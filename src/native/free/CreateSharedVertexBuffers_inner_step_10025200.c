@@ -13,7 +13,7 @@ void CreateSharedVertexBuffers_inner_step(uint32_t in_eax, uint32_t *out_ecx, ui
       XI_GLOBAL(uint32_t, 0x10456e70u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10456d58u)));
 ;
       if ((XI_GLOBAL(uint32_t, 0x10456d58u)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d58u)) + (0))) + (4))))(in_eax);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d58u)) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_eax));
       }
       return;
 /* COW_LIFTED END */

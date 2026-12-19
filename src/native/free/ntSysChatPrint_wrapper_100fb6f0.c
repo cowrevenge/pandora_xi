@@ -15,7 +15,7 @@ void ntSysChatPrint_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_af, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, in_edx);
+    iVar1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, (uint32_t)(uintptr_t)(in_edx));
       if (iVar1 != 0) {
         ntSysChatPrint(0u, 0x29, 0, 0, 0, 0, 0x1034f7e0u, in_af, in_cf, in_df, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       }

@@ -53,7 +53,7 @@ E_10210720:
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (84))) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))))((uint32_t)(uintptr_t)(xi_ld32(self + (84))));
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (84)))));
     t3 = (*out_edx);
     *out_edx = t3;
     t4 = (CTkItemCtrl_CTkItemCtrl_Close(0u, XI_CAST(struct CTkItemCtrl *, (XI_GLOBAL(uint32_t, 0x10578200u))), 0xffffffffu, eax, edx, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);

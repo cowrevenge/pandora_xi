@@ -106,7 +106,7 @@ L_101a66c4: ;
                     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x6b4u));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-                    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x6b4u, xi_ld32(pnx_sp0 + (-20)), loc_10);
+                    t11 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x6b4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(loc_10));
                     t12 = (*out_edx);
                     if (t11 == 0u)
                     {

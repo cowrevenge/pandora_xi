@@ -10,7 +10,7 @@ void CTkInputCtrl_Loop_step_GetFlag82_step_ReleaseSlotD0(uint32_t *param_1, uint
     uint32_t uVar1;
     if (((param_2 != 0) && (((*(uint32_t *)((char *)(param_1) + 312u)) >> 0x1a & 1) == param_2)) &&
          (param_3 != ((*(uint32_t *)((char *)(param_1) + 312u)) >> 0x16 & 0xf))) {
-        ((uint32_t (*)(void))(uintptr_t)0x100926c0u)();
+        pnx_gcall(0x100926c0u, 0x0u, 0u, 0u, 0u, 0u);
       }
     uVar1 = (uint32_t)(uintptr_t)((param_2 << 0x1a ^ (*(uint32_t *)((char *)(param_1) + 312u))) & 0x4000000 ^ (*(uint32_t *)((char *)(param_1) + 312u)));
       uVar1 = (param_3 << 0x16 ^ uVar1) & 0x3c00000 ^ uVar1;

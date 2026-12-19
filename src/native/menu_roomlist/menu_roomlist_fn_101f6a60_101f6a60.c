@@ -77,7 +77,7 @@ uint32_t eax;
 E_101f6a60:
     t1 = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (self->field_0x46);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (84))))((uint32_t)(uintptr_t)(self), t1);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (84))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1));
     if ((self->field_0x20) != 0u) goto L_101f6aba;
 E_101f6a78:
     if ((self->field_0x3c) == 0u) goto L_101f6c5c;

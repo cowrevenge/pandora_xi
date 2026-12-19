@@ -141,7 +141,7 @@ E_10303ecb:
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (0))) + (20), (uint32_t)(0x72u));
         t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (0))) + (4))))(ecx, t4, 0xffffffffu);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t4), 0xffffffffu);
         eax = 0u;
     }
 L_10303f02: ;

@@ -11,7 +11,7 @@ double d2;
     uint32_t t3;
     double x0;
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123970u)(arg1, arg2);
+    pnx_gcall(0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(arg1), 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
     t1 = (*out_ecx);
     d2 = xi_fpop(pnx_st, pnx_top);
     t3 = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (0));

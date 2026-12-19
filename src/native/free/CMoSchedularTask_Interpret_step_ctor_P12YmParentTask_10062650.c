@@ -80,7 +80,7 @@ E_1006269f:
             t13 = XiActor_AddLockStatus(XI_CAST(uint32_t *, t11), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
             t14 = (*out_edx);
     t15 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t15) + (0))) + (352))))(t15);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t15) + (0))) + (352))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t15));
         }
     }
 E_100626be:

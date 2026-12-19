@@ -26,7 +26,7 @@ void png_destroy_struct_2(unsigned char *self, uint32_t arg1, uint32_t arg2, uin
             xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
             xi_st32(pnx_sp0 + (-620), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-612))));
             xi_st32(pnx_sp0 + (604), xi_ld32(pnx_sp0 + (-616)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)(arg2))((uint32_t)(uintptr_t)(pnx_sp0 + (-612)));
+            pnx_gcall((uint32_t)(uintptr_t)(arg2), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-612))));
         }
     }
     return;

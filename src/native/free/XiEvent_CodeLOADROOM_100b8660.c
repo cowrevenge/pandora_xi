@@ -76,7 +76,7 @@ E_100b86a2:
     t4 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc680u)(2u, t4);
+    t7 = pnx_gcall(0x100fc680u, 0x0u, 0u, 0u, 0u, 2u, 2u, (uint32_t)(uintptr_t)(t4));
     if ((uint8_t)t7 != 1u) goto L_100b86ce;
 E_100b86c4:
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));

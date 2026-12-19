@@ -16,7 +16,7 @@ void YkWndPasswd_OnDrawPrimitive(uint32_t *param_1, uint32_t param_2, uint32_t p
     uVar1 = XiTextInputContext_getDisplayString(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_esi, &pnx_callee_eax, &pnx_callee_esi);
       uVar2 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_esi, &pnx_callee_eax, &pnx_callee_esi);
       if ((*(uint32_t *)((char *)(param_1) + 56u)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c60e0u)(uVar1, uVar2, (int)(short)param_2, (int)(short)param_3, 200, 1);
+        pnx_gcall(0x101c60e0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 56u))), (uint32_t)(uintptr_t)((*out_edx)), 6u, (uint32_t)(uintptr_t)(uVar1), (uint32_t)(uintptr_t)(uVar2), (uint32_t)(uintptr_t)((int)(short)param_2), (uint32_t)(uintptr_t)((int)(short)param_3), 200u, 1u);
       }
       return;
 /* COW_LIFTED END */

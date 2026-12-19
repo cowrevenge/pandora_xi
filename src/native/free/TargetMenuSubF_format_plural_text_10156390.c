@@ -53,7 +53,7 @@ L_101563d2: ;
     t11 = xi_ld32(self + (20));
     t12 = xi_ld32(self + (16));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10155aa0u)(t12, t11, t10, 1u, arg1, arg2, arg3, t9, t8, in_ebx, in_edi);
+    pnx_gcall(0x10155aa0u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), 1u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi));
     t13 = xi_ld32(self + (32));
     t14 = xi_ld32(self + (36));
     t15 = xi_ld32(self + (48));

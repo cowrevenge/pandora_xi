@@ -179,7 +179,7 @@ L_1031cb77: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329228u)))(esi, loc_8 << 0xcu, 0x1000u, 4u);   /* kernel32.dll!VirtualAlloc */
+    t11 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329228u)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_8 << 0xcu), 0x1000u, 4u);   /* kernel32.dll!VirtualAlloc */
     t12 = in_ecx;
     t13 = in_edx;
     if (t11 != esi)

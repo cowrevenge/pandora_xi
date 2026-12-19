@@ -57,7 +57,7 @@ E_10316400:
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-76)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (104))))(t4);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (104))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(0u));
     if (1u)
     {

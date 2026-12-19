@@ -27,7 +27,7 @@ uint32_t t1;
     { /* movaps xmmword ptr [ebp - 0x30], xmm1 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); pnx_st128(A, pnx_xmm[1]); }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-128), xi_ld32(pnx_sp0 + (-96)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10309be0u)(xi_ld32(pnx_sp0 + (-112)), xi_ld32(pnx_sp0 + (-108)), xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)));
+    pnx_gcall(0x10309be0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-112))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-108))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-104))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))));
     t1 = (*out_edx);
     { /* shufps xmm0, xmm0, 0x50 */ pnx_xmm[0] = sse_shufps(pnx_xmm[0], pnx_xmm[0], 80); }
     { /* movaps xmm1, xmmword ptr [ebp - 0x30] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); pnx_xmm[1] = pnx_ld128(A); }

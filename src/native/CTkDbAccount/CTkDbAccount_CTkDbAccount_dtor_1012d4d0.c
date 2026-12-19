@@ -54,7 +54,7 @@ E_1012d4e6:
         *out_edx = in_edx;
         t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))(ecx, 1u);
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t4 = (*out_edx);
         self->field_0x138 = (void *)(uintptr_t)(0u);
 ;
@@ -70,7 +70,7 @@ E_1012d4fd:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (12))))(ecx, 1u);
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (12))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t7 = (*out_edx);
         self->field_0x13c = (void *)(uintptr_t)(0u);
 ;
@@ -86,7 +86,7 @@ E_1012d514:
         *out_edx = edx;
         t8 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (12))))(ecx, 1u);
+        t9 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (12))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t10 = (*out_edx);
         self->field_0x140 = (void *)(uintptr_t)(0u);
 ;
@@ -102,7 +102,7 @@ E_1012d52b:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         t11 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (12))))(ecx, 1u);
+        t12 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (12))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t13 = (*out_edx);
         self->field_0x144 = (void *)(uintptr_t)(0u);
 ;

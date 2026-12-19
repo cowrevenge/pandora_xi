@@ -38,13 +38,13 @@ E_100f51b0:
 E_100f51be:
         *out_eax = arg1 + 0xc48u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ff10u)(6u, arg1 + 0xc48u, 0x200u, 0u);
+        t1 = pnx_gcall(0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 6u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
         eax = t1;
 E_100f51d3:
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
         *out_edx = t2;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10310443u)(t2, arg1 + 0xe48u);
+        pnx_gcall(0x10310443u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
         t3 = (*out_edx);
         edx = t3;
 E_100f51e6: ;

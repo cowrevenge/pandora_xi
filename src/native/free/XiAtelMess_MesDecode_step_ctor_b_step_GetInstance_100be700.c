@@ -47,7 +47,7 @@ E_100be71d:
 E_100be735:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (1836))) + (8))))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x72cu)));
+    t4 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (1836))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x72cu))));
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t4));
     *out_ebx = in_ebx;
     *out_esi = in_esi;

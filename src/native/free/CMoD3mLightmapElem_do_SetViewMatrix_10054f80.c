@@ -10,7 +10,7 @@ void CMoD3mLightmapElem_do_SetViewMatrix(uint32_t param_1, uint32_t param_2, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (CMoDX_SetViewMatrix(in_ecx, in_eax, 0u, 0u, 0u), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10182700u)(param_1, param_2, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bb88u))) + (4)), 0x41200000);
+      pnx_gcall(0x10182700u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bb88u))) + (4))), 0x41200000u);
       return;
 /* COW_LIFTED END */
 }

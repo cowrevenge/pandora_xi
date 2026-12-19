@@ -18,7 +18,7 @@ uint32_t ebx;
     uint32_t t3;
     uint32_t t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (4))) + (0))))(xi_ld32(XI_PTR(unsigned char *, in_eax) + (4)), in_eax, 1u, 0x400u);
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (4))) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (4))), (uint32_t)(uintptr_t)(in_eax), 1u, 0x400u);
     t2 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) << 9u) - 0x200u);
     ebx = t2;
     esi = 0x10349450u;

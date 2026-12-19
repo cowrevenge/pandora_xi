@@ -878,7 +878,7 @@ L_100bc5d7: ;
     return;
 L_100bc5df: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b7af0u)();
+    pnx_gcall(0x100b7af0u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u);
     return;
 L_100bc5e7: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

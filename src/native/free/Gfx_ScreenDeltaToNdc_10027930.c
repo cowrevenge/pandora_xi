@@ -18,7 +18,7 @@ double d5;
     t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (164))))(xi_ld32(XI_PTR(unsigned char *, t1) + (0)), t1, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (164))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-24))));
     t2 = xi_ld32(pnx_sp0 + (-16)) >> 1u;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t2));
     t3 = xi_ld32(pnx_sp0 + (-12)) >> 1u;

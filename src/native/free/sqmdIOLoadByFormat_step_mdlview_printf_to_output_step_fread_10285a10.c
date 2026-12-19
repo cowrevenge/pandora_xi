@@ -44,7 +44,7 @@ uint32_t eax;
         edx = t5;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292150u)(arg1 + 4u, 4u, 1u);
+        t6 = pnx_gcall(0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 + 4u), 4u, 1u);
         eax = t6;
     }
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) != 0x44u) goto L_10285a61;

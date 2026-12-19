@@ -46,7 +46,7 @@ E_100615f7:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t3 = (YmSchedulerTask_GetCaster_c(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (1052))))(t3);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (1052))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
     d4 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (120), (float)((float)d4));
     *out_esi = in_esi;
@@ -56,7 +56,7 @@ E_1006160f:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t5 = (YmSchedulerTask_GetCaster_c(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (1044))))(t5);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (1044))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
     d6 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (120), (float)((float)d6));
     *out_esi = in_esi;

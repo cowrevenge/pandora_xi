@@ -254,7 +254,7 @@ E_1015bec6:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     t53 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
-    t54 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t53) + (4))))(esi, in_edi, in_esi, in_ebp, in_ebx, arg1 + 8u);
+    t54 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t53) + (4))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(arg1 + 8u));
     t55 = (*out_ecx);
     t56 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (5320), (uint32_t)(t54));
@@ -334,7 +334,7 @@ E_1015bf4d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t38 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015d5f0u)(esi, arg2, in_edi, in_esi);
+    t38 = pnx_gcall(0x1015d5f0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t39 = (*out_ecx);
     t40 = (*out_edx);
     eax = t38;
@@ -423,7 +423,7 @@ E_1015bfb9:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015d630u)(esi, arg2, in_edi, in_esi);
+    t25 = pnx_gcall(0x1015d630u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t26 = (*out_ecx);
     t27 = (*out_edx);
     eax = t25;
@@ -499,7 +499,7 @@ E_1015c01a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015d700u)(esi, arg2, in_edi, in_esi);
+    t12 = pnx_gcall(0x1015d700u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     eax = t12;

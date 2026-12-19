@@ -21,7 +21,7 @@ uint32_t CTkItemData_LoadItemDataNow_NOICON_shared_step(unsigned char *self, uin
         const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, inner) + (0));
 
         /* call dword ptr [eax] with ecx = inner and one stack argument 1 */
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, vtable) + (0))))(inner, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, vtable) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(inner), 1u);
     }
 
     /* mov ecx, esi; pop esi */

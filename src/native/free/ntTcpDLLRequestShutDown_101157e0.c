@@ -13,7 +13,7 @@ uint32_t t1;
 L_101157f3: ;
     *out_eax = arg1 + 0x2f0d4u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1026cfc0u)(arg1 + 0x2f0d4u);
+    t1 = pnx_gcall(0x1026cfc0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x2f0d4u));
     if ((int32_t)t1 >= 0) goto L_1011580a;
     return 0u;
 L_1011580a: ;

@@ -210,7 +210,7 @@ E_10244d76:
     *out_eax = t12;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1023e4d0u)(t12, in_edi, in_esi);
+    t13 = pnx_gcall(0x1023e4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;

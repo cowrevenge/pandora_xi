@@ -17,7 +17,7 @@ const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329198u));
      * The target is an imported Windows API function (InterlockedIncrement),
      * therefore stdcall: callee pops one 4-byte argument.
      */
-    const uint32_t result = ((uint32_t (*)(uint32_t))(uintptr_t)target)(arg);
+    const uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
 
     /*
      * eax is returned from cow_fn.

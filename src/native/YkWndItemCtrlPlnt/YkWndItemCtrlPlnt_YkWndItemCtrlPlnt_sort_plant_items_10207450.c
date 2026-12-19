@@ -11,7 +11,7 @@ void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items(uint32_t param_1, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
-    ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (84))))();
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (84))), 0x10u, 0u, 0u, 0u, 0u);
       KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
       uVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, (*out_edx), &pnx_callee_ecx);
       xi_st16(XI_PTR(unsigned char *, param_1) + (10), (uint16_t)(uVar1));

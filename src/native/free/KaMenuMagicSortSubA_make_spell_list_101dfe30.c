@@ -240,7 +240,7 @@ E_101dff00:
     t18 = (YkWndListItem_Set(XI_CAST(unsigned char *, t15), 0u, 0xeu, t16, 0x80808080u, loc_10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
-    t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x28au);
+    t21 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x28au);
     xi_st32(XI_PTR(unsigned char *, t15) + (76), (uint32_t)(t21));
     xi_st32(XI_PTR(unsigned char *, t15) + (72), (uint32_t)(0xffffffffu));
     t22 = xi_ld32(self + (4)) + 1u;
@@ -250,7 +250,7 @@ E_101dff00:
     *out_eax = t23;
     *out_edx = t24 * 0x15u;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xe3u);
+    t25 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xe3u);
     t26 = (*out_edx);
     t27 = t23 + t24 * 0x54u;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-44)));
@@ -258,7 +258,7 @@ E_101dff00:
     t29 = (*out_ecx);
     t30 = (*out_edx);
     *out_edx = t30;
-    t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, 0x54u);
+    t31 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x54u);
     t32 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t27) + (76), (uint32_t)(t31));
     xi_st32(XI_PTR(unsigned char *, t27) + (72), (uint32_t)(0xfffffffeu));

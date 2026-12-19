@@ -282,14 +282,14 @@ E_100bdd33:
     xi_st32(pnx_sp0 + (-204), (uint32_t)(t33));
     *out_eax = t33;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-200)));
-    t34 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100bd9d0u)(t33);
+    t34 = pnx_gcall(0x100bd9d0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t33));
     t35 = (t34 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4)) + (uint16_t)xi_ld32(pnx_sp0 + (-174)) * 4u + 0xc64u));
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t35));
     *out_eax = t35;
     *out_edx = xi_ld32(self + (4));
     t36 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-204)));
-    t37 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100bd9d0u)(t35);
+    t37 = pnx_gcall(0x100bd9d0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t35));
     t38 = (*out_edx);
     if (t34 == 0u)
     {

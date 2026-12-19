@@ -81,7 +81,7 @@ L_10035b55: ;
     *out_eax = eax;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035fb0u)(t5);
+    t6 = pnx_gcall(0x10035fb0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
     t7 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10463930u) = (uint32_t)(0u);
 ;

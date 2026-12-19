@@ -43,7 +43,7 @@ E_102fc711:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-12)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x1030a5e0u)();
+    pnx_gcall(0x1030a5e0u, 0x0u, 0u, 0u, 0u, 0u);
     t1 = (*out_ecx);
     ecx = t1;
 E_102fc757:

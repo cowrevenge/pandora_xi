@@ -39,7 +39,7 @@ E_10140dfa:
         t1 = xi_ld32(self + (48));
         *out_edx = arg1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t1, arg1, t1);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         xi_st32(self + (44), (uint32_t)(0u));
@@ -53,7 +53,7 @@ E_10140e0f:
 E_10140e16:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(ecx);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
         t4 = (*out_edx);
         xi_st32(self + (52), (uint32_t)(0u));
         edx = t4;

@@ -8,7 +8,7 @@ void CBaseOutputPin_CompleteConnect(uint32_t param_1, uint32_t in_eax, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (56))))(xi_ld32(XI_PTR(unsigned char *, param_1) + (156)), param_1 + 4u * (uint32_t)(0x26));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (56))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (156))), (uint32_t)(uintptr_t)(param_1 + 4u * (uint32_t)(0x26)));
       return;
 /* COW_LIFTED END */
 }

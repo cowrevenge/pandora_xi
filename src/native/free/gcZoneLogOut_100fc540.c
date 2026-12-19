@@ -27,7 +27,7 @@ const uint32_t saved_esi = esi;
 
     /* 100fc54a..100fc550: push 1; push 1; push 0xb; call 0x100fc3c0 */
     /* callee is cdecl (caller pops), source-order args are 0xb, 1, 1 */
-    eax = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100FC3C0u)(0xBu, 1u, 1u);
+    eax = pnx_gcall(0x100FC3C0u, 0x0u, 0u, 0u, 0u, 3u, 0xBu, 1u, 1u);
     edx = (*out_edx);
 
     /* 100fc555: mov esi, eax */
@@ -59,7 +59,7 @@ const uint32_t saved_esi = esi;
     */
     xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) - (uint32_t)(4u)));
     arg_0x4 = (uint32_t)(2u);
-    (void)((uint32_t (*)(void))(uintptr_t)0x100FC180u)();
+    (void)pnx_gcall(0x100FC180u, 0x0u, 0u, 0u, 0u, 0u);
     edx = (*out_edx);
 
     /* 100fc56f..100fc574: push 0; push 0x1c; push esi; call 0x100ddd20 */

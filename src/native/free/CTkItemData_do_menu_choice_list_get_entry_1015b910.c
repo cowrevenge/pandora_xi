@@ -89,7 +89,7 @@ E_1015b946:
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (24))))(ecx, 1u);
+                pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
                 t6 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, esi) + (5388), (uint32_t)(0u));
                 edx = t6;

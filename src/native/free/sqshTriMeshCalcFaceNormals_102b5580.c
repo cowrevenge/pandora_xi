@@ -102,7 +102,7 @@ E_102b55ed:
     t5 = edi + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xcu;
     t6 = edi + xi_ld32(XI_PTR(unsigned char *, esi) + (-4)) * 0xcu;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b4250u)(ebx, t6, t5, t4);
+    pnx_gcall(0x102b4250u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4));
     if (ebp != 1u)
     {
         ebx = ebx + 0xcu;

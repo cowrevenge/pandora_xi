@@ -81,7 +81,7 @@ L_100e6a89: ;
     eax = t13;
     t14 = eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xa90u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e7b20u)(eax, t14);
+    pnx_gcall(0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t14));
     xi_st8(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb88u), (uint8_t)((uint8_t)arg1));
     t15 = xi_ld32(XI_PTR(unsigned char *, arg3) + (252));
     xi_st32(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb8cu), (uint32_t)(t15));

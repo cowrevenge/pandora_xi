@@ -86,7 +86,7 @@ uint32_t eax;
 E_10015ab0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a4u)))();   /* kernel32.dll!GetCurrentProcess */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a4u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetCurrentProcess */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -120,7 +120,7 @@ E_10015ad5:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a0u)))(eax, ecx);   /* kernel32.dll!SetPriorityClass */
+        t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a0u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx));   /* kernel32.dll!SetPriorityClass */
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -143,7 +143,7 @@ E_10015b00:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b8u)))(0u);   /* ole32.dll!CoInitialize */
+    t10 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b8u)), 0x10u, 0u, 0u, 0u, 1u, 0u);   /* ole32.dll!CoInitialize */
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = t10;
@@ -201,7 +201,7 @@ E_10015b39:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t22 = ((uint32_t (*)(void))(uintptr_t)0x100161b0u)();
+            t22 = pnx_gcall(0x100161b0u, 0x0u, 0u, 0u, 0u, 0u);
             t23 = (*out_ecx);
             t24 = (*out_edx);
             eax = t22;
@@ -243,7 +243,7 @@ E_10015b56:
         *out_edx = edx;
         t30 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t30) + (0))))(ecx, 1u);
+        t31 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t30) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t32 = (*out_ecx);
         t33 = (*out_edx);
         eax = t31;
@@ -255,7 +255,7 @@ E_10015b5c:
     }
 E_10015b66:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b4u)))();   /* ole32.dll!CoUninitialize */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b4u)), 0x10u, 0u, 0u, 0u, 0u);   /* ole32.dll!CoUninitialize */
 E_10015b6c:
     return 0u;
     return eax;

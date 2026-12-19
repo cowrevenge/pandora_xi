@@ -89,7 +89,7 @@ E_10320cca:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290e8u)))(arg1);   /* kernel32.dll!GetFileType */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290e8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));   /* kernel32.dll!GetFileType */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -107,7 +107,7 @@ E_10320cd7:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329168u)))();   /* kernel32.dll!GetLastError */
+    t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329168u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetLastError */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     t7 = (free_dosmaperr_10319c16(t4, (*out_eax), t5, t6), 0u);

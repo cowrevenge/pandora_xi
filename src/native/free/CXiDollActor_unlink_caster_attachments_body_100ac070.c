@@ -37,7 +37,7 @@ E_100ac08b:
                 eax = xi_ld32(self + (132));
 E_100ac095:
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24))))((uint32_t)(uintptr_t)(self), 1u);
+                pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u);
             }
         }
     }

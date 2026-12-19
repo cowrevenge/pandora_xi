@@ -9,7 +9,7 @@ void KmItem_SortSet_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (84))))();
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (84))), 0x10u, 0u, 0u, 0u, 0u);
       KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
       return;
 /* COW_LIFTED END */

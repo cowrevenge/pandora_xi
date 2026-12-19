@@ -47,7 +47,7 @@ L_101bf79c: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg4));
     *out_eax = arg4;
     xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-300)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292)));
+    t2 = pnx_gcall(0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)((self->m_threadManager)), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
     return t2;
     return eax;
 }

@@ -95,7 +95,7 @@ uint32_t eax;
                     uint32_t val;
 
                     len = (char_is_double_byte_lead(in, eax, 0u, 0u, &pnx_callee_eax), 0u);
-                    val = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d940u)(in);
+                    val = pnx_gcall(0x1011d940u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in));
 
                     xi_st16(XI_PTR(unsigned char *, out) + (0), (uint16_t)((uint16_t)val));
 

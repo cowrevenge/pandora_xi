@@ -71,7 +71,7 @@ uint32_t eax;
     *out_eax = t7;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9b0u)(t7);
+    t8 = pnx_gcall(0x100ae9b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t7));
     t9 = (*out_edx);
     t10 = (XI_GLOBAL(uint32_t, 0x106671b8u));
     t11 = (KaListBox_EnableDraw(XI_CAST(unsigned char *, t10), t9, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);

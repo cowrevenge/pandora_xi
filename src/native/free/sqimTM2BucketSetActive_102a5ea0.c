@@ -29,7 +29,7 @@ uint32_t eax;
 L_102a5eb2: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102a5f00u)();
+    t1 = pnx_gcall(0x102a5f00u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109a2864u) = (uint32_t)(t1);
 ;

@@ -251,7 +251,7 @@ E_102b3466:
     *out_ecx = loc_4;
     *out_edx = t27;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(3u, ebx, t27);
+    pnx_gcall(0x1028a820u, 0x0u, 0u, 0u, 0u, 3u, 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t27));
     t28 = (*out_ecx);
     t29 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (68)))
@@ -281,7 +281,7 @@ E_102b349c:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(3u, t30, edi);
+    pnx_gcall(0x1028a820u, 0x0u, 0u, 0u, 0u, 3u, 3u, (uint32_t)(uintptr_t)(t30), (uint32_t)(uintptr_t)(edi));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (68)))

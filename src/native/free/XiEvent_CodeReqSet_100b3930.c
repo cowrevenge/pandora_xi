@@ -42,7 +42,7 @@ uint32_t t1;
     t7 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100b39a0u)(t7, t6, t5, t4);
+    t8 = pnx_gcall(0x100b39a0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4));
     if (t8 != 2u) goto L_100b3991;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_esi = xi_ld32(pnx_sp0 + (-12));

@@ -23,7 +23,7 @@ E_100eaaf0:
 E_100eaaf8:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3f8u))))((uint32_t)(uintptr_t)(self), 7u, 0u, 0u, 0u, 0u));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3f8u))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 7u, 0u, 0u, 0u, 0u));
     return (t1 & 0xffffff00u) | 1u;
 L_100eab0e: ;
 E_100eab0e:

@@ -33,7 +33,7 @@ E_10030eb2:
         t2 = ebx + ((uint32_t)(uintptr_t)self->field_0x4);
         *out_eax = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329100u)))(0u, 0u, arg2, t2, 4u, t1);   /* kernel32.dll!CreateThread */
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329100u)), 0x10u, 0u, 0u, 0u, 6u, 0u, 0u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t2), 4u, (uint32_t)(uintptr_t)(t1));   /* kernel32.dll!CreateThread */
         xi_st32(XI_PTR(unsigned char *, esi * 4u + (self->field_0x8)), (uint32_t)(t3));
         if ((int32_t)(esi + 1u) < (int32_t)arg1)
         {

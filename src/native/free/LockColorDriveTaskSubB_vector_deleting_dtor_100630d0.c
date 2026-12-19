@@ -39,7 +39,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         
         if (bl & 1)
         {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp_val);
+            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
         }
         
         // edx is not explicitly set by the function body logic itself, 
@@ -61,7 +61,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         
         if (bl & 1)
         {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(adjusted_self);
+            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adjusted_self));
         }
         
         return adjusted_self;

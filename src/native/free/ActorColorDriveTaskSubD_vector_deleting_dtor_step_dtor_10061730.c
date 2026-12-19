@@ -76,7 +76,7 @@ E_1006174e:
         xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (1032))))(t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (1032))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t6) + (0)) != t3)
@@ -100,13 +100,13 @@ E_1006176b:
             t9 = (forward_to_YmAttachments_GetCaster_stub(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
             t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
-            t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (100))))(t9, 0u);
+            t11 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (100))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t9), 0u);
             t12 = (*out_edx);
             t13 = (forward_to_YmAttachments_GetCaster_stub(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t13) + (0));
             t14 = xi_ld32(XI_PTR(unsigned char *, t13) + (0));
-            t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (80))))(t13, 1u);
+            t15 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (80))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t13), 1u);
             t16 = (*out_edx);
             eax = t15;
             edx = t16;

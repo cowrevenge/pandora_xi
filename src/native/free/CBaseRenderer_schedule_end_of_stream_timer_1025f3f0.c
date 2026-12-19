@@ -73,7 +73,7 @@ L_1025f42b: ;
     t5 = xi_ld32(self + (184));
     t6 = xi_ld32(self + (32));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (12))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (12))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-8))));
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x2710u));

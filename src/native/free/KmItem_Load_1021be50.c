@@ -86,7 +86,7 @@ E_1021be75:
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (-4512), (uint32_t)(0u));
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b9bc0u)(0u);
+    t3 = pnx_gcall(0x101b9bc0u, 0x0u, 0u, 0u, 0u, 1u, 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if ((uint8_t)t3 == 0u)
@@ -161,7 +161,7 @@ E_1021bf08:
         *out_eax = t7;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4520), xi_ld32(pnx_sp0 + (-4520)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1021d2d0u)(t7, eax);
+        t8 = pnx_gcall(0x1021d2d0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(eax));
         t9 = machine_edx;
         eax = t8;
         edx = t9;

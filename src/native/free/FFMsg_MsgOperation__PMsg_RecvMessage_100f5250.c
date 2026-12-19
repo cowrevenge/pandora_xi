@@ -105,7 +105,7 @@ E_100f526e:
     *out_eax = t19;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103103bfu)(t20, t19);
+    t22 = pnx_gcall(0x103103bfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(t19));
     t23 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t21) + (12), (uint32_t)(t22));
     *out_ebx = in_ebx;
@@ -137,7 +137,7 @@ E_100f52b0:
     *out_eax = t4;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103103bfu)(t4, t3);
+    t5 = pnx_gcall(0x103103bfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebp) + (12), (uint32_t)(t5));
     *out_ebx = in_ebx;

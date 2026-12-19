@@ -45,7 +45,7 @@ E_1001928b:
     xi_st32(self + (0), (uint32_t)(0x1032a0c4u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292ecu)))((uint32_t)(uintptr_t)(pnx_sp0 + (-8)));   /* kernel32.dll!QueryPerformanceFrequency */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292ecu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-8))));   /* kernel32.dll!QueryPerformanceFrequency */
 E_1001929c:
     t3 = xi_ld32(pnx_sp0 + (-8));
     t4 = xi_ld32(pnx_sp0 + (-4));
@@ -59,7 +59,7 @@ E_1001929c:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u);
     *out_edx = t4;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291acu)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u));   /* kernel32.dll!QueryPerformanceCounter */
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291acu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u)));   /* kernel32.dll!QueryPerformanceCounter */
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

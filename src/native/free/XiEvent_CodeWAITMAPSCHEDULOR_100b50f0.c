@@ -77,7 +77,7 @@ uint32_t ecx;
     t11 = xi_ld32(XI_PTR(unsigned char *, edi) + (160));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t11));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t9));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1065cb04u)) + (0))) + (32))))((XI_GLOBAL(uint32_t, 0x1065cb04u)), t9, t11, t10);
+    t12 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1065cb04u)) + (0))) + (32))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10));
     if ((uint8_t)t12 == 0u) goto L_100b51de;
     t13 = xi_ld32(pnx_sp0 + (-32));
     xi_st8(self + (602), (uint8_t)(1u));

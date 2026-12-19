@@ -8,11 +8,11 @@ void gcTrackingInit(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(244u, 269456656u);
+    cVar1 = pnx_gcall(0x100fc3b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 244u, 269456656u);
       if (cVar1 == '\x01') {
-        cVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(245u, 269456736u);
+        cVar1 = pnx_gcall(0x100fc3b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 245u, 269456736u);
         if (cVar1 == '\x01') {
-          cVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(246u, 269456864u);
+          cVar1 = pnx_gcall(0x100fc3b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 246u, 269456864u);
           if (cVar1 == '\x01') {
             *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
           }

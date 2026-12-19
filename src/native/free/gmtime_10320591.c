@@ -49,7 +49,7 @@ uint32_t eax;
         edi = t2;
         if (xi_ld32(XI_PTR(unsigned char *, edi) + (64)) != 0u) goto L_103205c8;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312fd6u)(0x24u, in_edi, in_esi);
+        t5 = pnx_gcall(0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, 0x24u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         xi_st32(XI_PTR(unsigned char *, edi) + (64), (uint32_t)(t5));
         if (t5 == 0u)
         {

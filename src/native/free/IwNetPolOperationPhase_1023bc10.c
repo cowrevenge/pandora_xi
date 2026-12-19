@@ -131,7 +131,7 @@ E_1023bc5a:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x1023e4d0u)();
+    t6 = pnx_gcall(0x1023e4d0u, 0x0u, 0u, 0u, 0u, 0u);
     t7 = (*out_edx);
     t8 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
@@ -139,7 +139,7 @@ E_1023bc5a:
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_ecx = t10;
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x47u);
+    t12 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x47u);
     t13 = (*out_ecx);
     eax = t12;
     ecx = t13;
@@ -248,14 +248,14 @@ E_1023bd06:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x1023e4d0u)();
+    t29 = pnx_gcall(0x1023e4d0u, 0x0u, 0u, 0u, 0u, 0u);
     t30 = (*out_edx);
     t31 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     t32 = NT_NT_SYS_modeSet(XI_CAST(struct NT *, t31), 0x11u, 0u, t30, t30, (uint32_t *)(uintptr_t)(out_edx));
     t33 = (*out_ecx);
     t34 = (*out_edx);
-    t35 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x48u);
+    t35 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x48u);
     eax = t35;
     ecx = (XI_GLOBAL(uint32_t, 0x10669058u));
     edx = (XI_GLOBAL(uint32_t, 0x10669058u)) + 0x14u;

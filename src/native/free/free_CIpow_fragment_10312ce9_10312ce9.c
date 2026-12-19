@@ -25,7 +25,7 @@ uint32_t free_CIpow_fragment_10312ce9(uint32_t a, uint32_t b, uint32_t c, uint32
      * address.  Since the previous call left [esp] == 0x10312cf2, use cow_cdecl with
      * the original stack arguments to preserve the observable tail-call behaviour.
      */
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312cf2u)(a, b, c, d);
+    pnx_gcall(0x10312cf2u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(a), (uint32_t)(uintptr_t)(b), (uint32_t)(uintptr_t)(c), (uint32_t)(uintptr_t)(d));
 
     return in_eax;
     return 0u;

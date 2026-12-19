@@ -10,7 +10,7 @@ void MenuPanels_ReleaseComPtr(uint32_t param_1, uint32_t in_eax, uint32_t *out_e
 
     param_1 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (0));
       if (param_1 != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (8))))(in_eax);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_eax));
       }
       return;
 /* COW_LIFTED END */

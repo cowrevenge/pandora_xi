@@ -8,7 +8,7 @@ void OnKeyDown_wraps_do_WrapLine(uint32_t param_1, uint32_t param_2, uint32_t pa
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10156cd0u)((*out_edx), (*out_ecx), in_eax);
+    pnx_gcall(0x10156cd0u, 0x7u, (uint32_t)(uintptr_t)(param_3), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax));
       return;
 /* COW_LIFTED END */
 }

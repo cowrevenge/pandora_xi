@@ -164,7 +164,7 @@ E_1007852d:
     xi_st32(pnx_sp0 + (-1048), (uint32_t)(t10));
     *out_eax = t10;
     xi_st32(pnx_sp0 + (1036), xi_ld32(pnx_sp0 + (-1032)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cbc10u)(t10, 0u, esi, xi_ld32(pnx_sp0 + (-1036)));
+    t11 = pnx_gcall(0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t10), 0u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1036))));
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(t11));
     t12 = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x3c3a4u;
     xi_st32(pnx_sp0 + (-1048), (uint32_t)(t12));

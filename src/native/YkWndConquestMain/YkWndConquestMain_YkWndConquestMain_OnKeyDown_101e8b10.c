@@ -11,7 +11,7 @@ void YkWndConquestMain_YkWndConquestMain_OnKeyDown(uint32_t param_1, uint32_t pa
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((xi_ld8(XI_PTR(unsigned char *, param_1) + (20)) & 0x40) == 0) && (param_2 == 6)) {
-        ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (80))))();
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (80))), 0x10u, 0u, 0u, 0u, 0u);
         (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272113460u, (*out_edx), 0u, &pnx_callee_edx), 0u);
         (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272113300u, (*out_edx), 0u, &pnx_callee_edx), 0u);
         (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272113440u, (*out_edx), 0u, &pnx_callee_edx), 0u);

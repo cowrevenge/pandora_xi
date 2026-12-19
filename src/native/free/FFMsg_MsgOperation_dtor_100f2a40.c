@@ -17,7 +17,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100f2a70u)();
+    t1 = pnx_gcall(0x100f2a70u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     if (xi_ld32(self + (4)) != 0u)
     {
@@ -26,7 +26,7 @@ uint32_t eax;
         esi = xi_ld32(self + (4));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x100f2a40u)();
+        t3 = pnx_gcall(0x100f2a40u, 0x0u, 0u, 0u, 0u, 0u);
         t4 = in_ecx;
         t5 = machine_edx;
         operator_delete(esi, in_eax);

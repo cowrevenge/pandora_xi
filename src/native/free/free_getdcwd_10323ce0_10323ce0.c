@@ -17,7 +17,7 @@ void free_getdcwd_10323ce0(uint32_t param_1, uint32_t param_2, uint32_t param_3,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     (free_lock_1031d016(0u, XI_CAST(unsigned char *, 0u), in_ecx, 12u, in_ebp, in_ecx, in_edi, in_edx, in_esi, in_edi, in_edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      uVar1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10323d09u)(param_1, param_2, param_3);
+      uVar1 = pnx_gcall(0x10323d09u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3));
       free_unlock_1031d077(12u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */

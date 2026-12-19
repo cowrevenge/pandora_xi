@@ -66,7 +66,7 @@ L_1024feaf: ;
         ecx = t15;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1024d630u)(esi);
+        t17 = pnx_gcall(0x1024d630u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t18 = machine_edx;
         eax = t17;
         edx = t18;

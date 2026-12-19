@@ -57,7 +57,7 @@ L_10286ac5: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10285fb0u)(t7, arg3);
+    t8 = pnx_gcall(0x10285fb0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(arg3));
     t9 = (*out_edx);
     if ((int32_t)(esi + 1u) < (int32_t)arg2)
     {

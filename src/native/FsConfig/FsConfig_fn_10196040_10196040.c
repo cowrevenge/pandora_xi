@@ -17,7 +17,7 @@ void FsConfig_fn_10196040(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, u
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_2));
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193bc0u)(xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)));
+        pnx_gcall(0x10193bc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (4))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (8))));
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

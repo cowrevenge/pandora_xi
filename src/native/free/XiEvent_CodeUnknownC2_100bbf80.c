@@ -61,7 +61,7 @@ L_100bbfd9: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e9850u)(0u, in_esi, in_ebx);
+    t8 = pnx_gcall(0x100e9850u, 0x0u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (XiEvent_setwork((uint32_t)(uintptr_t)(self), 2u, eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

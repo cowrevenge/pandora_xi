@@ -21,7 +21,7 @@ double d4;
         xi_st8(XI_PTR(unsigned char *, arg1) + (112), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (112)) | 0x80u));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(arg1 + 0x138u, arg2, 0xau, in_edi, in_esi);
+        pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 + 0x138u), (uint32_t)(uintptr_t)(arg2), 0xau, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         t3 = (*out_edx);
         d4 = arg_0x14;
         xi_stf32(XI_PTR(unsigned char *, arg1) + (308), (float)((float)d4));

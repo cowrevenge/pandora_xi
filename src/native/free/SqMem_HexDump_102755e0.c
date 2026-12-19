@@ -36,7 +36,7 @@ L_102755fd: ;
         *out_ebx = arg1;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
         xi_st32(pnx_sp0 + (-164), xi_ld32(pnx_sp0 + (-140)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102756c0u)(arg1 + esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), 1u);
+        t1 = pnx_gcall(0x102756c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 + esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), 1u);
         t2 = in_ecx;
         xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
         xi_st32(pnx_sp0 + (-160), (uint32_t)(0x10361dc0u));

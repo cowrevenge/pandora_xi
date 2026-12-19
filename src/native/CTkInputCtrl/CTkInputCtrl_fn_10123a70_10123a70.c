@@ -162,7 +162,7 @@ L_10123b02: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, arg3);
+        t4 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg3));
         t5 = machine_edx;
         arg_0x8 = (uint32_t)((uint8_t)t4);
         eax = t4;

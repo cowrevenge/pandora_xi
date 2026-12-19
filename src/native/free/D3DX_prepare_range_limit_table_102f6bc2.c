@@ -25,7 +25,7 @@ E_102f6bc2:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, in_eax) + (4));
     t1 = xi_ld32(XI_PTR(unsigned char *, in_eax) + (4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))((uint32_t)(uintptr_t)(self), in_eax, 1u, 0x580u));
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_eax), 1u, 0x580u));
     xi_st32(XI_PTR(unsigned char *, in_eax) + (284), (uint32_t)(t2 + 0x100u));
     edi = t2;
     eax = 0u;

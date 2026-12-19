@@ -33,13 +33,13 @@ E_100f1a60:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-44)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1920u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
+    t1 = pnx_gcall(0x100f1920u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t1));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f15d0u)(t1);
+    t4 = pnx_gcall(0x100f15d0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
     t5 = (*out_edx);
     if ((int32_t)t4 < 0)
     {

@@ -41,7 +41,7 @@ E_10303f07:
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (400));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
 
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))))(arg1 + 0x190u, arg1);
+    t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1 + 0x190u), (uint32_t)(uintptr_t)(arg1));
     eax = t6;
     esi = t4;
 E_10303f34:

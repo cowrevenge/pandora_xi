@@ -71,7 +71,7 @@ E_102216ab:
     *out_eax = t1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d010u)(t1);
+    t2 = pnx_gcall(0x1011d010u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
     t3 = in_edx;
     t4 = xi_ld32(self + (96));
     xi_st32(self + (80), (uint32_t)(t2));

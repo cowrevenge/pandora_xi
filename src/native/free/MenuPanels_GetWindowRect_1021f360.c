@@ -58,7 +58,7 @@ L_1021f3d3: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+    t6 = pnx_gcall(0x1011ba40u, 0x0u, 0u, 0u, 0u, 0u);
     t7 = in_edx;
     if ((uint8_t)t6 != 0u)
     {
@@ -81,7 +81,7 @@ L_1021f3d3: ;
 L_1021f3f7: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)(arg1);
+    pnx_gcall(0x10118f70u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
 L_1021f400: ;
     return;
 }

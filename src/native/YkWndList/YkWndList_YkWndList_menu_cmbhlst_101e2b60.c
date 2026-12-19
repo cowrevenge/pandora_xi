@@ -56,11 +56,11 @@ E_101e2b70:
         t1 = (YkWndList_SetLine(XI_PTRP(unsigned char *, self), 0xbu), 0u);
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))(arg1);
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
         t4 = (*out_edx);
         *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (16))))(arg1);
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
         self->field_0x16 = (uint16_t)((uint16_t)t6);
 ;
         self->field_0x30 = (uint32_t)(t3);
@@ -69,14 +69,14 @@ E_101e2b70:
 ;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (4))))(arg1);
+        t8 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
         t9 = (*out_edx);
         self->field_0x40 = (uint32_t)(t8);
 ;
         *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         *out_edx = t9;
         t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (8))))(arg1);
+        t11 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
         t12 = (*out_ecx);
         t13 = (*out_edx);
         if ((uint8_t)t11 == 0u)

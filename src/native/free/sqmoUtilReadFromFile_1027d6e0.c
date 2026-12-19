@@ -191,7 +191,7 @@ E_1027d7bb:
 E_1027d7c4:
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292150u)(arg2, arg3, (uint32_t)(uintptr_t)(arg4));
+            pnx_gcall(0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(arg4)));
 E_1027d7d0: ;
         }
     }

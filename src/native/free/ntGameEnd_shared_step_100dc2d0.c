@@ -75,7 +75,7 @@ E_100dc302:
 E_100dc31b:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(xi_ld32(XI_PTR(unsigned char *, edi) + (0)), xi_ld32(XI_PTR(unsigned char *, edi) + (0)));
+            t1 = pnx_gcall((uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))));
             xi_st8(XI_PTR(unsigned char *, edi) + (4), (uint8_t)(0u));
             eax = t1;
             ecx = (XI_GLOBAL(uint32_t, 0x104ae8acu));

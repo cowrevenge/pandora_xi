@@ -70,7 +70,7 @@ E_103177fd:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-40)));
 
-    t5 = ((uint32_t (*)(void))(uintptr_t)(arg_0x10))();
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(arg_0x10), 0x10u, 0u, 0u, 0u, 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -95,6 +95,6 @@ E_10010317818:
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10317818u)(eax, ecx, edx); return;
+    pnx_gcall(0x10317818u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 0u); return;
     return;
 }

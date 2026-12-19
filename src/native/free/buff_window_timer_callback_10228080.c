@@ -185,7 +185,7 @@ L_1022816d: ;
 E_1022816d:
                         *out_ebx = arg1;
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), loc_24, loc_20, xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)));
+                        pnx_gcall(0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(loc_24), (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))));
                         xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(0x3f59999au));
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(0x3f59999au));

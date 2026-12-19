@@ -12,7 +12,7 @@ const uint32_t p = xi_ld32(self + (0));
     }
 
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329370u));
-    ((uint32_t (*)(uint32_t))(uintptr_t)target)(p);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(p));
 
     if (xi_ld8(XI_PTR(unsigned char *, q) + (0)) == 0x27u)
     {

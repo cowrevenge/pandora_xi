@@ -97,7 +97,7 @@ E_10177800:
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10329400u));
     xi_st32(pnx_sp0 + (-296), xi_ld32(pnx_sp0 + (-268)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)(t1))();   /* winmm.dll!timeGetTime */
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(t1), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -117,7 +117,7 @@ E_10177811:
 E_10177822:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(esi))(ecx);
+        t5 = pnx_gcall((uint32_t)(uintptr_t)(esi), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
         t6 = (*out_ecx);
         eax = t5;
         ecx = t6;

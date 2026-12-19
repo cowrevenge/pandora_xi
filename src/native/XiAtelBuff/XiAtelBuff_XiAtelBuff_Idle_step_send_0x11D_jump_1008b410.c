@@ -36,7 +36,7 @@ uint32_t eax;
             else
             {
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                t3 = ((uint32_t (*)(void))(uintptr_t)0x100a2720u)();
+                t3 = pnx_gcall(0x100a2720u, 0x0u, 0u, 0u, 0u, 0u);
                 eax = t3;
             }
         }

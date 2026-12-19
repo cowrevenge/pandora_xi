@@ -10,10 +10,10 @@ void MainFlow_update_camera_and_view_transform_step_Update(uint32_t in_eax, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((XI_GLOBAL(uint32_t, 0x1047bfa8u)) != 0) && ((XI_GLOBAL(uint32_t, 0x1047bbb4u)) != 0)) {
-        ((uint32_t (*)(void))(uintptr_t)0x10069f90u)();
-        ((uint32_t (*)(void))(uintptr_t)0x10044540u)();
+        pnx_gcall(0x10069f90u, 0x0u, 0u, 0u, 0u, 0u);
+        pnx_gcall(0x10044540u, 0x0u, 0u, 0u, 0u, 0u);
         (CameraCache_CacheViewProjection(in_ecx, 0u, 0u, 0u), 0u);
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1006a180u)(0u, 0u, 0u, 0u);
+        pnx_gcall(0x1006a180u, 0x0u, 0u, 0u, 0u, 4u, 0u, 0u, 0u, 0u);
       }
       return;
 /* COW_LIFTED END */

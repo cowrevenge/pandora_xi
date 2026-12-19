@@ -145,7 +145,7 @@ E_101e949d:
     *out_ecx = ecx;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x56u);
+    t7 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x56u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t7));
@@ -161,7 +161,7 @@ E_101e94ef:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), loc_30, loc_2c, xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)));
+    pnx_gcall(0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(loc_30), (uint32_t)(uintptr_t)(loc_2c), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x3f800000u));
@@ -224,7 +224,7 @@ E_101e94d7:
         *out_eax = (uint8_t)eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x57u);
+        t12 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x57u);
         t13 = (*out_ecx);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t12));
         xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
@@ -245,7 +245,7 @@ E_101e94c1:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x56u);
+        t10 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x56u);
         t11 = (*out_edx);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t10));
         xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));

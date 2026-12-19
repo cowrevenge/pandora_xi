@@ -21,10 +21,10 @@ uint32_t ecx;
     t2 = (uint32_t)((int32_t)cow_qhi(q1) >> 0xcu);
     t3 = t2 + (t2 >> 0x1fu);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f8u))))(ecx, t3);
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f8u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t3));
     return;
 L_102600d3: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f8u))))(ecx, 0u);
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f8u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0u);
     return;
 }

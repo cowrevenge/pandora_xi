@@ -163,7 +163,7 @@ E_101084a7:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
 
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(t5, t5);
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t5));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;

@@ -74,7 +74,7 @@ E_1031778b:
     *out_edx = edx;
     t7 = arg_0x4;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-44)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)(arg4))();
+    t8 = pnx_gcall((uint32_t)(uintptr_t)(arg4), 0x10u, 0u, 0u, 0u, 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;

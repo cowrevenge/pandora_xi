@@ -68,7 +68,7 @@ E_1031d14c:
         *out_ebp = arg2 + 0x10u;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103165eau)(arg2, 0xffffffffu, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)));
+        pnx_gcall(0x103165eau, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), 0xffffffffu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-4))));
         t14 = (*out_edx);
         eax = 1u;
         edx = t14;
@@ -105,7 +105,7 @@ E_1031d0ee:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ecx * 4u + edi + 4u))))(ebp, esi);
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ecx * 4u + edi + 4u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(esi));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0u)
@@ -136,7 +136,7 @@ E_1031d102:
         *out_edx = edx;
         t4 = xi_ld32(XI_PTR(unsigned char *, ebx) + (8));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103165a8u)(ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), xi_ld32(pnx_sp0 + (-24)));
+        t5 = pnx_gcall(0x103165a8u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
@@ -156,7 +156,7 @@ E_1031d102:
         xi_st32(XI_PTR(unsigned char *, ebx) + (12), (uint32_t)(t11));
         *out_eax = t11;
         *out_edx = t10;
-        t12 = ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4 + t9 * 4u + 8u))))();
+        t12 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4 + t9 * 4u + 8u))), 0x10u, 0u, 0u, 0u, 0u);
         t13 = (*out_edx);
         eax = t12;
         edx = t13;

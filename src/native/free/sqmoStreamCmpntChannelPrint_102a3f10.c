@@ -324,7 +324,7 @@ E_102a3ff4:
 E_102a3ffc:
             t55 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44));
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a4130u)(t55, arg2, arg3 + 2u);
+            pnx_gcall(0x102a4130u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t55), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3 + 2u));
 E_102a4008: ;
         }
     }

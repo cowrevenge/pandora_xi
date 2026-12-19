@@ -79,7 +79,7 @@ double d21;
             t1 = (*out_ecx);
             t2 = (*out_edx);
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-            t3 = ((uint32_t (*)(void))(uintptr_t)0x102aeeb0u)();
+            t3 = pnx_gcall(0x102aeeb0u, 0x0u, 0u, 0u, 0u, 0u);
             t4 = arg_0x14;
             xi_st32(XI_PTR(unsigned char *, esi) + (84), (uint32_t)(t3));
             xi_st32(XI_PTR(unsigned char *, t3) + (20), (uint32_t)(t4));

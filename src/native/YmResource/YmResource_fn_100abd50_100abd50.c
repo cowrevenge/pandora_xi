@@ -15,7 +15,7 @@ uint32_t ecx = (uint32_t)(uintptr_t)(self) + 0xFFFFFF3Cu;   /* add ecx, 0xffffff
         const uint32_t target = xi_ld32(XI_PTR(unsigned char *, eax) + (24));
 
         /* push 1; call dword ptr [eax + 0x18] */
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
 
         eax = in_eax;
         edx = (*out_edx);

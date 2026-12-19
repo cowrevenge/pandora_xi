@@ -43,7 +43,7 @@ double d10;
     xi_st32(pnx_sp0 + (-104), (uint32_t)(arg1));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-132), xi_ld32(pnx_sp0 + (-92)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031fc0au)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (20)), arg7);
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall(0x1031fc0au, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (20))), (uint32_t)(uintptr_t)(arg7)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)

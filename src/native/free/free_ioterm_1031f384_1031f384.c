@@ -40,7 +40,7 @@ L_1031f3a0: ;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103292f4u))))(ecx, ebx);
+                pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103292f4u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(ebx));
                 t1 = (*out_ecx);
                 t2 = (*out_edx);
                 ecx = t1;

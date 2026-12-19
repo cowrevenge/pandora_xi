@@ -460,7 +460,7 @@ E_102c5411:
             xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
             xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c8522u)(arg1, arg2, t48, loc_10, xi_ld32(pnx_sp0 + (-12)));
+            pnx_gcall(0x102c8522u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t48), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
             esi = xi_ld32(pnx_sp0 + (-16));
         }
         else

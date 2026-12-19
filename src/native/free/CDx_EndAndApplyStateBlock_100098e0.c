@@ -9,11 +9,11 @@ void CDx_EndAndApplyStateBlock(uint32_t param_1, uint32_t param_2, uint32_t *par
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if (param_4 == '\x01') {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (212))))(xi_ld32(XI_PTR(unsigned char *, param_1) + (12)), (uint32_t)(uintptr_t)(param_3));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (212))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(param_3)));
       }
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_3) + 0u)));
       if ((iVar1 != 0) && (iVar1 != -1)) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (216))))(xi_ld32(XI_PTR(unsigned char *, param_1) + (12)), iVar1);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (216))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (12))), (uint32_t)(uintptr_t)(iVar1));
       }
       return;
 /* COW_LIFTED END */

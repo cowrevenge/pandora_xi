@@ -43,7 +43,7 @@ L_10082ece: ;
                 *out_edx = edx;
                 t2 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (764))))(esi);
+                t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (764))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
                 t4 = (*out_edx);
                 eax = t3;
                 edx = t4;

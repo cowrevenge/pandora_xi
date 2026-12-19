@@ -80,7 +80,7 @@ E_10307e3f:
         *out_eax = xi_ld32(XI_PTR(unsigned char *, in_edi) + (4));
         t2 = xi_ld32(XI_PTR(unsigned char *, in_edi) + (4));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))))(ecx);
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
         t4 = (esi << 9u) - 0x200u;
         ecx = t3;
         ebx = t4;

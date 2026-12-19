@@ -36,7 +36,7 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x10664494u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (116))))(eax, ecx, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (116))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))))); return;
 L_1020cd91: ;
     *out_edx = edx;
     return;

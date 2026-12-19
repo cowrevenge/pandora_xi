@@ -8,7 +8,7 @@ void menu_confyn_OnDestroyPrimitive(uint32_t in_eax, uint32_t *out_ecx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 0u);
+    pnx_gcall(0x10150cc0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 0u, 0u);
       return;
 /* COW_LIFTED END */
 }

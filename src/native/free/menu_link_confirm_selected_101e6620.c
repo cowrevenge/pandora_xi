@@ -63,7 +63,7 @@ uint32_t eax;
     t9 = (YkWndPartyList_RecvGroupSolicitReq_shared_step(t8, &pnx_callee_eax), 0u);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10153180u)((XI_GLOBAL(uint32_t, 0x1066355cu)), 0x400u, 0xau, 0x36u, 1u, esi + 8u);
+    pnx_gcall(0x10153180u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066355cu))), 0x400u, 0xau, 0x36u, 1u, (uint32_t)(uintptr_t)(esi + 8u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
     menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101e66a0u, 0u, (XI_GLOBAL(uint32_t, 0x1066355cu)), 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     return;

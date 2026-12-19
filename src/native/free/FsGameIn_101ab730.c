@@ -45,7 +45,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x106626ccu));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x10195350u)();
+        t5 = pnx_gcall(0x10195350u, 0x0u, 0u, 0u, 0u, 0u);
         t6 = machine_edx;
         eax = t5;
         edx = t6;

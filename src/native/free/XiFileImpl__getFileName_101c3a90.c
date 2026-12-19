@@ -421,7 +421,7 @@ E_101c3c9f:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-296)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288)), 0xdu, xi_ld32(pnx_sp0 + (-304)), xi_ld32(pnx_sp0 + (-300)));
+    t17 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288))), 0xdu, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-304))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-300))));
     t18 = in_ecx;
     t19 = machine_edx;
     if (t17 != 0u)

@@ -90,7 +90,7 @@ E_100013e1:
         *out_edx = edx;
         t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))))(ecx, 1u);
+        t4 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x104568fcu) = (uint32_t)(0u);
@@ -209,7 +209,7 @@ E_1000146b:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         t24 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (24))))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t25 = (*out_ecx);
         t26 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x104566e8u) = (uint32_t)(0u);
@@ -229,7 +229,7 @@ E_10001481:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t27 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293b0u)))(eax);   /* user32.dll!UnhookWindowsHookEx */
+        t27 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293b0u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* user32.dll!UnhookWindowsHookEx */
         t28 = (*out_edx);
         eax = t27;
         edx = t28;

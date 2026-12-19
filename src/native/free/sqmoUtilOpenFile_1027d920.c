@@ -65,7 +65,7 @@ uint32_t eax;
     *out_eax = arg3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10315ebfu)(arg2, arg3);
+    t3 = pnx_gcall(0x10315ebfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3));
     t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));

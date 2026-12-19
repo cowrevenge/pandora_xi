@@ -81,7 +81,7 @@ E_1026da1f:
         *out_ecx = loc_10;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
         xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-20)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329100u)))(0u, 0u, loc_10, arg1, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));   /* kernel32.dll!CreateThread */
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329100u)), 0x10u, 0u, 0u, 0u, 6u, 0u, 0u, (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(arg1), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));   /* kernel32.dll!CreateThread */
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_cf = 0u;
@@ -121,7 +121,7 @@ E_1026da49:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t7 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))))(0x103b0fdcu);   /* kernel32.dll!OutputDebugStringA */
+            t7 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))), 0x10u, 0u, 0u, 0u, 1u, 0x103b0fdcu);   /* kernel32.dll!OutputDebugStringA */
             t8 = (*out_ecx);
             t9 = (*out_edx);
             *out_cf = 0u;

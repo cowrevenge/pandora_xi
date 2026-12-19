@@ -157,7 +157,7 @@ E_1013fdb6:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152490u)(esi + 0x74u, 1u);
+    t6 = pnx_gcall(0x10152490u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi + 0x74u), 1u);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

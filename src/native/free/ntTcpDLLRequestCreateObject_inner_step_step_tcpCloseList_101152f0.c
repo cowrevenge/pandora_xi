@@ -218,7 +218,7 @@ E_1011549d:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(esi + 0x3f12cu));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026d9d1u)(esi + 0x3f12cu, 0u, 1u);
+    pnx_gcall(0x1026d9d1u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi + 0x3f12cu), 0u, 1u);
 E_101154ac:
     xi_st32(XI_PTR(unsigned char *, esi) + (324008), (uint32_t)(1u));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));

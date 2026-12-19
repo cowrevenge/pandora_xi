@@ -292,7 +292,7 @@ E_1021ec93:
         ebp = t14 + t15 * (uint32_t)(uintptr_t)(edi);
 E_1021ecb9:
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) * 4u + xi_ld32(self + (4))), (uint32_t)(0u));
     }
 E_1021ecca:

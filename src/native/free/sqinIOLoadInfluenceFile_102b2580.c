@@ -138,7 +138,7 @@ L_102b25fc: ;
     *out_ecx = arg2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102b2670u)(arg2, esi);
+    t19 = pnx_gcall(0x102b2670u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(esi));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     if (t19 == 0u)

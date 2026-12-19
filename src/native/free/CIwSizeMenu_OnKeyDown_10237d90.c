@@ -118,7 +118,7 @@ E_10237de6:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = t4;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))(eax, (uint32_t)(uintptr_t)(self), t4); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t4))); return;
 L_10237dfc: ;
 E_10237dfc:
     if (arg_0x8 == 4u)

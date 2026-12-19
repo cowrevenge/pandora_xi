@@ -34,6 +34,6 @@ uint32_t eax;
     t4 = (help_message_table_get(t3, &pnx_callee_eax), 0u);
     t5 = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220de0u)(t4, t2);
+    t6 = pnx_gcall(0x10220de0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t2));
     return;
 }

@@ -6,6 +6,6 @@ uint32_t CMoRabRes_forward_indirect(unsigned char *self)
 {
     uint32_t new_ecx = 0u;
 new_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
-    return ((uint32_t (*)(void))(uintptr_t)0x10056220u)();
+    return pnx_gcall(0x10056220u, 0x2u, 0u, (uint32_t)(uintptr_t)(new_ecx), 0u, 0u);
     return 0u;
 }

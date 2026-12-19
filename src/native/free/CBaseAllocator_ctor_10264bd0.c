@@ -31,7 +31,7 @@ E_10264bd0:
     t2 = (*out_ecx);
     *out_ecx = t2;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u);
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)))((uint32_t)(uintptr_t)(self + 0x10u));   /* kernel32.dll!InitializeCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x10u)));   /* kernel32.dll!InitializeCriticalSection */
     t3 = (*out_ecx);
     t4 = (*out_edx);
     xi_st32(self + (40), (uint32_t)(0u));
@@ -54,7 +54,7 @@ E_10264bd0:
 E_10264c27:
     *out_eax = arg4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291d0u)))(0u, 0u, 0x7fffffffu, 0u);   /* kernel32.dll!CreateSemaphoreA */
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291d0u)), 0x10u, 0u, 0u, 0u, 4u, 0u, 0u, 0x7fffffffu, 0u);   /* kernel32.dll!CreateSemaphoreA */
     xi_st32(self + (48), (uint32_t)(t5));
     if (t5 != 0u) goto L_10264c4f;
 E_10264c3e:

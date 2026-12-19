@@ -50,7 +50,7 @@ L_101c11cc: ;
     xi_st32(pnx_sp0 + (-288), (uint32_t)(6u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292));
     xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-300)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292)));
+    t3 = pnx_gcall(0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)((self->m_threadManager)), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;

@@ -12,7 +12,7 @@ void CMoSpline_ReleaseRef(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(iVar1));
       if (iVar1 == 0) {
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != (uint32_t)0x0) {
-          ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (4))) + (0))) + (24))))(1u);
+          pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (4))) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 1u, 1u);
         }
         xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
       }

@@ -79,7 +79,7 @@ uint32_t eax;
     }
 E_101c8950:
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, 0x5bu);
+    t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x5bu);
     t2 = (*out_edx);
     t3 = (XI_GLOBAL(uint32_t, 0x10456a28u));
     XI_GLOBAL(uint8_t, 0x10662f64u) = (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t1) + (0)));

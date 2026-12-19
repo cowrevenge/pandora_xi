@@ -9,13 +9,13 @@ void sound_stream_thread_shared_step_a(uint32_t param_1, uint32_t param_2, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_2 < -10000) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (60))))(param_1, 0xffffd8f0);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (60))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(param_1), 0xffffd8f0u);
         return;
       }
       if (0 < param_2) {
         param_2 = 0;
       }
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (60))))(param_1, param_2);
+      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (60))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2));
       return;
 /* COW_LIFTED END */
 }

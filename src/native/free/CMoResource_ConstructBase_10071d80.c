@@ -12,7 +12,7 @@ void CMoResource_ConstructBase(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103299f0u));
       (MeshResourceCreate_Reset(XI_CAST(uint32_t *, in_ecx)), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032c8dcu));
-      ((uint32_t (*)(void))(uintptr_t)0x10072990u)();
+      pnx_gcall(0x10072990u, 0x0u, 0u, 0u, 0u, 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

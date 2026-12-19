@@ -145,7 +145,7 @@ E_10141820:
     *out_eax = arg2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101417b0u)(arg2);
+    t2 = pnx_gcall(0x101417b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

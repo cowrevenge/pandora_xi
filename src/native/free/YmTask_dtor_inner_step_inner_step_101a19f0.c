@@ -12,7 +12,7 @@ if (arg1 != 0u)
         if (arg1 == (XI_GLOBAL(uint32_t, 0x10662798u)))
         {
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(arg1, 1u);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 1u);
             XI_GLOBAL(uint32_t, 0x10662798u) = (uint32_t)(0u);
 ;
         }

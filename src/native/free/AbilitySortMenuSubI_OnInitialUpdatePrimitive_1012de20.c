@@ -124,7 +124,7 @@ E_1012de5c:
         t14 = (*out_ecx);
         t15 = (*out_edx);
         *out_edx = t15;
-        t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0xf0u);
+        t16 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0xf0u);
         t17 = (*out_edx);
         t18 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t16, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st8(self + (37), (uint8_t)(1u));

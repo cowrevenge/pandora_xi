@@ -24,7 +24,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10318abeu)();
+    t1 = pnx_gcall(0x10318abeu, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 0u)
@@ -42,7 +42,7 @@ uint32_t eax;
 L_10311ffb: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031894eu)(arg1, arg2, arg3, esi);
+    t4 = pnx_gcall(0x1031894eu, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(esi));
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));

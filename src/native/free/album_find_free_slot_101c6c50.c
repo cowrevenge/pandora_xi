@@ -22,7 +22,7 @@ L_101c6c5f: ;
     }
 L_101c6c6e: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6ff0u)(0u);
+    pnx_gcall(0x101c6ff0u, 0x0u, 0u, 0u, 0u, 1u, 0u);
     return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x320u);
 L_101c6c7f: ;
     return (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 8u);

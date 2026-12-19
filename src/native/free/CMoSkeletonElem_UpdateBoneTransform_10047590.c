@@ -154,7 +154,7 @@ E_1004760c:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t13) + (0));
     t14 = xi_ld32(XI_PTR(unsigned char *, t13) + (0));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-44)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (792))))(t13);
+    t15 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (792))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t13));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;
@@ -287,7 +287,7 @@ E_10047775:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0))) + (36))))((XI_GLOBAL(uint32_t, 0x1047cf7cu)), ebp, ebp, t36);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0))) + (36))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1047cf7cu))), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(t36));
 E_10047792:
     esi = ebp;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u);
@@ -297,7 +297,7 @@ E_10047792:
     t37 = xi_ld32(self + (248));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t37));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (469))) + (0))) + (48))))((uint32_t)(uintptr_t)(xi_ld32(self + (469))), t37);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (469))) + (0))) + (48))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (469)))), (uint32_t)(uintptr_t)(t37));
     esi = t37;
 E_100477c1:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(esi >> 0x18u));

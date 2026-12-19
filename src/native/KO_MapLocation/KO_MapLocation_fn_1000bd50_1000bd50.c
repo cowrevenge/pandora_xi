@@ -27,7 +27,7 @@ void KO_MapLocation_fn_1000bd50(uint32_t param_1, uint32_t param_2, uint32_t par
         puVar3 = puVar3 + 4u * (uint32_t)(1);
       }
     L_1000bd8e:
-      ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (148))))(xi_ld32(XI_PTR(unsigned char *, param_1) + (12)), param_2, param_3);
+      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (148))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (12))), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3));
       return;
 /* COW_LIFTED END */
 }

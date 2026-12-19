@@ -212,7 +212,7 @@ E_102f7f8d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(arg1, t11);
+    t12 = pnx_gcall(0x102f7637u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t11));
     t13 = in_ecx;
     t14 = machine_edx;
     eax = t12;
@@ -225,7 +225,7 @@ E_102f7fad:
     *out_eax = t15;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(arg1, t15);
+    t16 = pnx_gcall(0x102f7637u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t15));
     t17 = machine_edx;
     eax = t16;
     edx = t17;

@@ -17,7 +17,7 @@ double d3;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (456))))(arg1, 0x2cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (456))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 0x2cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     d3 = (double)xi_ldf32(pnx_sp0 + (-8));
     d4 = (double)xi_ldf32(pnx_sp0 + (-16));
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d3 * d3) + xi_fr(pnx_fcw, d4 * d4)))) * (double)(XI_GLOBAL(float, 0x10329a34u))));

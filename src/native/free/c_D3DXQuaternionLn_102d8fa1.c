@@ -63,7 +63,7 @@ E_102d8fb9:
     d2 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (12));
     xi_fpush(pnx_st, pnx_top, d2);
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10313820u)(in_esi, (uint32_t)(uintptr_t)(self)));
+    t3 = (uint32_t)(uintptr_t)(pnx_gcall(0x10313820u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     d6 = xi_fpop(pnx_st, pnx_top);

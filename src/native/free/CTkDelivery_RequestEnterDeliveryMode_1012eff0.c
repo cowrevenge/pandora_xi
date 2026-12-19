@@ -109,7 +109,7 @@ E_1012f022:
     t15 = (*out_edx);
     *out_edx = t15;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x2eu);
+    t16 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x2eu);
     t17 = (*out_edx);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
     (CTkStringDlg_SetCaptionString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578470u))), t16, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

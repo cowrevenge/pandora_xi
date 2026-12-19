@@ -409,7 +409,7 @@ E_100966f7:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t17 = ((uint32_t (*)(void))(uintptr_t)0x10093db0u)();
+            t17 = pnx_gcall(0x10093db0u, 0x0u, 0u, 0u, 0u, 0u);
             t18 = (*out_ecx);
             t19 = (*out_edx);
             if ((uint8_t)t17 != 0u)
@@ -886,7 +886,7 @@ E_10096a94:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                    t73 = ((uint32_t (*)(void))(uintptr_t)0x10095900u)();
+                    t73 = pnx_gcall(0x10095900u, 0x0u, 0u, 0u, 0u, 0u);
                     t74 = (*out_ecx);
                     t75 = (*out_edx);
                     if ((XI_GLOBAL(uint32_t, 0x10482f20u)) == 0u)
@@ -978,7 +978,7 @@ E_10096af9:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                    t82 = ((uint32_t (*)(void))(uintptr_t)0x10077fb0u)();
+                    t82 = pnx_gcall(0x10077fb0u, 0x0u, 0u, 0u, 0u, 0u);
                     t83 = (*out_ecx);
                     t84 = (*out_edx);
                     if (edi == 0u)
@@ -1162,7 +1162,7 @@ E_10096baa:
                     t116 = (*out_edx);
                     *out_ecx = t115;
                     *out_edx = t116;
-                    t117 = ((uint32_t (*)(void))(uintptr_t)0x100872c0u)();
+                    t117 = pnx_gcall(0x100872c0u, 0x0u, 0u, 0u, 0u, 0u);
                     t118 = (*out_ecx);
                     t119 = (*out_edx);
                     *out_ecx = t118;

@@ -8,7 +8,7 @@ void ElemGenerate_11YmGeneraterFP6YmElem_call_helper_helper(uint32_t in_eax, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+    pnx_gcall(0x100746a0u, 0x0u, 0u, 0u, 0u, 0u);
       return;
 /* COW_LIFTED END */
 }

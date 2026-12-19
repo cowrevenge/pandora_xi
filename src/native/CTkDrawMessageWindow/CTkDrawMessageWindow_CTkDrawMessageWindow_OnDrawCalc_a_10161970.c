@@ -18,7 +18,7 @@ void CTkDrawMessageWindow_CTkDrawMessageWindow_OnDrawCalc_a(uint32_t param_1, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (68))))(in_edi);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (68))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_edi));
       (CTkDrawMessageWindow_OnDrawCalc(0u, XI_CAST(unsigned char *, 0u), in_esi, in_edi, in_edi, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, in_edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */

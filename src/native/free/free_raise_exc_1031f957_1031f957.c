@@ -330,7 +330,7 @@ E_1031fb62:
     t42 = arg_0xc;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t42));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290ecu)))(t42, 0u, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (4)));   /* kernel32.dll!RaiseException */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290ecu)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t42), 0u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (4))));   /* kernel32.dll!RaiseException */
 E_1031fb72:
     t43 = xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (8));
     if ((t43 & 0x10u) == 0u)

@@ -550,7 +550,7 @@ E_103211c7:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10321740u)(esi);
+        pnx_gcall(0x10321740u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 1u, (uint32_t)(uintptr_t)(esi));
 E_103211cf: ;
     }
 L_103211d1: ;

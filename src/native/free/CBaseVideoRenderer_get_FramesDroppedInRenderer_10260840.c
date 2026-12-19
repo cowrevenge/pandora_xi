@@ -17,13 +17,13 @@ L_10260852: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(arg1 - 0x64u);   /* kernel32.dll!EnterCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 - 0x64u));   /* kernel32.dll!EnterCriticalSection */
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (64));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t3));
     *out_edx = t2;
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(arg1 - 0x64u);   /* kernel32.dll!LeaveCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 - 0x64u));   /* kernel32.dll!LeaveCriticalSection */
     t4 = (*out_edx);
     *out_edx = t4;
     return 0u;

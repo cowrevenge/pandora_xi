@@ -12,21 +12,21 @@ void Mdl_SetSlotVisible(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uin
     iVar1 = (XI_GLOBAL(uint32_t, 0x1099aed0u)) + param_1 * 0xac;
       if (param_2 != -1) {
         if (param_2 == 0) {
-          ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10273830u)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (168)), 0);
+          pnx_gcall(0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (168))), 0u);
           (Mdl_UpdateSlotFlags(in_esi, 4u, 0u), 0u);
           return;
         }
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10273830u)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (168)), 1);
+        pnx_gcall(0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (168))), 1u);
         (Mdl_UpdateSlotFlags(param_1, 4, 1), 0u);
         return;
       }
       iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (168));
       if ((xi_ld8(XI_PTR(unsigned char *, iVar1) + (168)) & 4) == 0) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10273830u)(iVar1, 1);
+        pnx_gcall(0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(iVar1), 1u);
         (Mdl_UpdateSlotFlags(param_1, 4, 1), 0u);
         return;
       }
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10273830u)(iVar1, 0);
+      pnx_gcall(0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(iVar1), 0u);
       (Mdl_UpdateSlotFlags(param_1, 4, 0), 0u);
       return;
 /* COW_LIFTED END */

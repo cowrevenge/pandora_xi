@@ -43,7 +43,7 @@ uint32_t adjusted_self = (uint32_t)(uintptr_t)(self) - 0xc4u;
     uint32_t target_addr = xi_ld32(XI_PTR(unsigned char *, vtable_ptr) + (24));
 
     /* Call virtual method: thiscall with ecx=adjusted_self, stack arg=1 */
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target_addr))(adjusted_self, 1u);
+    pnx_gcall((uint32_t)(uintptr_t)(target_addr), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(adjusted_self), 1u);
 
     /* Return eax from the virtual call. edx is whatever the virtual call left it as. */
     return in_eax;

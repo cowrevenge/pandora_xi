@@ -6,7 +6,7 @@ void YkWndTrack_dtor(unsigned char *self)
 {
 xi_st32(self + (0), (uint32_t)(0x1033a918u));
 
-    ((uint32_t (*)(void))(uintptr_t)0x101fb330u)();
+    pnx_gcall(0x101fb330u, 0x0u, 0u, 0u, 0u, 0u);
 
-    ((uint32_t (*)(void))(uintptr_t)0x101f6870u)();
+    pnx_gcall(0x101f6870u, 0x0u, 0u, 0u, 0u, 0u);
 }

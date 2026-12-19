@@ -4,7 +4,7 @@
 
 uint32_t gcFriendChrUpdateTimingNextSet()
 {
-uint32_t callee_result = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+uint32_t callee_result = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
     uint32_t ecx = callee_result;
     uint32_t eax = (XI_GLOBAL(uint32_t, 0x104df770u));
 

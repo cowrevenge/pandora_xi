@@ -162,7 +162,7 @@ E_1027526c:
     xi_st32(pnx_sp0 + (-172), (uint32_t)(ebx));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102756c0u)(ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u);
+    pnx_gcall(0x102756c0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-128))), 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-128))), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-176), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));

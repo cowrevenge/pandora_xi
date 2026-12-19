@@ -118,7 +118,7 @@ L_101e1965: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-96)));
-        t23 = ((uint32_t (*)(void))(uintptr_t)0x100a1ab0u)();
+        t23 = pnx_gcall(0x100a1ab0u, 0x0u, 0u, 0u, 0u, 0u);
         t24 = (*out_edx);
         eax = t23;
         edx = t24;

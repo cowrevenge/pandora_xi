@@ -186,7 +186,7 @@ E_101e4f4e:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cbc10u)(eax, 0u, 0x80808080u, xi_ld32(pnx_sp0 + (-20)));
+            t18 = pnx_gcall(0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
             t19 = (*out_edx);
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t18));
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x23u));

@@ -107,7 +107,7 @@ E_1026a83a:
     *out_eax = t9;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294acu)))(t9);   /* ole32.dll!CoTaskMemAlloc */
+    t10 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294acu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t9));   /* ole32.dll!CoTaskMemAlloc */
     t11 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg2) + (68), (uint32_t)(t10));
     if (t10 != 0u)

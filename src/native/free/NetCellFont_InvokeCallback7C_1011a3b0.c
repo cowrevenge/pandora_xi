@@ -35,7 +35,7 @@ E_1011a3b7:
         *out_eax = eax;
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t2, t2, t1);
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
         t4 = machine_edx;
         eax = t3;
         edx = t4;

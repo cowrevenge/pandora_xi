@@ -62,7 +62,7 @@ L_101b4947: ;
     xi_st32(pnx_sp0 + (-480), (uint32_t)(t1));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))(arg1, t1, 0u, 0u);
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1), 0u, 0u);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-484), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-488), (uint32_t)(0x1c3u));

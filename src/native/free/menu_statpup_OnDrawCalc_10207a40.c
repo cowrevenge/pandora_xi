@@ -269,7 +269,7 @@ L_10207b6a: ;
                     *out_edx = xi_ld32(self + (0));
                     t35 = xi_ld32(self + (0));
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t35) + (24))))((uint32_t)(uintptr_t)(self), 8u, 0u);
+                    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t35) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 8u, 0u);
                     t36 = (*out_edx);
                     edx = t36;
                 }

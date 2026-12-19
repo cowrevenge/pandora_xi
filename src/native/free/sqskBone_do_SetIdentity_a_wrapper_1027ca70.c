@@ -25,7 +25,7 @@ L_1027ca7a: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10291800u)(t1, arg2, in_edi);
+    pnx_gcall(0x10291800u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (108)) == 0u)

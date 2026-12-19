@@ -8,6 +8,6 @@ const uint32_t handle = xi_ld32(self + (0));
 
     if (handle != 0u)
     {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)))(handle);
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
     }
 }

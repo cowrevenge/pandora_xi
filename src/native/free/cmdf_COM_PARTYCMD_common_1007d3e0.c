@@ -303,12 +303,12 @@ E_1007d55d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t32 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x65u);
+    t32 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x65u);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     *out_edx = t34;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10077e30u)(t32, 9u);
+    pnx_gcall(0x10077e30u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t32), 9u);
     t35 = (*out_edx);
     edx = t35;
 L_1007d56f: ;

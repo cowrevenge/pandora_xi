@@ -146,7 +146,7 @@ E_1012d3c9:
     *out_edx = edx;
     t23 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (36))))((XI_GLOBAL(uint32_t, 0x10662d40u)), 0x103d3c84u);
+    t24 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662d40u))), 0x103d3c84u);
     t25 = (*out_edx);
     eax = t24;
     edx = t25;

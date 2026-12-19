@@ -90,7 +90,7 @@ E_10204db5:
             t11 = (*out_edx);
             *out_edx = t11;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0x95u);
+            t12 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0x95u);
             t13 = (*out_edx);
             *out_edx = t13;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));

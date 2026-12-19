@@ -50,6 +50,6 @@ L_1031ae73: ;
 E_1031ae73:
     xi_st8(XI_PTR(unsigned char *, in_ebp) + (-144), (uint8_t)(4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (4)));
-    return (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031b056u)(eax, (uint32_t)(uintptr_t)(self), in_edx));
+    return (uint32_t)(uintptr_t)(pnx_gcall(0x1031b056u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u));
     return eax;
 }

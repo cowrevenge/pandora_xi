@@ -12,7 +12,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         uint32_t target = xi_ld32(XI_PTR(unsigned char *, eax) + (24));
 
         *out_ecx = ecx;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
 
         *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;
         *out_edx = (*out_edx);

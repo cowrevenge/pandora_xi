@@ -60,7 +60,7 @@ L_1015dbe7: ;
             xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10126580u)(edi);
+            pnx_gcall(0x10126580u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
             t5 = machine_edx;
             edx = t5;
         }

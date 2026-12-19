@@ -260,7 +260,7 @@ E_102cd0da:
 L_102cd0e5: ;
 E_102cd0e5:
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (26488))))(ecx, arg1, edi);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (26488))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edi));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

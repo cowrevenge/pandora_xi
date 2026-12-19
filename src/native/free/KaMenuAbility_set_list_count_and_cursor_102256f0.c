@@ -73,7 +73,7 @@ E_1022574b:
                 *out_eax = loc_4;
                 *out_ecx = t4;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (0)));
-                t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10225600u)(t4, ebp, loc_4, in_edi, in_ebp, in_ebx, in_esi, loc_8, loc_4);
+                t5 = pnx_gcall(0x10225600u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(loc_4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(loc_4));
                 t6 = (*out_ecx);
                 *out_eax = arg1;
                 *out_edx = t5;

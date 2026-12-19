@@ -395,7 +395,7 @@ E_102d2d62:
         xi_st32(pnx_sp0 + (-240), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-224))));
         xi_st32(pnx_sp0 + (-244), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (240), xi_ld32(pnx_sp0 + (-236)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (28))))((uint32_t)(uintptr_t)(pnx_sp0 + (-224)), edi, (uint32_t)(uintptr_t)(pnx_sp0 + (-224)));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (28))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-224))), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-224))));
 E_102d2d6f:
         if (arg8 != 4u) goto L_102d2d89;
 E_102d2d74:

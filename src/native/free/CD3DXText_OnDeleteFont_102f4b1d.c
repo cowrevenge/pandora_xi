@@ -28,7 +28,7 @@ E_102f4b24:
             eax = xi_ld32(self + (168));
 E_102f4b31:
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329064u)))(edx, eax);   /* gdi32.dll!SelectObject */
+            pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329064u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(eax));   /* gdi32.dll!SelectObject */
             xi_st32(self + (168), (uint32_t)(0u));
         }
 E_102f4b3c: ;

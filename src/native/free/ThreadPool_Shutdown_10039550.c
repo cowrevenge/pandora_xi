@@ -41,7 +41,7 @@ L_10039571: ;
         ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x100396a0u)();
+        t1 = pnx_gcall(0x100396a0u, 0x0u, 0u, 0u, 0u, 0u);
         t2 = in_edx;
         eax = t1;
         edx = t2;

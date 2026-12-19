@@ -33,7 +33,7 @@ L_1029b3f2: ;
     xi_st32(XI_PTR(unsigned char *, t4) + (36), (uint32_t)(arg1));
     xi_st32(XI_PTR(unsigned char *, t4) + (44), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029b330u)(t4 + 0x30u, t4 + 0x34u, arg1, in_esi, in_edi);
+    pnx_gcall(0x1029b330u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t4 + 0x30u), (uint32_t)(uintptr_t)(t4 + 0x34u), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_edi));
     xi_st32(XI_PTR(unsigned char *, t4) + (56), (uint32_t)(1u));
     return t4;
     return 0u;

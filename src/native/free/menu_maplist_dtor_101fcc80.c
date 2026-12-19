@@ -12,5 +12,5 @@ xi_st32(self + (0), (uint32_t)(0x1033a9d0u));
 
     (menu_maplist_fn_101fcd60((struct menu_maplist *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
-    ((uint32_t (*)(void))(uintptr_t)0x101f6870u)();
+    pnx_gcall(0x101f6870u, 0x0u, 0u, 0u, 0u, 0u);
 }

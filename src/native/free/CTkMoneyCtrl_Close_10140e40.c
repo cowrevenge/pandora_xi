@@ -31,7 +31,7 @@ E_10140e40:
 E_10140e4a:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self));
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
         t1 = (*out_edx);
         xi_st32(self + (52), (uint32_t)(0u));
         edx = t1;

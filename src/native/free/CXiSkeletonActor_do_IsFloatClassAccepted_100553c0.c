@@ -34,7 +34,7 @@ double d4;
     *out_eax = t1;
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1006ca20u)(t1, in_edi);
+    t3 = pnx_gcall(0x1006ca20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi));
     if ((uint8_t)t3 == 0u) goto L_10055493;
     edi = t2;
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (20)) == 0u)

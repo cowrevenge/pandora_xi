@@ -21,7 +21,7 @@ void gcCombine(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105944), (uint32_t)(param_2));
-      uVar2 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+      uVar2 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105952), (uint32_t)(uVar2));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105940), (uint32_t)(2));
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;

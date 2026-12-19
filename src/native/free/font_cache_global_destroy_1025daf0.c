@@ -10,7 +10,7 @@ const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10669470u));
         const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (0));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
 
         eax = in_eax;
         edx = (*out_edx);

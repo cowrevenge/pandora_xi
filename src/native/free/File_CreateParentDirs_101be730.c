@@ -38,7 +38,7 @@ L_101be74f: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-284), xi_ld32(pnx_sp0 + (-272)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(ebp))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u);
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), 0u);
         t2 = machine_edx;
         eax = t1;
         edx = t2;

@@ -117,7 +117,7 @@ L_10119238: ;
             xi_st8(XI_PTR(unsigned char *, t11) + (116), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t11) + (116)) | 1u));
             *out_edi = (uint32_t)(uintptr_t)(self);
             *out_eax = t11;
-            t12 = ((uint32_t (*)(void))(uintptr_t)0x101186a0u)();
+            t12 = pnx_gcall(0x101186a0u, 0x0u, 0u, 0u, 0u, 0u);
             eax = t12;
         }
     }
@@ -126,7 +126,7 @@ L_10119238: ;
         ecx = xi_ld32(self + (12));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (36))))(ecx, arg1);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1));
     }
     *out_edi = in_edi;
     return;

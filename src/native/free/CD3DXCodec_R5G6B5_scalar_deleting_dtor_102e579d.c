@@ -14,7 +14,7 @@ uint32_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(unsigned char *self, uint32_t ea
     /* 102e57a0: call 0x102e57b9
      * No stack arguments are pushed at the call site. ecx already holds self.
      */
-    ((uint32_t (*)(void))(uintptr_t)0x102e57b9u)();
+    pnx_gcall(0x102e57b9u, 0x0u, 0u, 0u, 0u, 0u);
 
     /* Restore esp to the state immediately after the prologue push esi. */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));

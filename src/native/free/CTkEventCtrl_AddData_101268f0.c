@@ -127,7 +127,7 @@ E_1012695f:
                 *out_edx = edx;
                 t11 = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                t12 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (72))))(t10);
+                t12 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (72))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t10));
                 t13 = machine_edx;
                 eax = t12;
                 edx = t13;

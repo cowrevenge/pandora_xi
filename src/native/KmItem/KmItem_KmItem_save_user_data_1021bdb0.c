@@ -54,7 +54,7 @@ L_1021bdd1: ;
     (TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2880))), 0xa200101u, arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-2592)), 0xa20u, 0u, 0u, 1u, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     *out_edx = t2;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101b9a10u)();
+    t3 = pnx_gcall(0x101b9a10u, 0x0u, 0u, 0u, 0u, 0u);
     t4 = machine_edx;
     t5 = (FsUserData_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2880)))), 0u);
     return (t5 & 0xffffff00u) | (uint8_t)t3;

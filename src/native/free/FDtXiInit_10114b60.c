@@ -154,7 +154,7 @@ E_10114b9b:
     *out_ecx = t14;
     *out_edx = t15;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x1010f8b0u)();
+    t16 = pnx_gcall(0x1010f8b0u, 0x0u, 0u, 0u, 0u, 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     *out_ecx = t17;

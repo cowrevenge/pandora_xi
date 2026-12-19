@@ -12,7 +12,7 @@ const uint32_t vtable = ((uint32_t)(uintptr_t)self->field_0x0);
     *out_ecx = (uint32_t)(uintptr_t)(self);
 
     /* Tail call: invoke the target with the current guest state and return its result. */
-    ((uint32_t (*)(void))(uintptr_t)(target))();
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
 
     /* The judge compares all of eax and edx. */
     *out_eax = (*out_eax);

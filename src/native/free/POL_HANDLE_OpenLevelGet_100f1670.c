@@ -26,7 +26,7 @@ uint32_t eax;
 E_100f1670:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-40)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10310070u)();
+    t1 = pnx_gcall(0x10310070u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     if ((int32_t)t1 < 0)
     {
@@ -40,7 +40,7 @@ E_100f167c:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1030ffb5u)(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
+    t3 = pnx_gcall(0x1030ffb5u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
     if ((int32_t)t3 < 0)
     {
         eax = t3;

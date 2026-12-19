@@ -21,12 +21,12 @@ uint32_t eax = (uint32_t)(int32_t)(int16_t)param;
         }
 
         /* param was 4 */
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3Eu, 0xB6u, 4u, 0xFFFFFFFFu);
+        pnx_gcall(0x10123a70u, 0x0u, 0u, 0u, 0u, 4u, 0x3Eu, 0xB6u, 4u, 0xFFFFFFFFu);
     }
     else
     {
         /* param was 3 */
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3Eu, 0xB5u, 4u, 0xFFFFFFFFu);
+        pnx_gcall(0x10123a70u, 0x0u, 0u, 0u, 0u, 4u, 0x3Eu, 0xB5u, 4u, 0xFFFFFFFFu);
     }
 
     /* 101dba0b: test al, al */
@@ -52,7 +52,7 @@ uint32_t eax = (uint32_t)(int32_t)(int16_t)param;
 
     /* 101dba19: call dword ptr [edx + 0x54] */
     uint32_t target = xi_ld32(XI_PTR(unsigned char *, edx) + (84));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(target))(ecx);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
 
     /* 101dba1c: cmp eax, 0x11 */
     if ((*out_eax) == 0x11u)

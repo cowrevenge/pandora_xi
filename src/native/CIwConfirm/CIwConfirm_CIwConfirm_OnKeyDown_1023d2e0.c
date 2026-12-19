@@ -115,7 +115,7 @@ E_1023d342:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100dc130u)();
+    t5 = pnx_gcall(0x100dc130u, 0x0u, 0u, 0u, 0u, 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     self->field_0x34 = (uint32_t)(t5);

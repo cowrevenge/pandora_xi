@@ -72,7 +72,7 @@ unsigned af;
     }
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102886a0u)(arg2, in_edi, in_esi);
+    t6 = pnx_gcall(0x102886a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t7 = (*out_ecx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (124)) <= 0)
     {

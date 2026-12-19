@@ -46,7 +46,7 @@ L_10071026: ;
         t2 = (self->field_0x34);
         *out_edx = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((self->field_0x38)))(t2, t1);
+        pnx_gcall((uint32_t)(uintptr_t)((self->field_0x38)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
         t3 = (*out_edx);
         edx = t3;
     }
@@ -56,7 +56,7 @@ L_10071026: ;
     *out_edx = edx;
     t4 = ((uint32_t)(uintptr_t)self->field_0x0);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))((uint32_t)(uintptr_t)(self), 1u);
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

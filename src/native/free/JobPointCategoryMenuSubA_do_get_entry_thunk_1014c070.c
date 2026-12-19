@@ -17,7 +17,7 @@ void JobPointCategoryMenuSubA_do_get_entry_thunk(uint32_t param_1, uint32_t in_e
     uint16_t uVar2;
     int iVar3;
     uint32_t puVar4;
-    iVar3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161760u)(in_ebx);
+    iVar3 = pnx_gcall(0x10161760u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10578448u))), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_ebx));
       if (iVar3 == 0) {
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }

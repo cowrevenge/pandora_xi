@@ -310,7 +310,7 @@ E_100fabfd:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (10016), xi_ld32(pnx_sp0 + (-10008)));
-    t34 = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
+    t34 = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
     t35 = (*out_ecx);
     eax = t34;
     ecx = t35;
@@ -372,7 +372,7 @@ L_100fac39: ;
 E_100fac39:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (10008), xi_ld32(pnx_sp0 + (-10008)));
-    t38 = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
+    t38 = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t38;
 E_100fac3e:
     if (xi_ld16(XI_PTR(unsigned char *, arg1) + (16790)) < 5u)

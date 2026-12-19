@@ -113,7 +113,7 @@ E_102b37cf:
     t10 = (*out_edx);
     *out_ecx = t9;
     *out_edx = t10;
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(1u, edi, ebx);
+    t11 = pnx_gcall(0x1028a820u, 0x0u, 0u, 0u, 0u, 3u, 1u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(ebx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_ecx = t12;

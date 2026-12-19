@@ -43,7 +43,7 @@ L_10001026: ;
         *out_eax = eax;
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, t1);
+        t2 = pnx_gcall((uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t1));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (edi != 1u)
@@ -72,7 +72,7 @@ L_1000104b: ;
     *out_edx = in_edx;
     t6 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329310u))))((uint32_t)(uintptr_t)(self), t6));
+    t7 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329310u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t6)));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (!(arg1 & 1u))

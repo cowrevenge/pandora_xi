@@ -64,7 +64,7 @@ E_10314f31:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-240), xi_ld32(pnx_sp0 + (-208)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032919cu)))((uint32_t)(uintptr_t)(pnx_sp0 + (-20)));   /* kernel32.dll!GetLocalTime */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032919cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-20))));   /* kernel32.dll!GetLocalTime */
     t1 = (*out_ecx);
     t2 = (*out_edx);
     ecx = t1;
@@ -75,7 +75,7 @@ E_10314f44:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-208)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329280u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)));   /* kernel32.dll!GetSystemTime */
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329280u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));   /* kernel32.dll!GetSystemTime */
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
@@ -133,7 +133,7 @@ E_10314f96:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-208)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329284u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)));   /* kernel32.dll!GetTimeZoneInformation */
+    t6 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329284u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))));   /* kernel32.dll!GetTimeZoneInformation */
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;

@@ -28,7 +28,7 @@ uint32_t eax;
         goto L_1013d74f;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013cec0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    pnx_gcall(0x1013cec0u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u); return;
     return;
 L_1013d661: ;
     edi = 0u;
@@ -50,7 +50,7 @@ L_1013d664: ;
         edx = edi + (self->field_0x380) * 0xcu;
         loc_4 = (loc_4 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + (uint32_t)(uintptr_t)(self) + (self->field_0x380) * 0xcu + 0x383u));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(void))(uintptr_t)0x1013cec0u)();
+        pnx_gcall(0x1013cec0u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u);
     }
 L_1013d744: ;
     if ((int32_t)(edi + 1u) < 12)

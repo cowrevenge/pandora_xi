@@ -27,7 +27,7 @@ E_102e8436:
 E_102e8443:
             xi_st32(self + (8), (uint32_t)(arg1));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), arg1);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1));
             xi_st32(self + (12), (uint32_t)(arg2));
             xi_st32(self + (16), (uint32_t)(arg3));
             xi_st32(self + (20), (uint32_t)(arg4));

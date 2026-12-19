@@ -655,7 +655,7 @@ E_1018cc82:
     t113 = (CXiSchStatus_free_buffer(esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t114 = (*out_ecx);
     t115 = (*out_edx);
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+    pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     xi_st32(self + (12), (uint32_t)(0u));
     xi_st8(self + (2), (uint8_t)(0u));
     *out_ebx = in_ebx;
@@ -736,7 +736,7 @@ E_1018cd05:
     t126 = (CXiSchStatus_free_buffer(esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t127 = (*out_ecx);
     t128 = (*out_edx);
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+    pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     xi_st32(self + (12), (uint32_t)(0u));
     xi_st8(self + (2), (uint8_t)(0u));
     *out_ebx = in_ebx;
@@ -806,7 +806,7 @@ E_1018cd68:
         t135 = (CXiSchStatus_free_buffer(esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t136 = (*out_ecx);
         t137 = (*out_edx);
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+        pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     }
 L_1018cd78: ;
 E_1018cd78:

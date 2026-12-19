@@ -117,7 +117,7 @@ E_10298d09:
         *out_eax = eax;
         *out_edx = t15;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10281850u)(t15, t14, t13, t12, 0u);
+        t16 = pnx_gcall(0x10281850u, 0x2u, 0u, (uint32_t)(uintptr_t)(t14), 0u, 5u, (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(t12), 0u);
         t17 = (*out_edx);
         t18 = xi_ld32(pnx_sp0 + (-4));
         xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t16));

@@ -286,7 +286,7 @@ L_1013090e: ;
         *out_eax = t28;
         *out_edx = (in_edx & 0xffffff00u) | t29;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t30 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (84))))((uint32_t)(uintptr_t)(self)));
+    t30 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t31 = (*out_edx);
         *out_edx = t31;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));

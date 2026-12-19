@@ -29,7 +29,7 @@ unsigned af;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x1eu, 2u, 3u);
+    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1eu, 2u, 3u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -62,7 +62,7 @@ L_100e8599: ;
     t6 = ~ecx - 1u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(esi, 6u, t6);
+    t7 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 6u, (uint32_t)(uintptr_t)(t6));
     return (t7 & 0xffffff00u) | 1u;
     return eax;
 }

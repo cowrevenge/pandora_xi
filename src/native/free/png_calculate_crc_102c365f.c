@@ -34,7 +34,7 @@ L_102c3681: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (272));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c6fe0u)(t1, arg2, arg3, in_esi);
+    t2 = pnx_gcall(0x102c6fe0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(in_esi));
     t3 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (272), (uint32_t)(t2));
     edx = t3;

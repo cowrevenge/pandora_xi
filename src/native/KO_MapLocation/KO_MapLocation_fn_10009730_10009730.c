@@ -8,7 +8,7 @@ void KO_MapLocation_fn_10009730(uint32_t in_eax, uint32_t in_ecx, uint32_t in_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_ecx) + (136))))(in_eax);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_ecx) + (136))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_eax));
       return;
 /* COW_LIFTED END */
 }

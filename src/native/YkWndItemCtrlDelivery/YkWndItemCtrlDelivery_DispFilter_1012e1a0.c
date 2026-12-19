@@ -208,7 +208,7 @@ E_1012e299:
     *out_edx = edx;
     t9 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-8))) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (84))))(xi_ld32(pnx_sp0 + (-8)));
+    t10 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))));
     t11 = (*out_edx);
     if ((uint8_t)xi_ld32(pnx_sp0 + (-4)) == t10)
     {

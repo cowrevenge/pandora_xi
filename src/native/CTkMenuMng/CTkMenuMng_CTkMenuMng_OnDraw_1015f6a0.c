@@ -66,7 +66,7 @@ E_1015f6a0:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101604b0u)();
+    t1 = pnx_gcall(0x101604b0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x10621944u)) == 0u)
     {
@@ -82,7 +82,7 @@ E_1015f6b5:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x101630e0u)();
+        t3 = pnx_gcall(0x101630e0u, 0x0u, 0u, 0u, 0u, 0u);
         t4 = machine_edx;
         eax = t3;
         edx = t4;
@@ -90,7 +90,7 @@ E_1015f6b5:
 E_1015f6ba:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x10124bc0u)();
+    pnx_gcall(0x10124bc0u, 0x0u, 0u, 0u, 0u, 0u);
     t5 = machine_edx;
     if ((self->m_pCurMCD) == 0u)
     {
@@ -188,7 +188,7 @@ E_1015f727:
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(void))(uintptr_t)0x101177d0u)();
+            pnx_gcall(0x101177d0u, 0x0u, 0u, 0u, 0u, 0u);
             t16 = machine_edx;
             edx = t16;
         }
@@ -211,9 +211,9 @@ E_1015f736:
     }
 E_1015f73d:
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10124eb0u)();
+    t17 = pnx_gcall(0x10124eb0u, 0x0u, 0u, 0u, 0u, 0u);
     t18 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x10160650u)();
+    pnx_gcall(0x10160650u, 0x0u, 0u, 0u, 0u, 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));

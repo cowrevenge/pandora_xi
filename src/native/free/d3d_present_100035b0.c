@@ -38,7 +38,7 @@ E_100035b9:
     *out_edx = edx;
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (60))))(t2, t1, 0u, 0u, 0u, 0u);
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (60))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 0u, 0u, 0u, 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if (t3 == 0u) goto L_100035e7;

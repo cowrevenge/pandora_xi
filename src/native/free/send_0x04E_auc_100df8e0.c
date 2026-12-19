@@ -10,7 +10,7 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
 
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x4eu, 1u, 0u);
+    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x4eu, 1u, 0u);
     if (t1 == 0u)
     {
         edx = t1;

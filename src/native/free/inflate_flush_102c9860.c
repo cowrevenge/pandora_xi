@@ -115,7 +115,7 @@ E_102c98ab:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(ecx, t6, ecx, ebx);
+        t7 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(ebx));
         t8 = (*out_edx);
         t9 = arg_0x8;
         xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(t7));
@@ -127,7 +127,7 @@ E_102c98ab:
 E_102c98be:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(loc_8, ecx, ebx, in_edi, in_esi);
+    pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t10 = (*out_edx);
     arg_0x8 = (uint32_t)(ebx + arg_0x8);
     if (arg_0x8 != xi_ld32(XI_PTR(unsigned char *, arg1) + (44)))
@@ -190,7 +190,7 @@ E_102c9912:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(ecx, t13, ecx, ebx);
+            t14 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(ebx));
             t15 = (*out_edx);
             t16 = arg_0x8;
             xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(t14));
@@ -201,7 +201,7 @@ E_102c9912:
         }
 E_102c9925:
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(loc_8, ecx, ebx, in_edi, in_esi);
+        pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         arg_0x8 = (uint32_t)(ebx + arg_0x8);
         loc_8 = ebx + loc_8;
     }

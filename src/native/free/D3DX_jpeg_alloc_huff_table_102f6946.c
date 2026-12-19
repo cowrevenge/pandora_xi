@@ -7,7 +7,7 @@ void D3DX_jpeg_alloc_huff_table(uint32_t arg1, uint32_t *out_eax)
 uint32_t t1;
 
     *out_eax = arg1;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (4))) + (0))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (4)), arg1, 0u, 0x112u);
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (4))) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (4))), (uint32_t)(uintptr_t)(arg1), 0u, 0x112u);
     xi_st8(XI_PTR(unsigned char *, t1) + (273), (uint8_t)(0u));
     return;
 }

@@ -62,7 +62,7 @@ unsigned af;
     xi_st32(pnx_sp0 + (-524), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x1fu));
     xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-516)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x1fu, 1u, 2u);
+    t4 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1fu, 1u, 2u);
     if (t4 != 0u)
     {
         esi = t4;
@@ -102,7 +102,7 @@ L_100e8519: ;
     xi_st32(pnx_sp0 + (-532), (uint32_t)(esi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (508), xi_ld32(pnx_sp0 + (-520)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(esi, 0xcu, t9);
+    t10 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 0xcu, (uint32_t)(uintptr_t)(t9));
     *out_esi = xi_ld32(pnx_sp0 + (-504));
     return (t10 & 0xffffff00u) | 1u;
     return eax;

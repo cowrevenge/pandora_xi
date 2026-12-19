@@ -54,7 +54,7 @@ uint32_t eax;
             t5 = (YmScheduler_fn_1003fd70(0x24u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_edx);
             *out_edx = t6;
-    t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (144))))(t3, 0x1047bbc8u, t5, 0x24u, t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u)));
+    t7 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (144))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t3), 0x1047bbc8u, (uint32_t)(uintptr_t)(t5), 0x24u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u))));
             t8 = (*out_edx);
             eax = t7;
             edx = t8;

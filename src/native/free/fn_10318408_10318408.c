@@ -184,7 +184,7 @@ E_10318495:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031876eu)(arg1, t10, in_edi);
+    t11 = pnx_gcall(0x1031876eu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(in_edi));
     t12 = (*out_edx);
     if (t11 == 0u)
     {
@@ -244,7 +244,7 @@ E_103184f3:
     *out_ecx = 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290d8u))))(0x1031858au, 1u);   /* kernel32.dll!SetConsoleCtrlHandler */
+    t15 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290d8u))), 0x10u, 0u, 0u, 0u, 2u, 0x1031858au, 1u);   /* kernel32.dll!SetConsoleCtrlHandler */
     t16 = (*out_ecx);
     t17 = (*out_edx);
     if (t15 != 1u)
@@ -333,7 +333,7 @@ E_10318528:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329168u)))();   /* kernel32.dll!GetLastError */
+    t18 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329168u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetLastError */
     t19 = (*out_ecx);
     t20 = (*out_edx);
     t21 = (free_doserrno_10319c92(eax, t19, t20, (uint32_t *)(uintptr_t)(out_eax)), 0u);

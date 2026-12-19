@@ -52,7 +52,7 @@ L_10316607: ;
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_edx = t6;
-        ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx + esi * 4u + 8u))))();
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx + esi * 4u + 8u))), 0x10u, 0u, 0u, 0u, 0u);
         t7 = (*out_edx);
         edx = t7;
     }

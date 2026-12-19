@@ -342,7 +342,7 @@ E_1004394b:
             t34 = xi_ld32(XI_PTR(unsigned char *, t33) + (0));
             t35 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-            t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (304))))(ecx, t33, 0x152u);
+            t36 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t33), 0x152u);
             t37 = (*out_ecx);
             t38 = (*out_edx);
             xi_st32(pnx_sp0 + (-64), (uint32_t)(0x152u));

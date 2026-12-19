@@ -26,7 +26,7 @@ E_10261f80:
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (20))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (12)));
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (12))));
     t3 = (*out_edx);
     if (t2 == xi_ld32(XI_PTR(unsigned char *, arg1) + (16))) goto L_10261f9b;
     edx = t3;

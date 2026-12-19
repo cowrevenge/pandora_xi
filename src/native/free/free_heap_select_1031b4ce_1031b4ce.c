@@ -83,7 +83,7 @@ E_1031b4ce:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-4676), xi_ld32(pnx_sp0 + (-4660)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)));   /* kernel32.dll!GetVersionExA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156))));   /* kernel32.dll!GetVersionExA */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -117,7 +117,7 @@ E_1031b511:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4660), xi_ld32(pnx_sp0 + (-4660)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290c0u))))(0x1034a3e8u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4656)), 0x1090u);   /* kernel32.dll!GetEnvironmentVariableA */
+    t4 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290c0u))), 0x10u, 0u, 0u, 0u, 3u, 0x1034a3e8u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4656))), 0x1090u);   /* kernel32.dll!GetEnvironmentVariableA */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u)
@@ -182,7 +182,7 @@ E_1031b575:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-416));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4652), xi_ld32(pnx_sp0 + (-4660)));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329150u)))(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-416)), 0x104u);   /* kernel32.dll!GetModuleFileNameA */
+        t10 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329150u)), 0x10u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-416))), 0x104u);   /* kernel32.dll!GetModuleFileNameA */
         t11 = (*out_edx);
         if (xi_ld8(pnx_sp0 + (-416)) == 0u)
         {

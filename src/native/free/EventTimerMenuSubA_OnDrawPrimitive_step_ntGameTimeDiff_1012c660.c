@@ -140,7 +140,7 @@ E_1012c673:
         *out_ecx = t12;
         *out_edx = t13;
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-88)));
-        t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c93c0u)(t11, xi_ld32(pnx_sp0 + (-96)), in_edi);
+        t14 = pnx_gcall(0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-96))), (uint32_t)(uintptr_t)(in_edi));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         xi_st32(pnx_sp0 + (-104), (uint32_t)(t14));

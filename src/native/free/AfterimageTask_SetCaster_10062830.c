@@ -24,7 +24,7 @@ uint32_t edx;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t1 = pnx_gcall(0x1003b6d0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     if (t1 == 0u)
     {
@@ -34,10 +34,10 @@ uint32_t edx;
     {
         edx = t2;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+        t3 = pnx_gcall(0x1003b6d0u, 0x0u, 0u, 0u, 0u, 0u);
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
         t4 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (364))))(t3);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (364))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
         t5 = machine_edx;
         edx = t5;
     }
@@ -46,7 +46,7 @@ uint32_t edx;
     (CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t6 = machine_edx;
     *out_edx = t6;
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t7 = pnx_gcall(0x1003b6d0u, 0x0u, 0u, 0u, 0u, 0u);
     t8 = machine_edx;
     if (t7 == 0u)
     {
@@ -56,10 +56,10 @@ uint32_t edx;
     {
         edx = t8;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+        t9 = pnx_gcall(0x1003b6d0u, 0x0u, 0u, 0u, 0u, 0u);
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
         t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (360))))(t9);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (360))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t9));
         t11 = machine_edx;
         edx = t11;
     }

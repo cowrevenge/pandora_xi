@@ -13,7 +13,7 @@ void chat_do_A(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)(param_1, 0);
+      pnx_gcall(0x10080dc0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, (uint32_t)(uintptr_t)(param_1), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

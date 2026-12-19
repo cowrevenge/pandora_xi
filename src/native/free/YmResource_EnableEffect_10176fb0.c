@@ -36,7 +36,7 @@ uint32_t eax;
     t3 = (uint32_t)(uintptr_t)((YmResource_YmResource_GetRootParent((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
         t4 = (*out_edx);
         *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10179430u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), t3));
+    t5 = (uint32_t)(uintptr_t)(pnx_gcall(0x10179430u, 0x2u, 0u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10631f24u))), 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), (uint32_t)(uintptr_t)(t3)));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

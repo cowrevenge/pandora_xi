@@ -120,7 +120,7 @@ E_10256c8d:
     *out_eax = eax - edi;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(t5, t4, eax - edi, in_edi, in_esi);
+    t6 = pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(eax - edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t7 = (*out_edx);
     t8 = xi_ld32(self + (8)) - edi;
     *out_ebp = ebp;

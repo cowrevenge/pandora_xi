@@ -199,7 +199,7 @@ E_1007b7e7:
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-60), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
     *out_edx = loc_10;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100780d0u)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t15, 3u, edi, loc_10, t14, loc_8, 0u);
+    pnx_gcall(0x100780d0u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), (uint32_t)(uintptr_t)(t15), 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(loc_8), 0u);
     t16 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));

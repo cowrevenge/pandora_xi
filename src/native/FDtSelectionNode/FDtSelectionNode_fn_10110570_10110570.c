@@ -18,7 +18,7 @@ void FDtSelectionNode_fn_10110570(uint32_t param_1, uint32_t param_2, uint32_t i
 
     (FDtSelectionNode_dtor(0u, XI_CAST(unsigned char *, 0u), param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       if ((param_2 & 1) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(in_esi);
+        pnx_gcall(0x101086b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

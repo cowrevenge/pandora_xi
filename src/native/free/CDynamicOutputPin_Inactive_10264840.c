@@ -12,7 +12,7 @@ uint32_t CDynamicOutputPin_Inactive(unsigned char *self, uint32_t eax, uint32_t 
     const uint32_t handle = xi_ld32(self + (208));
 
     /* 1026484a: call dword ptr [0x103291c4]  (SetEvent, stdcall) */
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c4u)))(handle);
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c4u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
 
     /* 10264850: mov ecx, esi */
     /* 10264852: pop esi  -> restore the caller's esi before the tail call */

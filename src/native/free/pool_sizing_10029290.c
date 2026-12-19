@@ -67,7 +67,7 @@ E_10029290:
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-40)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291b4u)))((uint32_t)(uintptr_t)(pnx_sp0 + (-32)));   /* kernel32.dll!GlobalMemoryStatus */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291b4u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-32))));   /* kernel32.dll!GlobalMemoryStatus */
     t1 = (*out_edx);
     t2 = xi_ld32(pnx_sp0 + (-24)) >> 0x14u;
     t3 = xi_ld32(pnx_sp0 + (-24));

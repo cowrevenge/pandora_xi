@@ -16,7 +16,7 @@ const unsigned char *local = pnx_sp0 - (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
 
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(local) - 4u));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022afb0u)(arg0, (uint32_t)(uintptr_t)(local), (uint32_t)(uintptr_t)(arg_addr));
+    pnx_gcall(0x1022afb0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg0), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(local)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(arg_addr)));
 
     const uint32_t local_val = xi_ld32(pnx_sp0 + (-4));
     const uint32_t arg_val = arg_0x4;

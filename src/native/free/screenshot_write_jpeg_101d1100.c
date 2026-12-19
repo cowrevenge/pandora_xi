@@ -37,7 +37,7 @@ void screenshot_write_jpeg(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ec
             uVar2 = JpegScreenshot_WriteWithFileMngB(iVar5, param_1, &pnx_callee_eax);
           }
           (YkJpeg_YkJpeg_ctor_alt(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(iVar5);
+          pnx_gcall(0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(iVar5));
         }
       }
       *out_eax = (uint32_t)(uVar2); return;

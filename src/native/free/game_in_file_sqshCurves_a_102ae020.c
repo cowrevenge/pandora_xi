@@ -125,7 +125,7 @@ L_102ae0e4: ;
     eax = eax * 3u;
     t10 = eax * 4u + edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ae330u)(t10, edi, arg3, arg4, arg5);
+    pnx_gcall(0x102ae330u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5));
     return;
 L_102ae112: ;
     t11 = eax * 4u + edx;

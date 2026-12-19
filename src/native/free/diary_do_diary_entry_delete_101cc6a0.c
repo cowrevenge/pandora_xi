@@ -36,7 +36,7 @@ L_101cc6d8: ;
     return (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 4u);
 L_101cc6de: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101ccba0u)(eax);
+    pnx_gcall(0x101ccba0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
     return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x31cu);
     return eax;
 }

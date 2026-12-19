@@ -51,7 +51,7 @@ L_102f87b5: ;
         eax = eax | 8u;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7fe0u)(arg1, arg3);
+    pnx_gcall(0x102f7fe0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     t4 = machine_edx;
     edx = t4;
 L_102f87ce: ;

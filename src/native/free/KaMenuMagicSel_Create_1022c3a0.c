@@ -180,7 +180,7 @@ E_1022c49b:
             *out_eax = esi * 5u;
             *out_ecx = esi * 0x19u;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-40)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022b7d0u)(t5, in_esi, in_ebp, in_edi, in_ebx);
+            t6 = pnx_gcall(0x1022b7d0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebx));
             t7 = (*out_ecx);
             if ((uint8_t)t6 == 0u) goto L_1022c579;
             eax = t6;

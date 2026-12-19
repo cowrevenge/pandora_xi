@@ -6,7 +6,7 @@ uint32_t CD3DXLockSurface_dtor(unsigned char *self, uint32_t in_edx, uint32_t *o
 {
 uint32_t result;
 
-    result = ((uint32_t (*)(void))(uintptr_t)0x102e0f9cu)();
+    result = pnx_gcall(0x102e0f9cu, 0x0u, 0u, 0u, 0u, 0u);
     *out_edx = in_edx;
     return result;
     return 0u;

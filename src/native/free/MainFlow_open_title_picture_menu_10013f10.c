@@ -80,7 +80,7 @@ L_10013f27: ;
     t23 = in_ecx;
     t24 = machine_edx;
     *out_edx = t24;
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10093720u)();
+    t25 = pnx_gcall(0x10093720u, 0x0u, 0u, 0u, 0u, 0u);
     t26 = machine_edx;
     if ((uint8_t)t25 != 0u)
     {

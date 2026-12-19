@@ -91,7 +91,7 @@ L_10014a87: ;
     }
     edx = t2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x100f10f0u)();
+    t4 = pnx_gcall(0x100f10f0u, 0x0u, 0u, 0u, 0u, 0u);
     if (t4 != 0u)
     {
         eax = t4;

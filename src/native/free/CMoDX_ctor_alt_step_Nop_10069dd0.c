@@ -55,7 +55,7 @@ E_10069dd0:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293f8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 8u);   /* winmm.dll!timeGetDevCaps */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293f8u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), 8u);   /* winmm.dll!timeGetDevCaps */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -100,7 +100,7 @@ E_10069e17:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032940cu)))(eax);   /* winmm.dll!timeBeginPeriod */
+        t5 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032940cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* winmm.dll!timeBeginPeriod */
         t6 = (*out_ecx);
         t7 = (*out_edx);
         eax = t5;
@@ -110,7 +110,7 @@ E_10069e17:
 E_10069e1e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)))();   /* winmm.dll!timeGetTime */
+    t8 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
     eax = t8;
 E_10069e24:
     t9 = xi_ld32(self + (3528));
@@ -123,7 +123,7 @@ E_10069e24:
     t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (12));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t10) + (0))) + (28))))(xi_ld32(XI_PTR(unsigned char *, t10) + (0)), t10, (uint32_t)(uintptr_t)(self + 0xdccu));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t10) + (0))) + (28))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (0))), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0xdccu)));
 E_10069e5a:
     t11 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (3528))) + (12));
     t12 = xi_ld32(self + (3528));

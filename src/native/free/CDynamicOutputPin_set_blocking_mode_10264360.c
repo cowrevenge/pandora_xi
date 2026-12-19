@@ -73,7 +73,7 @@ E_10264389:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291fcu)))(arg3);   /* kernel32.dll!ResetEvent */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291fcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg3));   /* kernel32.dll!ResetEvent */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)

@@ -36,7 +36,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))((XI_GLOBAL(uint32_t, 0x106671bcu)));
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x106671bcu))));
     t3 = (*out_edx);
     t4 = (uint32_t)(uintptr_t)((KaMenuBuff_fn_10221920(0u, (struct KaMenuBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10227f70u, 0x10228080u, 0u, 0u, 0x24u, in_ebp, in_ebx, in_edi, t3, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t5 = (*out_edx);

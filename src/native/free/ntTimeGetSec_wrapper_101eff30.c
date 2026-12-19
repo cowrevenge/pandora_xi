@@ -26,7 +26,7 @@ L_101eff41: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 - xi_ld32(XI_PTR(unsigned char *, esi) + (-4)) < 2u)

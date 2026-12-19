@@ -6,6 +6,6 @@ void D3DX_out_of_memory(uint32_t in_eax, uint32_t in_edx)
 {
 xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (0))) + (20), (uint32_t)(0x35u));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (0))) + (24), (uint32_t)(in_edx));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (0))) + (0))))(xi_ld32(XI_PTR(unsigned char *, in_eax) + (0)), in_eax);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (0))), (uint32_t)(uintptr_t)(in_eax));
     return;
 }

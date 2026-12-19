@@ -166,7 +166,7 @@ E_100240bb:
     t9 = arg_0x14;
     xi_st32(pnx_sp0 + (-96), (uint32_t)(t9));
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10024330u)(t9, t8, t7, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), (uint32_t)(uintptr_t)(pnx_sp0 + (-56)));
+    pnx_gcall(0x10024330u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-56))));
     ebx = t9;
 E_100240dd:
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));

@@ -25,7 +25,7 @@ E_10154d00:
     if (xi_ld32(self + (4)) != 0u) goto L_10154d0c;
 E_10154d07:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (20))))((uint32_t)(uintptr_t)(xi_ld32(self + (0))), (uint32_t)(uintptr_t)(self), in_edx); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (20))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (0)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx))); return;
 L_10154d0c: ;
 E_10154d0c:
     t1 = xi_ld32(self + (24));

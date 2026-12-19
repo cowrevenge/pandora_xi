@@ -4,5 +4,5 @@
 
 void free_controlfp_10311cef(uint32_t param1, uint32_t param2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311cbau)(param1, param2 & 0xfff7ffffu);
+pnx_gcall(0x10311cbau, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(param1), (uint32_t)(uintptr_t)(param2 & 0xfff7ffffu));
 }

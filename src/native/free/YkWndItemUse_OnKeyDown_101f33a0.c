@@ -152,12 +152,12 @@ E_101f33f5:
     *out_edx = in_edx;
     t5 = (XI_GLOBAL(uint32_t, 0x10666ea4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 2u);
+    t6 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 2u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     *out_edx = t8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, 0x3eu);
+    t9 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x3eu);
     t10 = (*out_edx);
     *out_edx = t10;
     t11 = YkWndItem_GetCurData(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))));

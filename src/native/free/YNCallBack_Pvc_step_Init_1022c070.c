@@ -135,7 +135,7 @@ E_1022c0f0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-2084), xi_ld32(pnx_sp0 + (-2060)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021e500u)((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u), 0x400u, in_edi, in_esi));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall(0x1021e500u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u)), 0x400u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi)));
     t2 = (*out_edx);
     xi_st32(self + (2176), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (2060), xi_ld32(pnx_sp0 + (-2068)));

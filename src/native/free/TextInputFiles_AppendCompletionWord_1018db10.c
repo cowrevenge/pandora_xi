@@ -67,7 +67,7 @@ E_1018db41:
         t2 = arg_0xc;
         *out_eax = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (8))))(edi, arg4, t2);
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(t2));
         if (t3 == 0u) goto L_1018db5a;
 E_1018db52:
         if ((int32_t)(esi + 1u) < (int32_t)ebp)

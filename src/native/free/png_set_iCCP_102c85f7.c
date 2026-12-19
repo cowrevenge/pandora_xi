@@ -84,7 +84,7 @@ E_102c8617:
                     *out_ecx = t14;
                     *out_edx = t15;
                     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-                    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(t13, arg5, arg6, arg1, arg6);
+                    t16 = pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg6));
                     t17 = (*out_ecx);
                     t18 = (*out_edx);
                     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-56)));

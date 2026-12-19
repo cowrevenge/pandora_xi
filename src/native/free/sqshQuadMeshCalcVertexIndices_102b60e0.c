@@ -294,7 +294,7 @@ E_102b626a:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x102b6000u)(esi);
+            pnx_gcall(0x102b6000u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
             t22 = (*out_ecx);
             t23 = (*out_edx);
             ecx = t22;
@@ -307,7 +307,7 @@ E_102b6273:
 E_102b627a:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102b5ee0u)(esi);
+    pnx_gcall(0x102b5ee0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = edi;

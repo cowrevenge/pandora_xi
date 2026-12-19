@@ -4,5 +4,5 @@
 
 void free_hextodec_fragment_1031aceb(unsigned char *self, uint32_t arg)
 {
-((uint32_t (*)(uint32_t))(uintptr_t)0x1032435eu)(arg);
+pnx_gcall(0x1032435eu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
 }

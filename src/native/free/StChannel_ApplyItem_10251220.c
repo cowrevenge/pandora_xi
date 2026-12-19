@@ -75,7 +75,7 @@ E_1025125a:
         t2 = (eax & 0xffffff00u) | (uint8_t)(eax | 2u);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t2));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1027dd90u)(esi);
+        pnx_gcall(0x1027dd90u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t3 = in_ecx;
         t4 = in_edx;
         ecx = t3;

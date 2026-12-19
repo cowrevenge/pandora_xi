@@ -149,7 +149,7 @@ E_1026fce4:
     *out_ecx = ecx;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(t9, ebx, 8u, xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)));
+    t10 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(ebx), 8u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 != 0u)

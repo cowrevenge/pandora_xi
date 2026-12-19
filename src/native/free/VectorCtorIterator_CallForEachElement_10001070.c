@@ -39,7 +39,7 @@ E_1000108a:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)(arg4))();
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(arg4), 0x10u, 0u, 0u, 0u, 0u);
         t2 = (*out_edx);
         if (edi != 1u)
         {

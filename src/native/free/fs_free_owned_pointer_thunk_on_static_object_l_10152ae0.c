@@ -18,7 +18,7 @@ const uint32_t self = 0x10578648u;
      * for this specific wrapper context (stack_args=0 in contract), we assume 0 stack arguments.
      * EDX is not modified by the setup instructions, so we pass the current (*out_edx).
      */
-    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(self, (*out_edx));
+    uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((*out_edx)));
     
     /* 
      * The judge compares EAX and EDX. 

@@ -410,7 +410,7 @@ E_10041edc:
                 xi_st32(pnx_sp0 + (-828), (uint32_t)(t34));
                 *out_eax = t34;
                 xi_st32(pnx_sp0 + (820), xi_ld32(pnx_sp0 + (-820)));
-                t35 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t34) + (0))) + (304))))(xi_ld32(XI_PTR(unsigned char *, t34) + (0)), t34, 0x144u);
+                t35 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t34) + (0))) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (0))), (uint32_t)(uintptr_t)(t34), 0x144u);
                 xi_st32(pnx_sp0 + (-824), (uint32_t)(0x1cu));
                 xi_st32(pnx_sp0 + (-828), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-624))));
                 xi_st32(pnx_sp0 + (-832), (uint32_t)(2u));

@@ -55,7 +55,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))((uint32_t)(uintptr_t)(self)));
+    t6 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
@@ -82,7 +82,7 @@ L_102eea40: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))(ecx);
+    t11 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
     t12 = (*out_edx);
     if ((uint8_t)t11 != 0u)
     {
@@ -107,7 +107,7 @@ L_102eea66: ;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (28), (uint32_t)(t15));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))))(t15);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t15));
     t17 = (*out_edx);
     t18 = arg_0x4;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(ebx + 1u));
@@ -115,7 +115,7 @@ L_102eea66: ;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (20));
     t19 = xi_ld32(XI_PTR(unsigned char *, esi) + (20));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (16))))(t15 - 2u);
+    t20 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t15 - 2u));
     eax = (t20 & 0xffffff00u) | 1u;
     goto L_102eeaad;
     return eax;

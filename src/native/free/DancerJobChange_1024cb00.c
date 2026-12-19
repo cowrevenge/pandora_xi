@@ -156,7 +156,7 @@ E_1024cb32:
     t13 = (*out_edx);
     *out_esi = 0u;
     *out_edx = t13;
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x1024cc50u)();
+    t14 = pnx_gcall(0x1024cc50u, 0x0u, 0u, 0u, 0u, 0u);
     t15 = (*out_edx);
     *out_edx = t15;
     t16 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103502e8u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);

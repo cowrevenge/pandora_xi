@@ -38,7 +38,7 @@ E_1026d62d:
     *out_ecx = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032942cu)))(t1);   /* ws2_32.dll!WSACloseEvent */
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032942cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));   /* ws2_32.dll!WSACloseEvent */
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;

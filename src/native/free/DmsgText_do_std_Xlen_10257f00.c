@@ -151,7 +151,7 @@ E_10257f7b:
     *out_ebp = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102554b0u)(ebx);
+    pnx_gcall(0x102554b0u, 0x2u, 0u, (uint32_t)(uintptr_t)(arg1), 0u, 1u, (uint32_t)(uintptr_t)(ebx));
     t6 = (*out_edx);
     t7 = machine_ebp;
     t8 = machine_ebx;

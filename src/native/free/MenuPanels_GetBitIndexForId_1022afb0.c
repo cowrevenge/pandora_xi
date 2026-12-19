@@ -24,7 +24,7 @@ uint32_t ecx;
     default: break;
     }
 E_1022afb0:
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10153ff0u)(arg1);
+    t1 = pnx_gcall(0x10153ff0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
     t2 = machine_edx;
     t3 = (TargetMenu_GetWordAt(t1, arg1, 0u, &pnx_callee_eax), 0u);
     t4 = (uint16_t)t3 >> 5u;

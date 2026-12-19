@@ -81,7 +81,7 @@ E_10009833:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032937cu)))(eax, 0x7f00u);   /* user32.dll!LoadCursorA */
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032937cu)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 0x7f00u);   /* user32.dll!LoadCursorA */
         t7 = in_ecx;
         t8 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 0xa04u), (uint32_t)(t6));
@@ -93,7 +93,7 @@ E_10009846:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329380u)))(eax);   /* user32.dll!SetCursor */
+    t9 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329380u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* user32.dll!SetCursor */
     t10 = machine_edx;
     eax = t9;
     edx = t10;

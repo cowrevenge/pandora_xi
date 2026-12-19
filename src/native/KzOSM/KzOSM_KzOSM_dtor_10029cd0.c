@@ -65,7 +65,7 @@ uint32_t eax;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         t6 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (24))))(ecx, 1u);
+        t7 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t8 = (*out_edx);
         self->field_0x4 = (uint32_t)(0u);
 ;

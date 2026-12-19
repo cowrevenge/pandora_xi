@@ -38,7 +38,7 @@ E_100f32d4:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u);
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u);
     t2 = machine_edx;
     if (t1 != 0x17u)
     {

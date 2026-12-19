@@ -82,7 +82,7 @@ E_101cca00:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-48)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t1));

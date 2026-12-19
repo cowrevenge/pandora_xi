@@ -204,7 +204,7 @@ L_10238239: ;
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-288)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c60e0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), t22, t21, t20, 0xb0u, t19);
+    pnx_gcall(0x101c60e0u, 0x2u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (48))), 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-256))), (uint32_t)(uintptr_t)(t22), (uint32_t)(uintptr_t)(t21), (uint32_t)(uintptr_t)(t20), 0xb0u, (uint32_t)(uintptr_t)(t19));
     t23 = (*out_edx);
     t24 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (-292), (uint32_t)(t24));

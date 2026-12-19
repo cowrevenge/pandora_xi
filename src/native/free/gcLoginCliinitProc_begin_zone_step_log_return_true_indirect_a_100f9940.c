@@ -97,7 +97,7 @@ L_100f99fd: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x100f9b20u)();
+    t13 = pnx_gcall(0x100f9b20u, 0x0u, 0u, 0u, 0u, 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     t16 = (FDtXi_clear_work_area(), 0u);

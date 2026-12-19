@@ -154,7 +154,7 @@ L_10178852: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc680u)(1u, t14);
+    t15 = pnx_gcall(0x100fc680u, 0x0u, 0u, 0u, 0u, 2u, 1u, (uint32_t)(uintptr_t)(t14));
     t16 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)((uint8_t)t15);
 ;

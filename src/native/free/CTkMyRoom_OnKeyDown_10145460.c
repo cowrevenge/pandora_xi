@@ -315,7 +315,7 @@ E_10145551:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t28 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)(loc_c, 0u);
+    t28 = pnx_gcall(0x10080dc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(loc_c), 0u);
     t29 = (*out_edx);
     eax = t28;
     edx = t29;

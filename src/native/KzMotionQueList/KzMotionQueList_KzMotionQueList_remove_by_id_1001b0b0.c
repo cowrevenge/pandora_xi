@@ -42,7 +42,7 @@ L_1001b0c1: ;
         t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         t2 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (36))))(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         t4 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) != arg1)
         {

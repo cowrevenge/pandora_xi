@@ -86,7 +86,7 @@ uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, ui
            Cdecl source order:
              FUN_10318b86(0, &local_20)
         */
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10318b86u)(0u, local_20);
+        pnx_gcall(0x10318b86u, 0x0u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)(local_20));
 
         /*
            edx is whatever the second call left there.

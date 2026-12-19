@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329198u)))(arg1 + 8u);   /* kernel32.dll!InterlockedIncrement */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329198u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 8u));   /* kernel32.dll!InterlockedIncrement */
     t1 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) > 1u)
     {

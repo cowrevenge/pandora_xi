@@ -35,7 +35,7 @@ L_1015eeb7: ;
                 *out_edx = t1;
                 t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (44))))(ecx, arg1, t1);
+                t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (44))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1));
                 t4 = machine_edx;
                 eax = t3;
                 edx = t4;

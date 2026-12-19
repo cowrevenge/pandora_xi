@@ -19,7 +19,7 @@ E_101a7090:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(arg3, 0x11u, 0u);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), 0x11u, 0u);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

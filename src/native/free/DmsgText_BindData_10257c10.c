@@ -33,7 +33,7 @@ L_10257c48: ;
             ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (28));
             t4 = edi * 8u + xi_ld32(self + (12));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102573e0u)(t4, in_edi, in_esi);
+            pnx_gcall(0x102573e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         }
         if (edi + 1u < xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (40)))
         {

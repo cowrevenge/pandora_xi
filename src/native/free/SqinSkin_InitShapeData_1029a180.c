@@ -29,7 +29,7 @@ uint32_t ecx;
         if (arg3 != 0u)
         {
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t1 = ((uint32_t (*)(void))(uintptr_t)0x102aeeb0u)();
+            t1 = pnx_gcall(0x102aeeb0u, 0x0u, 0u, 0u, 0u, 0u);
             xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(t1));
             xi_st32(XI_PTR(unsigned char *, t1) + (20), (uint32_t)(arg5));
             xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (36))) + (40), (uint32_t)(arg2));

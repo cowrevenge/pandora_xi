@@ -118,7 +118,7 @@ E_10320a97:
             *out_ecx = 0x11u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-            t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)))(esi + 0xcu);   /* kernel32.dll!InitializeCriticalSection */
+            t5 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 0xcu));   /* kernel32.dll!InitializeCriticalSection */
             t6 = in_ecx;
             t7 = machine_edx;
             xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (8)) + 1u));
@@ -140,7 +140,7 @@ E_10320aac:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(esi + 0xcu);   /* kernel32.dll!EnterCriticalSection */
+    t10 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 0xcu));   /* kernel32.dll!EnterCriticalSection */
     t11 = in_ecx;
     t12 = machine_edx;
     if (!(xi_ld8(XI_PTR(unsigned char *, esi) + (4)) & 1u)) goto L_10320ad4;
@@ -152,7 +152,7 @@ E_10320abc:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(ebx);   /* kernel32.dll!LeaveCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebx));   /* kernel32.dll!LeaveCriticalSection */
     t13 = in_ecx;
     t14 = machine_edx;
     ecx = t13;
@@ -244,7 +244,7 @@ L_10320b4e: ;
 E_10320b4e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10320d4fu)(ebx << 5u);
+    t19 = pnx_gcall(0x10320d4fu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebx << 5u));
     t20 = machine_edx;
     eax = t19;
     ecx = ebx << 5u;

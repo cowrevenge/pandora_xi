@@ -6,7 +6,7 @@ uint32_t frame_call_helper_indirect(unsigned char *self, uint32_t eax, uint32_t 
 {
 const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329400u));
 
-    ((uint32_t (*)(void))(uintptr_t)target)();
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
 
 
     *out_edx = edx;

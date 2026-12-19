@@ -47,7 +47,7 @@ uint32_t eax;
 E_1014a930:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (80))))((uint32_t)(uintptr_t)(self), arg1);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (80))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1));
     t1 = (*out_edx);
     t2 = xi_ld32(self + (8));
     xi_st8(self + (70), (uint8_t)((uint8_t)arg1));

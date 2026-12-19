@@ -9,7 +9,7 @@ void FsConfig_save_tig_if_dirty(uint32_t param_1, uint32_t in_eax, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (10)) == '\x01') {
-        ((uint32_t (*)(void))(uintptr_t)0x101954f0u)();
+        pnx_gcall(0x101954f0u, 0x0u, 0u, 0u, 0u, 0u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

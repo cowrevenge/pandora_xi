@@ -30,7 +30,7 @@ L_100d44ff: ;
         *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_edx = t2;
         t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (24))))(esi, 1u);
+        t4 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), 1u);
         t5 = (*out_edx);
         if (t1 != 0u)
         {

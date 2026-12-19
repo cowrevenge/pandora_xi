@@ -49,7 +49,7 @@ uint32_t bgm_stream_read_wave_header(uint32_t param_1, uint32_t param_2, uint32_
          */
     const unsigned char *esp_at_tail = pnx_sp0 + (28);
         xi_st32(pnx_sp0 + (28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(esp_at_tail) + 4u));
-        ((uint32_t (*)(void))(uintptr_t)0x10249615u)();
+        pnx_gcall(0x10249615u, 0x0u, 0u, 0u, 0u, 0u);
         xi_st32(pnx_sp0 + (24), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(esp_at_tail) + 4u));
         return in_eax;
     }

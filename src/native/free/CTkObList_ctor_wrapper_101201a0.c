@@ -10,7 +10,7 @@ void CTkObList_ctor_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (CTkObList_ctor(XI_CAST(uint32_t *, param_1)), 0u);
-      ((uint32_t (*)(void))(uintptr_t)0x101201c0u)();
+      pnx_gcall(0x101201c0u, 0x0u, 0u, 0u, 0u, 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

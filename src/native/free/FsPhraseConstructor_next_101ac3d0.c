@@ -53,7 +53,7 @@ uint32_t ecx;
         }
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101a1580u)(loc_10, loc_c);
+        pnx_gcall(0x101a1580u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(loc_c));
         t3 = machine_edx;
         edx = t3;
     }

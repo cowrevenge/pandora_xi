@@ -50,7 +50,7 @@ E_1006f0d4:
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
     t1 = ((uint32_t)(uintptr_t)self->field_0x0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (188))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xaa0u), arg2);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (188))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xaa0u)), (uint32_t)(uintptr_t)(arg2));
     t3 = (*out_edx);
     t4 = arg_0xc;
     { /* movaps xmm4, xmmword ptr [ecx] */ uint32_t A = (uint32_t)(uintptr_t)(self) + 0xaa0u; pnx_xmm[4] = pnx_ld128(A); }

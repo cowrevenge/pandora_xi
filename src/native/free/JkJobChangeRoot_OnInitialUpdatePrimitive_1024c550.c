@@ -209,7 +209,7 @@ L_1024c5b7: ;
             *out_eax = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x105783ecu)) + (0));
             *out_edx = t28;
             t29 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x105783ecu)) + (0));
-            t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t29) + (68))))((XI_GLOBAL(uint32_t, 0x105783ecu)), 1u);
+            t30 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t29) + (68))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x105783ecu))), 1u);
             t31 = (*out_edx);
             eax = t30;
             edx = t31;

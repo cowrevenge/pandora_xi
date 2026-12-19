@@ -14,7 +14,7 @@ const uint32_t target = xi_ld32(XI_PTR(unsigned char *, 0x1032d62cu + index * 4u
         *out_eax = target;
         *out_ecx = index;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(void))(uintptr_t)(target))();
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
         return (*out_eax);
     }
 

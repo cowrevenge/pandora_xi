@@ -12,6 +12,6 @@ uint32_t call_GetUserDefaultLCID(uint32_t *eax_val, uint32_t eax, uint32_t *out_
 
     /* jmp dword ptr [0x1032917c] -> tail call to GetUserDefaultLCID */
     uint32_t target = (XI_GLOBAL(uint32_t, 0x1032917cu));
-    return ((uint32_t (*)(void))(uintptr_t)target)();
+    return pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
     return 0u;
 }

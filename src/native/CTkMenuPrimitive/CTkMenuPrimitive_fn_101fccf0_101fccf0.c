@@ -83,7 +83,7 @@ E_101fcd29:
     eax = t9;
 E_101fcd43:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (self->field_0x0)) + (112))))((uint32_t)(uintptr_t)(self));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (self->field_0x0)) + (112))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
 E_101fcd4a:
     self->field_0x6c = (uint32_t)(0u);
 ;

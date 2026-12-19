@@ -23,7 +23,7 @@ E_102c8d8b:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg5) + (40));
     *out_eax = arg5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg5) + (32))))((uint32_t)(uintptr_t)(self), t1, 1u, 0x1cu));
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg5) + (32))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), 1u, 0x1cu));
     t3 = (*out_ecx);
     if (t2 != 0u)
     {

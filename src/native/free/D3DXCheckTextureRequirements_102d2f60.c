@@ -8,7 +8,7 @@ void D3DXCheckTextureRequirements(uint32_t param_1, uint32_t param_2, uint32_t p
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d2c36u)(param_1, param_2, param_3, 0, param_4, param_6, param_7, 3);
+    pnx_gcall(0x102d2c36u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3), 0u, (uint32_t)(uintptr_t)(param_4), (uint32_t)(uintptr_t)(param_6), (uint32_t)(uintptr_t)(param_7), 3u);
       return;
 /* COW_LIFTED END */
 }

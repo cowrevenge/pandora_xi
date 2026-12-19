@@ -87,7 +87,7 @@ L_101a6e21: ;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t7));
     *out_edx = t8;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-24)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c60e0u)(t7, xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 0x4bu, 1u);
+    t9 = pnx_gcall(0x101c60e0u, 0x2u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (28))), 0u, 6u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), 0x4bu, 1u);
     t10 = (*out_edx);
     eax = t9;
     edx = t10;

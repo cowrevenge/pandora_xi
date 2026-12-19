@@ -31,7 +31,7 @@ uint32_t init_D3DXVec4Normalize(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_
     */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc430u));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)target)(arg_0x4, arg_0x8);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8));
 
     return in_eax;
     return 0u;

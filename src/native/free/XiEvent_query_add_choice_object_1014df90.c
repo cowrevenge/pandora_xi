@@ -51,7 +51,7 @@ uint32_t eax;
     t7 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d010u)(arg1);
+    t10 = pnx_gcall(0x1011d010u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
     if ((int16_t)xi_ld16(self + (52)) >= (int32_t)(t10 + 0x4cu))
     {
         eax = t10 + 0x4cu;

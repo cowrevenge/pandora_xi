@@ -110,7 +110,7 @@ E_10220201:
         *out_ecx = t2;
         *out_edx = t3;
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-76)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101039e0u)(t1);
+        t4 = pnx_gcall(0x101039e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
         t5 = in_ecx;
         t6 = machine_edx;
         xi_st32(pnx_sp0 + (-84), (uint32_t)(t4));
@@ -123,7 +123,7 @@ E_10220201:
         xi_st32(pnx_sp0 + (-84), (uint32_t)(t7));
         *out_ecx = t8;
         *out_edx = t9;
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101039e0u)(t7);
+        t10 = pnx_gcall(0x101039e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t7));
         t11 = in_ecx;
         t12 = machine_edx;
         xi_st32(pnx_sp0 + (-88), (uint32_t)(t10));

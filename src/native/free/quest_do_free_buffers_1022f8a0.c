@@ -174,7 +174,7 @@ E_1022f925:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0xcu));
     *out_edx = t30;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
-    t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, 0x18bu);
+    t31 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x18bu);
     t32 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t31));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));

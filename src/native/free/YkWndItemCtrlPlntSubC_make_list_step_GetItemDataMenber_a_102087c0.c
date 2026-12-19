@@ -138,7 +138,7 @@ E_10208847:
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 *out_ecx = t17;
-                t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x287u);
+                t19 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x287u);
                 t20 = (*out_ecx);
                 xi_st32(XI_PTR(unsigned char *, t12) + (76), (uint32_t)(t19));
                 xi_st32(XI_PTR(unsigned char *, t12) + (72), (uint32_t)(ebp));

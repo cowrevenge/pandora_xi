@@ -4,5 +4,5 @@
 
 void call_DeleteCriticalSection(unsigned char *self)
 {
-((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292f4u)))((uint32_t)(uintptr_t)(self));
+pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292f4u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
 }

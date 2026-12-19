@@ -15,7 +15,7 @@ uint32_t t1;
     t2 = (self->field_0xa0);
     t3 = xi_ld32(XI_PTR(unsigned char *, 0x1035b588u + (-(arg1 < 0xcu) & arg1) * 8u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, self->field_0xa0))) + (708))))(t2, t3, t2, t1, 0u, 0u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, self->field_0xa0))) + (708))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 0u, 0u);
     t4 = ((self->field_0x13c) & 0xfffc00ffu) | (uint8_t)(((self->field_0x13c) & 0xfffc1fffu) >> 8u | 0x10u) << 8u;
     self->field_0x13c = (uint32_t)(t4);
 ;

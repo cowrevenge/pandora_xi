@@ -5,5 +5,5 @@
 void D3DX_jpeg_free_small(uint32_t param1, uint32_t param2)
 {
 (void)param1;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10312eedu)(param2);
+    pnx_gcall(0x10312eedu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param2));
 }

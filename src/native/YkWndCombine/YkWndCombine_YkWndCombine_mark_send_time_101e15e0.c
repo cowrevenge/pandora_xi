@@ -8,7 +8,7 @@ void YkWndCombine_YkWndCombine_mark_send_time(uint32_t param_1, uint32_t in_eax,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = ((uint32_t (*)(void))(uintptr_t)0x100dc130u)();
+    uVar1 = pnx_gcall(0x100dc130u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(uVar1));
       return;
 /* COW_LIFTED END */

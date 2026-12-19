@@ -144,7 +144,7 @@ L_10093fcc: ;
 L_10094018: ;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10037350u)(loc_2c, loc_28, loc_24, loc_20, 0x3cu, loc_18, in_ebp);
+        pnx_gcall(0x10037350u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(loc_2c), (uint32_t)(uintptr_t)(loc_28), (uint32_t)(uintptr_t)(loc_24), (uint32_t)(uintptr_t)(loc_20), 0x3cu, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(in_ebp));
         t35 = (*out_ecx);
         t36 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
         XI_GLOBAL(uint8_t, 0x10482f1fu) = (uint8_t)((uint8_t)ebx);

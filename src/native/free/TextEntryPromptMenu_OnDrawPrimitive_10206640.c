@@ -85,7 +85,7 @@ E_10206682:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-152)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xbu, ecx);
+    t3 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(ecx));
     t4 = (*out_ecx);
     xi_st32(pnx_sp0 + (-156), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
@@ -93,7 +93,7 @@ E_10206682:
     *out_ecx = t4;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-140)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), t3, 0u, in_edi, in_esi);
+    pnx_gcall(0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-128))), (uint32_t)(uintptr_t)(t3), 0u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-164), (uint32_t)(0u));
@@ -111,7 +111,7 @@ E_10206682:
     t11 = (uint32_t)(int16_t)(t8 + 4u);
     xi_st32(pnx_sp0 + (-188), (uint32_t)(t11));
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-144)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t11, t10, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0x80808080u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), xi_ld32(pnx_sp0 + (-156)), 0u, in_edi);
+    pnx_gcall(0x10129f00u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-128))), 0u, 0x80808080u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-128))), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-128))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-156))), 0u, (uint32_t)(uintptr_t)(in_edi));
     esi = t7;
 L_10206712: ;
 E_10206712:

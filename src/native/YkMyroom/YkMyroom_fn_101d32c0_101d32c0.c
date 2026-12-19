@@ -116,7 +116,7 @@ L_101d32ee: ;
     *out_ecx = ecx;
     *out_edx = (edx & 0xffffff00u) | (uint8_t)arg2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a8030u)(0u, 1u, 0u);
+    t11 = pnx_gcall(0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 0u, 1u, 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if ((uint8_t)t11 != 0u) goto L_101d336c;

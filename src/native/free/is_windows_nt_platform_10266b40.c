@@ -29,7 +29,7 @@ E_10266b40:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-156), xi_ld32(pnx_sp0 + (-148)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148)));   /* kernel32.dll!GetVersionExA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148))));   /* kernel32.dll!GetVersionExA */
     t2 = (*out_edx);
     if (t1 == 0u)
     {

@@ -78,7 +78,7 @@ E_100a4295:
         t2 = esi + (uint16_t)edi * 0x10u + 0x2c8u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(esi + 0x2c8u, t2, t1, in_edi, in_ebx);
+        pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi + 0x2c8u), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebx));
         t3 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (4), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (4)) - (uint16_t)edi)));
         edx = t3;

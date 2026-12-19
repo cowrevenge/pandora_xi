@@ -64,7 +64,7 @@ L_101bf2ff: ;
     xi_st32(pnx_sp0 + (-276), (uint32_t)(arg3));
     *out_eax = arg3;
     *out_edx = arg2;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548)));
+    t3 = pnx_gcall(0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (496))), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548))));
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;

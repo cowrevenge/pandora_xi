@@ -13,7 +13,7 @@ uint32_t eax = xi_ld32(self + (152));
     *out_edx = edx;
     *out_ecx = ecx;
 
-    ((uint32_t (*)(void))(uintptr_t)0x103152d0u)();
+    pnx_gcall(0x103152d0u, 0x0u, 0u, 0u, 0u, 0u);
 
     eax = (*out_eax);
     eax = (eax & 0xFFFFFF00u) | (uint8_t)((uint8_t)eax & 0x3Fu);

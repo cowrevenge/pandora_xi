@@ -24,7 +24,7 @@ L_100f22b1: ;
     }
     t1 = (arg1 & 0xffff0000u) | xi_ld16(self + (8));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f35f0u)((uint32_t)(uintptr_t)(self), t1, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10));
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall(0x100f35f0u, 0x0u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(arg7), (uint32_t)(uintptr_t)(arg8), (uint32_t)(uintptr_t)(arg9), (uint32_t)(uintptr_t)(arg10)));
     return t2;
     return 0u;
 }

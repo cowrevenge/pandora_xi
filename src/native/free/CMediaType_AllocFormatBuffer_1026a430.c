@@ -41,7 +41,7 @@ E_1026a447:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294acu)))(arg1);   /* ole32.dll!CoTaskMemAlloc */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294acu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));   /* ole32.dll!CoTaskMemAlloc */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -73,7 +73,7 @@ E_1026a46c:
 E_1026a470:
         t4 = xi_ld32(self + (68));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294a8u)))(t4);   /* ole32.dll!CoTaskMemFree */
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));   /* ole32.dll!CoTaskMemFree */
     }
 E_1026a47a:
     xi_st32(self + (68), (uint32_t)(edi));

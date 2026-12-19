@@ -143,7 +143,7 @@ L_10135520: ;
             *out_eax = ((uint32_t)(uintptr_t)self->field_0x0);
             *out_edx = t40;
             t41 = ((uint32_t)(uintptr_t)self->field_0x0);
-            t42 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t41) + (84))))((uint32_t)(uintptr_t)(self));
+            t42 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t41) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
             t43 = (*out_edx);
             *out_edx = t43;
             t44 = (MacroStorageSelectMenu_open(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x105781a4u))), t42, 0u, (XI_GLOBAL(uint32_t, 0x105781a4u)), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -245,7 +245,7 @@ E_101e041d:
 E_101e0425:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xe4u);
+    t15 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xe4u);
     t16 = xi_ld8(self + (28));
     *out_edx = t16;
     t17 = (XI_GLOBAL(uint32_t, 0x10664520u));

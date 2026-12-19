@@ -11,7 +11,7 @@ void item_name_cache_expire(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, 
     int iVar2;
     iVar2 = 6;
       do {
-        iVar1 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+        iVar1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
         if (1 < (uint32_t)(iVar1 - (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (0)))) {
           xi_st8(XI_PTR(unsigned char *, param_1) + (4), (uint8_t)(0));
         }

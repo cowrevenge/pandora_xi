@@ -101,7 +101,7 @@ E_100fb7d6:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0xdu, 1u, 1u);
+    t23 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xdu, 1u, 1u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (t23 == 0u)
@@ -147,7 +147,7 @@ E_100fb811:
         *out_eax = eax;
         *out_edx = t29;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t30 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329480u)))(t29);   /* ws2_32.dll!htons */
+        t30 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329480u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t29));   /* ws2_32.dll!htons */
         t31 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (12), (uint16_t)((uint16_t)t30));
         eax = t30;

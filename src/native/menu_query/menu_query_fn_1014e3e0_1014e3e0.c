@@ -17,7 +17,7 @@ void menu_query_fn_1014e3e0(uint32_t param_1, uint32_t param_2, uint32_t ecx, ui
        was never assigned - cl /W4 C4701. */
     (menu_query_fn_1014e300(XI_CAST(struct menu_query *, param_1), 0u, param_2, 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       if ((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (1354)) != 0) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (24))))(5, ((((uint32_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (76))) & 0xffffu) << 16) | ((uint32_t)((*out_edx)) & 0xffffu)));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, 5u, (uint32_t)(uintptr_t)(((((uint32_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (76))) & 0xffffu) << 16) | ((uint32_t)((*out_edx)) & 0xffffu))));
       }
       return;
 /* COW_LIFTED END */

@@ -51,7 +51,7 @@ E_100612c2:
     t4 = (YmSchedulerTask_GetCaster_a(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
     t5 = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (92))))(t4, cow_f2bits(d3));
+    t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(cow_f2bits(d3)));
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t7;

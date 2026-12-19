@@ -79,7 +79,7 @@ E_103230a5:
 E_103230c2:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))))(0x103230e0u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))), 0x10u, 0u, 0u, 0u, 2u, 0x103230e0u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
 E_103230cf:
     t8 = (XI_GLOBAL(uint8_t, 0x109b2a34u));
     if ((t8 & 4u) == 0u)

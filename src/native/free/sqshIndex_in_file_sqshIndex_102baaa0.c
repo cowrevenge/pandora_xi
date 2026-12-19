@@ -96,7 +96,7 @@ E_102baaad:
         *out_eax = t1;
         xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-12)));
 
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(arg_0x8))(t1);
+        t2 = pnx_gcall((uint32_t)(uintptr_t)(arg_0x8), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
         eax = t2;
 E_102baab8:
         xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24))));

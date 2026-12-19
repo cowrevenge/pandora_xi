@@ -30,7 +30,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x51u, 0u, 0u);
+    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x51u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 0u)
@@ -76,7 +76,7 @@ L_100e545b: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(edi, 0x48u, 0u);
+    t7 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), 0x48u, 0u);
     t8 = machine_edx;
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;

@@ -26,7 +26,7 @@ uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t
        so pass them through unchanged. */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc468u));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)target)(arg_0x4, arg_0x8, arg_0xc, arg_0x10);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10));
 
     /* eax and edx are observable after the tail call. */
     return in_eax;

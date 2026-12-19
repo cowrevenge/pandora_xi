@@ -104,7 +104,7 @@ E_1026f999:
 E_1026f99e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t7 = pnx_gcall(0x102750b0u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t7;
 E_1026f9a3:
     xi_st32(XI_PTR(unsigned char *, esi) + (140), (uint32_t)(eax));
@@ -149,7 +149,7 @@ L_1026f9ab: ;
 E_1026f9ab:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t8 = pnx_gcall(0x102750b0u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t8;
 E_1026f9b0:
     t9 = eax - xi_ld32(XI_PTR(unsigned char *, esi) + (140));

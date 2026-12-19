@@ -158,7 +158,7 @@ E_101b283a:
     *out_edx = t45;
     t46 = (XI_GLOBAL(uint32_t, 0x103d3c64u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t47 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101aff50u)(t45);
+    t47 = pnx_gcall(0x101aff50u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t45));
     t48 = (*out_ecx);
     t49 = (*out_edx);
     eax = t47;
@@ -170,7 +170,7 @@ E_101b2849:
 E_101b2853:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102bc858u)(esi, 0x15u, 3u, 0u);
+    pnx_gcall(0x102bc858u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), 0x15u, 3u, 0u);
     t50 = (*out_edx);
     edx = t50;
 E_101b285f:
@@ -179,7 +179,7 @@ E_101b285f:
     *out_edx = edx;
     t52 = (XI_GLOBAL(uint32_t, 0x103d3c64u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t53 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101aff60u)(t51, esi);
+    t53 = pnx_gcall(0x101aff60u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t51), (uint32_t)(uintptr_t)(esi));
     t54 = (*out_edx);
     eax = t53;
     edx = t54;
@@ -381,7 +381,7 @@ E_101b29ac:
     *out_edx = xi_ld32(self + (0));
     t2 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (32))))((uint32_t)(uintptr_t)(self)));
+    t3 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (32))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -404,7 +404,7 @@ E_101b29c6:
     *out_edx = edx;
     t7 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))))((uint32_t)(uintptr_t)(self)));
+    t8 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;

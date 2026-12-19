@@ -67,7 +67,7 @@ E_100e1470:
     XI_GLOBAL(uint32_t, 0x104ae8c0u) = (uint16_t)(0u);
 ;
     xi_st32(pnx_sp0 + (-140), xi_ld32(pnx_sp0 + (-116)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100dc060u)();
+    t1 = pnx_gcall(0x100dc060u, 0x0u, 0u, 0u, 0u, 0u);
     XI_GLOBAL(uint32_t, 0x104b0754u) = (uint32_t)(t1);
 ;
     XI_GLOBAL(uint32_t, 0x104b0718u) = (uint32_t)(0u);
@@ -224,7 +224,7 @@ E_100e161a:
         xi_st32(pnx_sp0 + (-128), (uint32_t)(t17));
         *out_edx = t17;
         xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-120)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(ecx, t17, 0u);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t17), 0u);
         t18 = in_ecx;
         t19 = in_edx;
         ecx = t18;

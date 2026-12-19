@@ -49,7 +49,7 @@ L_101c1c43: ;
     xi_st32(pnx_sp0 + (-576), xi_ld32(pnx_sp0 + (-560)));
     (TextInputFiles_CopyPathByMode(XI_PTRP(uint32_t *, self), (uint32_t)(uintptr_t)(pnx_sp0 + (-540)), 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0u, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-564), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548))));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)(pnx_sp0 + (-548)));
+    pnx_gcall(0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)((self->m_threadManager)), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-548))));
     *out_ebx = in_ebx;
     return;
 }

@@ -166,7 +166,7 @@ L_10273072: ;
     *out_edi = edi;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-136)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311f70u)(esi, xi_ld32(pnx_sp0 + (-144)), xi_ld32(pnx_sp0 + (-140)));
+    t24 = pnx_gcall(0x10311f70u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-144))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))));
     t25 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-140));
     *out_edi = xi_ld32(pnx_sp0 + (-144));

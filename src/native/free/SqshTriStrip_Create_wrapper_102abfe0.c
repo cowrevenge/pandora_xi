@@ -14,7 +14,7 @@ void SqshTriStrip_Create_wrapper(uint32_t param_1, uint32_t param_2, uint32_t pa
     int iVar1;
     iVar1 = (SqshTriStrip_Create(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if (iVar1 != 0) {
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ac050u)(iVar1, param_1, param_2, param_3, param_4, param_5, param_6);
+        pnx_gcall(0x102ac050u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 7u, (uint32_t)(uintptr_t)(iVar1), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3), (uint32_t)(uintptr_t)(param_4), (uint32_t)(uintptr_t)(param_5), (uint32_t)(uintptr_t)(param_6));
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

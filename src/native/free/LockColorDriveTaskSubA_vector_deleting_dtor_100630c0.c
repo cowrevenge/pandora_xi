@@ -37,7 +37,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         
         if (flag & 1u)
         {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp_val);
+            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
         }
         
         return ebp_val;
@@ -49,7 +49,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         
         if (flag & 1u)
         {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(esi_val);
+            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi_val));
         }
         
         return esi_val;

@@ -226,7 +226,7 @@ E_1015e5af:
                         t8 = (CTkMenuCtrlData_InitialSetMessage(XI_CAST(unsigned char *, esi), 0u, eax, ebp, esi, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                         *out_edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
                         t9 = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
-                        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (20))))(ebp);
+                        t10 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
                         t11 = machine_edx;
                         *out_edi = (uint32_t)(uintptr_t)(self);
                         *out_edx = t11;

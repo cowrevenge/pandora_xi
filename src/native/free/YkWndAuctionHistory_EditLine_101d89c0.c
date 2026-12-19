@@ -31,7 +31,7 @@ uint32_t t1;
     t6 = (*out_edx);
     *out_edx = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x3bu);
+    t7 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x3bu);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     t9 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 2u, 3u, t7, 0x80808080u, t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);

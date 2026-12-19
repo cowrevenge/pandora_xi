@@ -71,7 +71,7 @@ E_1023c2c1:
                 t3 = xi_ld32(self + (24));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(t3, t3);
+                t4 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t3));
                 t5 = xi_ld32(self + (8));
                 *out_edx = t5;
                 t6 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t5, 1u, t4, (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);

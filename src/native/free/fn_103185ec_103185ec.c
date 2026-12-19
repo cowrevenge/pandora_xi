@@ -320,7 +320,7 @@ E_10318738:
     t17 = xi_ld32(XI_PTR(unsigned char *, esi) + (88));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(ebx))(ecx, 8u, t17);
+    pnx_gcall((uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), 8u, (uint32_t)(uintptr_t)(t17));
     loc_20 = t17;
 E_1031873f:
 L_10318755: ;
@@ -342,7 +342,7 @@ L_10318743: ;
 E_10318743:
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebx))(ecx, arg1);
+    pnx_gcall((uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1));
 E_10318748:
     if (arg1 == 0xbu) goto L_10318755;
 E_1031874f:

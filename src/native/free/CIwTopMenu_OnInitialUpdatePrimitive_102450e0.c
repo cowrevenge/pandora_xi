@@ -45,7 +45,7 @@ E_102450f9:
     *out_edx = edx;
     t5 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (40))))((XI_GLOBAL(uint32_t, 0x10662d40u)), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
+    t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662d40u))), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

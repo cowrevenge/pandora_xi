@@ -115,7 +115,7 @@ E_102957a1:
 E_102957b0:
     t14 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a3c10u)(t14, arg2, in_edi);
+    pnx_gcall(0x102a3c10u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

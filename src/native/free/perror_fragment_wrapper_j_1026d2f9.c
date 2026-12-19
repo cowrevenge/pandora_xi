@@ -42,7 +42,7 @@ E_1026d2f9:
     *out_ecx = t2;
     *out_edx = t1;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032943cu)))(t2, t1, arg2);   /* ws2_32.dll!WSAEventSelect */
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032943cu)), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg2));   /* ws2_32.dll!WSAEventSelect */
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;

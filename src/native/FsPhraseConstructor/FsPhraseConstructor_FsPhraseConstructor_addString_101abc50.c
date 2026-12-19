@@ -225,7 +225,7 @@ E_101abd78:
         t8 = ebx + ecx + (uint32_t)(uintptr_t)(self) + 0x6c4u;
         xi_st32(pnx_sp0 + (-484), (uint32_t)(t8));
         xi_st32(pnx_sp0 + (472), xi_ld32(pnx_sp0 + (-464)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(t8, t7, eax - ecx, loc_1d8, loc_1d4);
+        pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(eax - ecx), (uint32_t)(uintptr_t)(loc_1d8), (uint32_t)(uintptr_t)(loc_1d4));
 E_101abd92:
         t9 = (self->m_cursorPos);
         esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452));

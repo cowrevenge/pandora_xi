@@ -7,6 +7,6 @@ void YkWndItemCtrlPost_wraps_send_0x0BE_merits(uint32_t arg1, uint32_t in_eax)
 uint32_t t1;
 
     t1 = (in_eax & 0xffffff00u) | (uint8_t)arg1 != 0u;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e4b00u)(2u, t1, 0u, 0u);
+    pnx_gcall(0x100e4b00u, 0x0u, 0u, 0u, 0u, 4u, 2u, (uint32_t)(uintptr_t)(t1), 0u, 0u);
     return;
 }

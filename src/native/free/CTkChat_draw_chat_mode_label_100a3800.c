@@ -44,7 +44,7 @@ void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t p
       if (cVar1 == '\0') {
         *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80808080);
 ;
-        puVar4 = (uint32_t)((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(12u, 85u);
+        puVar4 = (uint32_t)pnx_gcall(0x10152ef0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 12u, 85u);
         *out_eax = (uint32_t)(puVar4); return;
       }
       *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80806060);

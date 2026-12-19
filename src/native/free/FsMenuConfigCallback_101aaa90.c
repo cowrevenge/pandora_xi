@@ -286,7 +286,7 @@ E_101aab0c:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1062193cu)) + (0));
     *out_edx = arg2;
     t120 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1062193cu)) + (0));
-    t121 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t120) + (92))))((XI_GLOBAL(uint32_t, 0x1062193cu)), arg2);
+    t121 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t120) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1062193cu))), (uint32_t)(uintptr_t)(arg2));
     t122 = (*out_edx);
     *out_edx = t122;
     (CTkDrawMessageWindow_fn_10162d90(XI_CAST(struct CTkDrawMessageWindow *, (XI_GLOBAL(uint32_t, 0x1062193cu))), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -337,7 +337,7 @@ E_101aab82:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10621940u)) + (0));
     *out_edx = t107;
     t108 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10621940u)) + (0));
-    t109 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t108) + (92))))((XI_GLOBAL(uint32_t, 0x10621940u)), arg2);
+    t109 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t108) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10621940u))), (uint32_t)(uintptr_t)(arg2));
     t110 = (*out_edx);
     *out_edx = t110;
     (CTkDrawMessageWindow_fn_10162d90(XI_CAST(struct CTkDrawMessageWindow *, (XI_GLOBAL(uint32_t, 0x10621940u))), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -424,7 +424,7 @@ E_101aac37:
     t64 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t63));
     *out_edx = t64;
-    t65 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t62) + (92))))((XI_GLOBAL(uint32_t, 0x1062193cu)), t63);
+    t65 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t62) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1062193cu))), (uint32_t)(uintptr_t)(t63));
     t66 = (*out_edx);
     *out_edx = t66;
     (CTkDrawMessageWindow_fn_10162d90(XI_CAST(struct CTkDrawMessageWindow *, (XI_GLOBAL(uint32_t, 0x1062193cu))), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -464,7 +464,7 @@ E_101aac9b:
     t85 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t84));
     *out_edx = t85;
-    t86 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t83) + (92))))((XI_GLOBAL(uint32_t, 0x1062193cu)), t84);
+    t86 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t83) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1062193cu))), (uint32_t)(uintptr_t)(t84));
     t87 = (*out_edx);
     *out_edx = t87;
     (CTkDrawMessageWindow_fn_10162d90(XI_CAST(struct CTkDrawMessageWindow *, (XI_GLOBAL(uint32_t, 0x1062193cu))), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -529,7 +529,7 @@ E_101aad3b:
     t22 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t21));
     *out_edx = t22;
-    t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (92))))((XI_GLOBAL(uint32_t, 0x10621940u)), t21);
+    t23 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10621940u))), (uint32_t)(uintptr_t)(t21));
     t24 = (*out_edx);
     *out_edx = t24;
     (CTkDrawMessageWindow_fn_10162d90(XI_CAST(struct CTkDrawMessageWindow *, (XI_GLOBAL(uint32_t, 0x10621940u))), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -570,7 +570,7 @@ E_101aada5:
     t43 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t42));
     *out_edx = t43;
-    t44 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t41) + (92))))((XI_GLOBAL(uint32_t, 0x10621940u)), t42);
+    t44 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t41) + (92))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10621940u))), (uint32_t)(uintptr_t)(t42));
     t45 = (*out_edx);
     *out_edx = t45;
     (CTkDrawMessageWindow_fn_10162d90(XI_CAST(struct CTkDrawMessageWindow *, (XI_GLOBAL(uint32_t, 0x10621940u))), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

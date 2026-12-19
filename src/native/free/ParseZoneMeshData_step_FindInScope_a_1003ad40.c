@@ -51,7 +51,7 @@ L_1003ad6e: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(esi + 0x31u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(esi + 0x31u, arg1, 0x10u, in_edi, in_esi);
+    t3 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi + 0x31u), (uint32_t)(uintptr_t)(arg1), 0x10u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t4 = (*out_edx);
     if (t3 != 0u)
     {

@@ -10,7 +10,7 @@ void SqMem_AllocZeroed(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
     uint32_t puVar1;
     uint32_t uVar2;
     uint32_t puVar3;
-    puVar1 = (uint32_t)((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10275da0u)(in_edi, in_esi, in_ecx, in_eax);
+    puVar1 = (uint32_t)pnx_gcall(0x10275da0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_eax));
       if (puVar1 != (uint32_t)0x0) {
         puVar3 = puVar1;
         for (uVar2 = (uint32_t)(param_1 * param_2) >> 2; uVar2 != 0; uVar2 = uVar2 - 1) {

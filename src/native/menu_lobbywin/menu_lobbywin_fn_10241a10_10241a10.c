@@ -194,7 +194,7 @@ E_10241b18:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x3ccccccdu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102429a0u)(0x3ccccccdu);
+    pnx_gcall(0x102429a0u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, 0x3ccccccdu);
     t15 = (*out_edx);
     edx = t15;
     ebx = (uint32_t)(uintptr_t)(self) + 0x34u;

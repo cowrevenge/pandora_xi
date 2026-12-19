@@ -77,7 +77,7 @@ L_10320c3d: ;
 E_10320c3d:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292d0u)))(loc_10, 0u);   /* kernel32.dll!SetStdHandle */
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292d0u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(loc_10), 0u);   /* kernel32.dll!SetStdHandle */
         t1 = machine_edx;
         edx = t1;
     }

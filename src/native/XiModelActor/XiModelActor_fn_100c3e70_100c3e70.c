@@ -48,10 +48,10 @@ L_100c3e8f: ;
         *out_edx = edx;
         t5 = xi_ld16(XI_PTR(unsigned char *, esi) + (116));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x1008a7b0u)();
+        t6 = pnx_gcall(0x1008a7b0u, 0x0u, 0u, 0u, 0u, 0u);
         t7 = in_ecx;
         t8 = machine_edx;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+        pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         xi_st32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t5 * 4u), (uint32_t)(0u));
     }
 L_100c3ebd: ;

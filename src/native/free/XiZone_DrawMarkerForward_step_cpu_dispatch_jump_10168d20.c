@@ -61,17 +61,17 @@ E_10168d20:
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (-176), xi_ld32(pnx_sp0 + (-152)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (200))))((uint32_t)(uintptr_t)(self), arg1, 0x89u, 0u));
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1), 0x89u, 0u));
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-156), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-160), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg1));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (244))))(t4, arg1, 0u, 0u);
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(arg1), 0u, 0u);
     t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (-156), (uint32_t)(0x42u));
     xi_st32(pnx_sp0 + (-160), (uint32_t)(arg1));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (304))))(t6, arg1, 0x42u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(arg1), 0x42u);
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-132));
     ecx = 5u;
 L_10168d67: ;
@@ -92,12 +92,12 @@ E_10168d6f:
     xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-152)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d79c3u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), t8, t7);
+    pnx_gcall(0x102d79c3u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-64))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7));
     t9 = (*out_ecx);
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     xi_st32(pnx_sp0 + (-160), (uint32_t)(0x100u));
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg1));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (148))))(t9, arg1, 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (148))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(arg1), 0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-64))));
     esi = 0x1037673cu;
 L_10168da3: ;
 E_10168da3:
@@ -162,7 +162,7 @@ E_10168f0a:
     xi_st32(pnx_sp0 + (-168), (uint32_t)(3u));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-152)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (288))))((uint32_t)(uintptr_t)(pnx_sp0 + (-144)), arg1, 3u, eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), 0x10u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (288))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-144))), (uint32_t)(uintptr_t)(arg1), 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-144))), 0x10u);
     if ((int32_t)(esi + 0xau) < (int32_t)0x103769bcu)
     {
         esi = esi + 0xau;

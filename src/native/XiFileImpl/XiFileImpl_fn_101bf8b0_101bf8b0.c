@@ -39,6 +39,6 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)(pnx_sp0 + (-292)));
+    pnx_gcall(0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)((self->m_threadManager)), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-292))));
     return;
 }

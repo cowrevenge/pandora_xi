@@ -196,7 +196,7 @@ E_101402b2:
         t18 = (*out_ecx);
         t19 = (*out_edx);
         *out_edx = t19;
-        t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2au);
+        t20 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2au);
         t21 = (*out_edx);
         *out_edx = t21;
         t22 = (self->field_0x8);
@@ -307,7 +307,7 @@ E_101402ea:
         t32 = (*out_ecx);
         t33 = (*out_edx);
         *out_edx = t33;
-        t34 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x29u);
+        t34 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x29u);
         t35 = (*out_edx);
         *out_edx = t35;
         t36 = (self->field_0x8);

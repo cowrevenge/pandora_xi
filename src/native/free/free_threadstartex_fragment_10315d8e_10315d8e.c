@@ -18,7 +18,7 @@ const uint32_t eax = xi_ld32(XI_PTR(unsigned char *, ebp) + (4294967276));   /* 
      * cow_cdecl arguments are listed in source order, i.e. the last pushed
      * argument first.
      */
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1032069bu)(ecx, eax);
+    pnx_gcall(0x1032069bu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
 
     /*
      * The two pops after the call restore ecx but do not affect eax or edx.

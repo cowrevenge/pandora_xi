@@ -18,5 +18,5 @@ const uint32_t obj = xi_ld32(self + (4));
     *out_ecx = vtbl;
 
     /* COM/stdcall-style virtual call: callee pops the pushed object pointer. */
-    ((uint32_t (*)(uint32_t))(uintptr_t)(target))(obj);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
 }

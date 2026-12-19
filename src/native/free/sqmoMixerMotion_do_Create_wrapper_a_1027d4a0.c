@@ -70,7 +70,7 @@ L_1027d4e4: ;
 E_1027d4e4:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10293060u)(edi, arg2, in_edi);
+    pnx_gcall(0x10293060u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi));
     t8 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

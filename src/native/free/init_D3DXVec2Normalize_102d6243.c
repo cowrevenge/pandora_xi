@@ -29,7 +29,7 @@ D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_c
      * Windows API imports are stdcall; call it with the two stack arguments and
      * let the target's ret 8 be represented by rt_return(..., 8).
      */
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)target)(arg_0x4, arg_0x8);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8));
 
     return in_eax;
     return 0u;

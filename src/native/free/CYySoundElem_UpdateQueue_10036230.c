@@ -142,7 +142,7 @@ L_10036329: ;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10036360u)(eax, in_edi, in_esi);
+                pnx_gcall(0x10036360u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
                 t9 = in_edx;
                 edx = t9;
             }

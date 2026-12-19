@@ -321,7 +321,7 @@ E_1009e06e:
     *out_edx = edx;
     t19 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (664))))(esi, t18, edi, 0u);
+    t20 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(edi), 0u);
     t21 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

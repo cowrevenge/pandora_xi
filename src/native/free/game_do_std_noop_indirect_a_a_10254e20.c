@@ -220,7 +220,7 @@ E_10254f19:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10255430u)(0u, 0u);
+    pnx_gcall(0x10255430u, 0x0u, 0u, 0u, 0u, 2u, 0u, 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     ecx = t10;

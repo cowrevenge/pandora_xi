@@ -54,7 +54,7 @@ L_101acfc4: ;
         t3 = ecx + (uint32_t)(uintptr_t)(self) + t2 + 0x6c4u;
         xi_st32(pnx_sp0 + (-80), (uint32_t)(t3));
         xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-60)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(t3, t1, eax - ecx, in_edi, in_esi);
+        pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax - ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         edi = (uint32_t)(uintptr_t)(self) + (self->m_cursorPos) + 0x6c4u;
     }
     else

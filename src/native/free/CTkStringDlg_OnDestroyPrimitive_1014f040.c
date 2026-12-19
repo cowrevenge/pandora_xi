@@ -13,7 +13,7 @@ void CTkStringDlg_OnDestroyPrimitive(uint32_t param_1, uint32_t in_eax, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (352)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (352))) + (0))) + (12))))(1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (352))) + (0))) + (12))), 0x10u, 0u, 0u, 0u, 1u, 1u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (352), (uint32_t)(0));
       }
       (XiTextInputManager_textInputManagerOn((*out_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);

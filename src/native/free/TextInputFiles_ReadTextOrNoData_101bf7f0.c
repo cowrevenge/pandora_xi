@@ -111,7 +111,7 @@ E_101bf84f:
     *out_ecx = arg3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311896u)(ebp, esi, arg3, arg4, arg1, arg2, 0xffu);
+    t10 = pnx_gcall(0x10311896u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), 0xffu);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 != 0u)

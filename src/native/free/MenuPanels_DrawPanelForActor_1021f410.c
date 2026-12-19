@@ -26,9 +26,9 @@ void MenuPanels_DrawPanelForActor(uint32_t param_1, uint32_t in_ecx, uint32_t in
             if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608)) != 0x11e) {
               return;
             }
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1021f950u)(iVar3);
+            pnx_gcall(0x1021f950u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(iVar3));
           }
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x1021f480u)(iVar3);
+          pnx_gcall(0x1021f480u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(iVar3));
         }
       }
       return;

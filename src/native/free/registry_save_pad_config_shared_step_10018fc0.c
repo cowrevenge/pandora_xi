@@ -21,7 +21,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_eax = t1;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032900cu)))(t1, arg2, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), arg1, arg3);   /* advapi32.dll!RegQueryValueExA */
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032900cu)), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg2), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));   /* advapi32.dll!RegQueryValueExA */
     return (t2 & 0xffffff00u) | t2 == 0u;
     return 0u;
 }

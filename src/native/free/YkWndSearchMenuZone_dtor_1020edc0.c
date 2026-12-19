@@ -14,5 +14,5 @@ xi_st32(self + (0), (uint32_t)(0x1033ba68u));
 
     *out_esi = saved_esi;
 
-    ((uint32_t (*)(void))(uintptr_t)0x101f6870u)();
+    pnx_gcall(0x101f6870u, 0x0u, 0u, 0u, 0u, 0u);
 }

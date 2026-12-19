@@ -20,7 +20,7 @@ void XiEvent_CodeWorldPass2(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx
         iVar3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 27u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 27u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (iVar3 != 0) {
           xi_st16(XI_PTR(unsigned char *, iVar3) + (4), (uint16_t)(1));
-          ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar3, 0x1c, 0);
+          pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar3), 0x1cu, 0u);
           XI_GLOBAL(uint32_t, 0x1048557au) = (uint32_t)(1);
 ;
           xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 2));
@@ -39,7 +39,7 @@ void XiEvent_CodeWorldPass2(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx
         }
         if ((cVar1 == '\x02') && (iVar3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 27u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 27u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), iVar3 != 0)) {
           xi_st16(XI_PTR(unsigned char *, iVar3) + (4), (uint16_t)(3));
-          ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar3, 0x1c, 0);
+          pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar3), 0x1cu, 0u);
           XI_GLOBAL(uint32_t, 0x1048557au) = (uint32_t)(1);
 ;
           xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 2));

@@ -68,7 +68,7 @@ L_10252b01: ;
                             *out_ecx = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
                             *out_edx = t6;
                             t8 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-                            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027ab00u)(esi + 0x68u, t8, t7, t6, esi + 0x5cu, t5, t4, t3);
+                            pnx_gcall(0x1027ab00u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(esi + 0x68u), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(esi + 0x5cu), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
                             t9 = in_ecx;
                             t10 = machine_edx;
                             ecx = t9;

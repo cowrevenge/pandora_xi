@@ -79,7 +79,7 @@ L_101c392c: ;
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
     t7 = xi_ld32(self + (204));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t7));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292)));
+    t8 = pnx_gcall(0x1019f960u, 0x6u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (496))), (uint32_t)(uintptr_t)(t7), 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
     if ((int32_t)t8 >= 0) goto L_101c39e2;
     eax = t8;
     *out_ebx = xi_ld32(pnx_sp0 + (-296));

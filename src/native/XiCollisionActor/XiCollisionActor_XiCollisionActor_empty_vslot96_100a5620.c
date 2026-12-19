@@ -8,7 +8,7 @@ void XiCollisionActor_XiCollisionActor_empty_vslot96(uint32_t param_1, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (1012))))(1u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (1012))), 0x10u, 0u, 0u, 0u, 1u, 1u);
       return;
 /* COW_LIFTED END */
 }

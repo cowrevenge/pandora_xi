@@ -25,7 +25,7 @@ E_100f8870:
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (116636));
     *out_eax = t2;
     *out_ecx = arg3 + 0xcu;
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10103e70u)(t2, arg3 + 0xcu, t1, in_esi);
+    t3 = pnx_gcall(0x10103e70u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg3 + 0xcu), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_esi));
     t4 = (*out_ecx);
     eax = t3;
     ecx = t4;

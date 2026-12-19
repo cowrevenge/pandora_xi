@@ -41,7 +41,7 @@ E_1011dee0:
     *out_eax = arg2;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329144u)))(0x3a4u, 0u, arg1, arg2, arg3, arg4);   /* kernel32.dll!MultiByteToWideChar */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329144u)), 0x10u, 0u, 0u, 0u, 6u, 0x3a4u, 0u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4));   /* kernel32.dll!MultiByteToWideChar */
     t2 = (*out_ecx);
     if ((int32_t)t1 <= (int32_t)arg4)
     {

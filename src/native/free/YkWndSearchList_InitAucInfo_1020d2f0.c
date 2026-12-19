@@ -9,7 +9,7 @@ void YkWndSearchList_InitAucInfo(uint32_t in_eax, uint32_t *out_ecx, uint32_t *o
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x1057847cu)) != 0) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        pnx_gcall(0x10150cc0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 0u, 2u);
       }
       return;
 /* COW_LIFTED END */

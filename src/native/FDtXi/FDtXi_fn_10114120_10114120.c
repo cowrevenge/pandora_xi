@@ -87,7 +87,7 @@ E_10114144:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)))(((uint32_t)(uintptr_t)self->field_0x0), 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)), 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
         t2 = (*out_edx);
         if (t1 == 0xffffffffu)
         {
@@ -196,7 +196,7 @@ E_101141cd:
 ;
             *out_edx = t12 + 1u & 0xfu;
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291ccu)))(t11);   /* kernel32.dll!ReleaseMutex */
+            pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291ccu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t11));   /* kernel32.dll!ReleaseMutex */
             t13 = (*out_edx);
             edx = t13;
             loc_14 = xi_ld32(pnx_sp0 + (-20));

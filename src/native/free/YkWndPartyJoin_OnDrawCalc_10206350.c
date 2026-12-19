@@ -85,7 +85,7 @@ E_10206390:
                 *out_eax = eax;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u);
                 xi_st32(pnx_sp0 + (-152), xi_ld32(pnx_sp0 + (-140)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 1u);
+                t4 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 1u);
                 t5 = (*out_edx);
                 xi_st32(pnx_sp0 + (-144), (uint32_t)(t4));
                 xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
@@ -104,7 +104,7 @@ E_1020637c:
                 *out_ecx = ecx;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u);
                 xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0u);
+                t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0u);
                 t2 = (*out_ecx);
                 t3 = (*out_edx);
                 xi_st32(pnx_sp0 + (-144), (uint32_t)(t1));
@@ -117,7 +117,7 @@ E_1020637c:
 E_102063a2:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-128)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), loc_90, xi_ld32(pnx_sp0 + (-140)), xi_ld32(pnx_sp0 + (-136)), xi_ld32(pnx_sp0 + (-132)));
+            t6 = pnx_gcall(0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint32_t)(uintptr_t)(loc_90), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-136))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-132))));
             xi_st32(pnx_sp0 + (-140), (uint32_t)(1u));
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));

@@ -24,7 +24,7 @@ double d4;
     t3 = (*out_edx);
     d4 = (double)(float)(double)arg_0x18;
     *out_edx = t3;
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4e4u))))(t2, arg1, arg2, arg3, arg4, arg5, cow_f2bits(d4));
+    t5 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4e4u))), 0x10u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(cow_f2bits(d4)));
     t6 = (*out_edx);
     *out_edx = t6;
     return t5;

@@ -230,7 +230,7 @@ E_101ded9f:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(7u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(7u, 0x67u);
+    t26 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x67u);
     self->field_0x3c = (uint32_t)(t26);
 ;
     self->field_0x44 = (uint8_t)(0x20u);

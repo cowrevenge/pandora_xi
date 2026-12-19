@@ -22,7 +22,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329018u))))(t2, t2, arg2, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 4u);
+    t3 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329018u))), 0x10u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg2), 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), 4u);
     return (t3 & 0xffffff00u) | t3 == 0u;
     return 0u;
 }

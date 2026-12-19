@@ -7,7 +7,7 @@ void x3d_D3DXInitFastTable(uint32_t arg1)
 uint32_t eax;
     uint32_t t1;
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102f3ff0u)();
+    t1 = pnx_gcall(0x102f3ff0u, 0x0u, 0u, 0u, 0u, 0u);
     if ((t1 & 0x20u) != 0u)
     {
         eax = t1;

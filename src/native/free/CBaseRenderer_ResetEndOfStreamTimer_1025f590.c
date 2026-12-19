@@ -21,7 +21,7 @@ E_1025f590:
         eax = xi_ld32(self + (192));
 E_1025f59d:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329404u)))(eax);   /* winmm.dll!timeKillEvent */
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329404u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* winmm.dll!timeKillEvent */
         xi_st32(self + (192), (uint32_t)(0u));
     }
 E_1025f5ae:

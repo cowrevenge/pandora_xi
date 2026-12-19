@@ -20,7 +20,7 @@ double d2;
     }
 E_10019550:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)))();   /* winmm.dll!timeGetTime */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
     if (t1 - (self->field_0x1c) != (self->field_0xc))
     {
         eax = t1 - (self->field_0x1c) - (self->field_0xc);

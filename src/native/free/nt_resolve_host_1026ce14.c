@@ -91,7 +91,7 @@ E_1026ce14:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-32)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329470u)))(arg2);   /* ws2_32.dll!gethostbyname */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329470u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2));   /* ws2_32.dll!gethostbyname */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -157,7 +157,7 @@ E_1026ce97:
             *out_eax = t18;
             *out_ecx = t19;
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
-            t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(t19, t18, t17, xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)));
+            t20 = pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
             t21 = (*out_ecx);
             eax = t20;
             ecx = t21;
@@ -170,7 +170,7 @@ E_1026ceb7:
             *out_ecx = ecx;
             *out_edx = t22;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-            t24 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329480u)))(t23);   /* ws2_32.dll!htons */
+            t24 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329480u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t23));   /* ws2_32.dll!htons */
             t25 = (*out_ecx);
             t26 = (*out_edx);
             eax = t24;
@@ -212,7 +212,7 @@ E_1026ce4e:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))))(0x103b0fa8u);   /* kernel32.dll!OutputDebugStringA */
+        t7 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))), 0x10u, 0u, 0u, 0u, 1u, 0x103b0fa8u);   /* kernel32.dll!OutputDebugStringA */
         t8 = (*out_ecx);
         t9 = (*out_edx);
         eax = t7;

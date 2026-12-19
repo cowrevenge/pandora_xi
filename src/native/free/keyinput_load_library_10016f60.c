@@ -78,7 +78,7 @@ E_10016f7d:
     *out_ecx = (t3 & 0xffffff00u) | t6;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260));
     xi_st32(pnx_sp0 + (-272), xi_ld32(pnx_sp0 + (-264)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329134u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260)));   /* kernel32.dll!LoadLibraryA */
+    t7 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329134u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))));   /* kernel32.dll!LoadLibraryA */
     t8 = (*out_ecx);
     t9 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10456a44u) = (uint32_t)(t7);
@@ -96,7 +96,7 @@ E_10016fcb:
     xi_st32(pnx_sp0 + (-268), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-260)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329138u))))(eax, 0x1035072cu);   /* kernel32.dll!GetProcAddress */
+    t10 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329138u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 0x1035072cu);   /* kernel32.dll!GetProcAddress */
     XI_GLOBAL(uint32_t, 0x10456a48u) = (uint32_t)(t10);
 ;
     *out_edi = in_edi;

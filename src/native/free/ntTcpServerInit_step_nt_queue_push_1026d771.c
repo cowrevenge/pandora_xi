@@ -60,7 +60,7 @@ L_1026d7a0: ;
     t1 = arg1 + loc_18 * 0x10058u;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026ccc5u)(t1, 0u, loc_1c);
+    pnx_gcall(0x1026ccc5u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), 0u, (uint32_t)(uintptr_t)(loc_1c));
     t2 = arg_0x8;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg4));

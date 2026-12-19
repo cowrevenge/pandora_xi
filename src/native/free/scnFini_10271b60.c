@@ -9,9 +9,9 @@ void scnFini(uint32_t in_ecx, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x1099ccf8u)) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)(278514936u);
+        pnx_gcall(0x10285760u, 0x0u, 0u, 0u, 0u, 1u, 278514936u);
       }
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x1028e1d0u)(278507836u);
+      pnx_gcall(0x1028e1d0u, 0x0u, 0u, 0u, 0u, 1u, 278507836u);
       XI_GLOBAL(uint32_t, 0x1099b0d8u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x1099b0d8u)) & 0xfffffffe);
 ;
       return;

@@ -258,7 +258,7 @@ E_102090e7:
 E_102090ef:
     *out_eax = (uint32_t)(int16_t)arg3 * 8u - (uint32_t)(int16_t)arg3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xe5u);
+    t15 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xe5u);
     t16 = xi_ld8(self + (34));
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = t16;

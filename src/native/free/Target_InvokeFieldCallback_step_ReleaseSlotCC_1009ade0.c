@@ -34,7 +34,7 @@ uint32_t eax;
                 {
                     edx = (uint8_t)xi_ld32(self + (312));
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                    ((uint32_t (*)(void))(uintptr_t)0x10092710u)();
+                    pnx_gcall(0x10092710u, 0x0u, 0u, 0u, 0u, 0u);
                 }
             }
         }

@@ -18,7 +18,7 @@ E_1000cf90:
     t1 = ((uint32_t)(uintptr_t)self->field_0xc);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0xc));
     t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0xc));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (148))))((uint32_t)(uintptr_t)(self + 0x9bcu), t1, 3u, (uint32_t)(uintptr_t)(self + 0x9bcu));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (148))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x9bcu)), (uint32_t)(uintptr_t)(t1), 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x9bcu)));
     t3 = in_edx;
     edx = t3;
 E_1000cfa5:

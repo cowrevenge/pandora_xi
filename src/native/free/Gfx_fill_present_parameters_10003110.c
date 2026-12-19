@@ -114,7 +114,7 @@ E_100031c8:
     xi_st32(pnx_sp0 + (-240), (uint32_t)(t7));
     *out_eax = t7;
     xi_st32(pnx_sp0 + (224), xi_ld32(pnx_sp0 + (-224)));
-    t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0))) + (20))))(ecx, t7, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u)));
+    t8 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0))) + (20))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t7), 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u))));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

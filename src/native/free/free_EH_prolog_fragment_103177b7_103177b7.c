@@ -14,7 +14,7 @@ if (xi_ld32(XI_PTR(unsigned char *, ebp) + (-28)) != 0u)
     const uint32_t a3 = xi_ld32(XI_PTR(unsigned char *, ebp) + (16));
     const uint32_t a4 = xi_ld32(XI_PTR(unsigned char *, ebp) + (20));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103177cfu)(a1, a2, a3, a4);
+    pnx_gcall(0x103177cfu, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4));
 
     return in_eax;
     return 0u;

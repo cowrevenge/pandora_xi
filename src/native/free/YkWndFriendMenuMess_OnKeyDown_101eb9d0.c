@@ -185,7 +185,7 @@ E_101eba4b:
     t28 = (XI_GLOBAL(uint32_t, 0x10662d40u));
     t29 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t29) + (36))))(t28, esi);
+    t30 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t29) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t28), (uint32_t)(uintptr_t)(esi));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     eax = t30;

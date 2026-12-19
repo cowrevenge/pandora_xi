@@ -171,7 +171,7 @@ E_1029ac87:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
     *out_ecx = arg1;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029a350u)(arg1, arg4, xi_ld32(pnx_sp0 + (-28)));
+    pnx_gcall(0x1029a350u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
     t7 = (*out_ecx);
     arg_0xc = (uint32_t)(0u);
     if ((int32_t)arg4 <= 0) goto L_1029ae04;

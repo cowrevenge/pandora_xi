@@ -15,7 +15,7 @@ uint32_t eax;
     if (xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) != 0x4d42u) goto L_102dd3fd;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (2)) > arg2) goto L_102dd3fd;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102db144u)(arg1 + 0xeu, arg2 - 0xeu);
+    t1 = pnx_gcall(0x102db144u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1 + 0xeu), (uint32_t)(uintptr_t)(arg2 - 0xeu));
     t2 = in_edx;
     eax = t1;
     edx = t2;

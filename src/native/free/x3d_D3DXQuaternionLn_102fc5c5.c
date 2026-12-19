@@ -42,7 +42,7 @@ uint32_t ecx;
         xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx));
         *out_ecx = t2;
-        ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
+        pnx_gcall(0x1030a700u, 0x0u, 0u, 0u, 0u, 0u);
         t4 = (*out_ecx);
         { /* movq mm3, mm0 */ pnx_mm[3] = pnx_mm[0]; }
         { /* pand mm3, qword ptr [0x103484c0] */ uint32_t A = 0x103484c0u; pnx_mm[3] = mmx_pand(pnx_mm[3], pnx_ld64(A)); }

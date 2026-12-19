@@ -460,7 +460,7 @@ E_10117d02:
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 t107 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-                t108 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t107) + (16))))(ecx);
+                t108 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t107) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
                 t109 = (*out_edx);
                 eax = t108;
                 edx = t109;

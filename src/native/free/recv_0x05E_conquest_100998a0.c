@@ -9,7 +9,7 @@ void recv_0x05E_conquest(uint32_t param_1, uint32_t param_2, uint32_t param_3, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10487e94u)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)((*out_eax)))(param_3 + 4);
+        pnx_gcall((uint32_t)(uintptr_t)((*out_eax)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_3 + 4));
         XI_GLOBAL(uint32_t, 0x10487e94u) = (uint32_t)((uint32_t)0x0);
 ;
       }

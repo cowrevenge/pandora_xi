@@ -124,7 +124,7 @@ L_101a24eb: ;
 E_101a24eb:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (588), xi_ld32(pnx_sp0 + (-588)));
-        t10 = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
+        t10 = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
         xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t10));
         t11 = xi_ld32(pnx_sp0 + (-580)) * 0x3e8u;
         xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t11));
@@ -203,7 +203,7 @@ E_101a258a:
 E_101a258e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (596), xi_ld32(pnx_sp0 + (-588)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
+    t14 = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
     t15 = xi_ld32(pnx_sp0 + (-584));
     t16 = xi_ld32(pnx_sp0 + (-588));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t14));

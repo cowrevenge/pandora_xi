@@ -297,6 +297,6 @@ E_102c4d45:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c7fa7u)(arg1, arg2, edi);
+    pnx_gcall(0x102c7fa7u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(edi));
     goto L_102c4d6b;
 }

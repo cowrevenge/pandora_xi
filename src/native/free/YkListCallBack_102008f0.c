@@ -241,7 +241,7 @@ E_10200a51:
             *out_eax = eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-            t37 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(7u, 0x69u);
+            t37 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x69u);
             t38 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(t37));
             xi_st8(XI_PTR(unsigned char *, arg1) + (68), (uint8_t)(0x20u));

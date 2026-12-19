@@ -34,7 +34,7 @@ double d1;
     *out_edx = arg2 + (xi_ld32(pnx_sp0 + (-20)) == 0x2du);
     t3 = xi_ld32(pnx_sp0 + (-20));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10323965u)(t2, arg3 + 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-64)), xi_ld32(pnx_sp0 + (-60)));
+    pnx_gcall(0x10323965u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg3 + 1u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(0u));

@@ -283,7 +283,7 @@ E_10299d56:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t28 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102abee0u)(esi, 0u, ebx);
+    t28 = pnx_gcall(0x102abee0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(edx), 3u, (uint32_t)(uintptr_t)(esi), 0u, (uint32_t)(uintptr_t)(ebx));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     eax = t28;

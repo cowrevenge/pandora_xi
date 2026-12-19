@@ -35,7 +35,7 @@ uint32_t t1;
     t4 = (*out_edx);
     *out_ecx = arg1 + 0x68u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027a710u)(arg1 + 0x68u);
+    t5 = pnx_gcall(0x1027a710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x68u));
     t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     (SqVec_SetXyz(XI_CAST(uint32_t *, arg1 + 0x78u), 0x3f800000u, 0x3f800000u, 0x3f800000u), 0u);

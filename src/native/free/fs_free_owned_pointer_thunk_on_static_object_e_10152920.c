@@ -63,7 +63,7 @@ const uint32_t target = 0x10257860u;
        So N=0.
     */
     
-    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(arg_ecx, (*out_edx));
+    uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_ecx), (uint32_t)(uintptr_t)((*out_edx)));
     
     /* The helper should have updated in_eax and (*out_edx) to reflect the callee's state upon return.
        We return in_eax as the function result. 

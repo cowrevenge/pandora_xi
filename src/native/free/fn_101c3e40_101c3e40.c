@@ -27,7 +27,7 @@ E_101c3e40:
     xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     xi_st32(pnx_sp0 + (-528), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-548), xi_ld32(pnx_sp0 + (-512)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ff10u)(arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x1ffu, arg4);
+    pnx_gcall(0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-512))), 0x1ffu, (uint32_t)(uintptr_t)(arg4));
 E_101c3e5f:
     xi_st32(pnx_sp0 + (-532), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-536), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));

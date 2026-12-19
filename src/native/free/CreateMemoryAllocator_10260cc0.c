@@ -6,5 +6,5 @@ void CreateMemoryAllocator(uint32_t ppv)
 {
 const uint32_t target = (XI_GLOBAL(uint32_t, 0x103294a4u));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(target))(0x1033f938u, 0u, 1u, 0x1033e8c8u, ppv);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 5u, 0x1033f938u, 0u, 1u, 0x1033e8c8u, (uint32_t)(uintptr_t)(ppv));
 }

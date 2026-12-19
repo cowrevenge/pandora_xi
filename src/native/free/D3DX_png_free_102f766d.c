@@ -6,7 +6,7 @@ uint32_t D3DX_png_free(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t 
 {
 if (param1 != 0u && param2 != 0u)
     {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10312eedu)(param2);
+        pnx_gcall(0x10312eedu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param2));
 
         /* Original: pop ecx after the call, loading the pushed argument into ecx. */
         *out_ecx = param2;

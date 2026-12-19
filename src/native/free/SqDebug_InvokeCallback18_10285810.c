@@ -19,5 +19,5 @@ const uint32_t target = xi_ld32(self + (24));
      * ecx is the original stack argument, so this is a tail call to target
      * with one stack argument.  Model it as a cdecl indirect call.
      */
-    ((uint32_t (*)(uint32_t))(uintptr_t)(target))((uint32_t)(uintptr_t)(self));
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
 }

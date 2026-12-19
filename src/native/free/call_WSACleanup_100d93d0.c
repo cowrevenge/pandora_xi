@@ -11,7 +11,7 @@ uint32_t call_WSACleanup(uint32_t pnx_entry)
     default: break;
     }
 E_100d93d0:
-    ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032947cu)))();   /* ws2_32.dll!WSACleanup */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032947cu)), 0x10u, 0u, 0u, 0u, 0u);   /* ws2_32.dll!WSACleanup */
 E_100d93d6:
     return 0u;
     return 0u;

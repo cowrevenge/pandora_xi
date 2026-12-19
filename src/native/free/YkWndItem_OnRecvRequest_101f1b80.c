@@ -12,7 +12,7 @@ if (param_1 != 0x200u)
 
     *out_ecx = (XI_GLOBAL(uint32_t, 0x10621808u));
 
-    uint32_t eax = ((uint32_t (*)(void))(uintptr_t)0x1015b8a0u)();
+    uint32_t eax = pnx_gcall(0x1015b8a0u, 0x0u, 0u, 0u, 0u, 0u);
     *out_eax = eax;
 
     /* Preserve whatever the call left in edx. */

@@ -29,7 +29,7 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0u));
     if ((eax & 8u) == 0u) goto L_10251309;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)(arg1 + 0x18u);
+    pnx_gcall(0x10285760u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x18u));
     t1 = (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0xffffff00u) | (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0xe1u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
     return 0u;

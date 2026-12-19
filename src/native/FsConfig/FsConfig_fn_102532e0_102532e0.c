@@ -22,7 +22,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x10669424u));
         *out_eax = arg1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10253510u)(arg1, arg2, arg3);
+        t1 = pnx_gcall(0x10253510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3));
         t2 = machine_edx;
         eax = t1;
         edx = t2;

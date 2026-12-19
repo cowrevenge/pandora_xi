@@ -35,7 +35,7 @@ E_10019140:
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293f8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 8u);   /* winmm.dll!timeGetDevCaps */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293f8u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), 8u);   /* winmm.dll!timeGetDevCaps */
     eax = t1;
 E_1001915a:
     if (eax != 0u) goto L_1001919e;
@@ -66,7 +66,7 @@ E_1001917b:
     XI_GLOBAL(uint32_t, 0x10456d24u) = (uint32_t)(1u);
 ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032940cu)))(1u);   /* winmm.dll!timeBeginPeriod */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032940cu)), 0x10u, 0u, 0u, 0u, 1u, 1u);   /* winmm.dll!timeBeginPeriod */
 E_1001918c:
     return;
 L_10019190: ;
@@ -78,7 +78,7 @@ E_10019192:
     XI_GLOBAL(uint32_t, 0x10456d24u) = (uint32_t)(eax);
 ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032940cu)))(eax);   /* winmm.dll!timeBeginPeriod */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032940cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* winmm.dll!timeBeginPeriod */
 L_1001919e: ;
 E_1001919e:
     return;

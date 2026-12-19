@@ -393,7 +393,7 @@ E_101bb8d7:
     t39 = xi_ld32(pnx_sp0 + (-84));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t39));
     *out_edx = t39;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t36 * 0x1f0u + 0x22cu))) + (20))))((uint32_t)(uintptr_t)(self + t36 * 0x1f0u + 0x22cu), t39, t38, t37, 0u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t36 * 0x1f0u + 0x22cu))) + (20))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + t36 * 0x1f0u + 0x22cu)), (uint32_t)(uintptr_t)(t39), (uint32_t)(uintptr_t)(t38), (uint32_t)(uintptr_t)(t37), 0u);
     t40 = (*out_edx);
     t41 = xi_ld32(self + (548)) + 1u;
     xi_st32(self + (548), (uint32_t)(t41));

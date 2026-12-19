@@ -178,7 +178,7 @@ E_1012bda9:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))((uint32_t)(int16_t)arg2);
+    t16 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)arg2));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     self->field_0x52 = (uint8_t)(1u);
@@ -193,7 +193,7 @@ L_1012bdb8: ;
 E_1012bdb8:
     t13 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)arg2 * 2u + 0x1au));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1012b880u)(t13);
+    t14 = pnx_gcall(0x1012b880u, 0x7u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)arg2), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_edx), 1u, (uint32_t)(uintptr_t)(t13));
     t15 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t15;

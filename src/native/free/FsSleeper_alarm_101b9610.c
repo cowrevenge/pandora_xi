@@ -7,7 +7,7 @@ uint32_t FsSleeper_alarm(unsigned char *self, uint32_t eax, uint32_t in_edx, uin
 const uint32_t handle = xi_ld32(self + (4));
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103291c4u));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)target)(handle);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
 
     const uint32_t result = (eax != 0u) ? 1u : 0xFFFFFFFFu;
 

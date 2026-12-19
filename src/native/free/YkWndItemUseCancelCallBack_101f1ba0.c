@@ -33,7 +33,7 @@ uint32_t YkWndItemUseCancelCallBack(unsigned char *self, uint32_t arg, uint32_t 
     */
     {
         const uint32_t target = xi_ld32(XI_PTR(unsigned char *, eax) + (24));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(target))((uint32_t)(uintptr_t)(self), 6u, 0u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 6u, 0u);
     }
 
     /*

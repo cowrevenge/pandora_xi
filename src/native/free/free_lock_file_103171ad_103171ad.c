@@ -32,7 +32,7 @@ L_103171d1: ;
     *out_eax = arg1 + 0x20u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))(0x103d03a0u, arg1 + 0x20u);
+    t4 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))), 0x10u, 0u, 0u, 0u, 2u, 0x103d03a0u, (uint32_t)(uintptr_t)(arg1 + 0x20u));
     t5 = machine_edx;
     *out_edx = t5;
     return;

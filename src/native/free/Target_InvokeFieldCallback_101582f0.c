@@ -90,7 +90,7 @@ E_10158311:
             *out_eax = eax;
             *out_edx = t3;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x75u), t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x75u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x76u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x77u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x82u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x83u)));
+    t4 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x75u)), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x75u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x76u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x77u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x82u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x83u))));
             t5 = machine_edx;
             eax = t4;
             edx = t5;

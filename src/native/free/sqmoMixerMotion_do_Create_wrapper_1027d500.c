@@ -58,7 +58,7 @@ L_1027d530: ;
 L_1027d544: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102930c0u)(edi, arg2);
+    pnx_gcall(0x102930c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg2));
     t8 = (*out_edx);
     *out_edx = t8;
     return edi;

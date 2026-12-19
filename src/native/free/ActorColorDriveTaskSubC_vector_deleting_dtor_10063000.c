@@ -46,7 +46,7 @@ uint32_t self = (*out_ecx) - 0x34u;
         if (bl_val & 1)
         {
             /* call 0x1002c8e0 with stack arg ebp */
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp);
+            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
         }
         
         *out_edx = (*out_edx); /* edx is not modified in this path explicitly by instructions shown, but let's check. 
@@ -73,7 +73,7 @@ uint32_t self = (*out_ecx) - 0x34u;
         if (bl_val & 1)
         {
             /* call 0x10028710 with stack arg self */
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(self);
+            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(self));
         }
         
         /* Return eax = esi (which is self) */

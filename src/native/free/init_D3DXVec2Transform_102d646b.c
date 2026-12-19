@@ -35,7 +35,7 @@ uint32_t init_D3DXVec2Transform(uint32_t eax, uint32_t edx, uint32_t in_eax, uin
     */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc410u));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)target)(arg_0x4, arg_0x8, arg_0xc);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc));
 
     /* eax and edx are both observable.  The tail target leaves them; copy edx
        back into the guest context and return eax. */

@@ -85,7 +85,7 @@ L_101a7ff5: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t11 = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
+        t11 = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106627e4u) = (uint32_t)(t11);

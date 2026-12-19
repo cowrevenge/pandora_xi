@@ -22,7 +22,7 @@ uint32_t eax;
         *out_eax = arg1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10186c60u)(arg1, arg2);
+        t1 = pnx_gcall(0x10186c60u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
         t2 = (*out_edx);
         t3 = (XiZone_FindSubArea_wrapper(arg2, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t3;

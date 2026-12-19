@@ -660,7 +660,7 @@ E_101eb350:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(7u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        t81 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(7u, 0x66u);
+        t81 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x66u);
         self->field_0x3c = (uint32_t)(t81);
 ;
         self->field_0x44 = (uint8_t)(0x20u);

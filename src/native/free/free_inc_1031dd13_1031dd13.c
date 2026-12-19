@@ -18,7 +18,7 @@ uint32_t edx = param;
         /* 1031dd25: push edx */
         /* 1031dd26: call 0x10319505 */
         *out_edx = edx;
-        const uint32_t eax = ((uint32_t (*)(uint32_t))(uintptr_t)0x10319505u)(edx);
+        const uint32_t eax = pnx_gcall(0x10319505u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edx));
 
         /* 1031dd2b: pop ecx */
         /* 1031dd2c: ret */

@@ -89,7 +89,7 @@ E_10149bd0:
                 t12 = (*out_edx);
                 *out_edx = t12;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-                t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0x82u);
+                t13 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0x82u);
                 t14 = (*out_edx);
                 *out_edx = t14;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));

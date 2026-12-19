@@ -51,7 +51,7 @@ E_100ec171:
             *out_eax = eax;
             *out_edx = ecx + 0x3bfd8u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t1, t1, ecx + 0x3bfd8u);
+            t2 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(ecx + 0x3bfd8u));
             t3 = (*out_edx);
             eax = t2;
             edx = t3;

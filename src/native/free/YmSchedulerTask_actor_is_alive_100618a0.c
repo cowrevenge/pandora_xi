@@ -15,7 +15,7 @@ void YmSchedulerTask_actor_is_alive(uint32_t param_1, uint32_t param_2, uint32_t
         if ((iVar1 != 2) && (iVar1 = (XiActor_GetGameStatus(in_esi, &pnx_callee_eax), 0u), iVar1 != 3)) {
           *out_eax = (uint32_t)(param_1); return;
         }
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (0))) + (48))))(2155905152u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (0))) + (48))), 0x10u, 0u, 0u, 0u, 1u, 2155905152u);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

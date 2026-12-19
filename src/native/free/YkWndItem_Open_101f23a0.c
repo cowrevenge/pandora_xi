@@ -122,7 +122,7 @@ E_101f23b0:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))))(eax);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     xi_st32(self + (100), (uint32_t)(t2));
@@ -188,14 +188,14 @@ E_101f249f:
             *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
             t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))))((uint32_t)(uintptr_t)(xi_ld32(self + (92))), 1u, 0u, 0u);
+            t14 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (92)))), 1u, 0u, 0u);
             t15 = (*out_edx);
             (CTkItemInfo_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))), t14, 1u, 0u, 0u, 0u, 0u, t15, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t16 = (*out_edx);
             *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
             *out_edx = t16;
             t17 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
-            t18 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (16))))((uint32_t)(uintptr_t)(xi_ld32(self + (92))));
+            t18 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (92)))));
             t19 = (*out_edx);
             if ((uint8_t)t18 == 0u)
             {
@@ -244,7 +244,7 @@ E_101f2509:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t22) + (0));
     t23 = xi_ld32(XI_PTR(unsigned char *, t22) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (28))))(t22);
+    t24 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (28))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t22));
     t25 = (*out_edx);
     if ((uint8_t)t24 != 0u)
     {
@@ -264,7 +264,7 @@ E_101f2528:
     *out_edx = edx;
     t26 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (96))))((uint32_t)(uintptr_t)(xi_ld32(self + (92))));
+    t27 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (96))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (92)))));
     t28 = (*out_edx);
     xi_st32(self + (64), (uint32_t)(t27));
     xi_st8(self + (146), (uint8_t)(0u));
@@ -287,7 +287,7 @@ E_101f2554:
     t35 = (uint32_t)(uintptr_t)((YkWndItem_YkWndItem_MakeList(0u, (struct YkWndItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, in_ebp, in_ebx, in_edi, t34, in_esi, in_ebp, in_ebx, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
         t36 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
-        t37 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t36) + (20))))((uint32_t)(uintptr_t)(xi_ld32(self + (92))));
+        t37 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t36) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (92)))));
         t38 = (*out_edx);
         if ((uint8_t)t37 != 0u)
         {

@@ -32,7 +32,7 @@ L_1023bfcf: ;
         *out_edx = edx;
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d010u)(t1);
+        t2 = pnx_gcall(0x1011d010u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
         t3 = (*out_edx);
         if ((int32_t)t2 <= (int32_t)edi)
         {

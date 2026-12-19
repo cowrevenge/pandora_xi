@@ -89,7 +89,7 @@ E_1018e103:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
         *out_edx = t5;
         xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-268)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1018e170u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), t5, t4);
+        t6 = pnx_gcall(0x1018e170u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4));
         t7 = machine_edx;
         xi_st32(pnx_sp0 + (-272), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
         *out_edx = t7;
@@ -135,7 +135,7 @@ E_1018e141:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290f8u)))(0x64u);   /* kernel32.dll!Sleep */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290f8u)), 0x10u, 0u, 0u, 0u, 1u, 0x64u);   /* kernel32.dll!Sleep */
     t12 = in_ecx;
     t13 = machine_edx;
     ecx = t12;

@@ -32,7 +32,7 @@ void XiSkeletonActor_fn_100742b0(uint32_t *param_1, uint32_t *param_2, uint32_t 
 ;
       *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(-(uint32_t)(((uint8_t)uVar1 & 0x7f) != 1));
 ;
-      cVar2 = ((uint32_t (*)(void))(uintptr_t)0x10074380u)();
+      cVar2 = pnx_gcall(0x10074380u, 0x0u, 0u, 0u, 0u, 0u);
       if (cVar2 == '\0') {
         (XiSkeletonActor_fn_100743d0(0u, XI_CAST(struct XiSkeletonActor *, 0u), in_esi, in_ebp, in_ebx, in_ecx, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }

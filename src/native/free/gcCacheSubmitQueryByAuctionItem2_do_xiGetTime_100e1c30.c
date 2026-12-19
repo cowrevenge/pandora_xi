@@ -100,7 +100,7 @@ E_100e1c90:
 E_100e1c97:
         t4 = xi_ld32(XI_PTR(unsigned char *, ebp) + (24));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t4, t4, 0u);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t4), 0u);
 E_100e1c9e: ;
     }
 E_100e1ca1:

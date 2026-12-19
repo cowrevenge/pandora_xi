@@ -63,7 +63,7 @@ E_10222746:
     *out_eax = eax;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)((self->field_0x64)))(t4);
+    t5 = pnx_gcall((uint32_t)(uintptr_t)((self->field_0x64)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));
     t6 = (*out_edx);
     t7 = (t5 & 0xffffff00u) | (self->field_0x70);
     t8 = (self->field_0x8);

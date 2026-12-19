@@ -7,8 +7,8 @@ void YkWndAuctionItem_dtor(unsigned char *self, uint32_t saved_esi, uint32_t *ou
 xi_st32(self + (0), (uint32_t)(0x103384c8u));
 
     *out_esi = (uint32_t)(uintptr_t)(self);
-    ((uint32_t (*)(void))(uintptr_t)0x101d6850u)();
+    pnx_gcall(0x101d6850u, 0x0u, 0u, 0u, 0u, 0u);
     *out_esi = saved_esi;
 
-    ((uint32_t (*)(void))(uintptr_t)0x101f6870u)();
+    pnx_gcall(0x101f6870u, 0x0u, 0u, 0u, 0u, 0u);
 }

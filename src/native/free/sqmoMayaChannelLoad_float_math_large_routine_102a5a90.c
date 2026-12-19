@@ -267,7 +267,7 @@ E_102a5c79:
     xi_fpush(pnx_st, pnx_top, -d23);
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x10313820u)();
+    pnx_gcall(0x10313820u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_edx), 0u);
     d24 = xi_fpop(pnx_st, pnx_top);
     x0 = d24;
 E_102a5c8e:

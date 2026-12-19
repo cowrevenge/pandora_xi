@@ -35,7 +35,7 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052));
     t1 = xi_ld32(XI_PTR(unsigned char *, self->field_0x8));
     xi_st32(pnx_sp0 + (-1444), xi_ld32(pnx_sp0 + (-1416)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (16))))((uint32_t)(uintptr_t)((self->field_0x8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), 0x168u);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (16))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->field_0x8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052))), 0x168u);
     t3 = (*out_edx);
     if (xi_ld8(pnx_sp0 + (-1052)) != 0x7fu)
     {

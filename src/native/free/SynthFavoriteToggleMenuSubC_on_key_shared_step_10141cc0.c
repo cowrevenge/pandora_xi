@@ -150,7 +150,7 @@ E_10141d9c:
     *out_ecx = t12;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10141c40u)();
+    t14 = pnx_gcall(0x10141c40u, 0x0u, 0u, 0u, 0u, 0u);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t14));

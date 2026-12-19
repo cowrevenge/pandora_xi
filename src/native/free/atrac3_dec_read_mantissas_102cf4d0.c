@@ -125,7 +125,7 @@ L_102cf690: ;
     t23 = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cf280u)(t23, edi, ebx, in_edi, in_esi);
+    t24 = pnx_gcall(0x102cf280u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, ebp + t24)) < 0) goto L_102cf6db;
     eax = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, ebp + t24));
     t25 = arg_0x8;

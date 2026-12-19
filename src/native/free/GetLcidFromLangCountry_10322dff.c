@@ -109,7 +109,7 @@ E_10322e41:
 E_10322e5e:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))))(0x10322e86u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))), 0x10u, 0u, 0u, 0u, 2u, 0x10322e86u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
 E_10322e6b:
     if (!((XI_GLOBAL(uint32_t, 0x109b2a34u)) >> 8u & 1u)) goto L_10322e7e;
     eax = (XI_GLOBAL(uint32_t, 0x109b2a34u));

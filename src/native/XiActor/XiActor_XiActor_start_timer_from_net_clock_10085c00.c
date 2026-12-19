@@ -16,7 +16,7 @@ double d3;
     uint32_t t2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100dc040u)();
+    t1 = pnx_gcall(0x100dc040u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     d3 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, 0u) * (double)(XI_GLOBAL(uint32_t, 0x1032d42cu)));
     d4 = xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)));

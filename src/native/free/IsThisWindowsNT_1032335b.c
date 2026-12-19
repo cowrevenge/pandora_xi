@@ -23,7 +23,7 @@ E_1032335b:
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152));
     xi_st32(pnx_sp0 + (-160), xi_ld32(pnx_sp0 + (-152)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152)));   /* kernel32.dll!GetVersionExA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152))));   /* kernel32.dll!GetVersionExA */
     if (t1 == 0u) goto L_1032338d;
 E_1032337f:
     if (xi_ld32(pnx_sp0 + (-136)) != 2u) goto L_1032338d;

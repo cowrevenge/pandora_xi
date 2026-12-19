@@ -7,7 +7,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_q(uint32_t edx_val)
 const uint32_t target = 0x10257860u;
     const uint32_t ecx_val = 0x105786b8u;
 
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx_val, edx_val);
+    const uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx_val), (uint32_t)(uintptr_t)(edx_val));
 
     return result;
     return 0u;

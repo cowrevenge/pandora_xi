@@ -9,7 +9,7 @@ void TargetMenu_CallIfNot3(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 != 3) {
-        ((uint32_t (*)(void))(uintptr_t)0x10139fe0u)();
+        pnx_gcall(0x10139fe0u, 0x0u, 0u, 0u, 0u, 0u);
       }
       return;
 /* COW_LIFTED END */

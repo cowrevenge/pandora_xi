@@ -9,7 +9,7 @@ void CTkMenuCtrlData_RemovePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != (uint32_t)0x0) {
-        ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (12))))();
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (12))), 0x10u, 0u, 0u, 0u, 0u);
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (8), (uint32_t)(0));
         xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
       }

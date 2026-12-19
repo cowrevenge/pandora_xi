@@ -188,7 +188,7 @@ E_102ac619:
                     t16 = cow_qhi(q15) + (cow_qhi(q15) >> 0x1fu);
                     *out_edx = t16;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102aca50u)(t16, t14, 0u, edx - 1u, in_esi, in_ebp, in_ebx, in_edi, loc_4);
+                    pnx_gcall(0x102aca50u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(t14), 0u, (uint32_t)(uintptr_t)(edx - 1u), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(loc_4));
                     t17 = (*out_edx);
                     eax = loc_4;
                     ecx = arg_0x10;

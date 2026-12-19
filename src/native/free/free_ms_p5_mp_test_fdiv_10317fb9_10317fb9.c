@@ -31,7 +31,7 @@ uint32_t eax;
 E_10317fb9:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032914cu))))(0x1034a2f4u);   /* kernel32.dll!GetModuleHandleA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032914cu))), 0x10u, 0u, 0u, 0u, 1u, 0x1034a2f4u);   /* kernel32.dll!GetModuleHandleA */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -49,7 +49,7 @@ E_10317fc8:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329138u))))(eax, 0x1034a2d8u);   /* kernel32.dll!GetProcAddress */
+    t4 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329138u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 0x1034a2d8u);   /* kernel32.dll!GetProcAddress */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u)
@@ -64,7 +64,7 @@ E_10317fc8:
     edx = t6;
 E_10317fd8:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, 0u);
+    pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0u);
     return;
 L_10317fdd: ;
 E_10317fdd:

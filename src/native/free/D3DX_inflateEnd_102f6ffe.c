@@ -46,7 +46,7 @@ E_102f7014:
 E_102f701b:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10308d6du)(eax, arg1);
+        t1 = pnx_gcall(0x10308d6du, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg1));
         t2 = machine_edx;
         eax = t1;
         ecx = arg1;
@@ -57,7 +57,7 @@ E_102f7024:
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (36))))(ecx, t4, t3);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (36))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
     t5 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
     *out_esi = in_esi;

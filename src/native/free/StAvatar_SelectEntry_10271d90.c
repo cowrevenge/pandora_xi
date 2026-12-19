@@ -55,11 +55,11 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10271300u)(0u, 0u, 0u, 0u, 1u);
+        t12 = pnx_gcall(0x10271300u, 0x0u, 0u, 0u, 0u, 5u, 0u, 0u, 0u, 0u, 1u);
         t13 = in_ecx;
         t14 = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10271300u)(0u, 0u, 0u, 0u, 1u);
+        pnx_gcall(0x10271300u, 0x0u, 0u, 0u, 0u, 5u, 0u, 0u, 0u, 0u, 1u);
     }
     XI_GLOBAL(uint32_t, 0x1099b128u) = (uint32_t)(arg1);
 ;

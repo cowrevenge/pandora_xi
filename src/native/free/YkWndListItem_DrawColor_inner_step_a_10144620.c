@@ -22,7 +22,7 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10141c40u)();
+    t1 = pnx_gcall(0x10141c40u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = (t1 & 0xffff0000u) | (XI_GLOBAL(uint8_t, 0x10485641u));

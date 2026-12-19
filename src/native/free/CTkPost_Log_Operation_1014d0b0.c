@@ -114,7 +114,7 @@ E_1014d168:
         *out_eax = eax;
         *out_edx = (uint16_t)edx;
         xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-104)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xc1u);
+        t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xc1u);
         t2 = (*out_edx);
         xi_st32(pnx_sp0 + (-108), (uint32_t)(t1));
         xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))));

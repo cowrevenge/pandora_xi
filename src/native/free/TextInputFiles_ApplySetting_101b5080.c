@@ -28,7 +28,7 @@ L_101b50a1: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (60))))(arg3, arg2);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (60))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg2));
     t3 = (*out_edx);
     *out_edx = t3;
     return 1u;

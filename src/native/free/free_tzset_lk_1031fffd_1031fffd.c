@@ -176,7 +176,7 @@ E_1032003e:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x109b27e8u));
     *out_edx = t8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329284u))))(0x109b27e8u);   /* kernel32.dll!GetTimeZoneInformation */
+    t9 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329284u))), 0x10u, 0u, 0u, 0u, 1u, 0x109b27e8u);   /* kernel32.dll!GetTimeZoneInformation */
     t10 = machine_edx;
     if (t9 == 0xffffffffu)
     {
@@ -231,7 +231,7 @@ E_103200bb:
     *out_edx = 1u;
     t16 = (XI_GLOBAL(uint32_t, 0x10329154u));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(t16))((XI_GLOBAL(uint32_t, 0x109b27c8u)), 0x220u, 0x109b27ecu, 0xffffffffu, (XI_GLOBAL(uint32_t, 0x103d2ddcu)), 0x3fu, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));   /* kernel32.dll!WideCharToMultiByte */
+    t17 = pnx_gcall((uint32_t)(uintptr_t)(t16), 0x10u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109b27c8u))), 0x220u, 0x109b27ecu, 0xffffffffu, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d2ddcu))), 0x3fu, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));   /* kernel32.dll!WideCharToMultiByte */
     t18 = in_ecx;
     t19 = machine_edx;
     if (t17 == 0u)
@@ -261,7 +261,7 @@ E_103200ff:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(esi))(ecx, (XI_GLOBAL(uint32_t, 0x109b27c8u)), 0x220u, 0x109b2840u, 0xffffffffu, (XI_GLOBAL(uint32_t, 0x103d2de0u)), 0x3fu, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t20 = pnx_gcall((uint32_t)(uintptr_t)(esi), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109b27c8u))), 0x220u, 0x109b2840u, 0xffffffffu, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d2de0u))), 0x3fu, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     t21 = machine_edx;
     if (t20 == 0u)
     {

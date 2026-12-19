@@ -315,7 +315,7 @@ E_100aad19:
         *out_eax = eax;
         *out_edx = t34;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t35 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (356))))((uint32_t)(uintptr_t)(self)));
+    t35 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (356))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t36 = (*out_edx);
     t37 = (uint32_t)(uintptr_t)(XiActor_SubLockStatus((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t35, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
         eax = t37;

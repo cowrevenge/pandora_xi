@@ -73,7 +73,7 @@ E_1002d937:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x9eu, 4u);
+        t13 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x9eu, 4u);
         t14 = (*out_edx);
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
         (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t13), t14, (uint32_t *)(uintptr_t)(out_edx)), 0u);

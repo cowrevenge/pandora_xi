@@ -13,7 +13,7 @@ uint32_t self = (XI_GLOBAL(uint32_t, 0x10668378u));
 
         *out_esi = 0u;
         *out_eax = vtable;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(self, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(self), 1u);
 
         XI_GLOBAL(uint32_t, 0x10668378u) = (uint32_t)(0u);
 ;
@@ -27,7 +27,7 @@ uint32_t self = (XI_GLOBAL(uint32_t, 0x10668378u));
 
         *out_esi = 0u;
         *out_edx = vtable;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(self, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(self), 1u);
 
         XI_GLOBAL(uint32_t, 0x1066837cu) = (uint32_t)(0u);
 ;

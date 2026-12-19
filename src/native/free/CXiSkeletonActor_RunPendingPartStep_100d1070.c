@@ -209,7 +209,7 @@ E_100d1146:
     *out_edx = xi_ld32(self + (0));
     t27 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t28 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t27) + (664))))((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), 0u));
+    t28 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t27) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     if ((uint8_t)t28 != 1u)

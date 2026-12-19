@@ -32,7 +32,7 @@ uint32_t eax;
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102e70d7u)(arg1, 0u);
+    t2 = pnx_gcall(0x102e70d7u, 0x6u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), (uint32_t)(uintptr_t)(t1), 2u, (uint32_t)(uintptr_t)(arg1), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((int32_t)t2 < 0)

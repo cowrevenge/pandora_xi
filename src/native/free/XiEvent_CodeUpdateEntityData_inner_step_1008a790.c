@@ -14,5 +14,5 @@ const uint32_t member = xi_ld32(self + (160));
     const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (556));
 
     /* Original tail jump preserves ecx = member and the incoming stack. */
-    ((uint32_t (*)(uint32_t))(uintptr_t)(target))(member);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(member));
 }

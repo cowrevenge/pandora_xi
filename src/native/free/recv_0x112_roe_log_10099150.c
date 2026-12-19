@@ -80,7 +80,7 @@ E_100991af:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(ecx);
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
     t6 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;

@@ -53,7 +53,7 @@ L_1019de69: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = ((int32_t)t7 <= 0) - 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035ec0u)(0x3f800000u);
+    t9 = pnx_gcall(0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_ecx = t10;

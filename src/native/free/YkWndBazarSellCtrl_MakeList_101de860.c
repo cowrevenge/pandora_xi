@@ -121,7 +121,7 @@ E_101de860:
     *out_edx = in_edx;
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))((uint32_t)(uintptr_t)(self)));
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     xi_st16(self + (6), (uint16_t)(0u));
@@ -296,7 +296,7 @@ E_101de979:
                 *out_edx = xi_ld32(self + (0));
                 t28 = xi_ld32(self + (0));
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t29 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (32))))((uint32_t)(uintptr_t)(self), edi, eax));
+    t29 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (32))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax)));
                 t30 = (*out_edx);
                 if (t29 != 0u)
                 {
@@ -312,7 +312,7 @@ E_101de98c:
                     t33 = (YkWndListItem_Set(XI_CAST(unsigned char *, ebp), 1u, 1u, t32, ebx, t31, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     *out_edx = xi_ld32(self + (0));
                     t34 = xi_ld32(self + (0));
-    t35 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (20))))((uint32_t)(uintptr_t)(self)));
+    t35 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
                     t36 = (*out_edx);
                     xi_st32(XI_PTR(unsigned char *, ebp) + (76), (uint32_t)(t35));
                     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)

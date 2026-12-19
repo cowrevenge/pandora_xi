@@ -102,7 +102,7 @@ unsigned af;
                 *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-                t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011d050u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), in_esi, in_ebx);
+                t3 = pnx_gcall(0x1011d050u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
                 t4 = (*out_ecx);
                 t5 = (*out_edx);
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));

@@ -9,7 +9,7 @@ void YkWndMessageList_YkWndMessageList_deleting_dtor(uint32_t param_1, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x10200bb0u)();
+    pnx_gcall(0x10200bb0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       if ((param_2 & 1) != 0) {
         operator_delete(in_esi, (*out_eax));
       }

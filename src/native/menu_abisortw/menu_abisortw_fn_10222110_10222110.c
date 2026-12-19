@@ -25,7 +25,7 @@ void menu_abisortw_fn_10222110(uint32_t param_1, uint32_t param_2, uint32_t in_e
       }
       xi_st16(XI_PTR(unsigned char *, param_1) + (96), (uint16_t)(0));
     L_1022213f:
-      ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (96))))(param_2);
+      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (96))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
       return;
 /* COW_LIFTED END */
 }

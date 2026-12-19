@@ -83,7 +83,7 @@ L_100a8033: ;
 L_100a804c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (432))))((uint32_t)(uintptr_t)(self));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (432))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t7 = (*out_edx);
     d8 = xi_fpop(pnx_st, pnx_top);
     d9 = xi_fr(pnx_fcw, d8 * (double)(XI_GLOBAL(float, 0x1032b160u)));

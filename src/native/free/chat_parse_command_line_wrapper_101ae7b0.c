@@ -8,7 +8,7 @@ void chat_parse_command_line_wrapper(uint32_t param_1, uint32_t *out_eax, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)((*out_eax), 0u);
+    pnx_gcall(0x10080dc0u, 0x7u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, (uint32_t)(uintptr_t)((*out_eax)), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

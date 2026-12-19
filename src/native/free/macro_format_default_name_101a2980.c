@@ -34,11 +34,11 @@ E_101a2997:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = arg1 << 4u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x6cu);
+    t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x6cu);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = (uint32_t)(uintptr_t)(arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x1dc6u);
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10312031u)(t4, t1);
+    pnx_gcall(0x10312031u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t1));
     xi_st8(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x1dd5u), (uint8_t)(0u));
     *out_esi = in_esi;
     return;

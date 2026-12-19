@@ -8,7 +8,7 @@ void YkCommon_DrawEasedPercentUnitScale(uint32_t param_1, uint32_t param_2, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb430u)(param_1, param_2, param_3, param_4, param_5, param_6, param_7, param_8, 0x3f800000, 0x3f800000, 0x3f800000, 0x3f800000);
+    pnx_gcall(0x101cb430u, 0x0u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3), (uint32_t)(uintptr_t)(param_4), (uint32_t)(uintptr_t)(param_5), (uint32_t)(uintptr_t)(param_6), (uint32_t)(uintptr_t)(param_7), (uint32_t)(uintptr_t)(param_8), 0x3f800000u, 0x3f800000u, 0x3f800000u, 0x3f800000u);
       return;
 /* COW_LIFTED END */
 }

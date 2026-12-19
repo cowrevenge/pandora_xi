@@ -70,7 +70,7 @@ E_100e07cd:
         t3 = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (24));
         t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (116624));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t4, t4, t3);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
         t5 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(XI_PTR(unsigned char *, t5) + (116620), (uint32_t)(0u));
         t6 = (XI_GLOBAL(uint32_t, 0x104dfd98u));

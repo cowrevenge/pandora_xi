@@ -14,7 +14,7 @@ void CXiOpening_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32
 
     (CXiOpening_CXiOpening_CXiOpening_Destructor(0u, XI_CAST(struct CXiOpening *, 0u), param_1, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), 0u);
       if ((param_2 & 1) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
+        pnx_gcall(0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

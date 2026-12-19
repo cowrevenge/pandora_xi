@@ -62,7 +62,7 @@ L_10292650: ;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
             t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292720u)(t9, in_edi, in_esi);
+            pnx_gcall(0x10292720u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
             t11 = (*out_ecx);
             t12 = (*out_edx);
             if ((int32_t)(edi - 1u) >= 0)

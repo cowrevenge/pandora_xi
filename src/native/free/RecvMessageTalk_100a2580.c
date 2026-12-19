@@ -32,7 +32,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-432), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-408))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-408));
     xi_st32(pnx_sp0 + (-440), xi_ld32(pnx_sp0 + (-408)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100dde40u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-408)), 0x97u, arg3 + 7u, 8u, t1, ((xi_ld32(pnx_sp0 + (-412)) & 0xffffff00u) | 0xbfu) & 0xff0000ffu);
+    t2 = pnx_gcall(0x100dde40u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-408))), 0x97u, (uint32_t)(uintptr_t)(arg3 + 7u), 8u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(((xi_ld32(pnx_sp0 + (-412)) & 0xffffff00u) | 0xbfu) & 0xff0000ffu));
     t3 = (*out_edx);
     if (t2 == 0u)
     {

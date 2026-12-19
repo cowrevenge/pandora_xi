@@ -112,7 +112,7 @@ E_1024d659:
     t19 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(1u));
     t20 = t18 * 2u + xi_ld32(XI_PTR(unsigned char *, 0x10389538u + t19 * 4u)) + 4u;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10252630u)(arg1 + 0xccu, t20, arg1, t17, t16);
+    pnx_gcall(0x10252630u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 + 0xccu), (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(t16));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

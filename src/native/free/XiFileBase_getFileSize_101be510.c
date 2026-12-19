@@ -16,7 +16,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-32)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103124c7u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)), xi_ld32(pnx_sp0 + (-36)));
+    t1 = pnx_gcall(0x103124c7u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))));
     t2 = machine_edx;
     if (t1 == 0u)
     {

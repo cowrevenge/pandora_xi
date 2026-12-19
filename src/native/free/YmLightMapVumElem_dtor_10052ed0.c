@@ -25,7 +25,7 @@ void YmLightMapVumElem_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_ebx,
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032ad80u));
       (YmElem_dtor(0u, XI_CAST(unsigned char *, 0u), param_1, in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
       if ((param_2 & 1) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(in_esi);
+        pnx_gcall(0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

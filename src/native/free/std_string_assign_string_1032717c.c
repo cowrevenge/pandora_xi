@@ -166,7 +166,7 @@ E_10327225:
         t8 = xi_ld32(self + (4));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t8));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(t8, arg2 + eax, esi, xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)));
+        pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(arg2 + eax), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
         t9 = xi_ld32(self + (4));
         xi_st32(self + (8), (uint32_t)(esi));
         xi_st8(XI_PTR(unsigned char *, esi + t9), (uint8_t)(0u));

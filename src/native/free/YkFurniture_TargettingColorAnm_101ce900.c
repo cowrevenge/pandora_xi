@@ -104,7 +104,7 @@ double d7;
     t12 = (((uint8_t)arg1 << 8u | (uint32_t)(int16_t)xi_ld16(self + (36))) << 8u | (uint32_t)(int16_t)xi_ld16(self + (36))) << 8u | (uint32_t)(int16_t)xi_ld16(self + (36));
     *out_edx = (uint32_t)(int16_t)xi_ld16(self + (36));
     t13 = xi_ld16(self + (36));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t11) + (0))) + (48))))(t11, t12);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t11) + (0))) + (48))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t12));
     t14 = (*out_edx);
     *out_edx = t14;
     t15 = (uint32_t)(uintptr_t)(YkFurniture_CanBePut((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));

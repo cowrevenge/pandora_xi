@@ -103,7 +103,7 @@ L_102b23c1: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102b2420u)(arg1, esi);
+    pnx_gcall(0x102b2420u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(esi));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     *out_edi = arg1;

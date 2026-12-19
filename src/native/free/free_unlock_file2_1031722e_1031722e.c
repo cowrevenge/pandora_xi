@@ -21,7 +21,7 @@ uint32_t t1;
 L_10317242: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(arg2 + 0x20u);   /* kernel32.dll!LeaveCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2 + 0x20u));   /* kernel32.dll!LeaveCriticalSection */
     t2 = machine_edx;
     *out_edx = t2;
     return;

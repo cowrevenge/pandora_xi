@@ -12,7 +12,7 @@ const uint32_t obj = xi_ld32(self + (496));
         const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (0));
 
         *out_eax = vtable;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(obj, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(obj), 1u);
     }
 
     return 1u;

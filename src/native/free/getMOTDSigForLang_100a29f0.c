@@ -37,7 +37,7 @@ E_100a2a05:
 E_100a2a0c:
         t1 = xi_ld32(self + (72));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(t1, t1);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1));
     }
 E_100a2a15:
     xi_st8(self + (88), (uint8_t)(0xeu));

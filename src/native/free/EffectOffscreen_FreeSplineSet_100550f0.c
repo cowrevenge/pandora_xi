@@ -18,7 +18,7 @@ void EffectOffscreen_FreeSplineSet(uint32_t *param_1, uint32_t in_eax, uint32_t 
         (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 84u)), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 44u)), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 4u)), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
+        pnx_gcall(0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
 ;
       }

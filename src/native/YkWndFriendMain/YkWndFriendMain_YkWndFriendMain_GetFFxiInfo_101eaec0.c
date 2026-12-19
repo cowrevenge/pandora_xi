@@ -153,7 +153,7 @@ E_101eaf5d:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cbc10u)(eax, 0u, 0x80808080u, in_edi);
+            t15 = pnx_gcall(0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_edi));
             t16 = (*out_edx);
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
             t17 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 0x23u, t15, 0x80808080u, t16, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -216,7 +216,7 @@ E_101eafda:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cbc10u)(eax, 0u, 0x80808080u, in_edi);
+            t27 = pnx_gcall(0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_edi));
             t28 = (*out_edx);
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
             t29 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 0x23u, t27, 0x80808080u, t28, (uint32_t *)(uintptr_t)(out_edx)), 0u);

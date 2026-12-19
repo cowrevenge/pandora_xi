@@ -75,7 +75,7 @@ E_1007f786:
     t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, t2), loc_10, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, loc_10, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     *out_edx = loc_4;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10035ec0u)(loc_4);
+    pnx_gcall(0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(loc_4));
     t5 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

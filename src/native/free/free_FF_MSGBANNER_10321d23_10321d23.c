@@ -45,7 +45,7 @@ L_10321d3a: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(0xfcu);
+        t2 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, 0xfcu);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;

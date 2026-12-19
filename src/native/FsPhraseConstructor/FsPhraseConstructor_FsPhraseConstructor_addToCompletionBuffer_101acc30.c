@@ -149,7 +149,7 @@ E_101acc55:
     *out_eax = t4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (16))))(t3);
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
     t6 = (*out_edx);
     t7 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, t3), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t8 = xi_ld32(XI_PTR(unsigned char *, t3) + (20));

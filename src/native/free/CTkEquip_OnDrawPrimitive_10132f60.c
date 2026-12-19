@@ -290,7 +290,7 @@ E_10133073:
                             *out_eax = t38;
                             *out_ecx = (uint32_t)(uintptr_t)(self);
                             *out_edx = t37;
-                            t39 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10132e60u)(ebp - 1u, ebx, t38, t37);
+                            t39 = pnx_gcall(0x10132e60u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ebp - 1u), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t38), (uint32_t)(uintptr_t)(t37));
                             t40 = (*out_ecx);
                             t41 = (*out_edx);
                             eax = t39;

@@ -14,7 +14,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         *out_ecx = ecx;
         *out_eax = vtable;
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
     }
     else
     {

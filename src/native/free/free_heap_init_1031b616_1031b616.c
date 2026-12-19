@@ -49,7 +49,7 @@ E_1031b616:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290bcu)))(arg1 == 0u, 0x1000u, 0u);   /* kernel32.dll!HeapCreate */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290bcu)), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 == 0u), 0x1000u, 0u);   /* kernel32.dll!HeapCreate */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -89,7 +89,7 @@ E_1031b65c:
 E_1031b660:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329178u)))((XI_GLOBAL(uint32_t, 0x109f8404u)));   /* kernel32.dll!HeapDestroy */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329178u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109f8404u))));   /* kernel32.dll!HeapDestroy */
 L_1031b66c: ;
 E_1031b66c:
     return 0u;

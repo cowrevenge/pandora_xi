@@ -11,7 +11,7 @@ void JobPointCategoryMenuSubA_do_get_entry_thunk_a(uint32_t param_1, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     int iVar2;
-    iVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161760u)(in_edi);
+    iVar1 = pnx_gcall(0x10161760u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10578448u))), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_edi));
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }

@@ -15,7 +15,7 @@ const uint32_t target = 0x101ac990u;
      * The target is a thiscall with six stack arguments and ends in `ret 24`.
      * Arguments are listed in source order: a1 is at [esp+4], ..., a6 at [esp+0x18].
      */
-    uint32_t r = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(target))(new_self, a1, a2, a3, a4, a5, a6);
+    uint32_t r = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(new_self), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6));
 
     /* Leave eax/edx exactly as the target left them. */
     *out_edx = in_edx;

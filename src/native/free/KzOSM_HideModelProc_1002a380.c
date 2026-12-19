@@ -17,7 +17,7 @@ uint32_t ecx;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (984))))(arg_0x4);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (984))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg_0x4));
     t3 = (*out_edx);
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, t2) + (6)) < 0) goto L_1002a3ab;
     ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, t2) + (6));

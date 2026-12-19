@@ -38,7 +38,7 @@ L_100c04bd: ;
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x754);
     t4 = ((uint32_t)(uintptr_t)self->field_0x754);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u));
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u)));
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t5));
     *out_edx = t6;

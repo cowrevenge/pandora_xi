@@ -10,7 +10,7 @@ void free_close_wrapper_1027d9a0(uint32_t param, uint32_t eax, uint32_t entry_es
     /* 1027d9a7: push eax; 1027d9a8: call 0x10315ddf */
     *out_eax = val;
     *out_esi = param;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10315ddfu)(val);
+    pnx_gcall(0x10315ddfu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(val));
 
     /* 1027d9ad: mov dword ptr [esi], 0xffffffff */
     /* Use the current esi after the call, matching the original register state. */

@@ -18,7 +18,7 @@ void ControlActorView_CallUnlessFlag(uint32_t param_1, uint32_t param_2, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (136)) & 1) == 0) {
-        iVar1 = ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (784))))();
+        iVar1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (784))), 0x10u, 0u, 0u, 0u, 0u);
         if (iVar1 == 0) {
           (StepControl_14XiControlActorFP5YmPadPf_native(0u, XI_CAST(unsigned char *, 0u), in_esi, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_zf, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }

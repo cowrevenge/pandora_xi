@@ -64,7 +64,7 @@ E_1031df80:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
 
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x1031af50u)();
+    t8 = pnx_gcall(0x1031af50u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     t11 = machine_ebx;
@@ -81,7 +81,7 @@ E_1031df96:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
 
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x1031de33u)();
+    t13 = pnx_gcall(0x1031de33u, 0x0u, 0u, 0u, 0u, 0u);
     t14 = (*out_edx);
     eax = t13;
     edx = t14;

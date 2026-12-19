@@ -30,7 +30,7 @@ uint32_t eax;
     edx = xi_ld16(self + (4186));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 3u));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 3u));
     return (t1 & 0xffffff00u) | t1 == 0u;
 L_100f2c72: ;
     return (eax & 0xffffff00u) | 1u;

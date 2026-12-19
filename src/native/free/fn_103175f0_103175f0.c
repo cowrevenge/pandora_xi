@@ -238,7 +238,7 @@ E_103176dd:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032928cu)))((XI_GLOBAL(uint32_t, 0x109f8404u)), 8u, esi);   /* kernel32.dll!HeapAlloc */
+    t24 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032928cu)), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109f8404u))), 8u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!HeapAlloc */
     t25 = in_ecx;
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t24));

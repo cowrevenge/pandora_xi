@@ -61,7 +61,7 @@ L_1015dc27: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(arg1, eax + 0x46u, 0x10u, xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)));
+    t6 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(eax + 0x46u), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
     t7 = machine_edx;
     if (t6 == 0u) goto L_1015dc60;
     edx = t7;

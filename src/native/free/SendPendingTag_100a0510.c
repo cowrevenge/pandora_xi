@@ -27,7 +27,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x5bu, 0u, 0u);
+    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x5bu, 0u, 0u);
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -57,7 +57,7 @@ uint32_t eax;
     t10 = (*out_ecx);
     t11 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(t9));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(esi, 0x14u, 0u);
+    t12 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 0x14u, 0u);
     return (t12 & 0xffffff00u) | 1u;
 L_100a056b: ;
     return eax & 0xffffff00u;

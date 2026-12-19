@@ -12,5 +12,5 @@ uint32_t t1;
 
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)(t1 - 0xd4u);
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021df60u)(in_eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    ((void)pnx_gcall(0x1021df60u, 0xfu, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u)); return;
 }

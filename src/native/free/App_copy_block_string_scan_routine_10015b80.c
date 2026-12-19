@@ -29,7 +29,7 @@ unsigned af;
     xi_st32(pnx_sp0 + (-288), (uint32_t)(0x104u));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-292), xi_ld32(pnx_sp0 + (-280)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)))(0x104u, (uint32_t)(uintptr_t)(pnx_sp0 + (-264)));   /* kernel32.dll!GetCurrentDirectoryA */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)), 0x10u, 0u, 0u, 0u, 2u, 0x104u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-264))));   /* kernel32.dll!GetCurrentDirectoryA */
     t1 = (*out_ecx);
     edi = arg1;
     eax = 0u;

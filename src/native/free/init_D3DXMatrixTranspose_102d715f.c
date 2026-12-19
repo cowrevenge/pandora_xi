@@ -29,5 +29,5 @@ void init_D3DXMatrixTranspose()
     /* Ensure the tail jump sees the same stack pointer as the original does. */
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    ((uint32_t (*)(void))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4a4u))))();
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4a4u))), 0x10u, 0u, 0u, 0u, 0u);
 }

@@ -9,9 +9,9 @@ void YmTask_GetDepthScale(uint32_t param_1, uint32_t param_2, uint32_t in_esi, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10329c9cu));
-      ((uint32_t (*)(void))(uintptr_t)0x10072e00u)();
+      pnx_gcall(0x10072e00u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       if ((param_2 & 1) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
+        pnx_gcall(0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

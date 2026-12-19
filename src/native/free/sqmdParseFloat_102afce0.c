@@ -36,7 +36,7 @@ const unsigned char *local = pnx_sp0 - (4);
     *out_ecx = param;
     *out_edx = local_value;
 
-    uint32_t r2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102afe00u)(local_value, param);
+    uint32_t r2 = pnx_gcall(0x102afe00u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(local_value), (uint32_t)(uintptr_t)(param));
 
     /* test al, al ; je fail */
     if ((uint8_t)r2 == 0u)

@@ -6,7 +6,7 @@ uint32_t free_dtold_fragment_10323aee()
 {
 ;
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(2u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 2u);
     XI_TRAP(0x10323af0u, "no way on");
     return 0;
     return 0u;

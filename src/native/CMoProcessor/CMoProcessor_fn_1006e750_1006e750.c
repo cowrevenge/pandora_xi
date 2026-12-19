@@ -23,5 +23,5 @@ double d1;
     self->field_0x898 = (float)((float)-d2);
 ;
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (32))))((uint32_t)(uintptr_t)(self + 0x890u), (uint32_t)(uintptr_t)(self), ((uint32_t)(uintptr_t)self->field_0x0)); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (32))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x890u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)))); return;
 }

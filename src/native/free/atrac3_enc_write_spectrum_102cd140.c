@@ -180,7 +180,7 @@ E_102cd2a0:
                     t20 = xi_ld32(XI_PTR(unsigned char *, loc_20 + xi_ld32(XI_PTR(unsigned char *, ebp + ebx * 4u)) * 8u));
                     t21 = xi_ld32(XI_PTR(unsigned char *, ebp + ebx * 4u));
                     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-48)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (26484))))(loc_20, t20, esi, t19);
+                    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (26484))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(t19));
                     if ((int32_t)(ebx + 1u) <= (int32_t)loc_4)
                     {
                         ebx = ebx + 1u;

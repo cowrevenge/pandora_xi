@@ -14,7 +14,7 @@ void Target_TrySubSelect(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, u
          ((int8_t)(*(uint8_t *)((char *)(param_1) + 88u)) != '\0')) {
         cVar1 = (TargetMenu_IsCommand76Or77Active(0u, 0u, 0u, &pnx_callee_eax), 0u);
         if (cVar1 != '\0') {
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x10159ba0u)(param_2);
+          pnx_gcall(0x10159ba0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
         }
       }
       return;

@@ -328,7 +328,7 @@ E_102c8e26:
     t84 = xi_ld8(XI_PTR(unsigned char *, ebx) + (16));
     *out_eax = t84;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t85 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c994cu)(t84, t83, t82, t81, edi, esi, in_edi, in_esi);
+    t85 = pnx_gcall(0x102c994cu, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t84), (uint32_t)(uintptr_t)(t83), (uint32_t)(uintptr_t)(t82), (uint32_t)(uintptr_t)(t81), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     eax = t85;
 E_102c8e5e:
     arg_0xc = (uint32_t)(eax);

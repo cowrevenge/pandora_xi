@@ -546,7 +546,7 @@ E_10208adf:
             xi_st32(pnx_sp0 + (-44), (uint32_t)(0xeu));
             *out_ecx = t31;
             *out_edx = t32;
-            t33 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x288u);
+            t33 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x288u);
             t34 = (*out_ecx);
             t35 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, t25) + (76), (uint32_t)(t33));

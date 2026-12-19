@@ -105,7 +105,7 @@ E_1026cf55:
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
         *out_edx = t6;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(t6, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 4u, xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)));
+        pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (8))), 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         ecx = t7;
@@ -119,7 +119,7 @@ E_1026cf6a:
         *out_ecx = t10;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329480u)))(t10);   /* ws2_32.dll!htons */
+        t11 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329480u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t10));   /* ws2_32.dll!htons */
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;

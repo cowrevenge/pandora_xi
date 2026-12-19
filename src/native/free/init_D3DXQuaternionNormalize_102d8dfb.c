@@ -40,7 +40,7 @@ uint32_t init_D3DXQuaternionNormalize(uint32_t in_eax, uint32_t arg_0x4, uint32_
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc460u));
 
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)target)(arg_0x4, arg_0x8);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8));
 
     /*
      * The helper has already returned from the tail callee.  The adapter will

@@ -23,5 +23,5 @@ obj = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->m_pMP)));
     *out_edx = arg;
     *out_eax = vtable;
 
-    ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, vtable) + (28))))();
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, vtable) + (28))), 0x10u, 0u, 0u, 0u, 0u);
 }

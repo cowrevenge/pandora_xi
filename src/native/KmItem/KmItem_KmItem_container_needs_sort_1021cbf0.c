@@ -51,7 +51,7 @@ E_1021cc3d:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (0))))(ecx);
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
     t6 = (*out_edx);
     if ((uint8_t)t5 == 0u) goto L_1021cc50;
     eax = t5;

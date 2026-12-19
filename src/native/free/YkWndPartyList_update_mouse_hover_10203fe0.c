@@ -258,7 +258,7 @@ E_10204101:
                             *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-36))) + (0));
                             t23 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-36))) + (0));
                             xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-                            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (24))))(xi_ld32(pnx_sp0 + (-36)), 9u, t22);
+                            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), 9u, (uint32_t)(uintptr_t)(t22));
                             t24 = (*out_edx);
                             edx = t24;
                         }

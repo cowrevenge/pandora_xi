@@ -134,7 +134,7 @@ L_101269e0: ;
     t15 = xi_ld32(self + (48));
     xi_st32(self + (28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t15) + (0))) + (76))))(t15);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t15) + (0))) + (76))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t15));
     t16 = xi_ld32(pnx_sp0 + (-12));
     t17 = xi_ld32(pnx_sp0 + (-16));
     XI_GLOBAL(uint8_t, 0x10488208u) = (uint8_t)(0u);

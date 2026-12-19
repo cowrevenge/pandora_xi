@@ -21,7 +21,7 @@ uint32_t ecx;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(ecx))(ecx, t3, t2, t1);
+    pnx_gcall((uint32_t)(uintptr_t)(ecx), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
     return;
 L_1028d868: ;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) != 0u)

@@ -54,7 +54,7 @@ L_102621ab: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (16))))(t3);
+    t4 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == xi_ld32(XI_PTR(unsigned char *, arg1) + (12)))

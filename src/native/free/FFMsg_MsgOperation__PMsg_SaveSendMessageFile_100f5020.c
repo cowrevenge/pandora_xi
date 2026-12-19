@@ -37,7 +37,7 @@ E_100f502e:
         t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
         *out_eax = arg1 + 0xe48u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10310438u)(t1, arg1 + 0xe48u);
+        t2 = pnx_gcall(0x10310438u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
         eax = t2;
 E_100f5041: ;
     }

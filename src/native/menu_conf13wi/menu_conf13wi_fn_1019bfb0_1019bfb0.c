@@ -15,7 +15,7 @@ uint32_t eax;
         goto L_1019bfd2;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
     if (t1 - (self->field_0x28) >= 3u)
     {
         eax = t1 - (self->field_0x28);

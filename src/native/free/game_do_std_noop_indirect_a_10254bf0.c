@@ -199,7 +199,7 @@ E_10254c71:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t12));
     *out_eax = t12;
     *out_edx = t11;
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10255430u)(t12, t11);
+    t13 = pnx_gcall(0x10255430u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11));
     t14 = (*out_edx);
     t15 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t15));

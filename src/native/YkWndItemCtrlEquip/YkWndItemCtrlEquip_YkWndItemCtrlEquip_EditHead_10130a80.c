@@ -262,7 +262,7 @@ E_10130b80:
     *out_edx = edx;
     t26 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x105781a8u)) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (76))))((XI_GLOBAL(uint32_t, 0x105781a8u)), 0u);
+    t27 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (76))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x105781a8u))), 0u);
     t28 = (*out_edx);
     eax = t27;
     edx = t28;

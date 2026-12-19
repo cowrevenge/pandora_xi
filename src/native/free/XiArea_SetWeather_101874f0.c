@@ -135,7 +135,7 @@ E_10187551:
                 t6 = (*out_ecx);
                 t7 = (*out_edx);
                 *out_edx = t7;
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+                pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
                 t8 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8)) != 0u)
                 {
@@ -162,7 +162,7 @@ E_10187572:
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 *out_edx = t11;
-                t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+                t12 = pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
                 t13 = (*out_edx);
                 eax = t12;
                 edx = t13;

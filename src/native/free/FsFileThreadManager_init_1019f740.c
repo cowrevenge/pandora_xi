@@ -122,7 +122,7 @@ E_1019f79e:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0));
     t14 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (4))))((uint32_t)(uintptr_t)(xi_ld32(self + (4))));
+    t15 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (4)))));
     eax = t15;
 E_1019f7a6:
     t16 = ((int32_t)eax >= 0) * 2u - 1u;

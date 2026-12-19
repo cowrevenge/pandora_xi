@@ -209,7 +209,7 @@ E_1009eba9:
     *out_ecx = t19;
     *out_edx = t20;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1009e700u)(edi, t21, t20);
+    t22 = pnx_gcall(0x1009e700u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(t21), (uint32_t)(uintptr_t)(t20));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     xi_st8(pnx_sp0 + (-12), (uint8_t)((uint8_t)t22));

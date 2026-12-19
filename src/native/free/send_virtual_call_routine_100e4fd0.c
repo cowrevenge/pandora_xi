@@ -141,7 +141,7 @@ E_100e50a3:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-                t8 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebp) + (185872))))(esi);
+                t8 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebp) + (185872))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
                 t9 = (*out_edx);
                 eax = t8;
                 edx = t9;

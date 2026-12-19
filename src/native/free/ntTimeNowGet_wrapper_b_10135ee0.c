@@ -4,7 +4,8 @@
 
 uint32_t ntTimeNowGet_wrapper_b(unsigned char *self)
 {
-const uint32_t eax_after_call = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
+    uint32_t eax_after_call = 0u;
+eax_after_call = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_gcall(0x100dc120u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u)));
     const uint32_t edx = xi_ld32(self + (188));
     const uint32_t diff = (uint32_t)(eax_after_call - edx);
 

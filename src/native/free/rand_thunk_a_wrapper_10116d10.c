@@ -11,7 +11,7 @@ if (xi_ld8(XI_PTR(unsigned char *, param) + (308)) & 1u)
     }
 
     /* Original: jmp 0x100d7e80 (tail call).  Preserve the target's eax/edx. */
-    (void)((uint32_t (*)(uint32_t))(uintptr_t)0x100d7e80u)(param);
+    (void)pnx_gcall(0x100d7e80u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
     return in_eax;
     return 0u;
 }

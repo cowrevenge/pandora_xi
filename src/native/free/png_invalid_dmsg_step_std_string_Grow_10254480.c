@@ -169,7 +169,7 @@ E_10254504:
     *out_esi = in_esi;
     *out_ebp = arg2;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102554b0u)(arg2);
+    pnx_gcall(0x102554b0u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, (uint32_t)(uintptr_t)(arg2));
     t11 = machine_ebp;
     t12 = machine_ebx;
     ebx = t12;

@@ -9,7 +9,7 @@ void CD3DXCodec_A8P8_scalar_deleting_dtor(uint32_t param_1, uint32_t param_2, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x102e5fdau)();
+    pnx_gcall(0x102e5fdau, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       if ((param_2 & 1) != 0) {
         operator_delete(in_esi, (*out_eax));
       }

@@ -8,7 +8,7 @@ void FsConfig_fn_101953c0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x101956f0u)();
+    pnx_gcall(0x101956f0u, 0x0u, 0u, 0u, 0u, 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

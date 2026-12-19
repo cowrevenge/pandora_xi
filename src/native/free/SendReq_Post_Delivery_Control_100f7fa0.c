@@ -23,7 +23,7 @@ uint32_t eax;
 L_100f7fbc: ;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f7bc0u)(arg1, 0xffffffffu, 0xffffffffu, 0xffffffffu);
+    t1 = pnx_gcall(0x100f7bc0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), 0xffffffffu, 0xffffffffu, 0xffffffffu);
     if (t1 != 0u)
     {
         eax = (t1 & 0xffffff00u) | 1u;

@@ -33,7 +33,7 @@ uint32_t t1;
     t7 = (YkWndListItem_Set(XI_CAST(unsigned char *, t4), 0u, 0xeu, t5, 0x80808080u, t6, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2a4u);
+    t10 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2a4u);
     xi_st32(XI_PTR(unsigned char *, t4) + (76), (uint32_t)(t10));
     t11 = xi_ld32(self + (4)) + 1u;
     xi_st32(self + (4), (uint32_t)(t11));

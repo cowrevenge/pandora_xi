@@ -20,7 +20,7 @@ xi_st32(self + (0), (uint32_t)(0u));
      * the original push eax.
      */
     xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) - (uint32_t)(4u)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)))((uint32_t)(uintptr_t)(self + 4u));
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 4u)));
 
     /* Restore the callee-saved register exactly as the original push/pop esi does. */
     *out_esi = saved_esi;

@@ -334,7 +334,7 @@ E_1015156d:
             *out_eax = eax;
             *out_edx = t34;
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
-            t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9d50u)(t35, eax, t34, t33, t32);
+            t36 = pnx_gcall(0x101c9d50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t35), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t34), (uint32_t)(uintptr_t)(t33), (uint32_t)(uintptr_t)(t32));
             t37 = (*out_edx);
             eax = t36;
             edx = t37;

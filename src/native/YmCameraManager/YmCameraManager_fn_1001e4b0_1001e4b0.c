@@ -9,7 +9,7 @@ void YmCameraManager_fn_1001e4b0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10456d6cu)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d6cu)) + (0))) + (4))))(271913508u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d6cu)) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, 271913508u);
       }
       return;
 /* COW_LIFTED END */

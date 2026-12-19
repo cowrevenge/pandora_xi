@@ -17,7 +17,7 @@ void send_0x111(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t
         *out_eax = (uint32_t)(0xffffffff); return;
       }
       xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1));
-      ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar1, 8, 0);
+      pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 8u, 0u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

@@ -308,7 +308,7 @@ E_102fcae3:
         xi_st32(pnx_sp0 + (-176), (uint32_t)(in_esi));
         xi_st32(pnx_sp0 + (-172), (uint32_t)(in_ebx));
         *out_ecx = t2;
-        ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
+        pnx_gcall(0x1030a700u, 0x0u, 0u, 0u, 0u, 0u);
         t4 = (*out_ecx);
         { /* movq mm3, mm0 */ pnx_mm[3] = pnx_mm[0]; }
         t5 = xi_ld32(pnx_sp0 + (-164));
@@ -370,7 +370,7 @@ E_102fcb90:
         *out_ebx = ebx;
         *out_esi = in_esi;
         *out_ecx = t8;
-        ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
+        pnx_gcall(0x1030a700u, 0x0u, 0u, 0u, 0u, 0u);
         t10 = (*out_ecx);
         { /* movq mm3, mm0 */ pnx_mm[3] = pnx_mm[0]; }
         t11 = xi_ld32(pnx_sp0 + (-164));
@@ -438,7 +438,7 @@ E_102fcbfe:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-    ((uint32_t (*)(void))(uintptr_t)0x1030a5e0u)();
+    pnx_gcall(0x1030a5e0u, 0x0u, 0u, 0u, 0u, 0u);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     { /* movq mm1, mm0 */ pnx_mm[1] = pnx_mm[0]; }
@@ -624,7 +624,7 @@ E_102fcf4b:
         *out_ebx = ebx;
         *out_esi = esi;
         *out_ecx = t18;
-        ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
+        pnx_gcall(0x1030a700u, 0x0u, 0u, 0u, 0u, 0u);
         t20 = (*out_ecx);
         { /* movq mm3, mm0 */ pnx_mm[3] = pnx_mm[0]; }
         t21 = xi_ld32(pnx_sp0 + (-164));
@@ -688,7 +688,7 @@ E_102fcff8:
         *out_ebx = ebx;
         *out_esi = esi;
         *out_ecx = t26;
-        ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
+        pnx_gcall(0x1030a700u, 0x0u, 0u, 0u, 0u, 0u);
         t28 = (*out_ecx);
         { /* movq mm3, mm0 */ pnx_mm[3] = pnx_mm[0]; }
         t29 = xi_ld32(pnx_sp0 + (-164));
@@ -757,7 +757,7 @@ E_102fd066:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-    ((uint32_t (*)(void))(uintptr_t)0x1030a5e0u)();
+    pnx_gcall(0x1030a5e0u, 0x0u, 0u, 0u, 0u, 0u);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     { /* movq mm1, mm0 */ pnx_mm[1] = pnx_mm[0]; }

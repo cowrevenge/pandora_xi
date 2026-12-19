@@ -210,7 +210,7 @@ E_1023d13d:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa754u - 0x10376470u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x1031091eu)();
+    t7 = pnx_gcall(0x1031091eu, 0x0u, 0u, 0u, 0u, 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -245,5 +245,5 @@ E_1023d15a:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = 1u;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))))(t2, (uint32_t)(uintptr_t)(self), 1u); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u)); return;
 }

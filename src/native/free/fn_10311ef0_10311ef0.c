@@ -112,7 +112,7 @@ L_10311f57: ;
 E_10311f57:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315216u)((uint8_t)edx, arg2, edx);
+    return pnx_gcall(0x10315216u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint8_t)edx), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(edx));
 L_10311f63: ;
 E_10311f63:
     return edi - 1u;

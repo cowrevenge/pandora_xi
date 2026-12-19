@@ -10,7 +10,7 @@ void YkJpeg_YkJpeg_Dispose(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx,
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_eax);
+        pnx_gcall(0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_eax));
         xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != 0) {

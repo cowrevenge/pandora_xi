@@ -329,7 +329,7 @@ E_101523ea:
         *out_ebx = 0u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10151ad0u)(0x1au);
+        pnx_gcall(0x10151ad0u, 0x0u, 0u, 0u, 0u, 1u, 0x1au);
         t3 = (*out_edx);
         edx = t3;
 E_101523f1: ;

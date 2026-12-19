@@ -83,7 +83,7 @@ E_1024644e:
             *out_eax = eax;
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)(ebx, 1u, 0x30u, esi, in_edi, in_ebp);
+            t6 = pnx_gcall(0x103121bfu, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ebx), 1u, 0x30u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebp));
             t7 = in_ecx;
             t8 = machine_edx;
             *out_edi = edi;
@@ -117,7 +117,7 @@ E_1024647e:
         *out_edx = arg2 & 0x7fu;
         t9 = (XI_GLOBAL(uint32_t, 0x106690b0u));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1024c080u)(7u, arg1, arg2 & 0x7fu, arg3, 0u, 0u, 0u, 0u);
+        t10 = pnx_gcall(0x1024c080u, 0x0u, 0u, 0u, 0u, 8u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2 & 0x7fu), (uint32_t)(uintptr_t)(arg3), 0u, 0u, 0u, 0u);
         t11 = in_ecx;
         t12 = machine_edx;
         operator_delete(ebx, in_eax);

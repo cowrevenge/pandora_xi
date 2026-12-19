@@ -5,6 +5,6 @@
 uint32_t acos_fragment(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t p4, uint32_t *out_edx)
 {
 *out_edx = 0x103CFFE0u;
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031ddebu)(p1, p2, p3, p4);
+    return pnx_gcall(0x1031ddebu, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(p1), (uint32_t)(uintptr_t)(p2), (uint32_t)(uintptr_t)(p3), (uint32_t)(uintptr_t)(p4));
     return 0u;
 }

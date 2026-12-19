@@ -91,7 +91,7 @@ uint32_t eax;
                 edi = xi_ld32(self + (212));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t19 = ((uint32_t (*)(void))(uintptr_t)0x100bd5f0u)();
+                t19 = pnx_gcall(0x100bd5f0u, 0x0u, 0u, 0u, 0u, 0u);
                 t20 = in_ecx;
                 t21 = in_edx;
                 operator_delete(edi, machine_eax);

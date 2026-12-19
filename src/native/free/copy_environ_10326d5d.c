@@ -82,7 +82,7 @@ E_10326d7e:
     edx = t3;
 E_10326d97:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(9u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 9u);
     XI_TRAP(0x10326d99u, "no way on");
     return 0;
 L_10326d9f: ;

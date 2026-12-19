@@ -10,13 +10,13 @@ void sqmdModelValidate(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint
     uint32_t uVar1;
     uVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 168u)));
       if ((uVar1 & 1) == 0) {
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102858b0u)(272316316u, 272316396u, 119u);
-        uVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102858b0u)(272316488u);
+        pnx_gcall(0x102858b0u, 0x0u, 0u, 0u, 0u, 3u, 272316316u, 272316396u, 119u);
+        uVar1 = pnx_gcall(0x102858b0u, 0x0u, 0u, 0u, 0u, 1u, 272316488u);
         *out_eax = (uint32_t)(uVar1 & 0xffffff00); return;
       }
       if ((uVar1 & 2) == 0) {
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102858b0u)(272316316u, 272316396u, 125u);
-        uVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102858b0u)(272316444u);
+        pnx_gcall(0x102858b0u, 0x0u, 0u, 0u, 0u, 3u, 272316316u, 272316396u, 125u);
+        uVar1 = pnx_gcall(0x102858b0u, 0x0u, 0u, 0u, 0u, 1u, 272316444u);
         *out_eax = (uint32_t)(uVar1 & 0xffffff00); return;
       }
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)((((uint32_t)((uVar1 >> 8)) & 0xffffffu) << 8 | ((uint32_t)(0xff) & 0xffu))) & 0xffu)); return;

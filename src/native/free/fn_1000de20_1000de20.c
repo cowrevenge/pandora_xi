@@ -41,7 +41,7 @@ E_1000de2d:
         t1 = xi_ld32(self + (8));
         *out_eax = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b0u)))(t1, eax * 2u);   /* ole32.dll!CoTaskMemRealloc */
+        t2 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b0u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax * 2u));   /* ole32.dll!CoTaskMemRealloc */
         xi_st32(self + (8), (uint32_t)(t2));
         eax = t2;
     }
@@ -55,7 +55,7 @@ E_1000de40:
     *out_eax = t5;
     *out_ecx = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329170u)))(t6);   /* kernel32.dll!IsDBCSLeadByte */
+    t7 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329170u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t6));   /* kernel32.dll!IsDBCSLeadByte */
     t8 = (*out_ecx);
     if (t7 != 0u)
     {

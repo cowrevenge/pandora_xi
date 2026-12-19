@@ -109,7 +109,7 @@ E_10040e84:
         t5 = (*out_edx);
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_edx = t5;
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x10054d70u)();
+        t6 = pnx_gcall(0x10054d70u, 0x0u, 0u, 0u, 0u, 0u);
         t7 = (*out_edx);
         if (xi_ld8(self + (377)) == 0u)
         {
@@ -177,7 +177,7 @@ E_10040ef1:
         t19 = CMoD3mLightmapElem_do_PopRenderTargetDefault(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         *out_edx = xi_ld32(self + (0));
         t20 = xi_ld32(self + (0));
-    t21 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (60))))((uint32_t)(uintptr_t)(self)));
+    t21 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (60))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t22 = (*out_edx);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t21));
         *out_edx = t22;
@@ -189,7 +189,7 @@ E_10040ef1:
         t24 = (CMoD3mLightmapElem_do_SetViewMatrix((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)), eax, ecx, edx), 0u);
         *out_edx = xi_ld32(self + (0));
         t25 = xi_ld32(self + (0));
-    t26 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (60))))((uint32_t)(uintptr_t)(self)));
+    t26 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (60))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t27 = (*out_edx);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t26));
         *out_esi = esi;

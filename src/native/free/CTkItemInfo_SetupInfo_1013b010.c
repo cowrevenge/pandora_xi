@@ -66,7 +66,7 @@ E_1013b02b:
     xi_st32(pnx_sp0 + (-548), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-528)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(pnx_sp0 + (-512)), eax, arg4, arg4, arg4);
+    pnx_gcall(0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-512))), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg4));
     t3 = (*out_ecx);
     ecx = t3;
 E_1013b042:

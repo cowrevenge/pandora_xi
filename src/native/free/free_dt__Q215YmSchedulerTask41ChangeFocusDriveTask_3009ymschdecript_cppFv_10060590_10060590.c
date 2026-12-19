@@ -20,7 +20,7 @@ void free_dt__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv_1
       }
       (CMoTask_Destructor((*out_ecx), 0u, (*out_edx)), 0u);
       if ((param_2 & 1) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(param_1);
+        pnx_gcall(0x10028710u, 0x7u, 0u, (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(param_1));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

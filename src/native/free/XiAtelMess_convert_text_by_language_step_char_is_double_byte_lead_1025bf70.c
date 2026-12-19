@@ -32,7 +32,7 @@ L_1025bf8a: ;
     if ((int32_t)eax > 3) goto L_1025bfa6;
 L_1025bf93: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1011dcc0u)(arg1, arg3);
+    pnx_gcall(0x1011dcc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     return;
 L_1025bfa6: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));

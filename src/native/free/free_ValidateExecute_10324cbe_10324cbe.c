@@ -9,7 +9,7 @@ uint32_t free_ValidateExecute_10324cbe(uint32_t param, uint32_t eax, uint32_t es
 
     /* call dword ptr [0x103292a4] */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103292a4u));
-    ((uint32_t (*)(uint32_t))(uintptr_t)target)(param);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
 
     /* test eax, eax / je / xor esi, esi */
     if (in_eax != 0u)

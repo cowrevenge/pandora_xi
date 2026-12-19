@@ -68,7 +68,7 @@ E_102cd379:
     t1 = esi * 0x1b40u + 0x36e0u;
     *out_eax = esi * 0x1bu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1034b4e4u))))(t1, t1);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1034b4e4u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1));
     eax = t2;
 E_102cd392:
     if (eax != 0u)

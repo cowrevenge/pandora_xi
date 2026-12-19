@@ -10,7 +10,7 @@ const uint32_t handle_global = 0x1067a29cu;
     if (handle == 0u)
     {
         const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329134u));
-        (void)((uint32_t (*)(uint32_t))(uintptr_t)(target))(0x10340914u);
+        (void)pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, 0x10340914u);
         handle = (*out_eax);
         xi_st32(XI_PTR(unsigned char *, handle_global) + (0), (uint32_t)(handle));
     }

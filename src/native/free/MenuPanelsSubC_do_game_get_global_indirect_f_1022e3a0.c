@@ -303,7 +303,7 @@ E_1022e531:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t32 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10098880u)(arg1, in_esi, xi_ld32(pnx_sp0 + (-12)));
+    t32 = pnx_gcall(0x10098880u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
     if (t32 == 0u)
     {
         loc_10 = in_esi;
@@ -316,7 +316,7 @@ E_1022e54b:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t31 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100988c0u)(arg1, in_esi, xi_ld32(pnx_sp0 + (-12)));
+    t31 = pnx_gcall(0x100988c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
     if (t31 == 0u)
     {
         loc_10 = in_esi;

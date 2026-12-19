@@ -131,7 +131,7 @@ L_10143b18: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t16));
     *out_eax = t15;
     *out_edx = t14;
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10141e70u)(t16, t15, 0x3f800000u, 0u, 0x80808080u, 0u);
+    t17 = pnx_gcall(0x10141e70u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(t15), 0x3f800000u, 0u, 0x80808080u, 0u);
     t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t17));
     *out_edx = t18;

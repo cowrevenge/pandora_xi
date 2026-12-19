@@ -214,7 +214,7 @@ L_100b3bf8: ;
     t15 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100b3cc0u)(t15, t14, t13, t12);
+    t16 = pnx_gcall(0x100b3cc0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(t12));
     if (t16 != 2u) goto L_100b3c54;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_esi = xi_ld32(pnx_sp0 + (-12));

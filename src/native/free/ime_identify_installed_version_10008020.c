@@ -210,7 +210,7 @@ E_10008020:
     *out_eax = eax;
     *out_edx = ((in_edx | t2 | t5 | t8 | t11 | t13 | t15 | t18) & 0xffffff00u) | t20;
     xi_st32(pnx_sp0 + (-796), xi_ld32(pnx_sp0 + (-780)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329384u)))(0u);   /* user32.dll!GetKeyboardLayout */
+    t21 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329384u)), 0x10u, 0u, 0u, 0u, 1u, 0u);   /* user32.dll!GetKeyboardLayout */
     t22 = (*out_edx);
     eax = t21;
     edx = t22;
@@ -220,7 +220,7 @@ E_10008312:
     xi_st32(pnx_sp0 + (-792), (uint32_t)(eax));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     xi_st32(pnx_sp0 + (780), xi_ld32(pnx_sp0 + (-780)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102bc846u)(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u);
+    pnx_gcall(0x102bc846u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-256))), 0x100u);
     t23 = (*out_ecx);
     ecx = t23;
 E_10008325:
@@ -247,7 +247,7 @@ E_1000832f:
     *out_eax = eax;
     *out_ecx = t24;
     xi_st32(pnx_sp0 + (780), xi_ld32(pnx_sp0 + (-772)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), t24, xi_ld32(pnx_sp0 + (-780)), xi_ld32(pnx_sp0 + (-776)));
+    t25 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), (uint32_t)(uintptr_t)(t24), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-780))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-776))));
     t26 = (*out_ecx);
     eax = t25;
     ecx = t26;

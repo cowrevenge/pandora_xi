@@ -11,7 +11,7 @@ uint32_t t1;
     xi_st32(self + (312), (uint32_t)(0xfffffc18u));
     xi_st32(self + (316), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))))((uint32_t)(uintptr_t)(self)));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     xi_st32(self + (344), (uint32_t)(t1));
     xi_st32(self + (244), (uint32_t)(0u));
     xi_st32(self + (268), (uint32_t)(0xffffffffu));

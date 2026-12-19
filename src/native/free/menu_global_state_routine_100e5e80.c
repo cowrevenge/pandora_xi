@@ -89,7 +89,7 @@ E_100e5ec4:
 E_100e5ecd:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, esi);
+                pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi));
                 t1 = (*out_edx);
                 edx = t1;
             }

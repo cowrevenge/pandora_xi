@@ -41,7 +41,7 @@ uint32_t eax;
     ecx = t3;
     edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(4u, in_edi, in_esi);
+    t5 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 4u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     if (t5 == 0u) goto L_101510ad;
     eax = t5;
     xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10334ff8u));

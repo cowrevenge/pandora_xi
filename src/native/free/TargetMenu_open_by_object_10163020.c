@@ -21,7 +21,7 @@ uint32_t t1;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))))(arg_0x4);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg_0x4));
     t3 = (*out_edx);
     *out_edx = t3;
     t4 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), t2, 1u, 0u, in_ebx, 0x10621838u, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, t2, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);

@@ -7,7 +7,7 @@ uint32_t CAMThread_GetRequest(unsigned char *self, uint32_t edx_after_call, uint
 const uint32_t handle = xi_ld32(self + (4));
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103291c8u));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)target)(handle, 0xFFFFFFFFu);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(handle), 0xFFFFFFFFu);
 
     const uint32_t result = xi_ld32(self + (12));
 

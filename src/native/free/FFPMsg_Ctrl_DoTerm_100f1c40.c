@@ -55,7 +55,7 @@ uint32_t eax;
 E_100f1c40:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100f1e70u)();
+    t1 = pnx_gcall(0x100f1e70u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st8(self + (7), (uint8_t)((uint8_t)(xi_ld8(self + (7)) + 1u)));
@@ -75,7 +75,7 @@ E_100f1c63:
     *out_ebx = 0u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f2c80u)(1u);
+    t4 = pnx_gcall(0x100f2c80u, 0x0u, 0u, 0u, 0u, 1u, 1u);
     t5 = machine_edx;
     if ((uint8_t)t4 != 0u)
     {
@@ -106,7 +106,7 @@ E_100f1c8b:
         *out_edi = edi;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x100f2a40u)();
+        t6 = pnx_gcall(0x100f2a40u, 0x0u, 0u, 0u, 0u, 0u);
         t7 = in_ecx;
         t8 = machine_edx;
         t9 = operator_delete(edi, in_eax);
@@ -125,7 +125,7 @@ E_100f1ca5:
         *out_edi = edi;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t12 = ((uint32_t (*)(void))(uintptr_t)0x100f2a40u)();
+        t12 = pnx_gcall(0x100f2a40u, 0x0u, 0u, 0u, 0u, 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         t15 = operator_delete(edi, in_eax);
@@ -144,7 +144,7 @@ E_100f1cbf:
         *out_edi = edi;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t18 = ((uint32_t (*)(void))(uintptr_t)0x100f2a40u)();
+        t18 = pnx_gcall(0x100f2a40u, 0x0u, 0u, 0u, 0u, 0u);
         t19 = in_ecx;
         t20 = machine_edx;
         operator_delete(edi, in_eax);

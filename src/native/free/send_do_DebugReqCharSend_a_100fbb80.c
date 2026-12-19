@@ -54,7 +54,7 @@ L_100fbbe0: ;
         t2 = (t1 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (4));
         *out_edx = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc830u)(edi, ecx, eax, t2, t1);
+        t3 = pnx_gcall(0x100fc830u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

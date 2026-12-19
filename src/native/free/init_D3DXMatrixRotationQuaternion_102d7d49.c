@@ -22,5 +22,5 @@ void init_D3DXMatrixRotationQuaternion()
     /* 102d7d50: jmp dword ptr [0x103cc4a8]
        Tail jump: execute the indirect target with the current guest stack/registers.
        The target is reached through an import slot, so read the pointer first. */
-    ((uint32_t (*)(void))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4a8u))))();
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4a8u))), 0x10u, 0u, 0u, 0u, 0u);
 }

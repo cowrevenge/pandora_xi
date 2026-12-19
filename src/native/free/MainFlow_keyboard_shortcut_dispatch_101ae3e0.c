@@ -14,54 +14,54 @@ void MainFlow_keyboard_shortcut_dispatch(uint32_t in_ecx, uint32_t in_edx, uint3
     if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0)) == 0x60) {
         cVar1 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+          pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(1);
 ;
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(6);
 ;
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(0xc);
 ;
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(2);
 ;
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(4);
 ;
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(0x1d);
 ;
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(0u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 0u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(0x1e);
 ;
         }
-        iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101adf20u)(270196704u);
+        iVar2 = pnx_gcall(0x101adf20u, 0x0u, 0u, 0u, 0u, 1u, 270196704u);
         if (iVar2 != 0) {
           XI_GLOBAL(uint32_t, 0x1037ade4u) = (uint32_t)(0x1f);
 ;

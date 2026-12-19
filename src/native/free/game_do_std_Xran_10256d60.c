@@ -134,7 +134,7 @@ E_10256da1:
     *out_eax = eax - edi;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(t4, t3, eax - edi, in_edi, in_esi);
+    t5 = pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(eax - edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t6 = (*out_edx);
     t7 = xi_ld32(self + (8)) - edi;
     *out_ebp = (uint32_t)(uintptr_t)(self);

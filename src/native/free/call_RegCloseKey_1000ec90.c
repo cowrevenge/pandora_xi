@@ -19,7 +19,7 @@ const uint32_t key = xi_ld32(self + (0));
     *out_esi = (uint32_t)(uintptr_t)(self);
 
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329024u));
-    ((uint32_t (*)(uint32_t))(uintptr_t)target)(key);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(key));
 
     *out_esi = saved_esi;
     xi_st32(pnx_sp0 + (4), (uint32_t)(uintptr_t)(saved_esp));

@@ -32,7 +32,7 @@ L_100d4484: ;
             (ListUtil_PopHead(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(self + 0x7e4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = (*out_edx);
             *out_edx = t1;
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (24))))(esi, 1u);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), 1u);
             t2 = (*out_edx);
             edx = t2;
         }

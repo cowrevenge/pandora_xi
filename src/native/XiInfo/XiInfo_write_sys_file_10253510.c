@@ -49,7 +49,7 @@ uint32_t eax;
             *out_ecx = t1;
             *out_edx = in_edx & 0xffffff00u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(t1, in_edi, in_esi);
+            t2 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
             t3 = in_ecx;
             t4 = machine_edx;
             xi_st32(XI_PTR(unsigned char *, 0x10389d18u + arg1 * 0x14u), (uint32_t)(t2));

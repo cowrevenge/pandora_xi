@@ -109,7 +109,7 @@ E_10303b9d:
         xi_st32(pnx_sp0 + (-1336), (uint32_t)(arg1));
         *out_eax = arg1;
         xi_st32(pnx_sp0 + (-1340), xi_ld32(pnx_sp0 + (-1324)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (4))) + (0))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (4)), arg1, 1u, 0x5d4u);
+        t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (4))) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (4))), (uint32_t)(uintptr_t)(arg1), 1u, 0x5d4u);
         eax = t2;
 E_10303bad:
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(eax));

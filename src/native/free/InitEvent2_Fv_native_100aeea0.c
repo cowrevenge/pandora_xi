@@ -351,7 +351,7 @@ E_100af11f:
         *out_eax = t32;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
-        t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aec70u)(t32, xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)));
+        t33 = pnx_gcall(0x100aec70u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t32), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
         t34 = (*out_edx);
         if ((uint8_t)t33 != 1u)
         {

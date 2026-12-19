@@ -35,7 +35,7 @@ void YkWndSearchMenuName_DisableEdit(uint32_t param_1, uint32_t param_2, uint32_
           } while (cVar1 != '\0');
         }
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) != (uint32_t)0x0) {
-          ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (20))) + (0))) + (12))))(1u);
+          pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (20))) + (0))) + (12))), 0x10u, 0u, 0u, 0u, 1u, 1u);
           xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
         }
       }

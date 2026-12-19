@@ -122,7 +122,7 @@ E_102aaa96:
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (20)) == 0u) goto L_102aadd4;
 E_102aaa9f:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-76)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a9f10u)(eax, in_edi, in_esi);
+    pnx_gcall(0x102a9f10u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (72))) + (0)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (52))) + (88));

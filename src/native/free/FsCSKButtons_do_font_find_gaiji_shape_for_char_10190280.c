@@ -635,7 +635,7 @@ E_101905b0:
         *out_eax = eax;
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052));
         xi_st32(pnx_sp0 + (1068), xi_ld32(pnx_sp0 + (-1072)));
-        t38 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10190680u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), ebp, xi_ld32(pnx_sp0 + (-1084)), xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)));
+        t38 = pnx_gcall(0x10190680u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052))), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1084))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1080))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1076))));
         t39 = (*out_ecx);
         eax = t38;
         ecx = t39;

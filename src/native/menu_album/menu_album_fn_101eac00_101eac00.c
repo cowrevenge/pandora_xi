@@ -34,7 +34,7 @@ uint32_t eax;
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+        t4 = pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t5 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10662f68u) = (uint32_t)(0u);
 ;

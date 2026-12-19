@@ -138,7 +138,7 @@ L_10126a31: ;
     xi_st32(self + (40), (uint32_t)(0u));
     xi_st32(self + (44), (uint32_t)(0u));
     xi_st8(self + (52), (uint8_t)(1u));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t16) + (0))) + (76))))(t16);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t16) + (0))) + (76))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t16));
     XI_GLOBAL(uint8_t, 0x10488208u) = (uint8_t)(0u);
 ;
     *out_ebx = xi_ld32(pnx_sp0 + (-8));

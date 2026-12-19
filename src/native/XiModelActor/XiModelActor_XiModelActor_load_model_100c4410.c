@@ -167,7 +167,7 @@ double d10;
     *out_eax = t14;
     *out_edx = 0x3f800000u;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-32)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (656))))((uint32_t)(uintptr_t)(self), arg1);
+    t15 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (656))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1));
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x656e7566u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x2eu));

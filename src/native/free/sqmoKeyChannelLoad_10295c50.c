@@ -79,7 +79,7 @@ E_10295c84:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-84)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292420u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 4u, 1u, edi);
+    pnx_gcall(0x10292420u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (4))), 4u, 1u, (uint32_t)(uintptr_t)(edi));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     ecx = t4;

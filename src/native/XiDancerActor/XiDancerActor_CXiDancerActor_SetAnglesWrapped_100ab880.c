@@ -54,7 +54,7 @@ double d10;
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
     t4 = ((uint32_t)(uintptr_t)self->field_0x0);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (792))))((uint32_t)(uintptr_t)(self));
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (792))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t6 = in_ecx;
     t7 = in_edx;
     if (t5 == 0u)

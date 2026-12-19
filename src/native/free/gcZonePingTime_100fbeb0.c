@@ -248,7 +248,7 @@ E_100fbf78:
     *out_eax = t25;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-64)));
 
-    t26 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329458u)))(t25);   /* ws2_32.dll!ntohs */
+    t26 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329458u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t25));   /* ws2_32.dll!ntohs */
     eax = t26;
     ebx = t13;
     edi = t14;

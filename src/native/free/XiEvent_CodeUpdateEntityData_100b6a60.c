@@ -237,7 +237,7 @@ L_100b6cb7: ;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     t12 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (672))))(ecx, edx, ecx);
+    t13 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (672))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(ecx));
     if ((uint8_t)t13 != 1u) goto L_100b6d1a;
     eax = t13;
     xi_st8(self + (602), (uint8_t)((uint8_t)eax));

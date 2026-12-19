@@ -112,7 +112,7 @@ L_1018c664: ;
             t14 = (*out_ecx);
             t15 = (*out_edx);
             *out_edx = t15;
-            t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(edi);
+            t16 = pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
             t17 = (*out_edx);
             xi_st32(self + (12), (uint32_t)(0u));
             eax = t16;

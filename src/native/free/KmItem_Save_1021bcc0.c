@@ -90,7 +90,7 @@ L_1021bd19: ;
     t7 = (TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4504))), 0x10780208u, arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4216)), 0x1078u, 0u, 0u, 1u, &pnx_callee_edx), 0u);
     t8 = in_edx;
     *out_edx = t8;
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x101b9a10u)();
+    t9 = pnx_gcall(0x101b9a10u, 0x0u, 0u, 0u, 0u, 0u);
     t10 = in_edx;
     t11 = (FsUserData_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4504)))), 0u);
     return (t11 & 0xffffff00u) | (uint8_t)t9;

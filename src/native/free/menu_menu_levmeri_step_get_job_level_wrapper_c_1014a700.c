@@ -71,7 +71,7 @@ L_1014a71d: ;
                 t3 = xi_ld16(self + (86));
                 t4 = xi_ld32(self + (80));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0x12u, (uint8_t)edx);
+                pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x12u, (uint32_t)(uintptr_t)((uint8_t)edx));
                 t5 = (*out_edx);
                 t6 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (2));
                 *out_edx = t6;

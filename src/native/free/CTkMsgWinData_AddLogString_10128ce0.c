@@ -514,7 +514,7 @@ E_10128ed3:
     t47 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (1660), xi_ld32(pnx_sp0 + (-1660)));
 
-    t48 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t47) + (88))))(edi);
+    t48 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t47) + (88))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
     t49 = in_ecx;
     t50 = machine_edx;
     eax = t48;

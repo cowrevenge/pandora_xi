@@ -43,5 +43,5 @@ uint32_t eax;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103ccb48u))))(eax, ecx, edx); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103ccb48u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx))); return;
 }

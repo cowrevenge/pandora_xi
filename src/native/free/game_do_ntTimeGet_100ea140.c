@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100dc060u)();
+    t1 = pnx_gcall(0x100dc060u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t1;
     ebp = 0u;
     esi = 0u;

@@ -15,13 +15,13 @@ void menu_keytops3_fn_1012eba0(uint32_t *param_1, uint32_t *out_ecx, uint32_t *o
       case 10:
       case 0xb:
       case 0xc:
-        uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(14u, 52u);
+        uVar1 = pnx_gcall(0x10152ef0u, 0x7u, 0u, (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 14u, 52u);
         *(uint32_t *)((char *)(param_1) + 488u) = (uint32_t)(uVar1);
 ;
         return;
       case 0xf:
       case 0x10:
-        uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(14u, 53u);
+        uVar1 = pnx_gcall(0x10152ef0u, 0x7u, 0u, (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 14u, 53u);
       }
       *(uint32_t *)((char *)(param_1) + 488u) = (uint32_t)(uVar1);
 ;

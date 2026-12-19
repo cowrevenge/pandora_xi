@@ -108,7 +108,7 @@ E_100f1f20:
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x10310dc2u)();
+        t3 = pnx_gcall(0x10310dc2u, 0x0u, 0u, 0u, 0u, 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if (t3 != 1u)

@@ -44,7 +44,7 @@ uint32_t edx;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t4));
         *out_edx = arg2;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314982u)(t4, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (12)));
+        pnx_gcall(0x10314982u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (12))));
         t5 = (*out_edx);
         edx = t5;
     }

@@ -46,7 +46,7 @@ uint32_t t1;
     t9 = (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, t5), in_af, in_cf, in_df, in_eax, in_ebp, in_ebx, t5, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_edx = xi_ld32(self + (0));
     t10 = xi_ld32(self + (0));
-    t11 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (68))))((uint32_t)(uintptr_t)(self), 0u));
+    t11 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (68))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
     t12 = (*out_edx);
     *out_edi = in_edi;
     *out_edx = t12;

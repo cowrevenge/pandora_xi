@@ -73,7 +73,7 @@ E_1018d4b4:
 E_1018d4b8:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x1018d3d0u)();
+    pnx_gcall(0x1018d3d0u, 0x0u, 0u, 0u, 0u, 0u);
     t1 = in_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -87,7 +87,7 @@ E_1018d4c6:
 E_1018d4cb:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x1018d3d0u)();
+    pnx_gcall(0x1018d3d0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

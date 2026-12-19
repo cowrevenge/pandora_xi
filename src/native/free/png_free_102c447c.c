@@ -55,7 +55,7 @@ E_102c449e:
 E_102c449a:
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(arg1);
+                pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
                 t1 = (*out_edx);
                 edx = t1;
 E_102c449c: ;

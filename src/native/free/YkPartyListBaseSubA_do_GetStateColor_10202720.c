@@ -116,7 +116,7 @@ uint32_t eax;
         *out_ecx = t7;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-96)));
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101938b0u)(0xaeu);
+        t9 = pnx_gcall(0x101938b0u, 0x0u, 0u, 0u, 0u, 1u, 0xaeu);
         t10 = (*out_ecx);
         t11 = (*out_edx);
         if ((uint8_t)t9 == 0u)

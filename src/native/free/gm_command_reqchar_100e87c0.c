@@ -194,7 +194,7 @@ E_100e8890:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-168)));
 
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10361e9cu + ebx * 0x68u))))(t11);
+    t12 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10361e9cu + ebx * 0x68u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t11));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;

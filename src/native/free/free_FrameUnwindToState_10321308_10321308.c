@@ -131,7 +131,7 @@ E_10321369:
     *out_edi = edi;
     *out_ebp = ebp;
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10321389u)(eax, ecx, edx); return;
+    pnx_gcall(0x10321389u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 0u); return;
     return;
 L_10010321394: ;
 E_10010321394:
@@ -145,6 +145,6 @@ E_10010321394:
     *out_esi = esi;
     *out_edi = edi;
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10321394u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    pnx_gcall(0x10321394u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u); return;
     return;
 }

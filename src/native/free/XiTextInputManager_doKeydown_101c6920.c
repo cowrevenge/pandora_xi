@@ -11,7 +11,7 @@ void XiTextInputManager_doKeydown(uint32_t param_1, uint32_t param_2, uint32_t *
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (8)) == '\0') {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (8))))(param_2, 0, 0);
+      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(param_2), 0u, 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

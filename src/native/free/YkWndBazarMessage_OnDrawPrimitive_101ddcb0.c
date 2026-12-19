@@ -152,7 +152,7 @@ E_101ddd35:
     xi_st32(pnx_sp0 + (-572), (uint32_t)(t6));
     *out_edx = t7;
     xi_st32(pnx_sp0 + (564), xi_ld32(pnx_sp0 + (-548)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c60e0u)(t6, xi_ld32(pnx_sp0 + (-568)), xi_ld32(pnx_sp0 + (-564)), xi_ld32(pnx_sp0 + (-560)), xi_ld32(pnx_sp0 + (-556)), 1u);
+    pnx_gcall(0x101c60e0u, 0x2u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (888))), 0u, 6u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-568))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-564))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-560))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-556))), 1u);
     t8 = (*out_edx);
     t9 = xi_ld32(self + (888));
     xi_st32(XI_PTR(unsigned char *, t9) + (1704), (uint32_t)((uint32_t)(int16_t)loc_214));

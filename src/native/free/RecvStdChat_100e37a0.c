@@ -346,7 +346,7 @@ E_100e38a0:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-232));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-316)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100da580u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-232)), 0x16u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)));
+    t11 = pnx_gcall(0x100da580u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-232))), 0x16u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -437,7 +437,7 @@ E_100e3940:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-304)));
-        t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x159u);
+        t23 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x159u);
         t24 = (*out_ecx);
         t25 = (*out_edx);
         eax = t23;
@@ -460,7 +460,7 @@ E_100e394c:
         xi_st32(pnx_sp0 + (-276), (uint32_t)(t26));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-312)));
-        t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x159u);
+        t27 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x159u);
         eax = t27;
 E_100e3968:
         t28 = xi_ld32(pnx_sp0 + (-276));
@@ -589,7 +589,7 @@ E_100e3a1a:
     *out_ebx = ebx;
     *out_eax = t91;
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-304)));
-    t93 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cbc10u)(t92, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192)), t91);
+    t93 = pnx_gcall(0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t92), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))), (uint32_t)(uintptr_t)(t91));
     eax = t93;
 E_100e3a32:
     xi_st32(pnx_sp0 + (-316), (uint32_t)(eax));

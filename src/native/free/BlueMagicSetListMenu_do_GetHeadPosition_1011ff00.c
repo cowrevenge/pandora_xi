@@ -97,7 +97,7 @@ E_1011ff44:
             xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011ed70u)(arg1, arg2, arg3, arg4, arg5);
+            pnx_gcall(0x1011ed70u, 0x2u, 0u, (uint32_t)(uintptr_t)(eax), 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5));
             t6 = (*out_edx);
             edx = t6;
         }

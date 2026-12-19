@@ -71,7 +71,7 @@ E_1000111f:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293a8u)))(0x11u);   /* user32.dll!GetAsyncKeyState */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293a8u)), 0x10u, 0u, 0u, 0u, 1u, 0x11u);   /* user32.dll!GetAsyncKeyState */
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg3) + (0)) != 0x5bu)
     {
@@ -206,7 +206,7 @@ E_10001226:
     *out_eax = arg2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293a4u)))((XI_GLOBAL(uint32_t, 0x103d3c68u)), arg1, arg2, arg3);   /* user32.dll!CallNextHookEx */
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293a4u)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d3c68u))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3));   /* user32.dll!CallNextHookEx */
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

@@ -78,7 +78,7 @@ uint32_t eax;
         *out_eax = (self->sema);
         *out_edx = t1;
         t2 = (self->sema);
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (656))))((uint32_t)(uintptr_t)(self), esi);
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (656))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(esi));
         t4 = machine_edx;
         eax = t3;
         edx = t4;

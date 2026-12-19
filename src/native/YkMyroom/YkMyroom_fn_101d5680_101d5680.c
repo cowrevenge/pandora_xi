@@ -12,7 +12,7 @@ void YkMyroom_fn_101d5680(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
     uint32_t uVar1;
     if (xi_ld16(XI_PTR(unsigned char *, param_1) + (28)) == 1) {
         uVar1 = (YkMyroom_SetFurnitureInitedFlag(param_1, &pnx_callee_eax), 0u);
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101d3fc0u)(uVar1);
+        pnx_gcall(0x101d3fc0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(uVar1));
       }
       return;
 /* COW_LIFTED END */

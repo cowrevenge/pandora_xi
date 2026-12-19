@@ -51,7 +51,7 @@ E_10001c9f:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, 1u);
+            t2 = pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
             t3 = (*out_ecx);
             t4 = (*out_edx);
             if ((self->field_0x3c) == 1u)
@@ -68,7 +68,7 @@ E_10001ca7: ;
 E_10001ca8:
         t5 = (self->field_0x38);
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)))(t5);   /* kernel32.dll!CloseHandle */
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));   /* kernel32.dll!CloseHandle */
         self->field_0x38 = (uint32_t)(0u);
 ;
     }

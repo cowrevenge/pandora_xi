@@ -17,5 +17,5 @@ uint32_t t1;
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc440u))))(t1, t2, t3); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc440u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t3))); return;
 }

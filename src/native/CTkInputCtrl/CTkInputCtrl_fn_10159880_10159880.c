@@ -13,5 +13,5 @@ if (flag != 0u)
     *out_edx = arg0;
     *out_eax = arg1;
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10159d40u)(arg0, arg1);
+    pnx_gcall(0x10159d40u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg0), (uint32_t)(uintptr_t)(arg1));
 }

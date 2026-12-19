@@ -17,13 +17,13 @@ uint32_t eax;
     if ((self->field_0x8e8) == 1u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x100cbde0u)();
+        pnx_gcall(0x100cbde0u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u);
     }
     self->field_0x8e8 = (uint8_t)(0u);
 ;
     return;
 L_100cbd84: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100cbde0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    pnx_gcall(0x100cbde0u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u); return;
     return;
 }

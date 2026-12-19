@@ -18,7 +18,7 @@ if (param1 == 0u)
         return entry_eax;
     }
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10312eedu)(param2);
+    pnx_gcall(0x10312eedu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param2));
 
     /* Original executes: pop ecx, loading the call return address into ecx. */
     *out_ecx = 0x102c44bdu;

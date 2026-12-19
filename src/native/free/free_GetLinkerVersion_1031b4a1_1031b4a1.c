@@ -21,7 +21,7 @@ uint32_t eax;
 E_1031b4a1:
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032914cu)))(0u);   /* kernel32.dll!GetModuleHandleA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032914cu)), 0x10u, 0u, 0u, 0u, 1u, 0u);   /* kernel32.dll!GetModuleHandleA */
     if (xi_ld16(XI_PTR(unsigned char *, t1) + (0)) == 0x5a4du)
     {
         eax = t1;

@@ -49,7 +49,7 @@ E_10315db6:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (0)));
 
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self)));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;
@@ -77,7 +77,7 @@ E_10315dc4:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(0x10u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x10u);
     XI_TRAP(0x10315dc6u, "no way on");
 L_10315dcc: ;
 E_10315dcc:
@@ -94,6 +94,6 @@ E_10315dd2:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)))(arg1);   /* kernel32.dll!ExitThread */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));   /* kernel32.dll!ExitThread */
     XI_TRAP(0x10315dd7u, "no way on");
 }

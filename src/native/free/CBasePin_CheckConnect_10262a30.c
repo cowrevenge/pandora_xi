@@ -12,7 +12,7 @@ uint32_t CBasePin_CheckConnect(unsigned char *self, uint32_t arg1, uint32_t in_e
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (36))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (4)));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (36))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (4))));
     return (arg1 != xi_ld32(self + (28))) - 1u & 0x80040208u;
     return 0u;
 }

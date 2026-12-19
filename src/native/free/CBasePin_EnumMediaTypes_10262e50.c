@@ -40,7 +40,7 @@ L_10262e85: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x14u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x14u, in_esi, loc_c);
+    t2 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_c));
     t3 = (*out_edx);
     arg_0x8 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));

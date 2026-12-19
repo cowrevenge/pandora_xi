@@ -35,7 +35,7 @@ uint32_t ecx;
 L_100ae2f9: ;
     *out_eax = in_eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(arg2 + 0x5dcu, in_edi, in_esi);
+    t5 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2 + 0x5dcu), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     esi = arg1;
     edi = t5;
     ecx = arg2 >> 2u;

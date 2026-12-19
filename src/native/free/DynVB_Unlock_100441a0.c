@@ -13,6 +13,6 @@ uint32_t idx = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
     {
         uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, obj) + (0));
         uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (48));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(target))(obj);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
     }
 }

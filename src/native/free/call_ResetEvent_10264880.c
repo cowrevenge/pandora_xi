@@ -10,7 +10,7 @@ uint32_t call_ResetEvent(unsigned char *self, uint32_t *out_edx)
 const uint32_t handle = xi_ld32(self + (208));
     const uint32_t reset_event = (XI_GLOBAL(uint32_t, 0x103291fcu));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)reset_event)(handle);
+    pnx_gcall((uint32_t)(uintptr_t)(reset_event), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
 
     result = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(CBaseOutputPin_DeliverEndFlush(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax)));
     *out_edx = (*out_edx);

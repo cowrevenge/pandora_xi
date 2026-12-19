@@ -34,7 +34,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
 
         if (bl & 1u)
         {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp);
+            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
         }
 
         *out_edx = (*out_edx); /* edx unchanged from entry */
@@ -46,7 +46,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
 
         if (bl & 1u)
         {
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(esi);
+            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         }
 
         *out_edx = (*out_edx); /* edx unchanged from entry */

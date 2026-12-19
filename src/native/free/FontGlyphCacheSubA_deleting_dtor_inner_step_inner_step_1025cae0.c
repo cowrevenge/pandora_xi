@@ -8,7 +8,7 @@ const uint32_t hModule = (XI_GLOBAL(uint32_t, 0x10669468u));
 
     if (hModule != 0u)
     {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329130u)))(hModule);
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329130u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(hModule));
     }
 
     XI_GLOBAL(uint32_t, 0x10669468u) = (uint32_t)(0u);

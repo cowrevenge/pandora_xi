@@ -31,7 +31,7 @@ L_100f3606: ;
     xi_st32(self + (4176), (uint32_t)(0u));
     xi_st32(self + (60), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f3010u)((uint32_t)(uintptr_t)(self + 0x44u), arg5, 0x10u, in_esi);
+    pnx_gcall(0x100f3010u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x44u)), (uint32_t)(uintptr_t)(arg5), 0x10u, (uint32_t)(uintptr_t)(in_esi));
     xi_st32(self + (184), (uint32_t)(arg6));
     if (arg9 == 0u) goto L_100f3678;
     if (arg10 == 0u) goto L_100f3678;

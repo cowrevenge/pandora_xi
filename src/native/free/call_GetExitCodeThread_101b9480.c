@@ -17,7 +17,7 @@ const unsigned char *out_addr = pnx_sp0 + (-4);
     xi_st32(pnx_sp0 + (0), (uint32_t)(uintptr_t)(out_addr));
 
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103291f8u));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)target)(handle, (uint32_t)(uintptr_t)(out_addr));
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(handle), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(out_addr)));
 
     /* After the stdcall, esp is back at out_addr, where GetExitCodeThread wrote. */
     const uint32_t a = xi_ld32(pnx_sp0 + (-4));

@@ -297,7 +297,7 @@ E_101b8eee:
     t16 = (XI_GLOBAL(uint32_t, 0x10662d40u));
     t17 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (40))))(t16, 3u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
+    t18 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t16), 3u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;

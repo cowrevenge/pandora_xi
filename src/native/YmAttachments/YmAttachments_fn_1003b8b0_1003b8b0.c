@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t t8;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t1 = pnx_gcall(0x1003b6d0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     if (t1 != 0u)
     {
@@ -48,7 +48,7 @@ L_1003b8be: ;
 L_1003b8ce: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t5 = pnx_gcall(0x1003b6d0u, 0x0u, 0u, 0u, 0u, 0u);
     t6 = machine_edx;
     if (t5 == 0u)
     {

@@ -117,7 +117,7 @@ L_100d7358: ;
     t11 = (*out_edx);
     *out_edx = t11;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10093db0u)();
+    t12 = pnx_gcall(0x10093db0u, 0x0u, 0u, 0u, 0u, 0u);
     t13 = (*out_edx);
     if ((uint8_t)t12 != 0u)
     {

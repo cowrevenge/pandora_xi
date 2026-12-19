@@ -17,7 +17,7 @@ uint32_t eax;
     *out_eax = arg1 + 0x10u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329194u)))(arg1 + 0x10u);   /* kernel32.dll!InterlockedDecrement */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329194u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x10u));   /* kernel32.dll!InterlockedDecrement */
     t2 = (*out_edx);
     if (t1 != 0u)
     {
@@ -34,7 +34,7 @@ uint32_t eax;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
             t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (28))))(arg1, 1u);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (28))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 1u);
             t4 = (*out_edx);
             edx = t4;
         }

@@ -46,7 +46,7 @@ E_100e5f48:
 E_100e5f4c:
             t1 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(t1, t1);
+            pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1));
             t2 = (*out_ecx);
             eax = (XI_GLOBAL(uint32_t, 0x104b1784u));
             ecx = t2;

@@ -66,7 +66,7 @@ E_102e75bc:
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-172), xi_ld32(pnx_sp0 + (-164)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)));   /* kernel32.dll!GetVersionExA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156))));   /* kernel32.dll!GetVersionExA */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -136,7 +136,7 @@ E_102e7639:
     *out_ebx = ebx;
     *out_edi = edi;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x102e74dfu)();
+    t4 = pnx_gcall(0x102e74dfu, 0x7u, (uint32_t)(uintptr_t)(arg1 - 7u), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 0u);
     eax = t4;
     esi = in_esi;
     goto L_102e7669;
@@ -149,7 +149,7 @@ E_102e7646:
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-120));
     *out_eax = arg1 - 6u;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x102e7517u)();
+    t5 = pnx_gcall(0x102e7517u, 0x0u, 0u, 0u, 0u, 0u);
     t6 = machine_esi;
     eax = t5 & 4u;
     esi = t6;
@@ -161,7 +161,7 @@ E_102e7656:
     xi_st32(pnx_sp0 + (-168), (uint32_t)(arg1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032925cu)))(arg1);   /* kernel32.dll!IsProcessorFeaturePresent */
+    t7 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032925cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));   /* kernel32.dll!IsProcessorFeaturePresent */
     eax = t7;
     esi = in_esi;
     goto L_102e7669;
@@ -173,7 +173,7 @@ E_102e7661:
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-120));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x102e7517u)();
+    t8 = pnx_gcall(0x102e7517u, 0x0u, 0u, 0u, 0u, 0u);
     t9 = machine_esi;
     eax = t8 & 8u;
     esi = t9;

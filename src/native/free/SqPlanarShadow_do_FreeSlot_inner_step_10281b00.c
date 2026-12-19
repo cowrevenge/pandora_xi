@@ -15,6 +15,6 @@ uint32_t idx = (uint32_t)(param + param * 4u);
         *out_eax = obj;
         *out_ecx = vtable;
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)(target))(obj);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
     }
 }

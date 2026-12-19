@@ -17,7 +17,7 @@ uint32_t png_convert_to_rfc1123(unsigned char *self, uint32_t *data, uint32_t en
     uint32_t rem3 = 0u;
 if (xi_ld32(self + (528)) == 0u)
     {
-    v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c43fcu)((uint32_t)(uintptr_t)(self), 0x1du)));
+    v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_gcall(0x102c43fcu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1du)));
         xi_st32(self + (528), (uint32_t)(v));
     }
 

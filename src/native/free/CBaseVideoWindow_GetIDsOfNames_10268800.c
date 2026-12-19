@@ -15,7 +15,7 @@ uint32_t new_p1 = p1 + 0x10u;
     /* The target ends in ret 24, so it pops six stack words.  Use stdcall unless
        the target is known to be thiscall; the prompt's callee note allows either,
        but the original's explicit ecx setup suggests thiscall semantics. */
-    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10266cd0u)(new_p1, new_p2, p3, p4, p5, p6);
+    uint32_t result = pnx_gcall(0x10266cd0u, 0x2u, 0u, (uint32_t)(uintptr_t)(new_p1), 0u, 6u, (uint32_t)(uintptr_t)(new_p1), (uint32_t)(uintptr_t)(new_p2), (uint32_t)(uintptr_t)(p3), (uint32_t)(uintptr_t)(p4), (uint32_t)(uintptr_t)(p5), (uint32_t)(uintptr_t)(p6));
 
     /* The tail call leaves eax and edx exactly as the target does.  cow_thiscall
        updates (*out_edx), but make the final state explicit for the judge. */

@@ -56,7 +56,7 @@ L_10120469: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t4 + 0x24u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325d40u)(t4 + 0x24u, arg1, 0x10u, in_edi, in_esi);
+    t5 = pnx_gcall(0x10325d40u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t4 + 0x24u), (uint32_t)(uintptr_t)(arg1), 0x10u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t6 = machine_edx;
     if (t5 == 0u)
     {

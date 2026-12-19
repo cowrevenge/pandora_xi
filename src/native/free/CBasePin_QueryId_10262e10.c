@@ -13,7 +13,7 @@ const uint32_t arg0 = arg_0x4;
 
     arg_0x4 = (uint32_t)(new_arg0);
 
-    const uint32_t eax = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10266860u)(new_arg0, arg1);
+    const uint32_t eax = pnx_gcall(0x10266860u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(new_arg0), (uint32_t)(uintptr_t)(arg1));
 
     /* The tail-called function's final edx is what this function leaves in edx. */
     *out_edx = (*out_edx);

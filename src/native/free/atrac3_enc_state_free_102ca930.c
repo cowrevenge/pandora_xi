@@ -30,7 +30,7 @@ if (param == 0u)
      * Tail jump to the deallocation helper.  It receives one stack argument
      * (the adjusted pointer) and returns to our caller.
      */
-    ((uint32_t (*)(uint32_t))(uintptr_t)target)(adj);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adj));
 
     /* Preserve whatever eax/edx the tail callee left behind. */
     return (*out_eax);

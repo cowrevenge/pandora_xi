@@ -19,7 +19,7 @@ uint32_t edx;
     uint32_t t6;
     uint32_t t7;
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100f10f0u)();
+    t1 = pnx_gcall(0x100f10f0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = (*out_edx);
     if (t1 != 0u)
     {

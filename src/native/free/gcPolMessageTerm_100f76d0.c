@@ -17,7 +17,7 @@ uint32_t eax;
     }
     ecx = (XI_GLOBAL(uint32_t, 0x104df908u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1c40u)(arg1);
+    t1 = pnx_gcall(0x100f1c40u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
     if ((uint8_t)arg1 != 0u)
     {
         eax = t1;

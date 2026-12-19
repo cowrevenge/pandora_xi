@@ -140,7 +140,7 @@ E_100012a6:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103293acu))))(0xdu, 0x10001100u, arg2, 0u);   /* user32.dll!SetWindowsHookExA */
+    t5 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103293acu))), 0x10u, 0u, 0u, 0u, 4u, 0xdu, 0x10001100u, (uint32_t)(uintptr_t)(arg2), 0u);   /* user32.dll!SetWindowsHookExA */
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

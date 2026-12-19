@@ -205,7 +205,7 @@ E_101a4cb5:
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(8u));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24))))((uint32_t)(uintptr_t)(self), 8u, t19);
+                    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 8u, (uint32_t)(uintptr_t)(t19));
                     t20 = (*out_edx);
                     edx = t20;
                     loc_10 = xi_ld32(pnx_sp0 + (-16));

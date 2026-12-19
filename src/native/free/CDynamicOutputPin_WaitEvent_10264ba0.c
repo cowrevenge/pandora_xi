@@ -27,7 +27,7 @@ E_10264ba0:
     *out_eax = arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)))(arg1, 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u) goto L_10264bc1;

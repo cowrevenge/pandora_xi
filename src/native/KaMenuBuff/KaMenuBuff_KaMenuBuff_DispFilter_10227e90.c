@@ -6,5 +6,5 @@ void KaMenuBuff_KaMenuBuff_DispFilter(uint32_t in_edx)
 {
 ;
 
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0))) + (12))))(xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0)), (XI_GLOBAL(uint32_t, 0x106671bcu)), in_edx); return;
+    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0))) + (12))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0))), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x106671bcu))), (uint32_t)(uintptr_t)(in_edx))); return;
 }

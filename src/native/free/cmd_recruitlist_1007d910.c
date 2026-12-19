@@ -118,12 +118,12 @@ E_1007d96b:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x65u);
+    t9 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x65u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_edx = t11;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10077e30u)(t9, 9u);
+    pnx_gcall(0x10077e30u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t9), 9u);
     t12 = (*out_edx);
     *out_edx = t12;
     return -arg3;

@@ -17,6 +17,6 @@ const uint32_t target = 0x10257860u;
      * exactly as it was.  Use thiscall: ECX is the self pointer, and any
      * stack arguments / cleanup are handled by the target's own ret.
      */
-    return ((uint32_t (*)(uint32_t))(uintptr_t)(target))(self);
+    return pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(self));
     return 0u;
 }

@@ -7,7 +7,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_y(uint32_t edx, uint32_t e
 const uint32_t target = 0x10257860u;
     const uint32_t self   = 0x105785d8u;
 
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(self, edx_in);
+    const uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(edx_in));
 
     /* The observed tail callee does not modify edx, so preserve the incoming value.
        If cow_fastcall leaves the callee's final edx in (*out_edx), this keeps that value. */

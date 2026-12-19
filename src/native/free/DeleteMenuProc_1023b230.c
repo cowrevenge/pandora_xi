@@ -223,7 +223,7 @@ E_1023b291:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-264)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1023e4d0u)(t12, loc_110, loc_10c);
+    t13 = pnx_gcall(0x1023e4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(loc_110), (uint32_t)(uintptr_t)(loc_10c));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if ((int32_t)t13 < 0)
@@ -381,7 +381,7 @@ E_1023b2df:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-256)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1023e370u)(4u, 0u, eax + 0x44u, 1u, xi_ld32(pnx_sp0 + (-272)), xi_ld32(pnx_sp0 + (-268)), xi_ld32(pnx_sp0 + (-264)), xi_ld32(pnx_sp0 + (-260)));
+    t16 = pnx_gcall(0x1023e370u, 0x0u, 0u, 0u, 0u, 8u, 4u, 0u, (uint32_t)(uintptr_t)(eax + 0x44u), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-272))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-268))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-264))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-260))));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if ((int32_t)t16 < 0)
@@ -528,7 +528,7 @@ E_1023b43c:
             t49 = (*out_edx);
             xi_st32(pnx_sp0 + (-276), (uint32_t)(esi));
             *out_edx = t49;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
+            pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
             t50 = (*out_edx);
             t51 = (XI_GLOBAL(uint32_t, 0x1066908cu));
             xi_st32(XI_PTR(unsigned char *, 0x10480af0u + t51 * 4u), (uint32_t)(0u));
@@ -560,7 +560,7 @@ E_1023b458:
     xi_st32(pnx_sp0 + (-280), (uint32_t)(8u));
     *out_ecx = t58;
     *out_edx = t59;
-    t60 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(8u, 0x83u);
+    t60 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 0x83u);
     t61 = (*out_ecx);
     t62 = (*out_edx);
     xi_st32(pnx_sp0 + (-284), (uint32_t)(t60));

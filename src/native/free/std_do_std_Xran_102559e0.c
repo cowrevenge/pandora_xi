@@ -157,7 +157,7 @@ E_10255a6e:
     *out_ecx = t5;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(t5, t4, eax - edi, in_edi, in_esi);
+    t6 = pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(eax - edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (xi_ld32(self + (8)) - edi <= 0xfffffffdu)
@@ -233,7 +233,7 @@ E_10255adf:
     *out_edi = edi;
     *out_ebp = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102554b0u)(esi);
+    pnx_gcall(0x102554b0u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, (uint32_t)(uintptr_t)(esi));
     t9 = machine_ebp;
     t10 = machine_esi;
     ebp = t9;

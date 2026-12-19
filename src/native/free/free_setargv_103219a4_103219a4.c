@@ -84,7 +84,7 @@ E_103219bb:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329150u))))(0u, 0x109b28d0u, 0x104u);   /* kernel32.dll!GetModuleFileNameA */
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329150u))), 0x10u, 0u, 0u, 0u, 3u, 0u, 0x109b28d0u, 0x104u);   /* kernel32.dll!GetModuleFileNameA */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     ecx = t5;
@@ -138,7 +138,7 @@ E_10321a08:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(8u));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(8u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 8u);
     XI_TRAP(0x10321a0au, "no way on");
 L_10321a10: ;
 E_10321a10:

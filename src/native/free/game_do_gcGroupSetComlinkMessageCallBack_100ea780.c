@@ -55,7 +55,7 @@ L_100ea7ca: ;
         *out_eax = t7;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eaab0u)(edx, t7, t6, loc_c, in_edi);
+        t8 = pnx_gcall(0x100eaab0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(in_edi));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;

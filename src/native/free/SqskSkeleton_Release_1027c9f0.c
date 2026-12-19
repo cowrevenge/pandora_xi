@@ -17,5 +17,5 @@ obj = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_
     /* The original stores obj into [esp + 4] and then tail-jumps to [obj + 0x18].
        Emulate that as a tail call with one stack argument. */
     arg_0x4 = (uint32_t)(obj);
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, obj) + (24))))(obj);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, obj) + (24))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
 }

@@ -92,7 +92,7 @@ L_101daf95: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066346cu)) + (0));
     t7 = (XI_GLOBAL(uint32_t, 0x1066346cu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (88))))(t7, 0u);
+    t8 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (88))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (arg1 != 0x11u)

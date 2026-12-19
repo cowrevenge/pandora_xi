@@ -169,7 +169,7 @@ E_1028c4a1:
                     *out_eax = eax;
                     *out_ecx = ecx;
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
-                    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028c510u)(arg1, ebx);
+                    t13 = pnx_gcall(0x1028c510u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(ebx));
                     t14 = (*out_ecx);
                     d15 = xi_fpop(pnx_st, pnx_top);
                     xi_stf64(pnx_sp0 + (-24), (double)(d15));

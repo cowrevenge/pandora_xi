@@ -69,7 +69,7 @@ E_102c4383:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-612));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (612), xi_ld32(pnx_sp0 + (-624)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(arg2))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-612)));
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(arg2), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-612))));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

@@ -87,7 +87,7 @@ L_10313d7b: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031f0f0u)(t7, t6, edi);
+    t8 = pnx_gcall(0x1031f0f0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(edi));
     t9 = (*out_edx);
     t10 = (t8 != 0xffffffffu) - 1u;
     eax = t10;

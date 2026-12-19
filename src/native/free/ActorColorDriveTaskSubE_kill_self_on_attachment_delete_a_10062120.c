@@ -19,7 +19,7 @@ p = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x
         *out_edx = edx;
 
         /* push 1; call dword ptr [eax + 0x18] */
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(p, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(p), 1u);
 
         eax = (*out_eax);
         edx = (*out_edx);

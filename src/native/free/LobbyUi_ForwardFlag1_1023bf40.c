@@ -8,7 +8,7 @@ void LobbyUi_ForwardFlag1(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1023be30u)(in_eax, 1u);
+    pnx_gcall(0x1023be30u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_eax), 1u);
       return;
 /* COW_LIFTED END */
 }

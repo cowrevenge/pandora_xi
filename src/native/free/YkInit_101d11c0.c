@@ -1945,7 +1945,7 @@ E_101d1973:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x102017a0u)();
+    pnx_gcall(0x102017a0u, 0x0u, 0u, 0u, 0u, 0u);
     t230 = (*out_ecx);
     t231 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10663180u)) != 0u)

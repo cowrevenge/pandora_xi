@@ -45,7 +45,7 @@ L_102b3b73: ;
     return 1u;
 L_102b3b7e: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b3ba0u)(arg1, in_edi, in_esi);
+    pnx_gcall(0x102b3ba0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     return 1u;
     return eax;
 }

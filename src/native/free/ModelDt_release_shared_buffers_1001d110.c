@@ -9,22 +9,22 @@ void ModelDt_release_shared_buffers(uint32_t in_eax, uint32_t *out_ecx, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10456d50u)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d50u)) + (0))) + (8))))(in_eax);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d50u)) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_eax));
         XI_GLOBAL(uint32_t, 0x10456d50u) = (uint32_t)((uint32_t)0x0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10456d54u)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d54u)) + (0))) + (8))))((XI_GLOBAL(uint32_t, 0x10456d54u)));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d54u)) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10456d54u))));
         XI_GLOBAL(uint32_t, 0x10456d54u) = (uint32_t)((uint32_t)0x0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10456d58u)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d58u)) + (0))) + (8))))((XI_GLOBAL(uint32_t, 0x10456d58u)));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d58u)) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10456d58u))));
         XI_GLOBAL(uint32_t, 0x10456d58u) = (uint32_t)((uint32_t)0x0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10456d5cu)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d5cu)) + (0))) + (8))))((XI_GLOBAL(uint32_t, 0x10456d5cu)));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456d5cu)) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10456d5cu))));
         XI_GLOBAL(uint32_t, 0x10456d5cu) = (uint32_t)((uint32_t)0x0);
 ;
       }

@@ -24,7 +24,7 @@ void FsPhraseConstructor_resolveHistory(uint32_t param_1, uint32_t in_eax, uint3
         uVar2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (2184));
         iVar1 = (int)param_1 + 0x6c4;
       }
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101a1580u)(iVar1, uVar2);
+      pnx_gcall(0x101a1580u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(iVar1), (uint32_t)(uintptr_t)(uVar2));
       FsHistory_addString(XI_CAST(unsigned char *, this_00), 272448644u, 0u, 0u, 0u, 0u, in_edx, in_edx, &pnx_callee_edx);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

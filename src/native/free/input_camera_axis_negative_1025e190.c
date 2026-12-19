@@ -53,7 +53,7 @@ E_1025e199:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123970u)(0x3fu, 6u);
+    t4 = pnx_gcall(0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, 0x3fu, 6u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
@@ -69,7 +69,7 @@ E_1025e1b2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123970u)(0x3fu, 7u);
+    t8 = pnx_gcall(0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, 0x3fu, 7u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);

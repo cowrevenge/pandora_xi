@@ -83,7 +83,7 @@ L_1007b135: ;
     t5 = xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
     t6 = xi_ld16(XI_PTR(unsigned char *, edi) + (2));
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-84)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f01e0u)(t5, t4, in_esi, in_ebx, in_edi, in_ebp);
+    t7 = pnx_gcall(0x101f01e0u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebp));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 == 0u)

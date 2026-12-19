@@ -9,7 +9,7 @@ uint32_t XiAtelBuff_fn_10092760(struct XiAtelBuff *self, uint32_t in_eax, uint32
 
     for (;;)
     {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10092780u)(in_esi);
+        pnx_gcall(0x10092780u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_esi));
 
         *out_esi = (uint32_t)(in_esi + 1u);
 

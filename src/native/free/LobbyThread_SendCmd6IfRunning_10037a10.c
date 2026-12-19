@@ -9,7 +9,7 @@ void LobbyThread_SendCmd6IfRunning(uint32_t in_eax, uint32_t in_ecx, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x102463e0u)(0xffffffff);
+        pnx_gcall(0x102463e0u, 0x0u, 0u, 0u, 0u, 1u, 0xffffffffu);
       }
       return;
 /* COW_LIFTED END */

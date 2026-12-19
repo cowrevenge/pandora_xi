@@ -172,7 +172,7 @@ E_10158df3:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(ecx, edi, ebx);
+    t9 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(ebx));
     t10 = (*out_edx);
     if ((uint8_t)arg1 != 0u) goto L_10158fdd;
     edx = t10;
@@ -267,7 +267,7 @@ E_10158ea7:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, edi);
+    t20 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edi));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if ((uint8_t)t20 == 0u) goto L_10158fdd;

@@ -49,12 +49,12 @@ E_10206938:
         t3 = (XI_GLOBAL(uint32_t, 0x10664420u));
         t4 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10664420u)) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (84))))(t3, t2, t1, 1u);
+        t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (84))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 1u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_edx = t7;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100f0e70u)(t5);
+        pnx_gcall(0x100f0e70u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
         t8 = (*out_edx);
         edx = t8;
     }

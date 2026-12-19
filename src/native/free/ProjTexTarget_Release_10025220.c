@@ -9,12 +9,12 @@ void ProjTexTarget_Release(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10456e6cu)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456e6cu)) + (0))) + (8))))(in_eax);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456e6cu)) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_eax));
         XI_GLOBAL(uint32_t, 0x10456e6cu) = (uint32_t)((uint32_t)0x0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10456e70u)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456e70u)) + (0))) + (8))))((XI_GLOBAL(uint32_t, 0x10456e70u)));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456e70u)) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10456e70u))));
         XI_GLOBAL(uint32_t, 0x10456e70u) = (uint32_t)((uint32_t)0x0);
 ;
       }

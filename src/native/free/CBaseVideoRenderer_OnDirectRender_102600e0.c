@@ -13,7 +13,7 @@ void CBaseVideoRenderer_OnDirectRender(uint32_t *param_1, uint32_t in_eax, uint3
 ;
       *(uint32_t *)((char *)(param_1) + 248u) = (uint32_t)(5000000);
 ;
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (180))))((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 336u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 340u))));
+      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (180))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 336u)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 340u)))));
       (CBaseVideoRenderer_ThrottleWait(XI_CAST(unsigned char *, in_esi)), 0u);
       return;
 /* COW_LIFTED END */

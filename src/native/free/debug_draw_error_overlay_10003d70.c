@@ -356,7 +356,7 @@ E_10003f8e:
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, t24) + (0));
                 t25 = xi_ld32(XI_PTR(unsigned char *, t24) + (0));
                 xi_st32(pnx_sp0 + (37112), xi_ld32(pnx_sp0 + (-37100)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (304))))((XI_GLOBAL(uint32_t, 0x1045666cu)), t24, 0x144u);
+                pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1045666cu))), (uint32_t)(uintptr_t)(t24), 0x144u);
                 t26 = machine_edx;
                 edx = t26;
                 loc_90d0 = xi_ld32(pnx_sp0 + (-37072));

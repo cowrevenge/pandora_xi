@@ -93,7 +93,7 @@ E_1019c345:
     t4 = (uint32_t)(int16_t)arg2 * 0x258u - 0x4b0u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x1019c510u)();
+    t5 = pnx_gcall(0x1019c510u, 0x0u, 0u, 0u, 0u, 0u);
     t6 = machine_edx;
     eax = t5;
     edx = t6;
@@ -107,7 +107,7 @@ L_1019c364: ;
 E_1019c364:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1019c510u)();
+    t2 = pnx_gcall(0x1019c510u, 0x0u, 0u, 0u, 0u, 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

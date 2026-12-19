@@ -8,7 +8,7 @@ void Actor_GetObjectByName(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
-    piVar1 = (uint32_t)((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007a1c0u)(in_eax, 1u, 0u, 0u);
+    piVar1 = (uint32_t)pnx_gcall(0x1007a1c0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(in_eax), 1u, 0u, 0u);
       if ((piVar1 == (uint32_t)0x0) || (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))))) == 0)) {
         *out_eax = (uint32_t)(0); return;
       }

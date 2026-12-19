@@ -28,7 +28,7 @@ uint32_t ecx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325e41u)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), arg1, in_edi);
+    t1 = pnx_gcall(0x10325e41u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_edi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -45,7 +45,7 @@ uint32_t ecx;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325e41u)(t4, 1u, arg1 + 4u, in_edi);
+        t5 = pnx_gcall(0x10325e41u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t4), 1u, (uint32_t)(uintptr_t)(arg1 + 4u), (uint32_t)(uintptr_t)(in_edi));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         if (t5 == 0u)
@@ -66,7 +66,7 @@ uint32_t ecx;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325e41u)(t9, t8, arg1 + 4u, in_edi);
+    t10 = pnx_gcall(0x10325e41u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(arg1 + 4u), (uint32_t)(uintptr_t)(in_edi));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 0u)
@@ -85,7 +85,7 @@ uint32_t ecx;
     *out_eax = arg1 + 8u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325e41u)(t14, t13, arg1 + 8u, in_edi);
+    t15 = pnx_gcall(0x10325e41u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(arg1 + 8u), (uint32_t)(uintptr_t)(in_edi));
     t16 = (*out_edx);
     *out_edx = t16;
     return t15;

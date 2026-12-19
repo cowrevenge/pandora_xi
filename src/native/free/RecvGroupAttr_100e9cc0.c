@@ -99,7 +99,7 @@ L_100e9d46: ;
     *out_ecx = (t5 & 0xffffff00u) | t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100dc060u)();
+    t9 = pnx_gcall(0x100dc060u, 0x0u, 0u, 0u, 0u, 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, esi + (uint8_t)ecx * 0x70u + (uint8_t)edx * 0x8c4u + 0x57f4u), (uint32_t)(t9));

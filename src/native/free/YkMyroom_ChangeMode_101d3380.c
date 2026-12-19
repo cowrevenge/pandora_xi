@@ -615,7 +615,7 @@ E_101d3593:
         t51 = (*out_edx);
         *out_edx = t51;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-        t52 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 4u);
+        t52 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 4u);
         t53 = (*out_edx);
         *out_edx = t53;
         t54 = (XI_GLOBAL(uint32_t, 0x1057847cu));
@@ -625,7 +625,7 @@ E_101d3593:
         t57 = (*out_edx);
         *out_edx = t57;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-        t58 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0xeu);
+        t58 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0xeu);
         t59 = (*out_edx);
         *out_edx = t59;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));

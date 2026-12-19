@@ -122,7 +122,7 @@ E_1032191d:
     edx = t8;
 E_10321937:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(9u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 9u);
     XI_TRAP(0x10321939u, "no way on");
 L_1032193f: ;
 E_1032193f:
@@ -165,7 +165,7 @@ E_10321959:
     edx = t12;
 E_10321966:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(9u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 9u);
     XI_TRAP(0x10321968u, "no way on");
 L_1032196e: ;
 E_1032196e:

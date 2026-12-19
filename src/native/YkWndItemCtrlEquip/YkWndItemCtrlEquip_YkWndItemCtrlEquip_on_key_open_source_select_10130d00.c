@@ -41,7 +41,7 @@ uint32_t eax;
             *out_eax = ((uint32_t)(uintptr_t)self->field_0x0);
             *out_edx = t1;
             t2 = ((uint32_t)(uintptr_t)self->field_0x0);
-            t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (84))))((uint32_t)(uintptr_t)(self));
+            t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
             t4 = (*out_edx);
             *out_edx = t4;
             t5 = (EquipSourceSelectMenu_open(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x105781a0u))), t3, 0u, (XI_GLOBAL(uint32_t, 0x105781a0u)), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);

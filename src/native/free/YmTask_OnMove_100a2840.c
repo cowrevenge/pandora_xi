@@ -80,7 +80,7 @@ L_100a28a2: ;
     *out_edx = xi_ld32(self + (0));
     t18 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (24))))((uint32_t)(uintptr_t)(self), 1u));
+    t19 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
     t20 = (*out_edx);
     *out_edx = t20;
     return (t19 & 0xffffff00u) | 1u;

@@ -62,7 +62,7 @@ uint32_t eax;
 L_10251539: ;
     if ((eax & 2u) == 0u) goto L_10251600;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10251aa0u)();
+    t1 = pnx_gcall(0x10251aa0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u)

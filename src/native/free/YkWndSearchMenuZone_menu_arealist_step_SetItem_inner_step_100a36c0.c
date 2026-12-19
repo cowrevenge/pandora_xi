@@ -10,7 +10,7 @@ uint32_t YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step(uint32_t para
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 == 0) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(12u, 442u);
+        pnx_gcall(0x10152ef0u, 0x7u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 12u, 442u);
         return 0;
       }
       return (XiAtelMess_format_braced_shared_step((*out_ecx), (*out_edx), in_eax), 0u);

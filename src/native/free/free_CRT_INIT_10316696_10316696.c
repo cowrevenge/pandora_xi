@@ -105,7 +105,7 @@ E_103166a3:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290dcu)))();   /* kernel32.dll!GetVersion */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290dcu)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetVersion */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -164,7 +164,7 @@ E_103166fa:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t13 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290e0u)))();   /* kernel32.dll!GetCommandLineA */
+    t13 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290e0u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetCommandLineA */
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;
@@ -190,7 +190,7 @@ E_1031670a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1031f1c8u)();
+    t19 = pnx_gcall(0x1031f1c8u, 0x0u, 0u, 0u, 0u, 0u);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = t19;

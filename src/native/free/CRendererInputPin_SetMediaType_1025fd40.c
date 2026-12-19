@@ -41,7 +41,7 @@ E_1025fd52:
         *out_edx = edx;
         t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (216))) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (144))))((uint32_t)(uintptr_t)(xi_ld32(self + (216))), arg1);
+        t4 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (144))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (216)))), (uint32_t)(uintptr_t)(arg1));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

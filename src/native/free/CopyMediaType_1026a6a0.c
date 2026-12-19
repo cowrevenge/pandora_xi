@@ -31,7 +31,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294acu)))(eax);   /* ole32.dll!CoTaskMemAlloc */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294acu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* ole32.dll!CoTaskMemAlloc */
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (68), (uint32_t)(t1));
     if (t1 != 0u)
@@ -58,7 +58,7 @@ L_1026a6f1: ;
     {
         ebx = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))) + (4))))(xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), ebx);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), (uint32_t)(uintptr_t)(ebx));
     }
     return 0u;
     return eax;

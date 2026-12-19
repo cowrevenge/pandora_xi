@@ -29,7 +29,7 @@ L_1013b235: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     *out_eax = t1;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ff140u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), arg3, t3, t2, t1);
+    t4 = pnx_gcall(0x100ff140u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
     return t4;
     return 0u;
 }

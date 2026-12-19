@@ -85,7 +85,7 @@ unsigned af;
     uint32_t t9;
     unsigned zf;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100db6b0u)();
+    t1 = pnx_gcall(0x100db6b0u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = (XI_GLOBAL(uint32_t, 0x10669080u));
     edi = (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x34u;
     eax = 0u;
@@ -265,7 +265,7 @@ L_1023dcf5: ;
             t40 = (NT_NT_SYS_getArea(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t41 = (*out_ecx);
             t42 = (*out_edx);
-            t43 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(4u, t40);
+            t43 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 4u, (uint32_t)(uintptr_t)(t40));
             if (t43 != 0u)
             {
                 eax = t43;

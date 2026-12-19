@@ -145,7 +145,7 @@ E_103213ed:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103162e8u)(loc_18, loc_14);
+    t10 = pnx_gcall(0x103162e8u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(loc_14));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = t10;
@@ -212,7 +212,7 @@ E_1032142b:
     *out_ebp = ebp;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1031629fu)(eax, edi);
+    pnx_gcall(0x1031629fu, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(edi));
     XI_TRAP(0x1032142du, "no way on");
 L_10321432: ;
 E_10321432:

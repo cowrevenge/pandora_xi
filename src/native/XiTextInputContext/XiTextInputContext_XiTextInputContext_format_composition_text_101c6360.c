@@ -558,7 +558,7 @@ E_101c6601:
     *out_ecx = t18;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052));
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1072)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1018fe70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), t19, t18, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)));
+    t20 = pnx_gcall(0x1018fe70u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052))), (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1080))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1076))));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;

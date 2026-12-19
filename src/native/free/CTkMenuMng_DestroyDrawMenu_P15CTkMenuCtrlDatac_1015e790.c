@@ -35,7 +35,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x10118f30u)();
+        t1 = pnx_gcall(0x10118f30u, 0x0u, 0u, 0u, 0u, 0u);
         t2 = machine_edx;
         eax = t1;
         edx = t2;

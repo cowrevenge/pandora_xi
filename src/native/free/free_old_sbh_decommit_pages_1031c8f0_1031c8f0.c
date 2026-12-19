@@ -70,7 +70,7 @@ E_1031c91e:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032922cu)))(t1, 0x1000u, 0x4000u);   /* kernel32.dll!VirtualFree */
+        t2 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032922cu)), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), 0x1000u, 0x4000u);   /* kernel32.dll!VirtualFree */
         t3 = in_ecx;
         t4 = machine_edx;
         if (t2 == 0u)

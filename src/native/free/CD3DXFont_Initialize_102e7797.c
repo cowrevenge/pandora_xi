@@ -53,7 +53,7 @@ E_102e77ba:
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329058u)))(arg2);   /* gdi32.dll!CreateFontIndirectA */
+        t3 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329058u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2));   /* gdi32.dll!CreateFontIndirectA */
         t4 = (*out_ecx);
         t5 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(t3));
@@ -64,7 +64,7 @@ E_102e77ba:
 E_102e77d2:
             xi_st32(self + (76), (uint32_t)(arg1));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))))(ecx, arg1);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1));
             esi = arg2;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu);
             ecx = 0xfu;

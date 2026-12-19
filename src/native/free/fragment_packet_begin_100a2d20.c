@@ -155,7 +155,7 @@ E_100a2da3:
         t8 = xi_ld32(self + (72));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t8, t8, arg1);
+        t9 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(arg1));
         eax = t9;
     }
 E_100a2dad:

@@ -70,7 +70,7 @@ uint32_t eax;
                     *out_eax = eax;
                     *out_edx = in_edx;
                     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-24)));
-                    t1 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+                    t1 = pnx_gcall(0x1011ba40u, 0x0u, 0u, 0u, 0u, 0u);
                     t2 = machine_edx;
                     if ((uint8_t)t1 == 0u)
                     {
@@ -84,7 +84,7 @@ uint32_t eax;
                         *out_edx = edx;
                         t3 = (XI_GLOBAL(uint32_t, 0x10663accu));
                         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                        t4 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
+                        t4 = pnx_gcall(0x1011ba40u, 0x0u, 0u, 0u, 0u, 0u);
                         t5 = in_ecx;
                         t6 = machine_edx;
                         if ((uint8_t)t4 == 0u)

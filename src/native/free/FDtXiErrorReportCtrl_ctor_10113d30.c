@@ -138,7 +138,7 @@ E_10113d51:
     *out_eax = eax;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-32)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291d4u)))(0u, 0u, 0u);   /* kernel32.dll!CreateMutexA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291d4u)), 0x10u, 0u, 0u, 0u, 3u, 0u, 0u, 0u);   /* kernel32.dll!CreateMutexA */
     t2 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t1));
     xi_st16(self + (266), (uint16_t)(0u));

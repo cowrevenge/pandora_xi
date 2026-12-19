@@ -99,7 +99,7 @@ E_10250e7b:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(2u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290f8u)))(2u);   /* kernel32.dll!Sleep */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290f8u)), 0x10u, 0u, 0u, 0u, 1u, 2u);   /* kernel32.dll!Sleep */
     t3 = (*out_edx);
     edx = t3;
 E_10250e83:

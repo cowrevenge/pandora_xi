@@ -17,15 +17,15 @@ void Open_9YkWndBankFP13YkWndItemCtrl_native(uint32_t param_1, uint32_t param_2,
     int iVar1;
     uint32_t uVar2;
     if (param_3 == (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10663470u)) + (0))) + (88))))(param_2);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10663470u)) + (0))) + (88))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
         xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)((XI_GLOBAL(uint32_t, 0x10663470u))));
       }
       else {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_3) + (0))) + (88))))(param_2);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_3) + (0))) + (88))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
         xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(param_3));
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (114), (uint8_t)(0));
-      uVar2 = ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (88))) + (0))) + (84))))();
+      uVar2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (88))) + (0))) + (84))), 0x10u, 0u, 0u, 0u, 0u);
       switch(uVar2) {
       case 0:
         xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)((XI_GLOBAL(uint32_t, 0x10666e2cu))));

@@ -17,7 +17,7 @@ uint32_t eax;
 E_10017630:
     *out_eax = arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1031115eu)(0u, arg1);
+    t1 = pnx_gcall(0x1031115eu, 0x0u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)(arg1));
     t2 = in_ecx;
     eax = t1;
     ecx = t2;

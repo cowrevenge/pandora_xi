@@ -41,7 +41,7 @@ L_1025ce25: ;
     *out_edx = t1;
     t2 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (24))))(t2, t1, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-8))));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = (uint32_t)(int8_t)xi_ld8(pnx_sp0 + (-4));

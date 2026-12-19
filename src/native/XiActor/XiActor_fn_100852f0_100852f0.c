@@ -14,7 +14,7 @@ void XiActor_fn_100852f0(uint32_t in_esi, uint32_t node, uint32_t saved_esi, uin
         *out_eax = vtable;
         *out_esi = node;
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)(target))(node);
+        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(node));
 
         *out_esi = xi_ld32(XI_PTR(unsigned char *, in_esi) + (84));
     }

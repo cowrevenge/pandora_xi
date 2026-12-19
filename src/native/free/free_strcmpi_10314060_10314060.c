@@ -79,12 +79,12 @@ L_103140e4: ;
         edi = edi + 1u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10314653u)(ebx);
+        t3 = pnx_gcall(0x10314653u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebx));
         t4 = in_ecx;
         t5 = machine_edx;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10314653u)(eax);
+        t6 = pnx_gcall(0x10314653u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
         t7 = in_ecx;
         t8 = machine_edx;
         if ((uint8_t)t3 == (uint8_t)t6)

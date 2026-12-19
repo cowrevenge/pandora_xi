@@ -94,7 +94,7 @@ E_1026f0dc:
     *out_ecx = arg3;
     *out_edx = edi * 0x2bu;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026f180u)(t2, arg3, in_edi);
+    t3 = pnx_gcall(0x1026f180u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(in_edi));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;

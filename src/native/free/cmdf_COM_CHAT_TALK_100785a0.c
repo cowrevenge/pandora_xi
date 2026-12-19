@@ -126,13 +126,13 @@ E_100785da:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1012), xi_ld32(pnx_sp0 + (-1036)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x65u);
+    t7 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x65u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-1048), (uint32_t)(t7));
     *out_edx = t9;
     xi_st32(pnx_sp0 + (1036), xi_ld32(pnx_sp0 + (-1040)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10077e30u)(t7, 9u);
+    pnx_gcall(0x10077e30u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), 9u);
     t10 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-1032));
     *out_edi = xi_ld32(pnx_sp0 + (-1036));

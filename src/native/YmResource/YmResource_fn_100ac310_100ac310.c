@@ -34,7 +34,7 @@ uint32_t esi = (uint32_t)(uintptr_t)(self) - 0xC4u;
     uint32_t vtable_entry = xi_ld32(XI_PTR(unsigned char *, edx) + (24));
 
     /* call dword ptr [edx + 0x18]: thiscall with ecx=esi, one stack argument (pushed as 1) */
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(vtable_entry))(esi, 1u);
+    pnx_gcall((uint32_t)(uintptr_t)(vtable_entry), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), 1u);
 
     *out_edx = edx;
     return eax;

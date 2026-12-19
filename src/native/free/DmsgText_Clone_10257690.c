@@ -63,7 +63,7 @@ unsigned af;
     }
 E_10257690:
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10257600u)(arg1, in_ebx, xi_ld32(pnx_sp0 + (-12)), xi_ld32(pnx_sp0 + (-8)), xi_ld32(pnx_sp0 + (-4)));
+    t1 = pnx_gcall(0x10257600u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
     t2 = (*out_edx);
     t3 = arg_0x8;
     xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(t1));

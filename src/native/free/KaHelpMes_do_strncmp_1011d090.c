@@ -93,7 +93,7 @@ L_1011d12d: ;
     *out_ecx = t5;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-68)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(arg1 - t5, edx, t5, in_edi, in_esi);
+    t6 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 - t5), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0u)

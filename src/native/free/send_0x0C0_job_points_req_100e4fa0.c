@@ -16,7 +16,7 @@ void send_0x0C0_job_points_req(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *o
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar1, 4, 0);
+      pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 4u, 0u);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

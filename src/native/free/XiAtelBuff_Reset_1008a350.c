@@ -173,7 +173,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t20 = (uint32_t)(uintptr_t)((XiAtelBuff_MotionSetChg((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u));
         t21 = in_edx;
-        ((uint32_t (*)(void))(uintptr_t)0x1008d980u)();
+        pnx_gcall(0x1008d980u, 0x0u, 0u, 0u, 0u, 0u);
     }
     else
     {

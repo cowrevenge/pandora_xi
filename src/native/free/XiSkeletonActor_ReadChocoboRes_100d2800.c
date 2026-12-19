@@ -256,7 +256,7 @@ L_100d2838: ;
     *out_eax = xi_ld32(self + (0));
     t33 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t34 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t33) + (984))))((uint32_t)(uintptr_t)(self)));
+    t34 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t33) + (984))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t35 = (*out_ecx);
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, t34) + (9)) <= 0)
     {

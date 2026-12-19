@@ -32,7 +32,7 @@ E_1019c4f0:
     edx = t3;
 E_1019c4f7:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311413u)(0u, 0u);
+    pnx_gcall(0x10311413u, 0x0u, 0u, 0u, 0u, 2u, 0u, 0u);
 E_1019c500:
     return;
 }

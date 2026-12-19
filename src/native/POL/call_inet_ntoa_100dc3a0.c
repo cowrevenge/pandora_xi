@@ -11,7 +11,7 @@ void call_inet_ntoa(uint32_t pnx_entry, uint32_t arg1)
     default: break;
     }
 E_100dc3a0:
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032946cu)))(arg1);   /* ws2_32.dll!inet_ntoa */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032946cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));   /* ws2_32.dll!inet_ntoa */
 E_100dc3ab:
     return;
 }

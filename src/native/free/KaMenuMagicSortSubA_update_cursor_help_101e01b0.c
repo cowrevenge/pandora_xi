@@ -205,7 +205,7 @@ L_101e02d3: ;
                     *out_edx = xi_ld32(self + (0));
                     t19 = xi_ld32(self + (0));
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t20 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (40))))((uint32_t)(uintptr_t)(self), arg1, 8u, 0u));
+    t20 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (40))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1), 8u, 0u));
                     t21 = (*out_edx);
                     eax = t20;
                     edx = t21;

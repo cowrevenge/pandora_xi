@@ -9,8 +9,8 @@ void FsConfig_saveConfig(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld8(XI_PTR(unsigned char *, param_1) + (9)) == '\x01') {
-        ((uint32_t (*)(void))(uintptr_t)0x10195640u)();
-        ((uint32_t (*)(void))(uintptr_t)0x10195900u)();
+        pnx_gcall(0x10195640u, 0x0u, 0u, 0u, 0u, 0u);
+        pnx_gcall(0x10195900u, 0x0u, 0u, 0u, 0u, 0u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

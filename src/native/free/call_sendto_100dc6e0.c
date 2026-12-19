@@ -16,7 +16,7 @@ uint32_t eax;
 E_100dc6e0:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104adde0u));
     t1 = (XI_GLOBAL(uint32_t, 0x104adde0u));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329448u))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), 0x104adde4u, t1, 0u, 0x104ae334u, 0x10u);   /* ws2_32.dll!sendto */
+    t2 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329448u))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), 0x104adde4u, (uint32_t)(uintptr_t)(t1), 0u, 0x104ae334u, 0x10u);   /* ws2_32.dll!sendto */
     eax = t2;
 E_100dc701:
     return (eax & 0xffffff00u) | (int32_t)eax > 0;

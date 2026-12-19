@@ -10,7 +10,7 @@ void FDtHistPathIter_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, u
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e94u));
       if ((param_2 & 1) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(in_esi);
+        pnx_gcall(0x101086b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

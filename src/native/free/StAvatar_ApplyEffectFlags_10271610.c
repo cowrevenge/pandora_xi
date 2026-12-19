@@ -26,7 +26,7 @@ uint32_t eax;
     if (eax != 0u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10271650u)((XI_GLOBAL(uint32_t, 0x1099b0e4u)), (XI_GLOBAL(uint32_t, 0x1099b0ecu)), eax, arg1);
+        pnx_gcall(0x10271650u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1099b0e4u))), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1099b0ecu))), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg1));
     }
     return;
 }

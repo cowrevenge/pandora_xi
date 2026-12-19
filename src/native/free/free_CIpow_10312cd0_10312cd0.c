@@ -18,7 +18,7 @@ const unsigned char *esp1 = pnx_sp0 + (-16);
     xi_st32(pnx_sp0 + (0), (uint32_t)(uintptr_t)(esp1));
     *out_eax = xi_ld32(pnx_sp0 + (-4));
 
-    ((uint32_t (*)(void))(uintptr_t)0x10312cf2u)();
+    pnx_gcall(0x10312cf2u, 0x0u, 0u, 0u, 0u, 0u);
 
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
 

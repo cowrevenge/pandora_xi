@@ -116,7 +116,7 @@ E_101bbae0:
     xi_st8(self + (507), (uint8_t)((uint8_t)(eax >> 8u)));
     *out_ebx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101bb740u)();
+    t1 = pnx_gcall(0x101bb740u, 0x0u, 0u, 0u, 0u, 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

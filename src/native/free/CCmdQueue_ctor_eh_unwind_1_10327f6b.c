@@ -8,7 +8,7 @@ uint32_t ecx = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16));
     ecx += 0x20u;
     *out_ecx = ecx;
     /* Tail call: preserve eax and edx exactly as they were on entry. Use cdecl with 0 args so no register is clobbered by the helper. */
-    ((uint32_t (*)(void))(uintptr_t)0x10269140u)();
+    pnx_gcall(0x10269140u, 0x0u, 0u, 0u, 0u, 0u);
     return in_eax;
     return 0u;
 }

@@ -29,7 +29,7 @@ L_1000e0aa: ;
 L_1000e0c6: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, eax);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
     xi_st32(self + (0), (uint32_t)(t2));
     goto L_1000e0aa;
 L_1000e0cd: ;

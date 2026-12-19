@@ -18,7 +18,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_r(unsigned char *self, uin
      * EDX is not modified by this function itself, so pass the incoming EDX through
      * unchanged.  The target's behavior determines the final EAX/EDX.
      */
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(arg_ecx, entry_edx);
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_ecx), (uint32_t)(uintptr_t)(entry_edx));
 
     return in_eax;
     return 0u;

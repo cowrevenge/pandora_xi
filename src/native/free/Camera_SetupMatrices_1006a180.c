@@ -73,7 +73,7 @@ double d1;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     t4 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     t5 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (36))))(t4, (uint32_t)(uintptr_t)(self + 0xc10u), (uint32_t)(uintptr_t)(self + 0xd10u), (uint32_t)(uintptr_t)(self + 0xd50u));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (36))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0xc10u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0xd10u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0xd50u)));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc50u);

@@ -79,7 +79,7 @@ uint32_t eax;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     t12 = (XI_GLOBAL(uint32_t, 0x10662d40u));
     t13 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (40))))(t12, 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
+    t14 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t12), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     *out_edx = t16;

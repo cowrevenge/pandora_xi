@@ -123,7 +123,7 @@ double d11;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t16) + (0));
             t17 = xi_ld32(XI_PTR(unsigned char *, t16) + (0));
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (200))))(ecx, t16, 0x3cu, ecx);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t16), 0x3cu, (uint32_t)(uintptr_t)(ecx));
             t18 = (*out_edx);
             xi_st32(pnx_sp0 + (-76), (uint32_t)(0x3dcccccdu));
             xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));

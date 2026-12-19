@@ -98,7 +98,7 @@ E_102d8a4a:
             d9 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
             xi_fpush(pnx_st, pnx_top, d9);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10313820u)(in_esi, in_ebp);
+            t10 = pnx_gcall(0x10313820u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
             t11 = (*out_edx);
             d12 = xi_fpop(pnx_st, pnx_top);
             eax = t10;

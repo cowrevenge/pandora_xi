@@ -10,11 +10,11 @@ void gcZoneSysInit_step_gcZoneRecvCallBack2_a(uint32_t param_1, uint32_t *out_ea
     char cVar1;
     int iVar2;
     uint32_t puVar3;
-    cVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(140u, 269372576u);
+    cVar1 = pnx_gcall(0x100fc3b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 140u, 269372576u);
       if (cVar1 == '\x01') {
-        cVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(141u, 269373392u);
+        cVar1 = pnx_gcall(0x100fc3b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 141u, 269373392u);
         if (cVar1 == '\x01') {
-          cVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(142u, 269373760u);
+          cVar1 = pnx_gcall(0x100fc3b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 142u, 269373760u);
           if (cVar1 == '\x01') {
             if (param_1 != 0) {
               xi_st32(XI_PTR(unsigned char *, param_1) + (184316), (uint32_t)(0));

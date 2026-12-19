@@ -202,7 +202,7 @@ E_1022c881:
     t33 = (*out_edx);
     *out_edx = t33;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t34 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x4fu);
+    t34 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x4fu);
     t35 = (*out_edx);
     *out_edx = t35;
     t36 = (XI_GLOBAL(uint32_t, 0x105781f8u));

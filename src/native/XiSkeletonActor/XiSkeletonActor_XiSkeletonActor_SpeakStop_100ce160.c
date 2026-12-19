@@ -27,7 +27,7 @@ uint32_t eax;
         edx = t2;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001b170u)(0x41000000u);
+        t3 = pnx_gcall(0x1001b170u, 0x0u, 0u, 0u, 0u, 1u, 0x41000000u);
         eax = t3;
     }
     return;

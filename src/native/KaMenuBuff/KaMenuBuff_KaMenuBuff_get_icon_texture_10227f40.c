@@ -47,6 +47,6 @@ void KaMenuBuff_KaMenuBuff_get_icon_texture(struct KaMenuBuff *self, uint32_t ea
          *
          * The callee ends in ret 4, so it pops its own one stack argument.
          */
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10227280u)(arg);
+        pnx_gcall(0x10227280u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
     }
 }

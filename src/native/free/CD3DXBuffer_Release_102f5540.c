@@ -13,7 +13,7 @@ void CD3DXBuffer_Release(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx,
       iVar1 = iVar2 + -1;
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(iVar1));
       if (iVar2 == 1) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (20))))(1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (20))), 0x10u, 0u, 0u, 0u, 1u, 1u);
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

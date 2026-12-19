@@ -13,7 +13,7 @@ const uint32_t counter_addr = 0x104E1B5Cu;
         xi_st16(XI_PTR(unsigned char *, counter_addr) + (0), (uint16_t)((uint16_t)1u));
     }
 
-    uint32_t p = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100FC3C0u)(0xD4u, 0u, 0u);
+    uint32_t p = pnx_gcall(0x100FC3C0u, 0x0u, 0u, 0u, 0u, 3u, 0xD4u, 0u, 0u);
 
     if (p != 0u)
     {
@@ -25,6 +25,6 @@ const uint32_t counter_addr = 0x104E1B5Cu;
         xi_st16(XI_PTR(unsigned char *, p) + (4), (uint16_t)(cx));
         xi_st16(XI_PTR(unsigned char *, p) + (6), (uint16_t)((uint16_t)0u));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100FC4D0u)(p, 8u, 0u);
+        pnx_gcall(0x100FC4D0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(p), 8u, 0u);
     }
 }

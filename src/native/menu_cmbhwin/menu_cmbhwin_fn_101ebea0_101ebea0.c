@@ -57,7 +57,7 @@ E_101ebed8:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0x58));
     t5 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0x58));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (20))))(((uint32_t)(uintptr_t)self->field_0x58), (uint32_t)(uintptr_t)(self), t4);
+    t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (20))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x58)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t4));
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

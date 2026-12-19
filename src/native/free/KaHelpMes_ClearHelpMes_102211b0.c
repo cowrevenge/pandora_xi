@@ -22,7 +22,7 @@ void KaHelpMes_ClearHelpMes(uint32_t param_1, uint32_t param_2, uint32_t in_edx)
       } while (cVar2 != '\0');
       if (0 < (int)(~uVar3 - 1)) {
         xi_st8(XI_PTR(unsigned char *, pcVar1) + (0), (uint8_t)('\0'));
-        ((uint32_t (*)(void))(uintptr_t)0x10221680u)();
+        pnx_gcall(0x10221680u, 0x0u, 0u, 0u, 0u, 0u);
       }
       return;
 /* COW_LIFTED END */

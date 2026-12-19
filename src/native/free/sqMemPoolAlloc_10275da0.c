@@ -124,7 +124,7 @@ E_10275e21:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x102751f0u)();
+    pnx_gcall(0x102751f0u, 0x0u, 0u, 0u, 0u, 0u);
     t8 = in_edx;
     edx = t8;
 E_10275e29:

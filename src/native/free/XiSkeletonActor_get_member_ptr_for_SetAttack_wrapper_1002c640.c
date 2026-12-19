@@ -48,7 +48,7 @@ uint32_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, uin
      * three original stack arguments.  Its final eax/edx become this
      * function's final eax/edx.
      */
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1002a9f0u)(arg0, arg1, arg2);
+    const uint32_t result = pnx_gcall(0x1002a9f0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg0), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
     return result;
     return eax;
 }

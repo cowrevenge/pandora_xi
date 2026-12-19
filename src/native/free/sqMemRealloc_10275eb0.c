@@ -222,7 +222,7 @@ E_10275f76:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-52)));
 
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10275530u)();
+    t15 = pnx_gcall(0x10275530u, 0x0u, 0u, 0u, 0u, 0u);
     t16 = in_ecx;
     t17 = machine_edx;
     eax = t15;
@@ -306,7 +306,7 @@ E_1027602c:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
 
-    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10275da0u)(1u, arg2, arg3, arg4, in_edi, in_esi, in_ebp, in_ebx, loc_4);
+    t23 = pnx_gcall(0x10275da0u, 0x0u, 0u, 0u, 0u, 9u, 1u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(loc_4));
     t24 = in_ecx;
     eax = t23;
     ecx = t24;
@@ -335,7 +335,7 @@ E_1027604b:
 E_10276055:
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x102751f0u)();
+    pnx_gcall(0x102751f0u, 0x0u, 0u, 0u, 0u, 0u);
 E_1027605d:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

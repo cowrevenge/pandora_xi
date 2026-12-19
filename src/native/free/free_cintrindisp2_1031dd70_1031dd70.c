@@ -60,7 +60,7 @@ E_1031dd8b:
     xi_fpush(pnx_st, pnx_top, xin0);
     xi_st32(pnx_sp0 + (-732), xi_ld32(pnx_sp0 + (-728)));
 
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1031afb7u)();
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall(0x1031afb7u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = machine_ebx;

@@ -14,7 +14,7 @@ void recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_c(uint32_t param_1, 
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (72))) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (96))));
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (80)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (80))))(xi_ld32(XI_PTR(unsigned char *, param_1) + (72)));
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (80))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (72))));
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (88), (uint8_t)(0xe));
       return;

@@ -15,7 +15,7 @@ void TextInputFiles_CloseTextInput(uint32_t param_1, uint32_t *out_eax, uint32_t
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != 0) {
           (XiTextInputContext_fn_101c60c0((*out_ecx), (*out_eax), &pnx_callee_edx), 0u);
         }
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (40))))(2u, 0u, 5u, 120u, 0u, 0u, 0u, 10u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (40))), 0x10u, 0u, 0u, 0u, 8u, 2u, 0u, 5u, 120u, 0u, 0u, 0u, 10u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

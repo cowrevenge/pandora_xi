@@ -97,7 +97,7 @@ E_1030332b:
     *out_edx = edx;
     t19 = xi_ld32(XI_PTR(unsigned char *, esi) + (396));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-48)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (0))))(ecx, esi);
+    t20 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi));
     t21 = (*out_edx);
     if (t20 != 0u)
     {
@@ -133,7 +133,7 @@ E_10303365:
             *out_eax = loc_18;
             *out_edx = t6;
             xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
-            t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (4))) + (32))))(xi_ld32(XI_PTR(unsigned char *, esi) + (4)), esi, xi_ld32(XI_PTR(unsigned char *, loc_18) + (0)), t6, t5, 0u);
+            t7 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (4))) + (32))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (4))), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, loc_18) + (0))), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), 0u);
             t8 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (136)) >= ebx)
             {
@@ -191,7 +191,7 @@ L_103033e6: ;
 E_103033e6:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(loc_24))(ecx, esi, edi, loc_c, loc_14, ebx);
+                pnx_gcall((uint32_t)(uintptr_t)(loc_24), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(ebx));
                 t16 = (*out_ecx);
                 t17 = (*out_edx);
                 if (loc_10 + 1u < xi_ld32(XI_PTR(unsigned char *, edi) + (28)))

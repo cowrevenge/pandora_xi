@@ -56,7 +56,7 @@ E_100dc378:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(esi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329470u)))(esi);   /* ws2_32.dll!gethostbyname */
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329470u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* ws2_32.dll!gethostbyname */
     eax = t5;
 E_100dc37f:
     if (eax != 0u) goto L_100dc385;

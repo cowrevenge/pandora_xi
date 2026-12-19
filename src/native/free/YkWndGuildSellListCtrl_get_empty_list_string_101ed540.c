@@ -8,7 +8,7 @@ void YkWndGuildSellListCtrl_get_empty_list_string(uint32_t in_eax, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(13u, 13u);
+    pnx_gcall(0x10152ef0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 13u, 13u);
       return;
 /* COW_LIFTED END */
 }

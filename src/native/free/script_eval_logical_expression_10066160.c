@@ -449,7 +449,7 @@ E_100666f0:
     t186 = (gcPMsgDbg_ScanMessageCB_noop_helper(), 0u);
     t187 = (*out_edx);
     *out_edx = t187;
-    t188 = ((uint32_t (*)(void))(uintptr_t)0x10069b90u)();
+    t188 = pnx_gcall(0x10069b90u, 0x2u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2056))), 0u, 0u);
     t189 = (*out_edx);
     t190 = (script_value_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2124)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t191 = (*out_edx);

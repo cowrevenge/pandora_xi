@@ -11,7 +11,7 @@ void game_call_helper_indirect_h_shared_step_shared_step(uint32_t param_1, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (8))))();
+    iVar1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (8))), 0x10u, 0u, 0u, 0u, 0u);
       if (iVar1 != 0) {
         (YkBuffer_wraps_mojishadow_do_next_char_to_sq(iVar1, param_2, param_3, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }

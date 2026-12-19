@@ -18,7 +18,7 @@ const uint32_t eax = xi_ld32(self + (20));
     *out_edx = ((*out_edx) & 0xFFFFFF00u) | b;
     *out_ecx = xi_ld32(self + (8));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10118b60u)(5u, 2u);
+    pnx_gcall(0x10118b60u, 0x0u, 0u, 0u, 0u, 2u, 5u, 2u);
 
     return (*out_eax);
     return eax;

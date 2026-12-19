@@ -6,7 +6,7 @@ void fn_1031343f()
 {
 ;
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(0x19u);
+    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x19u);
     XI_TRAP(0x10313441u, "no way on");
     return;
 }

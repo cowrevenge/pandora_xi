@@ -11,7 +11,7 @@ const unsigned char *number_addr = pnx_sp0 + (12);
     if (flag != 0u)
     {
     const unsigned char *local = pnx_sp0 - (24);
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103238ddu)((uint32_t)(uintptr_t)(local), number);
+        pnx_gcall(0x103238ddu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(local)), (uint32_t)(uintptr_t)(number));
 
         xi_st32(XI_PTR(unsigned char *, argument) + (0), (uint32_t)(xi_ld32(pnx_sp0 + (-24))));
         xi_st32(XI_PTR(unsigned char *, argument) + (4), (uint32_t)(xi_ld32(pnx_sp0 + (-20))));
@@ -21,7 +21,7 @@ const unsigned char *number_addr = pnx_sp0 + (12);
     const unsigned char *local = pnx_sp0 - (24);
         (void)local;
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10323938u)((uint32_t)(uintptr_t)(number_addr), number);
+        pnx_gcall(0x10323938u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(number_addr)), (uint32_t)(uintptr_t)(number));
 
         xi_st32(XI_PTR(unsigned char *, argument) + (0), (uint32_t)(arg_0xc));
     }

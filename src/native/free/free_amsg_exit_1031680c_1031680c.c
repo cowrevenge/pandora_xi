@@ -83,7 +83,7 @@ E_10316828:
 E_10316831:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d0380u))))(ecx, 0xffu);
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d0380u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0xffu);
     XI_TRAP(0x10316836u, "no way on");
     return 0;
     return eax;

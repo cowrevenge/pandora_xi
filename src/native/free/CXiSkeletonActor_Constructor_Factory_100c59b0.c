@@ -252,7 +252,7 @@ E_100c5b71:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t19;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10074a10u)(ebp);
+    t22 = pnx_gcall(0x10074a10u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     *out_edx = t24;

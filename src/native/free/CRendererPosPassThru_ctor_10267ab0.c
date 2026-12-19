@@ -15,7 +15,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((CPosPassThru_ctor_inner((uint32_t)(uintptr_t)(self), arg1, arg2, XI_CAST(uint32_t *, arg3), arg4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t2 = (*out_edx);
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329184u))))((uint32_t)(uintptr_t)(self + 0x1cu), (uint32_t)(uintptr_t)(self + 0x1cu));
+    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329184u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x1cu)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x1cu)));
     xi_st32(self + (72), (uint32_t)(1u));
     xi_st32(self + (56), (uint32_t)(0u));
     xi_st32(self + (60), (uint32_t)(0u));

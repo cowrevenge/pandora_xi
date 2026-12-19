@@ -47,7 +47,7 @@ L_1006b144: ;
     if (ebp == 0xffffffffu) goto L_1006b1c1;
     t1 = xi_ld32(XI_PTRP(unsigned char *, ebp * 0x20u + (uint32_t)(uintptr_t)(self) + 0x28u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, t1) + (0)), t1);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1));
     esi = arg1;
     edi = (uint32_t)(uintptr_t)(ebp * 0x20u + (uint32_t)(uintptr_t)(self) + 0x28u);
     ecx = 8u;

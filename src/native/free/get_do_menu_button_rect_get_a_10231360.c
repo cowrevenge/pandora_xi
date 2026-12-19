@@ -128,7 +128,7 @@ double d4;
         *out_ecx = ecx;
         *out_edx = arg1;
         xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-88)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102309d0u)(ebp, arg1, xi_ld32(pnx_sp0 + (-96)), xi_ld32(pnx_sp0 + (-92)));
+        t8 = pnx_gcall(0x102309d0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-96))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if ((uint8_t)t8 != 1u)

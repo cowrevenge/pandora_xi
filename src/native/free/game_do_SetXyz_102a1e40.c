@@ -11,7 +11,7 @@ void game_do_SetXyz(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_
 
     (SqVec_SetXyz(XI_CAST(uint32_t *, in_eax), 0u, 0u, 0u), 0u);
       (SqVec_SetXyz(XI_CAST(uint32_t *, param_2), 0x3f800000, 0x3f800000, 0x3f800000), 0u);
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x1027a710u)(param_2);
+      pnx_gcall(0x1027a710u, 0x7u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(param_2));
       return;
 /* COW_LIFTED END */
 }

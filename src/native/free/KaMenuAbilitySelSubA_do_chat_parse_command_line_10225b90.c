@@ -110,7 +110,7 @@ E_10225bf7:
             xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
             xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-72)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), 0u);
+            pnx_gcall(0x10080dc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-64))), 0u);
             loc_44 = xi_ld32(pnx_sp0 + (-68));
             loc_48 = xi_ld32(pnx_sp0 + (-72));
         }

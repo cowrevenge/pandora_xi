@@ -12,11 +12,11 @@ uint32_t t1;
     if ((uint16_t)arg2 == 0u) goto L_1022b698;
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1022b6b0u)(arg2);
+    t1 = pnx_gcall(0x1022b6b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2));
     return;
 L_1022b698: ;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1022b6e0u)(arg1, arg3);
+    t2 = pnx_gcall(0x1022b6e0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     return;
 }

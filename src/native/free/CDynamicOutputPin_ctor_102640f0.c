@@ -53,7 +53,7 @@ E_102640f0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa4u);
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa4u));   /* kernel32.dll!InitializeCriticalSection */
+    t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa4u)));   /* kernel32.dll!InitializeCriticalSection */
     t5 = (*out_edx);
     xi_st8(pnx_sp0 + (-4), (uint8_t)(1u));
     xi_st32(self + (188), (uint32_t)(0u));

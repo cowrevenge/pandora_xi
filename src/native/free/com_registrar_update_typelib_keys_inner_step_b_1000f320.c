@@ -33,7 +33,7 @@ E_1000f320:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329014u)))(arg1, 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0u, 0u, 0u, 0u, 0u, 0u, 0u);   /* advapi32.dll!RegQueryInfoKeyA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329014u)), 0x10u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)(arg1), 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), 0u, 0u, 0u, 0u, 0u, 0u, 0u);   /* advapi32.dll!RegQueryInfoKeyA */
     if ((int32_t)t1 >= 0) goto L_1000f357;
 E_1000f351:
     return 0u;

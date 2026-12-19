@@ -333,7 +333,7 @@ L_1013ec49: ;
                         *out_edx = xi_ld32(self + (0));
                         t47 = xi_ld32(self + (0));
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t48 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t47) + (24))))((uint32_t)(uintptr_t)(self), 8u, 0u));
+    t48 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t47) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 8u, 0u));
                         t49 = (*out_edx);
                         eax = t48;
                         edx = t49;

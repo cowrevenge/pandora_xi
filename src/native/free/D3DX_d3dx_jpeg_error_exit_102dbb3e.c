@@ -20,7 +20,7 @@ E_102dbb3e:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (8))))((uint32_t)(uintptr_t)(self), arg1);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1));
     t1 = (*out_edx);
     edx = t1;
 E_102dbb49:
@@ -28,7 +28,7 @@ E_102dbb49:
     *out_esi = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103161a8u)(t2, 1u);
+    pnx_gcall(0x103161a8u, 0x6u, 0u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(t2), 1u);
     XI_TRAP(0x102dbb54u, "no way on");
     return;
 }

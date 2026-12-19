@@ -9,7 +9,7 @@ void FsCandidateMenu_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x1018ef00u)();
+    pnx_gcall(0x1018ef00u, 0x0u, 0u, 0u, 0u, 0u);
       if ((param_2 & 1) != 0) {
         operator_delete(in_esi, 0u);
       }

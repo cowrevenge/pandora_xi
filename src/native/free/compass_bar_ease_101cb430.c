@@ -50,7 +50,7 @@ uint32_t cf;
     t2 = arg_0x20;
     *out_ecx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb280u)(arg1, arg2, arg3, arg4, arg5, arg6, t2, arg9, arg10, arg11, arg12);
+    pnx_gcall(0x101cb280u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg9), (uint32_t)(uintptr_t)(arg10), (uint32_t)(uintptr_t)(arg11), (uint32_t)(uintptr_t)(arg12));
     t3 = in_ecx;
     t4 = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     t5 = (uint8_t)arg7 - (uint8_t)t4;

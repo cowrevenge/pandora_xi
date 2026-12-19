@@ -46,7 +46,7 @@ E_102acd15:
     *out_ecx = arg3;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a9910u)(t3, 0u, arg3, 3u);
+    pnx_gcall(0x102a9910u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), 0u, (uint32_t)(uintptr_t)(arg3), 3u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) != 0u)

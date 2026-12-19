@@ -238,7 +238,7 @@ E_1025b71d:
                     *out_eax = arg5;
                     *out_edx = arg9;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-48)));
-                    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(ecx))(ecx);
+                    t1 = pnx_gcall((uint32_t)(uintptr_t)(ecx), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
                     t2 = in_ecx;
                     t3 = machine_edx;
                     eax = t1;
@@ -633,7 +633,7 @@ E_1025b9ae:
     xi_st8(XI_PTR(unsigned char *, ebx) + (1), (uint8_t)((uint8_t)ecx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-48)));
-    t48 = ((uint32_t (*)(void))(uintptr_t)(arg9))();
+    t48 = pnx_gcall((uint32_t)(uintptr_t)(arg9), 0x10u, 0u, 0u, 0u, 0u);
     t49 = in_ecx;
     eax = t48;
     ecx = t49;
@@ -738,7 +738,7 @@ E_1025ba68:
 E_1025ba70:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-48)));
-    t51 = ((uint32_t (*)(void))(uintptr_t)(arg9))();
+    t51 = pnx_gcall((uint32_t)(uintptr_t)(arg9), 0x10u, 0u, 0u, 0u, 0u);
     eax = t51;
 E_1025ba7a:
     if ((int32_t)(eax + (uint32_t)(int16_t)arg_0x18) >= (int16_t)arg5)

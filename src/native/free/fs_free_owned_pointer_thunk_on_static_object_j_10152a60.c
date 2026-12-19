@@ -30,13 +30,13 @@ const uint32_t target = 0x10257860u;
        The decompiler says `void __fastcall thunk_FUN_10257870(int *param_1)`. 
        This implies param_1 is in ecx.
        
-       So we call ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx_val, <edx>). 
+       So we call pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx_val), (uint32_t)(uintptr_t)(<edx>)). 
        What should edx be? The original code doesn't set edx before the jmp. 
        It preserves whatever was in edx on entry to this function.
        So we pass (*out_edx) as the second register argument.
     */
     
-    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx_val, (*out_edx));
+    uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx_val), (uint32_t)(uintptr_t)((*out_edx)));
     
     /* The callee returns via ret N. Since it's a tail call from here, 
        and we are simulating the jump, the stack cleanup is handled by the callee's ret.

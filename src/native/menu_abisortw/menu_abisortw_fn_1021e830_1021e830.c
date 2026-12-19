@@ -18,7 +18,7 @@ L_1021e83d: ;
         eax = ((uint32_t)(uintptr_t)self->field_0x4);
         ecx = xi_ld32(XI_PTR(unsigned char *, edi * 4u + ((uint32_t)(uintptr_t)self->field_0x4)));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))))(ecx, 1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         xi_st32(XI_PTR(unsigned char *, edi * 4u + ((uint32_t)(uintptr_t)self->field_0x4)), (uint32_t)(0u));
     }
     if ((int32_t)(edi + 1u) < (int32_t)(uintptr_t)(self->field_0x24))

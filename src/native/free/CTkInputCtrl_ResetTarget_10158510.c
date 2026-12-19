@@ -14,7 +14,7 @@ void CTkInputCtrl_ResetTarget(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx
         iVar1 = CKaTarget_GetTargetActor(XI_CAST(unsigned char *, param_1), 0u, &pnx_callee_edx);
         if (((iVar1 != 0) && (xi_ld32(XI_PTR(unsigned char *, iVar1) + (112)) != 0)) &&
            ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (112))) + (304)) >> 7 & 1) != 0)) {
-          ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)(272037332u, 0u);
+          pnx_gcall(0x10080dc0u, 0x0u, 0u, 0u, 0u, 2u, 272037332u, 0u);
         }
       }
       return;

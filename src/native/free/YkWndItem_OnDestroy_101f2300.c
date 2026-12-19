@@ -52,7 +52,7 @@ E_101f2316:
     *out_edx = t1;
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (92))) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (40))))((uint32_t)(uintptr_t)(xi_ld32(self + (92))), t1);
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (40))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (92)))), (uint32_t)(uintptr_t)(t1));
     t4 = (*out_edx);
     xi_st32(self + (52), (uint32_t)(0u));
     xi_st8(self + (73), (uint8_t)(1u));

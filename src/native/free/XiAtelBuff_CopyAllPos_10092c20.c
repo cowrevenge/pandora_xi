@@ -278,7 +278,7 @@ E_10092d79:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t31) + (0));
         t32 = xi_ld32(XI_PTR(unsigned char *, t31) + (0));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-        t33 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t32) + (792))))(t31);
+        t33 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t32) + (792))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t31));
         t34 = in_ecx;
         t35 = machine_edx;
         if (t33 == 0u)

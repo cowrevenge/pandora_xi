@@ -108,7 +108,7 @@ L_103245b8: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-132), xi_ld32(pnx_sp0 + (-104)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031fc0au)(loc_6c, arg2 + 0x18u, ecx);
+    t3 = pnx_gcall(0x1031fc0au, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 3u, (uint32_t)(uintptr_t)(loc_6c), (uint32_t)(uintptr_t)(arg2 + 0x18u), (uint32_t)(uintptr_t)(ecx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0u)

@@ -146,7 +146,7 @@ E_101bbf0a:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(self + (512))))) + (0));
         t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(self + (512))))) + (0));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (16))))((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(self + (512))))));
+        t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(self + (512)))))));
         t6 = in_edx;
         if (xi_ld8(XI_PTR(unsigned char *, t5) + (0)) == 0x20u)
         {

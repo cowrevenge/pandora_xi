@@ -18,7 +18,7 @@ uint32_t eax = xi_ld32(self + (216));
     }
 
     /* call 0x100493b0 */
-    uint32_t callee_eax = ((uint32_t (*)(void))(uintptr_t)0x100493b0u)();
+    uint32_t callee_eax = pnx_gcall(0x100493b0u, 0x0u, 0u, 0u, 0u, 0u);
 
     /* test eax, eax / sete al */
     uint32_t result = (callee_eax & 0xFFFFFF00u) | ((callee_eax == 0u) ? 1u : 0u);

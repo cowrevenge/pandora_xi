@@ -8,9 +8,9 @@ void TargetMenu_IsCommand76Or77Active(uint32_t in_eax, uint32_t in_ecx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3f, 0x76, 4, 0xffffffff);
+    cVar1 = pnx_gcall(0x10123a70u, 0x0u, 0u, 0u, 0u, 4u, 0x3fu, 0x76u, 4u, 0xffffffffu);
       if (cVar1 == '\0') {
-        cVar1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3f, 0x77, 4, 0xffffffff);
+        cVar1 = pnx_gcall(0x10123a70u, 0x0u, 0u, 0u, 0u, 4u, 0x3fu, 0x77u, 4u, 0xffffffffu);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)(0); return;
         }

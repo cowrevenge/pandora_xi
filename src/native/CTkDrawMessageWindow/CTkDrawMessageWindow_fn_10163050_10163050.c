@@ -14,7 +14,7 @@ uint32_t t1;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))))(arg_0x4);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg_0x4));
     t3 = (*out_edx);
     arg_0x4 = (uint32_t)(t2);
     *out_edx = t3;

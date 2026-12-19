@@ -10,7 +10,7 @@ void sqgx_texture_acquire_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t
     uint32_t uVar1;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (72)) + 0xc + param_2 * 0x2c), (uint32_t)(param_3));
       if ((param_3 != 0) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (96)) == -1)) {
-        uVar1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10281850u)(256u, 256u, 4u, 0u, 1u);
+        uVar1 = pnx_gcall(0x10281850u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 5u, 256u, 256u, 4u, 0u, 1u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(uVar1));
       }
       return;

@@ -84,7 +84,7 @@ L_10109015: ;
             xi_st16(self + (0), (uint16_t)((uint16_t)arg1));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(t6);
+            pnx_gcall(0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t6));
             t7 = (*out_edx);
             xi_st32(self + (4), (uint32_t)(ebx));
             edx = t7;

@@ -116,7 +116,7 @@ L_102c9f6e: ;
     *out_ebx = ebx;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8192));
     xi_st32(pnx_sp0 + (-8236), xi_ld32(pnx_sp0 + (-8220)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cc930u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8192)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8192)), ecx);
+    t9 = pnx_gcall(0x102cc930u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8192))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8192))), (uint32_t)(uintptr_t)(ecx));
     if (t9 == 0u) goto L_102c9faf;
     *out_ebx = xi_ld32(pnx_sp0 + (-8208));
     *out_edi = xi_ld32(pnx_sp0 + (-8216));

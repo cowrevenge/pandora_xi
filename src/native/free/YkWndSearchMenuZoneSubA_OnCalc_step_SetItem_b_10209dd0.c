@@ -262,7 +262,7 @@ E_10209e89:
             t35 = (*out_edx);
             *out_ecx = t34;
             *out_edx = t35;
-            t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101039e0u)(0x80808080u);
+            t36 = pnx_gcall(0x101039e0u, 0x0u, 0u, 0u, 0u, 1u, 0x80808080u);
             t37 = (*out_ecx);
             t38 = (*out_edx);
             *out_edx = t38;

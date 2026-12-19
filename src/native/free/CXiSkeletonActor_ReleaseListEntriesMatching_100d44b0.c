@@ -43,7 +43,7 @@ L_100d44c4: ;
             *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             *out_edx = t1;
             t2 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))))(esi, 1u);
+            t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), 1u);
             t4 = machine_edx;
             eax = t3;
             edx = t4;

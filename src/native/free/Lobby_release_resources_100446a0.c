@@ -109,7 +109,7 @@ E_100446b3:
         xi_st32(pnx_sp0 + (-84), (uint32_t)(5u));
         xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
         *out_edx = t2;
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100742b0u)(arg1, 5u, 0u, 0xffffffffu);
+        t3 = pnx_gcall(0x100742b0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), 5u, 0u, 0xffffffffu);
         t4 = machine_edx;
         xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
         *out_edx = t4;
@@ -135,7 +135,7 @@ E_100446e6:
             *out_edx = edx;
             t7 = (XI_GLOBAL(uint32_t, 0x1047d128u));
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-            t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10074310u)(t7, 5u, 0u, 0xffffffffu);
+            t8 = pnx_gcall(0x10074310u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t7), 5u, 0u, 0xffffffffu);
             t9 = machine_edx;
             eax = t8;
             edx = t9;
@@ -177,7 +177,7 @@ E_10044721:
             xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
             *out_ebp = arg1;
             *out_edx = t14;
-            t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100538e0u)(0u);
+            t15 = pnx_gcall(0x100538e0u, 0x0u, 0u, 0u, 0u, 1u, 0u);
             t16 = machine_edx;
             *out_edx = t16;
             t17 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, esi), eax, esi, edi, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
@@ -216,7 +216,7 @@ E_10044784:
         xi_st32(pnx_sp0 + (-84), (uint32_t)(7u));
         xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100742b0u)(arg1, 7u, 0u, 0xffffffffu);
+        pnx_gcall(0x100742b0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), 7u, 0u, 0xffffffffu);
         if (xi_ld32(pnx_sp0 + (-36)) == 0u)
         {
             loc_3c = xi_ld32(pnx_sp0 + (-60));
@@ -271,7 +271,7 @@ E_10044756:
     *out_ebp = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100538e0u)(0u);
+    t21 = pnx_gcall(0x100538e0u, 0x0u, 0u, 0u, 0u, 1u, 0u);
     t22 = machine_edx;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(1u));
     t23 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 1u, t21, t22, t22, &pnx_callee_eax, &pnx_callee_edx), 0u);

@@ -184,7 +184,7 @@ E_102817ce:
     t13 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
 
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (104))))(t12, t9, t12, t11, loc_4, 0u, t10);
+    t14 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (104))), 0x10u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(loc_4), 0u, (uint32_t)(uintptr_t)(t10));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     eax = t14;

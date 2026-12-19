@@ -27,7 +27,7 @@ void WinMain_RunStepThenLoadAll(uint32_t in_eax, uint32_t in_ebp, uint32_t in_eb
 ;
       (FsGameOut(in_eax, in_edx, in_edx, &pnx_callee_edx), 0u);
       if ((XI_GLOBAL(uint32_t, 0x1045690cu)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1045690cu)) + (0))) + (24))))(1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1045690cu)) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 1u, 1u);
         XI_GLOBAL(uint32_t, 0x1045690cu) = (uint32_t)((uint32_t)0x0);
 ;
       }

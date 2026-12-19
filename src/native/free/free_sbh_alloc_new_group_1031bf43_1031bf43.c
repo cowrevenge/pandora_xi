@@ -74,7 +74,7 @@ E_1031bf7f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329228u)))(t2, 0x8000u, 0x1000u, 4u);   /* kernel32.dll!VirtualAlloc */
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329228u)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t2), 0x8000u, 0x1000u, 4u);   /* kernel32.dll!VirtualAlloc */
     t4 = in_edx;
     eax = t3;
     edx = t4;

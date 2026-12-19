@@ -307,7 +307,7 @@ E_1007b2d1:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg2));
     *out_eax = esi + 0x1b4u;
     *out_edx = t18;
-    t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662f60u))))(arg2, arg2, esi + 0x1b4u, t17);
+    t19 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662f60u))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(esi + 0x1b4u), (uint32_t)(uintptr_t)(t17));
     t20 = (*out_edx);
     t21 = xi_ld8(XI_PTR(unsigned char *, esi) + (435));
     xi_st8(XI_PTR(unsigned char *, esi) + (435), (uint8_t)((uint8_t)(t21 - 1u)));

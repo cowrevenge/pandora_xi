@@ -159,7 +159,7 @@ L_1024f1c1: ;
         d26 = (double)(float)xi_fr(pnx_fcw, atan2((double)xi_ldf32(pnx_sp0 + (-88)), -(double)xi_ldf32(pnx_sp0 + (-96))));
         xi_stf32(pnx_sp0 + (-116), (float)((float)d26));
         xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-120)));
-        t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123970u)(0x3fu, 4u, xi_ld32(pnx_sp0 + (-128)), xi_ld32(pnx_sp0 + (-124)));
+        t27 = pnx_gcall(0x10123970u, 0x0u, 0u, 0u, 0u, 4u, 0x3fu, 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-128))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-124))));
         t28 = in_ecx;
         d29 = xi_fpop(pnx_st, pnx_top);
         if (!(d29 < (double)(XI_GLOBAL(float, 0x103295d8u))))

@@ -37,7 +37,7 @@ L_100a96d5: ;
     *out_eax = ((uint32_t)(uintptr_t)self->timer);
     t5 = ((uint32_t)(uintptr_t)self->timer);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (772))))((uint32_t)(uintptr_t)(self));
+    t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (772))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     if ((uint8_t)t6 != 0u)
     {
         eax = t6;

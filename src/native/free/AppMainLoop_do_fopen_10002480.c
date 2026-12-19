@@ -55,7 +55,7 @@ E_10002480:
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)))(0x104u, t1);   /* kernel32.dll!GetCurrentDirectoryA */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)), 0x10u, 0u, 0u, 0u, 2u, 0x104u, (uint32_t)(uintptr_t)(t1));   /* kernel32.dll!GetCurrentDirectoryA */
     t4 = (*out_ecx);
     t5 = (*out_edx);
     edi = t1;

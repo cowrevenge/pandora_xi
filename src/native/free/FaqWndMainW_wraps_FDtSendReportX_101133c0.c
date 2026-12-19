@@ -14,15 +14,15 @@ uint32_t eax;
     if (arg1 == 1u) goto L_101133f5;
     if (arg1 == 2u) goto L_101133e9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10113410u)(eax, 1u);
+    pnx_gcall(0x10113410u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 1u);
     return;
 L_101133e9: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10113410u)(eax, 3u);
+    pnx_gcall(0x10113410u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 3u);
     return;
 L_101133f5: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10113410u)(eax, 2u);
+    pnx_gcall(0x10113410u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 2u);
 L_10113400: ;
     return;
 }

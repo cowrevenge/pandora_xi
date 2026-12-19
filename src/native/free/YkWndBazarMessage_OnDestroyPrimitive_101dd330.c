@@ -160,7 +160,7 @@ E_101dd409:
                         xi_st32(pnx_sp0 + (-152), (uint32_t)(3u));
                         xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))));
                         xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-144)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101dd650u)((uint32_t)(uintptr_t)(pnx_sp0 + (-124)), 3u, 6u);
+                        pnx_gcall(0x101dd650u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-124))), 3u, 6u);
                     }
 E_101dd425:
                     xi_st32(pnx_sp0 + (-148), (uint32_t)(1u));

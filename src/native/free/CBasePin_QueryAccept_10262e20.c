@@ -19,7 +19,7 @@ L_10262e30: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (-12));
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (-12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (32))))(arg1 - 0xcu, arg2);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (32))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1 - 0xcu), (uint32_t)(uintptr_t)(arg2));
     t3 = (*out_edx);
     if ((int32_t)t2 >= 0)
     {

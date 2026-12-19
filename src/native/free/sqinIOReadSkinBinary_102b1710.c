@@ -187,7 +187,7 @@ L_102b1820: ;
     xi_st32(pnx_sp0 + (-116), (uint32_t)(arg1));
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-104)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029a350u)(arg1, arg2, xi_ld32(pnx_sp0 + (-108)));
+    pnx_gcall(0x1029a350u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-108))));
     t17 = (*out_edx);
     arg_0xc = (uint32_t)(0u);
     if ((int32_t)arg2 <= 0) goto L_102b19c7;

@@ -48,7 +48,7 @@ const uint32_t count = xi_ld32(self + (4));
              */
             xi_st32(pnx_sp0 + (0), (uint32_t)(local_esp));
             const uint32_t len =
-                ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032913cu)))(ebx);
+                pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032913cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebx));
             local_esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24));
 
             /*
@@ -64,7 +64,7 @@ const uint32_t count = xi_ld32(self + (4));
 
             xi_st32(pnx_sp0 + (24), (uint32_t)(local_esp));
             *out_eax = alloc_size;
-            ((uint32_t (*)(void))(uintptr_t)0x10312190u)();
+            pnx_gcall(0x10312190u, 0x0u, 0u, 0u, 0u, 0u);
             local_esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24));
 
             esi = local_esp;
@@ -86,7 +86,7 @@ const uint32_t count = xi_ld32(self + (4));
             xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)(0u));
 
             xi_st32(pnx_sp0 + (24), (uint32_t)(local_esp));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329154u)))(0u, 0u, ebx, 0xFFFFFFFFu, esi, edi, 0u, 0u);
+            pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329154u)), 0x10u, 0u, 0u, 0u, 8u, 0u, 0u, (uint32_t)(uintptr_t)(ebx), 0xFFFFFFFFu, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), 0u, 0u);
             local_esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24));
         }
 
@@ -98,7 +98,7 @@ const uint32_t count = xi_ld32(self + (4));
          */
         xi_st32(pnx_sp0 + (24), (uint32_t)(local_esp));
         const uint32_t cmp =
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329174u)))(esi, param2);
+            pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329174u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(param2));
         local_esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24));
 
         if (cmp == 0u)

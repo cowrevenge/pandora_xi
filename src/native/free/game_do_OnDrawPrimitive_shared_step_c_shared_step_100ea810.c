@@ -270,7 +270,7 @@ E_100ea98a:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3f4u))))(ecx);
+    t23 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3f4u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
     t24 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

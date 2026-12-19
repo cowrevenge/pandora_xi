@@ -18,7 +18,7 @@ uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10578214u));
     *out_ecx = 0x10621838u;
     *out_eax = eax;
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1015e530u)(eax);
+    pnx_gcall(0x1015e530u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
 
     *out_edx = (*out_edx);
     return (*out_eax);

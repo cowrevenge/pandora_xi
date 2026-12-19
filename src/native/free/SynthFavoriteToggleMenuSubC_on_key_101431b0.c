@@ -136,7 +136,7 @@ L_10143284: ;
     *out_eax = ((uint32_t)(int16_t)arg2 - 5u & 0xffff0000u) | (uint16_t)arg3;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x101u);
+    t16 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x101u);
     t17 = (*out_edx);
     *out_edx = t17;
     t18 = (XI_GLOBAL(uint32_t, 0x10664520u));

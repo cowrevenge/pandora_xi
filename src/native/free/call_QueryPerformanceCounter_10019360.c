@@ -16,7 +16,7 @@ uint32_t eax;
     }
 E_10019360:
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291acu)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));   /* kernel32.dll!QueryPerformanceCounter */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291acu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u)));   /* kernel32.dll!QueryPerformanceCounter */
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

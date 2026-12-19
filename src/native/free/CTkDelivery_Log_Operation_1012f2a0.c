@@ -92,7 +92,7 @@ E_1012f317:
     *out_ecx = ecx;
     *out_edx = (uint16_t)edx;
     xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-104)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xc0u);
+    t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xc0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t1));

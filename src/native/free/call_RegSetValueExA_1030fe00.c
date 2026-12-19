@@ -12,6 +12,6 @@ uint32_t call_RegSetValueExA(uint32_t param1, uint32_t param2, uint32_t param3, 
 
     /* jmp dword ptr [0x10329018] -> tail call to RegSetValueExA */
     uint32_t target = (XI_GLOBAL(uint32_t, 0x10329018u));
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)target)(param1, param2, param3, param4, param5, param6);
+    return pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(param1), (uint32_t)(uintptr_t)(param2), (uint32_t)(uintptr_t)(param3), (uint32_t)(uintptr_t)(param4), (uint32_t)(uintptr_t)(param5), (uint32_t)(uintptr_t)(param6));
     return 0u;
 }

@@ -10,7 +10,7 @@ uint32_t CXiTimerLow_CXiTimerLow_GetElapsed(struct CXiTimerLow *self, double *pn
 uint32_t t1;
     uint32_t t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))))((uint32_t)(uintptr_t)(self));
+    t1 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t2 = t1 - (self->field_0x1c) - (self->field_0xc);
     *out_edx = (self->field_0x1c);
     xi_fpush(pnx_st, pnx_top, (double)(int64_t)cow_i64(t2, 0u));

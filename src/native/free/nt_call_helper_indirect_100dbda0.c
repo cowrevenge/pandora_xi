@@ -17,7 +17,7 @@ uint32_t eax;
 E_100dbda0:
     *out_edx = in_edx;
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)))(0u);   /* kernel32.dll!ExitThread */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)), 0x10u, 0u, 0u, 0u, 1u, 0u);   /* kernel32.dll!ExitThread */
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

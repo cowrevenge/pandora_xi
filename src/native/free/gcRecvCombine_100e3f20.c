@@ -38,7 +38,7 @@ E_100e3f3f:
         *out_eax = eax;
         *out_edx = arg3;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, arg3);
+        t1 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg3));
         t2 = in_ecx;
         t3 = machine_edx;
         eax = t1;
@@ -48,7 +48,7 @@ E_100e3f3f:
 E_100e3f49:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+    t4 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105948), (uint32_t)(t4));
     t5 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(XI_PTR(unsigned char *, t5) + (105940), (uint32_t)(4u));

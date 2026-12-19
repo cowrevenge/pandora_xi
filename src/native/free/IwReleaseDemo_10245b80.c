@@ -12,7 +12,7 @@ void IwReleaseDemo(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *
 
     (ThreadPool_Shutdown(XI_CAST(unsigned char *, in_ecx), in_edx, &pnx_callee_eax), 0u);
       if (((XI_GLOBAL(uint32_t, 0x106690a4u)) != 0) && ((XI_GLOBAL(uint32_t, 0x10669098u)) != (uint32_t)0x0)) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10669098u)) + (0))) + (24))))(1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10669098u)) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 1u, 1u);
         XI_GLOBAL(uint32_t, 0x10669098u) = (uint32_t)((uint32_t)0x0);
 ;
       }

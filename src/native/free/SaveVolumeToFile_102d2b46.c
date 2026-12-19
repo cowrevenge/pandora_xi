@@ -136,7 +136,7 @@ L_102d2ba5: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102dd10cu)(arg1, arg2, arg6);
+    t10 = pnx_gcall(0x102dd10cu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg6));
     t11 = (*out_edx);
     if ((int32_t)t10 < 0)
     {

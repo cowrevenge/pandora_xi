@@ -140,7 +140,7 @@ L_1012cbb1: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            t15 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(ecx);
+            t15 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
             t16 = (*out_ecx);
             t17 = (*out_edx);
             eax = t15;

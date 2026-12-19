@@ -39,7 +39,7 @@ E_101bcc30:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329324u))))(0u, 0x1037ca70u);   /* user32.dll!FindWindowA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329324u))), 0x10u, 0u, 0u, 0u, 2u, 0u, 0x1037ca70u);   /* user32.dll!FindWindowA */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -82,7 +82,7 @@ E_101bcc83:
 L_101bcc8a: ;
 E_101bcc8a:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290fcu)))(eax);   /* kernel32.dll!ResumeThread */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290fcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* kernel32.dll!ResumeThread */
 E_101bcc91:
     *out_esi = in_esi;
     return 0u;

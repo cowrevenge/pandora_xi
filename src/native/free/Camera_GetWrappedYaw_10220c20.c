@@ -65,7 +65,7 @@ E_10220c32:
 E_10220c37:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x1001e4d0u)();
+        t6 = pnx_gcall(0x1001e4d0u, 0x0u, 0u, 0u, 0u, 0u);
         d7 = xi_fpop(pnx_st, pnx_top);
         eax = t6;
         x0 = d7;

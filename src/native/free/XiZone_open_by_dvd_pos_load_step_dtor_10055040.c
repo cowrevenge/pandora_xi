@@ -65,7 +65,7 @@ E_1005504b:
         t6 = (*out_ecx);
         t7 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(edi));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(edi);
+        pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
         xi_st32(self + (20), (uint32_t)(0u));
     }
 E_10055073:

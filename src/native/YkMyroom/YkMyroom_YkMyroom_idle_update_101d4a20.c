@@ -143,7 +143,7 @@ E_101d4a56:
 E_101d4a5d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x101d5580u)();
+    pnx_gcall(0x101d5580u, 0x0u, 0u, 0u, 0u, 0u);
     t7 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0)) != 0x60u) goto L_101d4b95;
     ecx = (XI_GLOBAL(uint32_t, 0x10456a28u));
@@ -310,7 +310,7 @@ E_101d4b6a:
     t43 = (YkMyroom_YkMyroom_update_actor_visibility(0u, XI_PTRP(struct YkMyroom *, self), in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t44 = (*out_edx);
     *out_edx = t44;
-    t45 = ((uint32_t (*)(void))(uintptr_t)0x101d4d90u)();
+    t45 = pnx_gcall(0x101d4d90u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u);
     t46 = (*out_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;

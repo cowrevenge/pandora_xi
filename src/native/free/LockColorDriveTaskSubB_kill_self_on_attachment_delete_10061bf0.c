@@ -32,7 +32,7 @@ E_10061bf7:
         *out_edx = in_edx;
         t1 = xi_ld32(self + (-52));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), 1u));
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u)), 1u));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

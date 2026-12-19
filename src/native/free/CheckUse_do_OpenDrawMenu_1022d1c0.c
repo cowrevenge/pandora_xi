@@ -56,7 +56,7 @@ E_1022d1c0:
     t10 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t8, in_ebp, in_ebx, 0x10621838u, in_edi, (*out_edx), in_esi, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, t8, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10667a70u)) + (0));
     t11 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10667a70u)) + (0));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (76))))((XI_GLOBAL(uint32_t, 0x10667a70u)));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (76))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10667a70u))));
     t12 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a6cu))) + (8)) != 0u)
     {

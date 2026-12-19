@@ -14,7 +14,7 @@ void CBaseRenderer_EndFlush(uint32_t param_1, uint32_t *out_eax, uint32_t *out_e
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (80)) != 0) {
         CRendererPosPassThru_ResetMediaTime(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       }
-      ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (40))))(1u);
+      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (40))), 0x10u, 0u, 0u, 0u, 1u, 1u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

@@ -15,8 +15,8 @@ void script_file_stack_push_wrapper(uint32_t param_1, uint32_t param_2, uint32_t
         xi_st8(XI_PTR(unsigned char *, pcVar2 + 1u * (uint32_t)((param_1 + 300) - (int)param_2)), (uint8_t)(cVar1));
         pcVar2 = pcVar2 + 1;
       } while (cVar1 != '\0');
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x10064cb0u)(param_2);
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x100647c0u)(param_2);
+      pnx_gcall(0x10064cb0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
+      pnx_gcall(0x100647c0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
       return;
 /* COW_LIFTED END */
 }

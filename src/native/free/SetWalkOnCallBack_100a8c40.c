@@ -14,7 +14,7 @@ XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047D600u), 0u, 0u, 0u, &pnx_c
     }
 
     *out_edx = xi_ld32(XI_PTR(unsigned char *, in_eax) + (0));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_edx)) + (828))))(in_eax, 1u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_edx)) + (828))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_eax), 1u);
 
     return in_eax;
     return 0u;

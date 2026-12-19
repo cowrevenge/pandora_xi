@@ -59,7 +59,7 @@ E_100f4270:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291e4u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u));   /* kernel32.dll!GetFileAttributesA */
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291e4u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u)));   /* kernel32.dll!GetFileAttributesA */
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0xffffffffu)
@@ -82,7 +82,7 @@ E_100f4287:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291e0u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u), t5);   /* kernel32.dll!SetFileAttributesA */
+            t6 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291e0u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u)), (uint32_t)(uintptr_t)(t5));   /* kernel32.dll!SetFileAttributesA */
             t7 = (*out_ecx);
             t8 = (*out_edx);
             eax = t6;
@@ -92,7 +92,7 @@ E_100f4287:
     }
 E_100f4291:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329124u)))((uint32_t)(uintptr_t)(self + 0xe48u));   /* kernel32.dll!DeleteFileA */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329124u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0xe48u)));   /* kernel32.dll!DeleteFileA */
     *out_esi = in_esi;
     return 0x17u;
 L_100f42a1: ;

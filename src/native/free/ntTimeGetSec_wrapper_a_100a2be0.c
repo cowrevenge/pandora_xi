@@ -28,7 +28,7 @@ L_100a2c02: ;
     return 0u;
 L_100a2c0e: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100dc080u)();
+    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(t1));
     xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(arg3));
     eax = esi;

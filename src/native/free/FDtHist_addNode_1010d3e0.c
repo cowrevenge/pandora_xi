@@ -128,7 +128,7 @@ L_1010d45b: ;
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(edi);
+    pnx_gcall(0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
     t7 = (*out_edx);
     xi_st16(self + (42), (uint16_t)((uint16_t)(xi_ld16(self + (42)) - 1u)));
     edx = t7;

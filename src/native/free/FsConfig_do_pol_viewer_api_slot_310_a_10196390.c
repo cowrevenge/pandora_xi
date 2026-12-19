@@ -66,7 +66,7 @@ E_101963b4:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103100a7u)(0xfffffffeu, 0xfffffffeu, 0xfffffffeu, 0xfffffffeu, eax, 0xfffffffeu);
+    t4 = pnx_gcall(0x103100a7u, 0x0u, 0u, 0u, 0u, 6u, 0xfffffffeu, 0xfffffffeu, 0xfffffffeu, 0xfffffffeu, (uint32_t)(uintptr_t)(eax), 0xfffffffeu);
     t5 = (*out_edx);
     t6 = xi_ld32(self + (16));
     xi_st32(self + (8), (uint32_t)(t4));
@@ -94,7 +94,7 @@ E_101963ed:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10196470u)(eax);
+        t10 = pnx_gcall(0x10196470u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
         t11 = (*out_edx);
         if ((int32_t)t10 < 0)
         {

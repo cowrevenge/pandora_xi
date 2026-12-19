@@ -201,7 +201,7 @@ E_1012035f:
                                 *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
                                 t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
                                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-                                t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(t12, t13, 0x10u, xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)));
+                                t14 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t13), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))));
                                 t15 = (*out_edx);
                                 if (t14 == 0u)
                                 {

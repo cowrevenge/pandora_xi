@@ -29,7 +29,7 @@ L_100e6b35: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e7b20u)(esi, t2);
+    t3 = pnx_gcall(0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(t2));
     t4 = (*out_edx);
     if ((int32_t)t3 < 0)
     {

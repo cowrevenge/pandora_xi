@@ -11,7 +11,7 @@ void call_timeSetEvent(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_
     default: break;
     }
 E_10266b20:
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329408u)))(arg1, arg2, arg3, arg4, arg5);   /* winmm.dll!timeSetEvent */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329408u)), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5));   /* winmm.dll!timeSetEvent */
 E_10266b3f:
     return;
 }

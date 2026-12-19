@@ -98,7 +98,7 @@ E_101ca477:
     xi_st8(XI_PTR(unsigned char *, ebp + esi), (uint8_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)((uint32_t)(int16_t)arg1, t6, edi, 0u, arg7, in_ebx, in_edi, in_esi, in_ebp, loc_8, loc_4);
+    pnx_gcall(0x10129f00u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)arg1), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(edi), 0u, (uint32_t)(uintptr_t)(arg7), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(loc_4));
     t7 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, ebp + esi), (uint8_t)(arg_0x8));
     t8 = t6 + (uint32_t)(int16_t)arg4;

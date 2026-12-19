@@ -20,7 +20,7 @@ uint32_t edx;
 E_1030ba19:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (40));
     *out_edx = in_edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (36))))((uint32_t)(uintptr_t)(self), t1, arg1);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (36))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg1));
     t2 = machine_edx;
     edx = t2;
     loc_8 = t1;

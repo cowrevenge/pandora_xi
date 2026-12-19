@@ -20,7 +20,7 @@ if (param == 0u)
     /* Preserve the original tail-jump semantics: the callee sees the current
        guest stack and registers, with eax set to the argument. */
     *out_eax = param;
-    ((uint32_t (*)(void))(uintptr_t)(target))();
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
 
     /* The tail-jumped callee's final eax/edx are what the caller observes. */
     return (*out_eax);

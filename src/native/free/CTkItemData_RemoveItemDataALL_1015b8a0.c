@@ -99,7 +99,7 @@ E_1015b8d5:
             *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             t7 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))))(ecx, 1u);
+            t8 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
             t9 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (5388), (uint32_t)(0u));
             eax = t8;

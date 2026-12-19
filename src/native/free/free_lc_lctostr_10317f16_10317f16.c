@@ -15,7 +15,7 @@ uint32_t ecx;
     uint32_t t2;
     uint32_t t3;
     *out_edx = in_edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10317500u)(arg1, arg2, in_esi);
+    pnx_gcall(0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_esi));
     t1 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (64)) == 0u)
     {

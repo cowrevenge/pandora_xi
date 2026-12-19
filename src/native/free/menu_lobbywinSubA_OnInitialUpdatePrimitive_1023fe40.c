@@ -201,7 +201,7 @@ L_1023fef9: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     t37 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t37) + (40))))((XI_GLOBAL(uint32_t, 0x10662d40u)), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t37) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662d40u))), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
     t38 = (*out_edx);
     t39 = xi_ld32(self + (8));
     t40 = xi_ld32(pnx_sp0 + (-36));

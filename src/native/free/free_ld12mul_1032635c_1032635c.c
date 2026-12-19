@@ -283,7 +283,7 @@ E_10326438:
         *out_ecx = loc_8 - 4u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-48)));
-        t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325e41u)(t17, t16, loc_8 - 4u, loc_34);
+        t18 = pnx_gcall(0x10325e41u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(loc_8 - 4u), (uint32_t)(uintptr_t)(loc_34));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         eax = t18;

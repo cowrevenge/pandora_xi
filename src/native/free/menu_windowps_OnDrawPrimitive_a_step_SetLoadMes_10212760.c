@@ -76,7 +76,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         break;
       case 5:
         if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (288)) == '\x01') {
-          ((uint32_t (*)(void))(uintptr_t)0x10216240u)();
+          pnx_gcall(0x10216240u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
         }
         else {
           iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slot_a28_wrapper(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
@@ -130,7 +130,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         goto L_10212998;
       case 10:
         if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (288)) == '\x01') {
-          ((uint32_t (*)(void))(uintptr_t)0x10216240u)();
+          pnx_gcall(0x10216240u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
         }
         else {
           iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebp, in_ebx, in_edi, in_esi, in_sf, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);

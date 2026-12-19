@@ -12,7 +12,7 @@ if (arg2 != 0u) goto L_10265b10;
 L_10265b10: ;
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), arg1);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1));
     return 0u;
     return 0u;
 }

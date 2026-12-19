@@ -32,7 +32,7 @@ L_1031dd4a: ;
     t3 = machine_edx;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103147f1u)(t1);
+    t4 = pnx_gcall(0x103147f1u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
     t5 = machine_edx;
     if (t4 != 0u)
     {

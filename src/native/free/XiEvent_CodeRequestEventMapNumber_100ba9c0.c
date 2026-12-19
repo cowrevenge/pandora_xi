@@ -79,7 +79,7 @@ E_100baa26:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0xebu, 0u, 0u);
+    t3 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xebu, 0u, 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u) goto L_100ba9ff;
@@ -89,7 +89,7 @@ E_100baa26:
 E_100baa3b:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(eax, 4u, 0u);
+    t6 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 4u, 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));
     XI_GLOBAL(uint8_t, 0x104804c0u) = (uint8_t)(1u);
 ;

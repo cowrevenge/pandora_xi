@@ -27,7 +27,7 @@ void ZoneSetUp_wraps_send_0x118_unity_toggle(unsigned char *self, uint32_t ecx, 
        Last pushed is 0xb2, so source-order arguments are (0xb2, ecx).
        The callee ends in a bare ret, so the caller pops the arguments.
     */
-    r1 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193850u)(0xB2u, (uint32_t)(uintptr_t)(self))));
+    r1 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_gcall(0x10193850u, 0x0u, 0u, 0u, 0u, 2u, 0xB2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)))));
     /* After the bare ret, esp is again (uint32_t)(uintptr_t)(pnx_sp0 + (-8)).
        mov byte ptr [esp + 4], al
        mov eax, dword ptr [esp + 4]

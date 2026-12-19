@@ -63,7 +63,7 @@ E_102164db:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10310a26u)();
+    t9 = pnx_gcall(0x10310a26u, 0x0u, 0u, 0u, 0u, 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 != 0u)

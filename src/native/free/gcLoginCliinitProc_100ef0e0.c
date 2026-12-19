@@ -95,7 +95,7 @@ E_100ef161:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, edx);
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;

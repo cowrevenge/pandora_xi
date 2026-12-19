@@ -150,7 +150,7 @@ L_10238705: ;
 E_10238705:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10236390u)(arg4);
+    pnx_gcall(0x10236390u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
     t12 = (*out_ecx);
     ecx = t12;
     goto L_102386dd;
@@ -158,7 +158,7 @@ L_1023870d: ;
 E_1023870d:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10235e00u)(arg4);
+    pnx_gcall(0x10235e00u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
     t11 = (*out_ecx);
     ecx = t11;
     goto L_102386dd;

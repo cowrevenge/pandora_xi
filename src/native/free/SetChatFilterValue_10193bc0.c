@@ -29,7 +29,7 @@ E_10193bcd:
     t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (8))))(ecx, arg1, arg2, t1);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (8))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t1));
     t2 = in_ecx;
     t3 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)

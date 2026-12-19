@@ -40,7 +40,7 @@ void YkWndMapMain_do_world_to_map_pos(unsigned char *self, uint32_t arg_0x4, uin
     const uint32_t arg1_before = arg_0x8;
     const uint32_t self_field = xi_ld32(self + (252));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f7570u)((uint32_t)(uintptr_t)(self_field), (uint32_t)(uintptr_t)(a1_addr), (uint32_t)(uintptr_t)(a2_addr), arg1_before, arg2_before);
+    pnx_gcall(0x101f7570u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self_field)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a1_addr)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a2_addr)), (uint32_t)(uintptr_t)(arg1_before), (uint32_t)(uintptr_t)(arg2_before));
 
     /*
      * After FUN_101f7570 returns, the original reloads the six stack arguments

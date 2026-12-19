@@ -19,7 +19,7 @@ uint32_t init_D3DXQuaternionRotationMatrix(uint32_t eax, uint32_t edx, uint32_t 
        Use rt_call_indirect so the target sees the current guest stack/registers and
        its own return convention governs the final return. */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc470u));
-    ((uint32_t (*)(void))(uintptr_t)(target))();
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
 
     /* eax and edx are compared; preserve exactly what the tail callee left there. */
     return in_eax;

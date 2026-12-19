@@ -56,7 +56,7 @@ E_102c3d85:
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (36))))(ecx, t4, t3);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (36))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
     *out_esi = in_esi;
     return 0u;

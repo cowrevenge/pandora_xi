@@ -59,7 +59,7 @@ E_10195810:
 E_10195829:
     *out_eax = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10310b70u)();
+    t1 = pnx_gcall(0x10310b70u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t1;
 E_1019582e:
     if (eax == 0u) goto L_10195859;
@@ -101,7 +101,7 @@ E_10195863:
 E_10195875:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10310b7bu)();
+    t2 = pnx_gcall(0x10310b7bu, 0x0u, 0u, 0u, 0u, 0u);
     eax = t2;
 E_1019587a:
     if (eax == 0u) goto L_1019589f;

@@ -34,7 +34,7 @@ E_102ef240:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self), arg1, arg2));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2)));
         t2 = machine_edx;
         eax = t1;
         edx = t2;
@@ -45,6 +45,6 @@ E_102ef249:
     *out_esi = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103161a8u)(arg1, 1u);
+    pnx_gcall(0x103161a8u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 1u);
     XI_TRAP(0x102ef24cu, "no way on");
 }

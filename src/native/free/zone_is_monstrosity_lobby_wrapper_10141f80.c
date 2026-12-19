@@ -10,7 +10,7 @@ void zone_is_monstrosity_lobby_wrapper(uint32_t param_1, uint32_t *out_eax, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint32_t uVar2;
-    uVar2 = ((uint32_t (*)(void))(uintptr_t)0x10141c40u)();
+    uVar2 = pnx_gcall(0x10141c40u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       if ((uVar2 & 0xff) == param_1) {
         *out_eax = (uint32_t)(-0x7faf6fb0); return;
       }

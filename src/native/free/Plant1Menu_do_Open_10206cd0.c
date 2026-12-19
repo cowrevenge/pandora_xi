@@ -43,7 +43,7 @@ E_10206cd0:
 E_10206cd8:
         *out_edx = arg1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10664424u)) + (0))) + (88))))((XI_GLOBAL(uint32_t, 0x10664424u)), arg1);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10664424u)) + (0))) + (88))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10664424u))), (uint32_t)(uintptr_t)(arg1));
         t1 = (*out_edx);
         *out_eax = (XI_GLOBAL(uint32_t, 0x10664424u));
         t2 = (XI_GLOBAL(uint32_t, 0x10664424u));

@@ -170,7 +170,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t39 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10285fb0u)(t38, arg2);
+    t39 = pnx_gcall(0x10285fb0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t38), (uint32_t)(uintptr_t)(arg2));
     t40 = (*out_ecx);
     t41 = (*out_edx);
     *out_ecx = t40;

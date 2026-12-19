@@ -28,7 +28,7 @@ uint32_t free_startTwoArgErrorHandling_1031b120(uint32_t eax, uint32_t ebp, uint
     *out_ebp = ebp_val;
     *out_eax = arg6;
 
-    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031b140u)(arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg5, arg6);
+    uint32_t result = pnx_gcall(0x1031b140u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6));
 
     return result;
     return 0u;

@@ -25,7 +25,7 @@ E_10016f49:
             eax = (XI_GLOBAL(uint32_t, 0x10456a40u));
 E_10016f52:
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self), 1u);
+            pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u);
         }
     }
 E_10016f57:

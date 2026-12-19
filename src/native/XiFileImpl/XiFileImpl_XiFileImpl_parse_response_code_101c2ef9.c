@@ -139,7 +139,7 @@ E_101c2f46:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
     xi_st32(pnx_sp0 + (1236), xi_ld32(pnx_sp0 + (-12)));
 
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329120u)))(t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)));   /* kernel32.dll!FindNextFileA */
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329120u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));   /* kernel32.dll!FindNextFileA */
     t6 = in_edx;
     eax = t5;
     edx = t6;
@@ -159,7 +159,7 @@ E_101c2f5a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1236), xi_ld32(pnx_sp0 + (-12)));
 
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032911cu)))(t7);   /* kernel32.dll!FindClose */
+    t8 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032911cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t7));   /* kernel32.dll!FindClose */
     t9 = in_edx;
     eax = t8;
     edx = t9;

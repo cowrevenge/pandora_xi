@@ -174,7 +174,7 @@ L_1029209d: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292000u)(esi, in_edi, in_esi);
+    t21 = pnx_gcall(0x10292000u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (112)) != 0u)

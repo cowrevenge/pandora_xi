@@ -11,7 +11,7 @@ const uint32_t target = (XI_GLOBAL(uint32_t, 0x1032930cu));
        10266804: push eax
        10266805: call dword ptr [0x1032930c]
     */
-    const uint32_t bstr = ((uint32_t (*)(uint32_t))(uintptr_t)target)(olechar);
+    const uint32_t bstr = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(olechar));
 
     /*
        1026680b: mov ecx, dword ptr [esp + 4]

@@ -16,7 +16,7 @@ void send_0x03A_item_stack(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ec
         iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 58u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 58u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (iVar1 != 0) {
           xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1));
-          ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar1, 8, 0);
+          pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104dfd98u))), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 8u, 0u);
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }
       }

@@ -35,7 +35,7 @@ E_1000e03f:
     *out_eax = t1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(ebx))(ecx, arg1, t1);
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0u) goto L_1000e05a;

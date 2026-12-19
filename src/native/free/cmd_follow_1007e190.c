@@ -64,7 +64,7 @@ L_1007e1a9: ;
     t7 = (*out_edx);
     *out_edx = t7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007e220u)(t5, t3, 1u);
+    t8 = pnx_gcall(0x1007e220u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t3), 1u);
     t9 = (*out_edx);
     if (t8 == 0u)
     {

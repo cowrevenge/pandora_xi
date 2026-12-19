@@ -49,7 +49,7 @@ L_10317871: ;
     t2 = arg_0x4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(void))(uintptr_t)(arg4))();
+    pnx_gcall((uint32_t)(uintptr_t)(arg4), 0x10u, 0u, 0u, 0u, 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     arg_0x4 = (uint32_t)(arg2 + t2);

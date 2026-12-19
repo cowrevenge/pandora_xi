@@ -201,7 +201,7 @@ E_100e4eee:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t23, ebx, t23);
+    t24 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t23));
     t25 = (*out_edx);
     eax = t24;
     edx = t25;

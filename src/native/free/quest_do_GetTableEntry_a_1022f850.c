@@ -26,7 +26,7 @@ uint32_t t1;
     *out_eax = arg3;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, arg2 + 0x190u);
+    t4 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, (uint32_t)(uintptr_t)(arg2 + 0x190u));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
     menu_button_draw_text_shadow(XI_CAST(unsigned char *, arg1), 0x10u, 0u, t4, arg3, 0u);

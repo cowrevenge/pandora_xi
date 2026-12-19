@@ -94,7 +94,7 @@ E_101e5d9f:
     *out_eax = (eax & 0xffffff00u) | t7;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 7u);
+    t8 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 7u);
     t9 = (*out_edx);
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));

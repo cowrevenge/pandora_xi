@@ -79,7 +79,7 @@ E_102c849f:
 E_102c84a1:
             t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (276));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(t8, arg3, arg4 * 3u, in_ebx, in_edi);
+            pnx_gcall(0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4 * 3u), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi));
 E_102c84b9:
             t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (276));
             xi_st32(XI_PTR(unsigned char *, arg2) + (16), (uint32_t)(t9));

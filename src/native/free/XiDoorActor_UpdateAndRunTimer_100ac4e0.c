@@ -111,7 +111,7 @@ E_100ac585:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t17 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(ecx);
+                t17 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
                 t18 = (*out_edx);
                 eax = t17;
                 edx = t18;

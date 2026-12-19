@@ -43,7 +43,7 @@ E_1001682b:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-28)));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293d8u)))(eax);   /* user32.dll!DestroyWindow */
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293d8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* user32.dll!DestroyWindow */
         t1 = (*out_edx);
         edx = t1;
     }
@@ -57,7 +57,7 @@ E_10016832:
     *out_ecx = t3;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
 
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293dcu)))(t3, t2);   /* user32.dll!UnregisterClassA */
+    t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293dcu)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));   /* user32.dll!UnregisterClassA */
     t5 = (*out_ecx);
     eax = t4;
     ecx = t5;
@@ -73,7 +73,7 @@ E_10016849:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
 
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(esi))(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), 0u, 0u, 0u, 1u);
+    t6 = pnx_gcall((uint32_t)(uintptr_t)(esi), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), 0u, 0u, 0u, 1u);
     t7 = (*out_ecx);
     eax = t6;
     ecx = t7;

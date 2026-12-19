@@ -42,7 +42,7 @@ E_102a874c:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(arg4))(ebx, arg3);
+            t1 = pnx_gcall((uint32_t)(uintptr_t)(arg4), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(arg3));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             if ((int32_t)(edi - arg3) > 0)

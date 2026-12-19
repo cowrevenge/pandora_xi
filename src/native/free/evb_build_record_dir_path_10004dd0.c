@@ -11,7 +11,7 @@ const unsigned char *buf = pnx_sp0 - (260);
     uint32_t obj = (XI_GLOBAL(uint32_t, 0x103d3cb8u));
     if (xi_ld32(XI_PTR(unsigned char *, obj) + (32)) == 1u)
     {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)))(0x104u, (uint32_t)(uintptr_t)(buf));
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)), 0x10u, 0u, 0u, 0u, 2u, 0x104u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(buf)));
     }
     else
     {

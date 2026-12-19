@@ -6,6 +6,6 @@ void FsThread_exitSelf()
 {
 ;
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)))(0x1234u);   /* kernel32.dll!ExitThread */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)), 0x10u, 0u, 0u, 0u, 1u, 0x1234u);   /* kernel32.dll!ExitThread */
     XI_TRAP(0x101b94a5u, "no way on");
 }

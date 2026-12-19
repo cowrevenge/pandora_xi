@@ -102,7 +102,7 @@ E_100fe2b2:
     *out_eax = loc_4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(arg6))(loc_4);
+    t5 = pnx_gcall((uint32_t)(uintptr_t)(arg6), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(loc_4));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t5));

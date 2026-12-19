@@ -8,7 +8,7 @@ void atrac3_dec_select_cpu_routines(uint32_t *param_1, uint32_t in_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = ((uint32_t (*)(void))(uintptr_t)0x102cd4b0u)();
+    uVar1 = pnx_gcall(0x102cd4b0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       if ((uVar1 & 0x400) == 0) {
         *(uint32_t *)((char *)(param_1) + 14032u) = (uint32_t)(0x102cea40u);
 ;

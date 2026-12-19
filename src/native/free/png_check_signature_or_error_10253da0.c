@@ -97,7 +97,7 @@ E_10253df8:
     *out_esi = esi;
     xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-132)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103161a8u)(esi, 1u);
+    pnx_gcall(0x103161a8u, 0x6u, 0u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(esi), 1u);
     XI_TRAP(0x10253dfbu, "no way on");
     return 0;
 L_10253e00: ;

@@ -137,7 +137,7 @@ uint32_t eax;
     *out_eax = t30;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t31 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10087990u)(t30, t29, t28, t27, t26, in_esi);
+    t31 = pnx_gcall(0x10087990u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t30), (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(t28), (uint32_t)(uintptr_t)(t27), (uint32_t)(uintptr_t)(t26), (uint32_t)(uintptr_t)(in_esi));
     t32 = (*out_edx);
     *out_edx = t32;
     return (t31 & 0xffffff00u) | 1u;

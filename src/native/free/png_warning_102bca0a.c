@@ -86,7 +86,7 @@ E_102bca38:
         *out_edx = arg1;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)(esi))(arg2);
+        pnx_gcall((uint32_t)(uintptr_t)(esi), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2));
         t4 = (*out_edx);
         edx = t4;
 E_102bca3a: ;

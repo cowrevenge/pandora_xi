@@ -5,6 +5,6 @@
 uint32_t XiFileManager_getAnyFileStat(unsigned char *self)
 {
 const uint32_t new_self = xi_ld32(self + (4));
-    return ((uint32_t (*)(void))(uintptr_t)0x101c25d0u)();
+    return pnx_gcall(0x101c25d0u, 0x0u, 0u, 0u, 0u, 0u);
     return 0u;
 }

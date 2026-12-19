@@ -5,7 +5,7 @@
 uint32_t free_FrameUnwindToState_fragment_1032136f(uint32_t in_eax, uint32_t in_ebp)
 {
 uint32_t param = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-20));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x103213a6u)(param);
+    pnx_gcall(0x103213a6u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
     return in_eax;
     return 0u;
 }

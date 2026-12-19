@@ -538,7 +538,7 @@ E_1002f241:
     t10 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     t11 = (XI_GLOBAL(uint32_t, 0x1045b618u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-112)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (28))))(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
+    t12 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (28))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
     t13 = (*out_edx);
     (Model_SkinVerticesCpu_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045b774u))), t13, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = in_ebx;

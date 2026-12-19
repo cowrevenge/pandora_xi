@@ -9,7 +9,7 @@ void FsTextBuffer_ctor(uint32_t param_1, uint32_t param_2, uint32_t *out_ecx, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 == 0) {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)(param_2, 1);
+        pnx_gcall(0x10080dc0u, 0x7u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, (uint32_t)(uintptr_t)(param_2), 1u);
       }
       return;
 /* COW_LIFTED END */

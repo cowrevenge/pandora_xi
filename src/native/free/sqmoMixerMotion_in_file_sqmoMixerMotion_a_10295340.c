@@ -188,7 +188,7 @@ E_102953b5:
     t4 = xi_ld32(XI_PTR(unsigned char *, edi) + (32));
     xi_st32(pnx_sp0 + (-248), xi_ld32(pnx_sp0 + (-208)));
 
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x1028d990u)();
+    t5 = pnx_gcall(0x1028d990u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t5;
 E_102953c1:
     xi_st32(pnx_sp0 + (-180), (uint32_t)(eax));
@@ -239,7 +239,7 @@ E_102953f2:
     *out_eax = ebp * 4u;
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-208)));
 
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x1028d990u)();
+    t8 = pnx_gcall(0x1028d990u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t8;
 E_10295408:
     t9 = xi_ld32(pnx_sp0 + (-184));

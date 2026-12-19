@@ -11,7 +11,7 @@ const uint32_t ecx = xi_ld32(self + (12));
     }
     const uint32_t eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     const uint32_t target = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-    ((uint32_t (*)(void))(uintptr_t)(target))();
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
     return in_eax;
     return eax;
 }

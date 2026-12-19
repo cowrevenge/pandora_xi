@@ -155,7 +155,7 @@ E_10134279:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xe0u);
+    t22 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xe0u);
     t23 = (*out_edx);
     *out_ebx = in_ebx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));

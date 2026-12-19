@@ -8,7 +8,7 @@ void D3DX_merged_1v_upsample(uint32_t param_1, uint32_t param_2, uint32_t *param
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_ecx)) + (12))))(param_1, param_2, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_3) + 0u))), (uint32_t)(uintptr_t)(param_5 + (*(uint32_t *)((char *)(param_6) + 0u)) * 4));
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_ecx)) + (12))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_3) + 0u)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(param_5 + (*(uint32_t *)((char *)(param_6) + 0u)) * 4)));
       *(uint32_t *)((char *)(param_6) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_6) + 0u)) + 1);
 ;
       *(uint32_t *)((char *)(param_3) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_3) + 0u)) + 1);

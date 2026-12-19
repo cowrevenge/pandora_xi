@@ -77,7 +77,7 @@ uint32_t eax;
         *out_edx = edx;
         t5 = (self->field_0x8);
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(t4, in_edi, in_esi);
+        t6 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         t7 = (*out_edx);
         if (t6 == 0u)
         {

@@ -10,7 +10,7 @@ void DmsgText_CallFreeData_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t i
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 != 0) {
-        ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+        pnx_gcall(0x10257860u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)((*out_edx)), 0u);
         operator_delete(in_esi, in_eax);
       }
       return;

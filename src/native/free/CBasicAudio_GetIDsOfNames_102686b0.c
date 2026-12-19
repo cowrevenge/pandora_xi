@@ -15,7 +15,7 @@ const uint32_t adj0 = arg0 + 0x10u;
      * The target ends with ret 24, i.e. it pops six stack words.
      * Pass the modified first two arguments and the remaining original arguments.
      */
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10266CD0u)(adj0, adj1, arg2, arg3, arg4, arg5);
+    pnx_gcall(0x10266CD0u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(adj0), (uint32_t)(uintptr_t)(adj1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5));
 
     /*
      * The tail-called target's final eax and edx are what the caller observes.

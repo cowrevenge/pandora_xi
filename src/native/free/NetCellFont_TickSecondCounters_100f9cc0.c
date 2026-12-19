@@ -36,7 +36,7 @@ L_100f9ccc: ;
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x104e0af0u));
     t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af0u))) + (396));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100dc060u)();
+    t5 = pnx_gcall(0x100dc060u, 0x0u, 0u, 0u, 0u, 0u);
     t6 = machine_edx;
     q7 = (uint64_t)cow_mulu(0x10624dd3u, t5);
     if (t4 == cow_qhi(q7) >> 6u)
@@ -51,7 +51,7 @@ L_100f9ccc: ;
         xi_st32(XI_PTR(unsigned char *, t8) + (400), (uint32_t)(esi));
         *out_edx = t8;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x100dc060u)();
+        t9 = pnx_gcall(0x100dc060u, 0x0u, 0u, 0u, 0u, 0u);
         t10 = machine_edx;
         q11 = (uint64_t)cow_mulu(0x10624dd3u, t9);
         t12 = cow_qhi(q11) >> 6u;

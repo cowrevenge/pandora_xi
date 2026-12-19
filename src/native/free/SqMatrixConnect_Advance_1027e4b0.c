@@ -110,7 +110,7 @@ E_1027e540:
 E_1027e559:
                 t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (100));
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t17, arg1, t17);
+                pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t17));
                 t18 = (*out_ecx);
                 ecx = t18;
             }
@@ -118,7 +118,7 @@ L_1027e563: ;
 E_1027e563:
             t19 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027ddb0u)(t19, arg2);
+            pnx_gcall(0x1027ddb0u, 0x7u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg2), 2u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(arg2));
         }
     }
 E_1027e574:

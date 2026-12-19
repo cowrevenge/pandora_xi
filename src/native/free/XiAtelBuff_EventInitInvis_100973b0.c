@@ -12,7 +12,7 @@ void XiAtelBuff_EventInitInvis(uint32_t param_1, uint32_t in_eax, uint32_t *out_
     if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (288)) & 0x200) != 0) {
         iVar1 = menu_fulllog_fn_101cc4f0();
         if ((iVar1 != 0) && ((((XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u))) & 0x200) == 0)) {
-          ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (160))) + (0))) + (48))))(2155905152u);
+          pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (160))) + (0))) + (48))), 0x10u, 0u, 0u, 0u, 1u, 2155905152u);
         }
       }
       return;

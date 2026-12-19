@@ -9,7 +9,7 @@ void YmFreeMem_thunk_1002c8b0_wrapper(uint32_t in_eax, uint32_t *out_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x1047cf7cu)) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_eax);
+        pnx_gcall(0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1047cf7cu))), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_eax));
         XI_GLOBAL(uint32_t, 0x1047cf7cu) = (uint32_t)(0);
 ;
       }

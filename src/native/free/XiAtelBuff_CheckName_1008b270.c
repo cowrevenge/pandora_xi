@@ -16,7 +16,7 @@ uint32_t edx;
         goto L_1008b29b;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1008b2b0u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), arg2));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall(0x1008b2b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu)), (uint32_t)(uintptr_t)(arg2)));
     t2 = machine_edx;
     if ((uint8_t)t1 != 1u)
     {

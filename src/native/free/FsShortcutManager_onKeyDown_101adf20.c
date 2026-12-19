@@ -70,7 +70,7 @@ E_101adf54:
         *out_eax = arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(arg1))((uint32_t)(uintptr_t)(self)));
+    t8 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(arg1), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if (t8 == 0xffffffffu) goto L_101adf82;
@@ -97,7 +97,7 @@ E_101adf89:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(self + (260)));
     t14 = xi_ld8(self + (260));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(self + (8))))(t13);
+    t15 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t13));
     *out_esi = in_esi;
     return t15;
 L_101adfa7: ;

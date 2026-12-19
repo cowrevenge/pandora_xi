@@ -104,7 +104,7 @@ L_100bb22e: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(edx));
     *out_esi = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aec70u)(edx, xi_ld32(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-16)));
+    t13 = pnx_gcall(0x100aec70u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))));
     if ((uint8_t)t13 == 1u) goto L_100bb2ad;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));

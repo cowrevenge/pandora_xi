@@ -70,7 +70,7 @@ E_102b68e3:
         t2 = (*out_ecx);
         t3 = (*out_edx);
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-36)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(5u, ebp, ebx);
+        pnx_gcall(0x1028a820u, 0x0u, 0u, 0u, 0u, 3u, 5u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(ebx));
         if ((int32_t)(esi + 1u) <= (int32_t)arg4)
         {
             ebx = ebx + 4u;

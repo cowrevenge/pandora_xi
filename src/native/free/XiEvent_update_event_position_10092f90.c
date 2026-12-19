@@ -275,7 +275,7 @@ E_10093155:
             t28 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (0));
             t29 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608));
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-            t30 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (792))))(t27);
+            t30 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (792))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t27));
             t31 = (*out_ecx);
             t32 = (*out_edx);
             if (t30 == 0u)

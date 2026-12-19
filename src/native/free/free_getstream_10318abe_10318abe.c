@@ -159,13 +159,13 @@ E_10318b3e:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)))(eax + 0x20u);   /* kernel32.dll!InitializeCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax + 0x20u));   /* kernel32.dll!InitializeCriticalSection */
     t9 = (*out_ecx);
     t10 = (*out_edx);
     t11 = xi_ld32(XI_PTR(unsigned char *, esi + (XI_GLOBAL(uint32_t, 0x109f8414u)))) + 0x20u;
     *out_ecx = t9;
     *out_edx = t10;
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(t11);   /* kernel32.dll!EnterCriticalSection */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t11));   /* kernel32.dll!EnterCriticalSection */
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = (XI_GLOBAL(uint32_t, 0x109f8414u));

@@ -22,14 +22,14 @@ uint32_t free_snprintf_10313507(uint32_t sp0, uint32_t arg0, uint32_t arg1, uint
     xi_st32(XI_PTR(unsigned char *, local_14) + (0), (uint32_t)(0x42u));
     xi_st32(XI_PTR(unsigned char *, local_1c) + (0), (uint32_t)(arg1));
 
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10318c9eu)(local_20, arg2, arg3_addr);
+    const uint32_t result = pnx_gcall(0x10318c9eu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(local_20), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3_addr));
 
     const uint32_t dec_val = xi_ld32(XI_PTR(unsigned char *, local_1c) + (0)) - 1u;
     xi_st32(XI_PTR(unsigned char *, local_1c) + (0), (uint32_t)(dec_val));
 
     if ((int32_t)dec_val < 0)
     {
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10318b86u)(0u, local_20);
+        pnx_gcall(0x10318b86u, 0x0u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)(local_20));
     }
     else
     {

@@ -83,7 +83,7 @@ E_10323b36:
     t3 = (*out_edx);
     *out_ecx = arg1;
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032929cu)))(t2);   /* kernel32.dll!FlushFileBuffers */
+    t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032929cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));   /* kernel32.dll!FlushFileBuffers */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)
@@ -104,7 +104,7 @@ E_10323b48:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t7 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329168u)))();   /* kernel32.dll!GetLastError */
+        t7 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329168u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetLastError */
         t8 = (*out_ecx);
         t9 = (*out_edx);
         eax = t7;

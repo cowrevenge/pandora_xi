@@ -5,7 +5,7 @@
 uint32_t free_CIfmod_103138fa(uint32_t in_eax, uint32_t *out_edx)
 {
 *out_edx = 0x103cffe0u;
-    ((uint32_t (*)(void))(uintptr_t)0x1031dd70u)();
+    pnx_gcall(0x1031dd70u, 0x0u, 0u, 0u, 0u, 0u);
     return in_eax;
     return 0u;
 }

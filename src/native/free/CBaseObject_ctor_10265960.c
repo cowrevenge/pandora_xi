@@ -4,7 +4,7 @@
 
 uint32_t CBaseObject_ctor(unsigned char *self, uint32_t saved_esi, uint32_t *out_esi)
 {
-((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329198u))))(0x1067a2a0u);
+pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329198u))), 0x10u, 0u, 0u, 0u, 1u, 0x1067a2a0u);
 
     *out_esi = saved_esi;
     return (uint32_t)(uintptr_t)(self);

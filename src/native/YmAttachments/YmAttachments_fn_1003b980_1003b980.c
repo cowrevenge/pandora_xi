@@ -33,7 +33,7 @@ double d1;
     *out_edx = cow_f2bits(d7);
     t9 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-40)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (88))))((XI_GLOBAL(uint32_t, 0x1047cf7cu)), arg1, 0u, cow_f2bits(d7), cow_f2bits(d8));
+    t10 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (88))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1047cf7cu))), (uint32_t)(uintptr_t)(arg1), 0u, (uint32_t)(uintptr_t)(cow_f2bits(d7)), (uint32_t)(uintptr_t)(cow_f2bits(d8)));
     t11 = in_edx;
     d12 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (48)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (48), (float)((float)d12));

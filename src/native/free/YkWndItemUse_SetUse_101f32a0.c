@@ -165,7 +165,7 @@ E_101f334d:
         t24 = (*out_edx);
         *out_edx = t24;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 2u);
+        t25 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 2u);
         t26 = (*out_edx);
         *out_edx = t26;
         t27 = (XI_GLOBAL(uint32_t, 0x1057847cu));
@@ -175,7 +175,7 @@ E_101f334d:
         t30 = (*out_edx);
         *out_edx = t30;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 4u);
+        t31 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 4u);
         t32 = (*out_edx);
         *out_edx = t32;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));

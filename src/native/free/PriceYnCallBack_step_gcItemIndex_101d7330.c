@@ -56,7 +56,7 @@ L_101d735e: ;
     xi_st8(XI_PTR(unsigned char *, esi) + (11), (uint8_t)(arg4 == 0u));
     *out_eax = arg3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100df980u)(arg3, (uint8_t)arg1, (uint16_t)arg2, arg4, in_edi);
+    t6 = pnx_gcall(0x100df980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)((uint8_t)arg1), (uint32_t)(uintptr_t)((uint16_t)arg2), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(in_edi));
     return (t6 & 0xffffff00u) | 1u;
     return eax;
 }

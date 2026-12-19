@@ -40,7 +40,7 @@ E_1000f370:
     xi_st32(pnx_sp0 + (-4104), (uint32_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104));
     xi_st32(pnx_sp0 + (-4160), xi_ld32(pnx_sp0 + (-4108)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329014u)))(arg1, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104)), 0u, 0u, 0u, 0u);   /* advapi32.dll!RegQueryInfoKeyA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329014u)), 0x10u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)(arg1), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4104))), 0u, 0u, 0u, 0u);   /* advapi32.dll!RegQueryInfoKeyA */
     if (t1 == 0u) goto L_1000f3ba;
     loc_100c = in_esi;
 L_1000f3ae: ;
@@ -62,7 +62,7 @@ E_1000f3c3:
     xi_st32(pnx_sp0 + (-4100), (uint32_t)(0x1000u));
     *out_eax = 0u;
     xi_st32(pnx_sp0 + (4108), xi_ld32(pnx_sp0 + (-4108)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329010u)))(arg1, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4100)), 0u, 0u, 0u, 0u);   /* advapi32.dll!RegEnumValueA */
+    t2 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329010u)), 0x10u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4100))), 0u, 0u, 0u, 0u);   /* advapi32.dll!RegEnumValueA */
     if (t2 != 0u)
     {
         loc_100c = in_esi;

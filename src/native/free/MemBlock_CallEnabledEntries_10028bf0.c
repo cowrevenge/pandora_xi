@@ -17,7 +17,7 @@ L_10028bff: ;
         {
             eax = xi_ld32(XI_PTR(unsigned char *, esi) + (24)) >> 1u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (32))) + (4))))(esi + 0x20u, arg1);
+            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (32))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi + 0x20u), (uint32_t)(uintptr_t)(arg1));
         }
     }
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) != arg3)

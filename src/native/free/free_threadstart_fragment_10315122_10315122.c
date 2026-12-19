@@ -15,7 +15,7 @@ uint32_t eax = xi_ld32(XI_PTR(unsigned char *, ebp) + (4294967276));   /* [ebp -
     *out_ecx = ecx;
 
     /* Original pushes eax then ecx, so cdecl arguments are (ecx, eax). */
-    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1032069bu)(ecx, eax);
+    uint32_t result = pnx_gcall(0x1032069bu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
 
     /* Preserve edx exactly as left by the call. */
     *out_edx = (*out_edx);

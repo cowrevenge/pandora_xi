@@ -29,7 +29,7 @@ E_1006adca:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (224))))(ecx, t1, ecx);
+    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (224))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(ecx));
     t4 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));

@@ -14,7 +14,7 @@ uint32_t CRendererInputPin_BreakConnect(uint32_t esi, uint32_t in_eax, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (140))))();
+    iVar1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (140))), 0x10u, 0u, 0u, 0u, 0u);
       if (iVar1 < 0) {
         return 0;
       }

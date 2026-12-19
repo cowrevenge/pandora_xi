@@ -18,7 +18,7 @@ const unsigned char *esp0 = pnx_sp0 + (0);
     /* call dword ptr [0x10329400] */
     {
         const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329400u));
-        (void)((uint32_t (*)(void))(uintptr_t)target)();
+        (void)pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
     }
 
     /* pop esi */

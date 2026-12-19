@@ -158,7 +158,7 @@ E_100a2e42:
 E_100a2e49:
         t15 = xi_ld32(self + (72));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t15, t15, ebx);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)(ebx));
     }
 E_100a2e53:
     t16 = xi_ld32(XI_PTR(unsigned char *, ebx) + (8));

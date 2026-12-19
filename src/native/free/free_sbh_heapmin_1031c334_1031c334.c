@@ -71,7 +71,7 @@ E_1031c341:
         t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032922cu)))(t1, 0x8000u, 0x4000u);   /* kernel32.dll!VirtualFree */
+        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032922cu)), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), 0x8000u, 0x4000u);   /* kernel32.dll!VirtualFree */
         cf = in_cf;
         pf = in_pf;
         zf = in_zf;
@@ -114,7 +114,7 @@ E_1031c3ba:
                 t12 = xi_ld32(XI_PTR(unsigned char *, eax) + (16));
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329260u)))((XI_GLOBAL(uint32_t, 0x109f8404u)), 0u, t12);   /* kernel32.dll!HeapFree */
+                pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329260u)), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109f8404u))), 0u, (uint32_t)(uintptr_t)(t12));   /* kernel32.dll!HeapFree */
 E_1031c3cb:
                 t13 = (XI_GLOBAL(uint32_t, 0x109f83f8u)) * 0x14u;
                 t14 = t13 + (XI_GLOBAL(uint32_t, 0x109f83fcu)) - (XI_GLOBAL(uint32_t, 0x109f83f4u)) - 0x14u;

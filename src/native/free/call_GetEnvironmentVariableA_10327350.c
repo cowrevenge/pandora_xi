@@ -12,6 +12,6 @@ uint32_t call_GetEnvironmentVariableA(uint32_t param1, uint32_t param2, uint32_t
 
     /* jmp dword ptr [0x103290c0] -> GetEnvironmentVariableA (stdcall, callee pops 12 bytes) */
     uint32_t target = (XI_GLOBAL(uint32_t, 0x103290C0u));
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)target)(param1, param2, param3);
+    return pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(param1), (uint32_t)(uintptr_t)(param2), (uint32_t)(uintptr_t)(param3));
     return 0u;
 }

@@ -9,7 +9,7 @@ void YmCombineWeather_fn_1018a2a0(uint32_t param_1, uint32_t in_eax, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10189e30u)(xi_ld32(XI_PTR(unsigned char *, param_1) + (16)));
+    iVar1 = pnx_gcall(0x10189e30u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (16))));
       if (iVar1 != 0) {
         (YmCombineWeather_YmCombineWeather_set_current_weather(XI_CAST(uint32_t *, in_esi), iVar1), 0u);
       }

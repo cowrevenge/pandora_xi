@@ -166,7 +166,7 @@ E_1025e5e5:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (36))))(arg1, eax, arg3);
+    t21 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (36))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg3));
     t22 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

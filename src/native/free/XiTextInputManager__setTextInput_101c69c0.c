@@ -120,7 +120,7 @@ L_101c6a03: ;
 E_101c6a03:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0))) + (40))))((uint32_t)(uintptr_t)(xi_ld32(self + (12))), 5u, loc_24, loc_20, loc_1c, arg1 + 4u, loc_14, loc_10, loc_c);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0))) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (12)))), 5u, (uint32_t)(uintptr_t)(loc_24), (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(arg1 + 4u), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(loc_c));
     t38 = (*out_edx);
     FsTextInput_setDecidedString(XI_CAST(unsigned char *, xi_ld32(self + (12))), arg1 + 0x12u, 0u, arg1 + 0x12u, 0u, 0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8728), (uint32_t)(arg1));
@@ -147,7 +147,7 @@ E_101c6a46:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0));
     t32 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t32) + (40))))((uint32_t)(uintptr_t)(xi_ld32(self + (12))), 5u, loc_24, loc_20, loc_1c, arg1 + 4u, loc_14, loc_10, loc_c);
+    t33 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t32) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (12)))), 5u, (uint32_t)(uintptr_t)(loc_24), (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(arg1 + 4u), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(loc_c));
     t34 = (*out_edx);
     FsTextInput_setDecidedString(XI_CAST(unsigned char *, xi_ld32(self + (12))), arg1 + 0x12u, 0u, t33, 0u, 0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8728), (uint32_t)(arg1));
@@ -267,7 +267,7 @@ E_101c6b79:
 L_101c6b9d: ;
 E_101c6b9d:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0))) + (40))))((uint32_t)(uintptr_t)(xi_ld32(self + (12))), 3u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0))) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (12)))), 3u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8728), (uint32_t)(0u));
 L_101c6bc2: ;
 E_101c6bc2:

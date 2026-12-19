@@ -107,7 +107,7 @@ E_10249b7c:
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(1u));
     t2 = ((((uint32_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (4)) << 8u | xi_ld8(XI_PTR(unsigned char *, arg2) + (5))) << 8u | xi_ld8(XI_PTR(unsigned char *, arg2) + (6))) << 8u | xi_ld8(XI_PTR(unsigned char *, arg2) + (7))) + 8u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10249150u)(arg1, arg2, t2);
+    pnx_gcall(0x10249150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t2));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -207,7 +207,7 @@ E_10249c52:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102495f0u)(arg1, arg2);
+    t17 = pnx_gcall(0x102495f0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     operator_delete(edi, (*out_eax));

@@ -41,7 +41,7 @@ E_10264420:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291b8u)))(0u, 0u, 0u, 0u);   /* kernel32.dll!CreateEventA */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291b8u)), 0x10u, 0u, 0u, 0u, 4u, 0u, 0u, 0u, 0u);   /* kernel32.dll!CreateEventA */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -82,7 +82,7 @@ E_1026443f:
     loc_c = esi;
 E_1026444e:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)))(loc_c);   /* kernel32.dll!CloseHandle */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(loc_c));   /* kernel32.dll!CloseHandle */
     *out_esi = in_esi;
     *out_edi = in_edi;
     return edi;
@@ -93,7 +93,7 @@ E_10264459:
     t7 = CDynamicOutputPin_WaitEvent(0u, XI_CAST(unsigned char *, ecx), loc_c, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)))(esi);   /* kernel32.dll!CloseHandle */
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!CloseHandle */
     *out_esi = in_esi;
     *out_edi = in_edi;
     return ((int32_t)t7 >= 0) - 1u & t7;

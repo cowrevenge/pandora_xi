@@ -133,7 +133,7 @@ E_101fca2b:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-            t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0x14u, (uint16_t)arg1);
+            t8 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x14u, (uint32_t)(uintptr_t)((uint16_t)arg1));
             t9 = (*out_ecx);
             t10 = (*out_edx);
             if (t8 == 0u)
@@ -175,7 +175,7 @@ E_101fca3e:
                 t23 = t11 + t12 * 8u;
                 xi_st32(XI_PTR(unsigned char *, t16) + (72), (uint32_t)(t23));
                 *out_edx = t22;
-                t24 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x14u);
+                t24 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x14u);
                 t25 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, t16) + (76), (uint32_t)(t24));
                 t26 = xi_ld32(self + (84)) + 1u;

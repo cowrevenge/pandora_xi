@@ -16,7 +16,7 @@ uint32_t YkWndCombine_fn_101e15c0(struct YkWndCombine *self, uint32_t ecx, uint3
     *out_ecx = (uint32_t)(uintptr_t)(self);
 
     /* call 0x100dc130 */
-    ((uint32_t (*)(void))(uintptr_t)0x100dc130u)();
+    pnx_gcall(0x100dc130u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u);
 
     /* mov edx, dword ptr [esi + 0x74] */
     const uint32_t edx = xi_ld32(XI_PTR(unsigned char *, in_esi) + (116));

@@ -167,7 +167,7 @@ E_102a2bb3:
     *out_edx = t30;
     t31 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-28)));
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a1f40u)(t30);
+    t32 = pnx_gcall(0x102a1f40u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t30));
     t33 = (*out_ecx);
     t34 = (*out_edx);
     *out_ecx = t33;

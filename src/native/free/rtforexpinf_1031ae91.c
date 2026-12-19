@@ -13,6 +13,6 @@ if ((uint8_t)(uintptr_t)(self) != 0u) goto L_1031ae44;
     return in_eax;
 L_1031ae44: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031b056u)(in_eax, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), in_edx));
+    return (uint32_t)(uintptr_t)(pnx_gcall(0x1031b056u, 0xfu, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), (uint32_t)(uintptr_t)(in_edx), 0u));
     return 0u;
 }

@@ -9,7 +9,7 @@ void YmVtxRes_release_buffer(uint32_t param_1, uint32_t in_eax, uint32_t *out_ec
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != (uint32_t)0x0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (4))) + (0))) + (24))))(1u);
+        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (4))) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 1u, 1u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
       }
       return;

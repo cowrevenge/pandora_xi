@@ -35,7 +35,7 @@ uint32_t init_D3DXPlaneFromPoints(uint32_t edx, uint32_t arg_0x4, uint32_t arg_0
     const uint32_t a2 = arg_0xc;
     const uint32_t a3 = arg_0x10;
 
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)target)(a0, a1, a2, a3);
+    const uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3));
 
     /* Preserve edx exactly as the tail-called target leaves it. */
     return result;

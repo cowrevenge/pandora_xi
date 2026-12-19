@@ -7,8 +7,8 @@ uint32_t gcGuildGetList_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t ar
 (void)arg1;
     (void)arg2;
 
-    uint32_t r1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eaeb0u)(0u, arg3);
-    uint32_t r2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eaf00u)(r1, arg3);
+    uint32_t r1 = pnx_gcall(0x100eaeb0u, 0x0u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)(arg3));
+    uint32_t r2 = pnx_gcall(0x100eaf00u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(r1), (uint32_t)(uintptr_t)(arg3));
 
     /*
      * The original never writes edx directly.  Its final value is whatever

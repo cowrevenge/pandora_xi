@@ -22,7 +22,7 @@ L_10030f07: ;
         xi_st8(XI_PTR(unsigned char *, edi + t1 + 0x14u), (uint8_t)(1u));
         t2 = xi_ld32(XI_PTR(unsigned char *, edi + ((uint32_t)(uintptr_t)self->field_0x4) + 8u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebx))(((uint32_t)(uintptr_t)self->field_0x4), t2);
+        pnx_gcall((uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x4)), (uint32_t)(uintptr_t)(t2));
         if ((int32_t)(ebp + 1u) < (int32_t)(uintptr_t)(self->field_0x10))
         {
             ebp = ebp + 1u;

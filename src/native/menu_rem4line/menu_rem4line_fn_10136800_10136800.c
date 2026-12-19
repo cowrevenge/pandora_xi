@@ -80,7 +80,7 @@ L_1013682b: ;
         *out_ecx = edi;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t10 = ((uint32_t (*)(void))(uintptr_t)0x10136940u)();
+        t10 = pnx_gcall(0x10136940u, 0x0u, 0u, 0u, 0u, 0u);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));

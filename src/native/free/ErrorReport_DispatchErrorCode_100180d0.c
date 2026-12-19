@@ -66,7 +66,7 @@ L_10018107: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x1035097cu + xi_ld32(XI_PTR(unsigned char *, 0x1035098cu + esi * 0x10u)) * 4u))))(arg1, eax);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x1035097cu + xi_ld32(XI_PTR(unsigned char *, 0x1035098cu + esi * 0x10u)) * 4u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(eax));
     t3 = (*out_edx);
     *out_edx = t3;
     return;

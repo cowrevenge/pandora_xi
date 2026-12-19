@@ -232,7 +232,7 @@ L_102b5067: ;
     xi_stf32(pnx_sp0 + (-4), (float)((float)d30));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b50e0u)(loc_20, ebp, edi, esi);
+    pnx_gcall(0x102b50e0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(esi));
     t31 = (*out_edx);
     d32 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(esi - 1u));

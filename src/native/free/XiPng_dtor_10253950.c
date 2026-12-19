@@ -12,7 +12,7 @@ void XiPng_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *o
 
     (XiPng_XiPng_free_buffers(XI_CAST(struct XiPng *, param_1), (*out_edx), &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
+        pnx_gcall(0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

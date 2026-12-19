@@ -10,7 +10,7 @@ void App_RunMainLoopThenSetPtr(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    ((uint32_t (*)(void))(uintptr_t)0x10001520u)();
+    pnx_gcall(0x10001520u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       iVar1 = (CApp_get_instance(&pnx_callee_eax), 0u);
       if (iVar1 != 0) {
         XI_GLOBAL(uint32_t, 0x104569ccu) = (uint32_t)(0x10016580u);

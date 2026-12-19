@@ -63,7 +63,7 @@ E_102f83bb:
     }
 E_102f83c8:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7fe0u)(arg1, arg3);
+    pnx_gcall(0x102f7fe0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     t3 = (*out_edx);
     edx = t3;
 E_102f83d4:

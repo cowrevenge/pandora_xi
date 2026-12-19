@@ -29,7 +29,7 @@ uint32_t esi = param;
          * Therefore start it at the post-save-push stack pointer.
          */
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(esi);
+        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
 
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
         *out_esi = saved_esi;

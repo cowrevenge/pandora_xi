@@ -101,7 +101,7 @@ L_101f3eb6: ;
     t12 = (XI_GLOBAL(uint32_t, 0x10663740u));
     t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (20))) + (0));
     t14 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (100));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (84))))((uint32_t)(uintptr_t)(xi_ld32(self + (20))));
+    t15 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (20)))));
     t16 = (*out_edx);
     if (t15 != t14)
     {
@@ -126,7 +126,7 @@ L_101f3eb6: ;
         *out_edx = edx;
         t17 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066346cu)) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (88))))((XI_GLOBAL(uint32_t, 0x1066346cu)), edi);
+        t18 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (88))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066346cu))), (uint32_t)(uintptr_t)(edi));
         t19 = (*out_edx);
         *out_edx = t19;
         t20 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), (XI_GLOBAL(uint32_t, 0x1066346cu)), in_df, in_ebp, ebx, edi, in_esi, in_zf, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);

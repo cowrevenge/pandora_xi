@@ -115,7 +115,7 @@ E_101ba4ee:
     *out_eax = t14;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1031132cu)(t14, t13);
+    t15 = pnx_gcall(0x1031132cu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t13));
     t16 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(t15));
     if (t15 != 0u) goto L_101ba511;

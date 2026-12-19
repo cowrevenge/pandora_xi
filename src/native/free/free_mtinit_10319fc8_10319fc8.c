@@ -64,7 +64,7 @@ E_10319fce:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t4 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290ccu)))();   /* kernel32.dll!TlsAlloc */
+    t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290ccu)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!TlsAlloc */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -91,7 +91,7 @@ E_10319fef:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032927cu)))((XI_GLOBAL(uint32_t, 0x103d0900u)), esi);   /* kernel32.dll!TlsSetValue */
+    t9 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032927cu)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d0900u))), (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!TlsSetValue */
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -113,7 +113,7 @@ E_1031a006:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t14 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329218u)))();   /* kernel32.dll!GetCurrentThreadId */
+    t14 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329218u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetCurrentThreadId */
     eax = t14;
 E_1031a00d:
     t15 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));

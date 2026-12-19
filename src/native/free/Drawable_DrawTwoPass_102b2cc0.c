@@ -190,7 +190,7 @@ E_102b2d80:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-        t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10298c70u)(esi, xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)));
+        t24 = pnx_gcall(0x10298c70u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         *out_ecx = t25;

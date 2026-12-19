@@ -27,7 +27,7 @@ E_1028583b:
     arg_0x8 = (uint32_t)(t1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t1;
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(eax, ecx, t1);
+    return pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t1));
 L_10285849: ;
 E_10285849:
     return 0u;

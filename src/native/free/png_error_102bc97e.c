@@ -130,7 +130,7 @@ E_102bc9f7:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
 
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(ecx, ebx, esi);
+        t6 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(esi));
         t7 = machine_edx;
         eax = t6;
         edx = t7;

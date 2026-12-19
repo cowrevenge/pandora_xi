@@ -150,7 +150,7 @@ E_1011ee3e:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
     t11 = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (244))))(t10, t10, 0u, eax);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(t10), 0u, (uint32_t)(uintptr_t)(eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     ecx = t12;

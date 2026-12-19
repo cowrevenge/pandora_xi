@@ -145,7 +145,7 @@ E_102bcb92:
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103161a8u)(t11, 1u);
+    pnx_gcall(0x103161a8u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), 1u);
     XI_TRAP(0x102bcb97u, "no way on");
 L_102bcb76: ;
 E_102bcb76:

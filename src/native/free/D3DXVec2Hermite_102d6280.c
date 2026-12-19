@@ -17,7 +17,7 @@ const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc454u));
      * esp = entry_esp + 0x1c.  Since the return address at [esp] accounts
      * for 4 bytes, the target's ret popped 0x18 = 24 argument bytes.
      */
-    ((uint32_t (*)(void))(uintptr_t)(target))();
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
 
     /*
      * Preserve both compared registers.  rt_call_indirect has already left

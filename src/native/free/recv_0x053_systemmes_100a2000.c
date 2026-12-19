@@ -34,7 +34,7 @@ uint32_t t1;
     *out_eax = t4 & 0xffffff00u;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-76)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), t3, t3);
+    t6 = pnx_gcall(0x100a1ab0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84))), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t3));
     t7 = (*out_edx);
     *out_edx = t7;
     return (t6 & 0xffffff00u) | 1u;

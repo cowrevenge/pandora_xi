@@ -138,7 +138,7 @@ E_1025c089:
     *out_eax = (uint16_t)arg3 - 0x85bfu;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1011dc00u)(arg1, arg3);
+    t7 = pnx_gcall(0x1011dc00u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     t8 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edi = in_edi;
@@ -151,7 +151,7 @@ E_1025c099:
     *out_eax = arg3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1011dc00u)(arg1, arg3);
+    t9 = pnx_gcall(0x1011dc00u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     t10 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;

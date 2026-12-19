@@ -60,7 +60,7 @@ L_10087286: ;
                         t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (160));
                         t6 = xi_ld32(XI_PTR(unsigned char *, 0x1035b53cu + eax * 0x10u + edx * 4u));
                         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (160))) + (0))) + (708))))(t5, t6, t5, 0x6e69616du, 0u, 0u);
+                        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (160))) + (0))) + (708))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), 0x6e69616du, 0u, 0u);
                         t7 = ((XI_GLOBAL(uint32_t, 0x104807ecu)) & 0xffffff00u) | ((XI_GLOBAL(uint32_t, 0x104807ecu)) & 0xf7u);
                         XI_GLOBAL(uint32_t, 0x104807ecu) = (uint32_t)(t7);
 ;

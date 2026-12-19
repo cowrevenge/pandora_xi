@@ -690,7 +690,7 @@ E_100c37af:
         xi_st32(pnx_sp0 + (-1600), (uint32_t)(ebx));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1564));
         *out_edx = t80;
-        t81 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t78) + (708))))(t80, ebx, t80, 0x6e69616du, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1564)), t79);
+        t81 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t78) + (708))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t80), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t80), 0x6e69616du, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1564))), (uint32_t)(uintptr_t)(t79));
         t82 = (*out_edx);
         eax = t81;
         edx = t82;

@@ -79,7 +79,7 @@ L_1007c352: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0xeau, 0u, 0u);
+        t5 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xeau, 0u, 0u);
         t6 = (*out_edx);
         if (t5 == 0u)
         {
@@ -101,7 +101,7 @@ L_1007c352: ;
             xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t9));
             *out_edx = t11;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(esi, 8u, 0u);
+            pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 8u, 0u);
             t12 = (*out_edx);
             edx = t12;
         }

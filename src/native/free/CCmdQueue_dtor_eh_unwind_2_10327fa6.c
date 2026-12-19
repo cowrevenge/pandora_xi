@@ -35,7 +35,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) +
        
        The issue in the previous attempt: `cow_fastcall` takes `ecx` and `edx` as arguments.
        It sets (*out_ecx) = ecx and (*out_edx) = edx (the second argument passed). 
-       In the previous attempt, I passed `0` for edx in `((uint32_t (*)(void))(uintptr_t)(...))()`.
+       In the previous attempt, I passed `0` for edx in `pnx_gcall((uint32_t)(uintptr_t)(...), 0x10u, 0u, 0u, 0u, 0u)`.
        This explicitly set (*out_edx) to 0 before calling the target. If the target doesn't 
        change EDX, it stays 0. The original code didn't change EDX, so it kept the input value.
        

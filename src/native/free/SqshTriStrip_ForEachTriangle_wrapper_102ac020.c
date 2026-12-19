@@ -8,7 +8,7 @@ void SqshTriStrip_ForEachTriangle_wrapper(uint32_t param_1, uint32_t *out_eax, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102abee0u)((*out_eax), 271237184u, (*out_ecx));
+    pnx_gcall(0x102abee0u, 0x7u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)((*out_eax)), 271237184u, (uint32_t)(uintptr_t)((*out_ecx)));
       *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x109aaac0u))); return;
 /* COW_LIFTED END */
 }

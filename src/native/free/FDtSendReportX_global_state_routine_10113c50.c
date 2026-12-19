@@ -52,7 +52,7 @@ E_10113c5f:
             *out_eax = eax;
             *out_edx = t1;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(arg4, t1, arg4);
+            t2 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg4));
             t3 = (*out_ecx);
             t4 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));

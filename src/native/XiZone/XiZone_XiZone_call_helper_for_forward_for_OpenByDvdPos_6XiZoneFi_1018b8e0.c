@@ -8,7 +8,7 @@ void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t p
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (24))))(1768843584u, 0u, 0u);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (24))), 0x10u, 0u, 0u, 0u, 3u, 1768843584u, 0u, 0u);
       return;
 /* COW_LIFTED END */
 }

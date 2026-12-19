@@ -15,7 +15,7 @@ uint32_t t1;
     xi_st32(self + (0), (uint32_t)(0x1032ab08u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b690u)();
+    t1 = pnx_gcall(0x1003b690u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = machine_edx;
     *out_edx = t2;
     t3 = (uint32_t)(uintptr_t)((ActorHandle_Destructor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u)), 0u));

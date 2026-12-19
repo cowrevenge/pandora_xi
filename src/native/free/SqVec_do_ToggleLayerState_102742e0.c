@@ -46,7 +46,7 @@ E_102742e0:
     t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (32));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (20));
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10273ea0u)(t2, t1, 1u, in_edi, in_esi);
+    pnx_gcall(0x10273ea0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 1u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     ecx = t5;

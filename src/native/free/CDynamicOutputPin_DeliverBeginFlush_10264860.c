@@ -10,7 +10,7 @@ uint32_t CDynamicOutputPin_DeliverBeginFlush(unsigned char *self, uint32_t eax, 
     const uint32_t handle = xi_ld32(self + (208));
 
     /* 1026486a: call dword ptr [0x103291c4]  (SetEvent, stdcall) */
-    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c4u)))(handle);
+    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c4u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
 
     /* 10264870: mov ecx, esi */
     /* 10264872: pop esi */

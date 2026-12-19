@@ -137,7 +137,7 @@ E_1022a8da:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x60u);
+    t5 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x60u);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t5));
     if ((self->field_0x90) > 3u)

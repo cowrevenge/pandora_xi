@@ -15,7 +15,7 @@ void NT_SYS_BASE_Init(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint3
 ;
       *(uint8_t *)((char *)(param_1) + 0u) = (uint8_t)('\x01');
 ;
-      cVar1 = ((uint32_t (*)(void))(uintptr_t)0x10102340u)();
+      cVar1 = pnx_gcall(0x10102340u, 0x0u, 0u, 0u, 0u, 0u);
       if (cVar1 == '\x01') {
         *(uint8_t *)((char *)(param_1) + 2u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 2u)) + '\x01');
 ;

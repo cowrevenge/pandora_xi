@@ -170,7 +170,7 @@ E_10255ba6:
     *out_edi = edi;
     *out_ebp = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102554b0u)(ebx);
+    pnx_gcall(0x102554b0u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, (uint32_t)(uintptr_t)(ebx));
     t4 = machine_ebp;
     t5 = machine_ebx;
     ebx = t5;

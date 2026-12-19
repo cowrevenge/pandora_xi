@@ -29,7 +29,7 @@ void sqrdTextureFindBump(uint32_t *param_1, uint32_t param_2, uint32_t in_ebp, u
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(iVar2);
 ;
       if ((XI_GLOBAL(uint32_t, 0x103bbde0u)) != '\0') {
-        uVar3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10281850u)(xi_ld32(XI_PTR(unsigned char *, iVar2) + (28)), xi_ld32(XI_PTR(unsigned char *, iVar2) + (32)), xi_ld32(XI_PTR(unsigned char *, iVar2) + (36)), xi_ld32(XI_PTR(unsigned char *, iVar2) + (40)), 0);
+        uVar3 = pnx_gcall(0x10281850u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 5u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, iVar2) + (28))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, iVar2) + (32))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, iVar2) + (36))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, iVar2) + (40))), 0u);
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(uVar3);
 ;
       }

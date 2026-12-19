@@ -435,7 +435,7 @@ E_100a93d5:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x3cu));
     *out_edx = t44;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-    t45 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x3cu, 4u);
+    t45 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x3cu, 4u);
     t46 = (*out_edx);
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
     t47 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t45), t46, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -39,7 +39,7 @@ L_101d3dda: ;
         t2 = in_ecx;
         t3 = machine_edx;
         *out_edx = t3;
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(edi);
+        t4 = pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
         t5 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
         eax = t4;

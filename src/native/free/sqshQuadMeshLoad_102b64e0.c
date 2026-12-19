@@ -188,7 +188,7 @@ L_102b65ee: ;
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84))));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-88)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b5d30u)((uint32_t)(uintptr_t)(pnx_sp0 + (-84)), xi_ld32(pnx_sp0 + (-96)), xi_ld32(pnx_sp0 + (-92)));
+    pnx_gcall(0x102b5d30u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-84))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-96))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))));
 L_102b65fb: ;
     *out_ebx = xi_ld32(pnx_sp0 + (-88));
     *out_esi = xi_ld32(pnx_sp0 + (-96));

@@ -76,7 +76,7 @@ L_10245f10: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-            t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, 0x28u);
+            t10 = pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0x28u);
             t11 = (*out_edx);
             *out_edx = t11;
             t12 = LobbyThread_QueryChannels(0u, 0xffffffffu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_edx));

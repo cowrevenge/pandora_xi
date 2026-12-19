@@ -14,7 +14,7 @@ uint32_t eax;
     }
 E_100eab80:
     *out_eax = arg3;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3fcu))))(arg1, arg1, arg3);
+    t1 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3fcu))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     eax = t1;
 E_100eab90:
     return (eax & 0xffffff00u) | 1u;

@@ -49,7 +49,7 @@ L_101f7523: ;
     *out_ecx = ecx;
     *out_edx = arg6;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f7570u)(esi, arg3, arg4);
+    pnx_gcall(0x101f7570u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4));
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg3) + (0)) - xi_ld16(XI_PTR(unsigned char *, 0x103821fau + esi * 0xeu)))));

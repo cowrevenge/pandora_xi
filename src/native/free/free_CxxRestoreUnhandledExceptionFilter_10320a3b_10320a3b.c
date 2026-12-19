@@ -17,7 +17,7 @@ uint32_t eax;
 E_10320a3b:
     *out_edx = in_edx;
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292ccu)))((XI_GLOBAL(uint32_t, 0x109b28c8u)));   /* kernel32.dll!SetUnhandledExceptionFilter */
+    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292ccu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109b28c8u))));   /* kernel32.dll!SetUnhandledExceptionFilter */
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

@@ -72,7 +72,7 @@ uint32_t mdlview_printf_to_output_wrapper(uint32_t *arg0, uint32_t arg1, uint32_
         }
     }
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311f70u)(r);
+    pnx_gcall(0x10311f70u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(r));
     edx = (*out_edx);
 
     *out_edi = edi0;

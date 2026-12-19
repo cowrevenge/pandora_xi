@@ -66,7 +66,7 @@ L_10018340: ;
 E_10018340:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x100180d0u)();
+    pnx_gcall(0x100180d0u, 0x0u, 0u, 0u, 0u, 0u);
     t5 = (*out_edx);
     edx = t5;
 E_10018345:
