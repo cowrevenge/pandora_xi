@@ -9,8 +9,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, 'docs', 'WORKLOG.md')
-B = '<!-- PANDORA-PASS-248:BEGIN -->'
-E = '<!-- PANDORA-PASS-248:END -->'
+B = '<!-- PANDORA-PASS-' + (os.environ.get('SEC','248')) + ':BEGIN -->'
+E = '<!-- PANDORA-PASS-' + (os.environ.get('SEC','248')) + ':END -->'
 
 ADD = open(os.path.join(ROOT, 'build', os.environ.get('ADD', 'worklog_248b.md')), encoding='utf-8').read().strip()
 GUARD = os.environ.get('GUARD') or 'THE GAP IS NOT THE WHOLE STORY'

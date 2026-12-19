@@ -1,0 +1,98 @@
+{
+ "10008020": {
+  "stored": [
+   "fail",
+   "call args"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ },
+ "10017f10": {
+  "stored": [
+   "fail",
+   "call args"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ },
+ "1007d9c0": {
+  "stored": [
+   "fail",
+   "call args"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ },
+ "100f6230": {
+  "stored": [
+   "fail",
+   "call count"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ },
+ "100f6340": {
+  "stored": [
+   "fail",
+   "call count"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ },
+ "100f63c0": {
+  "stored": [
+   "fail",
+   "call count"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ },
+ "10132f60": {
+  "stored": [
+   "fail",
+   "call args"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ },
+ "1015e090": {
+  "stored": [
+   "fail",
+   "call count"
+  ],
+  "after": [
+   "nocompile",
+   "compile:C2198"
+  ],
+  "rule_fired": true,
+  "buffer_gone": true
+ }
+}
