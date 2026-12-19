@@ -1,0 +1,34 @@
+/* generated shim: Guest marshalling + the vendor adapter, around our native body */
+#include "cow.h"
+#include "cow_call.h"
+#include "cow_rise.h"
+#include "YmResourceFile_fn_10074180_10074180.c"
+
+uint32_t cow_fn_10074180(Guest* g)
+{
+#ifdef COW_BLOCK_ENTRY
+    const uint32_t pnx_entry = cow_entry_at;
+#else
+    const uint32_t pnx_entry = 0u;
+#endif
+    struct YmResourceFile *self = XI_CAST(struct YmResourceFile *, g->ecx);
+    const uint32_t arg1 = rd32(g->esp + 0x4u);
+    const uint32_t in_eax = g->eax;
+    const uint32_t in_ecx = g->ecx;
+    uint32_t out_edx_v = g->edx;
+    uint32_t out_esi_v = g->esi;
+    uint32_t r = (YmResourceFile_fn_10074180(pnx_entry, self, arg1, in_eax, in_ecx, &out_edx_v, &out_esi_v), 0u);
+    g->edx = out_edx_v;
+    g->esi = out_esi_v;
+    return r;
+}
+
+/* COW_ADAPTER BEGIN */
+void cow_adapter_10074180(Guest* g)
+{
+    const uint32_t sp0 = COW_ENTRY_SP0(g);
+    const uint32_t r = cow_fn_10074180(g);
+    g->esp = sp0;
+    rt_return(g, r, 4u);
+}
+/* COW_ADAPTER END */
