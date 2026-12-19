@@ -72,7 +72,7 @@ E_1007f786:
     *out_eax = eax;
     t2 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, t2), loc_10, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, loc_10, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, t2), loc_10, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, loc_10, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     *out_edx = loc_4;
     pnx_gcall(0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(loc_4));

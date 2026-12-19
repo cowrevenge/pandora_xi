@@ -63,7 +63,7 @@ L_10156339: ;
     *out_eax = t17;
     *out_edx = t16;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-40)));
-    t18 = (TargetMenuSubF_do_AppendN(t15, t17, t16, t15, arg1, 0xffffffffu, arg3, t14, 0u, 0u, 0u, in_ebp, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (TargetMenuSubF_do_AppendN(t15, t17, t16, t15, arg1, 0xffffffffu, arg3, t14, in_cf, in_df, 0u, in_ebp, in_ebx, in_edi, in_esi, in_of, 0u, in_sf, in_zf, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = (*out_edx);
     *out_edx = t19;
     return;

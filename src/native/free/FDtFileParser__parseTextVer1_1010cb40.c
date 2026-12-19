@@ -71,7 +71,7 @@ L_1010cb8e: ;
 L_1010cb9e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t5 = GNString_assign_substring(XI_CAST(unsigned char *, arg1 + 0x8e0u), edx, ecx, 0u, 0u, 0u, in_ebp, in_ebx, edx, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = GNString_assign_substring(XI_CAST(unsigned char *, arg1 + 0x8e0u), edx, ecx, 0u, 0u, 0u, in_ebp, in_ebx, edx, 0u, 0u, 0u, in_zf, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

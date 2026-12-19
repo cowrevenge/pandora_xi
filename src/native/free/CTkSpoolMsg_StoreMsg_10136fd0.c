@@ -93,7 +93,7 @@ L_10137011: ;
         t9 = xi_ld32(self + (100));
         xi_st32(pnx_sp0 + (-576), (uint32_t)(t9));
         xi_st32(pnx_sp0 + (564), xi_ld32(pnx_sp0 + (-572)));
-        t10 = CTkSpoolMsgData_ctor(XI_CAST(unsigned char *, eax), t9, 0u);
+        t10 = CTkSpoolMsgData_ctor(XI_CAST(unsigned char *, eax), t9, in_df);
         ebx = t10;
     }
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));

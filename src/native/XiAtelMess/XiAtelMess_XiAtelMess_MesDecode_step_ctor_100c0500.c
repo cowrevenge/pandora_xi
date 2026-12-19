@@ -1628,7 +1628,7 @@ E_100c0a66:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (368), xi_ld32(pnx_sp0 + (-368)));
 
-        t165 = XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance(XI_PTRP(struct XiAtelMess *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-348)), loc_174, 0u, 0u, 0u, ebp, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t165 = XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance(XI_PTRP(struct XiAtelMess *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-348)), loc_174, in_af, in_cf, in_df, ebp, ebx, edi, edx, 0u, in_of, 0u, in_sf, in_zf, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         t166 = (*out_ecx);
         eax = t165;
         ecx = t166;

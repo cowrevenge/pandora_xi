@@ -176,9 +176,9 @@ E_1010bf73:
             t14 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg_0xc) + (12), (uint32_t)(t13));
             *out_edx = t14;
-    t15 = (uint32_t)(uintptr_t)((FDtBrowser_do_text_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, 0u, ebp, 0u, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t15 = (uint32_t)(uintptr_t)((FDtBrowser_do_text_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, in_df, ebp, 0u, edi, edx, esi, in_zf, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
             t16 = (*out_edx);
-    t17 = (uint32_t)(uintptr_t)((FDtBrowser_do_IsDone((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, ebp, 0u, edi, t16, esi, 0u, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t17 = (uint32_t)(uintptr_t)((FDtBrowser_do_IsDone((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, ebp, 0u, edi, t16, esi, in_zf, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
             t18 = (*out_edx);
             eax = t17;
             edx = t18;

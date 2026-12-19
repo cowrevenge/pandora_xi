@@ -186,7 +186,7 @@ E_10079486:
     xi_st32(pnx_sp0 + (-1144), (uint32_t)(t7));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1108), xi_ld32(pnx_sp0 + (-1136)));
-    gcSwitchProposal(XI_CAST(unsigned char *, t7), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    gcSwitchProposal(XI_CAST(unsigned char *, t7), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), in_df, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-1120));
     *out_esi = xi_ld32(pnx_sp0 + (-1124));
@@ -789,7 +789,7 @@ E_10079790:
     xi_st32(pnx_sp0 + (-1136), (uint32_t)(t9));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1128), xi_ld32(pnx_sp0 + (-1128)));
-    gcSwitchProposal(XI_CAST(unsigned char *, t9), 0u, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    gcSwitchProposal(XI_CAST(unsigned char *, t9), 0u, 0u, in_df, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-1120));
     *out_esi = xi_ld32(pnx_sp0 + (-1124));

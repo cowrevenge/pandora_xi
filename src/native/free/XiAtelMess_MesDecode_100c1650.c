@@ -2001,7 +2001,7 @@ E_100c20b9:
     t135 = xi_ld8(XI_PTR(unsigned char *, eax) + (2));
     t136 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-212)));
-    t137 = format_number_with_separators(t134, 0u, 1u, 0u, ebp, edi, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+    t137 = format_number_with_separators(t134, 0u, 1u, in_df, ebp, edi, 0u, (uint32_t *)(uintptr_t)(out_ecx));
     t138 = (*out_ecx);
     t139 = (*out_edx);
     xi_st32(pnx_sp0 + (-224), (uint32_t)(t137));
@@ -2609,7 +2609,7 @@ E_100c26e6:
     *out_ecx = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
     t31 = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
     xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-208)));
-    t32 = format_number_with_separators(t30, 0u, 0u, 0u, ebp, edi, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+    t32 = format_number_with_separators(t30, 0u, 0u, in_df, ebp, edi, 0u, (uint32_t *)(uintptr_t)(out_ecx));
     t33 = (*out_ecx);
     eax = t32;
     ecx = t33;

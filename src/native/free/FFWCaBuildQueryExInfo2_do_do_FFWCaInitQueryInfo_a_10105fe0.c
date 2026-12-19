@@ -83,7 +83,7 @@ E_10106013:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1936));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1948), xi_ld32(pnx_sp0 + (-1976)));
-    t3 = (FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1936)), arg2, 0u, 0u, 0u, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1936)), arg2, 0u, 0u, in_df, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

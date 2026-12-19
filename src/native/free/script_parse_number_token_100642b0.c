@@ -59,7 +59,7 @@ unsigned af;
 E_100642b0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)((script_define_set_name((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, edi, 0u), 0u));
+    t1 = (uint32_t)(uintptr_t)((script_define_set_name((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_df, edi, 0u), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (arg2 == 0u) goto L_10064355;

@@ -72,7 +72,7 @@ E_1015570d:
         t4 = DmsgText_PickFormString(arg5, arg6, 0u, arg8, arg7 == 4u, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         *out_edx = t5;
-        (TextInputFiles_Append(arg4, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TextInputFiles_Append(arg4, in_cf, in_df, 0u, 0u, edi, 0u, in_of, 0u, in_sf, in_zf, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         ecx = t6;

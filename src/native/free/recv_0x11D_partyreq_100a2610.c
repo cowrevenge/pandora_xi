@@ -64,7 +64,7 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x10662690u));
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg3 + 0xcu));
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-    t4 = YkWndSearchList_wraps_AddMsg_shared_step(XI_CAST(unsigned char *, ecx), arg3 + 0xcu, 0u, edx);
+    t4 = YkWndSearchList_wraps_AddMsg_shared_step(XI_CAST(unsigned char *, ecx), arg3 + 0xcu, in_df, edx);
     t5 = (*out_edx);
     if (t4 == 0u)
     {

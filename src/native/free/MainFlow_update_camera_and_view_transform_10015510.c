@@ -213,7 +213,7 @@ E_1001556e:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-72)));
-        (YmDB_set_camera_from_manager(0u, edi, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YmDB_set_camera_from_manager(in_df, edi, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t26 = (*out_ecx);
         t27 = (*out_edx);
         ecx = t26;

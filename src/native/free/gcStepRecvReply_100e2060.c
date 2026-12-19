@@ -360,7 +360,7 @@ E_100e20ac:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (660), xi_ld32(pnx_sp0 + (-668)));
-    t9 = net_packet_decrypt(ecx, arg3, ebx, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, zf, edi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = net_packet_decrypt(ecx, arg3, ebx, 0u, 0u, in_df, ebx, edi, 0u, 0u, 0u, 0u, zf, edi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;

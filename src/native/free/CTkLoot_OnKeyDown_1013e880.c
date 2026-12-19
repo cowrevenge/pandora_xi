@@ -146,7 +146,7 @@ L_1013e900: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t46));
     *out_eax = t44;
     *out_edx = t46;
-    t47 = (CTkLoot_OnKeyDown_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057821cu))), t46, t45, t44, 0u, edx, 0u, t46, t45, t44, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t47 = (CTkLoot_OnKeyDown_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057821cu))), t46, t45, t44, 0u, edx, in_zf, t46, t45, t44, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t48 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edi = in_edi;

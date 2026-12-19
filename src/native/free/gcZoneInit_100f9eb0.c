@@ -196,7 +196,7 @@ E_100f9fb1:
     *out_eax = esi + 0x2020u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t18 = blowfish_init_key_wrapper(esi + 0x2020u, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t18 = blowfish_init_key_wrapper(esi + 0x2020u, 0u, in_df, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
@@ -207,7 +207,7 @@ E_100f9fc5:
     *out_ecx = esi + 0x30c0u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t20 = blowfish_init_key_wrapper(esi + 0x30c0u, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = blowfish_init_key_wrapper(esi + 0x30c0u, 0u, in_df, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;

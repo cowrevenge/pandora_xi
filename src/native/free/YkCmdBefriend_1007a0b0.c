@@ -34,7 +34,7 @@ uint32_t cf;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa2u, cf, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xa2u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa2u, cf, in_df, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xa2u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
     return;

@@ -505,7 +505,7 @@ E_10095ac7:
         *out_eax = eax;
         *out_ecx = t50;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t51 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), 0u, 0u, (*out_eax), ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t51 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, (*out_eax), ebp, 0u, edi, esi, 0u, in_of, 0u, in_sf, in_zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t52 = (*out_ecx);
         t53 = (*out_edx);
         *out_ecx = t52;
@@ -747,7 +747,7 @@ E_10095a47:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t30 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), 0u, 0u, (*out_eax), ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t30 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, (*out_eax), ebp, 0u, edi, esi, 0u, in_of, 0u, in_sf, in_zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t31 = (*out_ecx);
         t32 = (*out_edx);
         *out_ecx = t31;
@@ -801,7 +801,7 @@ E_10095b9a:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-        t74 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), 0u, 0u, (*out_eax), ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t74 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, (*out_eax), ebp, 0u, edi, esi, 0u, in_of, 0u, in_sf, in_zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t75 = (*out_ecx);
         t76 = (*out_edx);
         *out_ecx = t75;

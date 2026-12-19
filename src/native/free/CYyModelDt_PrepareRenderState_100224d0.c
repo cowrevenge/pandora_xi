@@ -1130,7 +1130,7 @@ E_1002268b:
 ;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                            KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, t33), t31, 0x10456dd0u, 0u, ebp, ebx, edi, esi, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx);
+                            KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, t33), t31, 0x10456dd0u, in_df, ebp, ebx, edi, esi, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx);
                             t34 = (*out_edx);
                             eax = arg_0xc;
                             edx = t34;

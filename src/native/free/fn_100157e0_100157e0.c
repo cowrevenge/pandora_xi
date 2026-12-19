@@ -311,7 +311,7 @@ E_100158cb:
                 *out_eax = eax;
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t28 = (main_step_os_version_service_pack_string(edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t28 = (main_step_os_version_service_pack_string(edi, in_zf, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t29 = (*out_ecx);
                 t30 = (*out_edx);
                 eax = t28;
@@ -378,7 +378,7 @@ E_1001594a:
                                     t42 = (XI_GLOBAL(uint32_t, 0x104569a8u));
                                     t43 = (XI_GLOBAL(uint32_t, 0x104569b8u));
                                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                                    t44 = keyinput_load_library(ecx, XI_CAST(unsigned char *, t42), t43, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+                                    t44 = keyinput_load_library(ecx, XI_CAST(unsigned char *, t42), t43, 0u, 0u, in_df, edi, 0u, 0u, 0u, 0u, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
                                     t45 = (*out_ecx);
                                     t46 = (*out_edx);
                                     eax = t44;
@@ -421,7 +421,7 @@ E_10015978:
                         t51 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103d3cb8u))) + (88));
                         t52 = (XI_GLOBAL(uint32_t, 0x103d3cb8u));
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                        t53 = Gfx_CreateD3DHolder(XI_CAST(unsigned char *, t48), ebp, esi, edi, t49, t48, 0u, ebp, ebx, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+                        t53 = Gfx_CreateD3DHolder(XI_CAST(unsigned char *, t48), ebp, esi, edi, t49, t48, in_df, ebp, ebx, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                         t54 = (*out_ecx);
                         t55 = (*out_edx);
                         eax = t53;
@@ -453,7 +453,7 @@ E_100159bd:
                         t60 = (XI_GLOBAL(uint32_t, 0x10456a58u));
                         t61 = (XI_GLOBAL(uint32_t, 0x10456c08u));
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-                        t62 = Gfx_CreateD3DHolder(XI_CAST(unsigned char *, t61), ebp, t60, t61, ebx, 1u, 0u, ebp, ebx, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+                        t62 = Gfx_CreateD3DHolder(XI_CAST(unsigned char *, t61), ebp, t60, t61, ebx, 1u, in_df, ebp, ebx, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                         t63 = (*out_ecx);
                         t64 = (*out_edx);
                         eax = t62;

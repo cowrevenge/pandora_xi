@@ -224,7 +224,7 @@ E_101454dc:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t43 = (MogStorageMenu_open(XI_CAST(unsigned char *, ecx), 0u, in_ebx, in_edi, edx, 0u, 0u), 0u);
+    t43 = (MogStorageMenu_open(XI_CAST(unsigned char *, ecx), 0u, in_ebx, in_edi, edx, 0u, in_zf), 0u);
     t44 = (*out_edx);
     eax = t43;
     edx = t44;
@@ -263,7 +263,7 @@ E_1014550c:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t39 = (PostBoxMenu_open(XI_CAST(uint32_t *, ecx), 0u, in_ebx, ecx, in_edi, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t39 = (PostBoxMenu_open(XI_CAST(uint32_t *, ecx), 0u, in_ebx, ecx, in_edi, 0u, in_zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t40 = (*out_edx);
     eax = t39;
     edx = t40;

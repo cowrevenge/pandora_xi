@@ -463,7 +463,7 @@ E_1015473f:
                         t58 = (*out_edx);
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(t57));
                         *out_edx = t58;
-    t59 = (uint32_t)(uintptr_t)(MenuPanels_Append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), t57, 0u));
+    t59 = (uint32_t)(uintptr_t)(MenuPanels_Append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), t57, in_df));
                         t60 = (*out_edx);
                         *out_edx = t60;
                         t61 = (DmsgText_GetRowCount((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t *)(uintptr_t)(out_eax)), 0u);

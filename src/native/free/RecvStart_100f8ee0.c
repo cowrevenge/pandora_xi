@@ -137,7 +137,7 @@ E_100f8f86:
     *out_eax = t13;
     *out_ecx = t11;
     *out_edx = t12;
-    t14 = ntSysChatPrint(t13, 0u, 0u, 0u, 0u, 0x1034f7e0u, esi + 0x1eu, 0u, 0u, 0u, eax, 0u, 0u, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t14 = ntSysChatPrint(t13, 0u, 0u, 0u, 0u, 0x1034f7e0u, esi + 0x1eu, 0u, 0u, in_df, eax, 0u, 0u, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0x10u));

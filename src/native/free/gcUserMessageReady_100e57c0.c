@@ -101,7 +101,7 @@ uint32_t eax;
             *out_ecx = t3;
             *out_edx = t4;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            (gcCacheSaveUserMessage(t4, t3, 0u, edi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (gcCacheSaveUserMessage(t4, t3, in_df, edi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             ecx = t5;

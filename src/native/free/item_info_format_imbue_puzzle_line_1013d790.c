@@ -504,7 +504,7 @@ E_1013d85f:
         xi_st32(pnx_sp0 + (-612), (uint32_t)(ebx));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (600), xi_ld32(pnx_sp0 + (-600)));
-    t173 = (uint32_t)(uintptr_t)(item_container_is_accessible_wrapper_shared_step(XI_CAST(unsigned char *, ecx), ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x28u), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576))));
+    t173 = (uint32_t)(uintptr_t)(item_container_is_accessible_wrapper_shared_step(XI_CAST(unsigned char *, ecx), ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x28u), in_df, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576))));
         t174 = (*out_ecx);
         t175 = (*out_edx);
         if ((uint8_t)t173 != 0u)

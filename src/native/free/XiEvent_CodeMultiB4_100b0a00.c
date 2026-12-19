@@ -465,7 +465,7 @@ L_100b0d66: ;
             xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
             xi_st32(pnx_sp0 + (-52), (uint32_t)(4u));
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            (CastBarMenu_open(XI_CAST(unsigned char *, ecx), 4u, eax, edi, edx, 0u, 0u, eax), 0u);
+            (CastBarMenu_open(XI_CAST(unsigned char *, ecx), 4u, eax, edi, edx, 0u, in_zf, eax), 0u);
         }
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
@@ -550,7 +550,7 @@ L_100b0dfc: ;
             xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
             xi_st32(pnx_sp0 + (-52), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            (EventTimerMenu_open(XI_CAST(unsigned char *, ecx), 0u, eax, edi, edx, 0u, 0u, eax), 0u);
+            (EventTimerMenu_open(XI_CAST(unsigned char *, ecx), 0u, eax, edi, edx, 0u, in_zf, eax), 0u);
         }
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));

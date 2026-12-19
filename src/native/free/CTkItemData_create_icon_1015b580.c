@@ -128,7 +128,7 @@ double d11;
                             *out_edx = xi_ld32(self + (5304));
                             t8 = xi_ld32(self + (5304));
                             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                            t9 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, t7), t6, t5, eax, 0u, eax, in_edi, edx, esi, 0u, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                            t9 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, t7), t6, t5, eax, 0u, eax, in_edi, edx, esi, in_zf, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             t10 = (*out_edx);
                             xi_st32(self + (5388), (uint32_t)(t9));
                             eax = t9;

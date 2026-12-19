@@ -111,7 +111,7 @@ L_1007e65e: ;
     edx = t10;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbcu, 0u, 0u, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, 0u, edx, 0xbcu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbcu, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, edx, 0xbcu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     *out_edx = t11;
     return -arg3;

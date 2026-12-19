@@ -387,7 +387,7 @@ E_1012b5ff:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t27 = (uint32_t)(uintptr_t)((menu_actionm1_fn_1012b2d0((struct menu_actionm1 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ecx, 0u, ebp, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, eax, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t27 = (uint32_t)(uintptr_t)((menu_actionm1_fn_1012b2d0((struct menu_actionm1 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ecx, in_df, ebp, ebx, edi, edx, 0u, 0u, in_of, 0u, in_sf, in_zf, eax, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t28 = (*out_ecx);
     t29 = (*out_edx);
     if (arg_0x4 == 0u)

@@ -228,7 +228,7 @@ L_1019ab6d: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t30 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a668u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t30 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a668u, edx, in_esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t31 = (*out_edx);
     *out_edx = t31;
     return;

@@ -524,7 +524,7 @@ E_100094af:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1636), xi_ld32(pnx_sp0 + (-1628)));
-    t32 = fn_10312800(ecx, 0x10456568u, 0u, &pnx_callee_df);
+    t32 = fn_10312800(ecx, 0x10456568u, in_df, &pnx_callee_df);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     eax = t32;
@@ -542,7 +542,7 @@ E_100094c2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1628), xi_ld32(pnx_sp0 + (-1628)));
-    t35 = fn_10312800(ecx, 0x10456568u, 0u, &pnx_callee_df);
+    t35 = fn_10312800(ecx, 0x10456568u, in_df, &pnx_callee_df);
     t36 = (*out_ecx);
     t37 = (*out_edx);
     eax = t35;

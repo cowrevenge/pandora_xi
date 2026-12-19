@@ -896,7 +896,7 @@ E_10016d26:
 E_10016d30:
         xi_st32(pnx_sp0 + (-124), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-        (registry_save_pad_config(XI_CAST(unsigned char *, ecx), 0u, 0u, ebp, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (registry_save_pad_config(XI_CAST(unsigned char *, ecx), 0u, in_df, ebp, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         loc_6c = in_ebx;
         loc_70 = in_ebp;
         loc_74 = in_esi;

@@ -401,7 +401,7 @@ E_10151f4e:
     t21 = (XI_GLOBAL(uint32_t, 0x10664520u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t22 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t21), 0x10151e00u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), 0u, 0x1034f2b8u, 1u, 0u, 0u, 0u, 0u, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
+    t22 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t21), 0x10151e00u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), 0u, 0x1034f2b8u, 1u, 0u, 0u, 0u, in_df, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     eax = t22;

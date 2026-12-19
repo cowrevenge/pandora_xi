@@ -484,7 +484,7 @@ E_10080b04:
 E_10080b10:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xffu, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xffu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xffu, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xffu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t29 = (*out_edx);
     edx = t29;
 E_10080b23:
@@ -520,7 +520,7 @@ E_10080b41:
 E_10080b4c:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x100u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x100u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     edx = t20;
 E_10080b5f:
@@ -553,7 +553,7 @@ E_10080b81:
 E_10080b8d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x100u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x100u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     edx = t26;
 E_10080ba0:
@@ -598,7 +598,7 @@ E_10080bcd:
 E_10080bd9:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x145u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x145u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x145u, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x145u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     edx = t16;
 E_10080bec:
@@ -637,7 +637,7 @@ E_10080c06:
 E_10080c12:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x146u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x146u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x146u, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x146u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     edx = t13;
 E_10080c25:

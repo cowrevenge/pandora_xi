@@ -159,7 +159,7 @@ E_10134279:
     t23 = (*out_edx);
     *out_ebx = in_ebx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
-    menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10134530u, 0u, t22, 0u, 0u, 1u, 0u, 0u, 0u, 0u, ebp, ebx, edi, 0u, 0u, pf, sf, zf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10134530u, 0u, t22, 0u, 0u, 1u, 0u, 0u, 0u, in_df, ebp, ebx, edi, 0u, in_of, pf, sf, zf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

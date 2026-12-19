@@ -66,7 +66,7 @@ L_100fd043: ;
     xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156))));
     xi_st32(pnx_sp0 + (-176), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-180), xi_ld32(pnx_sp0 + (-168)));
-    t1 = send_0x102_extended_job(XI_CAST(unsigned char *, arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t1 = send_0x102_extended_job(XI_CAST(unsigned char *, arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), in_df, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return t1;
 L_100fd03d: ;
     eax = xi_ld8(XI_PTR(unsigned char *, edx + (uint16_t)arg3 + 4u));

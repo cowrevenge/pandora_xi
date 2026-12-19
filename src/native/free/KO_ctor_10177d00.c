@@ -72,7 +72,7 @@ L_10177d16: ;
     *out_edx = t8;
     t9 = (uint32_t)(uintptr_t)((MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x343e8u), &pnx_callee_eax), 0u));
     t10 = (*out_edx);
-    t11 = (uint32_t)(uintptr_t)(KO_ctor_step_CallForEachElement((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), 0u, eax, ebp, t10, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+    t11 = (uint32_t)(uintptr_t)(KO_ctor_step_CallForEachElement((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), in_df, eax, ebp, t10, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t12 = (*out_edx);
     *out_edx = t12;
     (EffectOffscreen_Init((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x3959cu)), 0u);

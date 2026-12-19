@@ -267,7 +267,7 @@ E_1006496e:
     xi_st32(pnx_sp0 + (-292), (uint32_t)(t5));
     *out_eax = t5;
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-    t6 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), t5, 0u, ebp, ebx, edi, edx, esi), 0u));
+    t6 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), t5, in_df, ebp, ebx, edi, edx, esi), 0u));
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-264), (uint32_t)(t6));
     if (t6 != 0u)
@@ -426,7 +426,7 @@ E_10064a33:
     xi_st32(pnx_sp0 + (-292), (uint32_t)(eax + 2u));
     *out_eax = eax + 2u;
     xi_st32(pnx_sp0 + (284), xi_ld32(pnx_sp0 + (-288)));
-    t20 = (gcPMsgDbg_ScanMessageCB_shared_step_a(XI_CAST(unsigned char *, edi + 0x330u), eax + 2u, 0u, ebp, ebx, edi, edx, esi), 0u);
+    t20 = (gcPMsgDbg_ScanMessageCB_shared_step_a(XI_CAST(unsigned char *, edi + 0x330u), eax + 2u, in_df, ebp, ebx, edi, edx, esi), 0u);
     t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-264), (uint32_t)(t20));
     edx = t21;

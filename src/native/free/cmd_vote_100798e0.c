@@ -156,7 +156,7 @@ E_100799b0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t14 = gcSwitchVote(XI_CAST(unsigned char *, ebx), esi, esi, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = gcSwitchVote(XI_CAST(unsigned char *, ebx), esi, esi, in_df, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     if ((uint8_t)t14 == 1u)
     {

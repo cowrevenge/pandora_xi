@@ -569,7 +569,7 @@ E_100d4cd9:
         eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(float, 0x1032a3d8u)), (*pnx_top), 0u, in_fswx);
 E_100d4cf4:
         xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    t31 = (uint32_t)(uintptr_t)((XiSkeletonActor_EnterWater((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, ebp, ebx, edi, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t31 = (uint32_t)(uintptr_t)((XiSkeletonActor_EnterWater((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, ebp, ebx, edi, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         eax = t31;
 E_100d4cfb:
 L_100d4d08: ;

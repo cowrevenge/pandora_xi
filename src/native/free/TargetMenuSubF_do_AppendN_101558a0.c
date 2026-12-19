@@ -25,7 +25,7 @@ void TargetMenuSubF_do_AppendN(uint32_t param_1, uint32_t param_2, uint32_t para
         TextInputFiles_AppendN(0u, XI_CAST(unsigned char *, 0u), in_esi, in_ebx, in_ebp, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         iVar2 = param_2 + 1;
         uVar1 = DmsgText_PickFormString(param_5, param_6, 1, param_8, param_7 == 4, &pnx_callee_edx);
-        (TextInputFiles_Append(uVar1, 0u, 0u, in_ebp, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (TextInputFiles_Append(uVar1, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, 0u, in_sf, in_zf, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1 + param_3)) == '~') {
         TextInputFiles_AppendN(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), iVar2 + param_1, param_3 - iVar2, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);

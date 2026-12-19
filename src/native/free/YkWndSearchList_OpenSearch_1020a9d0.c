@@ -254,7 +254,7 @@ L_1020aaa9: ;
 E_1020aaa9:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    YkWndSearchList_do_gcCacheCollectFriendID(XI_CAST(unsigned char *, ecx), arg2, 0u, 3u, 0x1020ac30u, (uint32_t)(uintptr_t)(self), 5u, 0u, 0u, in_ebx, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    YkWndSearchList_do_gcCacheCollectFriendID(XI_CAST(unsigned char *, ecx), arg2, 0u, 3u, 0x1020ac30u, (uint32_t)(uintptr_t)(self), 5u, in_df, 0u, in_ebx, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_ecx);
     t49 = (*out_edx);
     ecx = t48;
@@ -265,7 +265,7 @@ E_1020aabd:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    gcCacheSubmitQueryForAuctionStackItemHist2(arg2, 0u, 3u, 0x1020ac30u, 0u, 0u, in_ebx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    gcCacheSubmitQueryForAuctionStackItemHist2(arg2, 0u, 3u, 0x1020ac30u, in_df, 0u, in_ebx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t46 = (*out_ecx);
     t47 = (*out_edx);
     ecx = t46;

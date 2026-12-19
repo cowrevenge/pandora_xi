@@ -128,7 +128,7 @@ E_10109238:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = NetCellFont_AllocCopy(XI_CAST(unsigned char *, xi_ld32(self + (4))), t5, ebx, esi, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = NetCellFont_AllocCopy(XI_CAST(unsigned char *, xi_ld32(self + (4))), t5, ebx, esi, in_df, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     if (t6 == 0u)
     {

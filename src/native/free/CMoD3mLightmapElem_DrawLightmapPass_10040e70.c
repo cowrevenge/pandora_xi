@@ -143,7 +143,7 @@ E_10040ee4:
             ebp = t3;
 E_10040ecb:
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            (CMoElemFamily_SharedEarlyExit((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, ebp, 0u, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CMoElemFamily_SharedEarlyExit((unsigned char *)(uintptr_t)(uintptr_t)(self), in_df, ebp, 0u, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_edx);
             edx = t8;
         }
@@ -164,7 +164,7 @@ E_10040ef1:
         *out_esi = esi;
         *out_eax = t12;
         *out_edx = t11;
-    t13 = (uint32_t)(uintptr_t)((YmElem_RestoreDevice((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffu, 0u, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (uint32_t)(uintptr_t)((YmElem_RestoreDevice((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffu, in_df, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t14 = (*out_edx);
         *out_edx = t14;
         t15 = (CMoD3mLightmapElem_pop_world_matrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -194,7 +194,7 @@ E_10040ef1:
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t26));
         *out_esi = esi;
         *out_edx = t27;
-        (YmElem_RestoreDevice((unsigned char *)(uintptr_t)(uintptr_t)(self), t26, 0u, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YmElem_RestoreDevice((unsigned char *)(uintptr_t)(uintptr_t)(self), t26, in_df, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t28 = (*out_edx);
         t29 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
         t30 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));

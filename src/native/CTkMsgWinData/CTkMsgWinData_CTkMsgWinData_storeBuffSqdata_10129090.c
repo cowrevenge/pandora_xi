@@ -232,7 +232,7 @@ L_101291f4: ;
     xi_st32(pnx_sp0 + (-4688), (uint32_t)(t20));
     *out_eax = t20;
     xi_st32(pnx_sp0 + (4684), xi_ld32(pnx_sp0 + (-4684)));
-    t21 = CTkMsgWinData_fn_10127280(XI_CAST(struct CTkMsgWinData *, esi), 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t21 = CTkMsgWinData_fn_10127280(XI_CAST(struct CTkMsgWinData *, esi), in_df, (uint32_t *)(uintptr_t)(out_edx));
     eax = t21;
 L_10129204: ;
     ebp = xi_ld32(pnx_sp0 + (-4660));

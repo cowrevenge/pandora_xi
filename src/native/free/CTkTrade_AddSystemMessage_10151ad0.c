@@ -78,7 +78,7 @@ E_10151b2d:
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-220), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-216)));
-    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, eax, in_ebp, 0u, edi, (*out_edx), 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax));
+    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, in_df, eax, in_ebp, 0u, edi, (*out_edx), 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

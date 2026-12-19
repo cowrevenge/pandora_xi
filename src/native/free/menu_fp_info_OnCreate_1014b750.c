@@ -29,7 +29,7 @@ void menu_fp_info_OnCreate(uint32_t param_1, uint32_t in_ebx, uint32_t in_edi, u
       if (cVar1 == '\0') {
         (send_0x0C2(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
-      (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (*out_ecx)), 4294966297u, 4294966297u, 0u, 0u, in_ebx, in_edi, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (*out_ecx)), 4294966297u, 4294966297u, 0u, 0u, in_ebx, in_edi, (*out_edx), in_zf, &pnx_callee_edx), 0u);
       (CTkMenuMng_fn_10161670(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 0u, in_ebx, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       cVar1 = player_in_mog_house_or_nomad(0u, (*out_edx), (*out_edx), &pnx_callee_edx);
       if ((cVar1 == '\0') || (cVar1 = player_can_use_item_gate(), cVar1 != '\0')) {

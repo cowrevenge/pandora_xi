@@ -66,7 +66,7 @@ E_1007f329:
 E_1007f335:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x45u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x45u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x45u, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x45u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

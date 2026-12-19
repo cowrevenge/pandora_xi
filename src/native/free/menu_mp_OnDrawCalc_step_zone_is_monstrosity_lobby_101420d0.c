@@ -44,7 +44,7 @@ uint32_t eax;
             t5 = (edx & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825eu));
             *out_edx = t5;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, 0u, eax, edi, 0u);
+            t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, in_df, eax, edi, 0u);
             t7 = (*out_edx);
             if ((XI_GLOBAL(uint8_t, 0x1057825cu)) & 1u)
             {

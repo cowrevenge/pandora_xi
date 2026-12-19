@@ -207,7 +207,7 @@ E_100a2eb3:
     t21 = (uint32_t)(uintptr_t)((recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, t20, loc_4), 0u));
     t22 = (*out_edx);
     *out_edx = t22;
-    t23 = (uint32_t)(uintptr_t)(recv_0x04D_fragments_step_getMOTDSigForLang_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
+    t23 = (uint32_t)(uintptr_t)(recv_0x04D_fragments_step_getMOTDSigForLang_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df));
     t24 = (*out_edx);
     if ((uint8_t)t23 == 0u)
     {

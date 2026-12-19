@@ -103,7 +103,7 @@ E_100803bf:
     *out_eax = (uint8_t)arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-1584), xi_ld32(pnx_sp0 + (-1544)));
-    t2 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9cu, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x9cu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9cu, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x9cu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -123,7 +123,7 @@ E_100803e4:
     *out_eax = (uint8_t)arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1544), xi_ld32(pnx_sp0 + (-1544)));
-    t4 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9du, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x9du, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9du, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x9du, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

@@ -207,7 +207,7 @@ E_1007f9f8:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0xc0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xc0u, cf, 0u, ebp, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xc0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xc0u, cf, in_df, ebp, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xc0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-124));
     *out_edi = xi_ld32(pnx_sp0 + (-128));
@@ -327,7 +327,7 @@ E_1007facb:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0xeu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xeu, cf, 0u, ebp, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xeu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xeu, cf, in_df, ebp, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xeu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t22 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-124));
     *out_edi = xi_ld32(pnx_sp0 + (-128));
@@ -339,7 +339,7 @@ E_1007fae6:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0x45u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x45u, cf, 0u, ebp, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x45u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x45u, cf, in_df, ebp, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x45u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-124));
     *out_edi = xi_ld32(pnx_sp0 + (-128));

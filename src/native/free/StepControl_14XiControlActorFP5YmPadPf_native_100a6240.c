@@ -2606,7 +2606,7 @@ E_100a6ba2:
     *out_edx = edx;
     t233 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t234 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, t233), 0x41u, 0u, 0u, 0u, in_ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x41u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t234 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, t233), 0x41u, 0u, 0u, 0u, in_ebx, edi, edx, 0u, 0u, 0u, 0u, in_zf, edx, 0x41u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t235 = (*out_ecx);
     t236 = (*out_edx);
     eax = t234;
@@ -3380,7 +3380,7 @@ E_100a7282:
     xi_st32(pnx_sp0 + (-236), (uint32_t)(0x41u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t433 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x41u, 0u, 0u, 0u, in_ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x41u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t433 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x41u, 0u, 0u, 0u, in_ebx, edi, edx, 0u, 0u, 0u, 0u, in_zf, edx, 0x41u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t433;
     goto L_100a728f;
 L_100a72af: ;

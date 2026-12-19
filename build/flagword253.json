@@ -1,0 +1,11322 @@
+{
+ "flag_rows": [
+  {
+   "e": "100016c0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 59849,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     7,
+     "101b2710",
+     "FsTextInput_fn_101b2710",
+     "in_zf"
+    ],
+    [
+     "of",
+     "in_of",
+     12,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     14,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     15,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_zf"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "10007860",
+     "Input_HandleChar",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "10007860",
+     "Input_HandleChar",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "10007860",
+     "Input_HandleChar",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10002840",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15385,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "100055a0",
+     "registry_save_pad_config_inner_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10005320",
+     "registry_save_pad_config_step_strtok_a",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10005130",
+     "registry_save_pad_config_step_strtok_b",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10004060",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 83701,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     13,
+     "100a0200",
+     "recv_0x032_event",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "100a03c0",
+     "recv_0x033_eventstr",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "100a02d0",
+     "recv_0x034_eventnum",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10004f10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21015,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10005a40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 358580,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100089d0",
+     "DirectInput_PollMouse",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100083d0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 28087,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10008d90",
+     "XInput_ProbeDll",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100091b0",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 52886,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10312800",
+     "fn_10312800",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10010d20",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 95730,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10177d00",
+     "KO_ctor",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "1011c8b0",
+     "menu_ncol_shape_load",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10011a00",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 205905,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100384b0",
+     "Font_QueueText",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "10013ad0",
+     "Frame_Render_step_XiPowerThreadResume",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "101a2e80",
+     "FsMacroController_onKeyDown",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "10017230",
+     "GammaRamp_ApplyIfChanged",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1000ae40",
+     "KO_MapLocation_fn_1000ae40",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10014120",
+     "MainFlow_open_item_data_and_picture",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10013f10",
+     "MainFlow_open_title_picture_menu",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     5,
+     "10014ad0",
+     "MainFlow_wait_menu_ok",
+     "in_zf"
+    ],
+    [
+     "af",
+     "in_af",
+     1,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10015510",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11890,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10021ae0",
+     "Camera_DiffersFromSaved",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "100150d0",
+     "YmDB_set_camera_from_manager",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100157e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 46289,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "10002f20",
+     "Gfx_CreateD3DHolder",
+     "in_df"
+    ],
+    [
+     "af",
+     "in_af",
+     3,
+     "10016f60",
+     "keyinput_load_library",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     4,
+     "10016f60",
+     "keyinput_load_library",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10016f60",
+     "keyinput_load_library",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "10016f60",
+     "keyinput_load_library",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "10016f60",
+     "keyinput_load_library",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "10016f60",
+     "keyinput_load_library",
+     "in_zf"
+    ],
+    [
+     "cf",
+     "in_cf",
+     0,
+     "10002460",
+     "main_inner_step_f",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "10002460",
+     "main_inner_step_f",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     6,
+     "10002460",
+     "main_inner_step_f",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     8,
+     "10002460",
+     "main_inner_step_f",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10002460",
+     "main_inner_step_f",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     1,
+     "10015f80",
+     "main_step_os_version_service_pack_string",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10016870",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 61939,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10002840",
+     "registry_save_pad_config",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10018310",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3669,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10018180",
+     "ErrorReport_RegisterCallback",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100224d0",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 101051,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10033800",
+     "Model_BeginOffscreenPass",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "10023290",
+     "cloth_skin_apply",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1002b6e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 106108,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10033da0",
+     "Shadow_DrawByMode",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1002dc10",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 207270,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10033800",
+     "Model_BeginOffscreenPass",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1003f130",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 27346,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10043e50",
+     "DynVB_Create",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1003fee0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 39915,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10043e50",
+     "DynVB_Create",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1003fda0",
+     "YmScheduler_fn_1003fda0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10040c20",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10008,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10183760",
+     "VCalibrate2_fn_10183760",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10040e70",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12013,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100472f0",
+     "YmElem_RestoreDevice",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100412b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 76133,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10046070",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 29108,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100472f0",
+     "YmElem_RestoreDevice",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100467e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 105026,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "1018b9e0",
+     "XiZone_XiZone_GetAmbient",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100575a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 62008,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     6,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_cf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     13,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     15,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     16,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100496f0",
+     "Idle_11YmGeneraterFP6YmElem_native",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     8,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     10,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10057fb0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 1317350,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100496f0",
+     "Idle_11YmGeneraterFP6YmElem_native",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100aa940",
+     "SetBlowBack_14XiControlActorFP7XiActorUifff_native",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10021280",
+     "YmCameraManager_GetDefaultCamera",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10056bb0",
+     "YmScheduler_Execute_P7XiActorP7XiActorP15YmS",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100690a0",
+     "script_value_greater_equal",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100691c0",
+     "script_value_not_equal",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100642b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9794,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10064360",
+     "script_define_set_name",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10064910",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 41772,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10064cd0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11178,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10064db0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 67722,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10065250",
+   "tier": "noisy",
+   "why": "out-of-region write",
+   "bytes": 8171,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100644c0",
+     "gcPMsgDbg_ScanMessageCB_inner_step_inner_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10067d40",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 2544,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100679e0",
+     "script_value_set_string",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10067d90",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 2531,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100679e0",
+     "script_value_set_string",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1006a180",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6498,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1006b900",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 2125,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1006b940",
+     "script_do__strcmpi",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10076ab0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 105577,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10076ff0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 88814,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10076a70",
+     "Arg_StripQuotes",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078260",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10376,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100783c0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10542,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100784a0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 11078,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100785a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15664,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     7,
+     "100e3570",
+     "send_0x0B6_chat_name",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078720",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 11790,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078800",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 14463,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078960",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 14461,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078ac0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 11339,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078be0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 17152,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078d80",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 17152,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10078f20",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10524,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10079000",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10554,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10079420",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 57292,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100f8cc0",
+     "gcSwitchProposal",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100798e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 17290,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100f8d30",
+     "gcSwitchVote",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10079d40",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 17351,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007a0b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4867,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007a7a0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 33755,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007ad70",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 34070,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1012c1d0",
+     "CastBarMenu_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007b0f0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 6661,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10077e90",
+     "cmdf_COM_CAMP_inner_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007b390",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 17670,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_cf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "101efff0",
+     "cmd_equip_step_item_find_in_bags_by_name_b",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007bd80",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9434,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "1007bed0",
+     "cmd_do_gcGroupLookStart",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007bf30",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 19902,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007c1d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 2880,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     8,
+     "1007a1c0",
+     "SeekIdByString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007d3e0",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 16154,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e9220",
+     "gcGroupStrike2Set",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "100e9420",
+     "send_0x077_group_change2",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007d9c0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 14845,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007dc00",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 16347,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007e190",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 4256,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007e630",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 9646,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007e8d0",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 6041,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007eb60",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6292,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "1007bed0",
+     "cmd_do_gcGroupLookStart",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "1007bed0",
+     "cmd_do_gcGroupLookStart",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007f320",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9561,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007f480",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3273,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007f500",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11257,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007f5c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5944,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007f680",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10762,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007f750",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9690,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1007f990",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 27950,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10080390",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21060,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10080570",
+   "tier": "nocompile",
+   "why": "compile_error",
+   "bytes": 3666,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "100805f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 22268,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10080830",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 6926,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     1,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "100808e0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 44179,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100856f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 17835,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100536c0",
+     "CMoGeneratorClone_CreateInstance",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10093720",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 11430,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "10093a30",
+     "Acter_ClearGlobalBlocks",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10094190",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 102630,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "10084210",
+     "XiActor_EnableUserControlCamera",
+     "in_fswx"
+    ],
+    [
+     "af",
+     "in_af",
+     1,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10095900",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 58879,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10096640",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 100274,
+   "hits": [
+    [
+     "of",
+     "in_of",
+     7,
+     "100997b0",
+     "Acter_update_player_target_state",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "100997b0",
+     "Acter_update_player_target_state",
+     "in_sf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "100983f0",
+     "XiAtelBuff_SendCharPos",
+     "in_fswx"
+    ],
+    [
+     "af",
+     "in_af",
+     1,
+     "10094190",
+     "ZoneSetUp",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10094190",
+     "ZoneSetUp",
+     "in_cf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10094190",
+     "ZoneSetUp",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "10094190",
+     "ZoneSetUp",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "10094190",
+     "ZoneSetUp",
+     "in_sf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "of",
+    "sf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a0200",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5120,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100aed00",
+     "InitEvent",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a02d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5501,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100aed00",
+     "InitEvent",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a03c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7435,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100aed00",
+     "InitEvent",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a2610",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7290,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1018de60",
+     "YkWndSearchList_wraps_AddMsg_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a2dd0",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 16987,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100a2f00",
+     "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a38b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 15057,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1014ce80",
+     "CTkPost_RequestEnterPostMode",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     7,
+     "1014ce80",
+     "CTkPost_RequestEnterPostMode",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1012f1b0",
+     "menu_keytops3_fn_1012f1b0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a3ac0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 26494,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a40a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5278,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     7,
+     "100e3570",
+     "send_0x0B6_chat_name",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100a6240",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 225166,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100a77a0",
+     "StepControl_14XiControlActorFP5YmPadPf_inner_step",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100a80d0",
+     "XiControlActor_GetMoveVecDirId",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10021110",
+     "YmCameraManager_SetEye_P7XiActor",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100b0a00",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 32946,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1012c1d0",
+     "CastBarMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1012c500",
+     "EventTimerMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     7,
+     "10209890",
+     "YkWndSearchMenuZone_OpenWindow",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "100bc280",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 70978,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100b0910",
+     "XiEvent_CodeDeliveryBox",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "100b2280",
+     "XiEvent_CodeMapQueryMulti",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "100b0a00",
+     "XiEvent_CodeMultiB4",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100b07f0",
+     "XiEvent_CodeWaitTimer",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100b0870",
+     "XiEvent_CodeWait",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100be060",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 74879,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "100bf3e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 176774,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10259410",
+     "DmsgText_AppendString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100c0500",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 155437,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     3,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     4,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "100c1650",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 218562,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101c9440",
+     "format_number_with_separators",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100c63d0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 355837,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100c9c10",
+     "CXiSkeletonActor_PlaceAttachedInRing",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100c9c10",
+     "CXiSkeletonActor_PlaceAttachedInRing",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "10028370",
+     "CXiSkeletonActor_do_GetTargetableElemPos",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100553c0",
+     "CXiSkeletonActor_do_IsFloatClassAccepted",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100ca310",
+     "XiSkeletonActor_FishingProc",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100ca310",
+     "XiSkeletonActor_FishingProc",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100cb400",
+     "XiSkeletonActor_XiSkeletonActor_queue_motion_with_blend",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100c9810",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_secondary",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100c8ed0",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_toward_target",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "100c8ed0",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_toward_target",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "100caf90",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_while_idle",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100caf90",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_while_idle",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100c9330",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_with_pitch",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "1018b8f0",
+     "XiZone_fn_1018b8f0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100d4bc0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 106332,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100d64d0",
+     "XiSkeletonActor_EnterWater",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100d64d0",
+     "XiSkeletonActor_EnterWater",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100d6370",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 8771,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10085570",
+     "XiActor_KillAllGenerater",
+     "in_fswx"
+    ],
+    [
+     "sf",
+     "in_sf",
+     8,
+     "10085570",
+     "XiActor_KillAllGenerater",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10085570",
+     "XiActor_KillAllGenerater",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100d63f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11806,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100496f0",
+     "Idle_11YmGeneraterFP6YmElem_native",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100d7ea0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 1458,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100d7ed0",
+     "NetCellFont_do_md5_init_second_copy",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100d8c60",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18079,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101041e0",
+     "FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100da5e0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 4075,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1018fd30",
+     "chat_do_ClassifyChar",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100da750",
+   "tier": "noisy",
+   "why": "fault",
+   "bytes": 87837,
+   "hits": [
+    [
+     "sf",
+     "in_sf",
+     5,
+     "100eef80",
+     "gcHnCreateProc",
+     "in_sf"
+    ]
+   ],
+   "flags": [
+    "sf"
+   ],
+   "other": []
+  },
+  {
+   "e": "100dd590",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 6476,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "100df7c0",
+     "huffman_encode_buffer",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100e2060",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 70627,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "100e2860",
+     "net_packet_decrypt",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100e37a0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 67921,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100da5e0",
+     "RecvStdChat_inner_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     9,
+     "100d9b20",
+     "ntSysChatPrint",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100e57c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7303,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100e32d0",
+     "gcCacheSaveUserMessage",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100e5980",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4862,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100e32d0",
+     "gcCacheSaveUserMessage",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "100e57c0",
+     "gcUserMessageReady",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100e9ee0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9679,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "100e9a70",
+     "RecvGroupAttr_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100f0130",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12429,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100f7790",
+     "POLSTAT_Init",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100f3860",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5834,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100f3010",
+     "NetCellFont_CopyBounded",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100f5b30",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 8907,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100f31c0",
+     "FFMsg_MsgOperation_launch",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100f8ee0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 9605,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     9,
+     "100d9b20",
+     "ntSysChatPrint",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100f9eb0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21195,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100dd520",
+     "blowfish_init_key_wrapper",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100facf0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 49875,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100fb6f0",
+     "ntSysChatPrint_wrapper",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100fbd40",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 13349,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fc8a0",
+     "fn_100fc8a0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100fcf80",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3953,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100fd100",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4580,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100fd230",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3626,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10105fe0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 11288,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101041e0",
+     "FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10109340",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3268,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101092c0",
+     "GNString__copyData",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1010bda0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12189,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10109540",
+     "FaqWndMainW__InputCB_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1010beb0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18478,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "1010c190",
+     "FDtBrowser_do_IsDone",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "1010c000",
+     "FDtBrowser_do_text_ctor",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1010c000",
+     "FDtBrowser_do_text_ctor",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1010c000",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10769,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101093b0",
+     "std_string_assign_cstr",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1010c990",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23101,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1010cb40",
+   "tier": "nocompile",
+   "why": "compile_error",
+   "bytes": 4900,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10109340",
+     "GNString_assign_substring",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "101152f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12217,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1026cc50",
+     "tcpCloseList",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1011e0b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 16426,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1011e360",
+     "menu_shape_sheet_load",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10126a90",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10229,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     14,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     16,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     17,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10126bc0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 3737,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     14,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     16,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     17,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10128ce0",
+   "tier": "timeout",
+   "why": "timeout",
+   "bytes": 41046,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10129980",
+     "CTkMsgWinData_CTkMsgWinData_filter_line",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     8,
+     "10128740",
+     "CTkMsgWinData_CTkMsgWinData_recreate_buffered_log",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "10127280",
+     "CTkMsgWinData_fn_10127280",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10129090",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12097,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10127280",
+     "CTkMsgWinData_fn_10127280",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101295d0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 21022,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10128060",
+     "CTkMsgWinData_CTkMsgWinData_parse_log_line_header",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10129090",
+     "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "101299f0",
+     "CTkMsgWinData_isTargetLog",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1012a650",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9625,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10128060",
+     "CTkMsgWinData_CTkMsgWinData_parse_log_line_header",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10129090",
+     "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "101299f0",
+     "CTkMsgWinData_isTargetLog",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1012a730",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9876,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10128060",
+     "CTkMsgWinData_CTkMsgWinData_parse_log_line_header",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10129090",
+     "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "101299f0",
+     "CTkMsgWinData_isTargetLog",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1012b4b0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 46006,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10118cb0",
+     "CTkMenuCtrlData_IsOnButton",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     13,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1012bd10",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 13819,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     5,
+     "1015ee40",
+     "CTkMenuMng_RequestOpenMainMenu",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1012e880",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 32857,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     8,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     10,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1012f1b0",
+     "menu_keytops3_fn_1012f1b0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1012edd0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 3463,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10140d90",
+     "CTkMoneyCtrl_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1012f620",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9625,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10131810",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 2675,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "101322b0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 50497,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101338f0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 6237,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "1013e410",
+     "CTkItemInfo_OpenInfo",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10134250",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 38581,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     11,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     12,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_of"
+    ],
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     15,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_of"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10134620",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 8264,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "102107d0",
+     "YkWndShop_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10134670",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 7236,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "1013e3b0",
+     "CTkItemInfo_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10136670",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10907,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10136900",
+     "CTkEventMsgData_ctor",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10136e60",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 4265,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10136fd0",
+     "CTkSpoolMsg_StoreMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10136f00",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 5266,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10136fd0",
+     "CTkSpoolMsg_StoreMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10137840",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 34021,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10138180",
+     "CTkFullLog_lineDown",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10129980",
+     "CTkMsgWinData_CTkMsgWinData_filter_line",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "101295d0",
+     "CTkMsgWinData_StoreLogString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10138230",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 48348,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10138180",
+     "CTkFullLog_lineDown",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "101380e0",
+     "CTkFullLog_lineUp",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "101295d0",
+     "CTkMsgWinData_StoreLogString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10138b50",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 26237,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1013c500",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 109368,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101ca520",
+     "YkWndBazarMessage_decode_text_line_wrapper",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1013e880",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 15273,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1013f340",
+     "CTkLoot_OnKeyDown_inner_step",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1013fd30",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 13850,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101420d0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 3220,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100fd3d0",
+     "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10145760",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 5267,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145c70",
+     "MogStorageMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145ba0",
+     "PostBoxMenu_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10149750",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 7188,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10149860",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 3657,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10153310",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 86652,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10259410",
+     "DmsgText_AppendString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10154c50",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 3644,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10155aa0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 13095,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1019cff0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6451,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1019d3b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 4601,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1020a9d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23055,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "100e2ac0",
+     "YkWndSearchList_do_ClearMatching",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     7,
+     "100e29c0",
+     "YkWndSearchList_do_gcCacheCollectFriendID",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     6,
+     "100e2b60",
+     "gcCacheSubmitQueryByAuctionItem2",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     6,
+     "100e2c30",
+     "gcCacheSubmitQueryForAuctionHist2",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "100e2f10",
+     "gcCacheSubmitQueryForAuctionStackItemHist2",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     6,
+     "100e1b90",
+     "ntCacheDeleteObject",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100f9a30",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7601,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100f9940",
+     "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100f8ff0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 17618,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     9,
+     "100d9b20",
+     "ntSysChatPrint",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "100fd3d0",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 2544,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10102340",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 120467,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "100dbc70",
+     "ntGameInit_inner_step_b",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101091d0",
+   "tier": "noisy",
+   "why": "edx",
+   "bytes": 9884,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10109000",
+     "NetCellFont_AllocCopy",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101093b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 2070,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10109340",
+     "GNString_assign_substring",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1010c190",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23614,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101093b0",
+     "std_string_assign_cstr",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10117f40",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 11482,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10119a50",
+     "CTkDrawCtrlButton_SetResourceData",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10136fd0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7177,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10137580",
+     "CTkSpoolMsgData_ctor",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10139a40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 6120,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10140d90",
+     "CTkMoneyCtrl_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1012ccd0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 9262,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10134d90",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 3277,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10135de0",
+     "FFwFontSubA_menu_mcresed",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10133130",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9383,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "101431b0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11324,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     8,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     9,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     15,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     17,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     18,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1013d790",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 150057,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101cbac0",
+     "item_container_is_accessible_wrapper_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101409f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12384,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101c9440",
+     "format_number_with_separators",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10141ba0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 2881,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     5,
+     "10143e60",
+     "menu_mp_cstm_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10144d10",
+     "menu_mp_stat_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10142410",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 4734,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "1013e3b0",
+     "CTkItemInfo_Open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "101424e0",
+     "menu_menu_mp_invnt",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10145460",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 19983,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145c70",
+     "MogStorageMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145ba0",
+     "PostBoxMenu_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10143e90",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 7415,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10149580",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3936,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     8,
+     "101ec220",
+     "CTkPersonaMain_menu_bluehelp",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1014a580",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 4995,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1014a650",
+     "menu_menu_levmeri",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10145e70",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 21157,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101daf70",
+     "item_bag_window_open_by_container",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10140400",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 34629,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10133130",
+     "CTkEquip_OpenEquip",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "10133130",
+     "CTkEquip_OpenEquip",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     5,
+     "10141ba0",
+     "CTkMenuWind_OpenMpStatusMenu",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     5,
+     "102016e0",
+     "OpenPartyMenu",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     7,
+     "101e4470",
+     "YkWndClinkItem_OpenClinkItem",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     3,
+     "101f7810",
+     "map_open_for_player",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10144d10",
+     "menu_mp_stat_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10149490",
+   "tier": "noisy",
+   "why": "fault",
+   "bytes": 7570,
+   "hits": [
+    [
+     "sf",
+     "in_sf",
+     13,
+     "101f7080",
+     "YkWndList_SetCurPos",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "101f7080",
+     "YkWndList_SetCurPos",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1014ec40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11627,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101daf70",
+     "item_bag_window_open_by_container",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1014b750",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 2801,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     8,
+     "101ec220",
+     "CTkPersonaMain_menu_bluehelp",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1014f520",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9099,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101c5e50",
+     "XiTextInputContext_getString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10147ec0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3184,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1014e680",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 3753,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     7,
+     "1014ce80",
+     "CTkPost_RequestEnterPostMode",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10149e60",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6731,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10149d40",
+     "merit_format_point_line",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "10149d40",
+     "merit_format_point_line",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "10149d40",
+     "merit_format_point_line",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     13,
+     "10149d40",
+     "merit_format_point_line",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1014aae0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 6264,
+   "hits": [
+    [
+     "of",
+     "in_of",
+     9,
+     "101f6c70",
+     "menu_roomlist_fn_101f6c70",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "101f6c70",
+     "menu_roomlist_fn_101f6c70",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "101f6c70",
+     "menu_roomlist_fn_101f6c70",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1014cb70",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 28558,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1014ca70",
+     "CTkPost_show_delivery_item_message",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1014ce80",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 6777,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10154570",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 32088,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1022ed70",
+     "MenuPanels_Append",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101558a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3211,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10151ad0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4669,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10151e40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 33875,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10154bf0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 3642,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10156300",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3129,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     8,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     9,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     15,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     17,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     18,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "101556f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6865,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10159260",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7957,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     2,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1015b580",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9749,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     10,
+     "10026890",
+     "CYyIcon_CYyIcon_ctor",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1015e350",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 25178,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10117f40",
+     "CTkMenuCtrlData_SetResourceData",
+     "in_cf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     16,
+     "10117f40",
+     "CTkMenuCtrlData_SetResourceData",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1015fa00",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 99210,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10124700",
+     "CTkMouse_CTkMouse_SetMousePoint",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_fswx"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10160a70",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 24856,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_fswx"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10165070",
+   "tier": "timeout",
+   "why": "timeout",
+   "bytes": 300916,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1012e360",
+     "CTkDelivery_ctor",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1024c230",
+     "JkJobChangeRoot_ctor",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d2d0",
+     "TextInputFiles_AssignCStr",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1014d970",
+     "TkInit_step_ClearWords",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10177d00",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 8134,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10167440",
+     "KO_ctor_step_CallForEachElement",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1017b110",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7204,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1017a690",
+     "ZoneMap_FreeSlot_inner_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1018e1d0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11034,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101907a0",
+     "TextInputFiles_AllocZeroed",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1018ed80",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 8471,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1018e8d0",
+     "FsBufferedLog_flush_pages_to_file",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101b6810",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 32108,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101b4c20",
+     "FsTextBuffer_append",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101c3a90",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 30306,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101acac0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12305,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     8,
+     "101ac5e0",
+     "FsTextInput_ExpandMarkedPhrase",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1021c070",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3467,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1021be50",
+     "KmItem_Load",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "102203b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 96577,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10220c20",
+     "Camera_GetWrappedYaw",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1021fe10",
+     "MenuPanels_DrawStrongholdPanel",
+     "in_fswx"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "1021fe10",
+     "MenuPanels_DrawStrongholdPanel",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10177800",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 17957,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100e84c0",
+     "gcGmPrintSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101b5d10",
+   "tier": "fail",
+   "why": "out-of-region write",
+   "bytes": 115171,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "101b4d30",
+     "FsTextBuffer_backspace",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1017b1e0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5617,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     2,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     3,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     13,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1024da30",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 20264,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1017b510",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 171095,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "101892b0",
+     "Env_FogDistanceFactor",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1017c8b0",
+     "KO_MapLocation_VisibleCheck_Block",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "1018b9e0",
+     "XiZone_XiZone_GetAmbient",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "1018b8f0",
+     "XiZone_fn_1018b8f0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1017c9c0",
+   "tier": "fail",
+   "why": "st0",
+   "bytes": 171951,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10181bb0",
+     "VisibleCheck",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "101c2ef9",
+   "tier": "fail",
+   "why": "no clean state",
+   "bytes": 12084,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101c4260",
+     "XiFileImpl_read_timestamp_dat",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1025b6e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 74803,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "1025b600",
+     "DmsgText_CopyWithoutMarker",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101844c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 86176,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "101fcfb0",
+   "tier": "noisy",
+   "why": "call count",
+   "bytes": 3442,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100ec3f0",
+     "send_0x0D8_dungeon_param",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1024f920",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18097,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "100150d0",
+     "YmDB_set_camera_from_manager",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "100151f0",
+     "camera_manager_set_view_matrix",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "102dbba0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 20533,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "102ed12a",
+     "D3DX_jpeg_CreateDecompress",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "102f6c31",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 37576,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1030500f",
+     "D3DX_jinit_phuff_decoder",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "10313110",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 50909,
+   "hits": [
+    [
+     "fs_base",
+     "in_fs_base",
+     9,
+     "10312eed",
+     "fn_10312eed",
+     "in_fs_base"
+    ],
+    [
+     "of",
+     "in_of",
+     8,
+     "1031bb89",
+     "free_sbh_alloc_block_1031bb89",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     10,
+     "1031bb89",
+     "free_sbh_alloc_block_1031bb89",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "1031bb89",
+     "free_sbh_alloc_block_1031bb89",
+     "in_zf"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "1031b860",
+     "free_sbh_free_block_1031b860",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "1031b860",
+     "free_sbh_free_block_1031b860",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "1031b860",
+     "free_sbh_free_block_1031b860",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fs_base"
+   ]
+  },
+  {
+   "e": "1018f550",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 26345,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10197340",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2549,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10196e40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 6572,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     18,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10197be0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 24305,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10197470",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 55107,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10197b80",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 4777,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10198fc0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5437,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10199850",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 45845,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1019a2a0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 4795,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": []
+  },
+  {
+   "e": "1019a470",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 37819,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10198620",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 6069,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10198800",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 53687,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10198da0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2359,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "10199810",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2967,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1019a950",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2587,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1019aa10",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 11708,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  },
+  {
+   "e": "1019c9b0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 24610,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": []
+  }
+ ],
+ "other_rows": [
+  {
+   "e": "10017230",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 3367,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10017160",
+     "GammaRamp_BuildRamps",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10018d00",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 9488,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001a8e0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 21341,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001ad00",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 25417,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1001b520",
+     "KzQue_Kill_f",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001b5d0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5016,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001bc80",
+   "tier": "timeout",
+   "why": "timeout",
+   "bytes": 54911,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100553c0",
+     "CXiSkeletonActor_do_IsFloatClassAccepted",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001c260",
+     "VertexProc_12KzAfterImageFv_native",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001c260",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 31863,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001eaf0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 6462,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10021c10",
+     "YmCameraManager_MakeMatrix",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001ebb0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 6391,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10021c10",
+     "YmCameraManager_MakeMatrix",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1001ee60",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 382161,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10032da0",
+     "KzFQuat_KzFQuat_normalize",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10181210",
+     "VCalibrate2_fn_10181210",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "10181370",
+     "VCalibrate2_fn_10181370",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "101815b0",
+     "VCalibrate2_fn_101815b0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10021c10",
+     "YmCameraManager_MakeMatrix",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "1001e320",
+     "YmCameraManager_YmCameraManager_copy_position_if_far",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10021110",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15691,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10021c10",
+     "YmCameraManager_MakeMatrix",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10021520",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5547,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10021680",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21764,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10021900",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 18194,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "1006bfd0",
+     "Rand_SignedUniformTimes",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10021c10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9817,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10024020",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21432,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10024220",
+     "SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10024410",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 40039,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1002ac60",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 51531,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "1002b140",
+     "ModelBaseDraw_ClampPointToLocalEllipse",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1002b140",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 10761,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10033360",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 7910,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10033ea0",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 13033,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10034c70",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 27043,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10034f30",
+     "Skel_do_D3DXMatrixLookAtLH",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10034f30",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 10737,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100364e0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 23611,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100367c0",
+     "CYySoundElem_IsTimerPositive",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100368b0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 7738,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100381d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6006,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10038e10",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 46156,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1003de80",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6020,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "100544d0",
+     "ElemCurve_EvaluateWithFlag34",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1003f440",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 35226,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1003f8a0",
+     "YmDistVumElem_fn_1003f8a0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1003fc30",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4630,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1003f8a0",
+     "YmDistVumElem_fn_1003f8a0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10040ba0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6553,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10043590",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11561,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1003f8a0",
+     "YmDistVumElem_fn_1003f8a0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10043b00",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 3851,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100acdb0",
+     "XiDoorActor_SetDoorAngle",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10044590",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 4903,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "1006bfd0",
+     "Rand_SignedUniformTimes",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "1006bf80",
+     "Rand_UniformTimes",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10044ae0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 14976,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "10053dd0",
+     "YmGenerater_YmGenerater_UpdateAttachIfPresent",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10045ae0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 10385,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100458f0",
+     "YmElem_YmElem_update_life_fade",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10047830",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7948,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10045a40",
+     "CMoElem_PrepareDraw",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10047960",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15161,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100c52a0",
+     "CXiSkeletonActor_Constructor_1Arg",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100496f0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 266675,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "100544d0",
+     "ElemCurve_EvaluateWithFlag34",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "1018b8f0",
+     "XiZone_fn_1018b8f0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1004e4e0",
+   "tier": "fail",
+   "why": "st0",
+   "bytes": 1867,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "100544d0",
+     "ElemCurve_EvaluateWithFlag34",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1004e8d0",
+   "tier": "noisy",
+   "why": "fault",
+   "bytes": 879353,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10063c30",
+     "CMoSpline_SetValue",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10181590",
+     "KO_LineCollision_PfPfiii_10181590",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "1006bfd0",
+     "Rand_SignedUniformTimes",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "1006bf80",
+     "Rand_UniformTimes",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10047960",
+     "YmSkeletonElem_ctor",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100531d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15942,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100542f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5163,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10048000",
+     "YmGenerater_dtor",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1005e9c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 33307,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10063c30",
+     "CMoSpline_SetValue",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1005edc0",
+     "PathDriveActorTask_fn_1005edc0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1005eef0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 29848,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10063c30",
+     "CMoSpline_SetValue",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1005fe30",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10594,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1005edc0",
+     "PathDriveActorTask_fn_1005edc0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10082fb0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10912,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10028320",
+     "Mat4_TransformCoordInPlace",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10085060",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 16354,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10085e40",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 31749,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100c52a0",
+     "CXiSkeletonActor_Constructor_1Arg",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10087480",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 16590,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100883e0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 100937,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10088bd0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 52486,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10089100",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 102296,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10089850",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 62656,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1008abe0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 25887,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1008cd90",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 104806,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "100929a0",
+     "XiAtelBuff_CopyAllSPos",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1008e9a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 79395,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1008f200",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 2281,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1008f740",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 478140,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "100c56e0",
+     "CXiSkeletonActor_Constructor_3Arg",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1008f2f0",
+     "XiAtelBuff_ObjectDeleteSub",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100c3a60",
+     "XiLiftActor_SetLift",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10093b70",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 19654,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100ae3f0",
+     "XiEvent_ResetActersAndGlobals",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100983f0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 14386,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1009ee60",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 34323,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1009ecc0",
+     "RecvWpos_step_spell_id_is_valid_a",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1008f200",
+     "XiAtelBuff_ResetCamera",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a4d10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12606,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100aa820",
+     "XiControlActor_XiControlActor_empty_vslot131",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a4ed0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 80189,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10181a10",
+     "VCalibrate2_fn_10181a10",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100a4d10",
+     "XiCollisionActor_CorrectNormal",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a57f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 49627,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10086e90",
+     "CXiAtelActor_CopyAndWrapAngles",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100a5ec0",
+     "ControlActorView_CallUnlessFlag",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "100aadf0",
+     "XiControlActor_ActorMoveControl",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a5e10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 8847,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10021110",
+     "YmCameraManager_SetEye_P7XiActor",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a7b80",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 48311,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100a80d0",
+     "XiControlActor_GetMoveVecDirId",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a8770",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 28817,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100a9fc0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 18985,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "100aa4e0",
+     "XiControlActor_GetApproachPoint",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100aa1f0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 11313,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100aab70",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 18914,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100aadf0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 5315,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100ab880",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 5638,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "100929a0",
+     "XiAtelBuff_CopyAllSPos",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100ac4e0",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 5831,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100ac5a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 31083,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "10028370",
+     "CXiSkeletonActor_do_GetTargetableElemPos",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "1018b8f0",
+     "XiZone_fn_1018b8f0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100ad320",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23142,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "10028370",
+     "CXiSkeletonActor_do_GetTargetableElemPos",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10028320",
+     "Mat4_TransformCoordInPlace",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100ae3f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 44718,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "100933c0",
+     "Acter_CopyPosAndSnap",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "100929a0",
+     "XiAtelBuff_CopyAllSPos",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100b07f0",
+   "tier": "nocompile",
+   "why": "compile_error",
+   "bytes": 2226,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100b0870",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 2738,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100b2ea0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18007,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100b31f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10762,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100b5630",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 19540,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100b6440",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 14530,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "10084210",
+     "XiActor_EnableUserControlCamera",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100c4050",
+   "tier": "fail",
+   "why": "out-of-region write",
+   "bytes": 5184,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "100929a0",
+     "XiAtelBuff_CopyAllSPos",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100c47f0",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 27040,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100c4e80",
+   "tier": "fail",
+   "why": "no clean state",
+   "bytes": 19522,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10028320",
+     "Mat4_TransformCoordInPlace",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100c83c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 63633,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100d4b20",
+     "XiSkeletonActor_GetRetIdleFrameTailQue",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100c8930",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 26263,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100c9c10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 69046,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100cae60",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 7304,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100cb4e0",
+   "tier": "fail",
+   "why": "no clean state",
+   "bytes": 84636,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "1018b9e0",
+     "XiZone_XiZone_GetAmbient",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100cd040",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 43184,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10085ad0",
+     "XiActor_fn_10085ad0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100cdf90",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 9492,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100ce180",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6760,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100cfc10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23399,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10028320",
+     "Mat4_TransformCoordInPlace",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100cff40",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 44660,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10028320",
+     "Mat4_TransformCoordInPlace",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100d54c0",
+   "tier": "fail",
+   "why": "no clean state",
+   "bytes": 42194,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "100d7240",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 6638,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100c52a0",
+     "CXiSkeletonActor_Constructor_1Arg",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10117520",
+   "tier": "noisy",
+   "why": "eax",
+   "bytes": 33118,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10118db0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 14740,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10124700",
+     "CTkMouse_CTkMouse_SetMousePoint",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10119550",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 35863,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10124bc0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 27140,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10125040",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 6541,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1012c660",
+   "tier": "noisy",
+   "why": "call count",
+   "bytes": 15052,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1013a5b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 13894,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "101177d0",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 74360,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1011a150",
+     "CTkMenuCtrlData_BlurFrame_P6CShapessss",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10125170",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18292,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1012cae0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 8440,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10122e30",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 28532,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10125fe0",
+     "CTkMenuMng_hit_test_cursor",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10126200",
+     "CTkMouse_GetCameraH",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10126190",
+     "CTkMouse_GetCameraV",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10126100",
+     "CTkMouse_GetMoveH",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1012c0f0",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 8341,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10125360",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 142493,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10118cb0",
+     "CTkMenuCtrlData_IsOnButton",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10125fe0",
+     "CTkMenuMng_hit_test_cursor",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10125040",
+     "NetCellFont_UpdateHoldState4",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10138020",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 10113,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10137b80",
+     "CTkFullLog_CTkFullLog_draw_tab_strip",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1014f960",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 9203,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1014fa80",
+     "CTkSubWindow_DrawMP",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1014fb10",
+     "CTkSubWindow_DrawTP",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1014feb0",
+     "CTkSubWindow_DrawTime",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1014fe20",
+     "CTkSubWindow_do_draw_string_right",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1014fb90",
+     "menu_subwindo_OnDrawPrimitive_step_draw_string_right",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1014fc20",
+     "menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "101587f0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 30039,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10158c40",
+     "CTkInputCtrl_GetLRTarget",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10158ca0",
+     "CTkInputCtrl_GetShortCutTarget",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10083ec0",
+     "CXiActor_FindNearestToTarget_Mode0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10083ee0",
+     "CXiActor_FindNearestToTarget_Mode1",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10083f00",
+     "XiActor_CXiActor_FindNearestToTarget_Mode2",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "101585f0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11260,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10158b40",
+     "Target_ActOrTrySubSelect",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10161990",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 6055,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10162510",
+     "CTkDrawMessageWindow_fn_10162510",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10161d60",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 5340,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10162510",
+     "CTkDrawMessageWindow_fn_10162510",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1015dd90",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 5470,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10118cb0",
+     "CTkMenuCtrlData_IsOnButton",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "101693b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 74411,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1016c390",
+     "ZoneMap_IsPointInTriangle",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1016a990",
+   "tier": "fail",
+   "why": "out-of-region write",
+   "bytes": 81515,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1016c390",
+     "ZoneMap_IsPointInTriangle",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1016a2d0",
+   "tier": "fail",
+   "why": "out-of-region write",
+   "bytes": 68877,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1016c390",
+     "ZoneMap_IsPointInTriangle",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10187720",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 65966,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10188a50",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 7002,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1018b8f0",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 2819,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "101892b0",
+     "Env_FogDistanceFactor",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1016b1d0",
+   "tier": "fail",
+   "why": "out-of-region write",
+   "bytes": 109043,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1016c390",
+     "ZoneMap_IsPointInTriangle",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1019ead0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4440,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10178b30",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 21088,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "10055130",
+     "CTsZoneMap_Render_inner_step_b",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1017a3f0",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 10998,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1017c8b0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5624,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10181bb0",
+     "VisibleCheck",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1017de20",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 316409,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10181bb0",
+     "VisibleCheck",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10183da0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 85907,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10181bb0",
+     "VisibleCheck",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1024e2a0",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 40200,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1024f0d0",
+     "StAvatar_UpdateHeading",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1024f600",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 27219,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1027d130",
+     "SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "101815d0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 11498,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10181210",
+     "VCalibrate2_fn_10181210",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10189490",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 14946,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1021fe10",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 22621,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "102201a0",
+     "MenuPanels_DrawLabelBar",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1024e780",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 67492,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1027ad10",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 12925,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "1027af40",
+     "SqQuat_NormalizeVec4",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10196c90",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 19898,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10196a20",
+     "FsConfigMenu_DrawButtonShape",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "101970a0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 19258,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10196a20",
+     "FsConfigMenu_DrawButtonShape",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1019b030",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 14847,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10196a20",
+     "FsConfigMenu_DrawButtonShape",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "10169b40",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 74111,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1016c390",
+     "ZoneMap_IsPointInTriangle",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  },
+  {
+   "e": "1016c5d0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 50103,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1016cb60",
+     "ZoneMapLoad_TriangleNormal",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1016c390",
+     "ZoneMap_IsPointInTriangle",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ]
+  }
+ ]
+}

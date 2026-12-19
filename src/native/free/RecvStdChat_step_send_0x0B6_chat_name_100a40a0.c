@@ -55,7 +55,7 @@ E_100a40a9:
     edx = t3;
 E_100a40b5:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, 0u, arg1, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, in_df, arg1, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_100a40c4:
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -87,7 +87,7 @@ E_100a40e1:
     edx = t6;
 E_100a40ed:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, 0u, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, in_df, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_100a40fc:
     *out_esi = in_esi;
     *out_edi = in_edi;

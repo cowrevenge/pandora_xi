@@ -75,7 +75,7 @@ E_1008084c:
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    ChatLog_AddFormattedMessage(0x1035814cu, 0u, 0u, 0u, eax, in_ebp, in_ebx, in_edi, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddFormattedMessage(0x1035814cu, in_af, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, esi, in_of, 0u, in_sf, in_zf, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;

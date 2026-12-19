@@ -99,7 +99,7 @@ E_1010bdcd:
 E_1010bdd6:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-2068), xi_ld32(pnx_sp0 + (-2056)));
-    t1 = FaqWndMainW__InputCB_shared_step(XI_CAST(unsigned char *, arg2), 0u);
+    t1 = FaqWndMainW__InputCB_shared_step(XI_CAST(unsigned char *, arg2), in_df);
     if ((uint16_t)t1 <= 0x7feu)
     {
         ebx = t1;

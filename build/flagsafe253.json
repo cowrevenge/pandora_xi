@@ -1,0 +1,9337 @@
+{
+ "safe": [
+  {
+   "e": "100016c0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 59849,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     7,
+     "101b2710",
+     "FsTextInput_fn_101b2710",
+     "in_zf"
+    ],
+    [
+     "of",
+     "in_of",
+     12,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     14,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     15,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_zf"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "10007860",
+     "Input_HandleChar",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "10007860",
+     "Input_HandleChar",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "10007860",
+     "Input_HandleChar",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CApp_RunMainLoop_step_call_ImmGetVirtualKey_100016c0.c"
+  },
+  {
+   "e": "10002840",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15385,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "100055a0",
+     "registry_save_pad_config_inner_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10005320",
+     "registry_save_pad_config_step_strtok_a",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10005130",
+     "registry_save_pad_config_step_strtok_b",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\registry_save_pad_config_10002840.c"
+  },
+  {
+   "e": "10004060",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 83701,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     13,
+     "100a0200",
+     "recv_0x032_event",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "100a03c0",
+     "recv_0x033_eventstr",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "100a02d0",
+     "recv_0x034_eventnum",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\evb_delete_recorded_event_files_10004060.c"
+  },
+  {
+   "e": "10004f10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21015,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\parse_zone_menu_log_options_10004f10.c"
+  },
+  {
+   "e": "10005a40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 358580,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100089d0",
+     "DirectInput_PollMouse",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "101b29f0",
+     "FsTextInput_fn_101b29f0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Frame_Render_step_sys_get_frame_delta_clamped_10005a40.c"
+  },
+  {
+   "e": "100083d0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 28087,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10008d90",
+     "XInput_ProbeDll",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\DirectInput_InstallJoystick_100083d0.c"
+  },
+  {
+   "e": "100091b0",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 52886,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10312800",
+     "fn_10312800",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\KO_MapLocation\\KO_MapLocation_fn_100091b0_100091b0.c"
+  },
+  {
+   "e": "10010d20",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 95730,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10177d00",
+     "KO_ctor",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "1011c8b0",
+     "menu_ncol_shape_load",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\App_InitScene_10010d20.c"
+  },
+  {
+   "e": "10011a00",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 205905,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100384b0",
+     "Font_QueueText",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "10013ad0",
+     "Frame_Render_step_XiPowerThreadResume",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "101a2e80",
+     "FsMacroController_onKeyDown",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "10017230",
+     "GammaRamp_ApplyIfChanged",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1000ae40",
+     "KO_MapLocation_fn_1000ae40",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "101d0b00",
+     "MainFlow_draw_copyright_line",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10014120",
+     "MainFlow_open_item_data_and_picture",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10013f10",
+     "MainFlow_open_title_picture_menu",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     5,
+     "10014ad0",
+     "MainFlow_wait_menu_ok",
+     "in_zf"
+    ],
+    [
+     "af",
+     "in_af",
+     1,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "10018850",
+     "music_resolve_bgw_path",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Frame_Render_10011a00.c"
+  },
+  {
+   "e": "10015510",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11890,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "10021ae0",
+     "Camera_DiffersFromSaved",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "100150d0",
+     "YmDB_set_camera_from_manager",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\MainFlow_update_camera_and_view_transform_10015510.c"
+  },
+  {
+   "e": "100157e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 46289,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "10002f20",
+     "Gfx_CreateD3DHolder",
+     "in_df"
+    ],
+    [
+     "af",
+     "in_af",
+     3,
+     "10016f60",
+     "keyinput_load_library",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     4,
+     "10016f60",
+     "keyinput_load_library",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10016f60",
+     "keyinput_load_library",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "10016f60",
+     "keyinput_load_library",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "10016f60",
+     "keyinput_load_library",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "10016f60",
+     "keyinput_load_library",
+     "in_zf"
+    ],
+    [
+     "cf",
+     "in_cf",
+     0,
+     "10002460",
+     "main_inner_step_f",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "10002460",
+     "main_inner_step_f",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     6,
+     "10002460",
+     "main_inner_step_f",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     8,
+     "10002460",
+     "main_inner_step_f",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10002460",
+     "main_inner_step_f",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     1,
+     "10015f80",
+     "main_step_os_version_service_pack_string",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\fn_100157e0_100157e0.c"
+  },
+  {
+   "e": "10016870",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 61939,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10002840",
+     "registry_save_pad_config",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\App_WndProc_10016870.c"
+  },
+  {
+   "e": "10018310",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3669,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10018180",
+     "ErrorReport_RegisterCallback",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\ErrorReport_ReportAndHandleError_10018310.c"
+  },
+  {
+   "e": "100224d0",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 101051,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10033800",
+     "Model_BeginOffscreenPass",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "10023290",
+     "cloth_skin_apply",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CYyModelDt_PrepareRenderState_100224d0.c"
+  },
+  {
+   "e": "1002b6e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 106108,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10033da0",
+     "Shadow_DrawByMode",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CXiSkeletonActor_DrawModel_1002b6e0.c"
+  },
+  {
+   "e": "1002dc10",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 207270,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10033800",
+     "Model_BeginOffscreenPass",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CYyModelDt_SkinAndDrawV2_1002dc10.c"
+  },
+  {
+   "e": "1003f130",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 27346,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10043e50",
+     "DynVB_Create",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YmVuAnmElem_OnDraw_1003f130.c"
+  },
+  {
+   "e": "1003fee0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 39915,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10043e50",
+     "DynVB_Create",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "1003fda0",
+     "YmScheduler_fn_1003fda0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\YmScheduler\\YmScheduler_fn_1003fee0_1003fee0.c"
+  },
+  {
+   "e": "10040c20",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10008,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10183760",
+     "VCalibrate2_fn_10183760",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CMoElemFamily_SharedEarlyExit_10040c20.c"
+  },
+  {
+   "e": "10040e70",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12013,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100472f0",
+     "YmElem_RestoreDevice",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CMoD3mLightmapElem_DrawLightmapPass_10040e70.c"
+  },
+  {
+   "e": "100412b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 76133,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10040c20",
+     "CMoElemFamily_SharedEarlyExit",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YmElem_DrawSpecular_100412b0.c"
+  },
+  {
+   "e": "10046070",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 29108,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100472f0",
+     "YmElem_RestoreDevice",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YmElem_GetColor_10046070.c"
+  },
+  {
+   "e": "100467e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 105026,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "1018b9e0",
+     "XiZone_XiZone_GetAmbient",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\YmElem\\YmElem_YmElem_SetupDevice_100467e0.c"
+  },
+  {
+   "e": "100575a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 62008,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     6,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_cf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     13,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     15,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     16,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100496f0",
+     "Idle_11YmGeneraterFP6YmElem_native",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     8,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     10,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "10056b20",
+     "YmScheduler_OffsetExecute",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YmSchedulerTask_TimeOffset_100575a0.c"
+  },
+  {
+   "e": "10057fb0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 1317350,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100496f0",
+     "Idle_11YmGeneraterFP6YmElem_native",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100aa940",
+     "SetBlowBack_14XiControlActorFP7XiActorUifff_native",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10021280",
+     "YmCameraManager_GetDefaultCamera",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10056bb0",
+     "YmScheduler_Execute_P7XiActorP7XiActorP15YmS",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100690a0",
+     "script_value_greater_equal",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100691c0",
+     "script_value_not_equal",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CMoSchedularTask_Interpret_10057fb0.c"
+  },
+  {
+   "e": "100642b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9794,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10064360",
+     "script_define_set_name",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\script_parse_number_token_100642b0.c"
+  },
+  {
+   "e": "10064910",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 41772,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\script_preprocess_skip_comments_and_includes_10064910.c"
+  },
+  {
+   "e": "10064cd0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11178,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcPMsgDbg_ScanMessageCB_10064cd0.c"
+  },
+  {
+   "e": "10064db0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 67722,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\script_preprocess_file_10064db0.c"
+  },
+  {
+   "e": "10065250",
+   "tier": "noisy",
+   "why": "out-of-region write",
+   "bytes": 8171,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100644c0",
+     "gcPMsgDbg_ScanMessageCB_inner_step_inner_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10067e70",
+     "gcPMsgDbg_ScanMessageCB_shared_step_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcPMsgDbg_ScanMessageCB_inner_step_10065250.c"
+  },
+  {
+   "e": "10067d40",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 2544,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100679e0",
+     "script_value_set_string",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\script_do_script_value_set_string_a_10067d40.c"
+  },
+  {
+   "e": "10067d90",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 2531,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100679e0",
+     "script_value_set_string",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\script_eval_logical_expression_step_script_value_set_string_10067d90.c"
+  },
+  {
+   "e": "1006a180",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6498,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Camera_SetupMatrices_1006a180.c"
+  },
+  {
+   "e": "1006b900",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 2125,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1006b940",
+     "script_do__strcmpi",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\script_do__strcmpi_wrapper_1006b900.c"
+  },
+  {
+   "e": "10076ab0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 105577,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\preprocessArg_10076ab0.c"
+  },
+  {
+   "e": "10076ff0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 88814,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10076a70",
+     "Arg_StripQuotes",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\getNounFromPronoun_10076ff0.c"
+  },
+  {
+   "e": "10078260",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10376,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_CHAT_SAY_10078260.c"
+  },
+  {
+   "e": "100783c0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10542,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_CHAT_LOUD_100783c0.c"
+  },
+  {
+   "e": "100784a0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 11078,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_CHAT_YELL_100784a0.c"
+  },
+  {
+   "e": "100785a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15664,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     7,
+     "100e3570",
+     "send_0x0B6_chat_name",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_CHAT_TALK_100785a0.c"
+  },
+  {
+   "e": "10078720",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 11790,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_CHAT_PARTY_10078720.c"
+  },
+  {
+   "e": "10078800",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 14463,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_chat_linkshell_10078800.c"
+  },
+  {
+   "e": "10078960",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 14461,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_chat_linkshell2_10078960.c"
+  },
+  {
+   "e": "10078ac0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 11339,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_chat_unity_10078ac0.c"
+  },
+  {
+   "e": "10078be0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 17152,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_chat_assist_j_10078be0.c"
+  },
+  {
+   "e": "10078d80",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 17152,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_chat_assist_e_10078d80.c"
+  },
+  {
+   "e": "10078f20",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10524,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_emote_10078f20.c"
+  },
+  {
+   "e": "10079000",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 10554,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10078350",
+     "cmd_chat_assist_e_shared_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e3400",
+     "gcChatStdSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_CHAT_FEELING_10079000.c"
+  },
+  {
+   "e": "10079420",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 57292,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100f8cc0",
+     "gcSwitchProposal",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_nominate_10079420.c"
+  },
+  {
+   "e": "100798e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 17290,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100f8d30",
+     "gcSwitchVote",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_vote_100798e0.c"
+  },
+  {
+   "e": "10079d40",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 17351,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_do_AddSystemString_10079d40.c"
+  },
+  {
+   "e": "1007a0b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4867,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YkCmdBefriend_1007a0b0.c"
+  },
+  {
+   "e": "1007a7a0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 33755,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_attack_1007a7a0.c"
+  },
+  {
+   "e": "1007ad70",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 34070,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1012c1d0",
+     "CastBarMenu_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\UseItemIndex_1007ad70.c"
+  },
+  {
+   "e": "1007b0f0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 6661,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10077e90",
+     "cmdf_COM_CAMP_inner_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_CAMP_1007b0f0.c"
+  },
+  {
+   "e": "1007b390",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 17670,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_cf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "101efff0",
+     "cmd_equip_step_item_find_in_bags_by_name_b",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_equip_1007b390.c"
+  },
+  {
+   "e": "1007bd80",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9434,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "1007bed0",
+     "cmd_do_gcGroupLookStart",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_returnfaith_1007bd80.c"
+  },
+  {
+   "e": "1007bf30",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 19902,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TextCommand_TargetActionToPacket_1007bf30.c"
+  },
+  {
+   "e": "1007c1d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 2880,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     8,
+     "1007a1c0",
+     "SeekIdByString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_DBG_POLERRMSG_1007c1d0.c"
+  },
+  {
+   "e": "1007d3e0",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 16154,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "100e9220",
+     "gcGroupStrike2Set",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "100e9420",
+     "send_0x077_group_change2",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmdf_COM_PARTYCMD_common_1007d3e0.c"
+  },
+  {
+   "e": "1007d9c0",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 14845,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_partyrequestcmd_1007d9c0.c"
+  },
+  {
+   "e": "1007dc00",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 16347,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_do_chat_sender_is_blacklisted_1007dc00.c"
+  },
+  {
+   "e": "1007e190",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 4256,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_follow_1007e190.c"
+  },
+  {
+   "e": "1007e630",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 9646,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_layout_1007e630.c"
+  },
+  {
+   "e": "1007e8d0",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 6041,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TextCommand_ChangeMyroomMode2_1007e8d0.c"
+  },
+  {
+   "e": "1007eb60",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6292,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "1007bed0",
+     "cmd_do_gcGroupLookStart",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "1007bed0",
+     "cmd_do_gcGroupLookStart",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_focustarget_1007eb60.c"
+  },
+  {
+   "e": "1007f320",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9561,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_mentor_1007f320.c"
+  },
+  {
+   "e": "1007f480",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3273,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_blockhelp_1007f480.c"
+  },
+  {
+   "e": "1007f500",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11257,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_battlebgm_1007f500.c"
+  },
+  {
+   "e": "1007f5c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5944,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_bellsw_1007f5c0.c"
+  },
+  {
+   "e": "1007f680",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10762,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_mutebgm_1007f680.c"
+  },
+  {
+   "e": "1007f750",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9690,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_mutese_1007f750.c"
+  },
+  {
+   "e": "1007f990",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 27950,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_lastsynth_1007f990.c"
+  },
+  {
+   "e": "10080390",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21060,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\LSMOTD_CallBack_10080390.c"
+  },
+  {
+   "e": "10080570",
+   "tier": "nocompile",
+   "why": "compile_error",
+   "bytes": 3666,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CacheReplyCallback_10080570.c"
+  },
+  {
+   "e": "100805f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 22268,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_linkshellmes_100805f0.c"
+  },
+  {
+   "e": "10080830",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 6926,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     1,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10077e30",
+     "ChatLog_AddFormattedMessage",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_chatmode_10080830.c"
+  },
+  {
+   "e": "100808e0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 44179,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\cmd_localsettings_100808e0.c"
+  },
+  {
+   "e": "100856f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 17835,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100536c0",
+     "CMoGeneratorClone_CreateInstance",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\XiActor\\XiActor_XiActor_ResumeAllGenerater_100856f0.c"
+  },
+  {
+   "e": "10093720",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 11430,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "10093a30",
+     "Acter_ClearGlobalBlocks",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Acter_ResetGlobals_10093720.c"
+  },
+  {
+   "e": "10094190",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 102630,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "10084210",
+     "XiActor_EnableUserControlCamera",
+     "in_fswx"
+    ],
+    [
+     "af",
+     "in_af",
+     1,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10203be0",
+     "party_window_user_data_load_save",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\ZoneSetUp_10094190.c"
+  },
+  {
+   "e": "10095900",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 58879,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10095da0",
+     "Acter_rebuild_object_if_flagged",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Acter_UpdateAllLists_10095900.c"
+  },
+  {
+   "e": "10096640",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 100274,
+   "hits": [
+    [
+     "of",
+     "in_of",
+     7,
+     "100997b0",
+     "Acter_update_player_target_state",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "100997b0",
+     "Acter_update_player_target_state",
+     "in_sf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "100983f0",
+     "XiAtelBuff_SendCharPos",
+     "in_fswx"
+    ],
+    [
+     "af",
+     "in_af",
+     1,
+     "10094190",
+     "ZoneSetUp",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     2,
+     "10094190",
+     "ZoneSetUp",
+     "in_cf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10094190",
+     "ZoneSetUp",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "10094190",
+     "ZoneSetUp",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "10094190",
+     "ZoneSetUp",
+     "in_sf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "of",
+    "sf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "af",
+    "cf",
+    "of",
+    "sf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Acter_UpdateFrame_10096640.c"
+  },
+  {
+   "e": "100a0200",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5120,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100aed00",
+     "InitEvent",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\recv_0x032_event_100a0200.c"
+  },
+  {
+   "e": "100a02d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5501,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100aed00",
+     "InitEvent",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\recv_0x034_eventnum_100a02d0.c"
+  },
+  {
+   "e": "100a03c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7435,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100aed00",
+     "InitEvent",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\recv_0x033_eventstr_100a03c0.c"
+  },
+  {
+   "e": "100a2610",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7290,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1018de60",
+     "YkWndSearchList_wraps_AddMsg_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\recv_0x11D_partyreq_100a2610.c"
+  },
+  {
+   "e": "100a2dd0",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 16987,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100a2f00",
+     "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\recv_0x04D_fragments_step_getMOTDSigForLang_100a2dd0.c"
+  },
+  {
+   "e": "100a38b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 15057,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1014ce80",
+     "CTkPost_RequestEnterPostMode",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     7,
+     "1014ce80",
+     "CTkPost_RequestEnterPostMode",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1012f1b0",
+     "menu_keytops3_fn_1012f1b0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvReqPostReplyCommon_100a38b0.c"
+  },
+  {
+   "e": "100a3ac0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 26494,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvAucCommon_100a3ac0.c"
+  },
+  {
+   "e": "100a40a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5278,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     7,
+     "100e3570",
+     "send_0x0B6_chat_name",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvStdChat_step_send_0x0B6_chat_name_100a40a0.c"
+  },
+  {
+   "e": "100a6240",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 225166,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100a77a0",
+     "StepControl_14XiControlActorFP5YmPadPf_inner_step",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100a80d0",
+     "XiControlActor_GetMoveVecDirId",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10021110",
+     "YmCameraManager_SetEye_P7XiActor",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\StepControl_14XiControlActorFP5YmPadPf_native_100a6240.c"
+  },
+  {
+   "e": "100b0a00",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 32946,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1012c1d0",
+     "CastBarMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1012c500",
+     "EventTimerMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     7,
+     "10209890",
+     "YkWndSearchMenuZone_OpenWindow",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiEvent_CodeMultiB4_100b0a00.c"
+  },
+  {
+   "e": "100bc280",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 70978,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100b0910",
+     "XiEvent_CodeDeliveryBox",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "100b2280",
+     "XiEvent_CodeMapQueryMulti",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "100b0a00",
+     "XiEvent_CodeMultiB4",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100b07f0",
+     "XiEvent_CodeWaitTimer",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "100b0870",
+     "XiEvent_CodeWait",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiEvent_ExecProg_100bc280.c"
+  },
+  {
+   "e": "100be060",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 74879,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\XiAtelMess\\XiAtelMess_XiAtelMess_MesDecode_step_ctor_c_100be060.c"
+  },
+  {
+   "e": "100bf3e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 176774,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10259410",
+     "DmsgText_AppendString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\XiAtelMess\\XiAtelMess_XiAtelMess_MesDecode_step_ctor_a_100bf3e0.c"
+  },
+  {
+   "e": "100c0500",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 155437,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     3,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     4,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "100c04a0",
+     "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\XiAtelMess\\XiAtelMess_XiAtelMess_MesDecode_step_ctor_100c0500.c"
+  },
+  {
+   "e": "100c1650",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 218562,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101c9440",
+     "format_number_with_separators",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiAtelMess_MesDecode_100c1650.c"
+  },
+  {
+   "e": "100c63d0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 355837,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "100ca8c0",
+     "BlowBackProc_15XiSkeletonActorFv_native",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100c9c10",
+     "CXiSkeletonActor_PlaceAttachedInRing",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100c9c10",
+     "CXiSkeletonActor_PlaceAttachedInRing",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "10028370",
+     "CXiSkeletonActor_do_GetTargetableElemPos",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100553c0",
+     "CXiSkeletonActor_do_IsFloatClassAccepted",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100ca310",
+     "XiSkeletonActor_FishingProc",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100ca310",
+     "XiSkeletonActor_FishingProc",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100cb400",
+     "XiSkeletonActor_XiSkeletonActor_queue_motion_with_blend",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100c9810",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_secondary",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "100c8ed0",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_toward_target",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "100c8ed0",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_toward_target",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "100caf90",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_while_idle",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "100caf90",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_while_idle",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100c9330",
+     "XiSkeletonActor_XiSkeletonActor_update_turn_with_pitch",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "1018b8f0",
+     "XiZone_fn_1018b8f0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "100274b0",
+     "YmCameraManager_fn_100274b0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CXiSkeletonActor_OnMove_100c63d0.c"
+  },
+  {
+   "e": "100d4bc0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 106332,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100d64d0",
+     "XiSkeletonActor_EnterWater",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100d64d0",
+     "XiSkeletonActor_EnterWater",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\PlayFootSteps_15XiSkeletonActorFv_native_100d4bc0.c"
+  },
+  {
+   "e": "100d6370",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 8771,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10085570",
+     "XiActor_KillAllGenerater",
+     "in_fswx"
+    ],
+    [
+     "sf",
+     "in_sf",
+     8,
+     "10085570",
+     "XiActor_KillAllGenerater",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10085570",
+     "XiActor_KillAllGenerater",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CXiSkeletonActor_KillAllGenerater_100d6370.c"
+  },
+  {
+   "e": "100d63f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11806,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100496f0",
+     "Idle_11YmGeneraterFP6YmElem_native",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiSkeletonActor_WalkEffect_100d63f0.c"
+  },
+  {
+   "e": "100d7ea0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 1458,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100d7ed0",
+     "NetCellFont_do_md5_init_second_copy",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\NetCellFont_do_md5_init_second_copy_wrapper_100d7ea0.c"
+  },
+  {
+   "e": "100d8c60",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18079,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101041e0",
+     "FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\net_do_wraps_do_do_FFWCaInitQueryInfo_shared_step_100d8c60.c"
+  },
+  {
+   "e": "100da5e0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 4075,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1018fd30",
+     "chat_do_ClassifyChar",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvStdChat_inner_step_100da5e0.c"
+  },
+  {
+   "e": "100da750",
+   "tier": "noisy",
+   "why": "fault",
+   "bytes": 87837,
+   "hits": [
+    [
+     "sf",
+     "in_sf",
+     5,
+     "100eef80",
+     "gcHnCreateProc",
+     "in_sf"
+    ]
+   ],
+   "flags": [
+    "sf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "sf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\NT_SYS_ProcBase_100da750.c"
+  },
+  {
+   "e": "100dd590",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 6476,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "100df7c0",
+     "huffman_encode_buffer",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\net_cipher_encrypt_100dd590.c"
+  },
+  {
+   "e": "100e2060",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 70627,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "100e2860",
+     "net_packet_decrypt",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcStepRecvReply_100e2060.c"
+  },
+  {
+   "e": "100e37a0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 67921,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100da5e0",
+     "RecvStdChat_inner_step",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     9,
+     "100d9b20",
+     "ntSysChatPrint",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvStdChat_100e37a0.c"
+  },
+  {
+   "e": "100e57c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7303,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100e32d0",
+     "gcCacheSaveUserMessage",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcUserMessageReady_100e57c0.c"
+  },
+  {
+   "e": "100e5980",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4862,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100e32d0",
+     "gcCacheSaveUserMessage",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "100e57c0",
+     "gcUserMessageReady",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcUserMessageSetWithType_100e5980.c"
+  },
+  {
+   "e": "100e9ee0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9679,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "100e9a70",
+     "RecvGroupAttr_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvGroupAttr_do_ntTimeGet_100e9ee0.c"
+  },
+  {
+   "e": "100f0130",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12429,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100f7790",
+     "POLSTAT_Init",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcMainWorkInit_100f0130.c"
+  },
+  {
+   "e": "100f3860",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5834,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100f3010",
+     "NetCellFont_CopyBounded",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FFMsg_MsgOperation_InitReplyAndRequestOperation_100f3860.c"
+  },
+  {
+   "e": "100f5b30",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 8907,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100f31c0",
+     "FFMsg_MsgOperation_launch",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FFMsg_MsgOperation__PMsg_SearchMessage_100f5b30.c"
+  },
+  {
+   "e": "100f8ee0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 9605,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     9,
+     "100d9b20",
+     "ntSysChatPrint",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvStart_100f8ee0.c"
+  },
+  {
+   "e": "100f9eb0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 21195,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100dd520",
+     "blowfish_init_key_wrapper",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcZoneInit_100f9eb0.c"
+  },
+  {
+   "e": "100facf0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 49875,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "100fb6f0",
+     "ntSysChatPrint_wrapper",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcZone_do_gcZone_set_pending_zone_id_100facf0.c"
+  },
+  {
+   "e": "100fbd40",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 13349,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fc8a0",
+     "fn_100fc8a0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvMessage_100fbd40.c"
+  },
+  {
+   "e": "100fcf80",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3953,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\blu_equip_set_spells_100fcf80.c"
+  },
+  {
+   "e": "100fd100",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4580,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\send_do_send_0x102_extended_job_a_100fd100.c"
+  },
+  {
+   "e": "100fd230",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3626,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\send_do_send_0x102_extended_job_100fd230.c"
+  },
+  {
+   "e": "10105fe0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 11288,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101041e0",
+     "FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FFWCaBuildQueryExInfo2_do_do_FFWCaInitQueryInfo_a_10105fe0.c"
+  },
+  {
+   "e": "10109340",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3268,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101092c0",
+     "GNString__copyData",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\GNString_assign_substring_10109340.c"
+  },
+  {
+   "e": "1010bda0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12189,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10109540",
+     "FaqWndMainW__InputCB_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FDtBrowser_do__InputCB_shared_step_1010bda0.c"
+  },
+  {
+   "e": "1010beb0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18478,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "1010c190",
+     "FDtBrowser_do_IsDone",
+     "in_zf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "1010c000",
+     "FDtBrowser_do_text_ctor",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1010c000",
+     "FDtBrowser_do_text_ctor",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FDtBrowser_do_fwrite_step_free_do_realloc_1010beb0.c"
+  },
+  {
+   "e": "1010c000",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10769,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101093b0",
+     "std_string_assign_cstr",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FDtBrowser_do_text_ctor_1010c000.c"
+  },
+  {
+   "e": "1010c990",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23101,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FDtFileParser_DoFileParse_1010c990.c"
+  },
+  {
+   "e": "1010cb40",
+   "tier": "nocompile",
+   "why": "compile_error",
+   "bytes": 4900,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10109340",
+     "GNString_assign_substring",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FDtFileParser__parseTextVer1_1010cb40.c"
+  },
+  {
+   "e": "101152f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12217,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1026cc50",
+     "tcpCloseList",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\ntTcpDLLRequestCreateObject_inner_step_step_tcpCloseList_101152f0.c"
+  },
+  {
+   "e": "1011e0b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 16426,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1011e360",
+     "menu_shape_sheet_load",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_shape_sheet_create_1011e0b0.c"
+  },
+  {
+   "e": "10126a90",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10229,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     14,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     16,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     17,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkEventCtrl_EndOneEventMenber_10126a90.c"
+  },
+  {
+   "e": "10126bc0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 3737,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     14,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     16,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     17,
+     "10136670",
+     "CTkSpoolMsgBase_SpoolMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkEventMenber_StoreEventData_10126bc0.c"
+  },
+  {
+   "e": "10128ce0",
+   "tier": "timeout",
+   "why": "timeout",
+   "bytes": 41046,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10129980",
+     "CTkMsgWinData_CTkMsgWinData_filter_line",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     8,
+     "10128740",
+     "CTkMsgWinData_CTkMsgWinData_recreate_buffered_log",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "10127280",
+     "CTkMsgWinData_fn_10127280",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMsgWinData_AddLogString_10128ce0.c"
+  },
+  {
+   "e": "10129090",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12097,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10127280",
+     "CTkMsgWinData_fn_10127280",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkMsgWinData\\CTkMsgWinData_CTkMsgWinData_storeBuffSqdata_10129090.c"
+  },
+  {
+   "e": "101295d0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 21022,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10128060",
+     "CTkMsgWinData_CTkMsgWinData_parse_log_line_header",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10129090",
+     "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "101299f0",
+     "CTkMsgWinData_isTargetLog",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMsgWinData_StoreLogString_101295d0.c"
+  },
+  {
+   "e": "1012a650",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9625,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10128060",
+     "CTkMsgWinData_CTkMsgWinData_parse_log_line_header",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10129090",
+     "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "101299f0",
+     "CTkMsgWinData_isTargetLog",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMsgWinData_StoreStragePrevData_1012a650.c"
+  },
+  {
+   "e": "1012a730",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9876,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10128060",
+     "CTkMsgWinData_CTkMsgWinData_parse_log_line_header",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "10129090",
+     "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "101299f0",
+     "CTkMsgWinData_isTargetLog",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMsgWinData_StoreStrageNextData_1012a730.c"
+  },
+  {
+   "e": "1012b4b0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 46006,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10118cb0",
+     "CTkMenuCtrlData_IsOnButton",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     13,
+     "1012b2d0",
+     "menu_actionm1_fn_1012b2d0",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkBattleMode_OnDrawCalc_1012b4b0.c"
+  },
+  {
+   "e": "1012bd10",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 13819,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     5,
+     "1015ee40",
+     "CTkMenuMng_RequestOpenMainMenu",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkBattleMode\\CTkBattleMode_fn_1012bd10_1012bd10.c"
+  },
+  {
+   "e": "1012e880",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 32857,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     8,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     10,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "1012f620",
+     "CTkDelivery_PhaseAddressSet",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1012f1b0",
+     "menu_keytops3_fn_1012f1b0",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\menu_keytops3\\menu_keytops3_fn_1012e880_1012e880.c"
+  },
+  {
+   "e": "1012edd0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 3463,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10140d90",
+     "CTkMoneyCtrl_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkDelivery_On_OK_with_BUTTON_MONEY_1012edd0.c"
+  },
+  {
+   "e": "1012f620",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9625,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129de0",
+     "CTkMsgWinData_CTkMsgWinData_AddMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkDelivery_PhaseAddressSet_1012f620.c"
+  },
+  {
+   "e": "10131810",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 2675,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkEquipBase_moveCursor_10131810.c"
+  },
+  {
+   "e": "101322b0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 50497,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkEquip_OnKeyDown_101322b0.c"
+  },
+  {
+   "e": "101338f0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 6237,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "1013e410",
+     "CTkItemInfo_OpenInfo",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkInspect_showItemInfo_101338f0.c"
+  },
+  {
+   "e": "10134250",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 38581,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     11,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     12,
+     "10131810",
+     "CTkEquipBase_moveCursor",
+     "in_of"
+    ],
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     15,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_of"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df",
+    "of"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkInspect_OnKeyDown_step_Open_10134250.c"
+  },
+  {
+   "e": "10134620",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 8264,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "102107d0",
+     "YkWndShop_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkInspect_OnKeyDown_10134620.c"
+  },
+  {
+   "e": "10134670",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 7236,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "1013e3b0",
+     "CTkItemInfo_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkInspect_OpenWindows_10134670.c"
+  },
+  {
+   "e": "10136670",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 10907,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10136900",
+     "CTkEventMsgData_ctor",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkSpoolMsgBase_SpoolMsg_10136670.c"
+  },
+  {
+   "e": "10136e60",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 4265,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10136fd0",
+     "CTkSpoolMsg_StoreMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkEventMsg\\CTkEventMsg_fn_10136e60_10136e60.c"
+  },
+  {
+   "e": "10136f00",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 5266,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10136fd0",
+     "CTkSpoolMsg_StoreMsg",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkEventMsg\\CTkEventMsg_fn_10136f00_10136f00.c"
+  },
+  {
+   "e": "10137840",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 34021,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10138180",
+     "CTkFullLog_lineDown",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "10129980",
+     "CTkMsgWinData_CTkMsgWinData_filter_line",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "101295d0",
+     "CTkMsgWinData_StoreLogString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkFullLog_OnDrawCalc_10137840.c"
+  },
+  {
+   "e": "10138230",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 48348,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10138180",
+     "CTkFullLog_lineDown",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "101380e0",
+     "CTkFullLog_lineUp",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     5,
+     "101295d0",
+     "CTkMsgWinData_StoreLogString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkFullLog_OnKeyDown_10138230.c"
+  },
+  {
+   "e": "10138b50",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 26237,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\fulllog_menu_tell_or_target_selected_10138b50.c"
+  },
+  {
+   "e": "1013c500",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 109368,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101ca520",
+     "YkWndBazarMessage_decode_text_line_wrapper",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkItemInfo_rebuild_lines_inner_step_1013c500.c"
+  },
+  {
+   "e": "1013e880",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 15273,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1013f340",
+     "CTkLoot_OnKeyDown_inner_step",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkLoot_OnKeyDown_1013e880.c"
+  },
+  {
+   "e": "1013fd30",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 13850,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMenuWind_DoTrade_1013fd30.c"
+  },
+  {
+   "e": "101420d0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 3220,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100fd3d0",
+     "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_101420d0.c"
+  },
+  {
+   "e": "10145760",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 5267,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145c70",
+     "MogStorageMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145ba0",
+     "PostBoxMenu_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkMyRoom2\\CTkMyRoom2_CTkMyRoom2_OnKeyDown_10145760.c"
+  },
+  {
+   "e": "10149750",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 7188,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkPersonaMainSubB_OnKey_10149750.c"
+  },
+  {
+   "e": "10149860",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 3657,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\menu_levmerit\\StatusMeritPointsMenu_OnKeyDown_10149860.c"
+  },
+  {
+   "e": "10153310",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 86652,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10259410",
+     "DmsgText_AppendString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenu_ExpandMessageCodes_10153310.c"
+  },
+  {
+   "e": "10154c50",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 3644,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenuSubB_format_second_text_10154c50.c"
+  },
+  {
+   "e": "10155aa0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 13095,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenuSubF_do_clear_10155aa0.c"
+  },
+  {
+   "e": "1019cff0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6451,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsShortcutConfigMenuSubA_setup_cursor_and_help_1019cff0.c"
+  },
+  {
+   "e": "1019d3b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 4601,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsKeyboardConfigMenu_do_mouse_wheel_mode_is_camera_1019d3b0.c"
+  },
+  {
+   "e": "1020a9d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23055,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     6,
+     "100e2ac0",
+     "YkWndSearchList_do_ClearMatching",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     7,
+     "100e29c0",
+     "YkWndSearchList_do_gcCacheCollectFriendID",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     6,
+     "100e2b60",
+     "gcCacheSubmitQueryByAuctionItem2",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     6,
+     "100e2c30",
+     "gcCacheSubmitQueryForAuctionHist2",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "100e2f10",
+     "gcCacheSubmitQueryForAuctionStackItemHist2",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     6,
+     "100e1b90",
+     "ntCacheDeleteObject",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YkWndSearchList_OpenSearch_1020a9d0.c"
+  },
+  {
+   "e": "100f9a30",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7601,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "100f9940",
+     "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\gcLoginCliinitProc_begin_zone_100f9a30.c"
+  },
+  {
+   "e": "100f8ff0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 17618,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     9,
+     "100d9b20",
+     "ntSysChatPrint",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvProc_P7GC_ZONEP19GP_GAME_PACKET_H_100f8ff0.c"
+  },
+  {
+   "e": "100fd3d0",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 2544,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100fd0b0",
+     "send_0x102_extended_job",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job_100fd3d0.c"
+  },
+  {
+   "e": "10102340",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 120467,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "100dbc70",
+     "ntGameInit_inner_step_b",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\ntGameInit_native_10102340.c"
+  },
+  {
+   "e": "101091d0",
+   "tier": "noisy",
+   "why": "edx",
+   "bytes": 9884,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10109000",
+     "NetCellFont_AllocCopy",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\GNString__expand_101091d0.c"
+  },
+  {
+   "e": "101093b0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 2070,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     5,
+     "10109340",
+     "GNString_assign_substring",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\std_string_assign_cstr_101093b0.c"
+  },
+  {
+   "e": "1010c190",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 23614,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101093b0",
+     "std_string_assign_cstr",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FDtBrowser_do_IsDone_1010c190.c"
+  },
+  {
+   "e": "10117f40",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 11482,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10119a50",
+     "CTkDrawCtrlButton_SetResourceData",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMenuCtrlData_SetResourceData_10117f40.c"
+  },
+  {
+   "e": "10136fd0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7177,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "10137580",
+     "CTkSpoolMsgData_ctor",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkSpoolMsg_StoreMsg_10136fd0.c"
+  },
+  {
+   "e": "10139a40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 6120,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "10140d90",
+     "CTkMoneyCtrl_Open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkHandOver_OnKeyDown_10139a40.c"
+  },
+  {
+   "e": "1012ccd0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 9262,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkChat_OnInitialUpdatePrimitive_1012ccd0.c"
+  },
+  {
+   "e": "10134d90",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 3277,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10135de0",
+     "FFwFontSubA_menu_mcresed",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\EquipSetMenuSubA_OnKeyDown_step_Open_10134d90.c"
+  },
+  {
+   "e": "10133130",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 9383,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkEquip_OpenEquip_10133130.c"
+  },
+  {
+   "e": "101431b0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11324,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     8,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     9,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     15,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     17,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     18,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\SynthFavoriteToggleMenuSubC_on_key_101431b0.c"
+  },
+  {
+   "e": "1013d790",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 150057,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101cbac0",
+     "item_container_is_accessible_wrapper_shared_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\item_info_format_imbue_puzzle_line_1013d790.c"
+  },
+  {
+   "e": "101409f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12384,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101c9440",
+     "format_number_with_separators",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkMoneyCtrl\\CTkMoneyCtrl_CTkMoneyCtrl_OnDrawPrimitive_101409f0.c"
+  },
+  {
+   "e": "10141ba0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 2881,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     5,
+     "10143e60",
+     "menu_mp_cstm_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10144d10",
+     "menu_mp_stat_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMenuWind_OpenMpStatusMenu_10141ba0.c"
+  },
+  {
+   "e": "10142410",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 4734,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     9,
+     "1013e3b0",
+     "CTkItemInfo_Open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "101424e0",
+     "menu_menu_mp_invnt",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_mp_mnnm_OnKeyDown_10142410.c"
+  },
+  {
+   "e": "10145460",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 19983,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145c70",
+     "MogStorageMenu_open",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10145ba0",
+     "PostBoxMenu_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMyRoom_OnKeyDown_10145460.c"
+  },
+  {
+   "e": "10143e90",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 7415,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\menu_mp\\menu_mp_fn_10143e90_10143e90.c"
+  },
+  {
+   "e": "10149580",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3936,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     8,
+     "101ec220",
+     "CTkPersonaMain_menu_bluehelp",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkPersonaMain_OnKeyDown_10149580.c"
+  },
+  {
+   "e": "1014a580",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 4995,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     6,
+     "1014a650",
+     "menu_menu_levmeri",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_levmeri2_OnKey_1014a580.c"
+  },
+  {
+   "e": "10145e70",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 21157,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101daf70",
+     "item_bag_window_open_by_container",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMyRoom2SubA_OnKeyDown_10145e70.c"
+  },
+  {
+   "e": "10140400",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 34629,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10133130",
+     "CTkEquip_OpenEquip",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "10133130",
+     "CTkEquip_OpenEquip",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     5,
+     "10141ba0",
+     "CTkMenuWind_OpenMpStatusMenu",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     5,
+     "102016e0",
+     "OpenPartyMenu",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     7,
+     "101e4470",
+     "YkWndClinkItem_OpenClinkItem",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     3,
+     "101f7810",
+     "map_open_for_player",
+     "in_zf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     6,
+     "10144d10",
+     "menu_mp_stat_open",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\OnKeyDown_11CTkMenuWindFss_native_10140400.c"
+  },
+  {
+   "e": "10149490",
+   "tier": "noisy",
+   "why": "fault",
+   "bytes": 7570,
+   "hits": [
+    [
+     "sf",
+     "in_sf",
+     13,
+     "101f7080",
+     "YkWndList_SetCurPos",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "101f7080",
+     "YkWndList_SetCurPos",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkPersonaMainSubB_OnCalc_step_SetItem_10149490.c"
+  },
+  {
+   "e": "1014ec40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11627,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "101daf70",
+     "item_bag_window_open_by_container",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CIwOkMenuSubC_OnKeyDown_1014ec40.c"
+  },
+  {
+   "e": "1014b750",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 2801,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     8,
+     "101ec220",
+     "CTkPersonaMain_menu_bluehelp",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_fp_info_OnCreate_1014b750.c"
+  },
+  {
+   "e": "1014f520",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9099,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101c5e50",
+     "XiTextInputContext_getString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkStringDlg_SendOpe_1014f520.c"
+  },
+  {
+   "e": "10147ec0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3184,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkPersonaJob_OnInitialUpdatePrimitive_10147ec0.c"
+  },
+  {
+   "e": "1014e680",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 3753,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     7,
+     "1014ce80",
+     "CTkPost_RequestEnterPostMode",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMenuMng_menu_myroom_1014e680.c"
+  },
+  {
+   "e": "10149e60",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6731,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "10149d40",
+     "merit_format_point_line",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "10149d40",
+     "merit_format_point_line",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "10149d40",
+     "merit_format_point_line",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     13,
+     "10149d40",
+     "merit_format_point_line",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\merit_format_points_10149e60.c"
+  },
+  {
+   "e": "1014aae0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 6264,
+   "hits": [
+    [
+     "of",
+     "in_of",
+     9,
+     "101f6c70",
+     "menu_roomlist_fn_101f6c70",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "101f6c70",
+     "menu_roomlist_fn_101f6c70",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "101f6c70",
+     "menu_roomlist_fn_101f6c70",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\MeritConfirmMenuSubA_OnKeyDown_1014aae0.c"
+  },
+  {
+   "e": "1014cb70",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 28558,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1014ca70",
+     "CTkPost_show_delivery_item_message",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkPost_OnDrawCalc_1014cb70.c"
+  },
+  {
+   "e": "1014ce80",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 6777,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_df"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "10129e30",
+     "ChatLog_AddMessage7Code37B",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkPost_RequestEnterPostMode_1014ce80.c"
+  },
+  {
+   "e": "10154570",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 32088,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1022ed70",
+     "MenuPanels_Append",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenu_LoadMessageSet_10154570.c"
+  },
+  {
+   "e": "101558a0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3211,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenuSubF_do_AppendN_101558a0.c"
+  },
+  {
+   "e": "10151ad0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4669,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkTrade_AddSystemMessage_10151ad0.c"
+  },
+  {
+   "e": "10151e40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 33875,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     10,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkTrade_TradeMenuSelected_10151e40.c"
+  },
+  {
+   "e": "10154bf0",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 3642,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenuSubB_format_first_text_10154bf0.c"
+  },
+  {
+   "e": "10156300",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3129,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     8,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     9,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     15,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     17,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     18,
+     "101558a0",
+     "TargetMenuSubF_do_AppendN",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenuSubF_format_article_text_10156300.c"
+  },
+  {
+   "e": "101556f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 6865,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     1,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     7,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     9,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     10,
+     "1018d440",
+     "TextInputFiles_Append",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TargetMenuSubF_do_clear_a_101556f0.c"
+  },
+  {
+   "e": "10159260",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7957,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     2,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     11,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     13,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     14,
+     "10129e80",
+     "CTkMsgWinData_AddSystemString",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkInputCtrl\\CTkInputCtrl_fn_10159260_10159260.c"
+  },
+  {
+   "e": "1015b580",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 9749,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     10,
+     "10026890",
+     "CYyIcon_CYyIcon_ctor",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkItemData_create_icon_1015b580.c"
+  },
+  {
+   "e": "1015e350",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 25178,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10117f40",
+     "CTkMenuCtrlData_SetResourceData",
+     "in_cf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     16,
+     "10117f40",
+     "CTkMenuCtrlData_SetResourceData",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "cf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMenuMng_CreateDrawMenu_1015e350.c"
+  },
+  {
+   "e": "1015fa00",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 99210,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_fswx"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "1015dd90",
+     "CTkMenuMng_fn_1015dd90",
+     "in_zf"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10124700",
+     "CTkMouse_CTkMouse_SetMousePoint",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_fswx"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\CTkMenuMng\\CTkMenuMng_CTkMenuMng_OnCalc_1015fa00.c"
+  },
+  {
+   "e": "10160a70",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 24856,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_fswx"
+    ],
+    [
+     "zf",
+     "in_zf",
+     8,
+     "1021ed90",
+     "KaCompassDraw",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkMenuMng_do_OnLButtonDown_10160a70.c"
+  },
+  {
+   "e": "10165070",
+   "tier": "timeout",
+   "why": "timeout",
+   "bytes": 300916,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1012e360",
+     "CTkDelivery_ctor",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1024c230",
+     "JkJobChangeRoot_ctor",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     2,
+     "1018d2d0",
+     "TextInputFiles_AssignCStr",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     1,
+     "1014d970",
+     "TkInit_step_ClearWords",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\TkInit_10165070.c"
+  },
+  {
+   "e": "10177d00",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "bytes": 8134,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "10167440",
+     "KO_ctor_step_CallForEachElement",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\KO_ctor_10177d00.c"
+  },
+  {
+   "e": "1017b110",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 7204,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "1017a690",
+     "ZoneMap_FreeSlot_inner_step",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\ZoneMap_FreeSlot_1017b110.c"
+  },
+  {
+   "e": "1018e1d0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11034,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "101907a0",
+     "TextInputFiles_AllocZeroed",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsLogPage_load_1018e1d0.c"
+  },
+  {
+   "e": "1018ed80",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 8471,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1018e8d0",
+     "FsBufferedLog_flush_pages_to_file",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsBufferedLog_dtor_1018ed80.c"
+  },
+  {
+   "e": "101b6810",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 32108,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101b4c20",
+     "FsTextBuffer_append",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsTextInput_onChar_101b6810.c"
+  },
+  {
+   "e": "101c3a90",
+   "tier": "hang",
+   "why": "hang",
+   "bytes": 30306,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiFileImpl__getFileName_101c3a90.c"
+  },
+  {
+   "e": "101acac0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 12305,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     8,
+     "101ac5e0",
+     "FsTextInput_ExpandMarkedPhrase",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\FsPhraseConstructor\\FsPhraseConstructor_FsPhraseConstructor_convertFirstWord_101acac0.c"
+  },
+  {
+   "e": "1021c070",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 3467,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1021be50",
+     "KmItem_Load",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FaqHelp_Construct_1021c070.c"
+  },
+  {
+   "e": "102203b0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 96577,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     1,
+     "10014cf0",
+     "CTkInputCtrl_fn_10014cf0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10220c20",
+     "Camera_GetWrappedYaw",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1021fe10",
+     "MenuPanels_DrawStrongholdPanel",
+     "in_fswx"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "1021fe10",
+     "MenuPanels_DrawStrongholdPanel",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Draw_9KaCompassFv_native_102203b0.c"
+  },
+  {
+   "e": "10177800",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 17957,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "100e84c0",
+     "gcGmPrintSend",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTsZoneMap_LogZoneMetrics_10177800.c"
+  },
+  {
+   "e": "101b5d10",
+   "tier": "fail",
+   "why": "out-of-region write",
+   "bytes": 115171,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     1,
+     "101b4d30",
+     "FsTextBuffer_backspace",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsTextInput_onKeyDown_101b5d10.c"
+  },
+  {
+   "e": "1017b1e0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5617,
+   "hits": [
+    [
+     "af",
+     "in_af",
+     2,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_af"
+    ],
+    [
+     "cf",
+     "in_cf",
+     3,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_cf"
+    ],
+    [
+     "df",
+     "in_df",
+     4,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_df"
+    ],
+    [
+     "of",
+     "in_of",
+     10,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     12,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     13,
+     "1017b110",
+     "ZoneMap_FreeSlot",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "af",
+    "cf",
+    "df",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [
+    "af",
+    "cf",
+    "of",
+    "sf",
+    "zf"
+   ],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\ZoneMap_TeardownStep_1017b1e0.c"
+  },
+  {
+   "e": "1024da30",
+   "tier": "fail",
+   "why": "memory",
+   "bytes": 20264,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "10312980",
+     "fn_10312980",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\StAvatarRegisterHead_1024da30.c"
+  },
+  {
+   "e": "1017b510",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 171095,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     2,
+     "101892b0",
+     "Env_FogDistanceFactor",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1017c8b0",
+     "KO_MapLocation_VisibleCheck_Block",
+     "in_fswx"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bdb0",
+     "KO_MapLocation_fn_1000bdb0",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "1018b9e0",
+     "XiZone_XiZone_GetAmbient",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     3,
+     "1018b8f0",
+     "XiZone_fn_1018b8f0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Zone_RenderEnvironment_1017b510.c"
+  },
+  {
+   "e": "1017c9c0",
+   "tier": "fail",
+   "why": "st0",
+   "bytes": 171951,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10181bb0",
+     "VisibleCheck",
+     "in_fswx"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [
+    "fswx"
+   ],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiZone_DrawElement_1017c9c0.c"
+  },
+  {
+   "e": "101c2ef9",
+   "tier": "fail",
+   "why": "no clean state",
+   "bytes": 12084,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "101c4260",
+     "XiFileImpl_read_timestamp_dat",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\XiFileImpl\\XiFileImpl_XiFileImpl_parse_response_code_101c2ef9.c"
+  },
+  {
+   "e": "1025b6e0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 74803,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "1025b600",
+     "DmsgText_CopyWithoutMarker",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\DmsgText_WrapLine_1025b6e0.c"
+  },
+  {
+   "e": "101844c0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 86176,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "1000bf30",
+     "KO_MapLocation_fn_1000bf30",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\VCalibrate2\\VCalibrate2_fn_101844c0_101844c0.c"
+  },
+  {
+   "e": "101fcfb0",
+   "tier": "noisy",
+   "why": "call count",
+   "bytes": 3442,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "100ec3f0",
+     "send_0x0D8_dungeon_param",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\YkWndMapList\\YkWndMapList_fn_101fcfb0_101fcfb0.c"
+  },
+  {
+   "e": "1024f920",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 18097,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     0,
+     "100150d0",
+     "YmDB_set_camera_from_manager",
+     "in_df"
+    ],
+    [
+     "df",
+     "in_df",
+     0,
+     "100151f0",
+     "camera_manager_set_view_matrix",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\StAvatar_SetViewFromDancerCamera_1024f920.c"
+  },
+  {
+   "e": "102dbba0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 20533,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     3,
+     "102ed12a",
+     "D3DX_jpeg_CreateDecompress",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CD3DXImage_LoadJPG_102dbba0.c"
+  },
+  {
+   "e": "102f6c31",
+   "tier": "fail",
+   "why": "edx",
+   "bytes": 37576,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     2,
+     "1030500f",
+     "D3DX_jinit_phuff_decoder",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\D3DX_master_selection_102f6c31.c"
+  },
+  {
+   "e": "10313110",
+   "tier": "fail",
+   "why": "call args",
+   "bytes": 50909,
+   "hits": [
+    [
+     "fs_base",
+     "in_fs_base",
+     9,
+     "10312eed",
+     "fn_10312eed",
+     "in_fs_base"
+    ],
+    [
+     "of",
+     "in_of",
+     8,
+     "1031bb89",
+     "free_sbh_alloc_block_1031bb89",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     10,
+     "1031bb89",
+     "free_sbh_alloc_block_1031bb89",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     11,
+     "1031bb89",
+     "free_sbh_alloc_block_1031bb89",
+     "in_zf"
+    ],
+    [
+     "of",
+     "in_of",
+     9,
+     "1031b860",
+     "free_sbh_free_block_1031b860",
+     "in_of"
+    ],
+    [
+     "sf",
+     "in_sf",
+     11,
+     "1031b860",
+     "free_sbh_free_block_1031b860",
+     "in_sf"
+    ],
+    [
+     "zf",
+     "in_zf",
+     12,
+     "1031b860",
+     "free_sbh_free_block_1031b860",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "other": [
+    "fs_base"
+   ],
+   "safe_flags": [
+    "of",
+    "sf",
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\fn_10313110_10313110.c"
+  },
+  {
+   "e": "1018f550",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 26345,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsCandidateMenu_OnDrawPrimitive_1018f550.c"
+  },
+  {
+   "e": "10197340",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2549,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsGameConfigMenu_OnDrawCalc_10197340.c"
+  },
+  {
+   "e": "10196e40",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 6572,
+   "hits": [
+    [
+     "zf",
+     "in_zf",
+     18,
+     "10210e30",
+     "menu_holdtime_fn_10210e30",
+     "in_zf"
+    ]
+   ],
+   "flags": [
+    "zf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "zf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsLanguageConfigMenu_OnKeyDown_10196e40.c"
+  },
+  {
+   "e": "10197be0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 24305,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsChatFilterConfigMenu_OnKeyDown_10197be0.c"
+  },
+  {
+   "e": "10197470",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 55107,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsGameConfigMenu_OnKeyDown_10197470.c"
+  },
+  {
+   "e": "10197b80",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 4777,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsChatFilterConfigMenu_OnInitialUpdatePrimitive_10197b80.c"
+  },
+  {
+   "e": "10198fc0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5437,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsTextColorColorMenu__handleColorAdjust_10198fc0.c"
+  },
+  {
+   "e": "10199850",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 45845,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsWindowConfigMenu_OnKeyDown_10199850.c"
+  },
+  {
+   "e": "1019a2a0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 4795,
+   "hits": [
+    [
+     "df",
+     "in_df",
+     4,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_df"
+    ]
+   ],
+   "flags": [
+    "df"
+   ],
+   "other": [],
+   "safe_flags": [
+    "df"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_windowps_OnInitialUpdatePrimitive_1019a2a0.c"
+  },
+  {
+   "e": "1019a470",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 37819,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_windowps_OnKeyDown_1019a470.c"
+  },
+  {
+   "e": "10198620",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 6069,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsTextColorCategoryMenu_OnInitialUpdatePrimitive_10198620.c"
+  },
+  {
+   "e": "10198800",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 53687,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsTextColorCategoryMenu_OnKeyDown_10198800.c"
+  },
+  {
+   "e": "10198da0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2359,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsTextColorColorMenu_OnDrawCalc_10198da0.c"
+  },
+  {
+   "e": "10199810",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2967,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsWindowConfigMenu_OnDrawCalc_10199810.c"
+  },
+  {
+   "e": "1019a950",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 2587,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsMiscConfigMenu_OnDrawCalc_1019a950.c"
+  },
+  {
+   "e": "1019aa10",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 11708,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\FsMiscConfigMenu\\FsMiscConfigMenu_FsMiscConfigMenu_OnKeyDown_1019aa10.c"
+  },
+  {
+   "e": "1019c9b0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 24610,
+   "hits": [
+    [
+     "cf",
+     "in_cf",
+     3,
+     "10118db0",
+     "CTkMenuCtrlData_SetCursol",
+     "in_cf"
+    ]
+   ],
+   "flags": [
+    "cf"
+   ],
+   "other": [],
+   "safe_flags": [
+    "cf"
+   ],
+   "risky_flags": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsKeyboardConfigMenuInterface_OnKeyDown_1019c9b0.c"
+  }
+ ],
+ "unsafe_count": 1
+}

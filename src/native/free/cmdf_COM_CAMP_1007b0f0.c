@@ -49,7 +49,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-96), (uint32_t)(ebp + 8u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-92)));
-    t1 = cmdf_COM_CAMP_inner_step(ebp + 8u, 0u, eax);
+    t1 = cmdf_COM_CAMP_inner_step(ebp + 8u, in_df, eax);
     t2 = (*out_edx);
     *out_edx = t2;
     return;

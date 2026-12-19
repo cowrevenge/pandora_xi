@@ -288,7 +288,7 @@ E_1017796b:
 E_1017797c:
             xi_st32(pnx_sp0 + (-272), (uint32_t)(0x10631f38u));
             xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-264)));
-            gcGmPrintSend(0x10631f38u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            gcGmPrintSend(0x10631f38u, in_df, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_10177986:
             edi = 0x10631f38u;
             eax = 0u;
@@ -309,7 +309,7 @@ L_1017791d: ;
 E_1017791d:
     xi_st32(pnx_sp0 + (-272), (uint32_t)(0x10631f38u));
     xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-264)));
-    gcGmPrintSend(0x10631f38u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    gcGmPrintSend(0x10631f38u, in_df, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_10177927:
     edi = 0x10631f38u;
     eax = 0u;

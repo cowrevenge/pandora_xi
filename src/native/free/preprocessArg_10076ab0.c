@@ -408,7 +408,7 @@ E_10076ba1:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
 
-    t7 = fn_10312980(esi, 0x10357f88u, t6, 0u);
+    t7 = fn_10312980(esi, 0x10357f88u, t6, in_df);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -546,7 +546,7 @@ E_10076be2:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
 
-    t11 = fn_10312980(esi, 0x10357f80u, t10, 0u);
+    t11 = fn_10312980(esi, 0x10357f80u, t10, in_df);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -577,7 +577,7 @@ E_10076c18:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t15 = fn_10312980(esi, 0x10357f78u, t14, 0u);
+    t15 = fn_10312980(esi, 0x10357f78u, t14, in_df);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;
@@ -608,7 +608,7 @@ E_10076c4b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t19 = fn_10312980(esi, 0x10357f70u, t18, 0u);
+    t19 = fn_10312980(esi, 0x10357f70u, t18, in_df);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = t19;
@@ -639,7 +639,7 @@ E_10076c7e:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t23 = fn_10312980(esi, 0x10357f68u, t22, 0u);
+    t23 = fn_10312980(esi, 0x10357f68u, t22, in_df);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;

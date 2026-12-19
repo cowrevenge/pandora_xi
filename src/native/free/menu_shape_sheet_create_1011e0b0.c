@@ -261,7 +261,7 @@ E_1011e1aa:
     t28 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(self + (32))));
     t29 = xi_ld32(self + (32));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t30 = menu_shape_sheet_load(XI_CAST(unsigned char *, t28), ebp, 0u, ebp, 0u, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t30 = menu_shape_sheet_load(XI_CAST(unsigned char *, t28), ebp, in_df, ebp, 0u, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t31 = (*out_ecx);
     t32 = (*out_edx);
     eax = t30;

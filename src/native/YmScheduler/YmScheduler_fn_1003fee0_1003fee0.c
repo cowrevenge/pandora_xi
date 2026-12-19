@@ -611,7 +611,7 @@ E_10040153:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
 
-                t51 = (DynVB_Create(XI_CAST(unsigned char *, ebp), edi, 0x152u, 0u, 0u, edx, esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t51 = (DynVB_Create(XI_CAST(unsigned char *, ebp), edi, 0x152u, in_df, 0u, edx, esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t52 = (*out_edx);
                 eax = t51;
                 edx = t52;

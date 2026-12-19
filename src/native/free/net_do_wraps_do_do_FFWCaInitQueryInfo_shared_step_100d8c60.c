@@ -105,7 +105,7 @@ E_100d8c98:
                 xi_st16(XI_PTR(unsigned char *, arg1) + (1162), (uint16_t)(0u));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-                t6 = (FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(t4, arg1 + 0x48cu, 0u, 0u, 0u, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t6 = (FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(t4, arg1 + 0x48cu, 0u, 0u, in_df, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 eax = t6;
                 ebx = t4;
 E_100d8cd2:

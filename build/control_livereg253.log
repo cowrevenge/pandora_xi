@@ -1,0 +1,12 @@
+files indexed by name: 43013
+1 population   PASS rows the rule can reach: 255 (174 failed, 0 gold)
+known answers rendered and checked: ['10002840', '100d7ea0', '101093b0'] -> inert []
+2 attributable PASS 29 of 40 sampled rows moved their text; known answers inert: []
+3 shape        PASS unexpected changed lines: 0 []
+4 no-unexplained PASS 29/30 untouched rows OK (0 were an under-count my census missed), offenders []
+6 no-drift(gold) PASS 119 gold rows both ways, 0 moved []
+   gold rows in the population to re-prove after release: 0 []
+7 compile      PASS 12 of 12 ok at x64+x86; first errors []
+
+ARMS: ALL PASS
+wrote build/control_livereg253.json

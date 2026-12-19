@@ -1405,7 +1405,7 @@ E_100777e5:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320));
     xi_st32(pnx_sp0 + (340), xi_ld32(pnx_sp0 + (-340)));
-    t8 = Arg_StripQuotes((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320)), 0u, ebx);
+    t8 = Arg_StripQuotes((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320)), in_df, ebx);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-348), (uint32_t)(1u));

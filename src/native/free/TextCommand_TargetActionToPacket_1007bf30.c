@@ -376,7 +376,7 @@ E_1007c1b0:
         xi_st32(pnx_sp0 + (-224), (uint32_t)(0x4bu));
         *out_ebx = in_ebx;
         xi_st32(pnx_sp0 + (220), xi_ld32(pnx_sp0 + (-220)));
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4bu, 0u, 0u, ebp, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x4bu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4bu, 0u, in_df, ebp, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x4bu, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         loc_d0 = xi_ld32(pnx_sp0 + (-208));
         loc_d4 = xi_ld32(pnx_sp0 + (-212));
         loc_d8 = xi_ld32(pnx_sp0 + (-216));

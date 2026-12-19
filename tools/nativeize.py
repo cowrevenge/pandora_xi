@@ -845,6 +845,46 @@ REG_WORDS_252 = ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
 # the caller's own in_df is a different claim than a GPR value and needs its own measurement).
 
 
+FLAGS_253 = ('df', 'af', 'cf', 'zf', 'sf', 'of')
+# PASS 253: the flag vocabulary this file can name is the one the Guest actually tracks (runtime/guest.h:
+# cf,pf,af,zf,sf,of,df). fcw / fswx / fs_base arrive as in_<field> too but are a DIFFERENT model (build/
+# flagword253.py counts them separately: 143 rows) and are deliberately NOT folded in here - one claim per
+# release, so a failure names itself.
+def livereg253_on():
+    """The switch, read at CALL time so a control can flip it between renders in one process.
+
+    PASS 253 RELEASED IT: the default is now ON. A by-name callee's declared in_<flag> input comes from the
+    caller's own in_<flag> - but ONLY when the unit has no channel that could have moved that flag since entry
+    (no out_<flag> anywhere in it; measured, that excludes exactly one row of the 255). PNX_LIVEREG253=0
+    restores pass-252 behaviour word for word (flags fall through to the typed zero) and is what the control
+    arms compare against.
+    """
+    return (os.environ.get('PNX_LIVEREG253') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+def caller_flag_word_253(plain_body, flag):
+    """An expression giving the callee the caller's value for a GUEST FLAG, or None.
+
+    Three guards, each one a claim this function is making:
+      * `flag` is in FLAGS_253 - the vocabulary the Guest tracks. Anything else (top, fcw, fs_base, a callee's
+        own local) is not this rule's business and keeps today's behaviour.
+      * the unit never mentions out_<flag>. in_<flag> is the ENTRY value; with an output channel present some
+        call may have reported a new value, and then the entry word would be a stale claim. Without one, no
+        statement in this unit can have moved it, so the entry word IS the live word. (A native unit has no
+        std/cld: out_<flag> is the only way a flag changes inside it.)
+      * the body USES in_<flag>, which proves the name is in scope (pass 252b's lesson - the ladder is handed
+        the body, not the signature).
+    """
+    if flag not in FLAGS_253:
+        return None
+    rf = re.escape(flag)
+    if re.search(r'(?<![\w.])out_' + rf + r'\b', plain_body):
+        return None
+    if re.search(r'(?<![\w.])in_' + rf + r'\b', plain_body):
+        return 'in_' + flag
+    return None
+
+
 def caller_reg_word_252(plain_body, reg):
     """An expression that gives the callee the caller's value for `reg`, or None.
 
@@ -856,7 +896,11 @@ def caller_reg_word_252(plain_body, reg):
     """
     rr = re.escape(reg)
     if reg not in REG_WORDS_252:
-        # priced only for the seven GPRs (see REG_WORDS_252); flags fall through to today's behaviour
+        # PASS 253: the ladder also serves flag parameters. Delegate instead of returning None here, so ONE
+        # place still decides whether a caller can name a callee's input (a second ladder would drift). With
+        # the switch off this is byte-for-byte the pass-252 behaviour: flags fell through to the typed zero.
+        if livereg253_on():
+            return caller_flag_word_253(plain_body, reg)
         return None
     # PASS 252b: the ladder is handed the BODY, not the signature, so demanding a DECLARATION here could only
     # ever answer None - the first version was inert on 40 of 40 rows (build/livewhy252.py showed the branch

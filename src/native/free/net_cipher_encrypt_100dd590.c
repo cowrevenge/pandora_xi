@@ -65,7 +65,7 @@ L_100dd5dd: ;
     xi_st32(pnx_sp0 + (-140), (uint32_t)(arg4 + 0x1cu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-144), xi_ld32(pnx_sp0 + (-104)));
-    t1 = huffman_encode_buffer(arg3, arg4 + 0x1cu, arg5 - 0x1cu, arg1 + 0x1cu, arg2 - 0x2cu, 0u);
+    t1 = huffman_encode_buffer(arg3, arg4 + 0x1cu, arg5 - 0x1cu, arg1 + 0x1cu, arg2 - 0x2cu, in_df);
     t2 = (*out_edx);
     if ((int32_t)t1 >= 0)
     {

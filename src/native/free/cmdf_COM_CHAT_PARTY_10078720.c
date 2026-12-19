@@ -78,7 +78,7 @@ E_10078720:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-1060), xi_ld32(pnx_sp0 + (-1036)));
 
-    t3 = cmd_chat_assist_e_shared_step(0u, 0x10354de0u, t1, t2, 0u);
+    t3 = cmd_chat_assist_e_shared_step(0u, 0x10354de0u, t1, t2, in_df);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -136,7 +136,7 @@ E_1007877e:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1016), xi_ld32(pnx_sp0 + (-1036)));
 
-    t7 = gcChatStdSend(4u, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), 0u, 0u, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = gcChatStdSend(4u, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), in_df, 0u, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;

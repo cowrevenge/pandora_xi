@@ -145,7 +145,7 @@ E_1003f160:
             *out_ebp = (uint32_t)(uintptr_t)(self);
             *out_eax = t6;
             *out_edx = t7;
-    t8 = (uint32_t)(uintptr_t)((DynVB_Create((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), t7, 0x152u, 0u, 0u, edx, esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t8 = (uint32_t)(uintptr_t)((DynVB_Create((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), t7, 0x152u, in_df, 0u, edx, esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
             t9 = (*out_edx);
             *out_edx = t9;
             t10 = (YmVuAnmElem_wraps_ReturnZero_a(ecx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

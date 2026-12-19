@@ -206,7 +206,7 @@ E_1012e905:
     self->field_0x1b4 = (uint16_t)(0x18u);
 ;
     *out_edx = t15;
-    t16 = menu_keytops3_fn_1012f1b0(XI_PTRP(struct menu_keytops3 *, self), 0u, t14, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t16 = menu_keytops3_fn_1012f1b0(XI_PTRP(struct menu_keytops3 *, self), in_df, t14, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

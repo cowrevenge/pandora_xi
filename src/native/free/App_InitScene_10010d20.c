@@ -1145,7 +1145,7 @@ E_1001115c:
     edi = t117;
 E_10011180:
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t121 = KO_ctor(XI_CAST(unsigned char *, edi), 0u, eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t121 = KO_ctor(XI_CAST(unsigned char *, edi), in_df, eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t122 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10631f24u) = (uint32_t)(t121);
 ;

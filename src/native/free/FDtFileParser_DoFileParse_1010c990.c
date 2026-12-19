@@ -215,7 +215,7 @@ E_1010ca6a:
                 *out_ecx = t13;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t14 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), 0x1036bf58u, t13, 0u));
+    t14 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), 0x1036bf58u, t13, in_df));
                 t15 = (*out_ecx);
                 t16 = (*out_edx);
                 if (t14 != 0u)

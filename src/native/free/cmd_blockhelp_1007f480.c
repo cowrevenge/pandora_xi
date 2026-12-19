@@ -65,7 +65,7 @@ L_1007f4d3: ;
     t3 = (*out_edx);
     t4 = -((uint8_t)t2 != 0u) + 0xf8u;
     *out_edx = t3;
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), t4, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, t4, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), t4, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, t4, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
     return arg3;

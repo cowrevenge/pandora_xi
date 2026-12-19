@@ -2193,7 +2193,7 @@ E_1002e101:
 ;
                     *out_edx = loc_40;
                     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-                    KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, t89), loc_40, 0x10457568u, 0u, ebp, ebx, edi, esi, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx);
+                    KO_MapLocation_fn_1000bf30(XI_CAST(struct KO_MapLocation *, t89), loc_40, 0x10457568u, in_df, ebp, ebx, edi, esi, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx);
                     t90 = (*out_ecx);
                     t91 = (*out_edx);
                     ecx = t90;

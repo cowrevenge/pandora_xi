@@ -83,7 +83,7 @@ L_1010c016: ;
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(0x10354054u));
     *out_edx = t7;
-    (std_string_assign_cstr(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), 0x10354054u, 0u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (std_string_assign_cstr(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), 0x10354054u, in_df, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (12)) != 0u)
     {
@@ -117,7 +117,7 @@ L_1010c016: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-        t16 = (std_string_assign_cstr(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), eax, 0u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (std_string_assign_cstr(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), eax, in_df, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t17 = (*out_edx);
         *out_edx = t17;
         (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -131,7 +131,7 @@ L_1010c016: ;
         xi_st32(pnx_sp0 + (-56), (uint32_t)(0x10353e0cu));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-        (std_string_assign_cstr(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), 0x10353e0cu, 0u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (std_string_assign_cstr(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), 0x10353e0cu, in_df, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t9 = (*out_edx);
         edx = t9;
     }
