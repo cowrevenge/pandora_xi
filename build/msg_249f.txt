@@ -1,0 +1,18 @@
+Pass 249 board + record + stores: 3,246 judged gold of 11,535, pass rate 28.2 per cent
+
+Board written before the commits (tools/status.py --no-build via build/board234.py; it names the commit it
+measured at and says so in the provenance line): 100.0 per cent native (21,497 / 21,505), 3,245 gold of
+11,524 judged on the 32-bit judge, 3,183 of that gold control-trusted, x64 LINKED with 0 errors, x86 0
+errors, pointer-width 0, typed 462 / 514 classes.
+
+Record written after the commits (build/record_249c.py, from scratch per the pass-247 lesson) so Last pass
+names pass 249 with the group taken (raw x call args / raw x call count, walled), the rule (PNX_SP0_AS_VALUE
+complete in two hunks, gated OFF) and +0 gold claimed. notes/WALL.md now carries 8 sections.
+
+Stores copied with build/savestores215.py, which refuses unless the copy parses: 11,535 rows / 3,246 gold on
+the counted 32-bit judge, 12,446 rows / 4,882 gold on the x64 backlog. The gold movement since the pass-247
+commit (3,223 to 3,246) is the standing drain running at 12 workers through this whole pass, not a rule:
+pass 249 claims 0 gold and says so in three places.
+
+Drain alive at the time of writing: supervisor plus 12 queue32 workers, pools
+pool248recheck,pool247,pool245,pool244,stale,pool242,pool195. The two C:\Strata pythons untouched.
