@@ -1,0 +1,18 @@
+Pass 253 board + record + stores: 3,251 judged gold of 11,735 (+4 from the drain, none credited to the rule)
+
+Board measured at fa5ad31ab and 'Last pass' names pass 253 at that commit. Counted 32-bit judge 3,251 gold of
+11,735 judged, pass rate 27.7%, 3,189 control-trusted; native 100.0%; x64 21,505 ok / 0 fail, x86 21,505 ok /
+0 fail, pointer-width 0, DLL LINKED; typed 462/514; 8 groups in notes/WALL.md.
+
+Stores copied with this push (build/savestores215.py, refuses unless the copy parses): the counted 32-bit store
+11,735 rows / 3,251 gold and the x64 backlog 12,446 rows / 4,882 gold.
+
+The four gold this commit books went 3,247 -> 3,251 while the release was being prepared and re-proved, by the
+standing drain re-asking fingerprint-moved rows - not by the flag rule, whose population contains zero gold and
+which is recorded as removing a proven infidelity. Pass 253's own claim stands at +0 gold, 165 units and 2
+headers changed, 0 of them gold.
+
+Drain is at 12 workers on stale,pool247.json,pool248recheck.json,pool245.json,pool244.json,pool242.json,pool195.json
+with no XREFRESH: a JSON file pool is filtered by the worker's own store, so the two release pools I first put
+in (pool253rest / pool252moved) returned '0 rows to ask' every ~20 s and were dropped - stale already covers
+every row whose fingerprint moved, which is exactly those 165 plus pass 252's 742.
