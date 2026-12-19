@@ -1,223 +1,475 @@
 {
- "failed": 1638,
+ "failed": 6252,
  "missing_text": 0,
  "groups": [
   {
    "kind": "frame",
    "why": "fault",
-   "rows": 454,
-   "smallest": "1000d950",
-   "smallest_bytes": 686
-  },
-  {
-   "kind": "calls",
-   "why": "fault",
-   "rows": 447,
-   "smallest": "10003630",
-   "smallest_bytes": 522
-  },
-  {
-   "kind": "raw",
-   "why": "fault",
-   "rows": 198,
-   "smallest": "1003c720",
-   "smallest_bytes": 436
-  },
-  {
-   "kind": "frame",
-   "why": "eax",
-   "rows": 70,
-   "smallest": "100150b0",
+   "rows": 1171,
+   "smallest": "100ae390",
    "smallest_bytes": 577
   },
   {
    "kind": "calls",
+   "why": "fault",
+   "rows": 945,
+   "smallest": "10071a20",
+   "smallest_bytes": 537
+  },
+  {
+   "kind": "raw",
+   "why": "fault",
+   "rows": 676,
+   "smallest": "10056270",
+   "smallest_bytes": 473
+  },
+  {
+   "kind": "frame",
    "why": "eax",
-   "rows": 49,
+   "rows": 301,
+   "smallest": "100c3ce0",
+   "smallest_bytes": 457
+  },
+  {
+   "kind": "calls",
+   "why": "eax",
+   "rows": 192,
    "smallest": "1000d2e0",
    "smallest_bytes": 394
   },
   {
    "kind": "frame",
-   "why": "no_row_output",
-   "rows": 37,
-   "smallest": "10026970",
-   "smallest_bytes": 808
+   "why": "link_error",
+   "rows": 174,
+   "smallest": "101004a0",
+   "smallest_bytes": 679
+  },
+  {
+   "kind": "leaf",
+   "why": "out-of-region write",
+   "rows": 152,
+   "smallest": "100af2c0",
+   "smallest_bytes": 511
   },
   {
    "kind": "frame",
-   "why": "call count",
-   "rows": 23,
-   "smallest": "100369a0",
-   "smallest_bytes": 991
+   "why": "edx",
+   "rows": 140,
+   "smallest": "100d9470",
+   "smallest_bytes": 1038
   },
   {
    "kind": "frame",
    "why": "memory",
-   "rows": 23,
-   "smallest": "10036050",
-   "smallest_bytes": 668
+   "rows": 124,
+   "smallest": "1004e380",
+   "smallest_bytes": 623
+  },
+  {
+   "kind": "leaf",
+   "why": "eax",
+   "rows": 117,
+   "smallest": "100d9920",
+   "smallest_bytes": 255
   },
   {
    "kind": "leaf",
    "why": "fault",
-   "rows": 21,
+   "rows": 115,
    "smallest": "100191b0",
    "smallest_bytes": 421
   },
   {
+   "kind": "frame",
+   "why": "callee-saved register",
+   "rows": 110,
+   "smallest": "10037a70",
+   "smallest_bytes": 791
+  },
+  {
    "kind": "leaf",
-   "why": "memory",
-   "rows": 21,
-   "smallest": "1001b4e0",
-   "smallest_bytes": 692
+   "why": "compile_blocked",
+   "rows": 106,
+   "smallest": "1009aad0",
+   "smallest_bytes": 410
   },
   {
    "kind": "frame",
-   "why": "link_error",
-   "rows": 20,
-   "smallest": "1003e660",
-   "smallest_bytes": 1380
-  },
-  {
-   "kind": "leaf",
-   "why": "out-of-region write",
-   "rows": 20,
-   "smallest": "10016560",
-   "smallest_bytes": 515
+   "why": "compile_blocked",
+   "rows": 101,
+   "smallest": "100eb940",
+   "smallest_bytes": 689
   },
   {
    "kind": "leaf",
    "why": "link_error",
-   "rows": 20,
-   "smallest": "1003de00",
-   "smallest_bytes": 457
+   "rows": 96,
+   "smallest": "10123e60",
+   "smallest_bytes": 404
   },
   {
    "kind": "frame",
-   "why": "st0",
-   "rows": 19,
-   "smallest": "10027680",
-   "smallest_bytes": 688
+   "why": "call count",
+   "rows": 90,
+   "smallest": "100877f0",
+   "smallest_bytes": 949
+  },
+  {
+   "kind": "frame",
+   "why": "queue_missing",
+   "rows": 83,
+   "smallest": "101188c0",
+   "smallest_bytes": 938
+  },
+  {
+   "kind": "calls",
+   "why": "link_error",
+   "rows": 71,
+   "smallest": "1010a4d0",
+   "smallest_bytes": 516
+  },
+  {
+   "kind": "raw",
+   "why": "link_error",
+   "rows": 69,
+   "smallest": "10141660",
+   "smallest_bytes": 698
+  },
+  {
+   "kind": "leaf",
+   "why": "queue_missing",
+   "rows": 61,
+   "smallest": "10144360",
+   "smallest_bytes": 434
+  },
+  {
+   "kind": "frame",
+   "why": "call args",
+   "rows": 55,
+   "smallest": "100c3220",
+   "smallest_bytes": 1439
+  },
+  {
+   "kind": "frame",
+   "why": "none",
+   "rows": 54,
+   "smallest": "10084f00",
+   "smallest_bytes": 1156
   },
   {
    "kind": "calls",
    "why": "memory",
-   "rows": 18,
+   "rows": 54,
    "smallest": "10018410",
    "smallest_bytes": 443
   },
   {
-   "kind": "leaf",
-   "why": "eax",
-   "rows": 18,
-   "smallest": "1003ef90",
-   "smallest_bytes": 291
+   "kind": "frame",
+   "why": "out-of-region write",
+   "rows": 54,
+   "smallest": "100fa150",
+   "smallest_bytes": 735
   },
   {
    "kind": "calls",
-   "why": "link_error",
-   "rows": 15,
-   "smallest": "1003ee30",
-   "smallest_bytes": 690
+   "why": "call count",
+   "rows": 54,
+   "smallest": "10115200",
+   "smallest_bytes": 570
+  },
+  {
+   "kind": "frame",
+   "why": "no_adapter",
+   "rows": 54,
+   "smallest": "10138f50",
+   "smallest_bytes": 1095
+  },
+  {
+   "kind": "leaf",
+   "why": "memory",
+   "rows": 52,
+   "smallest": "100c3110",
+   "smallest_bytes": 442
+  },
+  {
+   "kind": "leaf",
+   "why": "none",
+   "rows": 50,
+   "smallest": "100e61a0",
+   "smallest_bytes": 458
+  },
+  {
+   "kind": "calls",
+   "why": "no_adapter",
+   "rows": 49,
+   "smallest": "10152be0",
+   "smallest_bytes": 507
+  },
+  {
+   "kind": "calls",
+   "why": "compile_blocked",
+   "rows": 48,
+   "smallest": "101009b0",
+   "smallest_bytes": 609
+  },
+  {
+   "kind": "leaf",
+   "why": "compile:C1083",
+   "rows": 48,
+   "smallest": "100f1530",
+   "smallest_bytes": 509
+  },
+  {
+   "kind": "calls",
+   "why": "queue_missing",
+   "rows": 48,
+   "smallest": "101078a0",
+   "smallest_bytes": 501
+  },
+  {
+   "kind": "frame",
+   "why": "compile:C2198",
+   "rows": 45,
+   "smallest": "10014cb0",
+   "smallest_bytes": 1148
+  },
+  {
+   "kind": "raw",
+   "why": "compile_blocked",
+   "rows": 39,
+   "smallest": "10135ee0",
+   "smallest_bytes": 584
   },
   {
    "kind": "raw",
    "why": "eax",
-   "rows": 12,
-   "smallest": "10038470",
-   "smallest_bytes": 1206
+   "rows": 37,
+   "smallest": "100e4fa0",
+   "smallest_bytes": 1198
+  },
+  {
+   "kind": "leaf",
+   "why": "no_adapter",
+   "rows": 37,
+   "smallest": "1012e560",
+   "smallest_bytes": 534
+  },
+  {
+   "kind": "calls",
+   "why": "edx",
+   "rows": 36,
+   "smallest": "100749e0",
+   "smallest_bytes": 669
+  },
+  {
+   "kind": "calls",
+   "why": "compile:C1083",
+   "rows": 29,
+   "smallest": "100e9a60",
+   "smallest_bytes": 810
   },
   {
    "kind": "raw",
-   "why": "link_error",
-   "rows": 9,
-   "smallest": "1003e8e0",
-   "smallest_bytes": 1673
+   "why": "queue_missing",
+   "rows": 29,
+   "smallest": "1012e420",
+   "smallest_bytes": 675
   },
   {
-   "kind": "raw",
-   "why": "no_row_output",
-   "rows": 8,
-   "smallest": "1000a1d0",
-   "smallest_bytes": 926
+   "kind": "frame",
+   "why": "compile:C1083",
+   "rows": 28,
+   "smallest": "100ff090",
+   "smallest_bytes": 1083
+  },
+  {
+   "kind": "x87",
+   "why": "eax",
+   "rows": 26,
+   "smallest": "10052b80",
+   "smallest_bytes": 532
+  },
+  {
+   "kind": "leaf",
+   "why": "compile_error",
+   "rows": 26,
+   "smallest": "10099230",
+   "smallest_bytes": 366
+  },
+  {
+   "kind": "frame",
+   "why": "fpu control word",
+   "rows": 25,
+   "smallest": "10084560",
+   "smallest_bytes": 905
+  },
+  {
+   "kind": "frame",
+   "why": "hang",
+   "rows": 23,
+   "smallest": "100bccd0",
+   "smallest_bytes": 1283
   },
   {
    "kind": "raw",
    "why": "memory",
-   "rows": 8,
+   "rows": 20,
    "smallest": "10038260",
-   "smallest_bytes": 1098
+   "smallest_bytes": 1105
   },
   {
-   "kind": "frame",
-   "why": "out-of-region write",
-   "rows": 8,
-   "smallest": "10035330",
-   "smallest_bytes": 1038
-  },
-  {
-   "kind": "x87",
-   "why": "st0",
-   "rows": 8,
-   "smallest": "100154f0",
-   "smallest_bytes": 611
-  },
-  {
-   "kind": "calls",
-   "why": "call count",
-   "rows": 8,
-   "smallest": "100441a0",
-   "smallest_bytes": 723
-  },
-  {
-   "kind": "calls",
+   "kind": "raw",
    "why": "edx",
-   "rows": 7,
-   "smallest": "100817d0",
-   "smallest_bytes": 875
+   "rows": 18,
+   "smallest": "1010f5a0",
+   "smallest_bytes": 990
   },
   {
-   "kind": "frame",
-   "why": "edx",
-   "rows": 7,
-   "smallest": "10036f00",
-   "smallest_bytes": 1437
+   "kind": "raw",
+   "why": "no_adapter",
+   "rows": 18,
+   "smallest": "10131ab0",
+   "smallest_bytes": 741
+  },
+  {
+   "kind": "raw",
+   "why": "callee-saved register",
+   "rows": 17,
+   "smallest": "10071dc0",
+   "smallest_bytes": 1362
   },
   {
    "kind": "leaf",
+   "why": "edx",
+   "rows": 16,
+   "smallest": "100fe7f0",
+   "smallest_bytes": 616
+  },
+  {
+   "kind": "frame",
    "why": "no_row_output",
-   "rows": 6,
-   "smallest": "1002c950",
-   "smallest_bytes": 628
+   "rows": 16,
+   "smallest": "1002f160",
+   "smallest_bytes": 1191
   },
   {
-   "kind": "x87",
-   "why": "eax",
-   "rows": 6,
-   "smallest": "10027280",
-   "smallest_bytes": 1292
-  },
-  {
-   "kind": "frame",
-   "why": "callee-saved register",
-   "rows": 5,
-   "smallest": "1014c800",
-   "smallest_bytes": 1389
+   "kind": "leaf",
+   "why": "hang",
+   "rows": 15,
+   "smallest": "100dd9b0",
+   "smallest_bytes": 745
   },
   {
    "kind": "frame",
-   "why": "no clean state",
-   "rows": 5,
-   "smallest": "10027de0",
-   "smallest_bytes": 3990
+   "why": "timeout",
+   "rows": 13,
+   "smallest": "10086fa0",
+   "smallest_bytes": 1314
   },
   {
    "kind": "raw",
    "why": "call count",
+   "rows": 13,
+   "smallest": "100c3e70",
+   "smallest_bytes": 1907
+  },
+  {
+   "kind": "calls",
+   "why": "out-of-region write",
+   "rows": 13,
+   "smallest": "1003aba0",
+   "smallest_bytes": 766
+  },
+  {
+   "kind": "leaf",
+   "why": "call count",
+   "rows": 13,
+   "smallest": "102d67e4",
+   "smallest_bytes": 1461
+  },
+  {
+   "kind": "raw",
+   "why": "call args",
+   "rows": 12,
+   "smallest": "100800a0",
+   "smallest_bytes": 3693
+  },
+  {
+   "kind": "frame",
+   "why": "compile_error",
+   "rows": 12,
+   "smallest": "10074740",
+   "smallest_bytes": 1419
+  },
+  {
+   "kind": "raw",
+   "why": "compile:C1083",
+   "rows": 11,
+   "smallest": "1009f2d0",
+   "smallest_bytes": 658
+  },
+  {
+   "kind": "leaf",
+   "why": "no_row_output",
+   "rows": 10,
+   "smallest": "10002bc0",
+   "smallest_bytes": 690
+  },
+  {
+   "kind": "calls",
+   "why": "compile_error",
+   "rows": 10,
+   "smallest": "10136a20",
+   "smallest_bytes": 815
+  },
+  {
+   "kind": "calls",
+   "why": "callee-saved register",
+   "rows": 9,
+   "smallest": "10107d30",
+   "smallest_bytes": 497
+  },
+  {
+   "kind": "frame",
+   "why": "no clean state",
+   "rows": 8,
+   "smallest": "10027de0",
+   "smallest_bytes": 4019
+  },
+  {
+   "kind": "leaf",
+   "why": "no clean state",
+   "rows": 8,
+   "smallest": "100dbda0",
+   "smallest_bytes": 766
+  },
+  {
+   "kind": "calls",
+   "why": "compile:C2198",
+   "rows": 7,
+   "smallest": "10014a20",
+   "smallest_bytes": 937
+  },
+  {
+   "kind": "raw",
+   "why": "compile_error",
+   "rows": 7,
+   "smallest": "100e6180",
+   "smallest_bytes": 830
+  },
+  {
+   "kind": "calls",
+   "why": "hang",
+   "rows": 6,
+   "smallest": "100dd940",
+   "smallest_bytes": 778
+  },
+  {
+   "kind": "raw",
+   "why": "compile:C2198",
    "rows": 5,
-   "smallest": "1001a6e0",
-   "smallest_bytes": 2146
+   "smallest": "10074890",
+   "smallest_bytes": 1803
   },
   {
    "kind": "raw",
@@ -228,171 +480,255 @@
   },
   {
    "kind": "frame",
-   "why": "none",
+   "why": "st0",
    "rows": 5,
-   "smallest": "10043a50",
-   "smallest_bytes": 1297
+   "smallest": "1004e4a0",
+   "smallest_bytes": 1780
+  },
+  {
+   "kind": "x87",
+   "why": "queue_missing",
+   "rows": 5,
+   "smallest": "10122270",
+   "smallest_bytes": 915
+  },
+  {
+   "kind": "x87",
+   "why": "no_adapter",
+   "rows": 5,
+   "smallest": "101260c0",
+   "smallest_bytes": 417
   },
   {
    "kind": "raw",
-   "why": "edx",
-   "rows": 5,
-   "smallest": "10011950",
-   "smallest_bytes": 1036
-  },
-  {
-   "kind": "frame",
-   "why": "compile_blocked",
-   "rows": 5,
-   "smallest": "1002f160",
-   "smallest_bytes": 1191
-  },
-  {
-   "kind": "frame",
-   "why": "hang",
-   "rows": 4,
-   "smallest": "1002d680",
-   "smallest_bytes": 2495
-  },
-  {
-   "kind": "calls",
    "why": "no_row_output",
    "rows": 4,
-   "smallest": "10043310",
-   "smallest_bytes": 716
+   "smallest": "10112150",
+   "smallest_bytes": 1579
+  },
+  {
+   "kind": "raw",
+   "why": "fpu control word",
+   "rows": 4,
+   "smallest": "100d7240",
+   "smallest_bytes": 6466
+  },
+  {
+   "kind": "frame",
+   "why": "esp",
+   "rows": 4,
+   "smallest": "1014c800",
+   "smallest_bytes": 1397
   },
   {
    "kind": "leaf",
-   "why": "compile_blocked",
+   "why": "timeout",
    "rows": 4,
-   "smallest": "100328a0",
-   "smallest_bytes": 3594
+   "smallest": "1032179f",
+   "smallest_bytes": 1296
   },
   {
-   "kind": "calls",
-   "why": "out-of-region write",
+   "kind": "leaf",
+   "why": "compile:C2198",
    "rows": 3,
-   "smallest": "1003aba0",
-   "smallest_bytes": 758
+   "smallest": "10009710",
+   "smallest_bytes": 845
   },
   {
    "kind": "raw",
    "why": "no clean state",
-   "rows": 3,
+   "rows": 2,
    "smallest": "100031f0",
-   "smallest_bytes": 17444
+   "smallest_bytes": 17674
+  },
+  {
+   "kind": "leaf",
+   "why": "callee-saved register",
+   "rows": 2,
+   "smallest": "1000de80",
+   "smallest_bytes": 10633
+  },
+  {
+   "kind": "calls",
+   "why": "no_row_output",
+   "rows": 2,
+   "smallest": "10027620",
+   "smallest_bytes": 1009
+  },
+  {
+   "kind": "x87",
+   "why": "st0",
+   "rows": 2,
+   "smallest": "10027600",
+   "smallest_bytes": 564
+  },
+  {
+   "kind": "x87",
+   "why": "fault",
+   "rows": 2,
+   "smallest": "1002b380",
+   "smallest_bytes": 762
+  },
+  {
+   "kind": "calls",
+   "why": "timeout",
+   "rows": 2,
+   "smallest": "10049560",
+   "smallest_bytes": 638
   },
   {
    "kind": "raw",
    "why": "hang",
-   "rows": 3,
+   "rows": 2,
    "smallest": "10036230",
    "smallest_bytes": 4864
   },
   {
-   "kind": "frame",
-   "why": "queue_missing",
+   "kind": "leaf",
+   "why": "st0",
    "rows": 2,
-   "smallest": "10010370",
-   "smallest_bytes": 8363
-  },
-  {
-   "kind": "frame",
-   "why": "timeout",
-   "rows": 2,
-   "smallest": "10016820",
-   "smallest_bytes": 3191
+   "smallest": "1004e200",
+   "smallest_bytes": 1323
   },
   {
    "kind": "raw",
    "why": "out-of-region write",
    "rows": 2,
-   "smallest": "10018ca0",
-   "smallest_bytes": 1850
+   "smallest": "1009af60",
+   "smallest_bytes": 1336
   },
   {
    "kind": "x87",
-   "why": "memory",
+   "why": "compile:C1083",
    "rows": 2,
-   "smallest": "1001b590",
-   "smallest_bytes": 1129
+   "smallest": "10070790",
+   "smallest_bytes": 813
+  },
+  {
+   "kind": "x87",
+   "why": "compile_blocked",
+   "rows": 2,
+   "smallest": "1006f610",
+   "smallest_bytes": 1586
   },
   {
    "kind": "raw",
-   "why": "compile_blocked",
-   "rows": 2,
-   "smallest": "100a6240",
-   "smallest_bytes": 217296
-  },
-  {
-   "kind": "leaf",
    "why": "none",
    "rows": 2,
-   "smallest": "10043c70",
-   "smallest_bytes": 1031
-  },
-  {
-   "kind": "raw",
-   "why": "st0",
-   "rows": 2,
-   "smallest": "100a80d0",
-   "smallest_bytes": 9858
-  },
-  {
-   "kind": "raw",
-   "why": "queue_missing",
-   "rows": 1,
-   "smallest": "100108b0",
-   "smallest_bytes": 29697
-  },
-  {
-   "kind": "frame",
-   "why": "call args",
-   "rows": 1,
-   "smallest": "10002c30",
-   "smallest_bytes": 1658
-  },
-  {
-   "kind": "frame",
-   "why": "harness_timeout",
-   "rows": 1,
-   "smallest": "10024900",
-   "smallest_bytes": 21240
-  },
-  {
-   "kind": "frame",
-   "why": "compile:C2084",
-   "rows": 1,
-   "smallest": "1002ac60",
-   "smallest_bytes": 50042
+   "smallest": "100e40a0",
+   "smallest_bytes": 2171
   },
   {
    "kind": "x87",
-   "why": "fault",
-   "rows": 1,
-   "smallest": "1002b380",
-   "smallest_bytes": 785
-  },
-  {
-   "kind": "calls",
-   "why": "compile_blocked",
-   "rows": 1,
-   "smallest": "1002f130",
-   "smallest_bytes": 964
-  },
-  {
-   "kind": "calls",
-   "why": "hang",
-   "rows": 1,
-   "smallest": "10034120",
-   "smallest_bytes": 824
+   "why": "call count",
+   "rows": 2,
+   "smallest": "10087770",
+   "smallest_bytes": 760
   },
   {
    "kind": "leaf",
+   "why": "call args",
+   "rows": 2,
+   "smallest": "102a2210",
+   "smallest_bytes": 29662
+  },
+  {
+   "kind": "x87",
+   "why": "compile:C2198",
+   "rows": 1,
+   "smallest": "10002d80",
+   "smallest_bytes": 981
+  },
+  {
+   "kind": "frame",
+   "why": "compile:C2440",
+   "rows": 1,
+   "smallest": "100037d0",
+   "smallest_bytes": 2609
+  },
+  {
+   "kind": "frame",
+   "why": "direction flag",
+   "rows": 1,
+   "smallest": "10005130",
+   "smallest_bytes": 16096
+  },
+  {
+   "kind": "calls",
+   "why": "compile:C2197",
+   "rows": 1,
+   "smallest": "1000a290",
+   "smallest_bytes": 1041
+  },
+  {
+   "kind": "leaf",
+   "why": "compile:C4013",
+   "rows": 1,
+   "smallest": "1004e2f0",
+   "smallest_bytes": 355
+  },
+  {
+   "kind": "calls",
+   "why": "none",
+   "rows": 1,
+   "smallest": "10085a10",
+   "smallest_bytes": 1909
+  },
+  {
+   "kind": "calls",
+   "why": "esp",
+   "rows": 1,
+   "smallest": "100ae9b0",
+   "smallest_bytes": 1171
+  },
+  {
+   "kind": "x87",
    "why": "hang",
    "rows": 1,
-   "smallest": "100361f0",
-   "smallest_bytes": 1138
+   "smallest": "100dd970",
+   "smallest_bytes": 987
+  },
+  {
+   "kind": "raw",
+   "why": "timeout",
+   "rows": 1,
+   "smallest": "1011ff00",
+   "smallest_bytes": 5575
+  },
+  {
+   "kind": "x87",
+   "why": "edx",
+   "rows": 1,
+   "smallest": "10123100",
+   "smallest_bytes": 953
+  },
+  {
+   "kind": "calls",
+   "why": "build_exception",
+   "rows": 1,
+   "smallest": "1012c9d0",
+   "smallest_bytes": 977
+  },
+  {
+   "kind": "raw",
+   "why": "build_exception",
+   "rows": 1,
+   "smallest": "10134230",
+   "smallest_bytes": 19782
+  },
+  {
+   "kind": "frame",
+   "why": "build_exception",
+   "rows": 1,
+   "smallest": "1013a8d0",
+   "smallest_bytes": 1939
+  },
+  {
+   "kind": "leaf",
+   "why": "build_exception",
+   "rows": 1,
+   "smallest": "10154ff0",
+   "smallest_bytes": 710
   }
  ]
 }

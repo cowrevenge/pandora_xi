@@ -1,0 +1,82 @@
+{
+ "10016560": {
+  "normal": {
+   "afault": null,
+   "asym": null,
+   "blocks": "8/8",
+   "clean": 1054,
+   "raw": "",
+   "self": null,
+   "states": null,
+   "tier": "fail",
+   "why": "out-of-region write"
+  },
+  "stored": {
+   "blocks": "8/8",
+   "bytes": 741,
+   "clean": 1054,
+   "tier": "fail",
+   "why": "out-of-region write"
+  }
+ },
+ "100af2c0": {
+  "normal": {
+   "afault": null,
+   "asym": null,
+   "blocks": "12/12",
+   "clean": 620,
+   "raw": "",
+   "self": null,
+   "states": null,
+   "tier": "fail",
+   "why": "out-of-region write"
+  },
+  "stored": {
+   "blocks": "12/12",
+   "bytes": 714,
+   "clean": 620,
+   "tier": "fail",
+   "why": "out-of-region write"
+  }
+ },
+ "100b34e0": {
+  "normal": {
+   "afault": null,
+   "asym": null,
+   "blocks": "9/9",
+   "clean": 1199,
+   "raw": "",
+   "self": null,
+   "states": null,
+   "tier": "noisy",
+   "why": "memory"
+  },
+  "stored": {
+   "blocks": "9/9",
+   "bytes": 751,
+   "clean": 1199,
+   "tier": "fail",
+   "why": "out-of-region write"
+  }
+ },
+ "100f0570": {
+  "normal": {
+   "afault": null,
+   "asym": null,
+   "blocks": "11/11",
+   "clean": 1299,
+   "raw": "",
+   "self": null,
+   "states": null,
+   "tier": "fail",
+   "why": "out-of-region write"
+  },
+  "stored": {
+   "blocks": "11/11",
+   "bytes": 746,
+   "clean": 1299,
+   "tier": "fail",
+   "why": "out-of-region write"
+  }
+ }
+}

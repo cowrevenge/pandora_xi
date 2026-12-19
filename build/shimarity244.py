@@ -67,12 +67,30 @@ def main():
         nm = (rec or {}).get('name')
         if nm:
             names.setdefault(nm, e)
+    # WHICH FILES DOES THE COMPILER ACTUALLY OPEN FOR THIS ROW?  The first version of this instrument
+    # looked only at the row's OWN shim and reported 3 of 856 explained - a refutation that was really
+    # an instrument gap: a 'compile_blocked' row is condemned by a SIBLING's source (measured sentence:
+    # `build/judge_src/cow_1013a320.c(33): error C2198` on rows 100013a0/100013c0, neither of which is
+    # 1013a320).  So the set to interrogate is the chunk: the row's shim, its unit, and every source
+    # link_closure would pull in - asked of the shipping judge, not of a re-implementation.
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    try:
+        import judge_native as JN                              # noqa: E402
+    except Exception as exc:                                   # noqa: BLE001
+        print('no judge module (%r); falling back to the row\'s own shim only' % exc)
+        JN = None
     # declared parameter count per installed callee, read from the header the judge compiles.
     # The registry's 'header' is a BARE file name (pass 242's lesson) and the unit lives in a
     # per-entry/per-class directory, so resolve it from the installed .c beside it instead of walking
     # src/native once per callee (10k+ walks did not finish).
     entries_with_units = {}
+    # one index of file name -> full path, built once. The first version scanned every directory per
+    # include per row (856 rows x 4 levels x 21k files), which is why it needed a background run; an
+    # index answers the same question in a dict lookup.
+    BY_NAME = {}
     for b, _d, fs in os.walk(os.path.join(ROOT, 'src', 'native')):
+        for f in fs:
+            BY_NAME.setdefault(f, os.path.join(b, f))
         for f in fs:
             if f.endswith('.c'):
                 m = re.search(r'_([0-9a-f]{8})\.c$', f)
@@ -102,7 +120,38 @@ def main():
         if not os.path.isfile(p):
             noshim.append(e)
             continue
-        txt = open(p, encoding='utf-8', errors='replace').read()
+        # the chunk's sources, not just this row's shim: a compile_blocked row is condemned by a
+        # sibling's source, and the measured sentence named cow_1013a320.c on rows 100013a0/100013c0.
+        # Ask the SHIPPING closure - the same function judge_x86 hands the prover - instead of guessing
+        # at what the chunk contains, and widen it with the #include chain from the row's own shim.
+        seed = [p]
+        if JN is not None:
+            try:
+                seed += [q for q in (JN.link_closure([e], []) or []) if q.endswith('.c')]
+            except Exception:                                   # noqa: BLE001 - a widening, not a gate
+                pass
+        texts, queue_, seenf = [], list(seed), set()
+        for _depth in range(4):
+            if not queue_:
+                break
+            nxt = []
+            for f in queue_:
+                if f in seenf or not os.path.isfile(f):
+                    continue
+                seenf.add(f)
+                try:
+                    t = open(f, encoding='utf-8', errors='replace').read()
+                except OSError:
+                    continue
+                texts.append(t)
+                for inc in re.findall(r'#\s*include\s+"([\w.]+\.(?:c|h))"', t):
+                    cand = os.path.join(os.path.dirname(f), inc)
+                    if os.path.isfile(cand):
+                        nxt.append(cand)
+                    elif inc in BY_NAME:
+                        nxt.append(BY_NAME[inc])
+            queue_ = nxt
+        txt = '\n'.join(texts)
         # 21,505 callee names x 1,300 shims is not a scan; take the identifiers this shim actually
         # uses, intersect with the installed name space, and only then count arguments
         words = set(re.findall(r'[A-Za-z_]\w*', txt))
@@ -121,6 +170,13 @@ def main():
     print('rows in the classes measured: %d' % len(rows))
     print('  shim explains the failure : %d' % len(explained))
     print('  shim has no arity mismatch: %d' % len(unexplained))
+    offenders = {}
+    for r in explained:
+        for m in r['mismatch']:
+            offenders[m.split(':')[0]] = offenders.get(m.split(':')[0], 0) + 1
+    top = sorted(offenders.items(), key=lambda kv: -kv[1])[:8]
+    print('  most common callees whose arity moved: %s'
+          % ', '.join('%s(%d)' % (k, v) for k, v in top))
     print('  no shim on disk at all    : %d  (the prover cannot see the row: no_adapter territory)'
           % len(noshim))
     bywhy = {}

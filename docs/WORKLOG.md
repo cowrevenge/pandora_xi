@@ -17045,6 +17045,84 @@ Instruments added: `build/machtrace243.py` (the cell table + the smallest-first 
 
 <!-- PANDORA-PASS-243:END -->
 
+<!-- PANDORA-PASS-244:BEGIN -->
+### Pass 244 - the drain was throwing away verdicts (no station rule shipped)
+
+Group taken: the largest un-walled population on the counted judge was not a mismatch cell at all - it
+was **rows the board calls judged that no judge ever compared**. Phase 3 says group by cause and fix the
+generator; the cause here was in our own judge plumbing, in three places, and each one was silently
+capping the headline.
+
+Measured, from the counted store as it stood (build/noanswer244.py):
+1,246 of 8,698 rows (14.3%) held a reason lift_proof itself lists as not-an-answer - compile_blocked 309,
+link_error 304, queue_missing 222, no_adapter 163, no_row_output 29, build_exception 4, and 214 in the
+`compile:<diag>` family. Side A and side B never ran for any of them.
+
+What was wrong, and what I changed (all in our files; the vendor stayed read only, the judge id
+1650084a7206 was never touched):
+
+1. THE DRAIN WAS KILLING ITSELF. Four of twelve workers (build/drain230/w8..w11.log) were crash-looping
+   on `json.decoder.JSONDecodeError: Extra data` with ZERO chunks booked. Every store write was
+   `json.dump(cur, open(STORE,'w'))`, so an XBUDGET kill inside the dump left a half file; every read was
+   a bare `json.load`, so the next worker died on it, restarted, died again - a third of the capacity,
+   forever. build/patch_storeready244.py writes tmp+os.replace and reads with retry-then-quarantine;
+   build/patch_atomicjudge244.py does the same for the three VERDICTS writes in tools/judge_native.py,
+   which is the process that actually writes a worker's private store (queue32 points JN.VERDICTS at it).
+   Switches PNX_STOREREADY244 / PNX_ATOMIC244, each restoring the old spelling word for word.
+   build/control_storeready244.py PASS - and the arm that nearly let me ship a dud was arm 2: healthy
+   workers rewrite their stores, so 'torn files on disk' went to 0 between runs and the arm reported PASS
+   over an empty sample. It now REPRODUCES the kill signature on 5 real stores (bare reader raised 5/5,
+   new reader survived all 5). Also fixed build/drain_start234.py, whose --stop called drainkill231.py
+   WITHOUT --kill (so it only printed the list and left twelve workers running), and which never cleared
+   build/drain.pause - because it spawns --supervise directly and only --start removes that file. The
+   supervisor came up 'paused', left workers down and never merged: the counted store sat at 2,439 gold /
+   8,716 judged for forty minutes while twelve workers booked ~12,000 rows into stores nobody read.
+
+2. THE PROVER'S OWN 'NOT AN ANSWER' WAS NOT THE DRAIN'S. `unanswered()` and the `noanswer` pool both
+   required `tier == 'error'`, but lift_proof books compile failures at tier 'nocompile'; and the reason
+   set was exact membership while lift_proof.py:1451 generates `compile:<diag>` names no set can hold. Two
+   drifts, both the shape this project has hit before (pass 224's stranded rows, pass 238's queue_missing).
+   build/patch_noans244.py puts ONE predicate (is_noanswer_rec) in queue32 used by both queue positions;
+   build/patch_noans_drain244.py makes drain230's gold guard ask the same question, so a re-asked C1083
+   cannot overwrite a valid gold. PNX_NOANSWER_COMPILE244=0 restores the old exact set and error-only tier.
+   build/control_noans244.py PASS: OFF asks 722 rows, ON asks 1,245; all 523 newly askable rows are in the
+   two named classes; 11 synthetic records classify exactly; 300 outside rows do not move; 0 of 2,439 gold
+   rows become askable (the headline cannot churn); the counted store is reproduced byte-for-byte by the
+   new writer.
+
+3. NOBODY HAD EVER READ THE MESSAGE. The store keeps no text for these classes, and the harness printed a
+   path to a log that did not exist, because tools/judge_native.py replaces lift_proof._cl for the 32-bit
+   target and the replacement never wrote the file CompileError names. build/patch_cllog244.py fixes that,
+   and build/why244b.py (one row per judge_x86 call, private PNX_X86_TAG so the live drain is untouched)
+   then produced the first sentences this population has ever given up: 8 of 15 sampled rows came back as
+   real verdicts, one of them GOLD (101130c0, stored error/no_adapter). The compile failures named their
+   file: `build/judge_src/cow_1013a320.c(33): error C2198` on rows 100013a0/100013c0 - a row condemned by
+   a SIBLING's generated shim.
+
+Yield (honest attribution): the drain's own movement, not a rule's credit - the board went
+2,407 gold / 8,659 judged / 27.8% at this pass's start to **3,119 gold / 10,745 judged / 29.0% pass rate,
+3,056 control-trusted**, native still 100.0% (21,497/21,505), x64 0 errors, x86 0 errors, DLL LINKED
+(32,330 objects). Most of that is the drain finally being able to ask, and then merge, what it had judged.
+
+Next, priced by build/shimarity244.py (which asks the shipping link_closure what the chunk contains - the
+first version asked only the row's own shim and reported 3 of 856, an instrument gap not a refutation):
+**121 of 856 compile/link rows are a shim that no longer matches a callee's declared parameter list**, and
+they cluster on eight callees (CTkHelp_SetHelpString 58, KaHelpMes_SetHelpMes 58,
+CMoTaskMng_InsertAfterCursor 44, TextInputFiles_FindPath2F4Kind3 24, two KO_LineCollision 17 each,
+XiAtelBuff_CopyAllPos 15). Those are exactly the headers pass 242 widened with `out_<reg>` parameters: the
+release re-rendered CALLERS' units but never re-generated their SHIMS. That is pass 245's rule, and it is
+the same discipline this file already states for unit files - 'a stale copy of a file we generate is not a
+cache, it is a wrong input'.
+
+Choices written down (never ask and wait): (a) HAZARDS.csv stays untracked with the .gz committed (GitHub's
+100 MB/file limit), the board still counts the file on disk; (b) a torn store is quarantined
+(.corrupt-<ts>) rather than deleted, so the cause survives; (c) the re-ask cap for this population was
+raised to 5 via PNX_DRAIN_NOANSWER_MAX rather than removing it - a unit that will never link still cannot
+own a core; (d) pool244.json is ordered SMALLEST-UNIT-FIRST per the goal's Phase 3 tie-break, because that
+is where a mechanism is legible and it maximises verdicts per core-minute.
+
+<!-- PANDORA-PASS-244:END -->
+
 
 ## Pass 208 follow-up (measured, not yet fixed): a by-name call passes 32 bits where the callee reads 16
 
