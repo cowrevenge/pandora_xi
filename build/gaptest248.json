@@ -1,0 +1,44 @@
+{
+ "100382a0": {
+  "stored": [
+   "fail",
+   "call args"
+  ],
+  "gap_off": [
+   "fail",
+   "call args"
+  ],
+  "tight_on": [
+   "fail",
+   "call args"
+  ]
+ },
+ "10157c60": {
+  "stored": [
+   "fail",
+   "call args"
+  ],
+  "gap_off": [
+   "fail",
+   "call args"
+  ],
+  "tight_on": [
+   "fail",
+   "call args"
+  ]
+ },
+ "10018140": {
+  "stored": [
+   "fail",
+   "call args"
+  ],
+  "gap_off": [
+   "fail",
+   "call args"
+  ],
+  "tight_on": [
+   "fail",
+   "call args"
+  ]
+ }
+}
