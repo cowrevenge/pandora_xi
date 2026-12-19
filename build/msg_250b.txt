@@ -1,0 +1,23 @@
+Pass 250 record + stores + board: 3,248 judged gold of 11,576, no gold claimed for the pass
+
+Record written after the commits (build/record_250.py, a FRESH dict rather than the old one edited - the
+pass-247/pass-249c lesson: reusing the previous record left a stale 'sha' and the board printed 'recorded at'
+a commit three passes old). Both spellings of the commit are written because tools/status.py:780 accepts
+either and a missing one silently falls back to the older value. Last pass names pass 250 with the group
+taken (raw x edx), the rule (PNX_COPYBACK250, gated OFF) and +0 gold.
+
+The record also carries the named next step so the release is not re-derived: release the switch through the
+protected driver with the drain stopped using build/ent250.txt (1,392 rows - 128 gold exposed and
+snapshotted to build/gold250_now.json, 1,263 failed), require 0 failures at both widths, then re-ask with
+XPOOL=pool250.json XREFRESH=1 and confirm the 128 gold rows come back gold; if any falls, revert the release
+and keep the rule gated.
+
+Stores copied with build/savestores215.py (refuses unless the copy parses): 11,576 rows / 3,248 gold on the
+counted 32-bit judge, 12,446 / 4,882 on the x64 backlog. Board re-run after the record so 'Last pass' names
+this commit: 100.0 per cent native, x64 21,505 ok / 0 fail, x86 21,505 ok / 0 fail, pointer-width 0, x64 DLL
+LINKED, typed 462 / 514 classes, notes/WALL.md at 8 sections.
+
+Housekeeping: removed notes/PASS250t_RESHIPPED.csv, a residue of the gated-rule test whose rows were all
+restored from HEAD - leaving it would have been a ledger claiming reships that are not in the tree. Drain
+restarted at 12 workers after the full compile (I had left it running alongside build/whole188.py, which is
+the contention rule, so gold barely moved during the build).

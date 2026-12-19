@@ -1,0 +1,82 @@
+{
+ "1001a650": {
+  "stored": [
+   "fail",
+   "edx"
+  ],
+  "off": [
+   "exception",
+   "AttributeError: module 'build' has no attribute 'msvc_env'"
+  ],
+  "on": [
+   "exception",
+   "AttributeError: module 'build' has no attribute 'msvc_env'"
+  ],
+  "off_kept": [
+   "ecx",
+   "edx"
+  ],
+  "on_kept": [],
+  "fired": true,
+  "shipped": [
+   true,
+   true
+  ],
+  "debug": [
+   "[copyback250] entry=1001a650 skipped copy-back for ['ecx', 'edx'] (shapes: [('ecx', 'never'), ('edx', 'never')])"
+  ]
+ },
+ "10010360": {
+  "stored": [
+   "fail",
+   "edx"
+  ],
+  "off": [
+   "exception",
+   "AttributeError: module 'build' has no attribute 'msvc_env'"
+  ],
+  "on": [
+   "exception",
+   "AttributeError: module 'build' has no attribute 'msvc_env'"
+  ],
+  "off_kept": [
+   "ecx",
+   "edx"
+  ],
+  "on_kept": [],
+  "fired": true,
+  "shipped": [
+   true,
+   true
+  ],
+  "debug": [
+   "[copyback250] entry=10010360 skipped copy-back for ['ecx', 'edx'] (shapes: [('ecx', 'never'), ('edx', 'never')])"
+  ]
+ },
+ "101528c0": {
+  "stored": [
+   "gold",
+   ""
+  ],
+  "off": [
+   "exception",
+   "AttributeError: module 'build' has no attribute 'msvc_env'"
+  ],
+  "on": [
+   "exception",
+   "AttributeError: module 'build' has no attribute 'msvc_env'"
+  ],
+  "off_kept": [
+   "edx"
+  ],
+  "on_kept": [],
+  "fired": true,
+  "shipped": [
+   true,
+   true
+  ],
+  "debug": [
+   "[copyback250] entry=101528c0 skipped copy-back for ['edx'] (shapes: [('edx', 'never')])"
+  ]
+ }
+}
