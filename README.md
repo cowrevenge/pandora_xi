@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 100.0% native, 14.8% judged gold on the 32-bit judge (3,190 gold of 10,769 judged there), pass rate 29.6% (gold / judged). 3,128 of that gold survived the sabotage control on that judge.
+## Pandora XI: 100.0% native, 14.8% judged gold on the 32-bit judge (3,191 gold of 10,769 judged there), pass rate 29.6% (gold / judged). 3,129 of that gold survived the sabotage control on that judge.
 
-Measured at commit 064805119, 2026-12-19 21:53 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit bc14f2360, 2026-12-19 22:23 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (32,430 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
 
 ```
 native   #################### 100.0%  21,497 / 21,505 functions
-judged   ###.................  14.8%  3,190 / 21,505  (32-bit judge; 10,769 rows judged there)
+judged   ###.................  14.8%  3,191 / 21,505  (32-bit judge; 10,769 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,20 +27,20 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 3,190 |
-| of those, survived the sabotage control on THAT judge | 3,128 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 3,191 |
+| of those, survived the sabotage control on THAT judge | 3,129 |
 | rows judged on the 32-bit judge so far | 10,769 |
-| gold rows re-proved against the bytes on disk this run | 2,861 of 3,190 |
+| gold rows re-proved against the bytes on disk this run | 2,862 of 3,191 |
 | machine-model tier (guess until the 32-bit judge says gold) | 270 |
 |   pnxm_ externs the x64 link leaves unresolved | pnxm_rt_call_indirect, pnxm_rt_cpuid |
-| gold rows still current against the code they LINKED | 3,039 of 3,190 (151 re-ask pending) |
+| gold rows still current against the code they LINKED | 3,040 of 3,191 (151 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 2,857 |
 | not converted (no unit on disk) | 0 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
 unit texts on disk this run; gold and judged are the 32-bit judge, 10,769 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,288 units   2,901 gold   3,716 judged there   78.1%
+  leaf: no calls, no raw call, no pnx_frame   6,288 units   2,902 gold   3,716 judged there   78.1%
   makes calls to another unit by name        10,921 units     129 gold   5,223 judged there    2.5%
   calls through a raw address                 2,857 units       0 gold   1,229 judged there    0.0%
   has pnx_frame                               9,900 units      71 gold   4,365 judged there    1.6%
@@ -66,7 +66,7 @@ Biggest blockers (top 6, units each, from native_refusals.csv): guest call: brid
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 247 (recorded at 07720bacf; this board at 064805119) | class: pass 247 rule: the header/shim generation pair. 1,213 installed rows have a shim whose by-name call disagrees with the header installed beside its unit - the whole compile:C2198 class (361), all of C2197 (14) and C2440 (10), and 571 rows never booked at all. The station is not the defect: one render agrees with itself 12 of 12 while the files on disk disagree 11 of 12, so two generated files of two generations were left beside each other (pass 242 widened headers and withheld rows without moving the shims that call them) | group taken: Phase 3/1 boundary: the stale header-shim pair on the counted judge. Next lanes: the 40 rows whose header declares a leaked callee local (param_1 28, sp0 8, void 3, dest 1), a station header defect of its own; the no_adapter rows the isolated probe cannot see; and the GCALL cohort reasons (fail/fault 3,048, fail/eax 414, fail/edx 191, callee-saved 190) | rule changed: SHIPPED: tools/shimalign247.py (new) wired into tools/judge_native.assemble() and judge_x86() behind PNX_SHIMALIGN247 (=0 restores today word for word). Aligns a shim by-name call to the installed header: adds in_<reg>/machine_<reg> reads, the out_ words, and the station own x87 view (pnx_st_v/pnx_top_v/pnx_fcw_v seeded from g->st/top/fcw and copied back; spelling copied from build/judge_src/cow_100016c0.c and validated against runtime/guest.h); drops an argument the header does not declare with its copy-back. The unit is never touched, machine rows are excluded, and nothing moves while a sabotage control is in flight. 1,164 of 1,213 align, 0 left disagreeing, 1,158 aligned shims well-formed. Seven arms in process PASS; the two-sided test says rows lost by the rule 0 | +270 native, +100 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 7 (level-2 headings)
+Last pass: pass 248 (recorded at 07720bacf; this board at bc14f2360) | class: pass 248 measurement (no rule shipped): the largest cell that is not behind a wall in notes/WALL.md is leaf x out-of-region write, 209 rows. The three smallest give an identical unmasked signature - @<addr> deadc0de/00000000, x0 other, store=missing on BOTH sides, esp equal, blocks fully covered, failure on a minority of states. cowdiff.c:1191 oorv_read() shows deadc0de is not a stored value but what an out-of-region word reads as when its page is gone, so side A released the block and side B left it committed: memory lifetime, not our arithmetic | group taken: leaf x out-of-region write on the counted 32-bit judge (209 rows, smallest 100af2c0 at 889 B). Named next step: find which shim owns the release (the k32 heap path, where g_next_heap also lives, or the gwin commit path that oorv_read consults). If it sits inside the fifteen JUDGE_FILES this becomes a priced ASK with a carry, not a station rule - the row count and byte total are known | rule changed: none shipped. My PNX_X86_SELF switch in tools/judge_native.py was INERT and is reverted: lift_proof has no --self argument (only --selftest) - run_chunk takes self_check as a PARAMETER and appends --self to the chunk exe argv at lift_proof.py:901. The discrimination was already done for us by the prover self_control() (lift_proof.py:1128-1153): out-of-region write IS in REAL_MISMATCH and all three rows printed 0 are harness noise, i.e. the failure did not reproduce with side B = side A | +270 native, +100 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 7 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
