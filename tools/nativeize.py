@@ -822,6 +822,67 @@ GCALL = (os.environ.get('PNX_GCALL') or '1').strip().lower() in ('1', 'on', 'yes
 # PASS 249: hand a unit its frame base as a VALUE (the entry esp) instead of laying a host buffer under
 # it. Default OFF: the release that turns it on is a separate, gated step, and until then every unit
 # is rendered exactly as it is today. See build/patch_sp0value249.py's docstring for the evidence.
+# --- PASS 250: does the unit actually claim this output register? -------------------------------
+# Module level so a control can ask the SHIPPING predicate instead of re-implementing it (the pass-146 and
+# pass-246 lesson: a probe that re-solves the question is a second implementation, and it drifts).
+def copyback250_on():
+    """The switch, read at CALL time so a control can flip it between renders in one process."""
+    return (os.environ.get('PNX_COPYBACK250') or '0').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+def _cb250_write_pat(rr):
+    # CONCATENATED, never %-formatted: the operator alternation contains a literal '%', and %-formatting
+    # that string raises "not enough arguments for format string" at run time - py_compile cannot see it.
+    return r'\*\s*out_' + rr + r'\s*(?:\+|-|\*|/|%|&|\^|\||<<|>>)?='
+
+
+def _cb250_passed_pat(rr):
+    return r'(?:&out_' + rr + r'\b|[(,]\s*out_' + rr + r'\b)'
+
+
+def _cb250_noop_pat(rr):
+    # capture the whole right-hand side; the entry-restore test below normalises it instead of trying to
+    # enumerate cast spellings (the KNOWN ANSWERS gate caught the first version missing
+    # `(uint32_t)(uintptr_t)(in_edx)`, which is the house form).
+    return r'\*\s*out_' + rr + r'\s*=\s*([^;]*);'
+
+
+_CB250_CAST = (r'u?int(?:8|16|32|64)_t|uintptr_t|intptr_t|unsigned|signed|char|short|long'
+               r'|float|double|_Bool|void')
+
+
+def _cb250_is_entry_restore(rhs, reg):
+    """True when `rhs` is just the entry-seeded input, whatever casts and parentheses wrap it.
+
+    Parentheses and cast TYPE tokens are removed; if what remains is exactly `in_<reg>`, the write says
+    nothing the entry did not already say. A call or an expression leaves tokens behind (`f(in_edx)` becomes
+    `fin_edx`, `t12 + 1u` stays `t12+1u`), so this cannot mistake a real claim for a restore.
+    """
+    t = re.sub(r'[()]', ' ', rhs)          # a SPACE, not nothing: `uint32_t)(uintptr_t` would otherwise
+                                           # glue into one word token and defeat the cast strip below
+    t = re.sub(r'\b(?:' + _CB250_CAST + r')\b', '', t)
+    t = re.sub(r'\s+', '', t)
+    return t == ('in_' + reg)
+
+
+def out_claimed_250(body, reg):
+    """True when the body genuinely claims `reg`, so the shim must publish it into the Guest.
+
+    'never'        no assignment and no pointer handed out  -> the copy-back IS the restore
+    'noop-restore' every write is `*out_r = <the entry value in_r>`, our rewrite of the guest no-op
+                   `g->R = g->R;`
+    anything else  a real claim (including `*out_r = <computed>` and `f(..., out_r, ...)`)
+    Fail closed: an unknown shape returns True, which is today's behaviour word for word.
+    """
+    rr = re.escape(reg)
+    if re.search(_cb250_passed_pat(rr), body):
+        return True
+    assigns = re.findall(_cb250_noop_pat(rr), body)
+    if not assigns:
+        return False
+    return not all(_cb250_is_entry_restore(rhs, reg) for rhs in assigns)
+
+
 def sp0_as_value_on():
     """Read at CALL time, never at import: a control loads this module once and must be able to flip
     the switch between renders in the same process."""
@@ -9999,13 +10060,32 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if x87_state:
         tail += ('    for (unsigned i = 0; i < 8u; ++i) g->st[i] = pnx_st_v[i];\n'
                  '    g->top = pnx_top_v;\n')
+    _cb250_skip = []
     for r in outs:
+        # PASS 250: the shim publishes what the UNIT claimed, not what the entry happened to hold. The
+        # out_ local is seeded at entry, so copying one back that the body never wrote republishes the
+        # entry value over anything a callee legitimately left in the Guest - side A has no such line.
+        if (copyback250_on() and r in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
+                and not out_claimed_250(native_body, r)):
+            _cb250_skip.append(r)
+            continue
         # a uint8 Guest field copied back from a uint32 out-parameter needs the cast the vendor's own
         # REGS_STORE uses, or we silently widen the guest's byte state to four bytes in the shim
         _cw = ('(uint8_t)' if r in ('cf', 'pf', 'af', 'zf', 'sf', 'of', 'df',
                                     'c0', 'c1', 'c2', 'c3', 'fswx')
                else ('(uint16_t)' if r == 'fcw' else ''))
         tail += '    g->%s = %sout_%s_v;\n' % (r, _cw, r)
+    if _cb250_skip and os.environ.get('PNX_COPYBACK250_DEBUG', '').strip().lower() in (
+            '1', 'on', 'yes', 'true'):
+        print('[copyback250] entry=%s skipped copy-back for %s (shapes: %s)'
+              % (entry, _cb250_skip,
+                 [(r, ('never' if not re.search(_cb250_write_pat(re.escape(r)), native_body)
+                       else 'noop-restore')) for r in _cb250_skip]), flush=True)
+    if _cb250_skip:
+        _note123('does not publish %s into the Guest: the body never claims %s (no write, or only the '
+                 'entry-value restore our rewrite of the lift\'s `g->R = g->R;` no-op), and the shim seeds '
+                 'out_ locals at entry, so a copy-back would overwrite what the callee left'
+                 % (', '.join(_cb250_skip), ', '.join(_cb250_skip)))
     def _shim_arg(p):
         # the object, when the lift took it as a DECLARED parameter, was declared by the parameter
         # loop with the type our typing gave it, so the shim converts the guest value the same way -

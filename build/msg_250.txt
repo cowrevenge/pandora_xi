@@ -1,0 +1,58 @@
+Pass 250 rule (gated, default OFF): the shim must publish only registers the unit claimed
+
+Group taken from build/cellrank248.py after pass 249 walled the door cells: raw x edx, 77 rows / 894,406 B,
+smallest 102e1021. Both motivating rows say the same thing in their RAW harness line: esp equal, blocks fully
+covered, reg=edx with side A holding a value the callee left and side B holding the value it was GIVEN at
+entry. Something on our side puts the register back.
+
+It does. tools/nativeize.py:10008 emits, for every entry of `outs`,
+
+    g-><reg> = out_<reg>_v;
+
+and out_<reg>_v is seeded at shim ENTRY (`uint32_t out_edx_v = g->edx;` at :7983), before the body ran. So a
+unit that never claims a register still republishes its entry value over whatever a callee legitimately left
+in the Guest - and side A has no such line. Two shapes, one cause: 'never' (no write, no pointer handed out,
+so the copy-back IS the restore) and 'noop-restore' (the only write is `*out_r = in_r;`, our rewrite of the
+lift's guest no-op `g->R = g->R;`). 102e1021's vendor lift literally says
+
+    result = cow_thiscall_cdecl(g, COW_IMG(0x102e0f9cu), self, 0u);
+    g->edx = g->edx;
+
+and 10011950 never writes out_edx at all, only reads `(*out_edx)` to feed callees.
+
+build/patch_copyback250.py puts the test at the emission site: publish an output register only when the unit
+claims it - assigns `*out_r` to something other than the entry-seeded `in_r`, or hands the POINTER to a callee
+that writes through it. The predicate is module level (out_claimed_250) so a control asks the SHIPPING
+function rather than re-solving it (the pass-146/246 lesson), the RHS is normalised rather than pattern-matched
+because the house cast form `(uint32_t)(uintptr_t)(in_edx)` defeated the first version, and an unrecognisable
+shape keeps the copy-back: fail closed to today's behaviour word for word. Only the seven GPRs are eligible,
+so flags / fcw / x87 copy-backs are untouched. Switch PNX_COPYBACK250 defaults OFF;
+PNX_COPYBACK250_DEBUG=1 prints what was skipped and why, so an inert rule cannot hide.
+
+Measured before believing it:
+ - population via the shipping predicate: 1,264 failed rows AND 128 gold rows carry the shape. My first
+   instrument, using its own regex, said 2,463 / 137 - it missed the casted restore form. A census that cannot
+   see the row it was written for is the failure this grind keeps re-earning.
+ - stale render or station defect (build/cbstale250.py, in-process render with the switch OFF, nothing
+   written): 56 of the 60 smallest are STATION DEFECTS, 4 (102e1021, 101b9610, 1031d077, 102f766d) are STALE
+   RENDERS whose fresh text already calls the callee by name and writes out_edx - those belong to a release
+   and are not credited to the rule. 'neither' = 0.
+ - the rule FIRES: in a 16-row sample the ON arm's shim dropped every unclaimed copy-back (OFF `keeps
+   ecx,edx` vs ON `keeps -`), 16 of 16.
+
+NOT released this pass and NO gold claimed: the two-sided judge table was not obtained cleanly on the first
+try (see below), and claiming gold from a run that threw in both arms is what the wall entries exist to
+prevent. Next pass releases through the protected driver with the drain stopped and re-asks the 128 exposed
+gold rows plus the target rows with XREFRESH=1; if any gold falls, the release is reverted and the rule stays
+gated.
+
+Three of my own bugs, caught before any number was quoted: (1) three build.py exist and only
+vendor/cow_ffxi_disassembly/tools/build.py has msvc_env - status.py importing tools/build.py poisoned the name
+in sys.modules so judge_native.py:1220's lazy import reused the wrong module and every row died
+`AttributeError: module 'build' has no attribute 'msvc_env'` in BOTH arms (the tell that the harness was
+broken, not the rule); (2) the literal % in an operator alternation met the %-format trap again;
+(3) build/inst_run238.py forwards only the script name, so --judge never arrived and the probe reported the
+cheap half as if it had finished - the flag is now also read from JUDGE=1.
+
+build/cellrank248.py also learned to parse PAIR-level walls out of notes/WALL.md headings (it had kept
+offering the two cells pass 249 walled, which is how a walled group gets ground twice).

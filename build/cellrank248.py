@@ -30,6 +30,28 @@ for base, _d, fs in os.walk(os.path.join(ROOT, 'src', 'native')):
 
 WALLED_WHY = {'fault', 'eax', 'memory'}
 WALLED_KIND = {'frame'}
+# PAIR walls: notes/WALL.md can wall a (kind, why) CELL rather than a whole kind or a whole mismatch, and it
+# does (pass 249 walled `raw | call args` and `raw | call count` together). The first version of this ranker
+# only knew the WHY and KIND forms, so it kept offering the two cells that were walled twenty minutes earlier
+# - which is exactly how a walled group gets ground twice. Parse the headings instead of hard-coding more.
+PAIR_WALLS = set()
+_KNOWN_KINDS = ('raw', 'calls', 'leaf', 'x87', 'frame', 'machine')
+_wpath = os.path.join(ROOT, 'notes', 'WALL.md')
+if os.path.isfile(_wpath):
+    for _ln in open(_wpath, encoding='utf-8'):
+        if not _ln.startswith('## '):
+            continue
+        if 'WALLED' not in _ln and 'CLOSED' not in _ln:
+            continue
+        for _tok in re.findall(r'`([^`]+)`', _ln):
+            parts = [p.strip() for p in _tok.split('|')]
+            if len(parts) == 2 and parts[0] in _KNOWN_KINDS:
+                PAIR_WALLS.add((parts[0], parts[1]))
+# KNOWN ANSWERS, before any number from this file is quoted.
+assert ('raw', 'call args') in PAIR_WALLS, PAIR_WALLS
+assert ('raw', 'call count') in PAIR_WALLS, PAIR_WALLS
+assert ('raw', 'edx') not in PAIR_WALLS, PAIR_WALLS
+print('pair walls parsed from notes/WALL.md: %s' % sorted(PAIR_WALLS), flush=True)
 machine = set()
 for e, r in reg.items():
     if (r or {}).get('kind') == 'machine':
@@ -83,6 +105,9 @@ for e, v in store.items():
         continue
     if e in tail:
         skipped_walled['tail family'] += 1
+        continue
+    if (kind, why) in PAIR_WALLS:
+        skipped_walled['pair %s|%s' % (kind, why)] += 1
         continue
     cells.setdefault((kind, why), []).append(e)
 
