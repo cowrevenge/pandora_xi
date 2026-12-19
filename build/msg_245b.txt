@@ -1,0 +1,35 @@
+Pass 245 release: GCALL applied - 0 raw casts left in 21,505 installed units, 5,344 units call the guest door at 16,715 sites; tree green both widths
+
+RELEASED through the protected fixed point (build/fx242.py over build/ent245raw.txt, driver
+build/runfx245.py): 4,455 of the 5,344 raw-cast rows re-rendered, 889 held because they are frozen at
+HEAD or not nativeize product, and those 889 went through the kit's in-place half
+(tools/pnx_gcall_apply.py --apply, 2,909 sites), which uses the SAME gcall_rewrite so the two halves can
+never disagree. 0 units refused. The fixed point converged in round 1 with 0 prototypes moved, which is
+the expected shape - the kit changes call SITES, not callee signatures - so no caller had to be chased
+(the pass-199/242 arity breakage could not happen here, and the driver checked anyway).
+
+MEASURED after the release (build/gcallcensus245.py, with a parser balanced over nested parens and quotes;
+a two-argument regex reported 2,982 valid sites as bad masks because the target itself is
+`xi_ld32(XI_PTR(unsigned char *, x) + (8))`):
+  units still carrying a raw cast : 0     (the release condition the brief sets)
+  units calling pnx_gcall         : 5,344
+  pnx_gcall sites                 : 16,715
+  computed targets (mask 16)      : 9,696
+  sites carrying a register value : 659   (mask histogram 0=6360, 2=124, 6=35, 7=457, 15=43, 16=9696)
+  tail jumps (mask 8)             : 43
+Against the brief's sandbox (5,184 units / 16,229 sites / 9,662 computed / 898 registers / 54 tail): the
+unit and site counts are higher because this tree had already moved past the sandbox, and the register-
+carrying count is LOWER (659 vs 898) for a nameable reason - the 889 rows that only the text-only
+in-place half could reach get the door but not the register carry, because carrying registers is done by
+nativeize's fallback rules, which never run for a row the station refuses.
+
+TREE STATE (build/whole188.py, the cross-unit compile that catches what a per-unit gate cannot):
+x64 ok 21,505 fail 0 unmeasured 0 pointer-width 0 ; x86 ok 21,505 fail 0 unmeasured 0 pointer-width 0.
+Board: 100.0% native, 3,120 gold of 10,745 judged (29.0% pass rate), 3,057 control-trusted, x64 DLL LINKED
+(32,390 objects). The brief said it could not run the MSVC judge, so the gold number is still to be given;
+this commit claims no gold for the kit. The board row `calls through a raw address` reads 2,857 units /
+0 gold / 1,223 judged / 0.0%, and it still counts - by the kit's own design - because a pnx_gcall with a
+constant target is a call not made by name. Read that row as Phase 2 progress, not as a failure to
+convert: the raw CAST form is gone, the remaining sites are guest-door calls into non-native addresses.
+Queue: build/pool245.json = 11,960 rows (the 5,344 converted units plus 6,616 judged rows that reach one
+through their callees), which the drain takes next.

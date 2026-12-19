@@ -1,0 +1,47 @@
+Pass 245 rule: GCALL kit - a call to a non-native code address goes through the guest call door instead of a raw cast into the image
+
+Kit: Pandora_XI_GCall_v1-986.zip, built on main f47cedace. The brief's precondition held - `git diff
+--stat f47cedace -- <the five files>` printed nothing - so the sanctioned route (copy the kit's files)
+was used; build/install_gcall245.py backs every one to <path>.bak245 and proves the copy took with a
+byte compare, because a silent no-op copy is how an inert rule gets 'shipped'.
+
+WHY. The brief's table on 8,659 judged rows is the finding, and it is stark: rows with no raw cast pass
+36.1%, rows with a CONSTANT-target raw cast pass 0.0% (867 rows), a COMPUTED-target raw cast 0.0% (998),
+both 0.0% (127). 0 gold in 1,992 rows means it fails every time, not on some paths. Side B jumps into the
+bytes of the mapped image; side A never does - it goes through cow_bridge_indirect -> rt_call_indirect.
+The kit makes side B use the same door: pnx_gcall(target, mask, eax, ecx, edx, n, ...), where the register
+values the guest actually put in eax/ecx/edx are CARRIED (the old fallbacks dropped them), mask bit 8 runs
+a cow_tailcall on this unit's own entry frame, and bit 16 marks a target the guest loaded at run time.
+
+INSTALLED: runtime/pnx_gcall_judge.c (32-bit judge only, the GCALL_JUDGE pattern of MACHINE_JUDGE237),
+runtime/pnx_gcall.c (the standalone DLL's door: calls pnx_gcall_impl if the loader installed one, otherwise
+stops with the address - never jumps into image bytes, never invents a value), xi_native.h (the
+declaration), tools/nativeize.py (PNX_GCALL, default on; =0 restores the raw casts exactly),
+tools/judge_native.py, tools/build.py (SUPPORT), tools/status.py (a pnx_gcall site still counts as a raw
+site, so the board stays honest - the kit does not quietly improve the number it reports), and
+tools/pnx_gcall_apply.py (the in-place half for units nativeize does not render).
+
+GATED IN PROCESS by build/control_gcall245.py, PASS, with OFF = PNX_GCALL=0 and ON = the shipping
+transpile, over the population taken from the TREE by the brief's own regex (5,344 units, matching the
+brief exactly; 16,161 carry none):
+  1 population    5,344 raw-cast units found by census, not by a remembered list
+  2 attributable  40/40 sampled units moved and every mover had a raw cast in the OFF render; 0 unexplained
+  3 shape         0 malformed pnx_gcall heads; mask histogram over the sample 0=6, 2=1, 7=2, 16=166 - the
+                  mask-16 computed sites and the mask-7 all-registers sites are exactly what the kit exists
+                  to fix, so the arm can fire (my first version rejected `0x10u` as a bad mask and would
+                  have reported a working rule as 175 malformed)
+  4 predicate     PNX_GCALL=0 reproduces the raw form on a known row and ON emits pnx_gcall; 39/40 no-raw
+                  units render identically both ways, and the arm now NAMES the 40th instead of accepting
+                  a fraction
+  4b restore      OFF differs from `git show HEAD:tools/nativeize.py` on 0 of 20 rows (the kit replaced
+                  whole files, so 'OFF equals the pre-kit station' had to be measured, not assumed)
+  5 can-fail      150 installed units with no raw cast: 0 moved their text
+  6 no-drift      0 units went native -> non-native; 0 gold rows moved their text
+  7 compile       30 units rendered ON and OFF, compiled x64 AND x86 through the release gate's own shape
+                  (header written at the name the unit includes, sibling headers beside it): 0 failures
+                  under either switch
+
+Not yet released: the protected fixed point over build/ent245raw.json (5,344 rows, frozen rows and the
+machine tier held by build/fx242.py) and tools/pnx_gcall_apply.py --apply for the rows nativeize refuses,
+then the whole-tree compile both widths, then 11,960 rows queued to the 32-bit judge. Gold is the judge's
+to give; this commit claims no gold.

@@ -42,3 +42,6 @@ tools/queue32_head2*.py
 tools/nativeize_off2*.py
 tools/judge_native_head2*.py
 tools/judge_stubs_head2*.py
+
+*.bak2[0-9][0-9]
+tools/*_head2*.py
