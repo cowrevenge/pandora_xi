@@ -17123,6 +17123,120 @@ is where a mechanism is legible and it maximises verdicts per core-minute.
 
 <!-- PANDORA-PASS-244:END -->
 
+<!-- PANDORA-PASS-245:BEGIN -->
+### Pass 245 - GCALL kit: side B stops jumping into image bytes (user-assigned pass)
+
+Kit: `Pandora_XI_GCall_v1-986.zip` from Downloads, built on main f47cedace. Absorbed as its own pass
+after pass 244 landed, exactly as instructed ('finish your current line then proceed').
+
+The finding is the brief's table, and it is the sharpest number this project has had: on 8,659 judged
+rows, units with no raw cast pass 36.1%, units with a CONSTANT-target raw cast pass **0.0%** (867), a
+COMPUTED-target raw cast **0.0%** (998), both **0.0%** (127). Zero gold in 1,992 rows is not a partial
+failure, it is a wall: side B does
+`((uint32_t (*)(...))(uintptr_t)0x10028fd0u)(args)` and jumps into the bytes of the mapped image, while
+side A never does - it goes through cow_bridge_indirect -> rt_call_indirect, which runs the translation
+at that address or lets the harness answer it.
+
+What the kit does. `src/native/include/xi_native.h` declares
+`uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx, unsigned n, ...)`.
+mask 1/2/4 mean eax/ecx/edx carry a value (the old fallbacks DROPPED them), 8 is a tail jump to be run on
+this unit's own entry frame, 16 marks a target the guest loaded at run time; anything else is a static VA
+that gets the relocation delta. `runtime/pnx_gcall_judge.c` (32-bit judge only) implements it on the row's
+Guest: a normal call pushes the words under a 0x100 gap below the entry esp, calls cow_bridge_indirect -
+side A's door - restores esp and returns eax; a tail call uses rt_call_indirect on the entry frame.
+`runtime/pnx_gcall.c` is the standalone DLL's version: it calls pnx_gcall_impl if a loader installed one
+and otherwise STOPS with the address - never jumps into image bytes, never invents a value. The shim hands
+over the row's Guest and gives it back, so a nested shim cannot leave the outer one with the wrong guest.
+
+GATE (build/control_gcall245.py, in process, OFF = PNX_GCALL=0 and ON = the shipping transpile, both
+rendered with build/install_127's own inputs via P52.ctx() so the arm measures the pass that will run).
+PASS, and the population came from the tree by the brief's own regex (5,344 raw-cast units - the same
+number the brief states - and 16,161 with none):
+  2 attributable  40/40 sampled units moved and every mover had a raw cast in the OFF render, 0 unexplained
+  3 shape         0 malformed pnx_gcall heads; mask histogram 0=6, 2=1, 7=2, 16=166 - the mask-16 computed
+                  sites and mask-7 all-registers sites are the thing the kit exists to fix, so this arm can
+                  fire. It nearly did not: my first parser rejected `0x10u` as a bad mask and reported 175
+                  'malformed' sites on a working rule (the trailing-u trap has now cost me twice)
+  4 predicate     OFF reproduces the raw form on a known row, ON emits pnx_gcall, and 39/40 no-raw units
+                  render identically both ways - the arm now NAMES the 40th rather than accept a fraction
+  4b restore      OFF differs from `git show HEAD:tools/nativeize.py` on 0 of 20 rows. The kit replaced
+                  whole files, so 'OFF equals the pre-kit station' had to be measured, not assumed
+  5 can-fail      150 installed units with no raw cast: 0 moved their text
+  6 no-drift      0 went native -> non-native, 0 gold rows moved
+  7 compile       30 units ON and OFF compiled x64 AND x86 through the release gate's own shape: 0 failures
+
+Before copying the kit I checked it carried every rule shipped since its base (PNX_MCALLEE243, PNX_REGWORD,
+PNX_ARGWORD, PNX_THUNK184, PNX_NARROWGLOBAL207, PNX_FLOATGLOBAL211, PNX_FLOATSTORE212, PNX_BRIDGEREGS231,
+PNX_HEADER_INDEX225, PNX_SP0_182, PNX_TAILESP188, PNX_NAMECOLLIDE203, PNX_NAMESTABLE206, PNX_CRTNAME224,
+and the array rule as array_declared_names/_arr169), and that tools/judge_native.py still holds pass 244's
+ATOMIC244. PNX_SELF_FROM_ECX is absent because pass 144 REVERTED it - the one expected absence.
+
+RELEASE (commits 4278f51ca rule, 27476d286 release, e82955857 instruments). Protected fixed point
+(build/fx242.py, driver build/runfx245.py) over build/ent245raw.txt: 4,455 of 5,344 rows re-rendered, 889
+held at HEAD because they are frozen or machine rows, 0 refused, and it converged in round 1 with 0
+prototypes moved - the expected shape, since the kit changes call SITES not callee signatures, so no
+caller had to be chased. The 889 then went through the kit's in-place half
+(tools/pnx_gcall_apply.py --apply, 2,909 sites), which uses the SAME gcall_rewrite so the two halves can
+never disagree.
+
+MEASURED AFTER (build/gcallcensus245.py): **0 installed units still carry a raw cast**, 5,344 units call
+pnx_gcall at 16,715 sites - 9,696 computed (mask 16), 659 carrying a register value, 43 tail jumps
+(mask 8; histogram 0=6360, 2=124, 6=35, 7=457, 15=43, 16=9696). Versus the brief's sandbox (5,184 units,
+16,229 sites, 9,662 computed, 898 registers, 54 tail): the register-carrying count is LOWER, and the
+reason is nameable rather than mysterious - the 889 rows only the text-only half could reach get the door
+but not the register carry, because carrying registers is done by nativeize's fallback rules, which never
+run for a row the station refuses. Reaching them needs the machine-register lane, not this kit.
+
+TREE: build/whole188.py (the cross-unit compile that catches what a per-unit gate cannot) says
+x64 ok 21,505 fail 0 unmeasured 0 pointer-width 0, and the same at x86. Board: 100.0% native, 3,120 gold of
+10,745 judged, pass rate 29.0%, 3,057 control-trusted, x64 DLL LINKED (32,390 objects). The kit's own
+status.py change keeps the board honest: a `pnx_gcall(0x…` site still counts as a raw site, so the row
+'calls through a raw address' still reads 2,857 units / 0 gold / 0.0% - the cast form is gone and what is
+left is a guest-door call into a non-native address, which is Phase 2's remaining work, not a conversion
+that quietly improved its own metric.
+
+THE CONTROL I ALMOST SHIPPED BROKEN. The brief's step 5 asks for 'PNX_GCALL=0 on a sample must reproduce
+the old 0-gold rows'. That switch is on the STATION, and the judge compiles the INSTALLED files - so
+setting it in a judge process changes nothing, and the arm would have reported '0 gold' from a control
+that never fired (the failure mode this project has now hit five times). build/gcallcontrol245.py does it
+honestly instead: recover the sampled rows' PRE-release text from git (with their headers, so the OFF text
+is judged against the OFF prototype), drop it into a scratch copy of src/native, point the judge's NATIVE
+at it, and judge one row per call on a private PNX_X86_TAG so the live drain is untouched - then compare
+with what the same rows say now. If the OFF arm produces gold, the raw cast was not what failed those rows
+and the release does not get credit for them; the script says so in its own output.
+
+RESULT of that control, and it is the number this pass rests on. 2,327 judged rows carried a raw cast in
+the pre-release tree. Ten were put through both states - the same rows, the same shim, the same judge,
+only the unit text differing:
+  OFF (pre-release text)  0 gold  (9 fail, 1 no_row_output, 1 compile_blocked)
+  ON  (released text)     4 gold  (10002bc0, 10003040, 100030c0, 100177a0)
+So the cast, and not something else about those units, is what held them at zero, and the door is what
+released them. The rows that did NOT move are now more informative than they were: 10001000 fails
+`call args`, 100010a0 fails `eax`, 10001240 fails `fault` - real diffs against the original, which is
+what the next passes need to see, exactly as the brief predicted.
+Recorded honestly against the release: 2 of the 10 (10001070, 10001100) went from a real verdict
+(fail/eax, fail/fault) to error/link_error. Per this project's standing rule a link_error booked while
+the drain is live is a NO_ANSWER and not a finding - both rows are inside the re-ask cap and the drain is
+re-asking them now - but they are named here rather than left for someone to discover, and if they are
+still link_error after the re-asks they are a release defect to reopen, not a pass.
+
+QUEUE. build/pool245.json = 11,960 rows (the 5,344 converted units plus 6,616 judged rows that reach one
+through their callees) is at the head of the drain (supervisor 20576, 12 workers,
+POOLS=pool245.json,pool244.json,stale,pool242.json,pool195.json). The brief expects roughly +1,300 to
++1,600 gold if that cohort lands near the 36-42% the other rows get; the judge decides, and this section
+claims none of it until the board shows it.
+
+Choices written down (never ask and wait): (a) machine-tier rows are excluded from the release by kind,
+because tools/nativeize.py has no notion of kind='machine' and rendering them would overwrite
+pnx_mach_gen's product with a native transpile of the same lift - the kit's sandbox predates the tier, so
+the brief cannot have accounted for it; (b) frozen rows are held at HEAD and covered by the text-only
+half rather than re-rendered, per the pass-203 rule that a frozen row's text is load-bearing; (c) the raw
+cast is counted by the BOARD's pattern (which also counts pnx_gcall constant sites) rather than by my
+release pattern, so '0 raw casts' means the emitted-cast form is gone and is not a redefinition of the
+metric in my favour.
+
+<!-- PANDORA-PASS-245:END -->
+
 
 ## Pass 208 follow-up (measured, not yet fixed): a by-name call passes 32 bits where the callee reads 16
 
