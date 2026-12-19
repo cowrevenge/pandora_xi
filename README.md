@@ -4,7 +4,7 @@
 
 ## Pandora XI: 100.0% native, 15.1% judged gold on the 32-bit judge (3,248 gold of 11,576 judged there), pass rate 28.1% (gold / judged). 3,186 of that gold survived the sabotage control on that judge.
 
-Measured at commit 8a5a7c658, 2026-12-20 04:57 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit f65911b44, 2026-12-20 05:25 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (32,459 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
 
@@ -30,10 +30,10 @@ typed    ##################..  89.9%  462 / 514 classes
 | 32-bit judge (build/judge/verdicts_x86.json): gold | 3,248 |
 | of those, survived the sabotage control on THAT judge | 3,186 |
 | rows judged on the 32-bit judge so far | 11,576 |
-| gold rows re-proved against the bytes on disk this run | 2,883 of 3,248 |
+| gold rows re-proved against the bytes on disk this run | 2,814 of 3,248 |
 | machine-model tier (guess until the 32-bit judge says gold) | 270 |
 |   pnxm_ externs the x64 link leaves unresolved | pnxm_rt_call_indirect, pnxm_rt_cpuid |
-| gold rows still current against the code they LINKED | 3,091 of 3,248 (157 re-ask pending) |
+| gold rows still current against the code they LINKED | 3,088 of 3,248 (160 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 2,857 |
 | not converted (no unit on disk) | 0 |
@@ -43,7 +43,7 @@ unit texts on disk this run; gold and judged are the 32-bit judge, 11,576 rows j
   leaf: no calls, no raw call, no pnx_frame   6,288 units   2,935 gold   3,736 judged there   78.6%
   makes calls to another unit by name        10,921 units     133 gold   5,680 judged there    2.3%
   calls through a raw address                 2,857 units       6 gold   1,522 judged there    0.4%
-  has pnx_frame                               9,900 units      92 gold   4,978 judged there    1.8%
+  has pnx_frame                               9,900 units      91 gold   4,978 judged there    1.8%
   x87                                         1,791 units     127 gold     966 judged there   13.1%
 
 Raw-address call sites left: 7,019 (in 2,857 units, 1,547 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
@@ -60,13 +60,13 @@ Classes offset-free / total: 0 / 514
 | Unknown fields | 1,193 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 526,397 |
+| HAZARDS.csv rows | 527,685 |
 
 Biggest blockers (top 6, units each, from native_refusals.csv): guest call: bridge target not native yet 72 | guest plumbing left after rewrite 62 | esp used beyond a push or a slot 44 | no cow_fn_<e>(Guest*) body 17 | callee 0x102f7710 reads/writes machine registers 8 | callee 0x10080dc0 not native yet (cow_cdecl) 5
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 250 | class: pass 250: the shim was PUBLISHING registers the unit never claimed. tools/nativeize.py:10008 emits `g-><reg> = out_<reg>_v;` for every entry of outs, and out_<reg>_v is seeded at shim ENTRY (:7983) before the body ran, so a unit that never writes an output still republishes the entry value over whatever a callee legitimately left in the Guest - side A has no such line. Two raw harness lines show it: 102e1021 `reg=edx 00000000/ffffffff` with esp equal and blocks 2/2 (in edx:ffffffff, so B returned the value it was GIVEN), and 10011950 `reg=edx 0f977940/80000000` where the unit never writes out_edx at all, only reads (*out_edx) to feed callees | group taken: raw x edx (77 rows / 894,406 B, smallest 102e1021), the biggest un-walled cell by bytes after pass 249 walled the two door cells. build/cellrank248.py had to learn PAIR-level walls first - it knew only whole-KIND and whole-WHY walls and kept offering the cells walled twenty minutes earlier, which is how a walled group gets ground twice | rule changed: written and gated, NOT released: PNX_COPYBACK250 default OFF, switch read at call time, PNX_COPYBACK250_DEBUG=1 prints what was skipped and with which shape. A module-level predicate out_claimed_250(body, reg) decides whether the unit CLAIMS the register: it assigns *out_r to something other than the entry-seeded in_r, or hands the POINTER to a callee that writes through it. The two shapes that are not a claim are never (no write, no pointer) and noop-restore (only `*out_r = in_r;`, our rewrite of the lift no-op `g->R = g->R;`). Fail closed: an unrecognisable shape keeps the copy-back, which is today word for word. Only the seven GPRs are eligible so flags, fcw and x87 copy-backs are untouched. population asked of the SHIPPING predicate: 1,264 failed rows AND 128 gold rows carry the shape (my first instrument, using its own regex, said 2,463/137 - it missed the house cast form `(uint32_t)(uintptr_t)(in_edx)`, caught by the known-answer gate inside the patch script). Stale-or-defect (build/cbstale250.py, in-process render with the switch OFF, nothing written): 56 of the 60 smallest are STATION DEFECTS, 4 are STALE RENDERS whose fresh text already calls the callee by name and writes out_edx - not credited to the rule; neither=0. The rule FIRES on 16 of 16 sampled rows (ON arm shim keeps nothing, OFF keeps ecx,edx). NO GOLD CLAIMED: the two-sided judge table was not obtained cleanly, and claiming gold from a run that threw in both arms is what the wall entries exist to prevent. Tree re-verified with the gated rule in: x64 21,505 ok / 0 fail and x86 21,505 ok / 0 fail, pointer-width 0 | 0 native, 0 gold, x64 errors ? -> ?  |  groups in notes/WALL.md: 8 (level-2 headings)
+Last pass: pass 251 | class: pass 251: RELEASED the pass-250 copy-back rule. PNX_COPYBACK250 is now the default in tools/nativeize.py (build/patch_copyback_on251.py, one hunk; =0 restores pass-249 word for word). The shim publishes an output register only when the unit claims it, instead of republishing the entry-seeded value over what a callee legitimately left in the Guest | group taken: raw x edx / calls x edx - the rows carrying the shape: 1,392 in the release population (1,264 failed + 128 gold exposed). Chosen by bytes from build/cellrank248.py after pass 249 walled the two door cells; that ranker also learned to parse PAIR-level walls out of notes/WALL.md so a walled group stops coming back | rule changed: release was a DEFAULT FLIP, and that is the whole release: the fixed point (build/runfx251.py over build/ent250.txt) rendered 1,322 rows and moved 0 prototypes, because the rule changes the generated SHIM not the unit text - `git diff -- src/native` after it is empty. Verified on the artefacts the judge compiles instead: 1,322 of 1,392 shims now drop at least one copy-back, 70 untouched, 0 shims missing. A shim-only release has nowhere else to be recorded, so leaving the switch OFF would have let any later re-render quietly restore the buggy shim. acceptance BEFORE the push: the 128 exposed gold rows were snapshotted (build/gold250_now.json) and put at the HEAD of the drain as their own pool - build/mkpool250.py had appended them at the END, which would have spent the whole re-ask before answering whether gold survives. With XREFRESH=1 the drain re-asked 128 of 128 gold and 1,264 of 1,264 failed rows: gold LOST 0, NEW GOLD 1. Reasons after the fix: fault 928, eax 99, edx 56, memory 48, call count 33, call args 30, callee-saved register 28, out-of-region write 13 - so the rule removed a proven infidelity and exposed the next divergence underneath rather than clearing the rows. The residue worth chasing is edx 56: those rows no longer restore edx from the entry and STILL disagree on it | 0 native, 0 gold, x64 errors ? -> ?  |  groups in notes/WALL.md: 8 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
