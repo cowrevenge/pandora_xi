@@ -299,6 +299,7 @@ def _machine_align_247():
 
 
 _NAME_CACHE_247 = {}
+_COLLIDE_247 = {}         # judge-id -> names owned by more than one registry row (diagnostic; see the guard)
 
 
 def _installed_names(judge):
@@ -311,7 +312,10 @@ def _installed_names(judge):
     back compile:C2198 in arm 6 - their own shims were never touched; a SIBLING's call was aligned against a
     colliding name. Keep only names with exactly one owner; an ambiguous call is left exactly as it is.
     """
-    key = id(judge)
+    key = 'judge:%d' % id(judge)        # a STRING key: this was an int and the collision line below did
+                                        # key + 'collide', which raised TypeError - swallowed by the
+                                        # fail-closed except in _refresh_one, so the whole refresh silently
+                                        # stopped writing. An arm that cannot fire is worse than no arm.
     if key not in _NAME_CACHE_247:
         try:
             reg = judge._registry()
@@ -326,7 +330,7 @@ def _installed_names(judge):
             counts[nm] = counts.get(nm, 0) + 1
             first.setdefault(nm, e)
         _NAME_CACHE_247[key] = {nm: e for nm, e in first.items() if counts[nm] == 1}
-        _NAME_CACHE_247[key + 'collide'] = sorted(nm for nm, c in counts.items() if c > 1)
+        _COLLIDE_247[key] = sorted(nm for nm, c in counts.items() if c > 1)
     return _NAME_CACHE_247[key]
 
 
@@ -408,7 +412,11 @@ def _refresh_one(entry, shim_path, judge):
                          r['callee'], r['handed'], r['declared']), flush=True)
         return True, records
     except Exception as exc:                          # noqa: BLE001
-        return False, 'exception %r' % (exc,)
+        # fail closed, but SAY it: an exception swallowed here looks exactly like a rule that declined
+        # honestly, and that is how a TypeError in the name cache hid the whole refresh for a round
+        SHIMALIGN_SKIP[entry] = 'exception %r' % (exc,)
+        print('    shimalign EXCEPTION %s: %r' % (entry, exc), flush=True)
+        return False, SHIMALIGN_SKIP[entry]
 
 
 def reset_247():
