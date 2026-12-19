@@ -45,7 +45,7 @@ L_10152613: ;
     *out_eax = t6;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (CTkTrade_recvTradeStatusChange((XI_GLOBAL(uint32_t, 0x10578484u)), XI_CAST(unsigned char *, ecx), t6, t5, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (CTkTrade_recvTradeStatusChange((XI_GLOBAL(uint32_t, 0x10578484u)), XI_CAST(unsigned char *, ecx), t6, t5, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;

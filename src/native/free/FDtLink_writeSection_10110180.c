@@ -24,7 +24,7 @@ uint32_t eax;
     uint32_t t7;
     t1 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 1u, 0x1036bf24u, 0x1036bf2cu, t1, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 1u, 0x1036bf24u, 0x1036bf2cu, t1, 0u, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     if (xi_ld32(self + (8)) != 1u)
     {
         eax = xi_ld32(self + (8));
@@ -46,10 +46,10 @@ uint32_t eax;
     t4 = xi_ld32(self + (16));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112880(arg1, 2u, eax, t4, t3, t2, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112880(arg1, 2u, eax, t4, t3, t2, 0u, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (uint32_t)(uintptr_t)(FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112780((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, 0x1036bf28u, 0x1036bf2cu, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t6 = (uint32_t)(uintptr_t)(FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112780((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, 0x1036bf28u, 0x1036bf2cu, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t7 = (*out_edx);
     *out_edx = t7;
     return (t6 & 0xffffff00u) | 1u;

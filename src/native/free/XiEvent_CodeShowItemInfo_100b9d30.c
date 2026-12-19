@@ -24,7 +24,7 @@ uint32_t eax;
     uint32_t t6;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t2 = (*out_edx);
     if ((uint16_t)t1 != 0u)
     {

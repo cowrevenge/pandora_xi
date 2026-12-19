@@ -16,14 +16,14 @@ uint32_t CTkHelp_OnDrawCalc(unsigned char *ecx0, uint32_t eax, uint32_t ecx, uin
     /* 1013a333: call 0x102213e0
        __fastcall with first argument in ecx; callee has bare ret, so caller pops.
        No stack arguments are passed. */
-    (KaHelpMes_Exec(XI_CAST(unsigned char *, ecx1), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KaHelpMes_Exec(XI_CAST(unsigned char *, ecx1), 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* 1013a338: mov ecx, dword ptr [0x105781fc] */
     const uint32_t ecx2 = (XI_GLOBAL(uint32_t, 0x105781fcu));
 
     /* 1013a33e: call 0x1013a010
        ecx is set from the global before the call; no stack arguments are passed. */
-    (TargetMenu_TickHelp(XI_CAST(unsigned char *, ecx2), 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (TargetMenu_TickHelp(XI_CAST(unsigned char *, ecx2), in_eax, 0u, (*out_edx), &pnx_callee_eax), 0u);
 
     /* 1013a343: ret 4
        eax and edx are whatever the last call left in them. */

@@ -72,7 +72,7 @@ L_10069477: ;
 E_10069477:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-    t11 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
+    t11 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), pnx_st, pnx_top, 0u));
     t12 = xi_divs(t11, arg_0x8);
     t13 = xi_mods(t11, arg_0x8);
     eax = t12;
@@ -113,7 +113,7 @@ L_100694c5: ;
 E_100694c5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
+    t3 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), pnx_st, pnx_top, 0u));
     t4 = xi_divu(t3, arg_0x8);
     t5 = xi_modu(t3, arg_0x8);
     eax = t4;

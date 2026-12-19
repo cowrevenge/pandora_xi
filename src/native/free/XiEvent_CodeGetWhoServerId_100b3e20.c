@@ -11,7 +11,7 @@ void XiEvent_CodeGetWhoServerId(uint32_t param_1, uint32_t in_eax, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiEvent_setwork(1, xi_ld32(XI_PTR(unsigned char *, (xi_ld16(XI_PTR(unsigned char *, param_1) + (600)) + 2) * 0x20 + param_1)), in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiEvent_setwork(1, xi_ld32(XI_PTR(unsigned char *, (xi_ld16(XI_PTR(unsigned char *, param_1) + (600)) + 2) * 0x20 + param_1)), in_eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 3));
       return;
 /* COW_LIFTED END */

@@ -30,7 +30,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x9cu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9cu, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x9cu, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9cu, 0u, 0u, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, 0u, edx, 0x9cu, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
     return (t1 & 0xffffff00u) | 1u;

@@ -82,6 +82,6 @@ E_1014f750:
 L_1014f75c: ;
 E_1014f75c:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (YmSePlayBeep((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmSePlayBeep((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

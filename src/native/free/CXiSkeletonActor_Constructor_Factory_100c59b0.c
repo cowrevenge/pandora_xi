@@ -256,7 +256,7 @@ E_100c5b71:
     t23 = (*out_ecx);
     t24 = (*out_edx);
     *out_edx = t24;
-    t25 = send_0x00C_gameok(XI_CAST(unsigned char *, in_ecx), 0u, edx, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t25 = send_0x00C_gameok(XI_CAST(unsigned char *, in_ecx), (*out_ecx), edx, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     if ((uint8_t)t25 != 0u)
     {

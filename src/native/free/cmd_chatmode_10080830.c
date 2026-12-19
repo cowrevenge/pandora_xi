@@ -75,7 +75,7 @@ E_1008084c:
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    ChatLog_AddFormattedMessage(0x1035814cu, 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddFormattedMessage(0x1035814cu, 0u, 0u, 0u, eax, in_ebp, in_ebx, in_edi, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
@@ -85,7 +85,7 @@ E_10080865:
     t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
     t6 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = cmd_do_strncmp(XI_CAST(unsigned char *, t5), 0x10357ac8u, t5, t6, 0u, in_edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = cmd_do_strncmp(XI_CAST(unsigned char *, t5), 0x10357ac8u, t5, t6, in_edi, in_edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 == 0u)

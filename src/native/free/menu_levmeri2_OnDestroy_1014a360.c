@@ -37,7 +37,7 @@ uint32_t eax;
     t3 = (menu_levmeri2_OnDestroy_step_free_buffers(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103719fcu, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103719fcu, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     return;

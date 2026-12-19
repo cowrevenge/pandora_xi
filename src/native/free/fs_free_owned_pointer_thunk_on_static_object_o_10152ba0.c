@@ -21,7 +21,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_o(unsigned char *self, uin
        specific stack args, we'd need to know more, but given 'stack_args=0' and the nature 
        of a thunk setting ecx, thiscall is the standard interpretation for `jmp` after `mov ecx`. */
        
-    uint32_t result = (fs_free_owned_pointer(target_ecx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    uint32_t result = (fs_free_owned_pointer(target_ecx, in_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
     /* The judge compares eax and edx. 
        In a tail call via jmp, the callee's ret leaves eax/edx as it set them.

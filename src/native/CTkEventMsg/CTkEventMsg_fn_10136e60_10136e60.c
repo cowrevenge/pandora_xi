@@ -25,7 +25,7 @@ uint32_t CTkEventMsg_fn_10136e60(uint32_t self_unused, uint32_t param_1, uint32_
      * No stack arguments are pushed. ecx is the object/self.
      * The callee ends in a bare ret, so the caller pops any arguments.
      */
-    menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), 0u, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi);
+    menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), in_edx, in_esi, in_edx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 10136e6d: test al, al
      * 10136e6f: jne 0x10136e84
@@ -83,7 +83,7 @@ uint32_t CTkEventMsg_fn_10136e60(uint32_t self_unused, uint32_t param_1, uint32_
      * This is a thiscall with ecx as self and 16 stack arguments.
      * The callee ends in ret 64, so it pops the 16 argument words.
      */
-    (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, (*out_ecx)), args[0], args[0], 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, (*out_ecx)), args[0], args[0], 0u, in_eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /* 10136ea4: pop edi
      * 10136ea5: pop esi

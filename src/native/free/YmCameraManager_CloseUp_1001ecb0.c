@@ -49,7 +49,7 @@ double d1;
     d9 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) * (double)arg_0x4);
     xi_stf32(pnx_sp0 + (-4), (float)((float)d9));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t10 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10026eb0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t10 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10026eb0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
     d11 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) + (double)xi_ldf32(self + (68)));
     xi_stf32(self + (68), (float)((float)d11));
     d12 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) + (double)xi_ldf32(self + (72)));

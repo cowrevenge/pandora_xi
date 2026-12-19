@@ -40,7 +40,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
      *   no stack arguments
      *   bare ret -> caller pops (none), so thiscall-cdecl.
      */
-    uint32_t pred = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    uint32_t pred = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), in_edx, in_esi, in_edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     if ((pred & 0xFFu) == 0u)
     {

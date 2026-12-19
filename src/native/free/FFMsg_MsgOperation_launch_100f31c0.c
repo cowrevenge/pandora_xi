@@ -28,7 +28,7 @@ uint32_t eax;
     {
         eax = xi_ld32(self + (156));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (*out_eax), 0u, 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (*out_eax), 0u, in_ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         xi_st32(self + (156), (uint32_t)(0u));

@@ -14,7 +14,7 @@ void FDtXiRemoveGmNotice(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     (FDtXi_clear_work_area(), 0u);
-      iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 213u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 213u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 213u, 0u, 0u, (*out_ecx), 0u, (*out_edx), (*out_edx), 213u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 != 0) {
         xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(0));
         pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 0xcu, 0u);

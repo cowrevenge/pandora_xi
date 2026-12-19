@@ -97,7 +97,7 @@ E_10178914:
 E_10178927:
             xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
             xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-            (KO_fn_10178ac0(XI_PTRP(struct KO *, self), 1u, 0u, 0u, 0u, in_edx, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (KO_fn_10178ac0(XI_PTRP(struct KO *, self), 1u, 0u, in_ebx, 0u, in_edx, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = (*out_edx);
             self->field_0x17c = (uint32_t)(0xffffffffu);
 ;

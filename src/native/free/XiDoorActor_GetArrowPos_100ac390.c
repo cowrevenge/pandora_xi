@@ -149,7 +149,7 @@ E_100ac390:
     *out_ecx = t29;
     *out_edx = t30;
     xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-216)));
-    t31 = (project_world_to_screen(arg1, arg1, 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t31 = (project_world_to_screen(arg1, arg1, (*out_ecx), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t32 = (*out_ecx);
     t33 = (*out_edx);
     xi_st32(pnx_sp0 + (-228), (uint32_t)(arg1));

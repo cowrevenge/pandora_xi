@@ -84,7 +84,7 @@ E_10145933:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-48)));
-        t1 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), esi, 1u, 1u, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), esi, 1u, 1u, in_ebx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = (*out_edx);
         t3 = (uint32_t)(int8_t)xi_ld8(XI_PTRP(unsigned char *, esi + (uint32_t)(uintptr_t)(self) + 0x1cu));
         xi_st32(pnx_sp0 + (-52), (uint32_t)(t3));

@@ -18,7 +18,7 @@ void free_strcmpi_wrapper_a_1006bb60(uint32_t param_1, uint32_t param_2, uint32_
         if (iVar1 == 0) {
           *out_eax = (uint32_t)(-1); return;
         }
-        iVar1 = free_strcmpi_10314060(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_edx);
+        iVar1 = free_strcmpi_10314060(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_2, (*out_eax), 0u, 0u, (*out_ecx), (*out_edx), 0u, (*out_edx), &pnx_callee_edx);
         if (iVar1 == 0) break;
         iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (8));
         param_1 = param_1 + 4u * (uint32_t)(2);

@@ -48,7 +48,7 @@ uint32_t ecx;
         t8 = (t6 & 0xffff0000u) | (uint16_t)((self->field_0x32) + 0xeu);
         t9 = (t4 & 0xffff0000u) | (self->field_0x26);
         t10 = (t9 & 0xffff0000u) | (self->field_0x24);
-        (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), XI_CAST(unsigned char *, t10), t9, t8, t7, 1u, 0u, 0u, 0u, 0u, 0u, ((uint32_t)(uintptr_t)self->field_0x8), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), XI_CAST(unsigned char *, t10), t9, t8, t7, 1u, 0u, 0u, 0u, 0u, 0u, ((uint32_t)(uintptr_t)self->field_0x8), 0u, (*out_edx), 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
     return;
 }

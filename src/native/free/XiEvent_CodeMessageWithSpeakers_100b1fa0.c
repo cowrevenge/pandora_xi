@@ -160,7 +160,7 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-116)));
-    t13 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
                 xi_st32(pnx_sp0 + (-120), (uint32_t)(t13));

@@ -782,7 +782,7 @@ E_100a5ab4:
 E_100a5ac0:
                 xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136))));
                 xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-148)));
-                (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, 0u, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, in_ebx, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t60 = (*out_edx);
                 edx = t60;
             }
@@ -796,7 +796,7 @@ E_100a5a8d:
                 (XiControlActor_BlowBackControl(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t57 = (*out_edx);
                 xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136))));
-                (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, 0u, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, in_ebx, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t58 = (*out_edx);
                 edx = t58;
             }
@@ -810,7 +810,7 @@ E_100a5a66:
             (XiControlActor_BackJumpControl(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), edi, in_esi, in_fswx, edi, in_esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t55 = (*out_edx);
             xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136))));
-            (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, 0u, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, in_ebx, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t56 = (*out_edx);
             edx = t56;
         }
@@ -825,7 +825,7 @@ E_100a5a3f:
         (XiControlActor_ApproachControl(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), edi, (*out_edx), in_esi, in_fswx, edi, in_esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t53 = (*out_edx);
         xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136))));
-        (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, 0u, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (ControlActorView_CallUnlessFlag((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), eax, 0u, in_ebx, edi, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t54 = (*out_edx);
         edx = t54;
     }

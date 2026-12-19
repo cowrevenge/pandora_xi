@@ -13,9 +13,9 @@ void XiEvent_CodeSetWind(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     (XiEvent_XiEvent_save_wind_default(), 0u);
-      uVar1 = (XiEvent_getwork(1u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      uVar1 = (XiEvent_getwork(1u, in_eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (312), (uint32_t)(uVar1));
-      uVar1 = (XiEvent_getwork(3u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      uVar1 = (XiEvent_getwork(3u, in_eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (316), (uint32_t)(uVar1));
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));
       return;

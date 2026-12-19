@@ -90,7 +90,7 @@ E_10040be3:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    CMoElemFamily_SharedEarlyExit((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    CMoElemFamily_SharedEarlyExit((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_ebp, in_ebx, in_edi, edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10040beb: ;
 E_10040beb:
     if (xi_ld32(self + (260)) == 0u) goto L_10040c06;

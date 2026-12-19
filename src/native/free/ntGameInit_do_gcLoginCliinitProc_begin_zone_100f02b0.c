@@ -157,7 +157,7 @@ L_100f03b0: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = (NetCellFont_UpdateSession((*out_eax), 0u, 0u, (*out_ecx), 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (NetCellFont_UpdateSession((*out_eax), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;

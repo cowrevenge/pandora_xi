@@ -341,7 +341,7 @@ E_100d0655:
     xi_st32(pnx_sp0 + (-308), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272));
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-288)));
-    (XiSkeletonActor_CXiSkeletonActor_DrawNameIfVisible((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-272)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), t32, t31, t30, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, zf, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiSkeletonActor_CXiSkeletonActor_DrawNameIfVisible((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-272)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), t32, t31, t30, eax, in_ebp, 0u, edi, 0u, 0u, 0u, 0u, 0u, zf, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t33 = (*out_edx);
     *out_eax = xi_ld32(self + (0));
     *out_edx = t33;

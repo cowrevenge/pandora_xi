@@ -70,7 +70,7 @@ uint32_t eax;
         goto L_1003c900;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (YmCamera_ExportCamera((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, arg1, 0u, 0u, 0u, (*out_edx), esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmCamera_ExportCamera((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, arg1, in_ebp, 0u, in_edi, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return 0u;
 L_1003c900: ;
     *out_eax = eax;

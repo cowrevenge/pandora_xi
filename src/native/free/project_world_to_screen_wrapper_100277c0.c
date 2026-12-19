@@ -15,7 +15,7 @@ double d3;
     *out_eax = arg2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (project_world_to_screen(arg1, arg2, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (project_world_to_screen(arg1, arg2, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)-d3));

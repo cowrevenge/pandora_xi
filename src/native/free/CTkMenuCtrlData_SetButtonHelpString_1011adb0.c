@@ -17,7 +17,7 @@ void CTkMenuCtrlData_SetButtonHelpString(uint32_t param_1, uint32_t param_2, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((0 < (short)param_2) && ((short)((int16_t)(param_2) <= (int16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (88)))))) {
-        iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, param_1), in_eax, param_2, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, param_1), in_eax, param_2, in_ecx, in_edi, (*out_edx), in_esi, (*out_edx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (iVar1 != 0) {
           xi_st32(XI_PTR(unsigned char *, iVar1) + (76), (uint32_t)(param_3));
           (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, 0u), param_1, in_cf, in_df, param_2, in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

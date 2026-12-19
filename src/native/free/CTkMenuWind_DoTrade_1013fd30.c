@@ -117,7 +117,7 @@ E_1013fd78:
     *out_eax = 0u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t2 = (CTkTrade_ShowInvalidTargetMessage(0u, esi + 0x74u, in_df, eax, in_ebp, in_edi, edx, esi), 0u);
+    t2 = (CTkTrade_ShowInvalidTargetMessage(0u, esi + 0x74u, in_df, eax, in_ebp, in_edi, esi), 0u);
     eax = t2;
 E_1013fd81:
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
@@ -169,7 +169,7 @@ E_1013fdc8:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t8 = (CTkHandOver_HandOverStart(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x105781f0u))), esi, 0u, ebx, (XI_GLOBAL(uint32_t, 0x105781f0u)), 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (CTkHandOver_HandOverStart(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x105781f0u))), esi, in_ebp, ebx, in_edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t8;
 E_1013fdd4:
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
@@ -193,7 +193,7 @@ E_1013fdf0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t10 = (chat_sender_is_blacklisted(ecx, 0u, ebx, 0u, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (chat_sender_is_blacklisted(ecx, in_ebp, ebx, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_edx);
     eax = t10;
     edx = t11;
@@ -204,7 +204,7 @@ E_1013fdfe:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t12 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xb3u, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0xb3u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xb3u, 0u, 0u, in_ebp, ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xb3u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t12;
 L_1013fe0e: ;
 E_1013fe0e:

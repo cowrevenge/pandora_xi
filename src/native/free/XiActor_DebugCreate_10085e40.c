@@ -213,7 +213,7 @@ E_10085eb3:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-        t12 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, eax, 0u, 0u, esi, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t12 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, eax, in_ebp, in_ebx, esi, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t13 = (*out_edx);
         eax = t12;
         edx = t13;

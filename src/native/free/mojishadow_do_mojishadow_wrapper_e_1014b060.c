@@ -36,7 +36,7 @@ L_1014b081: ;
 L_1014b0a0: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = mojishadow_wrapper_f(arg1, arg2, arg3, arg4, arg5, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = mojishadow_wrapper_f(arg1, arg2, arg3, arg4, arg5, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;

@@ -263,7 +263,7 @@ E_1012e81a:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t15));
     *out_eax = t15;
     *out_edx = t14;
-    t16 = CTkMoney_DrawMoneyStringRA(t15, t14, t13, 1u, eax, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t16 = CTkMoney_DrawMoneyStringRA(t15, t14, t13, 1u, eax, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     eax = t16;
     edx = t17;

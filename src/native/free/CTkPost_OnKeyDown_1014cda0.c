@@ -139,7 +139,7 @@ E_1014ce1f:
 E_1014ce36:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), loc_c, 3u, eax, ecx, 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t5 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), loc_c, 3u, eax, ecx, in_edi, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_edx = (XI_GLOBAL(uint32_t, 0x10578458u));
     t6 = (XI_GLOBAL(uint32_t, 0x10578458u));
     (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t6) + (8))), 1u, 0u, in_df, t5, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (8))), in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, t5, in_edi, (*out_edx), in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);

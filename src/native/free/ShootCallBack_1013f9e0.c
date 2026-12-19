@@ -36,11 +36,11 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x1036f5a0u));
     *out_edx = t2;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-64)));
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f5a0u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f5a0u, edx, in_esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x1036ff80u));
     *out_edx = t4;
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036ff80u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036ff80u, edx, in_esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     if (arg2 == 0u)
     {

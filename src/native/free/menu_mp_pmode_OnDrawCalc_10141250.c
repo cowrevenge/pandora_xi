@@ -145,7 +145,7 @@ E_101412e7:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = (uint32_t)(uintptr_t)(menu_do_HaveData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t16, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, t16, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
+    t17 = (uint32_t)(uintptr_t)(menu_do_HaveData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t16, 0u, in_edi, edx, 0u, 0u, 0u, 0u, 0u, t16, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
         t18 = (*out_edx);
         xi_st8(self + (20), (uint8_t)((uint8_t)t17));
         *out_edx = t18;

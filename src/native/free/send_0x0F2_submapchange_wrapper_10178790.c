@@ -17,7 +17,7 @@ void send_0x0F2_submapchange_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_
         if (iVar1 < 1) {
           iVar1 = 0;
         }
-        XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint32_t)(gcZoneSubMapChangeSet(XI_CAST(unsigned char *, (*out_ecx)), 1, iVar1, 0u, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+        XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint32_t)(gcZoneSubMapChangeSet(XI_CAST(unsigned char *, (*out_ecx)), 1, iVar1, (*out_ecx), (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
 ;
       }
       return;

@@ -6,7 +6,7 @@
 uint32_t SetWalkOnCallBack(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047D600u), 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047D600u), (*out_edx), 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
 
     if (in_eax == 0u)
     {

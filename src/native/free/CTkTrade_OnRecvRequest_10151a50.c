@@ -72,7 +72,7 @@ E_10151a71:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-        (CTkTrade_AddSystemMessage(0u, 0x1au, (uint32_t)(uintptr_t)(self + 0x6cu), (uint32_t)(uintptr_t)(self + 0x7cu), in_df, eax, in_ebp, in_edi, edx, in_esi, in_edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (CTkTrade_AddSystemMessage(0u, 0x1au, (uint32_t)(uintptr_t)(self + 0x6cu), (uint32_t)(uintptr_t)(self + 0x7cu), in_df, eax, in_ebp, in_edi, in_esi, in_edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t2 = (*out_edx);
         edx = t2;
 E_10151a80:

@@ -13,7 +13,7 @@ void XiSkeletonActor_fn_100d71a0(uint32_t param_1, uint32_t param_2, uint32_t pa
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiSkeletonActor_XiSkeletonActor_ctor_alt((*out_ecx), param_2, param_3, 0u, 0u, (*out_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiSkeletonActor_XiSkeletonActor_ctor_alt((*out_ecx), param_2, param_3, 0u, 0u, 0u, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103313e8u));
       (XiSkeletonActor2_clear_look_state(in_esi), 0u);
       *out_eax = (uint32_t)(param_1); return;

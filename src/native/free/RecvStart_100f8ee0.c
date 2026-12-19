@@ -74,7 +74,7 @@ E_100f8ee0:
     xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-104)));
-    t4 = (chat_sender_is_blacklisted((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)), 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (chat_sender_is_blacklisted((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)), in_ebp, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)

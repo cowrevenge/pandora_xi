@@ -52,7 +52,7 @@ L_10067d53: ;
     t2 = (XI_GLOBAL(uint16_t, 0x1034f2b8u));
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t2));
     xi_st32(pnx_sp0 + (-1040), xi_ld32(pnx_sp0 + (-1032)));
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0u, edi, edx, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0u, edi, edx, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     *out_edx = t3;
     return (uint32_t)(uintptr_t)(self);

@@ -91,9 +91,9 @@ E_10068f3d:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = CMoSchedularTask_Interpret_forward_helper_shared_step(XI_CAST(unsigned char *, arg1), 0u, pnx_st, pnx_top, 0u);
+    t6 = CMoSchedularTask_Interpret_forward_helper_shared_step(XI_CAST(unsigned char *, arg1), (*out_edx), pnx_st, pnx_top, 0u);
     t7 = (*out_edx);
-    t8 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
+    t8 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), pnx_st, pnx_top, 0u));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return (t8 & 0xffffff00u) | t8 == t6;
@@ -102,9 +102,9 @@ E_10068f5e:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t9 = script_value_to_int(XI_CAST(unsigned char *, arg1), 0u, pnx_st, pnx_top, 0u);
+    t9 = script_value_to_int(XI_CAST(unsigned char *, arg1), (*out_edx), pnx_st, pnx_top, 0u);
     t10 = (*out_edx);
-    t11 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
+    t11 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), pnx_st, pnx_top, 0u));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return (t11 & 0xffffff00u) | t11 == t9;

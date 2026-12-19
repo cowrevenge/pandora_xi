@@ -4,7 +4,7 @@
 #include "NetCellFont_TickSecondCounters_100f9cc0.h"
 #include "gcZoneProc_100fa180.h"
 
-void NetCellFont_UpdateSession(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void NetCellFont_UpdateSession(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -16,11 +16,11 @@ void NetCellFont_UpdateSession(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = NetCellFont_TickSecondCounters(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    cVar1 = NetCellFont_TickSecondCounters(XI_CAST(unsigned char *, (*out_ecx)), in_eax, (*out_ecx), (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       if (cVar1 == '\0') {
         return;
       }
-      gcZoneProc(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104dfd94u)) + (0)), in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_edi, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      gcZoneProc(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104dfd94u)) + (0)), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_edi, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

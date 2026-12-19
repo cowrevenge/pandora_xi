@@ -155,7 +155,7 @@ L_1007be44: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-4)));
-    t9 = cmd_do_gcGroupLookStart(XI_CAST(unsigned char *, t8), t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), cf, 0u, eax, 0u, edi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = cmd_do_gcGroupLookStart(XI_CAST(unsigned char *, t8), t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), cf, 0u, eax, in_ebp, edi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 == 0u)

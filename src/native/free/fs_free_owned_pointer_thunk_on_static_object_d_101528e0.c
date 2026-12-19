@@ -8,7 +8,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_d(uint32_t edx_arg, uint32
     uint32_t pnx_callee_edx = 0u;
 const uint32_t ecx_arg = 0x10578658u;
 
-    (fs_free_owned_pointer(ecx_arg, 0u, &pnx_callee_edx), 0u);
+    (fs_free_owned_pointer(ecx_arg, in_eax, &pnx_callee_edx), 0u);
 
     return in_eax;
     return 0u;

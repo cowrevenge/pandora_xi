@@ -62,7 +62,7 @@ uint32_t eax;
             {
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-                t4 = (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t4 = (TextInputFiles_Append(arg1, 0u, 0u, in_ebp, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t5 = (*out_ecx);
                 eax = t4;
                 ecx = t5;

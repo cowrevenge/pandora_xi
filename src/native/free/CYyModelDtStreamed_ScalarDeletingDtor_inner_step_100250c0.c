@@ -18,7 +18,7 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t1), 0u, t1), 0u);
+    t2 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t1), (*out_edx), t1), 0u);
     t3 = (*out_edx);
     xi_st32(self + (64), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));

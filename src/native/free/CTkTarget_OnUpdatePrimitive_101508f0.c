@@ -13,13 +13,13 @@ uint32_t CTkTarget_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t
     /* 101508f6: lea eax, [esi + 0x4c] */
     /* 101508f9: push eax */
     /* 101508fa: call 0x10118f70 */
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x4Cu)), 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x4Cu)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x4Cu)), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x4Cu)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* 101508ff: lea ecx, [esi + 0x54] */
     /* 10150902: push ecx */
     /* 10150903: mov ecx, dword ptr [esi + 8] */
     /* 10150906: call 0x10118f70 */
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x54u)), 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x54u)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x54u)), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x54u)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* 1015090b: pop esi */
     *out_esi = saved_esi;

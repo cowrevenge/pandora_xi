@@ -16,8 +16,8 @@ void registry_save_pad_config_wrapper_wrapper(uint32_t param_1, uint32_t in_esi,
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (registry_save_pad_config_wrapper_wrapper_inner_step(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      (registry_save_pad_config_wrapper_wrapper_step_registry_create_ffxi_key_wrapper((in_esi + 128u), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (registry_create_ffxi_key_wrapper_wrapper((in_esi + 156u), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (registry_save_pad_config_wrapper_wrapper_step_registry_create_ffxi_key_wrapper((in_esi + 128u), in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (registry_create_ffxi_key_wrapper_wrapper((in_esi + 156u), in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103295fcu));
       (registry_save_pad_config_wrapper(in_esi, (*out_eax), &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;

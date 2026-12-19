@@ -28,7 +28,7 @@ uint32_t t1;
     t2 = (CTkMenuCtrlData_CenteringWindow(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0u, 0u), 0u);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 3u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 3u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

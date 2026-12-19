@@ -13,7 +13,7 @@ void XiLiftActor_ctor(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), 0u, (*out_edx), in_esi, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       (XiDateTime_ctor_v(XI_CAST(uint32_t *, (in_esi + 1532u))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10330288u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1476), (uint32_t)(0));

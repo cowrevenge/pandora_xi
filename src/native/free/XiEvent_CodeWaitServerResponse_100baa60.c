@@ -35,7 +35,7 @@ void XiEvent_CodeWaitServerResponse(uint32_t param_1, uint32_t in_eax, uint32_t 
           return;
         }
         if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (384)) & 1) == 0) {
-          (XiEvent_setwork(2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388)), in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (XiEvent_setwork(2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388)), in_eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx), 0u);
           xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 4));
         }
       }

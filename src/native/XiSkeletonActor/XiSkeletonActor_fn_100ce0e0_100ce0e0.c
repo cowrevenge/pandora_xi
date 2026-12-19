@@ -63,7 +63,7 @@ L_100ce145: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (CXiSkeletonActor_SetSlotMotion((uint32_t)(uintptr_t)(self), eax, 0x3f800000u, 0x3f800000u, 1u, loc_18, loc_14, loc_10, eax, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CXiSkeletonActor_SetSlotMotion((uint32_t)(uintptr_t)(self), eax, 0x3f800000u, 0x3f800000u, 1u, loc_18, loc_14, loc_10, eax, in_edi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_100ce159: ;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     return;

@@ -56,7 +56,7 @@ L_10043b34: ;
     xi_stf32(pnx_sp0 + (-4), (float)((float)d9));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    t10 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx)));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     t11 = xi_ld32(self + (124));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t11));

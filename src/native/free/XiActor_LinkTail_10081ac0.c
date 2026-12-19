@@ -46,7 +46,7 @@ uint32_t r;
        Tail call to FUN_10081ae0.  It is __fastcall with one register argument in ecx.
        edx is not an argument here, so preserve the current edx exactly as the original
        would carry it into the tail call. */
-    (CXiActor_LinkIntoDrawList(XI_CAST(uint32_t *, esi), 0u, esi, (*out_edx)), 0u);
+    (CXiActor_LinkIntoDrawList(XI_CAST(uint32_t *, esi), in_eax, esi, (*out_edx)), 0u);
 
     /* The tail callee returns to this function's caller.  Its `ret` is bare, so
        rt_return pops 0 bytes.  eax/edx are whatever the tail callee left. */

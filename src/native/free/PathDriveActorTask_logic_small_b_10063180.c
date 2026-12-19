@@ -21,12 +21,12 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), 0u, eax), 0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), (*out_edx), eax), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, t4), 0u, t4), 0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, t4), (*out_edx), t4), 0u);
     }
     return;
 }

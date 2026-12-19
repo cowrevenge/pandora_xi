@@ -64,7 +64,7 @@ L_1006b8ba: ;
     t4 = xi_ld32(self + (4));
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = fn_1031400a(XI_CAST(unsigned char *, (*out_ecx)), t4, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, edi, (*out_edx), 0u, eax, t4, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = fn_1031400a(XI_CAST(unsigned char *, (*out_ecx)), t4, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, edi, (*out_edx), in_esi, eax, t4, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
     return;

@@ -47,7 +47,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(5u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));

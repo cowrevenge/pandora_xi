@@ -7,7 +7,7 @@ uint32_t softkeyboard_dump_to_file(uint32_t param1, uint32_t param2, uint32_t *o
 {
 const uint32_t self = (XI_GLOBAL(uint32_t, 0x10662DCCu));
 
-    const uint32_t result = (TextInputFiles_FileMngSubmitPath3F4Kind3(0u, self, 0u), 0u);
+    const uint32_t result = (TextInputFiles_FileMngSubmitPath3F4Kind3(0u, self, (*out_edx)), 0u);
 
     *out_edx = (*out_edx);
     return result;

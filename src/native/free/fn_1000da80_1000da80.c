@@ -63,6 +63,6 @@ L_1000da95: ;
     t12 = xi_ld32(self + (0));
     xi_st32(self + (4), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    (fn_10312eed(XI_CAST(unsigned char *, ecx), t12, (*out_eax), ebp, 0u, ecx, edi, edx, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (fn_10312eed(XI_CAST(unsigned char *, ecx), t12, (*out_eax), ebp, in_ebx, ecx, edi, edx, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

@@ -26,10 +26,10 @@ uint32_t ebx;
     uint32_t t6;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t4 = (*out_edx);
     if ((int32_t)(uint32_t)((int32_t)t1 >> 5u) < (int32_t)t3)
     {

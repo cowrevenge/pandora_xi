@@ -88,7 +88,7 @@ E_10134581:
     *out_eax = (XI_GLOBAL(uint32_t, 0x10663488u));
     t10 = (XI_GLOBAL(uint32_t, 0x10663488u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t11 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t10, 0u, (XI_GLOBAL(uint32_t, 0x10664508u)), edi, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t10, in_ebx, (XI_GLOBAL(uint32_t, 0x10664508u)), edi, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x105781c1u) = (uint8_t)(0u);
 ;

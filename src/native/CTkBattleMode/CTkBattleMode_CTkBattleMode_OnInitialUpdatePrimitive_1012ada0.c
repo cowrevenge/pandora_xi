@@ -27,7 +27,7 @@ void CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive(uint32_t param_1, uint
       if ((XI_GLOBAL(uint32_t, 0x10485f7au)) != 0) {
         iVar2 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au)))));
       }
-      cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 0, in_eax, 0u, (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+      cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 0, in_eax, (*out_ecx), (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       if ((cVar1 != '\0') ||
          ((iVar2 != 0 && (((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (368)) == 2 || ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (368)) == 3)))))) {
         (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, in_eax, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);

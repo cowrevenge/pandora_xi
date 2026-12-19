@@ -384,12 +384,12 @@ E_1012e99c:
 L_1012e9a8: ;
 E_1012e9a8:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CTkDelivery_PhaseAddressSet(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (CTkDelivery_PhaseAddressSet(XI_PTRP(unsigned char *, self), 0u, in_ebp, in_ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     goto L_1012ea6c;
 L_1012e9b4: ;
 E_1012e9b4:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CTkDelivery_PhaseAddressQuery((uint32_t)(uintptr_t)(self), eax, 0u, 0u, edi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkDelivery_PhaseAddressQuery((uint32_t)(uintptr_t)(self), eax, in_ebp, in_ebx, edi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     goto L_1012ea6c;
 L_1012e9c0: ;
 E_1012e9c0:

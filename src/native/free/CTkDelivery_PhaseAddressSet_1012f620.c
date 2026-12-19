@@ -171,7 +171,7 @@ L_1012f713: ;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0x32u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        t9 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, ecx), 0x32u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x32u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t9 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, ecx), 0x32u, 0u, 0u, in_ebp, in_ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x32u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;

@@ -125,7 +125,7 @@ uint32_t eax;
                     t13 = (*out_edx);
                     xi_st32(pnx_sp0 + (-52), (uint32_t)(t12));
                     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-40)));
-                    (XiEvent_lookatone((unsigned char *)(uintptr_t)(uintptr_t)(self), t12, xi_ld32(pnx_sp0 + (-48)), 6u, 0u), 0u);
+                    (XiEvent_lookatone((unsigned char *)(uintptr_t)(uintptr_t)(self), t12, xi_ld32(pnx_sp0 + (-48)), 6u, in_esi), 0u);
                 }
             }
         }

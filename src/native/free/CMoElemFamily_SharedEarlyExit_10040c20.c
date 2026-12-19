@@ -136,7 +136,7 @@ double d5;
         t26 = (*out_ecx);
         t27 = (*out_edx);
         *out_edx = t27;
-        t28 = fn_103134c6(0x10040e10u, eax, edx, eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t28 = fn_103134c6(0x10040e10u, eax, edx, eax, (*out_ecx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t29 = (*out_edx);
         eax = t28;
         edx = t29;

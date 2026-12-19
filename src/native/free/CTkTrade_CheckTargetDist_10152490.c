@@ -186,7 +186,7 @@ E_1015256e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
-    t12 = (CTkTrade_AddSystemMessage(0u, 9u, arg1, edi, in_df, eax, in_ebp, edi, edx, in_esi, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t12 = (CTkTrade_AddSystemMessage(0u, 9u, arg1, edi, in_df, eax, in_ebp, edi, in_esi, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     eax = t12;
 E_10152577:
     *out_esi = in_esi;

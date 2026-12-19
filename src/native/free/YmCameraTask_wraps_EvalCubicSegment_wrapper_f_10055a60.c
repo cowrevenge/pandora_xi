@@ -16,9 +16,9 @@ uint32_t t1;
     *out_eax = arg2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), arg1, arg2, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), arg1, arg2, (*out_edx), (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
-    t3 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), arg1, arg3, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
-    CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x54u), arg1, arg4, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), arg1, arg3, (*out_edx), (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x54u), arg1, arg4, (*out_edx), (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

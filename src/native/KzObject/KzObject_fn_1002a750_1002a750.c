@@ -15,6 +15,6 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (KzObject_fn_10026e10(XI_CAST(uint32_t *, arg2)), 0u);
     t1 = (*out_edx);
-    (KzObject_fn_1002a780(XI_PTRP(struct KzObject *, self), arg1, arg2, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KzObject_fn_1002a780(XI_PTRP(struct KzObject *, self), arg1, arg2, 0u, (*out_edx), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

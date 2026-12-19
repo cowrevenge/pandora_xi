@@ -15,7 +15,7 @@ uint32_t t1;
     uint32_t t3;
     if (arg1 != 0u) goto L_1018d348;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (XiString_XiString_ctor((struct XiString *)(uintptr_t)(uintptr_t)(self), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiString_XiString_ctor((struct XiString *)(uintptr_t)(uintptr_t)(self), (*out_eax), (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (uint32_t)(uintptr_t)(self);
 L_1018d348: ;
     xi_st32(self + (4), (uint32_t)(arg2));

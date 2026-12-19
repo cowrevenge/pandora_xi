@@ -113,7 +113,7 @@ uint32_t eax;
                             t16 = (*out_edx);
                             xi_st32(pnx_sp0 + (-848), (uint32_t)(t14));
                             xi_st32(pnx_sp0 + (-852), (uint32_t)(0x1034f7e0u));
-                            ChatLog_AddFormattedMessage(0x1034f7e0u, 0u, 0u, 0u, eax, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+                            ChatLog_AddFormattedMessage(0x1034f7e0u, 0u, 0u, 0u, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                         }
                     }
                 }

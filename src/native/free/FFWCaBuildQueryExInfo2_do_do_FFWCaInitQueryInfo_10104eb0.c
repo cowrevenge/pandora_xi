@@ -26,7 +26,7 @@ uint32_t ecx;
     xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
     xi_st32(pnx_sp0 + (-132), xi_ld32(pnx_sp0 + (-100)));
-    (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo((uint32_t)(uintptr_t)(pnx_sp0 + (-104)), XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))), arg1, 0xffffffffu, 0u, 0u, 0u, xi_ld32(pnx_sp0 + (-104)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-104)), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo((uint32_t)(uintptr_t)(pnx_sp0 + (-104)), XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))), arg1, 0xffffffffu, 0u, 0u, 0u, xi_ld32(pnx_sp0 + (-104)), 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-104)), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t1 = (*out_ecx);
     if (arg3 == 0u)
     {

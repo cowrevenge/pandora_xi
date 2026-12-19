@@ -146,7 +146,7 @@ E_100785fe:
     *out_edx = (XI_GLOBAL(uint32_t, 0x103551e0u));
     t12 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (1040), xi_ld32(pnx_sp0 + (-1036)));
-    t13 = (chat_sender_is_blacklisted(ecx, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (chat_sender_is_blacklisted(ecx, in_ebp, in_ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     if (t13 != 1u)
     {
@@ -160,7 +160,7 @@ E_10078615:
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(0xb3u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1036), xi_ld32(pnx_sp0 + (-1036)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xb3u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xb3u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xb3u, cf, 0u, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, edx, 0xb3u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-1032));
     *out_edi = xi_ld32(pnx_sp0 + (-1036));
@@ -234,7 +234,7 @@ E_1007867d:
     xi_st32(pnx_sp0 + (-1052), (uint32_t)(t23));
     *out_edx = t23;
     xi_st32(pnx_sp0 + (1016), xi_ld32(pnx_sp0 + (-1032)));
-    t24 = send_0x0B6_chat_name(t23, 3u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), xi_ld32(pnx_sp0 + (-1036)), af, cf, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), 0u, 0u, edi, esi, of, pf, sf, zf, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t24 = send_0x0B6_chat_name(t23, 3u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), xi_ld32(pnx_sp0 + (-1036)), af, cf, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), in_ebp, in_ebx, edi, esi, of, pf, sf, zf, in_ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t25 = (*out_edx);
     if ((uint8_t)t24 == 1u) goto L_100786ae;
     edx = t25;

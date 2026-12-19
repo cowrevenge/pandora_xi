@@ -97,7 +97,7 @@ E_100a5e39:
     t2 = (*out_edx);
     *out_edx = t2;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-    t3 = (YmCameraManager_SetEye_P7XiActor(XI_CAST(unsigned char *, t1), arg1, t1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t3 = (YmCameraManager_SetEye_P7XiActor(XI_CAST(unsigned char *, t1), arg1, t1, in_ebp, in_ebx, in_edi, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = (*out_edx);
     (XiControlActor_UpdateView(XI_CAST(unsigned char *, arg1), edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;

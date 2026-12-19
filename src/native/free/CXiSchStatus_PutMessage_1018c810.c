@@ -51,7 +51,7 @@ L_1018c848: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)((CXiSchStatus_CXiSchStatus_build_message((uint32_t)(uintptr_t)(self), esi, 0u, 0u, 0u, 0u, esi, esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((CXiSchStatus_CXiSchStatus_build_message((uint32_t)(uintptr_t)(self), esi, 0u, 0u, 0u, (*out_edx), esi, esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t2 = (*out_edx);
     t3 = xi_ld16(self + (8));
     t4 = xi_ld32(self + (12));

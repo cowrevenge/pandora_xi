@@ -15,9 +15,9 @@ void CXiDollActor_do_ConstructBase(uint32_t param_1, uint32_t in_esi, uint32_t *
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     int iVar2;
-    (CXiActor_ConstructBase(param_1, (*out_eax), 0u, param_1, (*out_edx), 0u, &pnx_callee_eax), 0u);
+    (CXiActor_ConstructBase(param_1, (*out_eax), 0u, param_1, (*out_edx), in_esi, &pnx_callee_eax), 0u);
       puVar1 = (uint32_t)((int)param_1 + 0xc4);
-      (CMoAttachments_Construct(puVar1, (*out_eax), puVar1, (*out_edx), 0u, &pnx_callee_eax), 0u);
+      (CMoAttachments_Construct(puVar1, (*out_eax), puVar1, (*out_edx), in_esi, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032f938u));
       xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0x1032f91cu));
       xi_st8(XI_PTR(unsigned char *, param_1) + (1060), (uint8_t)(0));

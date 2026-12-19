@@ -30,7 +30,7 @@ void CTkStringDlg_menu_windowps(uint32_t param_1, uint32_t *out_eax, uint32_t *o
       xi_st16(XI_PTR(unsigned char *, param_1) + (26), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10334eb8u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-      piVar2 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039860u, (*out_eax), 0u, 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      piVar2 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039860u, (*out_eax), 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (piVar2 != (uint32_t)0x0) {
         psVar3 = 0x10371b6cu;
         puVar6 = (uint32_t)((int)param_1 + 0x38);

@@ -34,7 +34,7 @@ L_1012aef9: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (XiActor_get_target_actor(ecx, &pnx_callee_eax), 0u);
     t2 = (*out_edx);
-    t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), 0u, esi, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), (*out_edx), esi, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     if (t3 != 0u)
     {
         eax = t3;

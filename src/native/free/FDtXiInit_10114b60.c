@@ -131,7 +131,7 @@ E_10114b87:
 E_10114b8b:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t7 = (FDtXi_FDtXi_free_global_buffers(XI_CAST(struct FDtXi *, esi), 0u, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (FDtXi_FDtXi_free_global_buffers(XI_CAST(struct FDtXi *, esi), in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             t10 = operator_delete(esi, (*out_eax));
@@ -148,7 +148,7 @@ E_10114b9b:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t13 = (FDtXiInit_step_debug_hex_dump(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0x1000u, 0u, 0u, 0u, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (FDtXiInit_step_debug_hex_dump(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0x1000u, in_ebp, in_ebx, in_edi, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     *out_ecx = t14;

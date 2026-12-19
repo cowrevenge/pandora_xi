@@ -33,7 +33,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (CTkPersonaMain_request_profile_file((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkPersonaMain_request_profile_file((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (xi_ld32(self + (1564)) == 0u)
@@ -57,7 +57,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = (YkCommon_Init(eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (YkCommon_Init(eax, in_ebp, in_ebx, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_edx);
             eax = t5;
             edx = t6;

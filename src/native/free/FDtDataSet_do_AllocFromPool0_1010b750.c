@@ -19,7 +19,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    t1 = (FDtDataSet_fn_101085e0(0x70u, (*out_eax), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (FDtDataSet_fn_101085e0(0x70u, (*out_eax), in_ebp, in_ebx, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if (t1 == 0u)
     {

@@ -23,9 +23,9 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t2 = (*out_edx);
-            (YmResource_fn_10071050(eax, (uint32_t)(uintptr_t)(self + 0xb8u), 0u, 0u, 0u), 0u);
+            (YmResource_fn_10071050(eax, (uint32_t)(uintptr_t)(self + 0xb8u), 0u, (*out_edx), 0u), 0u);
             xi_st32(self + (184), (uint32_t)(0u));
         }
     }

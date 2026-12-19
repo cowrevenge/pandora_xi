@@ -12,7 +12,7 @@ void XiEvent_XiEvent_call_helper_for_CodeOPENPASSWIN_7XiEventFv(uint32_t *param_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10663aacu)) != 0) {
-        (YkWndMapList_fn_101fcfb0(XI_CAST(struct YkWndMapList *, (*out_ecx)), 0u, 0u, 0u, in_eax, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (*out_edx), &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YkWndMapList_fn_101fcfb0(XI_CAST(struct YkWndMapList *, (*out_ecx)), 0u, 0u, 0u, in_eax, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (*out_edx), &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       *(uint16_t *)((char *)(param_1) + 598u) = (uint16_t)(uintptr_t)((*(uint16_t *)((char *)(param_1) + 598u)) + 2);
 ;

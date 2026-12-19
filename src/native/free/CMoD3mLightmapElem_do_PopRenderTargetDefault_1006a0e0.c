@@ -41,7 +41,7 @@ uint32_t t1;
     pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t10), 3u, 0u);
     t12 = (*out_edx);
     *out_eax = arg2;
-    t13 = (KO_MapLocation_fn_1000a290(arg1, arg2, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (3528))), 0u), 0u);
+    t13 = (KO_MapLocation_fn_1000a290(arg1, arg2, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (3528))), (*out_edx)), 0u);
     return t13;
     return 0u;
 }

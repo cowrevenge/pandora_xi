@@ -308,7 +308,7 @@ L_10068e4e: ;
 L_10068e6b: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t39 = script_value_to_string(XI_CAST(unsigned char *, ecx), 0u, ecx, edx, 0u);
+    t39 = script_value_to_string(XI_CAST(unsigned char *, ecx), 0u, ecx, edx, in_esi);
     eax = t39;
 L_10068e70: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));

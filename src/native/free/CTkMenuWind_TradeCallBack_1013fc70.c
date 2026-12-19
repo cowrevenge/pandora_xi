@@ -39,7 +39,7 @@ uint32_t eax;
     t1 = (CTkMenuWind_CTkMenuWind_send_trade_reply(0xffffffffu, 0xffffffffu, 0u, 0u, 0u), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, in_esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
     (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);

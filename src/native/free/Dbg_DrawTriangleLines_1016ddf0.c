@@ -135,7 +135,7 @@ double d10;
 ;
     *out_eax = arg3;
     *out_edx = t18;
-    t21 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t15), 2u, 3u, 0x10621988u, 0x10u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t21 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t15), 2u, 3u, 0x10621988u, 0x10u, 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t22 = (*out_edx);
     *out_edx = t22;
     return t21;

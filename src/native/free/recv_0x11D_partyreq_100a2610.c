@@ -102,7 +102,7 @@ L_100a269d: ;
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg3 + 0xcu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-    t6 = (chat_sender_is_blacklisted(ecx, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (chat_sender_is_blacklisted(ecx, 0u, 0u, 0u, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     if (t6 != 0u)
     {

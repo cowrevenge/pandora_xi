@@ -65,7 +65,7 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                t3 = (YkCommon_Init(eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t3 = (YkCommon_Init(eax, in_ebp, in_ebx, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t4 = (*out_edx);
                 eax = t3;
                 edx = t4;

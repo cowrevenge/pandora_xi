@@ -13,7 +13,7 @@ void TargetMenu_ReleaseOne(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ec
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, 0x10578548u + 4u * (uint32_t)(param_1))) != 0) {
-        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_eax), 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_eax), 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, 0x10578548u + 4u * (uint32_t)(param_1)), (uint32_t)(0));
       }
       *out_eax = (uint32_t)(1); return;

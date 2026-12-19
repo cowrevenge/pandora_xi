@@ -131,7 +131,7 @@ E_100d0740:
     *out_ecx = t23;
     *out_edx = t24;
     xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-216)));
-    t25 = (project_world_to_screen(arg1, arg1, 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t25 = (project_world_to_screen(arg1, arg1, (*out_ecx), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t26 = (*out_ecx);
     t27 = (*out_edx);
     xi_st32(pnx_sp0 + (-228), (uint32_t)(arg1));

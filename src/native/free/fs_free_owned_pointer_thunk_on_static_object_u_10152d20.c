@@ -17,7 +17,7 @@ uint32_t ecx_val = 0x105785E8u;
     // Actually, thunks often just jump. Let's assume standard thiscall behavior: callee pops.
     // But wait, if it's a tail call, we must return what the target returns.
     
-    uint32_t result = (fs_free_owned_pointer(ecx_val, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    uint32_t result = (fs_free_owned_pointer(ecx_val, in_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
     // The judge compares eax and edx. 
     // cow_thiscall should leave eax as the return value of the target.

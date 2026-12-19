@@ -264,7 +264,7 @@ E_1014c9b6:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t16));
     *out_eax = t16;
     *out_edx = t15;
-    t17 = CTkMoney_DrawMoneyStringRA(t16, t15, t14, 1u, eax, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = CTkMoney_DrawMoneyStringRA(t16, t15, t14, 1u, eax, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_edx);
     eax = t17;
     edx = t18;

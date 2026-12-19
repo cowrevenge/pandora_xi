@@ -218,7 +218,7 @@ E_10151468:
 L_10151492: ;
 E_10151492:
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        CTkMoney_DrawMoneyStringRA(loc_30, loc_2c, loc_28, 1u, eax, ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        CTkMoney_DrawMoneyStringRA(loc_30, loc_2c, loc_28, 1u, eax, ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
         ebp = 0x194c8u;
         loc_10 = 0u;

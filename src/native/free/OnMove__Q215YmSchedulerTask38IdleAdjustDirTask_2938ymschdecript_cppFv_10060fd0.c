@@ -32,7 +32,7 @@ double d2;
 L_10060ff8: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    t6 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx)));
     t7 = (*out_edx);
     *out_edx = t7;
     return t6 & 0xffffff00u;

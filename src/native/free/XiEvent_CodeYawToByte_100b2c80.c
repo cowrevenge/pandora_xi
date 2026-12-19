@@ -91,7 +91,7 @@ double d10;
         }
         xi_st32(pnx_sp0 + (-36), (uint32_t)(5u));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        (XiEvent_setwork((uint32_t)(uintptr_t)(self), 5u, eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiEvent_setwork((uint32_t)(uintptr_t)(self), 5u, eax, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 7u)));
     return;

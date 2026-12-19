@@ -151,7 +151,7 @@ L_100a04aa: ;
     *out_eax = t15;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t17 = (InitEvent(t15, t16, t15, t14, 0u, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (InitEvent(t15, t16, t15, t14, 0u, 0u, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     t19 = xi_ld16(XI_PTR(unsigned char *, esi) + (10));
     XI_GLOBAL(uint16_t, 0x10485f7cu) = (uint16_t)((uint16_t)t19);

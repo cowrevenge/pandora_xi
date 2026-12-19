@@ -271,7 +271,7 @@ E_1007a882:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x95u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x95u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x95u, 0u, 0u, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x95u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     edx = t26;
 E_1007a892:

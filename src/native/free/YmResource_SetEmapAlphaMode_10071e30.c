@@ -32,7 +32,7 @@ uint32_t ecx;
     /* 10071e44: call 0x10071050 */
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_ecx = ecx;
-    (YmResource_fn_10071050(0u, ecx, 0u, 0u, 0u), 0u);
+    (YmResource_fn_10071050((*out_eax), ecx, 0u, 0u, 0u), 0u);
 
     /* 10071e49: ret 4 */
     return (*out_eax);

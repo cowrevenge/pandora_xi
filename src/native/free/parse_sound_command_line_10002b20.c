@@ -60,7 +60,7 @@ E_10002b37:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (504), xi_ld32(pnx_sp0 + (-512)));
-    t3 = (registry_save_pad_config_wrapper_wrapper(eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (registry_save_pad_config_wrapper_wrapper(eax, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;

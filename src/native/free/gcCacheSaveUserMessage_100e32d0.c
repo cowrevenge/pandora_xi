@@ -34,7 +34,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-160), (uint32_t)(0x90u));
         xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144))));
         xi_st32(pnx_sp0 + (-168), (uint32_t)(0x10361d88u));
-        (TextInputFiles_FileMngSubmitPathKind3(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), 0u), 0u);
+        (TextInputFiles_FileMngSubmitPathKind3(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), (*out_edx)), 0u);
     }
     return;
 }

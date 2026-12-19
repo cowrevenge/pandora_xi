@@ -30,7 +30,7 @@ uint32_t t1;
     t3 = (*out_edx);
     *out_edx = t3;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
-    t4 = (CYyModelDt_PrepareRenderState(t2, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, arg3, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (CYyModelDt_PrepareRenderState(t2, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, arg3, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

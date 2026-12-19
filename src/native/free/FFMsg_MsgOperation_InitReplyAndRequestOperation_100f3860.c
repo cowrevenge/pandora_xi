@@ -6,7 +6,7 @@
 #include "NetCellFont_CopyBounded_100f3010.h"
 #include "fn_10312eed_10312eed.h"
 
-void FFMsg_MsgOperation_InitReplyAndRequestOperation(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FFMsg_MsgOperation_InitReplyAndRequestOperation(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -40,14 +40,14 @@ void FFMsg_MsgOperation_InitReplyAndRequestOperation(uint32_t param_1, uint32_t 
         (NetCellFont_CopyBounded(param_1 + 4u * (uint32_t)(0x22), param_7, 0x10, 0u), 0u);
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (172)) != 0) {
-        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (172)), (*out_eax), 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (172)), (*out_eax), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (172), (uint32_t)(0));
       }
       if (param_10 != 0) {
         if (param_11 == 0) {
           param_11 = param_9;
         }
-        iVar1 = FFMsg_MsgOperation_allocateMessageArea(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_10, param_11, 0, 0, 0x10, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        iVar1 = FFMsg_MsgOperation_allocateMessageArea(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_10, param_11, 0, 0, 0x10, in_cf, in_df, (*out_eax), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (iVar1 == 0) {
           xi_st16(XI_PTR(unsigned char *, param_1) + (4184), (uint16_t)(0));
           *out_eax = (uint32_t)(0x10); return;
@@ -59,13 +59,13 @@ void FFMsg_MsgOperation_InitReplyAndRequestOperation(uint32_t param_1, uint32_t 
         xi_st32(XI_PTR(unsigned char *, param_1) + (192), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (188))));
         xi_st32(XI_PTR(unsigned char *, param_1) + (156), (uint32_t)(0));
       }
-      iVar1 = FFMsg_MsgOperation_allocateMessageArea(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_8, param_9, 0, 0, 0x10, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      iVar1 = FFMsg_MsgOperation_allocateMessageArea(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_8, param_9, 0, 0, 0x10, in_cf, in_df, (*out_eax), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 != 0) {
-        uVar2 = FFMsg_fn_100f32b0(0u, XI_CAST(struct FFMsg *, 0u), (*out_ecx), 271983128u, in_ecx, in_edi, (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        uVar2 = FFMsg_fn_100f32b0(0u, XI_CAST(struct FFMsg *, 0u), (*out_ecx), 271983128u, (*out_ecx), in_edi, (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(uVar2); return;
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (172)) != 0) {
-        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (172)), (*out_eax), 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (172)), (*out_eax), 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (172), (uint32_t)(0));
       }
       xi_st16(XI_PTR(unsigned char *, param_1) + (4184), (uint16_t)(0));

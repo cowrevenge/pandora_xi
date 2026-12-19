@@ -155,7 +155,7 @@ L_100aa96f: ;
             d36 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t32) + (8)) - (double)xi_ldf32(XI_PTR(unsigned char *, t35) + (8)));
             xi_stf32(pnx_sp0 + (-8), (float)((float)d36));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-            vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), in_ebx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+            vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), in_ebx, in_esi, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_esi);
             xi_st32(pnx_sp0 + (-40), (uint32_t)(arg3));
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u));

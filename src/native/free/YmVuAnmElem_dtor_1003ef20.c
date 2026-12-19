@@ -47,7 +47,7 @@ uint32_t eax;
         eax = (in_eax & 0xffffff00u) | t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (YmTask_fn_10043f00((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0x1ddu), eax, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (YmTask_fn_10043f00((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0x1ddu), eax, edx, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = xi_ld32(self + (557));

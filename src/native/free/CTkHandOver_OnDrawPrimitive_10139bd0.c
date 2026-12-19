@@ -76,7 +76,7 @@ uint32_t eax;
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_eax = t4;
         *out_edx = t3;
-        t5 = CTkMoney_DrawMoneyStringRA(t4, t3, t2, 1u, eax, ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t5 = CTkMoney_DrawMoneyStringRA(t4, t3, t2, 1u, eax, ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

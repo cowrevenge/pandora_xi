@@ -37,7 +37,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (CXiSkeletonActor_Constructor_1Arg((uint32_t)(uintptr_t)(self), 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, &pnx_callee_eax), 0u);
+    t1 = (CXiSkeletonActor_Constructor_1Arg((uint32_t)(uintptr_t)(self), 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, 0u, &pnx_callee_eax), 0u);
     t2 = (self->field_0x88);
     self->sema = (uint32_t)(0x103313e8u);
 ;

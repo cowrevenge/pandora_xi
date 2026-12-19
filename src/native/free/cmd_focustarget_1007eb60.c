@@ -56,7 +56,7 @@ E_1007eb60:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = t1;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-4)));
-    t2 = cmd_do_gcGroupLookStart(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, 0u, eax, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = cmd_do_gcGroupLookStart(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, 0u, eax, in_ebp, in_edi, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {

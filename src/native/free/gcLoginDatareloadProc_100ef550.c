@@ -35,7 +35,7 @@ void gcLoginDatareloadProc(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_e
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)) + 1);
 ;
     L_100ef58c:
-      (NetCellFont_UpdateSession((*out_eax), 0u, 0u, (*out_ecx), 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (NetCellFont_UpdateSession((*out_eax), 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }

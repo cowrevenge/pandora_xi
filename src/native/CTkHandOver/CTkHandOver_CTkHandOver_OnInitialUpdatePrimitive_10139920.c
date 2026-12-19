@@ -60,7 +60,7 @@ uint32_t eax;
         t4 = (*out_edx);
         *out_edx = t4;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t3, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t3, 2u, eax, edx, in_esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

@@ -55,7 +55,7 @@ double d1;
         edi = t5;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t8 = YkCommon_MeasureText(edi, XI_CAST(unsigned char *, in_edi), in_esi, 0u, ecx, edi, edx, 0u, eax, 0u, edi, 0u, edi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
+        t8 = YkCommon_MeasureText(edi, XI_CAST(unsigned char *, in_edi), in_esi, 0u, ecx, edi, edx, in_esi, eax, 0u, edi, in_esi, edi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
         t9 = (*out_edx);
         t10 = (uint32_t)(int16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (62)) - xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (58))) - t8 - (uint32_t)((int32_t)((uint32_t)(int16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (62)) - xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (58))) - t8) >> 0x1fu);
         eax = arg1 + (uint32_t)((int32_t)t10 >> 1u);

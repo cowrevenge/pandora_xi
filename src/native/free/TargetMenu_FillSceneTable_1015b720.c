@@ -71,7 +71,7 @@ uint32_t t1;
     t1 = (uint32_t)(uintptr_t)((CTkObList_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
     t2 = (*out_edx);
     *out_edx = t2;
-    (CTkObList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u), 0u);
+    (CTkObList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), (*out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1062180cu) = (uint32_t)(0x10372150u);

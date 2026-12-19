@@ -132,7 +132,7 @@ E_1010b200:
     t4 = (GNString_fn_10109110((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4264)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = FDtDataSet_do_Empty(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4120))), t4, 0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = FDtDataSet_do_Empty(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4120))), t4, in_edi, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     if (t6 == 0u)
     {
@@ -155,7 +155,7 @@ E_1010b2cd:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4248));
     xi_st32(pnx_sp0 + (4284), xi_ld32(pnx_sp0 + (-4284)));
-    t8 = (FDtDataSet_wraps__copyData(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4248)), 0x20u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4264)), 0u, eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (FDtDataSet_wraps__copyData(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4248)), 0x20u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4264)), 0u, eax, 0u, in_edi, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     if ((uint16_t)t8 <= 2u)
     {
@@ -219,7 +219,7 @@ L_1010b347: ;
 E_1010b347:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4284), xi_ld32(pnx_sp0 + (-4284)));
-    t36 = FDtDataSet_do_Empty(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4120))), eax, 0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t36 = FDtDataSet_do_Empty(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4120))), eax, in_edi, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t37 = (*out_edx);
     if (t36 != 0u)
     {

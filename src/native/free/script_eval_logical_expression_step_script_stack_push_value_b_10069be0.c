@@ -23,7 +23,7 @@ uint32_t t1;
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     *out_edx = t2;
-    t3 = (script_stack_push_value(XI_CAST(unsigned char *, t2), t1, 0u), 0u);
+    t3 = (script_stack_push_value(XI_CAST(unsigned char *, t2), t1, (*out_edx)), 0u);
     t4 = (*out_edx);
     (script_value_free_owned_string((uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;

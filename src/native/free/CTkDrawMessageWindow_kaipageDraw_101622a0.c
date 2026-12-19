@@ -32,7 +32,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x10621938u));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = CTkMenuCtrlData_GetCursolShape(XI_CAST(unsigned char *, ecx), ecx, ecx, 0u, &pnx_callee_ecx, &pnx_callee_esi);
+        t1 = CTkMenuCtrlData_GetCursolShape(XI_CAST(unsigned char *, ecx), ecx, ecx, in_esi, &pnx_callee_ecx, &pnx_callee_esi);
         t2 = (*out_edx);
         if (t1 == 0u)
         {
@@ -43,7 +43,7 @@ uint32_t eax;
             edx = t2;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-            t3 = CTkMenuCtrlData_GetCursolShape(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621938u))), (XI_GLOBAL(uint32_t, 0x10621938u)), (XI_GLOBAL(uint32_t, 0x10621938u)), 0u, &pnx_callee_ecx, &pnx_callee_esi);
+            t3 = CTkMenuCtrlData_GetCursolShape(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621938u))), (XI_GLOBAL(uint32_t, 0x10621938u)), (XI_GLOBAL(uint32_t, 0x10621938u)), in_esi, &pnx_callee_ecx, &pnx_callee_esi);
             t4 = (*out_edx);
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
             t5 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t3), (uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, 0x80808080u, 0u, 0u, in_ebp, in_ebx, t3, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);

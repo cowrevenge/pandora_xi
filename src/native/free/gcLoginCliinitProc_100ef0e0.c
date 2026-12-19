@@ -137,7 +137,7 @@ E_100ef14e:
 L_100ef189: ;
 E_100ef189:
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    (NetCellFont_UpdateSession((*out_eax), 0u, 0u, (*out_ecx), 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NetCellFont_UpdateSession((*out_eax), 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-72));
     return esi;
     return eax;

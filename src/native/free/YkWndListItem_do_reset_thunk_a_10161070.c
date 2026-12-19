@@ -29,7 +29,7 @@ uint32_t eax;
     {
         *out_eax = arg1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)((CTkMenuResource_get_entry((uint32_t)(uintptr_t)(self), arg1, eax, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((CTkMenuResource_get_entry((uint32_t)(uintptr_t)(self), arg1, eax, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

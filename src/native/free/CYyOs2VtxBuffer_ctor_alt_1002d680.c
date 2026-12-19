@@ -32,7 +32,7 @@ uint32_t ecx;
         ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     }
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (YmResource_YmResource_add_root_ref(0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmResource_YmResource_add_root_ref(in_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(self + (92), (uint32_t)(0u));
     xi_st32(self + (96), (uint32_t)(0u));
     xi_st32(self + (64), (uint32_t)(0u));

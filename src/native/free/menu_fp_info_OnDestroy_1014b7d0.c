@@ -22,7 +22,7 @@ uint32_t t1;
     t3 = (CTkMenuMng_AddResourceHelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578448u))), t2, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371a24u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371a24u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     return t5;

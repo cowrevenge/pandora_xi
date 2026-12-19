@@ -11,7 +11,7 @@ void XiDoorActor_XiDoorActor_deleting_dtor(uint32_t param_1, uint32_t param_2, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiDoorActor_dtor(XI_CAST(unsigned char *, param_1), (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (XiDoorActor_dtor(XI_CAST(unsigned char *, param_1), (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
         pnx_gcall(0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }

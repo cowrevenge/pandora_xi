@@ -59,7 +59,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-44), (uint32_t)(8u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-28)));
-        t1 = CTkMsgWinData_StoreLogString(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x18)), 8u, eax, 1u, 0u, 0u, 0u, ebx, 0u, in_edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = CTkMsgWinData_StoreLogString(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x18)), 8u, eax, 1u, 0u, 0u, in_ebp, ebx, 0u, in_edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         self->field_0x5c = (uint32_t)(t1);
 ;

@@ -31,7 +31,7 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)((OcclusionMng_Prepare((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((OcclusionMng_Prepare((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t4 = (*out_edx);
     (KO_MapLocation_fn_1000bb20(), 0u);
     *out_edx = arg1;

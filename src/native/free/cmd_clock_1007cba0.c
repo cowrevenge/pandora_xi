@@ -338,7 +338,7 @@ E_1007cc35:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1560), xi_ld32(pnx_sp0 + (-1564)));
 
-    t42 = format_game_date_time_string(XI_CAST(unsigned char *, ecx), eax, 2u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t42 = format_game_date_time_string(XI_CAST(unsigned char *, ecx), eax, 2u, 0u, eax, in_ebp, in_ebx, edi, (*out_edx), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t43 = (*out_ecx);
     t44 = (*out_edx);
     eax = t42;

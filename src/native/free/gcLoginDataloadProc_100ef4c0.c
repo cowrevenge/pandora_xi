@@ -50,7 +50,7 @@ void gcLoginDataloadProc(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx
       if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      (NetCellFont_UpdateSession((*out_eax), 0u, 0u, (*out_ecx), 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (NetCellFont_UpdateSession((*out_eax), 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(uVar4); return;
 /* COW_LIFTED END */
 }

@@ -1,0 +1,42 @@
+Pass 252 rule + release: a by-name callee's in_<reg> comes from the caller's register word, not 0u
+
+Group taken: `edx` as the first mismatch (442 rows), the largest un-walled why family once passes 250/251
+took the copy-back cases out. Smallest unit read against its own vendor lift.
+
+100749e0 (686 B): the lift's lines above the call are `g->edx = in_edx;` - the guest's edx AT THE CALL is this
+unit's own edx - and the callee's generated header declares `(..., uint32_t in_eax, uint32_t in_edx)`. Our
+emitted call handed `0u, 0u`. The callee's shim seeds g->eax/g->edx from those parameters, so side B ran the
+callee with registers the guest never had in them. The station already models the unit's live registers as the
+words (*out_edx) / in_edx and this very body reads them: fill_reg_tail (:2821) names a callee's in_<reg> from
+regvals (what the call helper recorded) and from a caller LOCAL named edx (:3022), but never consulted the
+spelling the file actually uses. So this is a gap in an existing rule, not a new rule: one `elif` in that
+ladder.
+
+Published register word when the body uses it - `(*out_<reg>)` when the body reads that word, `in_<reg>` when
+the body uses it and never assigns *out_<reg> (so the live value cannot have moved since entry). The name must
+be USED in this body, which proves it is in scope; the compile gate stays the arbiter; a pointer-typed in_<reg>
+is not satisfied by a uint32_t word (the guard the fcw branch above already applies); anything else falls
+through to today's typed zero untouched. PNX_LIVEREG252=0 restores pass-249 word for word.
+
+7 arms, station called IN PROCESS (install_127/reship SKIP installed rows so they cannot be an arm):
+population 957 reachable asked of the SHIPPING predicate; attributable 34 of 40 changed and both motivating
+rows fire; shape 0 unexpected changed lines; can-fail 29/30 untouched rows identical; no-drift 119 GOLD rows
+rendered both ways, 0 moved; compile the ON render ok at x64 AND x86, 12 of 12.
+
+Release: protected fixed point rendered 880 units (859 asked + 21 callers), 28 prototypes moved in round 1 and
+0 by round 3, 98 frozen rows held, 270 machine rows excluded, 0 stale files. Because prototypes moved, the
+cross-unit compile is the arbiter (pass 184): whole188 says x64 21,505 ok / 0 fail and x86 21,505 ok / 0 fail,
+pointer-width 0. Acceptance: the only gold row in the population (100933c0) came back gold, clean 100, blocks
+38/38, sabotage-verified; relative to the committed mirror 0 gold rows fell. Counted store 3,247 gold of
+11,735 judged. NO gold credited to this pass: the release removed a proven infidelity and the drain is
+re-asking the 956 non-gold rows now, so any gold that appears is booked to the drain.
+
+Three of my own bugs, all caught before a number was quoted: (1) the predicate demanded the DECLARATION
+although the ladder receives the BODY only - inert on 40 of 40; build/livewhy252.py wraps fill_reg_tail and
+prints the tail, the regvals and the predicate's answer, which is how an inert rule is told apart from one
+never consulted; (2) build/regzero252.py printed a confident 107 while missing the row I had read by eye - a
+by-name call names the FUNCTION not the file, and headers live in the CALLEE's class directory, so they are
+indexed by entry; the known answer is now an assert INSIDE the scan; (3) the rule initially fired on FLAG
+parameters (in_df) that the census never priced, so arm 4 called it unexplained - I narrowed the rule to the
+seven GPRs (REG_WORDS_252 carries the reason) rather than relax the arm, and the flag case is a named
+follow-up.

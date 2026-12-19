@@ -51,7 +51,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     *out_edx = t6;
-    (XiAtelMess_do_InvertBytes((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x810u), t2, t6, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiAtelMess_do_InvertBytes((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x810u), t2, t6, (*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));

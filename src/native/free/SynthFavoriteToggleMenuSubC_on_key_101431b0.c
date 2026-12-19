@@ -141,7 +141,7 @@ L_10143284: ;
     *out_edx = t17;
     t18 = (XI_GLOBAL(uint32_t, 0x10664520u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-4)));
-    t19 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t18), 0x10143380u, 0u, t16, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t19 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t18), 0x10143380u, 0u, t16, 0u, 0u, 1u, 0u, 0u, 0u, 0u, in_ebp, in_ebx, in_edi, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     *out_edx = t21;

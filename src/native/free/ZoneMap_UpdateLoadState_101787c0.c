@@ -78,7 +78,7 @@ L_101787df: ;
         edx = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (56)) * 0x78u + 0x60u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-        (KO_fn_10178ac0((struct KO *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, edi, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (KO_fn_10178ac0((struct KO *)(uintptr_t)(uintptr_t)(self), eax, in_ebp, in_ebx, edi, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     t1 = xi_ld32(self + (72));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));

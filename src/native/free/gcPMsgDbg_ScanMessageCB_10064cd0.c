@@ -137,7 +137,7 @@ E_10064d3c:
         xi_st32(pnx_sp0 + (-1568), (uint32_t)(t13));
         *out_eax = t13;
         xi_st32(pnx_sp0 + (1560), xi_ld32(pnx_sp0 + (-1564)));
-        t14 = (gcPMsgDbg_ScanMessageCB_shared_step_a(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1540))), t13, 0u, 0u, 0u, edi, edx, esi), 0u);
+        t14 = (gcPMsgDbg_ScanMessageCB_shared_step_a(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1540))), t13, 0u, in_ebp, 0u, edi, edx, esi), 0u);
         t15 = (*out_edx);
         if (t14 == 0u)
         {

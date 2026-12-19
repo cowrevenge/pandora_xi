@@ -39,7 +39,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-332), (uint32_t)(0x1036249cu));
     xi_st32(pnx_sp0 + (-336), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-376), xi_ld32(pnx_sp0 + (-324)));
-    (fn_10313683(XI_CAST(unsigned char *, arg1), 0x1036249cu, (uint32_t)(uintptr_t)(pnx_sp0 + (-260)), 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (fn_10313683(XI_CAST(unsigned char *, arg1), 0x1036249cu, (uint32_t)(uintptr_t)(pnx_sp0 + (-260)), in_ebp, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t1 = xi_ld32(pnx_sp0 + (-276));
     t2 = xi_ld32(pnx_sp0 + (-260));
     t3 = xi_ld32(pnx_sp0 + (-264));

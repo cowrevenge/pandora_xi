@@ -406,7 +406,7 @@ E_1003d48d:
     *out_ebx = 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    t51 = (uint32_t)(uintptr_t)((YmCamera_ExportCamera(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), eax, ebp, ebx, edi, (*out_edx), 0u, (uint32_t)(uintptr_t)(self), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t51 = (uint32_t)(uintptr_t)((YmCamera_ExportCamera(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), eax, ebp, ebx, edi, 0u, (uint32_t)(uintptr_t)(self), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t52 = (*out_edx);
     eax = t51;
     edx = t52;

@@ -108,7 +108,7 @@ L_100fc5a2: ;
     t25 = (*out_edx);
     *out_edx = t25;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t26 = gcZoneFlgOrSet(2u, eax, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t26 = gcZoneFlgOrSet(2u, eax, (*out_ecx), edx, (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_edx);
     *out_edx = t27;
     return (t26 & 0xffffff00u) | 1u;

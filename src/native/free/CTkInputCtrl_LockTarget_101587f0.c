@@ -382,7 +382,7 @@ E_101588f9:
 L_1015890d: ;
 E_1015890d:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t31 = (uint32_t)(uintptr_t)(CTkInputCtrl_GetShortCutTarget((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, arg1 - 1u, 0u, ebx, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t31 = (uint32_t)(uintptr_t)(CTkInputCtrl_GetShortCutTarget((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, arg1 - 1u, in_ebp, ebx, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t32 = (*out_edx);
     eax = t31;
     edx = t32;
@@ -391,7 +391,7 @@ E_1015890d:
 L_1015891d: ;
 E_1015891d:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t29 = (uint32_t)(uintptr_t)(CTkInputCtrl_GetShortCutTarget((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, arg1 - 1u, 0u, ebx, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t29 = (uint32_t)(uintptr_t)(CTkInputCtrl_GetShortCutTarget((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, arg1 - 1u, in_ebp, ebx, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t30 = (*out_edx);
     eax = t29;
     edx = t30;

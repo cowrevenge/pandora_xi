@@ -17,7 +17,7 @@ uint32_t t1;
 ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (XiZone_ResetState(XI_PTRP(unsigned char *, self), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (XiZone_ResetState(XI_PTRP(unsigned char *, self), (*out_edx), 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t2;

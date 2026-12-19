@@ -100,7 +100,7 @@ uint32_t eax;
     xi_st32(self + (352), (uint32_t)(eax));
     xi_st8(self + (356), (uint8_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t10), (uint32_t)(uintptr_t)(self + 0x20u), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)(self + 0x20u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t10), (uint32_t)(uintptr_t)(self + 0x20u), 0u, (*out_edx), in_esi, (uint32_t)(uintptr_t)(self + 0x20u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     t11 = xi_ld16(self + (32));

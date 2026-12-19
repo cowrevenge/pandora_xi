@@ -61,7 +61,7 @@ L_101561e9: ;
     t11 = xi_ld32(self + (20));
     t12 = xi_ld32(self + (16));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t13 = TargetMenuSubF_do_PickFormString((*out_ecx), XI_CAST(unsigned char *, t12), t11, t10, 0u, arg1, arg2, arg3, arg4, t9, t8, 0u, 0u, 0u, t11, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t13 = TargetMenuSubF_do_PickFormString((*out_ecx), XI_CAST(unsigned char *, t12), t11, t10, 0u, arg1, arg2, arg3, arg4, t9, t8, 0u, 0u, 0u, t11, 0u, 0u, in_edi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t14 = xi_ld32(self + (32));
     t15 = xi_ld32(self + (36));
     t16 = xi_ld32(self + (48));

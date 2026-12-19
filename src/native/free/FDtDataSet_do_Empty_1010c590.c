@@ -51,7 +51,7 @@ L_1010c5ac: ;
         *out_eax = xi_ld32(self + (0));
         t3 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (uint32_t)(uintptr_t)((fn_103121bf((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), 1u, 0x1000u, t3, (*out_eax), 0u, (*out_ecx), edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t4 = (uint32_t)(uintptr_t)((fn_103121bf((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), 1u, 0x1000u, t3, (*out_eax), 0u, (*out_ecx), edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
         t5 = (*out_edx);
         xi_st32(self + (4104), (uint32_t)(t4));
         xi_st32(self + (4100), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));

@@ -47,7 +47,7 @@ double d1;
         *out_eax = arg1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-24)));
-        t2 = (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u));

@@ -189,7 +189,7 @@ L_100eec2f: ;
 E_100eec2f:
     t19 = xi_ld32(XI_PTR(unsigned char *, edx) + (79504));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ntTcpDLLRequestRenameChr(XI_CAST(unsigned char *, arg2), t19, arg2, 0u, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    ntTcpDLLRequestRenameChr(XI_CAST(unsigned char *, arg2), t19, arg2, in_ebx, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t20));
 L_100eec48: ;

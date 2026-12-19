@@ -20,6 +20,6 @@ uint32_t t1;
     t2 = (*out_edx);
     t3 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (uint8_t)t1 == 0u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    send_0x11B_mastery_display(XI_CAST(unsigned char *, t3), t3, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    send_0x11B_mastery_display(XI_CAST(unsigned char *, t3), t3, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

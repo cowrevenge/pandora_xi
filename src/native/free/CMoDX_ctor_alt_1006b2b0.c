@@ -142,7 +142,7 @@ E_1006b2f0:
 E_1006b308:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (YmResourceFile_fn_10072ed0(XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), 0u, 0u, 0u, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YmResourceFile_fn_10072ed0(XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), 0u, 0u, 0u, 0u, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x636f7270u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
@@ -221,7 +221,7 @@ E_1006b373:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t26 = (Gfx_InitCubeMapTextures(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t26 = (Gfx_InitCubeMapTextures(0u, 0u, 0u, 0u, 0u, in_esi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t27 = (*out_ecx);
     t28 = (*out_edx);
     *out_ecx = t27;
@@ -244,7 +244,7 @@ E_1006b38b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t34 = CMoOcclusionMng_CMoOcclusionMng_ctor(XI_CAST(struct CMoOcclusionMng *, eax), 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t34 = CMoOcclusionMng_CMoOcclusionMng_ctor(XI_CAST(struct CMoOcclusionMng *, eax), in_esi, (uint32_t *)(uintptr_t)(out_edx));
     t35 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1047c004u) = (uint32_t)(t34);
 ;

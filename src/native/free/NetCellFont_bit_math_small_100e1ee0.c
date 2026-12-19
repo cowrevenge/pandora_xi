@@ -27,7 +27,7 @@ uint32_t eax;
     }
     t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = net_do_wraps_do_do_FFWCaInitQueryInfo_shared_step(arg2 + 0x20u, XI_CAST(unsigned char *, t1), arg2 + 0x20u, in_esi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg2 + 0x20u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = net_do_wraps_do_do_FFWCaInitQueryInfo_shared_step(arg2 + 0x20u, XI_CAST(unsigned char *, t1), arg2 + 0x20u, in_esi, 0u, 0u, 0u, in_esi, 0u, 0u, 0u, in_esi, arg2 + 0x20u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if (t2 != 0u)
     {

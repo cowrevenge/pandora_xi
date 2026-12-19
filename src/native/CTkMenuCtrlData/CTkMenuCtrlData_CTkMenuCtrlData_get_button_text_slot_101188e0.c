@@ -12,7 +12,7 @@ void CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot(uint32_t param_1, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, (*out_ecx)), (*out_eax), param_1, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, (*out_ecx)), (*out_eax), param_1, (*out_ecx), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }

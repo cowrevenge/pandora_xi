@@ -30,7 +30,7 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x104ae8acu));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, in_edx, 0u, 0u, edi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, in_edx, in_esi, 0u, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t1 = (*out_edx);
         edx = t1;
     }

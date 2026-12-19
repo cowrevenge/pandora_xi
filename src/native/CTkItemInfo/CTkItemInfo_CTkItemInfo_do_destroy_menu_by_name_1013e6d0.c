@@ -26,7 +26,7 @@ uint32_t eax;
     t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (68))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), t2, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), t2, (*out_edx), in_esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     (CTkItemInfo_fn_1013bf40((uint32_t)(uintptr_t)(self)), 0u);
     return;

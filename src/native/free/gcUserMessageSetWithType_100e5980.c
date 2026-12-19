@@ -53,7 +53,7 @@ uint32_t eax;
         goto L_100e5a77;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = gcUserMessageReady(0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcUserMessageReady(0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -94,7 +94,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = t10;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
-    t11 = (gcCacheGetInstallTime(0u, 0u, esi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (gcCacheGetInstallTime(0u, (*out_edx), esi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebx) + (132), (uint32_t)(t11));

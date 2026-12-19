@@ -25,7 +25,7 @@ uint32_t eax;
     *out_eax = arg2;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(arg4, XI_CAST(unsigned char *, arg1), arg2, arg3, 0u, arg4, arg5, in_edi, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, arg5, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(arg4, XI_CAST(unsigned char *, arg1), arg2, arg3, 0u, arg4, arg5, in_edi, 0u, in_edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_edi, 0u, arg1, arg5, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (78)) & 4u) == 0u)

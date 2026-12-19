@@ -164,7 +164,7 @@ E_100c4ce0:
     *out_ecx = t32;
     *out_edx = t33;
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-220)));
-    t34 = (project_world_to_screen(arg1, arg1, 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t34 = (project_world_to_screen(arg1, arg1, (*out_ecx), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t35 = (*out_ecx);
     t36 = (*out_edx);
     xi_st32(pnx_sp0 + (-232), (uint32_t)(arg1));

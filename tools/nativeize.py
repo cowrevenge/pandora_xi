@@ -825,6 +825,52 @@ GCALL = (os.environ.get('PNX_GCALL') or '1').strip().lower() in ('1', 'on', 'yes
 # --- PASS 250: does the unit actually claim this output register? -------------------------------
 # Module level so a control can ask the SHIPPING predicate instead of re-implementing it (the pass-146 and
 # pass-246 lesson: a probe that re-solves the question is a second implementation, and it drifts).
+# --- PASS 252: the caller's own register WORDS, for a callee's declared in_<reg> -------------------
+def livereg252_on():
+    """The switch, read at CALL time so a control can flip it between renders in one process.
+
+    PASS 252 RELEASED IT: the default is now ON. A by-name callee's in_<reg> input is filled from the
+    caller's own register word (`(*out_edx)` / `in_edx`) when the body uses that name, instead of the typed
+    zero the call helper fell back to. PNX_LIVEREG252=0 restores pass-249 behaviour word for word and is what
+    the control arms compare against.
+    """
+    return (os.environ.get('PNX_LIVEREG252') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+REG_WORDS_252 = ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
+# PASS 252: the ladder also serves FLAG parameters (in_df, in_cf, ...), and a first draft of this rule fired on
+# them too - 10002840 gained `in_df` where the census had only priced the seven GPRs, so arm 4 correctly called
+# it unexplained. Rather than relax the arm, the rule is narrowed to exactly what was priced; the flag case is
+# recorded as a follow-up with its own evidence (a native unit has no flags, so feeding a callee's in_df from
+# the caller's own in_df is a different claim than a GPR value and needs its own measurement).
+
+
+def caller_reg_word_252(plain_body, reg):
+    """An expression that gives the callee the caller's value for `reg`, or None.
+
+    '(*out_<reg>)'  the station's own live-register spelling: the unit reads the word the shim seeds from the
+                    Guest and copies back. If the body reads it, it is a live value, not a guess.
+    'in_<reg>'      the entry value, allowed only when the body never assigns *out_<reg> - otherwise the live
+                    register has moved on since entry and the entry value would be a stale claim.
+    The name must be USED in this body, which proves it is in scope (pass 252b).
+    """
+    rr = re.escape(reg)
+    if reg not in REG_WORDS_252:
+        # priced only for the seven GPRs (see REG_WORDS_252); flags fall through to today's behaviour
+        return None
+    # PASS 252b: the ladder is handed the BODY, not the signature, so demanding a DECLARATION here could only
+    # ever answer None - the first version was inert on 40 of 40 rows (build/livewhy252.py showed the branch
+    # being reached with tail=['in_eax','in_edx'] and the predicate saying no). If the body already USES the
+    # name, the name is in scope: the same expression is emitted into this file today. The compile gate stays
+    # the arbiter, and the entry-value case keeps its guard (only while the live word is never assigned).
+    if re.search(r'\(\s*\*\s*out_' + rr + r'\s*\)', plain_body):
+        return '(*out_' + reg + ')'
+    if re.search(r'(?<![\w.])in_' + rr + r'\b', plain_body) \
+            and not re.search(r'\*\s*out_' + rr + r'\s*(?:\+|-|\*|/|%|&|\^|\||<<|>>)?=', plain_body):
+        return 'in_' + reg
+    return None
+
+
 def copyback250_on():
     """The switch, read at CALL time so a control can flip it between renders in one process.
 
@@ -2818,6 +2864,17 @@ def x87_view_decls():
             for (_n229, _t229) in X87_VIEW_PARAMS229]
 
 
+def _ty252_ok_252(ptypes, idx):
+    """A POINTER-typed in_<reg> is not satisfied by our uint32_t register word (same guard the fcw branch
+    applies above). Unknown type (no ptypes on this path) is allowed: the compile gate is the arbiter."""
+    try:
+        if not ptypes or idx is None or idx >= len(ptypes):
+            return True
+        t = (ptypes[idx] or '').strip()
+        return not t.endswith('*')
+    except Exception:                                               # noqa: BLE001 - fail open to the gate
+        return True
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False,
@@ -3024,6 +3081,17 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                 vals.append(reg)
                 notes.append('gives the callee its register input %s from the caller local %s'
                              % (reg, reg))
+            elif (livereg252_on() and _ty252_ok_252(ptypes, _ti)
+                    and caller_reg_word_252(_plain, reg)):
+                # PASS 252: the ladder above knows a caller LOCAL named `edx`; it did not know the spelling
+                # this file uses for a live register, so 1,466 rows handed the callee 0u for a value the
+                # caller was holding. The word is the unit's own declared parameter, so this is not a guess
+                # and the call still compiles.
+                _w252 = caller_reg_word_252(_plain, reg)
+                vals.append(_w252)
+                notes.append('gives the callee its register input %s from %s, this unit\'s own word for that '
+                             'register (the call helper did not name it and the site has no local called %s)'
+                             % (reg, _w252, reg))
             else:
                 if strict_inputs:
                     # PASS 57 A: before refusing, ask the caller's machine input. This is the ONLY

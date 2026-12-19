@@ -22,7 +22,7 @@ const uint32_t flag = (self->field_0x10);
     const uint32_t arg = (uint32_t)(uintptr_t)(self) + 0x14u;
     const uint32_t new_ecx = (self->field_0x8);
 
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, new_ecx), arg, 0u, 0u, 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, new_ecx), arg, 0u, (*out_edx), 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     *out_edx = final_edx;
     return final_eax;

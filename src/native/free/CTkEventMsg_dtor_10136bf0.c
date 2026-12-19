@@ -14,10 +14,10 @@ void CTkEventMsg_dtor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t this_00;
-    (menu_rem4line_fn_10136c30(XI_CAST(struct menu_rem4line *, in_ebx), in_ebx, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (menu_rem4line_fn_10136c30(XI_CAST(struct menu_rem4line *, in_ebx), in_ebx, in_edi, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       this_00 = (XI_GLOBAL(uint32_t, 0x105781ccu));
       if ((param_1 == (XI_GLOBAL(uint32_t, 0x105781ccu))) || (this_00 = (XI_GLOBAL(uint32_t, 0x105781d0u)), param_1 == (XI_GLOBAL(uint32_t, 0x105781d0u)))) {
-        (menu_rem4line_fn_10136c30(XI_CAST(struct menu_rem4line *, param_2), param_2, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (menu_rem4line_fn_10136c30(XI_CAST(struct menu_rem4line *, param_2), param_2, in_edi, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

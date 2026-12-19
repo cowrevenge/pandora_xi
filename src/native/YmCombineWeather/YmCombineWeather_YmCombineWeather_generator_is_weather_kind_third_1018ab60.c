@@ -88,7 +88,7 @@ uint32_t eax;
 L_1018aba0: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t9 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, esi), eax, 0u, 0u, (*out_ecx), 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t9 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, esi), eax, 0u, 0u, 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t10 = (*out_edx);
             eax = t9;
             edx = t10;

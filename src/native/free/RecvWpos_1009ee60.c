@@ -302,7 +302,7 @@ E_1009eefa:
 E_1009ef06:
     *out_ebx = (in_ebx & 0xffffff00u) | 1u;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t96 = (XiAtelBuff_ResetCamera(eax, 0u, (*out_ecx), edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t96 = (XiAtelBuff_ResetCamera(eax, 0u, edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));
@@ -415,7 +415,7 @@ E_1009f00a:
 E_1009f01e:
     *out_ebx = (in_ebx & 0xffffff00u) | 1u;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t86 = (XiAtelBuff_ResetCamera(eax, 0u, (*out_ecx), edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t86 = (XiAtelBuff_ResetCamera(eax, 0u, edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));
@@ -589,7 +589,7 @@ E_1009f172:
     *out_ebx = (in_ebx & 0xffffff00u) | 1u;
     t55 = xi_ld16(XI_PTR(unsigned char *, esi) + (20));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t56 = (XiAtelBuff_ResetCamera(t55, 0u, (*out_ecx), edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t56 = (XiAtelBuff_ResetCamera(t55, 0u, edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));
@@ -649,7 +649,7 @@ E_1009f1c6:
         *out_ebx = (in_ebx & 0xffffff00u) | 1u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t33 = (XiAtelBuff_ResetCamera(eax, 0u, (*out_ecx), edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t33 = (XiAtelBuff_ResetCamera(eax, 0u, edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t34 = (*out_edx);
         eax = t33;
         edx = t34;

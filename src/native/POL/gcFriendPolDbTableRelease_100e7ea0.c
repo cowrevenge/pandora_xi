@@ -13,7 +13,7 @@ void gcFriendPolDbTableRelease(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1500)) != 0) {
-        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_eax, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_eax, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1500), (uint32_t)(0));
       }
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (980), (uint32_t)(0));

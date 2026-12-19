@@ -23,7 +23,7 @@ void FDtDataSet_wraps__copyData(uint32_t param_1, uint32_t param_2, uint32_t par
       else {
         uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (4))) + (4));
       }
-      GNString__copyData(XI_CAST(unsigned char *, param_4), uVar1, 0u, in_eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      GNString__copyData(XI_CAST(unsigned char *, param_4), uVar1, 0u, in_eax, in_ebx, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       FDtDataSet_do__copyData(0u, XI_CAST(unsigned char *, 0u), param_4, param_2, param_3, param_5, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */

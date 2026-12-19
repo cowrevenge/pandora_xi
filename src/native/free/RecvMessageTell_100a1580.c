@@ -4,7 +4,7 @@
 #include "ChatLog_AddMessage_10127c00.h"
 #include "FsTextInput_convertToString_101b7280.h"
 
-uint32_t RecvMessageTell(uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t RecvMessageTell(uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -52,7 +52,7 @@ unsigned af;
     t2 = (XI_GLOBAL(uint32_t, 0x10662d40u));
     xi_st8(pnx_sp0 + (-258), (uint8_t)(0u));
     xi_st32(pnx_sp0 + (-292), xi_ld32(pnx_sp0 + (-264)));
-    (FsTextInput_convertToString(XI_CAST(unsigned char *, t2), arg3 + 0xcu, t1, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FsTextInput_convertToString(XI_CAST(unsigned char *, t2), arg3 + 0xcu, t1, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u, 0u, 0u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-268), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-276), (uint32_t)(0u));
@@ -60,7 +60,7 @@ unsigned af;
     xi_st32(pnx_sp0 + (-284), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260));
-    t3 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260)), 0u, 1u, 0u, af, cf, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, in_edx, in_esi, of, pf, sf, zf, in_ebp, in_ebx, edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260)), 0u, 1u, 0u, af, cf, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, (*out_edx), in_esi, of, pf, sf, zf, in_ebp, in_ebx, edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;

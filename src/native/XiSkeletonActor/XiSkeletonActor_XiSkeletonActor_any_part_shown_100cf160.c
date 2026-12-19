@@ -16,7 +16,7 @@ uint32_t XiSkeletonActor_XiSkeletonActor_any_part_shown(struct XiSkeletonActor *
     {
         /* Before each call, esp is (uint32_t)(uintptr_t)(pnx_sp0 + (-8)) after the two saved-register pushes. */
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        (XiSkeletonActor_XiSkeletonActor_part_is_shown(XI_PTRP(struct XiSkeletonActor *, self), i, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiSkeletonActor_XiSkeletonActor_part_is_shown(XI_PTRP(struct XiSkeletonActor *, self), i, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 
     /* Emulate pop edi / pop esi. */

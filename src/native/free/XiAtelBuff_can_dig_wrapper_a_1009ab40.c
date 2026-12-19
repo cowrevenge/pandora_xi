@@ -10,7 +10,7 @@ void XiAtelBuff_can_dig_wrapper_a(unsigned char *self, uint32_t arg0, uint32_t i
     uint32_t pnx_callee_edx = 0u;
 (void)self;
 
-    (XiAtelBuff_XiAtelBuff_can_dig((*out_ecx), 0u, (*out_ecx), 0u, &pnx_callee_eax), 0u);
+    (XiAtelBuff_XiAtelBuff_can_dig((*out_ecx), in_eax, (*out_ecx), 0u, &pnx_callee_eax), 0u);
 
     if ((uint8_t)in_eax == 1u)
     {

@@ -195,7 +195,7 @@ E_10078a41:
     xi_st32(pnx_sp0 + (-2080), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024))));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (2068), xi_ld32(pnx_sp0 + (-2068)));
-    (linkshell_format_chat_prefix((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0x1bu, t13, eax, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), edx, esi), 0u);
+    (linkshell_format_chat_prefix((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0x1bu, t13, eax, in_ebp, (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), edx, esi), 0u);
 E_10078a55:
     xi_st32(pnx_sp0 + (-2084), (uint32_t)(esi));
     t14 = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x3c3a4u;

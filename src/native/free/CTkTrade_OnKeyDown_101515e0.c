@@ -242,7 +242,7 @@ E_101516a9:
     *out_eax = eax;
     *out_edx = t31;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t32 = (CTkMoneyCtrl_Open(ecx, t31, 0u, 0x101515c0u, 0u, 0u, ecx, edi, 0u, zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t32 = (CTkMoneyCtrl_Open(ecx, t31, 0u, 0x101515c0u, 0u, in_ebx, ecx, edi, 0u, zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t33 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -253,7 +253,7 @@ E_101516ba:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t34 = (CTkMoneyCtrl_Open(ecx, 0u, 0u, 0x101515c0u, 0u, 0u, ecx, edi, 0u, zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t34 = (CTkMoneyCtrl_Open(ecx, 0u, 0u, 0x101515c0u, 0u, in_ebx, ecx, edi, 0u, zf, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t35 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

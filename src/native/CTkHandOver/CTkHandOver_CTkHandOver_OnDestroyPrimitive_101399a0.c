@@ -26,7 +26,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     *out_edx = in_edx;
-    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f718u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f718u, edx, in_esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10663740u)) == 0u)
     {
@@ -41,7 +41,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t3 = YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, in_esi, (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -52,7 +52,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, in_esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

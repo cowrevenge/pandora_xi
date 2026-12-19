@@ -13,7 +13,7 @@ void send_0x114_map_markers(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 276u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 276u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 276u, 0u, 0u, (*out_ecx), 0u, (*out_edx), (*out_edx), 276u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }

@@ -4,7 +4,7 @@
 #include "draw_string_right_101c9b50.h"
 #include "format_number_with_separators_101c9440.h"
 
-uint32_t CTkMoney_DrawMoneyStringRA(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkMoney_DrawMoneyStringRA(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -21,11 +21,11 @@ uint32_t t1;
     uint32_t t3;
     *out_ecx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = format_number_with_separators(arg1, arg4, 1u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+    t1 = format_number_with_separators(arg1, arg4, 1u, 0u, in_ebp, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_ecx);
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t3 = draw_string_right(0u, XI_CAST(unsigned char *, t2), arg2, arg3, t1, 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, t2, in_edi, in_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, in_ebp, in_ebx, in_edi, in_esi, arg2, arg3, 0x80808080u, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = draw_string_right(0u, XI_CAST(unsigned char *, t2), arg2, arg3, t1, 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, t2, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, in_ebp, in_ebx, in_edi, in_esi, arg2, arg3, 0x80808080u, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return t3;
     return 0u;
 }

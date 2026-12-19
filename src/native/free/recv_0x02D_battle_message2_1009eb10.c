@@ -290,7 +290,7 @@ E_1009ec30:
     *out_ecx = t35;
     *out_edx = t36;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-    t37 = battle_message_find_pc_name_index(XI_CAST(unsigned char *, (*out_ecx)), t34, xi_ld32(pnx_sp0 + (-28)), 1u, t34, 0u, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t37 = battle_message_find_pc_name_index(XI_CAST(unsigned char *, (*out_ecx)), t34, xi_ld32(pnx_sp0 + (-28)), 1u, t34, in_ebx, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     if ((uint8_t)t37 == 0u)

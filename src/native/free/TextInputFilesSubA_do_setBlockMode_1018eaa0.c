@@ -46,7 +46,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t2 = FsBufferedLog_flush_pages_to_file(XI_CAST(unsigned char *, ecx), eax, 0u, eax, 0u, 0u, ecx, edi, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t2 = FsBufferedLog_flush_pages_to_file(XI_CAST(unsigned char *, ecx), eax, 0u, eax, 0u, in_ebx, ecx, edi, edx, in_esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t3 = (*out_edx);
             eax = t2;
             edx = t3;

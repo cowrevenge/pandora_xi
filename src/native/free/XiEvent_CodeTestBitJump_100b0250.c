@@ -19,7 +19,7 @@ void XiEvent_CodeTestBitJump(uint32_t param_1, uint32_t in_eax, uint32_t in_esi,
     uint16_t uVar1;
     int iVar2;
     uint32_t uVar3;
-    iVar2 = (XiEvent_getwork(3u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    iVar2 = (XiEvent_getwork(3u, in_eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       uVar3 = getworkofs_7XiEventFii_native(0u, XI_CAST(unsigned char *, 0u), param_1, 1, iVar2 >> 5, in_esi, 1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       if ((1 << ((uint8_t)iVar2 & 0x1f) & uVar3) == 0) {
         uVar1 = (XiEvent_eventgetcode(XI_CAST(uint32_t *, param_1), 5u, &pnx_callee_eax), 0u);

@@ -199,7 +199,7 @@ E_1002ca29:
     t6 = xi_ld32(XI_PTR(unsigned char *, ecx) + (54));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = (uint32_t)(uintptr_t)(KzElemRef_MultiInvGlobalMatrix((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), t6, 0u, ebx, (uint32_t)(uintptr_t)(self), (*out_edx)));
+    t7 = (uint32_t)(uintptr_t)(KzElemRef_MultiInvGlobalMatrix((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), t6, in_ebp, ebx, (uint32_t)(uintptr_t)(self), (*out_edx)));
     t8 = (*out_edx);
     xi_st32(self + (60), (uint32_t)(0u));
     if ((uint8_t)t7 != 0u)
@@ -226,7 +226,7 @@ E_1002ca5c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_CreateBuffersStep((uint32_t)(uintptr_t)(self), XI_CAST(struct CYyOs2VtxBuffer *, t9), 0u, 0u, ebx, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t10 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_CreateBuffersStep((uint32_t)(uintptr_t)(self), XI_CAST(struct CYyOs2VtxBuffer *, t9), 0u, in_ebp, ebx, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t11 = (*out_edx);
     if ((uint8_t)t10 == 0u)
     {

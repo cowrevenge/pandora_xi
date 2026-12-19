@@ -38,7 +38,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (ntGameTimeGet(eax, ecx, 0u, &pnx_callee_eax), 0u);
+    t1 = (ntGameTimeGet(eax, ecx, (*out_edx), &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));

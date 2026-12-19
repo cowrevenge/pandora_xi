@@ -90,12 +90,12 @@ double d19;
     xi_st32(pnx_sp0 + (-144), (uint32_t)(arg1 + 0xcu));
     *out_eax = arg1 + 0xcu;
     xi_st32(pnx_sp0 + (-148), xi_ld32(pnx_sp0 + (-132)));
-    t2 = (uint32_t)(uintptr_t)((Env_LerpKeyValues((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), arg1 + 0xcu, arg2 + 0xcu, arg3, 0u, 0u, 0u, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (uint32_t)(uintptr_t)((Env_LerpKeyValues((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), arg1 + 0xcu, arg2 + 0xcu, arg3, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(arg2 + 0x2cu));
     xi_st32(pnx_sp0 + (-144), (uint32_t)(arg1 + 0x2cu));
     *out_edx = arg1 + 0x2cu;
-    t3 = (uint32_t)(uintptr_t)((Env_LerpKeyValues((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), arg1 + 0x2cu, arg2 + 0x2cu, arg3, 0u, 0u, 0u, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((Env_LerpKeyValues((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), arg1 + 0x2cu, arg2 + 0x2cu, arg3, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t4 = (*out_edx);
     if (!(xi_ld8(self + (0)) & 1u))
     {
@@ -145,7 +145,7 @@ double d19;
         t15 = (BoneShadow_FromQuat(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), pnx_st, pnx_top, 0u), 0u);
         xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112));
-        t16 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), 0u, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t16 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), in_edi, edx, in_esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t17 = (*out_ecx);
         t18 = (*out_edx);
         *out_ecx = t17;
@@ -204,7 +204,7 @@ double d19;
         xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112));
         *out_edx = t36;
-        t37 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), 0u, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t37 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), in_edi, edx, in_esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t38 = (*out_ecx);
         t39 = (*out_edx);
         *out_ecx = t38;
@@ -248,7 +248,7 @@ double d19;
                 xi_st32(pnx_sp0 + (-140), (uint32_t)(arg2 + 0x4cu));
                 xi_st32(pnx_sp0 + (-144), (uint32_t)(arg1 + 0x4cu));
                 xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-                (XiWorldEnv_Combine((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x4cu), arg1 + 0x4cu, arg2 + 0x4cu, arg3, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (XiWorldEnv_Combine((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x4cu), arg1 + 0x4cu, arg2 + 0x4cu, arg3, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             }
         }
     }

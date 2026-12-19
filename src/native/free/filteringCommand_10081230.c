@@ -215,7 +215,7 @@ L_1008133d: ;
     if (loc_4 >> 0x18u == 0u) goto L_1008135f;
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t17 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x97u, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x97u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t17 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x97u, 0u, 0u, 0u, ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x97u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     return t17 & 0xffffff00u;
 L_1008135f: ;

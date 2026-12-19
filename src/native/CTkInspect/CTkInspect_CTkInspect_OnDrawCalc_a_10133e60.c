@@ -83,7 +83,7 @@ uint32_t eax;
                     t2 = (*out_edx);
                     *out_edx = t2;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-                    t3 = (CTkMenuCtrlData_SetCursolShape(XI_CAST(unsigned char *, (self->field_0x8)), t1, 0u, 1u, eax, edx, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    t3 = (CTkMenuCtrlData_SetCursolShape(XI_CAST(unsigned char *, (self->field_0x8)), t1, 0u, 1u, eax, edx, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                     t4 = (*out_edx);
                     self->field_0x14c = (uint16_t)((uint16_t)edi);
 ;

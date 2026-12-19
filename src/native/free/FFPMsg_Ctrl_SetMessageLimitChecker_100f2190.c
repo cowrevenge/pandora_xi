@@ -80,7 +80,7 @@ L_100f21b5: ;
     t9 = (ecx & 0xffff0000u) | xi_ld16(self + (8));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitCheckMessageLimitOperation(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), t9, ebp, eax, edi, 0u));
+    t10 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitCheckMessageLimitOperation(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), t9, ebp, eax, edi, in_esi));
     if (t10 != 0u)
     {
         eax = t10;
@@ -109,7 +109,7 @@ L_100f2216: ;
     *out_eax = t1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t2 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitCheckMessageLimitOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t1, ebp, eax, edi, 0u));
+    t2 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitCheckMessageLimitOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t1, ebp, eax, edi, in_esi));
     t3 = (*out_edx);
     if (t2 != 0u)
     {

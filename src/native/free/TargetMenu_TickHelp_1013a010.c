@@ -11,7 +11,7 @@ void TargetMenu_TickHelp(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, 
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t r = 0u;
-r = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(TargetMenu_AdvanceHelpTimer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_ecx, &pnx_callee_edx)));
+r = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(TargetMenu_AdvanceHelpTimer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, &pnx_callee_ecx, &pnx_callee_edx)));
     if ((uint8_t)r != 0u)
     {
         *out_eax = r;

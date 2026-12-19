@@ -46,7 +46,7 @@ uint32_t eax;
 L_1017b1f4: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = (uint32_t)(uintptr_t)(ZoneMap_FreeSlot((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), edx, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+    t3 = (uint32_t)(uintptr_t)(ZoneMap_FreeSlot((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), edx, in_esi, 0u, 0u, 0u, 0u, edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
     t4 = (*out_edx);
     if ((int32_t)(edi + 1u) < 2)
     {

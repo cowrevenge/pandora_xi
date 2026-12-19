@@ -67,7 +67,7 @@ double d4;
             t8 = xi_ld32(self + (8));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t8));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-            (XiEvent_lookatone((unsigned char *)(uintptr_t)(uintptr_t)(self), t8, t6, 6u, 0u), 0u);
+            (XiEvent_lookatone((unsigned char *)(uintptr_t)(uintptr_t)(self), t8, t6, 6u, in_esi), 0u);
         }
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 5u)));

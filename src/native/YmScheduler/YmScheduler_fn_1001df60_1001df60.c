@@ -108,7 +108,7 @@ E_1001df8c:
             xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
             *out_eax = (((t8 & 0xffff0000u) | t10) & 0xffffff00u) | 0x20u;
             *out_edx = t11 | 8u;
-            t12 = (TexMgr_Enqueue(esi, 0u, edx), 0u);
+            t12 = (TexMgr_Enqueue(esi, (*out_ecx), edx), 0u);
             t13 = (*out_edx);
             t14 = (YmResource_YmResource_add_root_ref(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))) + (16)) != 1u)

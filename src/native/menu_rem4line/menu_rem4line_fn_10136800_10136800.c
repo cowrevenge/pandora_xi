@@ -46,7 +46,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
     *out_eax = t3;
     *out_edx = t2;
-    t4 = (CTkMsgWinData_RemoveEventFlg(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (self->field_0x64)) + (24))), t3, eax, edi, edx, 0u, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (CTkMsgWinData_RemoveEventFlg(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (self->field_0x64)) + (24))), t3, eax, edi, edx, in_esi, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-4)) == 0u)
     {

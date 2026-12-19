@@ -30,7 +30,7 @@ uint32_t ecx;
         xi_st32(pnx_sp0 + (-172), (uint32_t)(0x10361d88u));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144));
         xi_st32(pnx_sp0 + (-176), xi_ld32(pnx_sp0 + (-152)));
-        t1 = (TextInputFiles_FileMngSubmitPathKind1(0u, ecx, 0u), 0u);
+        t1 = (TextInputFiles_FileMngSubmitPathKind1(0u, ecx, (*out_edx)), 0u);
         if (t1 >= 0x90u)
         {
             xi_st32(pnx_sp0 + (-156), (uint32_t)(arg3));

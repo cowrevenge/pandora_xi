@@ -125,7 +125,7 @@ L_10150993: ;
     t11 = (*out_edx);
     t12 = xi_ld32(self + (116));
     *out_edx = t11;
-    t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, in_esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     xi_st8(self + (108), (uint8_t)(0u));
     *out_edx = t14;

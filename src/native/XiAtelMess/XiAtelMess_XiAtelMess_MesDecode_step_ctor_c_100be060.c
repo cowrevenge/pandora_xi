@@ -601,7 +601,7 @@ E_100be203:
         xi_st32(pnx_sp0 + (-96), (uint32_t)(eax));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-        (TextInputFiles_Append((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TextInputFiles_Append((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, 0u, in_ebp, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t110 = (*out_ecx);
         t111 = (*out_edx);
         ecx = t110;
@@ -620,7 +620,7 @@ E_100be217:
         xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-        (TextInputFiles_Append((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TextInputFiles_Append((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, 0u, in_ebp, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t114 = (*out_edx);
         edx = t114;
 E_100be22c:
@@ -786,7 +786,7 @@ E_100be315:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    (TextInputFiles_Append((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_Append((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, 0u, in_ebp, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t89 = (*out_ecx);
     t90 = (*out_edx);
     ecx = t89;
@@ -806,7 +806,7 @@ E_100be329:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t93 = (TextInputFiles_Append((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t93 = (TextInputFiles_Append((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), 0u, 0u, in_ebp, 0u, edi, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t94 = (*out_edx);
     eax = t93;
     edx = t94;

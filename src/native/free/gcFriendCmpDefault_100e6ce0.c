@@ -59,7 +59,7 @@ void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uin
       }
       iVar4 = uVar3 - uVar2;
       if (iVar4 == 0) {
-        iVar4 = gcFriendCmpDefault_inner_step(param_1, param_2, 0u, (*out_edx));
+        iVar4 = gcFriendCmpDefault_inner_step(param_1, param_2, in_ebx, (*out_edx));
       }
       *out_eax = (uint32_t)(iVar4); return;
 /* COW_LIFTED END */

@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "menu_ut_fn_100996a0_100996a0.h"
 
-void menu_ut_point_OnInitialUpdatePrimitive(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_ut_point_OnInitialUpdatePrimitive(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -17,7 +17,7 @@ void menu_ut_point_OnInitialUpdatePrimitive(uint32_t in_eax, uint32_t in_ebx, ui
 
     menu_ut_fn_100996a0(XI_CAST(struct menu_ut *, (*out_ecx)), 0u);
       menu_ut_fn_100996a0(XI_CAST(struct menu_ut *, (*out_ecx)), 1u);
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272046668u, 1u, 0u, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272046668u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272046668u, 1u, 0u, (*out_ecx), in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272046668u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

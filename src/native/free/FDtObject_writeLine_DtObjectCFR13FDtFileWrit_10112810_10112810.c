@@ -34,7 +34,7 @@ L_1011282e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-4128), xi_ld32(pnx_sp0 + (-4104)));
-    t1 = (FDtFileWriter_PutData(XI_CAST(unsigned char *, arg1), 0x1036bfe4u, 0x1036bfe4u, 0u, &pnx_callee_edi), 0u);
+    t1 = (FDtFileWriter_PutData(XI_CAST(unsigned char *, arg1), 0x1036bfe4u, 0x1036bfe4u, in_edi, &pnx_callee_edi), 0u);
     t2 = (*out_edx);
     if (esi != 1u)
     {
@@ -55,7 +55,7 @@ L_1011283d: ;
     t3 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096))), 0x1036bfe8u, arg3, eax, in_ebp, in_ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-4108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096))));
-    t5 = (FDtFileWriter_PutData(XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), 0u, &pnx_callee_edi), 0u);
+    t5 = (FDtFileWriter_PutData(XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), in_edi, &pnx_callee_edi), 0u);
     return (t5 & 0xffffff00u) | 1u;
     return eax;
 }

@@ -13,7 +13,7 @@ void gcDiceSet(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 162u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 162u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 162u, 0u, 0u, (*out_ecx), 0u, (*out_edx), (*out_edx), 162u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (iVar1 != 0) {
           xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1));
           pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104dfd98u))), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 8u, 0u);

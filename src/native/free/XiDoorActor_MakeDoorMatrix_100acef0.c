@@ -43,7 +43,7 @@ double d10;
     xi_stf32(XI_PTR(unsigned char *, t2) + (48), (float)((float)d9));
     xi_stf32(XI_PTR(unsigned char *, t2) + (52), (float)((float)d10));
     xi_stf32(XI_PTR(unsigned char *, t2) + (56), (float)((float)d11));
-    (XiDoorActor_XiDoorActor_compose_door_matrix((struct XiDoorActor *)(uintptr_t)(uintptr_t)(self), arg1, t2, arg2, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiDoorActor_XiDoorActor_compose_door_matrix((struct XiDoorActor *)(uintptr_t)(uintptr_t)(self), arg1, t2, arg2, 0u, (*out_edx), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
     t13 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     xi_st32(XI_PTR(unsigned char *, t13) + (2704), (uint32_t)(t12));

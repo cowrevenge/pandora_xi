@@ -255,7 +255,7 @@ uint32_t eax;
                         xi_st32(pnx_sp0 + (-32), (uint32_t)(t16));
                         *out_edx = t16;
                         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                        (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t16, t15, ebx, edi, edx, 0u, 0u, t15, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t16, t15, ebx, edi, edx, in_esi, 0u, t15, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t17 = (*out_edx);
                         edx = t17;
                     }
@@ -379,7 +379,7 @@ uint32_t eax;
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(t37));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                    (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t37, t36, ebx, edi, edx, 0u, 0u, t36, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t37, t36, ebx, edi, edx, in_esi, 0u, t36, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t38 = (*out_edx);
                     edx = t38;
                 }
@@ -425,7 +425,7 @@ L_100d16b0: ;
         *out_ebx = ebx;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t58 = (uint32_t)(uintptr_t)((XiSkeletonActor_ReadChocoboRes((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebx, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t58 = (uint32_t)(uintptr_t)((XiSkeletonActor_ReadChocoboRes((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebx, edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
         eax = t58;
     }
 L_100d16b7: ;

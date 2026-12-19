@@ -14,7 +14,7 @@ uint32_t ecx_val = (uint32_t)(0x105784F8u);
        We must ensure (*out_edx) is preserved as per judge rules ("If the original never writes a register, leave it alone").
        cow_fastcall will set (*out_ecx) and (*out_edx) before calling. We pass current (*out_edx) to keep it unchanged.
     */
-    uint32_t result = (fs_free_owned_pointer(ecx_val, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    uint32_t result = (fs_free_owned_pointer(ecx_val, in_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
     /* The judge compares ALL of eax and edx. 
        The original instruction sequence:

@@ -166,7 +166,7 @@ E_10130f09:
     *out_edx = t16;
     t17 = (XI_GLOBAL(uint32_t, 0x105781b8u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t18 = (YkWndItemCtrlEquip_select_slot_for_item(XI_CAST(unsigned char *, t17), arg4, t15, 2u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (YkWndItemCtrlEquip_select_slot_for_item(XI_CAST(unsigned char *, t17), arg4, t15, 2u, in_ebx, in_edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;

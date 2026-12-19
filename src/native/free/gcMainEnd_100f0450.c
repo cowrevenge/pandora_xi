@@ -39,7 +39,7 @@ uint32_t eax;
     t3 = (*out_ecx);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (FDtXiTerminate(XI_CAST(unsigned char *, t3), eax, 0u, 0u, 0u, t4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (FDtXiTerminate(XI_CAST(unsigned char *, t3), eax, 0u, in_ebx, in_edi, t4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;

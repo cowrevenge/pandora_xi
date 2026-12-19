@@ -34,7 +34,7 @@ uint32_t eax;
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-44), (uint32_t)((XI_GLOBAL(uint32_t, 0x1047d128u))));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-28)));
-    (ResourceIter_Start(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), (XI_GLOBAL(uint32_t, 0x1047d128u)), 0x4au, 0u, 0xffffffffu, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (ResourceIter_Start(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), (XI_GLOBAL(uint32_t, 0x1047d128u)), 0x4au, 0u, 0xffffffffu, in_ebp, in_ebx, edx, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = t1;

@@ -73,7 +73,7 @@ uint32_t ebx;
         t18 = arg1 + xi_ld32(XI_PTR(unsigned char *, esi) + (12));
         *out_ebx = ebx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        KO_MapLocation_fn_1000cb20(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), arg3, t18, arg2, 0u, ebx, 0u, 0u, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+        KO_MapLocation_fn_1000cb20(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), arg3, t18, arg2, 0u, ebx, 0u, (*out_edx), esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     }
     *out_ebx = in_ebx;
     return;

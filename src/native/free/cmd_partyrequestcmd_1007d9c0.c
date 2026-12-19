@@ -177,7 +177,7 @@ L_1007dbd9: ;
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-168)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), loc_ac, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, loc_ac, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), loc_ac, 0u, 0u, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, loc_ac, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t37 = (*out_edx);
     edx = t37;
 L_1007dbe4: ;
@@ -234,7 +234,7 @@ L_1007db06: ;
     xi_st32(pnx_sp0 + (-176), (uint32_t)(t23));
     *out_edx = t25;
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-172)));
-    t26 = (chat_sender_is_blacklisted(t24, 0u, ebx, edi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t26 = (chat_sender_is_blacklisted(t24, in_ebp, ebx, edi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t27 = (*out_edx);
     if (t26 != 1u)
     {

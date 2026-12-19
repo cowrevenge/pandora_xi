@@ -30,7 +30,7 @@ uint32_t eax;
     t1 = (*out_edx);
     *out_eax = arg2;
     *out_edx = t1;
-    t2 = GNString__copyData_wrapper_step__copyData(XI_CAST(unsigned char *, arg3), arg1, arg2, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = GNString__copyData_wrapper_step__copyData(XI_CAST(unsigned char *, arg3), arg1, arg2, (*out_edx), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return;

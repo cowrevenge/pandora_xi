@@ -121,7 +121,7 @@ E_1013c005: ;
     }
 E_1013c007:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (CTkItemInfo_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkItemInfo_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, in_edi, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = ((uint32_t)(uintptr_t)self->field_0x8);
     xi_st16(XI_PTRP(unsigned char *, pnx_sp0) + (-6), (uint16_t)((self->field_0x372)));
@@ -180,7 +180,7 @@ E_1013c096:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-            t14 = (YkCommon_Init(eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t14 = (YkCommon_Init(eax, 0u, 0u, in_edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t15 = (*out_edx);
             eax = t14;
             edx = t15;
@@ -231,7 +231,7 @@ E_1013c0d5:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-            t26 = (YkCommon_Init(eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t26 = (YkCommon_Init(eax, 0u, 0u, in_edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t27 = (*out_edx);
             eax = t26;
             edx = t27;

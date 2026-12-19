@@ -25,7 +25,7 @@ double d1;
             t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
             t3 = (*out_edx);
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-            (SqsMusicVolumeTranslate(0xffffffffu, t2, arg2, 0u, 0u, 0u, 0u, 0u, esi), 0u);
+            (SqsMusicVolumeTranslate(0xffffffffu, t2, arg2, 0u, 0u, (*out_ecx), 0u, (*out_edx), esi), 0u);
         }
     }
     return;

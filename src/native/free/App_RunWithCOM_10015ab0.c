@@ -131,7 +131,7 @@ E_10015add:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = free_control87_10311cba(XI_CAST(unsigned char *, ecx), 0x8001fu, 0x8001fu, 0u, pnx_fcw, 0x8001fu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_fcw);
+    t7 = free_control87_10311cba(XI_CAST(unsigned char *, ecx), 0x8001fu, 0x8001fu, in_esi, pnx_fcw, 0x8001fu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_fcw);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;

@@ -14,7 +14,7 @@ void XiEvent_CodeGetGameTime(uint32_t param_1, uint32_t in_eax, uint32_t in_esi,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uVar1 = (ntGameTimeGet(in_eax, param_1, (*out_edx), &pnx_callee_eax), 0u);
-      (XiEvent_setwork(1, uVar1, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (XiEvent_setwork(1, uVar1, in_eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 3));
       return;
 /* COW_LIFTED END */

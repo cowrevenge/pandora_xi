@@ -18,7 +18,7 @@ void menu_holdtime_fn_10211340(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out
     char cVar1;
     cVar1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), (*out_edx), 0u, (*out_edx), &pnx_callee_edx, &pnx_callee_esi);
       if ((cVar1 != '\0') && ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578188u))) + (36)) != '\0')) {
-        (SetMusicTrackVolume_B(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SetMusicTrackVolume_B(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
     pnx_tail_1012cad0_10211340((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578188u)))));
     return;

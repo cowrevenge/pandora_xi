@@ -110,7 +110,7 @@ L_101374fe: ;
     t13 = (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), edx), 0u);
     t14 = (*out_edx);
     *out_edx = t14;
-    t15 = (menu_rem4line_fn_10136800(XI_PTRP(struct menu_rem4line *, self), ebx, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (menu_rem4line_fn_10136800(XI_PTRP(struct menu_rem4line *, self), ebx, edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t16 = (*out_edx);
     *out_ebx = ebx;
     *out_edi = edi;

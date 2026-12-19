@@ -11,7 +11,7 @@ void YmSkeletonElem_YmSkeletonElem_deleting_dtor(uint32_t param_1, uint32_t para
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmSkeletonElem_dtor(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (YmSkeletonElem_dtor(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, (*out_edx), in_esi, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
         pnx_gcall(0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }

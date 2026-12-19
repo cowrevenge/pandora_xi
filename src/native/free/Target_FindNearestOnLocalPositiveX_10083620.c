@@ -196,7 +196,7 @@ E_10083688:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t20 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), in_ebp, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;

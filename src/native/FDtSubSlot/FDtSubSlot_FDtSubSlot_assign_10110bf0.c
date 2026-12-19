@@ -24,7 +24,7 @@ uint32_t t1;
         self->field_0x8 = (uint32_t)(t2);
 ;
         *out_edx = t1;
-        GNString__shareData(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu), arg1 + 0xcu, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        GNString__shareData(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu), arg1 + 0xcu, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         self->field_0x14 = (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (20)));
 ;

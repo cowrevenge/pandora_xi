@@ -82,7 +82,7 @@ double d16;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ebp));
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (SetBlowBack_14XiControlActorFP7XiActorUifff_native(XI_CAST(unsigned char *, edi), ebp, t8, t7, t6, t5, edi, edx, 0u, 0u, t5, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SetBlowBack_14XiControlActorFP7XiActorUifff_native(XI_CAST(unsigned char *, edi), ebp, t8, t7, t6, t5, edi, edx, in_esi, 0u, t5, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     edx = t9;
 L_10060cd0: ;

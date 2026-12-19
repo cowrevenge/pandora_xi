@@ -29,7 +29,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(uintptr_t)(self));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-28)));
-    (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), (uint32_t *)(uintptr_t)(uintptr_t)(self), 5u, 0u, 0xffffffffu, eax, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), edx, 0u), 0u);
+    (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), (uint32_t *)(uintptr_t)(uintptr_t)(self), 5u, 0u, 0xffffffffu, eax, in_ebp, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), edx, in_esi), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = t1;

@@ -43,7 +43,7 @@ uint32_t ecx;
     t3 = xi_ld32(pnx_sp0 + (-8)) + 0x44u;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (draw_string(t3, t2, arg1, 0x80808080u, ecx, 0u), 0u);
+    (draw_string(t3, t2, arg1, 0x80808080u, ecx, (*out_edx)), 0u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
     t4 = xi_ld32(pnx_sp0 + (-6)) + 0x16u;

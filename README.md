@@ -2,15 +2,15 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 100.0% native, 15.1% judged gold on the 32-bit judge (3,249 gold of 11,576 judged there), pass rate 28.1% (gold / judged). 3,187 of that gold survived the sabotage control on that judge.
+## Pandora XI: 100.0% native, 15.1% judged gold on the 32-bit judge (3,247 gold of 11,735 judged there), pass rate 27.7% (gold / judged). 3,185 of that gold survived the sabotage control on that judge.
 
-Measured at commit 4496fa1e0, 2026-12-20 05:41 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 56b95d36d, 2026-12-20 07:14 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (32,459 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
+x64 DLL: LINKED (32,474 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
 
 ```
 native   #################### 100.0%  21,497 / 21,505 functions
-judged   ###.................  15.1%  3,249 / 21,505  (32-bit judge; 11,576 rows judged there)
+judged   ###.................  15.1%  3,247 / 21,505  (32-bit judge; 11,735 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -27,24 +27,24 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 3,249 |
-| of those, survived the sabotage control on THAT judge | 3,187 |
-| rows judged on the 32-bit judge so far | 11,576 |
-| gold rows re-proved against the bytes on disk this run | 2,820 of 3,249 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 3,247 |
+| of those, survived the sabotage control on THAT judge | 3,185 |
+| rows judged on the 32-bit judge so far | 11,735 |
+| gold rows re-proved against the bytes on disk this run | 2,830 of 3,247 |
 | machine-model tier (guess until the 32-bit judge says gold) | 270 |
 |   pnxm_ externs the x64 link leaves unresolved | pnxm_rt_call_indirect, pnxm_rt_cpuid |
-| gold rows still current against the code they LINKED | 3,088 of 3,249 (161 re-ask pending) |
+| gold rows still current against the code they LINKED | 3,088 of 3,247 (159 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 2,857 |
 | not converted (no unit on disk) | 0 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 11,576 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,288 units   2,935 gold   3,736 judged there   78.6%
-  makes calls to another unit by name        10,921 units     134 gold   5,680 judged there    2.4%
-  calls through a raw address                 2,857 units       6 gold   1,522 judged there    0.4%
-  has pnx_frame                               9,900 units      92 gold   4,978 judged there    1.8%
-  x87                                         1,791 units     127 gold     966 judged there   13.1%
+unit texts on disk this run; gold and judged are the 32-bit judge, 11,735 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,288 units   2,935 gold   3,742 judged there   78.4%
+  makes calls to another unit by name        10,921 units     132 gold   5,803 judged there    2.3%
+  calls through a raw address                 2,857 units       7 gold   1,547 judged there    0.5%
+  has pnx_frame                               9,900 units      92 gold   5,062 judged there    1.8%
+  x87                                         1,791 units     127 gold     977 judged there   13.0%
 
 Raw-address call sites left: 7,019 (in 2,857 units, 1,547 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
 Fixed-offset accesses left: 49,767 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 9,234 units) - counted this run
@@ -60,13 +60,13 @@ Classes offset-free / total: 0 / 514
 | Unknown fields | 1,193 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 527,685 |
+| HAZARDS.csv rows | 527,700 |
 
 Biggest blockers (top 6, units each, from native_refusals.csv): guest call: bridge target not native yet 72 | guest plumbing left after rewrite 62 | esp used beyond a push or a slot 44 | no cow_fn_<e>(Guest*) body 17 | callee 0x102f7710 reads/writes machine registers 8 | callee 0x10080dc0 not native yet (cow_cdecl) 5
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 251 (recorded at f65911b44; this board at 4496fa1e0) | class: pass 251: RELEASED the pass-250 copy-back rule. PNX_COPYBACK250 is now the default in tools/nativeize.py (build/patch_copyback_on251.py, one hunk; =0 restores pass-249 word for word). The shim publishes an output register only when the unit claims it, instead of republishing the entry-seeded value over what a callee legitimately left in the Guest | group taken: raw x edx / calls x edx - the rows carrying the shape: 1,392 in the release population (1,264 failed + 128 gold exposed). Chosen by bytes from build/cellrank248.py after pass 249 walled the two door cells; that ranker also learned to parse PAIR-level walls out of notes/WALL.md so a walled group stops coming back | rule changed: release was a DEFAULT FLIP, and that is the whole release: the fixed point (build/runfx251.py over build/ent250.txt) rendered 1,322 rows and moved 0 prototypes, because the rule changes the generated SHIM not the unit text - `git diff -- src/native` after it is empty. Verified on the artefacts the judge compiles instead: 1,322 of 1,392 shims now drop at least one copy-back, 70 untouched, 0 shims missing. A shim-only release has nowhere else to be recorded, so leaving the switch OFF would have let any later re-render quietly restore the buggy shim. acceptance BEFORE the push: the 128 exposed gold rows were snapshotted (build/gold250_now.json) and put at the HEAD of the drain as their own pool - build/mkpool250.py had appended them at the END, which would have spent the whole re-ask before answering whether gold survives. With XREFRESH=1 the drain re-asked 128 of 128 gold and 1,264 of 1,264 failed rows: gold LOST 0, NEW GOLD 1. Reasons after the fix: fault 928, eax 99, edx 56, memory 48, call count 33, call args 30, callee-saved register 28, out-of-region write 13 - so the rule removed a proven infidelity and exposed the next divergence underneath rather than clearing the rows. The residue worth chasing is edx 56: those rows no longer restore edx from the entry and STILL disagree on it | 0 native, 0 gold, x64 errors ? -> ?  |  groups in notes/WALL.md: 8 (level-2 headings)
+Last pass: pass 251 (recorded at 36e6ae2ca; this board at 56b95d36d) | class: pass 251: RELEASED the pass-250 copy-back rule. PNX_COPYBACK250 is now the default in tools/nativeize.py (build/patch_copyback_on251.py, one hunk; =0 restores pass-249 word for word). The shim publishes an output register only when the unit claims it, instead of republishing the entry-seeded value over what a callee legitimately left in the Guest | group taken: raw x edx / calls x edx - the rows carrying the shape: 1,392 in the release population (1,264 failed + 128 gold exposed). Chosen by bytes from build/cellrank248.py after pass 249 walled the two door cells; that ranker also learned to parse PAIR-level walls out of notes/WALL.md so a walled group stops coming back | rule changed: release was a DEFAULT FLIP, and that is the whole release: the fixed point (build/runfx251.py over build/ent250.txt) rendered 1,322 rows and moved 0 prototypes, because the rule changes the generated SHIM not the unit text - `git diff -- src/native` after it is empty. Verified on the artefacts the judge compiles instead: 1,322 of 1,392 shims now drop at least one copy-back, 70 untouched, 0 shims missing. A shim-only release has nowhere else to be recorded, so leaving the switch OFF would have let any later re-render quietly restore the buggy shim. acceptance BEFORE the push: the 128 exposed gold rows were snapshotted (build/gold250_now.json) and put at the HEAD of the drain as their own pool - build/mkpool250.py had appended them at the END, which would have spent the whole re-ask before answering whether gold survives. With XREFRESH=1 the drain re-asked 128 of 128 gold and 1,264 of 1,264 failed rows: gold LOST 0, NEW GOLD 1. Reasons after the fix: fault 928, eax 99, edx 56, memory 48, call count 33, call args 30, callee-saved register 28, out-of-region write 13 - so the rule removed a proven infidelity and exposed the next divergence underneath rather than clearing the rows. The residue worth chasing is edx 56: those rows no longer restore edx from the entry and STILL disagree on it | 0 native, 0 gold, x64 errors ? -> ?  |  groups in notes/WALL.md: 8 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

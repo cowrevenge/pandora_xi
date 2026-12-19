@@ -237,7 +237,7 @@ E_101621ab:
             *out_ecx = t9;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
 
-            t10 = font_glyph_bridge(t9, t8, 0x44u, 0x3f800000u, 0x3f800000u, (*out_eax), ebp, ebx, (*out_ecx), edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t10 = font_glyph_bridge(t9, t8, 0x44u, 0x3f800000u, 0x3f800000u, (*out_eax), ebp, ebx, edi, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t11 = (*out_ecx);
             eax = t10;
             ecx = t11;

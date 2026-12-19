@@ -58,7 +58,7 @@ L_10141ba6: ;
     t5 = (CTkMenuWind_OpenMpStatusMenu_inner_step(0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (menu_mp_stat_open(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x105782b0u))), 1u, 0u, (XI_GLOBAL(uint32_t, 0x105782b0u)), 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (menu_mp_stat_open(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x105782b0u))), 1u, in_ebx, (XI_GLOBAL(uint32_t, 0x105782b0u)), in_edi, esi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     t9 = (menu_mp_cstm_open(eax, 0u, ecx, 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);

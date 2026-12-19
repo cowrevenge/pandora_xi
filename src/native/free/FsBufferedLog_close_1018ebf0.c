@@ -18,6 +18,6 @@ const uint32_t ecx = xi_ld32(self + (12));
     /* Preserve the effect of `mov al, byte ptr [ecx + 0x60]` in case the tail callee reads eax. */
     *out_eax = ((*out_eax) & 0xFFFFFF00u) | (uint32_t)al;
 
-    return FsBufferedLog_flush_and_free_page(XI_CAST(unsigned char *, ecx), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
+    return FsBufferedLog_flush_and_free_page(XI_CAST(unsigned char *, ecx), (*out_eax), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
     return 0u;
 }

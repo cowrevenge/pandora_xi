@@ -28,7 +28,7 @@ uint32_t eax;
     /* 10028a91: jmp 0x10028a50
        Tail call: FUN_10028a50 is entered with esp pointing at the original return address,
        and its sole stack argument is the value just stored at [esp + 4]. */
-    eax = (YmMcb_YmMcb_call_helper(XI_CAST(struct YmMcb *, eax), eax, eax, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    eax = (YmMcb_YmMcb_call_helper(XI_CAST(struct YmMcb *, eax), eax, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* Preserve the final edx left by the tail-called function. */
     *out_edx = (*out_edx);

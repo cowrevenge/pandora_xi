@@ -28,7 +28,7 @@ uint32_t eax;
             t3 = (*out_ecx);
             t4 = (*out_edx);
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-4)));
-            (YmScheduler_LoadAndExecute(t2 + 0x13f8u, 0x6e69616du, t1, t1, 0u, 0u, &pnx_callee_eax), 0u);
+            (YmScheduler_LoadAndExecute(t2 + 0x13f8u, 0x6e69616du, t1, t1, 0u, (*out_edx), &pnx_callee_eax), 0u);
         }
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));

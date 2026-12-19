@@ -54,7 +54,7 @@ L_1010d2e8: ;
             if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) == 0u) goto L_1010d33e;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            (FDtHist_do_free_tail_node((unsigned char *)(uintptr_t)(uintptr_t)(self), xi_ld32(XI_PTR(unsigned char *, edi) + (0)), 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (FDtHist_do_free_tail_node((unsigned char *)(uintptr_t)(uintptr_t)(self), xi_ld32(XI_PTR(unsigned char *, edi) + (0)), 0u, in_ebx, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, edi) + (4)) == 0u)
             {

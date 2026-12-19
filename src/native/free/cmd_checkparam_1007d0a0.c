@@ -40,7 +40,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)(cmd_parse_option_index((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, 0x1047d4c4u, 0u));
+    t3 = (uint32_t)(uintptr_t)(cmd_parse_option_index((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, 0x1047d4c4u, in_ebx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u)

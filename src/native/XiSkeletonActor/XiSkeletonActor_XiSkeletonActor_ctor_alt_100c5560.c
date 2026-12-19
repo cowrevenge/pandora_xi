@@ -18,7 +18,7 @@
 #include "glow_tasks_walk_100749b0.h"
 #include "send_0x00C_gameok_10093db0.h"
 
-void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -34,8 +34,8 @@ void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    CXiCollisionActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
-      (CYyModel_Constructor((uint32_t)((int)param_1 + 0x674), (*out_eax), (uint32_t)((int)param_1 + 0x674), (*out_edx), 0u, &pnx_callee_eax), 0u);
+    CXiCollisionActor_Constructor(XI_CAST(unsigned char *, param_1), (*out_ecx), (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+      (CYyModel_Constructor((uint32_t)((int)param_1 + 0x674), (*out_eax), (uint32_t)((int)param_1 + 0x674), (*out_edx), in_esi, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (1844), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1872), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1860), (uint32_t)(0x3dcccccd));
@@ -50,7 +50,7 @@ void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2
       (OcclusionQuery_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x8f0))), 0u);
       (MathVector_ReturnThis((in_esi + 2456u), &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10330f40u));
-      (CXiSkeletonActor_Init(0u, XI_CAST(unsigned char *, 0u), param_1, (*out_eax), in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_fswx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (CXiSkeletonActor_Init(0u, XI_CAST(unsigned char *, 0u), param_1, (*out_eax), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_fswx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (2244), (uint32_t)(param_3));
       fn_10026e90((int)param_1 + 0x5fc, param_2, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (1544), (uint32_t)(0x3f800000));
@@ -80,10 +80,10 @@ void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (2108), (uint8_t)(1));
     L_100c56b0:
-      (glow_tasks_walk(param_1, 4u, (*out_eax), param_1, 0u, (*out_edx), 0u), 0u);
-      cVar1 = send_0x00C_gameok(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+      (glow_tasks_walk(param_1, 4u, (*out_eax), param_1, in_edi, (*out_edx), in_esi), 0u);
+      cVar1 = send_0x00C_gameok(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       if (cVar1 != '\0') {
-        XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

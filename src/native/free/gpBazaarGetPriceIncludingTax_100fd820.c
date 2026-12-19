@@ -9,7 +9,7 @@ void gpBazaarGetPriceIncludingTax(uint32_t param_1, uint32_t param_2, uint32_t p
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = gpBazaarGetTax(in_esi, in_edi, (*out_eax), 0u, 0u, 0u, (*out_eax));
+    iVar1 = gpBazaarGetTax(in_esi, in_edi, (*out_eax), 0u, in_edi, in_esi, (*out_eax));
       *out_eax = (uint32_t)(iVar1 + param_1 * param_2); return;
 /* COW_LIFTED END */
 }

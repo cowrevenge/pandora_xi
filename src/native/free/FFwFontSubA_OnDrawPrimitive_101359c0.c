@@ -119,7 +119,7 @@ L_101359db: ;
                             xi_st32(pnx_sp0 + (-52), (uint32_t)(t14));
                             *out_eax = t13;
                             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                            t15 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t14, t13, t12, 0x3f800000u, 0u, 0x80808080u, eax, ebp, ebx, edi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t15 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t14, t13, t12, 0x3f800000u, 0u, 0x80808080u, eax, ebp, ebx, edi, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             eax = t15;
                         }
                     }

@@ -143,7 +143,7 @@ L_1011e865: ;
     xi_stf32(self + (168), (float)((float)d39));
     *out_eax = t36;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t40 = (uint32_t)(uintptr_t)((Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), t38, t36, t35, t33, 0u, (uint32_t)(uintptr_t)(self), 0u, t38, 0u, t38, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t40 = (uint32_t)(uintptr_t)((Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), t38, t36, t35, t33, 0u, (uint32_t)(uintptr_t)(self), in_edi, t38, 0u, t38, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t41 = (*out_edx);
     eax = t40;
     edx = t41;

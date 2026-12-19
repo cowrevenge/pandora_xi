@@ -25,7 +25,7 @@ uint32_t eax;
     *out_eax = eax * 3u;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), t1, eax, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), t1, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return;

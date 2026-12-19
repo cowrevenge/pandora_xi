@@ -121,7 +121,7 @@ L_10018d70: ;
                 t15 = xi_ld32(XI_PTR(unsigned char *, 0x10350f20u + xi_ld32(self + (52)) * 4u));
                 xi_st32(pnx_sp0 + (-16), (uint32_t)(t15));
                 *out_eax = t15;
-                t16 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), t15, eax, 0u, 0u, 0x104e1bf8u, edi, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t16 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), t15, eax, in_ebp, in_ebx, 0x104e1bf8u, edi, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 xi_st32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (52)) * 4u + 0x1cu), (uint32_t)(t16));
             }
         }

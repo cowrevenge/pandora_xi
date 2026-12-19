@@ -212,7 +212,7 @@ L_100a5f7c: ;
         }
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (YmSePlayOpenMainWindow(XI_CAST(unsigned char *, ecx), edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YmSePlayOpenMainWindow(XI_CAST(unsigned char *, ecx), edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t30 = (*out_edx);
         edx = t30;
     }

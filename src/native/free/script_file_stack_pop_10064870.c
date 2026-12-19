@@ -21,7 +21,7 @@ uint32_t eax;
         goto L_1006488c;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    fn_10313cef((unsigned char *)(uintptr_t)(uintptr_t)(self), 0x10353b10u, (*out_eax), 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, 0u, in_edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    fn_10313cef((unsigned char *)(uintptr_t)(uintptr_t)(self), 0x10353b10u, (*out_eax), 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_1006488c: ;
     xi_st32(self + (556), (uint32_t)(eax - 1u));

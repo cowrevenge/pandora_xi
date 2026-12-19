@@ -19,21 +19,21 @@ uint32_t t1;
     uint32_t t9;
 
     *out_edx = in_edx;
-    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371d70u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371d70u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371d84u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371d84u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
     t5 = YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f718u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f718u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036fa00u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036fa00u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
-    t11 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10370088u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10370088u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t11 & 0xffffff00u) | 1u;
     return 0u;
 }

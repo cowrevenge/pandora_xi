@@ -39,7 +39,7 @@ uint32_t ecx = in_ecx;
     *out_edx = arg1;
 
     /* 1002c743: jmp 0x1002b430  (tail call, stdcall ret 12) */
-    const uint32_t result = (KzObject_fn_1002b430(XI_CAST(struct KzObject *, arg0), arg1, arg2, arg2, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    const uint32_t result = (KzObject_fn_1002b430(XI_CAST(struct KzObject *, arg0), arg1, arg2, arg2, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* The target's ret 12 returns to our caller; expose its final edx. */
     *out_edx = (*out_edx);

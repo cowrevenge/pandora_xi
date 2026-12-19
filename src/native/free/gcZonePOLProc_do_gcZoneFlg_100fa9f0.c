@@ -263,7 +263,7 @@ E_100fab7b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (10000), xi_ld32(pnx_sp0 + (-9772)));
-    t26 = net_cipher_encrypt(loc_2730, 0x550u, loc_2728, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-10000)), loc_2720, loc_271c, 0u, 0u, 0u, edi, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t26 = net_cipher_encrypt(loc_2730, 0x550u, loc_2728, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-10000)), loc_2720, loc_271c, 0u, in_ebp, in_ebx, edi, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t27 = (*out_edx);
     eax = t26;
     edx = t27;

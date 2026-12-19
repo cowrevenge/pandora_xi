@@ -96,7 +96,7 @@ L_10158c86: ;
     if ((xi_ld32(self + (96)) >> 8u & 2u) != 0u)
     {
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, in_esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     }
 L_10158c98: ;
     return;

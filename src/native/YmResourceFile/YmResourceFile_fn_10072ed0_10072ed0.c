@@ -70,7 +70,7 @@ uint32_t eax;
         *out_eax = (self->field_0x40008);
         *out_edx = t4;
         t5 = (self->field_0x40008);
-        t6 = (YmResourceFile_PreSet(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))), 0u, 0u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (YmResourceFile_PreSet(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))), in_ebp, in_edi, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;

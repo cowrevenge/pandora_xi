@@ -42,7 +42,7 @@ uint32_t eax;
         edx = t2;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = cmdf_COM_BUGDB_FAQ(XI_CAST(unsigned char *, arg2 + 4u), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t3 = cmdf_COM_BUGDB_FAQ(XI_CAST(unsigned char *, arg2 + 4u), in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         if (t3 == 0u)
         {
@@ -57,7 +57,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = arg1;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = (ActorModelParts_ProcessResidentListEntries(XI_CAST(unsigned char *, eax), arg1, xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), 0u, 0u, edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (ActorModelParts_ProcessResidentListEntries(XI_CAST(unsigned char *, eax), arg1, xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), 0u, 0u, edx, in_esi, 0u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
