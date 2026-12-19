@@ -274,6 +274,23 @@ def verdict_fingerprint_220(entry):
     return h.hexdigest()[:16]
 
 
+# PASS 244: one writer for the verdict store, and it is all-or-nothing.  Three call sites used to
+# `json.dump(old, open(VERDICTS, 'w'))` directly; a kill inside that dump left a half-written file
+# that the next worker (and the supervisor's merge) then died on.  PNX_ATOMIC244=0 puts the old
+# behaviour back for a control arm.
+ATOMIC244 = (os.environ.get('PNX_ATOMIC244') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+def write_verdicts(path, obj):
+    if not ATOMIC244:
+        json.dump(obj, open(path, 'w'), indent=1)
+        return
+    tmp = '%s.tmp%d' % (path, os.getpid())
+    with open(tmp, 'w', encoding='utf-8') as fh:
+        json.dump(obj, fh, indent=1)
+    os.replace(tmp, path)
+
+
 def x86_scratch_220():
     """PASS 220: the NAMES of the 32-bit prover scratch (chunk tag + relative build directory).
 
@@ -1035,7 +1052,7 @@ def run(entries):
         except (OSError, ValueError):
             old = {}
     old.update(verdicts)
-    json.dump(old, open(VERDICTS, 'w'), indent=1)
+    write_verdicts(VERDICTS, old)
     tiers = {}
     for v in old.values():
         tiers[v.get('tier')] = tiers.get(v.get('tier'), 0) + 1
@@ -1197,7 +1214,27 @@ def judge_x86(entries):
             env.pop('COW_LIFT_EXTRA_SRCS', None)
             p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
                                encoding='utf-8', errors='replace', env=env)
-        return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
+        _out244 = (p.stdout or '') + '\n' + (p.stderr or '')
+        if p.returncode != 0:
+            # PASS 244: lift_proof names <objdir>/<source>.log when a source fails, and this replacement
+            # _cl never wrote it - so on every 32-bit compile_blocked row the message pointed at a file
+            # that did not exist and the store kept nothing either.  Write the captured output under each
+            # name the caller may ask for (cl does not say which file it died on), and echo the first
+            # error lines so a run that is not being watched still says what broke the chunk.
+            for _s244 in srcs:
+                try:
+                    _lp244 = os.path.join(
+                        objdir, os.path.splitext(os.path.basename(_s244))[0] + '.log')
+                    with open(_lp244, 'w', encoding='utf-8') as _fh244:
+                        _fh244.write('== %s ==\n%s\n' % (_s244, _out244))
+                except OSError:
+                    pass
+            _bad244 = [ln.strip() for ln in _out244.splitlines()
+                       if ': error' in ln or 'fatal error' in ln]
+            if _bad244:
+                print('    cl failed (%d source(s)): %s'
+                      % (len(srcs), ' | '.join(_bad244[:3])[:300]), flush=True)
+        return _out244, p.returncode
 
     def _link(env, objs, exe):
         os.makedirs(os.path.dirname(exe), exist_ok=True)
@@ -1325,7 +1362,7 @@ def judge_x86(entries):
         except (OSError, ValueError):
             old = {}
     old.update(verdicts)
-    json.dump(old, open(VERDICTS, 'w'), indent=1)
+    write_verdicts(VERDICTS, old)
     tiers = {}
     for v in old.values():
         tiers[v.get('tier')] = tiers.get(v.get('tier'), 0) + 1
@@ -1425,7 +1462,7 @@ def main():
     for k in entries:
         if isinstance(data.get(k), dict):
             data[k]['verified'] = bool(trusted)
-    json.dump(data, open(VERDICTS, 'w'), indent=1)
+    write_verdicts(VERDICTS, data)
     gold = sum(1 for x in data.values() if x.get('tier') == 'gold')
     real = sum(1 for x in data.values() if x.get('tier') == 'gold' and x.get('verified'))
     print('judged gold: %d   TRUSTED (survived the poison control): %d' % (gold, real))

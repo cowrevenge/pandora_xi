@@ -102,6 +102,59 @@ except Exception as _exc:                                  # noqa: BLE001
     print('  warning: the prover no-answer check did not run: %r' % _exc, flush=True)
 
 
+
+# PASS 244: durability for the files this queue owns.  Four workers were crash-looping on a store
+# a kill had left half-written (json.decoder.JSONDecodeError: Extra data), each restart re-reading
+# the same torn file.  A write must be all-or-nothing and a read must cost the rows in the file,
+# not the worker.  PNX_STOREREADY244=0 puts the bare json.load / json.dump back.
+STOREREADY244 = (os.environ.get('PNX_STOREREADY244') or '1').strip().lower() in (
+    '1', 'on', 'yes', 'true')
+
+
+def load_json(path, default=None):
+    """Read a JSON file this queue owns, and NEVER die on one.
+
+    A second process (the supervisor's merge) reads these while a worker writes them, and a kill
+    mid-dump leaves 'Extra data' - so retry a few times for a transient read, then quarantine the
+    file and hand back the default.  Quarantining (not deleting) keeps the evidence: the rows in a
+    torn store are lost either way, but a name ending .corrupt-<ts> says why.
+    """
+    if default is None:
+        default = {}
+    if not os.path.isfile(path):
+        return default
+    if not STOREREADY244:
+        return json.load(open(path, encoding='utf-8'))
+    for _i in range(4):
+        try:
+            with open(path, encoding='utf-8') as fh:
+                return json.load(fh)
+        except FileNotFoundError:
+            return default
+        except (ValueError, OSError):
+            time.sleep(1.0)
+    bad = '%s.corrupt-%s' % (path, int(time.time()))
+    try:
+        os.replace(path, bad)
+        print('  store %s did not parse; quarantined as %s and starting from empty'
+              % (os.path.basename(path), os.path.basename(bad)), flush=True)
+    except OSError:
+        print('  store %s did not parse and could not be moved; starting from empty'
+              % os.path.basename(path), flush=True)
+    return default
+
+
+def save_json(path, obj, indent=1):
+    """Write a JSON file this queue owns so a kill can never leave a half file."""
+    if not STOREREADY244:
+        json.dump(obj, open(path, 'w'), indent=indent)
+        return
+    tmp = '%s.tmp%d' % (path, os.getpid())
+    with open(tmp, 'w', encoding='utf-8') as fh:
+        json.dump(obj, fh, indent=indent)
+    os.replace(tmp, path)
+
+
 def load_judge(tag):
     spec = importlib.util.spec_from_file_location('jg_' + tag, os.path.join(ROOT, 'tools', 'judge_native.py'))
     mod = importlib.util.module_from_spec(spec)
@@ -240,6 +293,37 @@ def linked_is_current(JN, e, v, cfp_on=True):
     return True
 
 
+
+# PASS 244: ONE predicate for 'the machinery did not answer', used by every queue position in this
+# file.  It used to be `tier == 'error' and why in NO_ANSWER` written twice, and both halves drifted
+# from what lift_proof actually books: a compile failure arrives at tier 'nocompile', and a row the
+# compiler NAMES arrives as why='compile:<diag>' (lift_proof.py:1451), a spelling no set here can
+# contain.  1,246 rows (14.3% of the 'judged' board) sat frozen by that - never compared, never asked
+# again.  PNX_NOANSWER_COMPILE244=0 puts the old exact-match set and the error-only tier back.
+NOANSWER_TIERS244 = ('error', 'nocompile')
+NOANSWER_COMPILE244 = (os.environ.get('PNX_NOANSWER_COMPILE244') or '1').strip().lower() in (
+    '1', 'on', 'yes', 'true')
+
+
+def is_noanswer_why(why):
+    """Does this reason mean the machinery gave up?  (A NAME test: 'compile:' is a FAMILY the prover
+    generates from the diagnostic, not a name we could keep in sync by hand.)"""
+    if not why:
+        return False
+    if why in NO_ANSWER:
+        return True
+    return bool(NOANSWER_COMPILE244) and str(why).startswith('compile:')
+
+
+def is_noanswer_rec(v):
+    """Is this STORE RECORD a non-answer?  Tier plus reason, asked the prover's way."""
+    if not v:
+        return False
+    if v.get('tier') not in NOANSWER_TIERS244:
+        return False
+    return is_noanswer_why(v.get('why'))
+
+
 def noanswer_reasons():
     """Reasons that mean 'the machinery did not answer', not 'the judge said no'.
 
@@ -264,7 +348,7 @@ def unanswered(have, e):
         return True
     v = have.get(e) or {}
     reasons = noanswer_reasons()
-    if not reasons or v.get('tier') != 'error' or v.get('why') not in reasons:
+    if not reasons or not is_noanswer_rec(v):
         return False
     tries = int(v.get('na') or 0)
     return tries < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '2'))
@@ -280,7 +364,7 @@ def pool(have):
         # that is where a mechanism is legible. The big ones sink to the end of the same pool and the re-ask cap
         # keeps any of them from owning a core.
         rows = [e for e, v in sorted((have or {}).items())
-                if v and v.get('tier') == 'error' and v.get('why') in noanswer_reasons()
+                if is_noanswer_rec(v)
                 and int(v.get('na') or 0) < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '2'))]
         sizes = unit_sizes()
         rows.sort(key=lambda e: (sizes.get(e, 0), e))
@@ -423,7 +507,7 @@ def poison_x86(JN, entries):
 
 
 def main():
-    have = json.load(open(STORE, encoding='utf-8')) if os.path.isfile(STORE) else {}
+    have = load_json(STORE, {})
     todo = pool(have)
     print('32-bit queue: %d rows to ask (store holds %d)' % (len(todo), len(have)), flush=True)
     if not todo:
@@ -460,7 +544,7 @@ def main():
                     v[e] = one[e]
             except Exception:                                 # noqa: BLE001
                 pass
-        cur = json.load(open(STORE, encoding='utf-8')) if os.path.isfile(STORE) else {}
+        cur = load_json(STORE, {})
         for e in batch:
             r = v.get(e) or {'tier': 'error', 'why': 'queue_missing'}
             r['src'] = 'native-x86'
@@ -507,7 +591,7 @@ def main():
                     continue
             cur[e] = r
         gold = [e for e in batch if (cur.get(e) or {}).get('tier') == 'gold']
-        prev = json.load(open(MIRROR, encoding='utf-8')) if os.path.isfile(MIRROR) else {}
+        prev = load_json(MIRROR, {})
         for e in gold:
             # certify ONE ROW AT A TIME. poison_x86(entries) returns `still == 0`, i.e. EVERY row in the batch
             # must fail. Because each row's run only ever calls its own cow_lift, a batch that all fails does
@@ -521,9 +605,9 @@ def main():
                 cur[e]['verified'] = True                       # earned against the same verdict
             else:
                 cur[e]['verified'] = bool(poison_x86(JN, [e]))
-        json.dump(cur, open(STORE, 'w'), indent=1)
+        save_json(STORE, cur)
         try:
-            json.dump(cur, open(MIRROR, 'w'), indent=1)       # committed: build/ is gitignored
+            save_json(MIRROR, cur)       # committed: build/ is gitignored
         except OSError:
             pass
         tiers = {}

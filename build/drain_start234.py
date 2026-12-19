@@ -20,7 +20,11 @@ WORKERS = os.environ.get('WORKERS', '12')
 def main():
     if '--stop' in sys.argv:
         subprocess.run([sys.executable, os.path.join(R, 'build', 'drain230.py'), '--pause'], cwd=R)
-        subprocess.run([sys.executable, os.path.join(R, 'build', 'drainkill231.py')], cwd=R)
+        # PASS 244: this used to call drainkill231.py WITHOUT --kill, which only PRINTS the process
+        # list.  The result was that `--stop` left twelve workers running under a paused supervisor,
+        # and the next start added a second supervisor on top of them (measured: two supervisors and
+        # twelve workers hammering the same 32-bit scratch).  Kill, then report.
+        subprocess.run([sys.executable, os.path.join(R, 'build', 'drainkill231.py'), '--kill'], cwd=R)
         print('stopped')
         return 0
     env = dict(os.environ)

@@ -60,6 +60,18 @@ def _noanswer_239(rec):
     why = rec.get('why')
     if why in NO_ANSWER:
         return True
+    # PASS 244: the drain now re-asks the `compile:<diag>` family that lift_proof.py:1451 books, so this
+    # guard has to recognise it too or a C1083 re-ask would replace a still-valid gold record as if it
+    # were an answer.  ONE predicate, owned by queue32 (the file that also decides what to ask); the
+    # old two tests stay below as the fallback so a failed import cannot silently widen the guard.
+    try:
+        import queue32 as _Q244
+        if _Q244.is_noanswer_rec(rec):
+            return True
+    except Exception:                                       # noqa: BLE001 - fall back, never widen
+        pass
+    if str(why or '').startswith('compile:'):
+        return True
     # a record with no reason at all and an error tier is the prover giving up, not a judgement
     return rec.get('tier') in ('error', 'nocompile') and not why
 
