@@ -1,0 +1,1171 @@
+{
+ "AppMainLoop_AppendWithSpace: shim 22 vs header 23": [
+  "10001e70"
+ ],
+ "AppMainLoop_FindTokenCopy: shim 6 vs header 7": [
+  "10001f40"
+ ],
+ "CMoD3bElem_wraps_GetGlobalByte: shim 7 vs header 8": [
+  "10002d80"
+ ],
+ "d3d_present: shim 12 vs header 14": [
+  "100035b0",
+  "10009720"
+ ],
+ "DebugOverlay_Update: shim 13 vs header 15": [
+  "10003650",
+  "10003710"
+ ],
+ "InputDevices_DrawActorAxes: shim 17 vs header 20": [
+  "10003890"
+ ],
+ "Debug_DrawTextTable: shim 15 vs header 16": [
+  "10003b60"
+ ],
+ "debug_draw_error_overlay: shim 27 vs header 30": [
+  "10003d70"
+ ],
+ "Frame_Render_step_sys_get_frame_delta_clamped: shim 28 vs header 31": [
+  "10005a40"
+ ],
+ "DirectInput_ApplyRumble: shim 20 vs header 23": [
+  "10007ae0"
+ ],
+ "DirectInput_InstallKeyboard: shim 5 vs header 6": [
+  "10007e20"
+ ],
+ "DirectInput_InstallMouse: shim 10 vs header 12": [
+  "10007ef0"
+ ],
+ "DirectInput_InstallJoystick: shim 18 vs header 20": [
+  "100083d0"
+ ],
+ "DirectInput_ReleaseDevice: shim 10 vs header 12": [
+  "10008770"
+ ],
+ "MainFlow_mouse_button_up_dispatch: shim 3 vs header 4": [
+  "100088f0"
+ ],
+ "DirectInput_PollMouse: shim 8 vs header 9": [
+  "100089d0"
+ ],
+ "XInput_ProbeDll: shim 6 vs header 7": [
+  "10008d90"
+ ],
+ "xinput_load_functions: shim 10 vs header 13": [
+  "10008e10"
+ ],
+ "Frame_Render_step_sys_get_frame_delta_clamped_inner_step_a: shim 4 vs header 5": [
+  "10008ea0"
+ ],
+ "DirectInput_ApplyRumble_inner_step: shim 4 vs header 5": [
+  "10008ed0"
+ ],
+ "Frame_Render_step_sys_get_frame_delta_clamped_inner_step: shim 3 vs header 4": [
+  "10008f00"
+ ],
+ "KO_MapLocation_fn_100096b0: shim 10 vs header 11": [
+  "100096b0"
+ ],
+ "KO_MapLocation_fn_10009710: shim 3 vs header 4": [
+  "10009710"
+ ],
+ "KO_MapLocation_fn_10009720: shim 4 vs header 5": [
+  "10009720"
+ ],
+ "KO_MapLocation_fn_10009780: shim 6 vs header 7": [
+  "10009780"
+ ],
+ "KO_MapLocation_fn_100097f0: shim 13 vs header 16": [
+  "100097f0"
+ ],
+ "KO_MapLocation_fn_10009870: shim 6 vs header 7": [
+  "10009870"
+ ],
+ "CDx_SetDefaultRenderState: shim 6 vs header 7": [
+  "10009920"
+ ],
+ "KO_MapLocation_fn_10009dc0: shim 12 vs header 13": [
+  "10009dc0"
+ ],
+ "KO_MapLocation_fn_10009e20: shim 6 vs header 7": [
+  "10009e20"
+ ],
+ "KO_MapLocation_fn_1000a1d0: shim 6 vs header 4": [
+  "1000a1d0"
+ ],
+ "KO_MapLocation_fn_1000a290: shim 6 vs header 5": [
+  "1000a290"
+ ],
+ "KO_MapLocation_HideIndoorParts: shim 12 vs header 14": [
+  "1000a2b0"
+ ],
+ "KO_MapLocation_fn_1000a3b0: shim 8 vs header 9": [
+  "1000a3b0"
+ ],
+ "KO_MapLocation_fn_1000a5a0: shim 12 vs header 13": [
+  "1000a5a0"
+ ],
+ "KO_MapLocation_fn_1000a6e0: shim 16 vs header 17": [
+  "1000a6e0"
+ ],
+ "KO_MapLocation_fn_1000a800: shim 6 vs header 7": [
+  "1000a800"
+ ],
+ "KO_MapLocation_fn_1000a820: shim 9 vs header 10": [
+  "1000a820"
+ ],
+ "KO_MapLocation_fn_1000aab0: shim 12 vs header 14": [
+  "1000aab0"
+ ],
+ "CDx_CompositeUITarget: shim 8 vs header 9": [
+  "1000abe0"
+ ],
+ "KO_MapLocation_fn_1000bb90: shim 5 vs header 6": [
+  "1000bb90"
+ ],
+ "KO_MapLocation_fn_1000c0b0: shim 25 vs header 27": [
+  "1000c0b0"
+ ],
+ "CDx_GetStereoSecondEyeTarget: shim 21 vs header 23": [
+  "1000ca00"
+ ],
+ "KO_MapLocation_fn_1000cd00: shim 13 vs header 14": [
+  "1000cd00"
+ ],
+ "KO_MapLocation_fn_1000cf20: shim 9 vs header 11": [
+  "1000cf20"
+ ],
+ "KO_MapLocation_fn_1000cf90: shim 3 vs header 4": [
+  "1000cf90"
+ ],
+ "item_data_files_open: shim 4 vs header 5": [
+  "10010370"
+ ],
+ "item_data_files_close: shim 4 vs header 6": [
+  "10010520"
+ ],
+ "Post_Afterimage: shim 7 vs header 8": [
+  "10012f40"
+ ],
+ "Frame_Render_step_GetRenderTargetTop: shim 14 vs header 15": [
+  "100132b0"
+ ],
+ "movie_dir_resolve: shim 5 vs header 7": [
+  "100139e0"
+ ],
+ "FrameRender_ReturnTrue: shim 1 vs header 2": [
+  "10013ac0"
+ ],
+ "Frame_Render_step_XiPowerThreadResume: shim 12 vs header 15": [
+  "10013ad0"
+ ],
+ "App_StepGameState6: shim 12 vs header 14": [
+  "10013df0"
+ ],
+ "MainFlow_open_title_picture_menu: shim 9 vs header 10": [
+  "10013f10"
+ ],
+ "App_StepGameState8: shim 12 vs header 14": [
+  "10014030"
+ ],
+ "MainFlow_open_item_data_and_picture: shim 7 vs header 8": [
+  "10014120"
+ ],
+ "Game_InGameSubState0: shim 3 vs header 4": [
+  "100141c0"
+ ],
+ "App_SubStateInitCamera: shim 4 vs header 5": [
+  "10014200"
+ ],
+ "App_InitCamera: shim 6 vs header 8": [
+  "10014220"
+ ],
+ "App_SubStateAdvance: shim 3 vs header 4": [
+  "100142a0"
+ ],
+ "CAtelIdleTask_ctor: shim 8 vs header 11": [
+  "100142b0"
+ ],
+ "WinMain_RunStepThenLoadAll: shim 8 vs header 9": [
+  "10014350"
+ ],
+ "MainFlow_enter_zone_as_client: shim 22 vs header 25": [
+  "10014390"
+ ],
+ "MainFlow_fn_100149b0: shim 3 vs header 4": [
+  "100149b0"
+ ],
+ "MainFlow_fn_10014a20: shim 3 vs header 4": [
+  "10014a20"
+ ],
+ "MainFlow_wait_menu_ok: shim 9 vs header 10": [
+  "10014ad0"
+ ],
+ "WinMain_ShutdownActorsAndTables: shim 9 vs header 10": [
+  "10014c90"
+ ],
+ "CAtelIdleTask_class_name: shim 3 vs header 4": [
+  "10014cb0"
+ ],
+ "YmDB_set_camera_from_manager: shim 5 vs header 6": [
+  "100150d0"
+ ],
+ "YmDB_SetCamera_P15YmCameraManager: shim 9 vs header 10": [
+  "100151a0"
+ ],
+ "camera_manager_set_view_matrix: shim 5 vs header 6": [
+  "100151f0"
+ ],
+ "YmDB_SetScreenCol: shim 1 vs header 2": [
+  "10015740"
+ ],
+ "GammaRamp_compute_curve: shim 19 vs header 22": [
+  "100171b0"
+ ],
+ "GammaRamp_ApplyIfChanged: shim 9 vs header 10": [
+  "10017230"
+ ],
+ "gcLoginGetWorldNameForKita: shim 6 vs header 8": [
+  "10017630"
+ ],
+ "XiErrDisplayPolMsgBusyCheck: shim 1 vs header 2": [
+  "10018270"
+ ],
+ "XiErrDispose: shim 8 vs header 4": [
+  "100182e0"
+ ],
+ "StOverlayRequest: shim 24 vs header 27": [
+  "100185a0"
+ ],
+ "CXiOpening_ctor_alt: shim 8 vs header 10": [
+  "100186c0"
+ ],
+ "OpeningSubtitle_IsStateFour: shim 2 vs header 3": [
+  "10018840"
+ ],
+ "music_resolve_bgw_path: shim 21 vs header 24": [
+  "10018850"
+ ],
+ "load_screens_subtitles_menu: shim 8 vs header 9": [
+  "10018a50"
+ ],
+ "KzMotionQueList_KzMotionQueList_DeleteAll_f: shim 6 vs header 7": [
+  "1001b170"
+ ],
+ "ModelTranslucent_Construct: shim 4 vs header 5": [
+  "1001d170"
+ ],
+ "CYyIcon_do_Copy16Bytes: shim 18 vs header 19": [
+  "1001d940"
+ ],
+ "TexObj_Upload_inner_step: shim 22 vs header 24": [
+  "1001e0a0"
+ ],
+ "YmCameraManager_fn_1001e4d0: shim 7 vs header 9": [
+  "1001e4d0"
+ ],
+ "CYyCamMng2_Reset: shim 8 vs header 10": [
+  "1001e4f0"
+ ],
+ "YmCameraManager_YmCameraManager_ctor: shim 4 vs header 5": [
+  "1001e600"
+ ],
+ "Camera_SetTargetIfMoved: shim 11 vs header 13": [
+  "1001e780"
+ ],
+ "YmCameraManager_GetCameraPos: shim 13 vs header 15": [
+  "100215c0"
+ ],
+ "Camera_PlaceRelativeToActor: shim 20 vs header 22": [
+  "10021680"
+ ],
+ "YmCameraManager_YmCameraManager_set_pos_and_make_matrix: shim 5 vs header 6": [
+  "10021b70"
+ ],
+ "YmCameraManager_MakeMatrix: shim 15 vs header 17": [
+  "10021c10"
+ ],
+ "Actor_LookupPercentScaleA: shim 9 vs header 10": [
+  "10022190"
+ ],
+ "Actor_LookupPercentScaleB: shim 9 vs header 10": [
+  "100221e0"
+ ],
+ "Actor_InitIndexTable: shim 3 vs header 4": [
+  "10022230"
+ ],
+ "KzOSM_fn_10025010: shim 3 vs header 4": [
+  "10025010"
+ ],
+ "ProjTexTarget_Init: shim 5 vs header 7": [
+  "10025260"
+ ],
+ "CYyIcon_CYyIcon_ctor: shim 15 vs header 18": [
+  "10026890"
+ ],
+ "VCalibrate2_fn_10026eb0: shim 4 vs header 6": [
+  "10026eb0"
+ ],
+ "sceVu0OuterProduct: shim 9 vs header 10": [
+  "10027550"
+ ],
+ "KzCloth_PossibleCollisionSphere: shim 6 vs header 7": [
+  "100275d0"
+ ],
+ "project_world_to_screen: shim 7 vs header 8": [
+  "100276f0"
+ ],
+ "matrix44_rotate_x: shim 7 vs header 8": [
+  "10027b80"
+ ],
+ "matrix44_rotate_y: shim 7 vs header 8": [
+  "10027bd0"
+ ],
+ "matrix44_rotate_z: shim 7 vs header 8": [
+  "10027c20"
+ ],
+ "KzObject_fn_10027d10: shim 10 vs header 11": [
+  "10027d10"
+ ],
+ "Mat4_PreMultiply: shim 9 vs header 10": [
+  "10027e90"
+ ],
+ "KzObject_fn_10028140: shim 7 vs header 8": [
+  "10028140"
+ ],
+ "KzObject_SetPosFromVec: shim 7 vs header 8": [
+  "10028200"
+ ],
+ "Mem_AllocObject: shim 5 vs header 6": [
+  "10028640"
+ ],
+ "Mem_FreeBlockMergeNeighbours: shim 3 vs header 4": [
+  "10028aa0"
+ ],
+ "KzOSM_fn_10029c90: shim 3 vs header 4": [
+  "10029c90"
+ ],
+ "KzOSM_fn_10029d30: shim 4 vs header 5": [
+  "10029d30"
+ ],
+ "KzObject_ConnectOSM: shim 6 vs header 8": [
+  "10029f70"
+ ],
+ "KzOSM_fn_1002a0c0: shim 3 vs header 4": [
+  "1002a0c0"
+ ],
+ "KzObject_KzObject_set_parts_flag_on: shim 4 vs header 5": [
+  "1002b3f0"
+ ],
+ "KzObject_KzObject_set_parts_flag_off: shim 4 vs header 5": [
+  "1002b470"
+ ],
+ "CYyModel_Constructor: shim 5 vs header 6": [
+  "1002b4b0"
+ ],
+ "CYyModel_CreateModelBase: shim 4 vs header 5": [
+  "1002b6a0"
+ ],
+ "KzObject_fn_1002c750: shim 2 vs header 3": [
+  "1002c750"
+ ],
+ "Mem_AllocDefault: shim 3 vs header 4": [
+  "1002c890"
+ ],
+ "CYyObject_IsKindOf: shim 5 vs header 6": [
+  "1002c8f0"
+ ],
+ "BoneShadow_Construct: shim 5 vs header 7": [
+  "10033710"
+ ],
+ "KzObject_GetColliObjPos: shim 5 vs header 7": [
+  "100342a0"
+ ],
+ "Skel_GetRecordAt: shim 4 vs header 5": [
+  "100351f0"
+ ],
+ "KzObject_GetOsmResId: shim 5 vs header 6": [
+  "10035210"
+ ],
+ "CMoTask_CreateMode2: shim 9 vs header 11": [
+  "10035d40"
+ ],
+ "CMoTask_CreateMode1: shim 9 vs header 11": [
+  "10035d90"
+ ],
+ "CMoTask_CreateMode4: shim 4 vs header 5": [
+  "10035de0"
+ ],
+ "MoTask_KillAllGlobalSlots: shim 6 vs header 9": [
+  "10035f00"
+ ],
+ "YmSoundElem_SetZoneVolume: shim 5 vs header 6": [
+  "10035f80"
+ ],
+ "YmSoundElem__SetZoneVolume: shim 10 vs header 12": [
+  "10035fb0"
+ ],
+ "YmSoundElem_SetEffectVolume: shim 5 vs header 6": [
+  "10036020"
+ ],
+ "YmSoundElem_SetSystemVolume: shim 5 vs header 6": [
+  "10036070"
+ ],
+ "YmSoundElem_fn_100360c0: shim 5 vs header 6": [
+  "100360c0"
+ ],
+ "YmSoundElem_fn_100360f0: shim 10 vs header 12": [
+  "100360f0"
+ ],
+ "CYySoundElem_UpdateQueue: shim 4 vs header 5": [
+  "10036230"
+ ],
+ "CYySoundElem_QueueIfAbsent: shim 5 vs header 6": [
+  "10036360"
+ ],
+ "CYySoundElem_UpdateOne: shim 11 vs header 7": [
+  "100364a0"
+ ],
+ "CYySoundElem_UpdateTimerAndPosition: shim 19 vs header 22": [
+  "100364e0"
+ ],
+ "SoundVolume_SetVolumeVector: shim 5 vs header 6": [
+  "10036f50"
+ ],
+ "YmMusicServer_PlayNow: shim 8 vs header 10": [
+  "100378b0"
+ ],
+ "YmMusicLoadTask_ctor: shim 4 vs header 5": [
+  "10037960"
+ ],
+ "CTkMouse_fn_10037b30: shim 8 vs header 9": [
+  "10037b30"
+ ],
+ "CTkMoneyCtrl_fn_10037b90: shim 8 vs header 9": [
+  "10037b90"
+ ],
+ "SetMusicTrackVolume_B: shim 8 vs header 10": [
+  "10037bf0"
+ ],
+ "YmSePlayBeep: shim 8 vs header 9": [
+  "10037c50"
+ ],
+ "YmSePlayTarget: shim 9 vs header 10": [
+  "10037d70"
+ ],
+ "YmSePlayTargetCursor: shim 8 vs header 9": [
+  "10037dd0"
+ ],
+ "YmSePlayWindowSelect: shim 8 vs header 9": [
+  "10037e90"
+ ],
+ "MusicFont_Create: shim 15 vs header 16": [
+  "100380f0"
+ ],
+ "SqsMusicPlay: shim 9 vs header 5": [
+  "100382a0"
+ ],
+ "MusicFont_QueueSoundCmdIfChannelsBelowLimit: shim 9 vs header 11": [
+  "10038330"
+ ],
+ "Font_DrawPass: shim 14 vs header 15": [
+  "10038520"
+ ],
+ "sa_task_init: shim 16 vs header 18": [
+  "100394d0"
+ ],
+ "ThreadPool_Shutdown: shim 5 vs header 3": [
+  "10039550"
+ ],
+ "Thread_ResumeAndWait: shim 17 vs header 20": [
+  "100396a0"
+ ],
+ "TexObj_Upload: shim 23 vs header 26": [
+  "10039e50"
+ ],
+ "TexMgr_GetTailLink: shim 3 vs header 4": [
+  "1003aaf0"
+ ],
+ "TexMgr_UploadPumpEntry: shim 7 vs header 4": [
+  "1003ab70"
+ ],
+ "CMoAttachments_Construct: shim 5 vs header 6": [
+  "1003b540"
+ ],
+ "YmResource_dtor: shim 3 vs header 4": [
+  "1003b5c0"
+ ],
+ "YmAttachments_YmAttachments_GetCaster: shim 3 vs header 4": [
+  "1003b6d0"
+ ],
+ "YmAttachments_YmAttachments_GetTarget: shim 3 vs header 4": [
+  "1003b700"
+ ],
+ "CMoAttachments_SetCaster: shim 5 vs header 6": [
+  "1003b7b0"
+ ],
+ "CMoAttachments_SetTarget: shim 5 vs header 6": [
+  "1003b830"
+ ],
+ "YmAttachments_fn_1003b8b0: shim 3 vs header 4": [
+  "1003b8b0"
+ ],
+ "YmAttachments_fn_1003b980: shim 8 vs header 9": [
+  "1003b980"
+ ],
+ "YmAttachments_MakeEIDPoint: shim 24 vs header 27": [
+  "1003ba20"
+ ],
+ "YmAttachments_fn_1003bd90: shim 9 vs header 11": [
+  "1003bd90"
+ ],
+ "YmGenerater_BuildAttachMatrix: shim 24 vs header 26": [
+  "1003be10"
+ ],
+ "YmGenerater_check_attachment_kinds: shim 10 vs header 11": [
+  "1003c7d0"
+ ],
+ "SkyDome_AddToByte1: shim 4 vs header 6": [
+  "1003e640"
+ ],
+ "SkyDome_AddToByte0: shim 4 vs header 5": [
+  "1003e650"
+ ],
+ "YmAnmElem_fn_1003fb70: shim 3 vs header 4": [
+  "1003fb70"
+ ],
+ "CMoDamValueProgElem_Construct: shim 8 vs header 9": [
+  "10041f40"
+ ],
+ "Lobby_release_resources: shim 27 vs header 28": [
+  "100446a0"
+ ],
+ "CMoElem_Constructor: shim 4 vs header 5": [
+  "10044890"
+ ],
+ "ElemFog_ComputeWorldPos: shim 9 vs header 10": [
+  "10044c40"
+ ],
+ "YmElem_ComputeViewDepthKey: shim 19 vs header 21": [
+  "10044f10"
+ ],
+ "YmGenerater_MakeRefMatrix: shim 6 vs header 7": [
+  "100473f0"
+ ],
+ "CMoGeneratorRes_Constructor: shim 3 vs header 4": [
+  "10047f80"
+ ],
+ "Idle_11YmGeneraterFP6YmElem_native: shim 25 vs header 28": [
+  "100496f0"
+ ],
+ "CMoGeneratorClone_ExecuteCmdList: shim 22 vs header 24": [
+  "1004e720"
+ ],
+ "GeneratorClone_Set3Dwords: shim 5 vs header 6": [
+  "10052800"
+ ],
+ "YmMmdElem_YmMmdElem_ctor: shim 3 vs header 4": [
+  "10052c90"
+ ],
+ "YmVuAnmElem_YmVuAnmElem_ctor: shim 3 vs header 4": [
+  "10052cd0"
+ ],
+ "YmDistVumElem_YmDistVumElem_ctor: shim 3 vs header 4": [
+  "10052e20"
+ ],
+ "CMoD3mLightmapElem_Ctor: shim 3 vs header 4": [
+  "10052e90"
+ ],
+ "YmLfdElem_ctor: shim 3 vs header 4": [
+  "10053030"
+ ],
+ "CMoGeneratorClone_CreateInstance: shim 21 vs header 23": [
+  "100536c0"
+ ],
+ "Generator_ClearSubobjectOrSetFlag: shim 6 vs header 7": [
+  "10053890"
+ ],
+ "YmGenerater_Stop: shim 23 vs header 25": [
+  "100538e0"
+ ],
+ "Generator_StopGenerators: shim 32 vs header 33": [
+  "10053a00"
+ ],
+ "YmGenerater_UpdateAttach: shim 23 vs header 25": [
+  "10053c80"
+ ],
+ "YmGenerater_AttachCalc: shim 22 vs header 24": [
+  "10053e60"
+ ],
+ "ElemCurve_Evaluate: shim 10 vs header 11": [
+  "10054500"
+ ],
+ "ElemCurve_EvaluateEaseIn: shim 13 vs header 14": [
+  "100546f0"
+ ],
+ "YmElem_fn_10055570: shim 4 vs header 5": [
+  "10055570"
+ ],
+ "CYySoundElem_UpdateFromCamera_shared_step: shim 23 vs header 25": [
+  "10056160"
+ ],
+ "Scheduler_CreateTask: shim 15 vs header 16": [
+  "10056ce0"
+ ],
+ "YmSchedulerTask_YmSchedulerTask_ctor_base: shim 6 vs header 7": [
+  "10057270"
+ ],
+ "MeshResourceMng_ResolveTree: shim 22 vs header 23": [
+  "10073430"
+ ],
+ "CMoTask_DestroyChain: shim 10 vs header 11": [
+  "10074890"
+ ],
+ "CXiActor_GetModelPartWord: shim 12 vs header 13": [
+  "10084480"
+ ],
+ "Acter_ShutdownGlobals: shim 16 vs header 19": [
+  "10093b70"
+ ],
+ "XiAtelBuff_fn_100956f0: shim 3 vs header 4": [
+  "100956f0"
+ ],
+ "CXiCollisionActor_Constructor: shim 5 vs header 6": [
+  "100a4c20"
+ ],
+ "XiDancerActor_CXiDancerActor_SetAnglesWrapped: shim 10 vs header 11": [
+  "100ab880"
+ ],
+ "CopyPair_CopyFrom: shim 6 vs header 7": [
+  "100abc20"
+ ],
+ "XiSkeletonActor_SetParts: shim 19 vs header 20": [
+  "100cfa50"
+ ],
+ "XiSkeletonActor_XiSkeletonActor_Create: shim 16 vs header 18": [
+  "100d4330"
+ ],
+ "CXiSkeletonActor_ReleaseListEntriesMatching: shim 6 vs header 7": [
+  "100d44b0"
+ ],
+ "xiGetTime: shim 4 vs header 5": [
+  "100dbe10"
+ ],
+ "cow_net_clock_ms_since_frame: shim 0 vs header 1": [
+  "100dc040"
+ ],
+ "cow_net_clock_seconds: shim 0 vs header 1": [
+  "100dc080"
+ ],
+ "cow_net_clock_ms_accum: shim 0 vs header 1": [
+  "100dc090"
+ ],
+ "ntGameInit_main_work_return_true_helper: shim 1 vs header 2": [
+  "100f02a0"
+ ],
+ "POL_HANDLE_OpenLevelGet: shim 5 vs header 6": [
+  "100f1670"
+ ],
+ "FFMsg_fn_100f32b0: shim 12 vs header 14": [
+  "100f32b0"
+ ],
+ "gcZoneSubMapChangeSet: shim 7 vs header 9": [
+  "100fc680"
+ ],
+ "ntGameInit_inner_step_a: shim 14 vs header 16": [
+  "10103330"
+ ],
+ "ntGameTimeSet: shim 4 vs header 5": [
+  "101039c0"
+ ],
+ "CTkMenuCtrlData_ctor: shim 4 vs header 5": [
+  "101172c0"
+ ],
+ "CTkMenuCtrlData_SetResourceData: shim 21 vs header 23": [
+  "10117f40"
+ ],
+ "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol: shim 15 vs header 17": [
+  "10118170"
+ ],
+ "CTkMenuCtrlData_OnKeyDown: shim 24 vs header 20": [
+  "10118260"
+ ],
+ "CTkMenuCtrlData_fn_10118640: shim 7 vs header 9": [
+  "10118640"
+ ],
+ "CTkMenuCtrlData_SetButtonStatus: shim 11 vs header 13": [
+  "10118b60"
+ ],
+ "CTkMenuCtrlData_IsOnButton: shim 19 vs header 20": [
+  "10118cb0"
+ ],
+ "CTkMenuCtrlData_SetCursol: shim 28 vs header 30": [
+  "10118db0"
+ ],
+ "CTkDrawCtrlFrame_dtor: shim 4 vs header 5": [
+  "10119360"
+ ],
+ "CTkMenuCtrlData_PlaceFrame: shim 13 vs header 14": [
+  "101193f0"
+ ],
+ "CTkDrawCtrlButton_LocateCalc: shim 12 vs header 14": [
+  "10119ad0"
+ ],
+ "CTkDrawCtrlCursol_ctor: shim 3 vs header 4": [
+  "10119da0"
+ ],
+ "NetCellFont_InvokeCallback7C: shim 6 vs header 8": [
+  "1011a3b0"
+ ],
+ "CTkMenuCtrlData_InitialSetMessage: shim 12 vs header 15": [
+  "1011a490"
+ ],
+ "CTkMenuCtrlData_DestroySetMessage: shim 5 vs header 6": [
+  "1011a560"
+ ],
+ "CTkMenuCtrlData_GetTargetButtonPoint: shim 10 vs header 11": [
+  "1011abf0"
+ ],
+ "NetCellFont_AddEntry: shim 15 vs header 16": [
+  "1011ae10"
+ ],
+ "menu_fep_fn_1011ba40: shim 5 vs header 6": [
+  "1011ba40"
+ ],
+ "font_moji_shape_get: shim 9 vs header 7": [
+  "1011bae0"
+ ],
+ "Font_LoadHighResTexture: shim 18 vs header 21": [
+  "1011c720"
+ ],
+ "menu_cnqframe_fn_1011c900: shim 4 vs header 5": [
+  "1011c900"
+ ],
+ "Sjis_ToJisIndex: shim 5 vs header 6": [
+  "1011c940"
+ ],
+ "Font_GetCharWidthAt: shim 5 vs header 7": [
+  "1011d990"
+ ],
+ "char_is_double_byte_lead: shim 4 vs header 5": [
+  "1011da80"
+ ],
+ "sjis_read_char: shim 5 vs header 7": [
+  "1011daa0"
+ ],
+ "menu_draw_quad: shim 28 vs header 30": [
+  "1011e980"
+ ],
+ "Cell_DrawQuadBlended: shim 16 vs header 17": [
+  "1011f300"
+ ],
+ "ShapeMng_FindShape: shim 14 vs header 15": [
+  "10120450"
+ ],
+ "Cell_TestAny2AOr36: shim 2 vs header 3": [
+  "10120be0"
+ ],
+ "FsKeyboard_is_plain_key_down: shim 4 vs header 5": [
+  "10123380"
+ ],
+ "CTkInputCtrl_fn_10123a70: shim 9 vs header 11": [
+  "10123a70"
+ ],
+ "Cursor_TestAnyB8Or38: shim 2 vs header 3": [
+  "10123df0"
+ ],
+ "input_get_action_block_flag: shim 1 vs header 2": [
+  "10123ee0"
+ ],
+ "FsKeyboard_keyboardTrgClear: shim 5 vs header 6": [
+  "10124050"
+ ],
+ "CTkMouse_OnMouseMove: shim 13 vs header 15": [
+  "10124640"
+ ],
+ "CTkMouse_CTkMouse_SetMousePoint: shim 16 vs header 18": [
+  "10124700"
+ ],
+ "CTkMouse_CTkMouse_OnLButtonDown: shim 3 vs header 5": [
+  "10124930"
+ ],
+ "CTkMouse_CTkMouse_OnRButtonDown: shim 3 vs header 5": [
+  "10124a00"
+ ],
+ "CTkMouse_RequestJumpWindow: shim 4 vs header 5": [
+  "10124b70"
+ ],
+ "NetCellFont_UpdateHoldState4: shim 13 vs header 15": [
+  "10125040"
+ ],
+ "NetCellFont_UpdateHoldState5: shim 20 vs header 23": [
+  "10125170"
+ ],
+ "CTkMouse_SetDrawStatus: shim 13 vs header 15": [
+  "101252f0"
+ ],
+ "CTkMenuMng_OnLButtonDown: shim 30 vs header 31": [
+  "10125360"
+ ],
+ "CTkMenuMng_hit_test_cursor: shim 7 vs header 8": [
+  "10125fe0"
+ ],
+ "Cursor_HasTargetHover: shim 3 vs header 4": [
+  "10126270"
+ ],
+ "CTkEventCtrl_AddData: shim 24 vs header 26": [
+  "101268f0"
+ ],
+ "CTkEventMenber_ctor: shim 5 vs header 6": [
+  "10126b60"
+ ],
+ "CTkEventMenber_StoreEventData: shim 14 vs header 15": [
+  "10126bc0"
+ ],
+ "CTkEventMenber_GetNextEventMsg: shim 24 vs header 26": [
+  "10126c60"
+ ],
+ "CTkMsgWinData_CTkMsgWinData_reinit_lines: shim 5 vs header 7": [
+  "101271c0"
+ ],
+ "NetCellFont_BuildRecord: shim 20 vs header 23": [
+  "101273c0"
+ ],
+ "ChatLog_AddMessage: shim 30 vs header 33": [
+  "10127c00"
+ ],
+ "CTkMsgWinData_EventMessageRemoveALL: shim 4 vs header 6": [
+  "10127ea0"
+ ],
+ "CTkMsgWinData_CTkMsgWinData_recreate_buffered_log: shim 21 vs header 23": [
+  "10128740"
+ ],
+ "CTkMsgWinData_fn_10128830: shim 8 vs header 9": [
+  "10128830"
+ ],
+ "CTkMsgWinData_fn_10128950: shim 20 vs header 22": [
+  "10128950"
+ ],
+ "CTkMsgWinData_fn_10128ae0: shim 20 vs header 22": [
+  "10128ae0"
+ ],
+ "CTkMsgWinData_RemoveEventFlg: shim 8 vs header 9": [
+  "10129290"
+ ],
+ "CTkMsgWinData_CTkMsgWinData_filter_line: shim 9 vs header 10": [
+  "10129980"
+ ],
+ "CTkMsgWinData_isTargetLog: shim 10 vs header 11": [
+  "101299f0"
+ ],
+ "CTkMsgWinData_CTkMsgWinData_line_passes_filter: shim 5 vs header 6": [
+  "10129b40"
+ ],
+ "CTkMsgWinData_fn_10129bb0: shim 10 vs header 12": [
+  "10129bb0"
+ ],
+ "CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo: shim 2 vs header 3": [
+  "10129c60"
+ ],
+ "CTkMsgWinData_CTkMsgWinData_AddErrMsg: shim 23 vs header 14": [
+  "10129d90"
+ ],
+ "CTkMsgWinData_CTkMsgWinData_AddMsg: shim 18 vs header 19": [
+  "10129de0"
+ ],
+ "ChatLog_AddMessage7Code37B: shim 18 vs header 19": [
+  "10129e30"
+ ],
+ "NetCellFont_InitTextLayout: shim 6 vs header 8": [
+  "1012a360"
+ ],
+ "NetCellFont_GetByte9: shim 2 vs header 3": [
+  "1012a410"
+ ],
+ "NetCellFont_SetString: shim 19 vs header 22": [
+  "1012a420"
+ ],
+ "CTkMenuMng_preload_item_data: shim 4 vs header 6": [
+  "101304d0"
+ ],
+ "CTkSpoolMsgBase_SpoolMsg: shim 23 vs header 25": [
+  "10136670"
+ ],
+ "CTkEventMsgData_ctor: shim 4 vs header 5": [
+  "10136900"
+ ],
+ "CTkSpoolMsg_EnableChatDraw: shim 9 vs header 10": [
+  "101371e0"
+ ],
+ "CTkMyRoom_fn_10144f40: shim 4 vs header 5": [
+  "10144f40"
+ ],
+ "TargetMenu_SetText: shim 7 vs header 8": [
+  "10150ce0"
+ ],
+ "CTkSocial_fn_10153ff0: shim 3 vs header 4": [
+  "10153ff0"
+ ],
+ "TargetMenu_MessageSetCtor: shim 3 vs header 4": [
+  "10154070"
+ ],
+ "TargetMenu_UpdatePendingRead: shim 5 vs header 6": [
+  "10154860"
+ ],
+ "TargetMenu_GetWordAt: shim 3 vs header 4": [
+  "101549f0"
+ ],
+ "CTkInputCtrl_FreeNotice: shim 5 vs header 6": [
+  "10157660"
+ ],
+ "TargetMenu_GetByte75: shim 2 vs header 3": [
+  "10157880"
+ ],
+ "TargetMenu_GetByte76: shim 2 vs header 3": [
+  "10157890"
+ ],
+ "TargetMenu_GetByte77: shim 2 vs header 3": [
+  "101578a0"
+ ],
+ "TargetMenu_GetWord80: shim 2 vs header 3": [
+  "101578b0"
+ ],
+ "Target_GetFlag82: shim 2 vs header 3": [
+  "101578d0"
+ ],
+ "Target_GetFlag83: shim 2 vs header 3": [
+  "101578e0"
+ ],
+ "CTkInputCtrl_Loop: shim 10 vs header 12": [
+  "101579c0"
+ ],
+ "CTkInputCtrl_SetTarget_P10CTkXiActorc: shim 16 vs header 17": [
+  "10157b40"
+ ],
+ "CTkInputCtrl_SearchTargetedAtelWork: shim 3 vs header 4": [
+  "10157d60"
+ ],
+ "CTkInputCtrl_InputModeCtrl: shim 10 vs header 13": [
+  "10157e20"
+ ],
+ "CTkInputCtrl_ExecDefaultTask: shim 12 vs header 14": [
+  "101581e0"
+ ],
+ "Target_InvokeFieldCallback: shim 19 vs header 21": [
+  "101582f0"
+ ],
+ "CTkInputCtrl_Loop_step_GetFlag82: shim 13 vs header 14": [
+  "101583f0"
+ ],
+ "CTkInputCtrl_IsLost: shim 11 vs header 12": [
+  "10158480"
+ ],
+ "CTkInputCtrl_CTkInputCtrl_ClearTargetIfHasActor: shim 5 vs header 6": [
+  "10158590"
+ ],
+ "TargetMenu_IsCommand76Or77Active: shim 3 vs header 4": [
+  "10158aa0"
+ ],
+ "CTkInputCtrl_GetMouseTarget: shim 8 vs header 4": [
+  "10158d90"
+ ],
+ "CTkInputCtrl_CancelTarget: shim 6 vs header 7": [
+  "10158ff0"
+ ],
+ "CTkInputCtrl_SetOldTarget: shim 4 vs header 5": [
+  "10159040"
+ ],
+ "CTkInputCtrl_TargetON: shim 8 vs header 9": [
+  "101590c0"
+ ],
+ "CTkInputCtrl_SendKeyEvent: shim 4 vs header 5": [
+  "10159420"
+ ],
+ "CTkInputCtrl_ResetCallBack: shim 4 vs header 5": [
+  "101594f0"
+ ],
+ "CKaTarget_IsLost: shim 4 vs header 5": [
+  "10159540"
+ ],
+ "CKaTarget_IsTargetMonster: shim 5 vs header 6": [
+  "101595d0"
+ ],
+ "CKaTarget_SetTarget: shim 6 vs header 7": [
+  "10159660"
+ ],
+ "CKaTarget_SetTargetActor: shim 5 vs header 6": [
+  "10159780"
+ ],
+ "CKaTarget_CheckTargetLength: shim 8 vs header 9": [
+  "101598c0"
+ ],
+ "CKaTarget_CheckValidTarget: shim 4 vs header 5": [
+  "10159de0"
+ ],
+ "CTkItemData_LoadItemDataNow_NOICON_shared_step: shim 7 vs header 8": [
+  "1015af60"
+ ],
+ "TargetMenu_Init: shim 4 vs header 5": [
+  "1015af80"
+ ],
+ "TargetMenu_RotateBufferOnce: shim 5 vs header 7": [
+  "1015b3c0"
+ ],
+ "CTkItemData_DrawIcon_UsssfUi: shim 15 vs header 17": [
+  "1015b970"
+ ],
+ "CTkItemData_LoadItemDataNow_NOICON: shim 12 vs header 14": [
+  "1015bc40"
+ ],
+ "TkZoneIn: shim 3 vs header 4": [
+  "1015d860"
+ ],
+ "CTkMenuMng_CTkMenuMng_AddDrawMenu: shim 13 vs header 15": [
+  "1015db10"
+ ],
+ "CTkMenuMng_CTkMenuMng_RemoveFromDrawList: shim 11 vs header 13": [
+  "1015dbd0"
+ ],
+ "CTkMenuMng_GetMenuCtrlData: shim 12 vs header 14": [
+  "1015dc10"
+ ],
+ "CTkMenuMng_fn_1015dc70: shim 8 vs header 10": [
+  "1015dc70"
+ ],
+ "CTkMenuMng_CTkMenuMng_IsNoWindow: shim 5 vs header 6": [
+  "1015dce0"
+ ],
+ "CTkMenuMng_OnKeyDown: shim 9 vs header 5": [
+  "1015dd00"
+ ],
+ "CTkMenuMng_fn_1015dd90: shim 18 vs header 19": [
+  "1015dd90"
+ ],
+ "CTkMenuMng_CTkMenuMng_dispatch_button_key: shim 8 vs header 9": [
+  "1015de50"
+ ],
+ "CTkMenuMng_GetResourceMenu: shim 12 vs header 14": [
+  "1015e030"
+ ],
+ "CTkMenuMng_CTkMenuMng_IsEnableCreateDrawMenu: shim 20 vs header 23": [
+  "1015e0f0"
+ ],
+ "CTkMenuMng_CreateDrawMenu: shim 20 vs header 22": [
+  "1015e350"
+ ],
+ "CTkMenuMng_CTkMenuMng_OpenDrawMenu: shim 20 vs header 22": [
+  "1015e530"
+ ],
+ "CTkMenuMng_CTkMenuMng_CloseDrawMenu: shim 11 vs header 13": [
+  "1015e6e0"
+ ],
+ "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac: shim 7 vs header 8": [
+  "1015e790"
+ ],
+ "CTkMenuMng_SearchCurMCD: shim 1 vs header 2": [
+  "1015e7e0"
+ ],
+ "CTkMenuMng_SetCurMCD: shim 6 vs header 7": [
+  "1015e850"
+ ],
+ "CTkMenuMng_DeleteDrawMenu: shim 11 vs header 13": [
+  "1015e8a0"
+ ],
+ "CTkMenuMng_destroy_menu_by_name: shim 4 vs header 5": [
+  "1015e910"
+ ],
+ "NpcChoiceListMenu_close: shim 1 vs header 2": [
+  "1015eb60"
+ ],
+ "CTkMenuMng_IsDrawWindow: shim 9 vs header 11": [
+  "1015ec50"
+ ],
+ "CTkMenuMng_CTkMenuMng_IsPropertyWindow: shim 7 vs header 8": [
+  "1015ecc0"
+ ],
+ "CTkMenuMng_CTkMenuMng_IsAreaWindow: shim 14 vs header 16": [
+  "1015ed10"
+ ],
+ "CTkMenuMng_GetDrawNext: shim 4 vs header 5": [
+  "1015ee00"
+ ],
+ "TargetMenu_GetNodeIfNotClosed: shim 4 vs header 5": [
+  "1015ee20"
+ ],
+ "CTkMenuMng_OnZoneChange: shim 5 vs header 6": [
+  "1015eea0"
+ ],
+ "CTkMenuMng_OnTargetLost: shim 6 vs header 7": [
+  "1015ef20"
+ ],
+ "CTkMenuMng_OnPhaseCtrl: shim 19 vs header 21": [
+  "1015ef60"
+ ],
+ "CTkMenuMng_CTkMenuMng_OnMenuSwitchCtrl: shim 21 vs header 24": [
+  "1015f3e0"
+ ],
+ "CTkMenuMng_CTkMenuMng_OnDraw: shim 21 vs header 17": [
+  "1015f6a0"
+ ],
+ "CTkMenuMng_CTkMenuMng_ChaseWindow: shim 18 vs header 20": [
+  "1015f790"
+ ],
+ "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu: shim 5 vs header 6": [
+  "1015f960"
+ ],
+ "CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec: shim 4 vs header 5": [
+  "1015f980"
+ ],
+ "TargetMenu_MenuGetLayoutWord: shim 5 vs header 6": [
+  "1015f9c0"
+ ],
+ "CTkMenuMng_CTkMenuMng_OnCalc: shim 30 vs header 31": [
+  "1015fa00"
+ ],
+ "CTkMenuMng_fn_101602f0: shim 9 vs header 11": [
+  "101602f0"
+ ],
+ "CTkMenuMng_GetHideMode: shim 2 vs header 3": [
+  "101606f0"
+ ],
+ "CTkMenuMng_CTkMenuMng_IsHideMode: shim 2 vs header 3": [
+  "10160700"
+ ],
+ "CTkDrawMessageWindow_AddLine: shim 19 vs header 20": [
+  "10162560"
+ ],
+ "GameSystems_InitializeAll: shim 17 vs header 19": [
+  "10163640"
+ ],
+ "GameSystems_wraps_ClearWords_c: shim 4 vs header 5": [
+  "101641b0"
+ ],
+ "GameSystems_wraps_ClearWords_b: shim 4 vs header 5": [
+  "10164660"
+ ],
+ "GameSystems_wraps_ClearWords_a: shim 4 vs header 5": [
+  "10164a30"
+ ],
+ "GameSystems_wraps_ClearWords: shim 4 vs header 5": [
+  "10164af0"
+ ],
+ "Frame_do_ReleaseChain: shim 6 vs header 7": [
+  "10164b80"
+ ],
+ "KO_LineCollision_PfPfiii_101693b0: shim 24 vs header 26": [
+  "101693b0"
+ ],
+ "CYyObject_fn_10170cd0: shim 19 vs header 22": [
+  "10170cd0"
+ ],
+ "KO_fn_10178a20: shim 12 vs header 13": [
+  "10178a20"
+ ],
+ "TextInputFiles_SubmitPath2F4Kind1: shim 17 vs header 10": [
+  "101c47a0"
+ ],
+ "TextInputFiles_FileMngSubmitPath2F4Kind1: shim 5 vs header 3": [
+  "101c47a0"
+ ]
+}

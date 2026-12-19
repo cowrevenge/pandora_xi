@@ -1,0 +1,45 @@
+Pass 246 measurement: the stale-shim theory REFUTED - the station emits the disagreement (0 rules shipped)
+
+Group taken: the compile/link/no-answer cohort (1,031 rows). Pass 244 priced 121 of 856 rows as a stale
+shim; tested properly, that claim did not survive, and the pass ships the NAME of the real defect instead.
+
+I wrote the rule (build/shimfresh246_lib.py + build/patch_shimfresh246.py): in tools/judge_native.assemble(),
+where a shim's by-name call disagrees with the callee's current header, regenerate the shim from the
+station - and only if the station still produces the SAME unit text, because the unit is what is under
+proof and the shim only marshals. PNX_SHIMFRESH246 switch, machine rows skipped, atomic writes, every
+failure path returns (False, reason). Then gated it (build/control_shimfresh246.py) against a PRIVATE copy
+of build/judge_src, because the rule writes shims and twelve workers read them.
+
+arm1 found the population: 389 of 1,031 rows hold a shim the shipping detector calls stale. arm2 then
+rewrote 0 of 25 - all declined 'unit text also moved (release path owns it)', a legitimate decline that
+left the rewrite branch NEVER EXECUTED: a CONTROL PASS on an empty sample, the failure mode this project has
+hit five times. So arm2b forced it by installing the station's own render as the unit.
+
+THE REFUTATION, from the forced arm: with the station's current render in place, the freshly generated shim
+STILL disagrees - `d3d_present: shim hands 12, header declares 14`,
+`AppMainLoop_AppendWithSpace: shim hands 22, ...`. 0 of 4 forced cases rewrote, so the control returned FAIL
+and the rule was REVERTED (git status proves the station is back to the committed state; the revert left no
+diff in tools/).
+
+THE VALUE OF THE PASS is what build/shimcell246.py then named. For d3d_present the header declares
+(pnx_entry, self, in_eax, in_ecx, in_edi, in_edx, in_esi, machine_edi, machine_edx, machine_esi,
+ *out_eax, *out_edi, *out_edx, *out_esi) = 14 parameters, while the shim calls
+(pnx_entry, self, in_edi, in_edx, in_esi, machine_edi, machine_esi,
+ &out_eax_v, &out_ecx_v, &out_edi_v, &out_edx_v, &out_esi_v) = 12.
+It OMITS in_eax and machine_edx and PASSES an out_ecx the header does not declare: the shim's register
+vocabulary and build_signature's disagree - the same class as pass 141, where `declared` counted the harness
+pnx_entry param and `_plain94` filtered it out and every bridge to a block-entry target died on bookkeeping.
+The next rule is therefore a STATION rule: build the by-name call from the callee's DECLARED parameter list
+and list a site that cannot be satisfied rather than emit a short call. Population 389 rows, named.
+
+One trap the control sprang on itself, recorded so it is not repeated: arm2b set JN.NATIVE intending to write
+a scratch copy, but judge_native.native_files_for() resolves through the REGISTRY and ROOT, so four REAL
+installed units were overwritten with an unproven render (10001e70, 10001f40, 10002d80, 100035b0).
+build/undo246.py restored all four to HEAD and printed each restore and the count left dirty (0). An
+override you did not verify is a write you did not control.
+
+Board (finished before this commit): 100.0% native, 3,158 gold of 10,769 judged (29.3%), 3,096
+control-trusted; x64 DLL LINKED (32,390 objects), x64 errors 0, x86 errors 0, pointer-width 0; WALL 7
+groups. The GCALL drain keeps running; its cohort now fails for its own reasons (fail/fault 3,048,
+fail/eax 414, fail/edx 191, fail/callee-saved register 190), which is what the brief predicted and what the
+next passes work.
