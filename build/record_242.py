@@ -16,7 +16,9 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from record_pass_82 import board_from_readme                       # noqa: E402
 
 
-def load_json_retry(path, tries=6, wait=4):
+def load_json_retry(path, default=None, tries=6, wait=4):
+    # the pass-242 caller passed a DEFAULT as the second positional and it landed on `tries`, so
+    # range(dict) raised TypeError. Defaults are named, not positional, when they can be dicts.
     last = None
     for _i in range(tries):
         try:
@@ -28,6 +30,8 @@ def load_json_retry(path, tries=6, wait=4):
         txt = open(path, encoding='utf-8').read()
         return json.loads(txt[:txt.rfind('}') + 1] + '}')
     except Exception:                                               # noqa: BLE002
+        if default is not None:
+            return default
         raise last
 
 
