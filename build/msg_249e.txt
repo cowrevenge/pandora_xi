@@ -1,0 +1,29 @@
+Pass 249 wall + worklog + instruments: the door cells had two fixes and no gold
+
+notes/WALL.md gains 'GROUP: raw | call args and raw | call count (the pnx_gcall door cells) - WALLED at
+pass 249'. Both cells got both fixes and neither produced gold: pass 248's door stopped double-counting the
+pushes the vendor bridge does itself (PNX_GCALL_TIGHT248, measured 0x100 apart to 0x10 apart to the
+call-args mismatch gone, 1 of 3 rows off the class, 0 gold), and pass 249's frame-base-as-a-value rule fires
+on all 8 reachable rows and moves 6 of them out of the class with 0 gold either way. That is two fixes in a
+row under 20 gold, so the wall rule applies.
+
+The section also records the number that refutes the label as a mechanism: of the 244 rows the board puts in
+these cells, 197 lay no frame at all, so no frame-base rule can reach them, and 24 are blocked by the caller
+guard. Pass 248's claim that the three cells shared one root cause was my own over-generalisation from one
+row and is corrected in the worklog. Reopen conditions named: relax installed_callers_197 the way
+PNX_ARGWORD does and release with callers carried to a fixed point (only after the reachable rows show a
+reason that turns gold); retaddr for pnx_gcall is still unpriced but is NOT what fails these cells; and any
+new attempt must start from the RAW harness line of the smallest row, not from the cell label.
+
+docs/WORKLOG.md gains the pass-249 continuation inside its own section (build/append248.py, SEC=249, so no
+duplicate block), including the two-sided table and the choice written down: keep PNX_SP0_AS_VALUE in the
+tree default OFF rather than delete it.
+
+Instruments committed for reuse, not rewrite: build/patch_sp0argv249b.py, build/sp0smoke249b.py (artefact
+level - it saved a whole judge run), build/sp0why249b.py (asks the guard why it declined; it is how I found
+that 10018140, the row that motivated the rule, is one of the caller-guarded 24 and can never be a test
+case), build/wall249.py (asserts the heading count and that both cells appear in what it wrote),
+build/nobody247c.py (asks the shipping rule what it says about rows that have a shim but no unit).
+
+Standing number for the record: 100.0 per cent native, drain live at 12 workers (it moved gold 3,223 to
+3,243 while these passes ran, so the gain is booked to the drain, not to a rule).

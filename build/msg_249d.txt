@@ -1,0 +1,27 @@
+Pass 249 second hunk: the shim's by-name call must hand the frame-base value it marshals
+
+build_signature() declares the unit's parameters AND writes the shim's marshalling statements, but the
+shim's CALL is assembled separately on the pass-202 (name, expression) pairs path. Pass 249 added
+uint32_t pnx_sp0_src to the first two and never told the third, so the 8 admissible rows declared and used
+a parameter the call did not hand: compile:C2198, too few arguments, booked as nocompile.
+
+build/patch_sp0argv249b.py appends the pair under the same sp0_as_value[0] guard, with the value being the
+local the marshalling already declared in the shim (const uint32_t pnx_sp0_src = g->esp;). No second source
+of esp; the shim still only marshals. PNX_SP0_AS_VALUE stays default OFF, so no unit text in the tree moved.
+
+A side effect that matters: before this hunk len(_keys202) != len(_decl202) on every rule row, so
+PNX_SHIMORDER202 was being silently SKIPPED there and the call also kept the generator order. Adding the
+pair restores equal lengths, so rule rows are ordered by the declaration like every other row. Measured by
+build/sp0smoke249b.py on 10008020: header declares 25 parameters, the shim calls with 25 including
+pnx_sp0_src, unit uses pnx_sp0_src and lays no pnx_frame.
+
+Two-sided judgement of all 8 rows (build/sp0test249.py, one row per judge_x86 call, private PNX_X86_TAG so
+the live drain is untouched, rows plus generated headers plus the registry restored from HEAD): rule FIRED
+8 of 8, GOLD LOST 0, GOLD GAINED 0. Six rows leave the class they were blamed in (call args / call count to
+memory or callee-saved register), two stay. So the rule completes a proven infidelity removal and is not a
+gold lever; the group is filed in notes/WALL.md with three named reopen conditions, and the rule stays in
+the tree gated because a switch that restores the old behaviour word for word makes the reopen a one-line
+experiment.
+
+Also fixes my own probe, which had reported a working rule as broken: the arity check took the first
+identifier the shim mentions (cow_fn_<entry>, a definition) instead of the unit's registry name.
