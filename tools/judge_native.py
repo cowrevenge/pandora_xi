@@ -334,6 +334,8 @@ MACHINE_PUBLISH239 = (os.environ.get('PNX_MACHINE_PUBLISH239') or '1').strip().l
     '1', 'on', 'yes', 'true')
 MACHINE_HDR237 = os.path.join(NATIVE, 'include', 'pnx_mach.h')
 MACHINE_JUDGE237 = os.path.join(ROOT, 'runtime', 'pnx_mach_judge.c')
+GCALL_JUDGE = os.path.join(ROOT, 'runtime', 'pnx_gcall_judge.c')
+GCALL_ON = (os.environ.get('PNX_GCALL') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
 _MREG237 = {'r': None}
 
 
@@ -1153,6 +1155,17 @@ def judge_x86(entries):
                 _extras = list(_extras) + [_mj237]
         except OSError as exc237:
             print('  machine runtime copy failed: %r' % exc237, flush=True)
+    if GCALL_ON and os.path.isfile(GCALL_JUDGE):
+        # GCALL PASS: pnx_gcall (the guest's own call door for a non-native code address) is defined by
+        # runtime/pnx_gcall_judge.c on the row's Guest. Linked into every 32-bit run: a unit that names it
+        # links LNK2019 without it, and a unit that does not name it never references it.
+        _gc = os.path.join(TREE, 'pnx_gcall_judge.c')
+        try:
+            shutil.copyfile(GCALL_JUDGE, _gc)
+            if _gc not in _extras:
+                _extras = list(_extras) + [_gc]
+        except OSError as exc_gc:
+            print('  pnx_gcall runtime copy failed: %r' % exc_gc, flush=True)
     os.environ['COW_LIFT_EXTRA_SRCS'] = extra_srcs_env(_extras)
     os.environ['COW_LIFT_SRC'] = TREE
     _x220_tag, _x220_build = x86_scratch_220()

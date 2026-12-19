@@ -806,6 +806,130 @@ def star_declared_names(text):
     return out
 
 
+# GCALL PASS: a call to a code address this generator has NOT made native used to be emitted as a raw cast,
+# `((uint32_t (*)(...))(uintptr_t)0x10xxxxxxu)(args)`, which jumps into the mapped image as if it were host
+# code. Measured on main f47cedace: 994 judged rows make such a call and 0 are gold (68% fault), 1,936 more reach
+# one through a callee and 4 are gold, while rows with no raw call anywhere below them are 42% gold. The guest
+# did not jump into the bytes either - side A calls through cow_bridge_indirect -> rt_call_indirect, which runs
+# the translation at that address (or the harness answers it). pnx_gcall(target, mask, eax, ecx, edx, n, ...) is
+# that same door: runtime/pnx_gcall_judge.c in the 32-bit judge (the shim hands it the row's Guest), and
+# runtime/pnx_gcall.c in the standalone DLL (a dispatch hook the loader/machine tier fills). The register
+# values the guest put in eax/ecx/edx now TRAVEL (mask bits) instead of being dropped, and a tail jump runs
+# the callee on this unit's own entry frame (PNX_GCALL_TAIL), which is where the guest's jmp ran it.
+# PNX_GCALL=0 restores the raw casts exactly.
+GCALL = (os.environ.get('PNX_GCALL') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_GC_MASK = {'eax': 1, 'ecx': 2, 'edx': 4}
+_GC_TAIL = 8
+_GC_RUNTIME = 16
+
+
+def _gc_word(v):
+    v = (v or '').strip()
+    if re.fullmatch(r'(?:0[xX][0-9a-fA-F]+|\d+)[uU]?', v):
+        return v if v[-1:] in 'uU' else v + 'u'
+    return '(uint32_t)(uintptr_t)(%s)' % v
+
+
+def gcall_text(target, args, regs=None, tail=False, void=False):
+    """The pnx_gcall spelling of a call to a non-native code address (see GCALL above)."""
+    regs = regs or {}
+    mask = 0
+    vals = {'eax': '0u', 'ecx': '0u', 'edx': '0u'}
+    for r, v in regs.items():
+        if r in _GC_MASK and v is not None and str(v).strip():
+            mask |= _GC_MASK[r]
+            vals[r] = _gc_word(v)
+    if tail:
+        mask |= _GC_TAIL
+    t = target.strip()
+    if not re.fullmatch(r'0x[0-9a-fA-F]+u', t):
+        # a COMPUTED target (a vtable slot, a function-pointer word) is already a RUNTIME code address: the
+        # word the guest loaded. Only a literal is a static VA that needs the relocation delta (COW_IMG).
+        t = '(uint32_t)(uintptr_t)(%s)' % t
+        mask |= _GC_RUNTIME
+    parts = [t, '0x%xu' % mask, vals['eax'], vals['ecx'], vals['edx'], '%du' % len(args)]
+    parts += [_gc_word(a) for a in args]
+    call = 'pnx_gcall(%s)' % ', '.join(parts)
+    return '((void)%s)' % call if void else call
+
+
+def _split_top(txt):
+    out, depth, cur = [], 0, ''
+    for ch in txt:
+        if ch in '([{':
+            depth += 1
+        elif ch in ')]}':
+            depth -= 1
+        if ch == ',' and depth == 0:
+            out.append(cur)
+            cur = ''
+        else:
+            cur += ch
+    if cur.strip():
+        out.append(cur)
+    return [x.strip() for x in out]
+
+
+_GC_RAW = re.compile(r'\(\((uint32_t|void) \(\*\)\(([^()]*)\)\)\(uintptr_t\)')
+
+
+def gcall_rewrite(body):
+    """Every raw cast call left in a finished body becomes pnx_gcall (no register values known at this point)."""
+    if not GCALL:
+        return body, 0
+    n = 0
+    pos = 0
+    while True:
+        m = _GC_RAW.search(body, pos)
+        if not m:
+            break
+        i = m.end()
+        # target: a literal `0x...u)` or a parenthesised expression `(expr))`
+        mt = re.match(r'(0x[0-9a-fA-F]+u|[A-Za-z_]\w*)\)', body[i:])
+        if mt:
+            tgt, j = mt.group(1), i + mt.end()
+        elif body[i:i + 1] == '(':
+            d, k = 0, i
+            while k < len(body):
+                if body[k] == '(':
+                    d += 1
+                elif body[k] == ')':
+                    d -= 1
+                    if d == 0:
+                        break
+                k += 1
+            if k >= len(body) or body[k + 1:k + 2] != ')':
+                pos = i
+                continue
+            tgt, j = body[i + 1:k], k + 2
+        else:
+            pos = i
+            continue
+        if body[j:j + 1] != '(':
+            pos = i
+            continue
+        d, k = 0, j
+        while k < len(body):
+            if body[k] == '(':
+                d += 1
+            elif body[k] == ')':
+                d -= 1
+                if d == 0:
+                    break
+            k += 1
+        if k >= len(body):
+            pos = i
+            continue
+        args = _split_top(body[j + 1:k])
+        if args == ['void'] or args == ['']:
+            args = []
+        new = gcall_text(tgt, args, void=(m.group(1) == 'void'))
+        body = body[:m.start()] + new + body[k + 1:]
+        pos = m.start() + len(new)
+        n += 1
+    return body, n
+
+
 def raw_helper_plan(helper, vals):
     """Split a register-helper call to a non-native constant address into (stack args, dropped values).
 
@@ -7173,6 +7297,24 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        'no argument needed a crossing'))
                 _rcall = '((uint32_t (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
                     _proto, tgt, ', '.join(_xargs))
+                if GCALL:
+                    # GCALL PASS: the values the helper put in registers travel instead of being dropped
+                    if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
+                        _gr = {'ecx': _dropped[0]}
+                    elif helper == 'cow_fastcall':
+                        _gr = {'ecx': _dropped[0], 'edx': _dropped[1]}
+                    elif helper == 'cow_call_regs':
+                        _gr = {'eax': _dropped[0], 'ecx': _dropped[1], 'edx': _dropped[2]}
+                    elif helper == 'cow_tailcall':
+                        _gr = {'eax': _explicit[0], 'ecx': _explicit[1], 'edx': _explicit[2]}
+                    else:
+                        _gr = {}
+                    _is_t = helper == 'cow_tailcall'
+                    _rcall = gcall_text('0x%08xu' % tgt, [] if _is_t else _explicit, _gr, tail=_is_t)
+                    hazards.append('0x%x: %s to a non-native address goes through pnx_gcall (the door side A '
+                                   'uses: cow_bridge_indirect -> rt_call_indirect), register values %s travel'
+                                   '%s' % (tgt, helper, ', '.join(sorted(_gr)) or 'none',
+                                           ', run on this unit\'s own entry frame (tail jump)' if _is_t else ''))
                 if helper == 'cow_tailcall':
                     # a jmp, not a call: the callee ran on the caller's return address and returned for
                     # us, so the native form is a return - and only where a return is legal C. The two
@@ -7188,6 +7330,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                         if ret_kind == 'void':
                             _rin = '((void (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
                                 _proto, tgt, ', '.join(_xargs))
+                            if GCALL:
+                                _rin = '((void)%s)' % _rcall
                         hazards.append('0x%x: tail call to an address this generator has not made '
                                        'native, already the operand of the unit\'s own return, so the '
                                        'native form is just the raw call%s'
@@ -8135,6 +8279,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        (' (%s)' % ', '.join(_bslots)[:120]) if _bslots else '',
                        (', and %d argument(s) crossed from a typed pointer to the integer this prototype states'
                         % _bcross) if _bcross else ''))
+                if GCALL:
+                    _bgr = dict(zip(('ecx', 'edx', 'eax'), _bslots)) if len(_bslots) == 3 else {}
+                    hazards.append('0x%x: bridge to a non-native address goes through pnx_gcall with the '
+                                   'register slots %s' % (tgt, ', '.join(sorted(_bgr)) or 'not carried'))
+                    return gcall_text('0x%08xu' % tgt, _bargs, _bgr)
                 return '((uint32_t (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
                     _bproto, tgt, ', '.join(_bx))
             problems.append('bridge target 0x%x not native yet' % tgt)
@@ -9674,6 +9823,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return new, count[0]
 
     native_body, _n_cross = _cross_raw_addr_args(native_body, ', '.join(args))
+    native_body, _n_gc = gcall_rewrite(native_body)
+    if _n_gc:
+        hazards_frame.append('GCALL PASS: %d call(s) through a constant or computed code address that is not a '
+                             'native unit now go through pnx_gcall (the guest\'s own call door) instead of '
+                             'jumping into the mapped image; register values were not known at these sites'
+                             % _n_gc)
     if _n_cross:
         hazards_frame.append('crosses %d argument(s) of a raw-address call to an integer (the callee is '
                              'original code and the prototype this generator wrote for it is all-uint32_t, '
@@ -10076,10 +10231,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
 
     # include the .c, not just the .h: the prover's build compiles ONE TU per entry
     # (cow_<e>.c), so a sibling .c would never be linked (LNK2019 on our own function).
+    if GCALL and 'pnx_gcall(' in (native_body or ''):
+        # GCALL PASS: pnx_gcall needs the row's Guest (runtime/pnx_gcall_judge.c); save and restore so a
+        # nested shim reached through rt_call_indirect hands back the outer one
+        call = ('    Guest *const pnx_gcall_prev = pnx_gcall_guest;\n    pnx_gcall_guest = g;\n' + call
+                + '    pnx_gcall_guest = pnx_gcall_prev;\n')
     shim = ('/* generated shim: Guest marshalling + the vendor adapter, around our native body */\n'
             '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "%s.c"\n\n'
-            '%s%s %s(%s)\n{\n%s\n%s%s}\n\n%s\n'
-            % (stem, seam_block, shim_ret, orig_fn, shim_sig, '\n'.join(marsh), call, tail + shim_tail,
+            '%s%s%s %s(%s)\n{\n%s\n%s%s}\n\n%s\n'
+            % (stem, seam_block,
+               ('extern Guest *pnx_gcall_guest;\n' if (GCALL and 'pnx_gcall(' in (native_body or '')) else ''),
+               shim_ret, orig_fn, shim_sig, '\n'.join(marsh), call, tail + shim_tail,
                adapter))
     sig = {'name': fname, 'header': '%s.h' % stem, 'self': bool(self_var),
            'untyped_self': bool(untyped_self), 'typed_class': bool(cls_name),

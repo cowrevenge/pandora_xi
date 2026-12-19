@@ -115,7 +115,9 @@ def compile_unit(path, arch, extra=None):
     return ('ok' if p.returncode == 0 else 'fail'), errs, warns
 
 
-SUPPORT = [os.path.join(ROOT, 'runtime', 'xi_image.c')]
+SUPPORT = [os.path.join(ROOT, 'runtime', 'xi_image.c'),
+           # GCALL PASS: pnx_gcall for the standalone DLL (the judge links runtime/pnx_gcall_judge.c)
+           os.path.join(ROOT, 'runtime', 'pnx_gcall.c')]
 
 
 def support_objs(arch):

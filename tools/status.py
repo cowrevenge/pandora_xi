@@ -439,7 +439,9 @@ def measure(build=True, archs=('x64', 'x86')):
 # PASS 208: the board must recount EVERYTHING from the tree this run. These patterns define the counts the
 # goal asks for, kept beside the code so a reader can check a printed number against what produced it.
 RAW_SITE185 = re.compile(r'\(\(uint32_t\s*\(\s*\*\s*\)\s*\([^)]*\)\)\s*\(uintptr_t\)\s*'
-                         r'(0x[0-9a-fA-F]{4,16})u?\s*\)\s*\(')
+                         r'(0x[0-9a-fA-F]{4,16})u?\s*\)\s*\('
+                         # GCALL PASS: a call through pnx_gcall is still a call NOT made by name; it counts here
+                         r'|\bpnx_gcall\(\s*(0x[0-9a-fA-F]{4,16})u?\s*,')
 FRAME185 = re.compile(r'\bpnx_frame\b')
 X87_185 = re.compile(r'\bxi_f\w+\s*\(|\bfr_cw\b|\bcow_f2bits\b|\bx87_\w+\s*\(|\bpnx_st\b|\bpnx_top\b')
 CALL_INCLUDE185 = re.compile(r'#include\s+"[^"]*_[0-9a-f]{8}\.h"')
@@ -499,7 +501,7 @@ def fresh_board_numbers(units):
             hits = RAW_SITE185.findall(text)
             if hits:
                 raw_sites += len(hits)
-                target_set.update(hits)          # one global set: summing per-unit sets is not 'distinct'
+                target_set.update((h if isinstance(h, str) else (h[0] or h[1])) for h in hits)  # one global set
                 raw_units.add(e)
             fx = FIXED_ACCESS185.findall(text)
             if fx:

@@ -61,6 +61,14 @@ extern uint32_t rt_reloc_delta;
    rightly refuses. */
 #define XI_PTRP(type, ptr) ((type)(uintptr_t)(ptr))
 #define XI_CAST(type, guest_addr) XI_PTR(type, guest_addr)
+/* GCALL PASS: a call to a code address that is not a native unit goes through the guest's own call door, never by
+   jumping into the mapped image. target is the static VA, mask says which of eax/ecx/edx carry a value
+   (1/2/4), 8 runs the callee on the caller's entry frame (a tail jump), 16 says target is a runtime address
+   the guest loaded (vtable slot, function pointer) rather than a static VA, n words follow. Defined by
+   runtime/pnx_gcall_judge.c in the 32-bit judge and by runtime/pnx_gcall.c in the standalone DLL. */
+#define PNX_GCALL_TAIL 8u
+uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx, unsigned n, ...);
+
 #define XI_GLOBAL(type, guest_addr) \
     (*(volatile type *)(XI_BASE + (uintptr_t)(uint32_t)(guest_addr)))
 
