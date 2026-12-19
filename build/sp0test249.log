@@ -1,0 +1,164 @@
+testing 8 admissible rows: ['10008020', '10017f10', '1007d9c0', '100f6230', '100f6340', '100f63c0', '10132f60', '1015e090']
+  tree: 1 entries, 10 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (323s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 325s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10008020  10 mismatch(es), first at state 6 (memory) fault 0/0 @# #/# x1 stack store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=0
+  x86 verdicts: {'fail': 1}
+10008020 fired=True buffer_gone=True stored=error/link_error -> fail/memory
+  tree: 1 entries, 24 files
+  link_closure: registry candidates: 21503
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (4s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 7s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x10017f10  10 mismatch(es), first at state 1 (memory) fault 0/0 @# #/# x2 stack store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=8
+  x86 verdicts: {'fail': 1}
+10017f10 fired=True buffer_gone=True stored=fail/call args -> fail/memory
+  tree: 1 entries, 250 files
+  link_closure: registry candidates: 21498
+  link_closure: +7 unit(s) the call graph needs and the compile list lacked
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  call args                            1
+
+one example per pattern:
+  call args                    0x1007d9c0  10 mismatch(es), first at state 1 (call args) fault 0/0 @# #/# x2 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=1 
+  x86 verdicts: {'fail': 1}
+1007d9c0 fired=True buffer_gone=True stored=fail/call args -> fail/call args
+  stubs 100f6230: 1 callee(s) kept their real body (original reads g->eax,edx which the signature does not suppl)
+  tree: 1 entries, 16 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x100f6230  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x1 stack store=missing A:1/# B:0/# reg=- #/# esp=#/# clean=0
+  x86 verdicts: {'fail': 1}
+100f6230 fired=True buffer_gone=True stored=fail/call count -> fail/memory
+  stubs 100f6340: 1 callee(s) kept their real body (original reads g->eax,edx which the signature does not suppl)
+  tree: 1 entries, 16 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  memory                               1
+
+one example per pattern:
+  memory                       0x100f6340  10 mismatch(es), first at state 0 (memory) fault 0/0 @# #/# x1 stack store=missing A:1/# B:0/# reg=- #/# esp=#/# clean=0
+  x86 verdicts: {'fail': 1}
+100f6340 fired=True buffer_gone=True stored=fail/call count -> fail/memory
+  stubs 100f63c0: 1 callee(s) kept their real body (original reads g->ecx,edx which the signature does not suppl)
+  tree: 1 entries, 16 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (2s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  call count                           1
+
+one example per pattern:
+  call count                   0x100f63c0  10 mismatch(es), first at state 0 (call count) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=7
+  x86 verdicts: {'fail': 1}
+100f63c0 fired=True buffer_gone=True stored=fail/call count -> fail/call count
+  tree: 1 entries, 138 files
+  link_closure: registry candidates: 21497
+  link_closure: +51 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 36 admitted source(s) into the tree
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (6s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 8s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  callee-saved register                1
+
+one example per pattern:
+  callee-saved register        0x10132f60  10 mismatch(es), first at state 1 (callee-saved register) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=ebp #/# es
+  x86 verdicts: {'fail': 1}
+10132f60 fired=True buffer_gone=True stored=fail/call args -> fail/callee-saved reg
+  tree: 1 entries, 14 files
+  link_closure: registry candidates: 21503
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk sp0t249c000: 0/1 pass  (3s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 10s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  call count                           1
+
+one example per pattern:
+  call count                   0x1015e090  10 mismatch(es), first at state 0 (call count) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=4
+  x86 verdicts: {'fail': 1}
+1015e090 fired=True buffer_gone=True stored=fail/call count -> fail/call count
+
+rule FIRED on 8 of 8 rows
+newly gold: 0     gold LOST: 0
+src/native dirty after restore: 'M src/native/free/CTkEquip_OnDrawPrimitive_10132f60.c\n M src/native/free/CTkEquip_OnDrawPrimitive_10132f60.h\n M src/native/free/FFMsg_MsgOperation__PMsg_GetPolInfo_100f63c0.c\n M src/native/free/FFMsg_MsgOperation__PMsg_GetPolInfo_100f63c0.h\n M src/native/free/FFMsg_MsgOperation__PMsg_ScanRecvMessageFile_100f6230.c\n M src/native/free/FFMsg_MsgOperation__PMsg_ScanRecvMessageFile_100f6230.h\n M src/native/free/FFMsg_MsgOperation__PMsg_ScanSendMessageFile_100f6340.c\n M src/native/free/FFMsg_MsgOperation__PMsg_ScanSendMessageFile_100f6340.h\n M src/native/free/TkCheckExecluseArea_1015e090.c\n M src/native/free/TkCheckExecluseArea_1015e090.h\n M src/native/free/XiErrDisposeReboot_show_error_message_box_10017f10.c\n M src/native/free/XiErrDisposeReboot_show_error_message_box_10017f10.h\n M src/native/free/cmd_partyrequestcmd_1007d9c0.c\n M src/native/free/cmd_partyrequestcmd_1007d9c0.h\n M src/native/free/ime_identify_installed_version_10008020.c\n M src/native/free/ime_identify_installed_version_10008020.h'
+wrote D:\Projects\Working\cowrevenge\pandora_xi\build\sp0test249.json

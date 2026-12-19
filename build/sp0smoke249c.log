@@ -1,0 +1,29 @@
+row 10008020 unit src/native/free/ime_identify_installed_version_10008020.c
+re-shipping 1 entries
+10008020: cls=free                 tells=[] x64=ok x86=ok include-ok=True -> RESHIP
+  1 changed signature(s) -> 1 caller row(s) queued
+
+--- caller round 1: 1 installed caller rows must follow the new signatures ---
+10008020: cls=free                 tells=[] x64=ok x86=ok include-ok=True -> RESHIP
+
+HAZARDS.csv kept 526239, wrote 112 fresh rows
+
+reshipped 2 (of 1 asked, 2 rounds)
+kept old / listed 0 []
+
+
+--- unit uses pnx_sp0_src: True ; pnx_frame gone: True
+--- header declares pnx_sp0_src: True
+--- shim declares the seed: True
+
+=== shim text (call lines) ===
+   void cow_fn_10008020(Guest* g)
+   ime_identify_installed_version(pnx_entry, self, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, machine_ebx, machine_edi, machine_esi, pnx_sp0_src, &out_eax_v, &out_ebp_v, &out_ebx_v, &out_ecx_v, &out_edi_v, &out_edx_v, &out_esi_v);
+   void cow_adapter_10008020(Guest* g)
+   const uint32_t sp0 = COW_ENTRY_SP0(g);
+   cow_fn_10008020(g);
+
+=== KNOWN ANSWERS ===
+header cow_fn_10008020 declares 25 args ; shim calls it with 1 args
+VERDICT: STILL BROKEN
+restored; src/native + registry dirty: ''

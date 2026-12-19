@@ -1,12 +1,12 @@
 {
  "10008020": {
   "stored": [
-   "fail",
-   "call args"
+   "error",
+   "link_error"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "memory"
   ],
   "rule_fired": true,
   "buffer_gone": true
@@ -17,8 +17,8 @@
    "call args"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "memory"
   ],
   "rule_fired": true,
   "buffer_gone": true
@@ -29,8 +29,8 @@
    "call args"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "call args"
   ],
   "rule_fired": true,
   "buffer_gone": true
@@ -41,8 +41,8 @@
    "call count"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "memory"
   ],
   "rule_fired": true,
   "buffer_gone": true
@@ -53,8 +53,8 @@
    "call count"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "memory"
   ],
   "rule_fired": true,
   "buffer_gone": true
@@ -65,8 +65,8 @@
    "call count"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "call count"
   ],
   "rule_fired": true,
   "buffer_gone": true
@@ -77,8 +77,8 @@
    "call args"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "callee-saved register"
   ],
   "rule_fired": true,
   "buffer_gone": true
@@ -89,8 +89,8 @@
    "call count"
   ],
   "after": [
-   "nocompile",
-   "compile:C2198"
+   "fail",
+   "call count"
   ],
   "rule_fired": true,
   "buffer_gone": true

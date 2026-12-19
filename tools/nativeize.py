@@ -10033,6 +10033,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         _pairs202.append((_n202, _n202))
     for _v202, _r202 in sorted(in_regs.items()):
         _pairs202.append((_v202, _v202))
+    if sp0_as_value[0]:
+        # PASS 249 second hunk: build_signature() declared the frame base as a parameter and
+        # marshalled the seed above; the by-name call has to HAND it or the unit compiles short
+        # one argument (8 of 8 rule rows died compile:C2198 before this line existed). The value
+        # is the local the marshalling already declared in the shim - no new source of esp.
+        _pairs202.append(('pnx_sp0_src', 'pnx_sp0_src'))
     for _r202 in outs:
         _pairs202.append(('out_%s' % _r202, '&out_%s_v' % _r202))
     if x87_state:
