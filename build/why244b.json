@@ -1,0 +1,183 @@
+{
+ "rows": {
+  "100013a0": {
+   "blocks": null,
+   "class": "nocompile/compile_blocked",
+   "clean": null,
+   "logs": [
+    {
+     "errors": [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(33): error C2198: 'uint32_t KaHelpMes_SetHelpMes(unsigned char *,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *)': too few arguments for call",
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(66): error C2197: 'void CTkHelp_SetHelpString(uint32_t,uint32_t,uint32_t)': too many arguments for call",
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(66): error C2197: 'void CTkHelp_SetHelpString(uint32_t,uint32_t,uint32_t)': too many arguments for call"
+     ],
+     "file": "extra_obj\\216087cfc7a0.tmp\\cow_1013a320.log"
+    }
+   ],
+   "tier": "nocompile",
+   "why": "compile_blocked"
+  },
+  "100013c0": {
+   "blocks": null,
+   "class": "nocompile/compile_blocked",
+   "clean": null,
+   "logs": [
+    {
+     "errors": [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(33): error C2198: 'uint32_t KaHelpMes_SetHelpMes(unsigned char *,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *)': too few arguments for call",
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(66): error C2197: 'void CTkHelp_SetHelpString(uint32_t,uint32_t,uint32_t)': too many arguments for call",
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(66): error C2197: 'void CTkHelp_SetHelpString(uint32_t,uint32_t,uint32_t)': too many arguments for call"
+     ],
+     "file": "extra_obj\\216087cfc7a0.tmp\\cow_1013a320.log"
+    }
+   ],
+   "tier": "nocompile",
+   "why": "compile_blocked"
+  },
+  "10001b50": {
+   "blocks": null,
+   "class": "nocompile/compile_blocked",
+   "clean": null,
+   "logs": [
+    {
+     "errors": [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_10074a10.c(20): error C2198: 'uint32_t CMoTaskMng_InsertAfterCursor(unsigned char *,uint32_t,uint32_t,uint32_t,uint32_t *)': too few arguments for call"
+     ],
+     "file": "extra_obj\\02c9d6d04687.tmp\\cow_10074a10.log"
+    },
+    {
+     "errors": [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(33): error C2198: 'uint32_t KaHelpMes_SetHelpMes(unsigned char *,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *)': too few arguments for call",
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(66): error C2197: 'void CTkHelp_SetHelpString(uint32_t,uint32_t,uint32_t)': too many arguments for call",
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(66): error C2197: 'void CTkHelp_SetHelpString(uint32_t,uint32_t,uint32_t)': too many arguments for call"
+     ],
+     "file": "extra_obj\\216087cfc7a0.tmp\\cow_1013a320.log"
+    }
+   ],
+   "tier": "nocompile",
+   "why": "compile_blocked"
+  },
+  "10002480": {
+   "blocks": "0/41",
+   "class": "error/link_error",
+   "clean": 0,
+   "logs": [],
+   "tier": "fail",
+   "why": "fault"
+  },
+  "10002b20": {
+   "blocks": "0/43",
+   "class": "error/link_error",
+   "clean": 0,
+   "logs": [],
+   "tier": "fail",
+   "why": "fault"
+  },
+  "10002bc0": {
+   "blocks": null,
+   "class": "error/link_error",
+   "clean": null,
+   "logs": [],
+   "tier": "error",
+   "why": "no_row_output"
+  },
+  "10009d20": {
+   "blocks": null,
+   "class": "error/no_row_output",
+   "clean": null,
+   "logs": [],
+   "tier": "error",
+   "why": "no_row_output"
+  },
+  "1000ad70": {
+   "blocks": null,
+   "class": "error/no_row_output",
+   "clean": null,
+   "logs": [],
+   "tier": "error",
+   "why": "no_row_output"
+  },
+  "1000b1b0": {
+   "blocks": null,
+   "class": "error/no_row_output",
+   "clean": null,
+   "logs": [],
+   "tier": "error",
+   "why": "no_row_output"
+  },
+  "10109fe0": {
+   "blocks": "27/38",
+   "class": "error/no_adapter",
+   "clean": 15,
+   "logs": [
+    {
+     "errors": [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_10074a10.c(20): error C2198: 'uint32_t CMoTaskMng_InsertAfterCursor(unsigned char *,uint32_t,uint32_t,uint32_t,uint32_t *)': too few arguments for call"
+     ],
+     "file": "extra_obj\\02c9d6d04687.tmp\\cow_10074a10.log"
+    }
+   ],
+   "tier": "fail",
+   "why": "memory"
+  },
+  "10110e30": {
+   "blocks": "46/46",
+   "class": "error/no_adapter",
+   "clean": 69,
+   "logs": [],
+   "tier": "fail",
+   "why": "memory"
+  },
+  "101130c0": {
+   "blocks": "4/4",
+   "class": "error/no_adapter",
+   "clean": 100,
+   "logs": [],
+   "tier": "gold",
+   "why": ""
+  },
+  "1012c9d0": {
+   "blocks": "2/13",
+   "class": "error/build_exception",
+   "clean": 0,
+   "logs": [],
+   "tier": "fail",
+   "why": "fault"
+  },
+  "10134230": {
+   "blocks": "43/262",
+   "class": "error/build_exception",
+   "clean": 3,
+   "logs": [],
+   "tier": "fail",
+   "why": "eax"
+  },
+  "1013a8d0": {
+   "blocks": "13/20",
+   "class": "error/build_exception",
+   "clean": 55,
+   "logs": [],
+   "tier": "fail",
+   "why": "fault"
+  }
+ },
+ "sentences": {
+  "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_10074a10.c(20): error C2198: 'uint32_t CMoTaskMng_InsertAfterCursor(unsigned char *,uint": [
+   "10001b50",
+   "10109fe0"
+  ],
+  "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(33): error C2198: 'uint32_t KaHelpMes_SetHelpMes(unsigned char *,uint32_t,uin": [
+   "100013a0",
+   "100013c0",
+   "10001b50"
+  ],
+  "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge_src\\cow_1013a320.c(66): error C2197: 'void CTkHelp_SetHelpString(uint32_t,uint32_t,uint32_t)': t": [
+   "100013a0",
+   "100013a0",
+   "100013c0",
+   "100013c0",
+   "10001b50",
+   "10001b50"
+  ]
+ }
+}

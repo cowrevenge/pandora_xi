@@ -1,0 +1,48 @@
+Pass 244: stop the drain throwing away verdicts - atomic stores, and the no-answer set the prover actually books
+
+Three defects in our own judge plumbing were silently capping the main number, and none of
+them was a property of a unit.
+
+1) THE DRAIN WAS KILLING ITSELF. Four of twelve 32-bit workers (build/drain230/w8..w11.log)
+   were crash-looping on `json.decoder.JSONDecodeError: Extra data` and had booked ZERO
+   chunks: every store write was `json.dump(cur, open(STORE,'w'))`, so an XBUDGET kill inside
+   the dump left a half-written file, and every read was a bare json.load, so the next worker
+   died on it, restarted, and died again - a third of the capacity, forever.
+   build/patch_storeready244.py writes tmp+os.replace and reads with retry-then-quarantine
+   (PNX_STOREREADY244=0 restores the bare calls); build/patch_atomicjudge244.py does the same
+   for the three VERDICTS writes in tools/judge_native.py, which is the process that actually
+   writes the drain's private store. build/control_storeready244.py PASS: 92 store files, the
+   kill signature reproduced on 5 real stores (bare reader raised 5/5, new reader survived),
+   predicate says missing->default / valid->identical / torn->default+quarantined, 92 valid
+   files agree with the bare reader, and the counted store (1,786,924 B) is reproduced
+   byte-for-byte by the new writer. Also fixes build/drain_start234.py --stop, which called
+   drainkill231.py WITHOUT --kill and so left twelve workers running under a paused supervisor.
+
+2) THE PROVER'S OWN 'NOT AN ANSWER' WAS NOT THE DRAIN'S. build/noanswer244.py counted 1,246 of
+   the 8,698 rows the board calls JUDGED (14.3%) sitting in a reason the prover itself lists as
+   not-an-answer: compile_blocked 309, link_error 304, queue_missing 222, no_adapter 163,
+   no_row_output 29, build_exception 4, and the compile:<diag> family 214 - rows for which side A
+   and side B never ran. Two drifts froze them, both the shape this project has hit before (pass
+   224's stranded rows, pass 238's queue_missing): unanswered() and the noanswer pool required
+   tier=='error' while lift_proof books compile failures at tier 'nocompile', and the reason set
+   was exact membership while lift_proof.py:1451 generates `compile:<diag>` names no set can hold.
+   build/patch_noans244.py puts ONE predicate in queue32 (is_noanswer_rec) used by both queue
+   positions, and build/patch_noans_drain244.py makes drain230's gold guard ask the same question
+   so a re-asked C1083 cannot overwrite a valid gold. build/control_noans244.py PASS: OFF asks
+   722 rows, ON asks 1,245; the 523 newly askable are all in the two named classes; 11 synthetic
+   records classify exactly; 300 outside rows do not move; 0 of 2,439 gold rows become askable.
+
+3) NOBODY HAD EVER READ THE MESSAGE. The store keeps no text for these classes and the harness
+   printed a path to a log that did not exist, because tools/judge_native.py replaces
+   lift_proof._cl for the 32-bit target and the replacement never wrote the file CompileError
+   names. build/patch_cllog244.py fixes that; build/why244b.py then re-ran 15 no-answer rows ONE
+   PER CHUNK and 8 came back as real verdicts - including 101130c0 to GOLD - and the remaining
+   compile failures name their cause: the shim build/judge_src/cow_1013a320.c calling a callee
+   with an arity its current header no longer declares (C2197/C2198). That is a stale GENERATED
+   input, exactly the thing assemble() already refuses for unit files, and it is pass 245's
+   target; build/shimarity244.py measures the population.
+
+Pool: build/mkpool244.py queues the 1,245 askable rows smallest-unit-first (the goal's Phase 3
+tie-break) and the drain is running on it now with the re-ask cap raised for this population.
+Numbers are unchanged by this commit (2,439 gold of 8,716); the drain owns the movement and this
+message does not claim it.
