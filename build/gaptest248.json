@@ -10,7 +10,7 @@
   ],
   "tight_on": [
    "fail",
-   "call args"
+   "memory"
   ]
  },
  "10157c60": {

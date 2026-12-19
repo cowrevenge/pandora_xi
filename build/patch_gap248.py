@@ -46,22 +46,25 @@ B = """        if (mask & 8u) {
             /* tail jump: esp is already the entry frame the guest jumped on */
             rt_call_indirect(g, rt);
         } else {
-            /* PASS 248: put the words where the guest's own `push w1..wn / call` left them. The gap below
-               the entry esp displaced every stack-derived address the callee produces, by exactly the gap
-               (measured on 100382a0: the compared word held 0fbc36ec on side A and 0fbc35ec on side B -
-               0x100 apart, and 0x100 is PNX_GCALL_GAP). Words below the guest esp are scratch by
-               convention, and our native body keeps its C locals on the real machine stack, so the only
-               thing that lives there is the callee's own frame - which is exactly what has to match.
+            /* PASS 248: leave esp ALONE and let cow_bridge_indirect push, which is what side A does.
+               Read off the vendor: cow_bridge_indirect (layout/lifted_bridges.c) already does
+                 for (i = npush; i-- > 0;) { g->esp -= 4u; wr32(g->esp, args[i]); }
+                 g->esp -= 4u; wr32(g->esp, retaddr);
+               so the callee's entry esp is (esp at the call) - 4*(n+1). The old door moved g->esp down by
+               PNX_GCALL_GAP FIRST and then let the bridge push again, so side B's callee frame sat
+               0x100 + 4*(n+1) below side A's instead of 4*(n+1) - measured on 100382a0, the compared word
+               held a stack pointer 0x100 apart with the gap and 0x10 apart when I subtracted only 4*(n+1),
+               i.e. exactly the double count this removes. Our native body never touches the guest esp, so
+               esp0 is already where the guest stood. Restore it afterwards, as before.
                PNX_GCALL_TIGHT248=0 restores the old gap word for word. */
             static int pnx_gcall_gap_used = -1;
-            uint32_t below;
             if (pnx_gcall_gap_used < 0)
             {
                 const char *e = getenv("PNX_GCALL_TIGHT248");
                 pnx_gcall_gap_used = (e && (!strcmp(e, "0") || !strcmp(e, "off"))) ? 1 : 0;
             }
-            below = pnx_gcall_gap_used ? PNX_GCALL_GAP : (4u * (n + 1u));
-            g->esp = (esp0 - below) & ~3u;
+            if (pnx_gcall_gap_used)
+                g->esp = (esp0 - PNX_GCALL_GAP) & ~3u;
             (void)cow_bridge_indirect(g, rt, 0u, n, args, g->ecx, g->edx, g->eax, 0u);
         }
 """
@@ -119,16 +122,19 @@ def apply_():
     # KNOWN ANSWERS on the text we just wrote
     bad = []
     src = _read()
-    if '4u * (n + 1u)' not in src:
-        bad.append('the tight shape is not in the file')
+    if 'if (pnx_gcall_gap_used)' not in src:
+        bad.append('the gap is not conditional - the switch cannot restore the old behaviour')
+    if 'getenv("PNX_GCALL_TIGHT248")' not in src:
+        bad.append('the switch is not read at call time')
     if src.count('cow_bridge_indirect(g, rt, 0u, n, args') != 1:
         bad.append('the bridge call is no longer a single site (n=%d)'
                    % src.count('cow_bridge_indirect(g, rt, 0u, n, args'))
-    if 'if (mask & 8u)' not in src or 'rt_call_indirect(g, rt)' not in src:
+    if 'rt_call_indirect(g, rt)' not in src:
         bad.append('the tail path moved')
-    # the switch must be able to say NO: the restored gap line is still present and named
     if 'PNX_GCALL_GAP' not in src:
-        bad.append('the switch cannot restore the gap - the macro is gone')
+        bad.append('the macro is gone, so the OFF arm cannot reproduce today')
+    if 'g->esp = esp0;' not in src:
+        bad.append('the esp restore after the call was lost')
     if bad:
         _write(open(BAK, encoding='utf-8', newline='').read())
         print('KNOWN ANSWERS FAILED, restored: %s' % bad)

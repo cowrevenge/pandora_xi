@@ -19,6 +19,7 @@
 #include <stdarg.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include "cow.h"
 #include "cow_call.h"
 
@@ -64,7 +65,25 @@ uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, u
             /* tail jump: esp is already the entry frame the guest jumped on */
             rt_call_indirect(g, rt);
         } else {
-            g->esp = (esp0 - PNX_GCALL_GAP) & ~3u;
+            /* PASS 248: leave esp ALONE and let cow_bridge_indirect push, which is what side A does.
+               Read off the vendor: cow_bridge_indirect (layout/lifted_bridges.c) already does
+                 for (i = npush; i-- > 0;) { g->esp -= 4u; wr32(g->esp, args[i]); }
+                 g->esp -= 4u; wr32(g->esp, retaddr);
+               so the callee's entry esp is (esp at the call) - 4*(n+1). The old door moved g->esp down by
+               PNX_GCALL_GAP FIRST and then let the bridge push again, so side B's callee frame sat
+               0x100 + 4*(n+1) below side A's instead of 4*(n+1) - measured on 100382a0, the compared word
+               held a stack pointer 0x100 apart with the gap and 0x10 apart when I subtracted only 4*(n+1),
+               i.e. exactly the double count this removes. Our native body never touches the guest esp, so
+               esp0 is already where the guest stood. Restore it afterwards, as before.
+               PNX_GCALL_TIGHT248=0 restores the old gap word for word. */
+            static int pnx_gcall_gap_used = -1;
+            if (pnx_gcall_gap_used < 0)
+            {
+                const char *e = getenv("PNX_GCALL_TIGHT248");
+                pnx_gcall_gap_used = (e && (!strcmp(e, "0") || !strcmp(e, "off"))) ? 1 : 0;
+            }
+            if (pnx_gcall_gap_used)
+                g->esp = (esp0 - PNX_GCALL_GAP) & ~3u;
             (void)cow_bridge_indirect(g, rt, 0u, n, args, g->ecx, g->edx, g->eax, 0u);
         }
         g->esp = esp0;
