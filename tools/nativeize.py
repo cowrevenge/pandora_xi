@@ -818,6 +818,15 @@ def star_declared_names(text):
 # the callee on this unit's own entry frame (PNX_GCALL_TAIL), which is where the guest's jmp ran it.
 # PNX_GCALL=0 restores the raw casts exactly.
 GCALL = (os.environ.get('PNX_GCALL') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+# PASS 249: hand a unit its frame base as a VALUE (the entry esp) instead of laying a host buffer under
+# it. Default OFF: the release that turns it on is a separate, gated step, and until then every unit
+# is rendered exactly as it is today. See build/patch_sp0value249.py's docstring for the evidence.
+def sp0_as_value_on():
+    """Read at CALL time, never at import: a control loads this module once and must be able to flip
+    the switch between renders in the same process."""
+    return (os.environ.get('PNX_SP0_AS_VALUE') or '0').strip().lower() in ('1', 'on', 'yes', 'true')
+
 _GC_MASK = {'eax': 1, 'ecx': 2, 'edx': 4}
 _GC_TAIL = 8
 _GC_RUNTIME = 16
@@ -5445,6 +5454,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     frame_ptr = {}                           # local name -> offset it points at, from entry esp
     frame_span = [0, 0]                      # bytes of buffer we actually need
     frame_used = [False]
+    # PASS 249: set once, before build_signature() is called, so the parameter and the shim load both
+    # follow from it (the invariant pass 197 relies on for frame_args). Decided at :9300 below.
+    sp0_as_value = [False]
     hazards_frame = []
     _LD = {'rd8': 'xi_ld8', 'rd16': 'xi_ld16', 'rd32': 'xi_ld32', 'rd64': 'xi_ld64',
            'rdf32': 'xi_ldf32', 'rdf64': 'xi_ldf64', 'rdf80': 'xi_ld80'}
@@ -7885,6 +7897,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         for v, reg in sorted(in_regs.items()):
             _a.append('uint32_t %s' % v)
             _m.append('    const uint32_t %s = g->%s;' % (v, reg))
+        if sp0_as_value[0]:
+            # PASS 249: the frame base AS A VALUE. Not a read at esp (that is the return address) and
+            # not one of the seven GPR inputs - esp is deliberately outside in_regs everywhere, so this
+            # is its own named channel: the shim, which has the Guest, hands over its own esp.
+            _a.append('uint32_t pnx_sp0_src')
+            _m.append('    const uint32_t pnx_sp0_src = g->esp;')
         # caller words the body read straight off the frame (goal step 2 keeps them as INPUTS): the
         # shim loads them from the real frame at entry, so the native body never mentions a stack
         for off in sorted(frame_args):
@@ -9297,6 +9315,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         UNIT_HAZARDS.append((entry, cls, h))
 
     # --- signatures
+    # PASS 249: decide the frame base here, before build_signature(), because that call turns a
+    # registration into BOTH halves; deciding later would emit a body that names a parameter nobody
+    # declared. Fail closed: only when the switch is on, the unit keeps a frame at all, and no other
+    # installed unit calls it (a caller would have to supply the value - pass 199's guard).
+    if frame_used[0] and sp0_as_value_on():
+        try:
+            _callers249 = installed_callers_197(str(entry)) if entry is not None else 0
+        except Exception:                                     # noqa: BLE001 - fail closed
+            _callers249 = 1
+        if _callers249 == 0:
+            sp0_as_value[0] = True
     args, marsh, _self_declared, outs, _sig_haz = build_signature()
     if _sig_haz:
         hazards_frame.append(_sig_haz)
@@ -9482,7 +9511,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # the frame the unit kept below its entry esp is now a host stack buffer; pnx_sp0 is the entry
     # esp inside it, and every emitted access is pointer arithmetic from there. Slack at both ends
     # because a pointer local may be moved about by the body before it is used as a base.
-    if frame_used[0]:
+    if frame_used[0] and sp0_as_value[0]:
+        # PASS 249: the base the accesses mean is the guest stack, and side A addresses it directly.
+        # Zeroing a private buffer here is what made the two sides disagree about every pointer into
+        # the frame, so no buffer is laid at all - the unit reads and writes what side A does.
+        native_body = ('    unsigned char *const pnx_sp0 = (unsigned char *)(uintptr_t)pnx_sp0_src;\n'
+                       + native_body)
+    elif frame_used[0]:
         _lo = min([frame_span[0]] + list(frame_ptr.values()) + [0]) - 32
         _hi = max([frame_span[1], 8] + [frame_ptr[v] + 8 for v in frame_ptr]) + 32
         native_body = ('    unsigned char pnx_frame[%d];\n'
