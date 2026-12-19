@@ -1,0 +1,45 @@
+Pass 243: machine tier 'fault' cell traced (2 rows, same signature) then WALLED - no rule shipped
+
+Group taken: the machine-model tier (registry kind='machine', 270 rows under src/native/machine/), biggest
+failed cell = first mismatch fault (64 rows; then eax 23, edx 15, call count 13, memory 9, out-of-region
+write 9, no clean state 5, callee-saved 2 - build/machtrace243.py).
+
+Pass 241 spent attempt 1 on this cell and REFUTED the import-thunk theory with numbers (2 of 63 rows call an
+ff 25 import thunk; 33 all-code; 10 no target). The standing note said the next attempt must trace side B to
+the faulting instruction rather than guess, and that is this pass: build/machrun243.py drives the counted
+32-bit harness on the TABLE path (the lesson that --entry collects no traces and its PASS/FAIL is not a
+verdict) with a PRIVATE tag and build dir so the live drain is never disturbed, sets COWDIFF_TRACE_STATE to
+the blamed state, and reads the numbers from the harness's own run log because the store's line is masked.
+
+Two rows traced, the same signature both times. 1011df80 (1,494 B, blocks=10/10, clean=40, state 48): A clean
+esp=0fbc37d4 eax=0f897498 last=0fbc37cc / B fault esp=0fbc37a0 eax=0f5817d8 last=0fbc3ffd, after
+`push ecx / add ecx,0x30 / lea eax,[esp] / mov [esp],ecx / push eax / mov ecx,0x104e1bf8 / call 0x10120290 /
+pop ecx / ret`. 10228c10 (2,193 B, blocks=25/25, clean=69, state 56): A clean esp=0fbc37d4 eax=0f89638c
+last=0fbc37cc / B fault esp=0fbc3784 eax=0f89638c last=0000005d, with the x87 stack agreeing (top=4,
+st0=63639.154296875 on both sides).
+
+So the ONLY divergence is esp sitting BELOW side A with side B's last site off-image (a stack address, or
+0000005d) - it walked off the frame and then called nothing. Both entries push a run of words and then call
+other guest functions that pop them, and both units model the call with pnxm_cow_frame(...) +
+pnxm_cow_thiscall(...): the pushes become frame slots instead of movements of pnx_m->esp, so the callee's own
+`ret N` lands the machine somewhere else. The targets are plain .text, and pnxm_cow_frame / pnxm_cow_thiscall
+were re-read against the vendor layout/cow_call.h:158 and :87 this pass and are faithful ports including the
+edx slot - so the suspect is named, and it is not the target, not an import, and not the helper.
+
+Walled rather than guessed a third time: two attempts in a row on this group added 0 gold (the bar is 20), so
+notes/WALL.md now carries the group, both traces, and the reopen condition (7 level-2 groups). The reopen is
+specific: the change belongs to tools/pnx_mach_gen.py's push discipline - the generator that renames the vendor
+Guest to PnxMach - never a unit and never the shim, proved on the whole 270-row population with the 47 machine
+rows already gold required to stay byte-identical, then re-judged from build/machine237.json with XREFRESH=1.
+
+rule changed: none shipped (the honest outcome for a cell that has produced zero gold twice).
++0 gold from this pass. The counted 32-bit judge stands at 2,405 gold of ~8,680 rows judged (pass rate ~27.7%);
+the movement from 2,387 is the drain working the pass-242 queue (12,840 rows that had never been judged on the
+counted judge, 2,384 of them gold on the x64 backlog), and is reported as drain gain, not rule gain. Native
+100.0% (21,497 / 21,505), x64 0 errors, x86 0 errors, DLL LINKED, notes/WALL.md 7 groups.
+
+Instruments: build/machtrace243.py (cell table + smallest-first queue), build/machrun243.py (private-tag trace
+runner reading the harness's own log), build/wall_machfault243.py + build/wall_machfault243b.py,
+build/fix_machtrace.py. The drain was stopped only for the two probes and restarted on
+pool242,pool239,repair238,noanswer,machine237,stale,pool195; the two C:\Strata image servers were spared every
+time (build/procscan242.py matches command lines, not pid files).

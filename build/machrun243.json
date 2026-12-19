@@ -1,0 +1,12 @@
+{
+ "entry": "10228c10",
+ "state": "56",
+ "verdict": {
+  "tier": "fail",
+  "why": "fault",
+  "blocks": "25/25",
+  "clean": 69,
+  "src": "native-x86"
+ },
+ "lines": 0
+}
