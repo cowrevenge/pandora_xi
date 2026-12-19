@@ -22,15 +22,23 @@ CLASS = ('pass 248 measurement (no rule shipped): the largest cell that is not b
          'covered, failure on a minority of states. cowdiff.c:1191 oorv_read() shows deadc0de is not a stored '
          'value but what an out-of-region word reads as when its page is gone, so side A released the block '
          'and side B left it committed: memory lifetime, not our arithmetic')
-GROUP = ('leaf x out-of-region write on the counted 32-bit judge (209 rows, smallest 100af2c0 at 889 B). '
-         'Named next step: find which shim owns the release (the k32 heap path, where g_next_heap also lives, '
-         'or the gwin commit path that oorv_read consults). If it sits inside the fifteen JUDGE_FILES this '
-         'becomes a priced ASK with a carry, not a station rule - the row count and byte total are known')
-RULE = ('none shipped. My PNX_X86_SELF switch in tools/judge_native.py was INERT and is reverted: lift_proof '
-        'has no --self argument (only --selftest) - run_chunk takes self_check as a PARAMETER and appends '
-        '--self to the chunk exe argv at lift_proof.py:901. The discrimination was already done for us by the '
-        'prover self_control() (lift_proof.py:1128-1153): out-of-region write IS in REAL_MISMATCH and all '
-        'three rows printed 0 are harness noise, i.e. the failure did not reproduce with side B = side A')
+GROUP = ('raw x call args on the counted 32-bit judge (21 rows, 591 KB, smallest 100382a0) - the largest '
+         'un-walled cell when ranked by rows AND bytes against notes/WALL.md (frame x fault 1,361, calls x '
+         'fault 1,277, eax and memory are all walled). Next in this cell: pass the REAL return address '
+         '(side A pushes COW_IMG(COW_ADDR_LIFT_100382BB); our door passes 0u as retaddr) - a generator '
+         'change in nativeize plus both doors, with 10157c60 and 10018140 as the test set. Then the leaf x '
+         'out-of-region write cell (199 rows / 279 KB), whose named step is to count how many words side A '
+         'has below esp when the callee starts')
+RULE = ('SHIPPED: runtime/pnx_gcall_judge.c (ours, unhashed) no longer moves g->esp before calling '
+        'cow_bridge_indirect - the bridge already pushes npush words plus a return address, so the door was '
+        'counting the pushes twice and side B callee frames sat 0x100 + 4*(n+1) below side A. Switch '
+        'PNX_GCALL_TIGHT248 (default on, =0 restores the gap word for word, read with getenv at call time). '
+        'Measured: the compared stack pointer went 0x100 apart -> 0x10 apart -> the call args mismatch gone '
+        'on the smallest row of the cell; two-sided on the three smallest rows 1 off the class, 0 gold lost, '
+        '0 gained; tree green both widths. Kept because it removes a PROVEN infidelity, not because it paid '
+        'gold. My PNX_X86_SELF switch in tools/judge_native.py was INERT and is reverted: lift_proof has no '
+        '--self argument (only --selftest) - run_chunk takes self_check as a PARAMETER and appends --self to '
+        'the chunk exe argv at lift_proof.py:901; the prover self_control() already does the discrimination')
 
 
 def main():
