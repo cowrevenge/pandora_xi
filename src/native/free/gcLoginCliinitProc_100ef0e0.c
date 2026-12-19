@@ -6,7 +6,7 @@
 #include "XiErrDispose_100182e0.h"
 #include "net_connection_timeout_poll_100edeb0.h"
 
-uint32_t gcLoginCliinitProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcLoginCliinitProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,15 +29,15 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100ef13eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-72)); *out_esi = xi_ld32(pnx_sp0 + (-72)); goto E_100ef13e;
-    case 0x100ef147u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-72)); *out_esi = xi_ld32(pnx_sp0 + (-72)); goto E_100ef147;
-    case 0x100ef14eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-72)); *out_esi = xi_ld32(pnx_sp0 + (-72)); goto E_100ef14e;
-    case 0x100ef157u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_100ef157;
-    case 0x100ef161u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_100ef161;
-    case 0x100ef16bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_100ef16b;
-    case 0x100ef16fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_100ef16f;
-    case 0x100ef174u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; loc_48 = xi_ld32(pnx_sp0 + (-72)); goto E_100ef174;
-    case 0x100ef189u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_100ef189;
+    case 0x100ef13eu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-72)); *out_esi = xi_ld32(pnx_sp0 + (-72)); goto E_100ef13e;
+    case 0x100ef147u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-72)); *out_esi = xi_ld32(pnx_sp0 + (-72)); goto E_100ef147;
+    case 0x100ef14eu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-72)); *out_esi = xi_ld32(pnx_sp0 + (-72)); goto E_100ef14e;
+    case 0x100ef157u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_100ef157;
+    case 0x100ef161u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_100ef161;
+    case 0x100ef16bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_100ef16b;
+    case 0x100ef16fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_100ef16f;
+    case 0x100ef174u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_48 = xi_ld32(pnx_sp0 + (-72)); goto E_100ef174;
+    case 0x100ef189u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_100ef189;
     default: break;
     }
 E_100ef0e0:
@@ -75,8 +75,8 @@ E_100ef147:
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-72)));
     (NetCellFont_ResetCounter(), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     ecx = t1;
     edx = t2;
 L_100ef157: ;
@@ -96,8 +96,8 @@ E_100ef161:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
         t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, edx);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         eax = t6;
         ecx = t7;
         edx = t8;
@@ -121,8 +121,8 @@ E_100ef14e:
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
     t3 = net_connection_timeout_poll();
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 != 0u)
     {
         eax = t3;
@@ -137,7 +137,7 @@ E_100ef14e:
 L_100ef189: ;
 E_100ef189:
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    (NetCellFont_UpdateSession(in_eax, 0u, 0u, in_ecx, 0u, edx, esi), 0u);
+    (NetCellFont_UpdateSession((*out_eax), 0u, 0u, (*out_ecx), 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-72));
     return esi;
     return eax;

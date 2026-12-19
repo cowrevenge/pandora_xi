@@ -5,13 +5,11 @@
 #include "SqsnScene_SetCursorIfInRange_1028f4c0.h"
 #include "SqsnScene_SetEntryField8_1028ec50.h"
 
-void StAvatarScene_do_SetCursorIfInRange(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatarScene_do_SetCursorIfInRange(uint32_t arg1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
     uint32_t pnx_callee_sf = 0u;
@@ -84,7 +82,7 @@ L_102731df: ;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t7 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, t6), 0u);
-    t8 = in_edx;
+    t8 = (*out_edx);
     if ((int32_t)(esi + 1u) < 4)
     {
         eax = t7;
@@ -107,15 +105,15 @@ L_10273203: ;
     *out_ecx = ecx * 0xdu;
     *out_edx = t12;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (SceneCamera_SetCameraEntry(6u, t12, t11, ecx, edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-    t13 = in_ecx;
-    t14 = in_edx;
+    (SceneCamera_SetCameraEntry(6u, t12, t11, ecx, edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
     *out_edx = t14;
     t15 = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
     t16 = (SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t15), 0u);
-    t17 = in_edx;
+    t17 = (*out_edx);
     eax = t16;
     edx = t17;
     esi = 0u;
@@ -124,7 +122,7 @@ L_10273253: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
     t18 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, (XI_GLOBAL(uint32_t, 0x1099b1ccu))), 0u);
-    t19 = in_edx;
+    t19 = (*out_edx);
     if ((int32_t)(esi + 1u) < 4)
     {
         eax = t18;

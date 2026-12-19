@@ -41,7 +41,7 @@ L_100b63d8: ;
 L_100b63e2: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = SendPendingTag(ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
+    t3 = SendPendingTag(edx, &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t3 == 0u) goto L_100b63d8;
     XI_GLOBAL(uint8_t, 0x104855a8u) = (uint8_t)(1u);
 ;

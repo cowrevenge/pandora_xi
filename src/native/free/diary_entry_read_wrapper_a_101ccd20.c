@@ -35,7 +35,7 @@ uint32_t edi = in_edi;
        (eax, 0).  The saved esi remains below those arguments and is left
        on the stack by the callee's ret 8.
     */
-    eax = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    eax = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     /* 101ccd2f: test eax, eax / 101ccd31: jne 0x101ccd56 */
     if (eax != 0u)
     {

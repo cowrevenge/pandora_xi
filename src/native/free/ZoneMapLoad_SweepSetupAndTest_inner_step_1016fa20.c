@@ -5,8 +5,6 @@
 
 void ZoneMapLoad_SweepSetupAndTest_inner_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -77,6 +75,6 @@ double d1;
     d21 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d11 * d13) - xi_fr(pnx_fcw, d12 * d7));
     xi_stf32(pnx_sp0 + (-40), (float)((float)d21));
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-88)));
-    (ZoneMapLoad_SweepSetupAndTest_inner_step_inner_step(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (ZoneMapLoad_SweepSetupAndTest_inner_step_inner_step(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), pnx_st, pnx_top, 0u), 0u);
     return;
 }

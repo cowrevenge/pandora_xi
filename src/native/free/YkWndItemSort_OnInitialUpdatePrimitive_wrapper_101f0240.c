@@ -3,13 +3,13 @@
 #include "YkWndItemSort_OnInitialUpdatePrimitive_wrapper_101f0240.h"
 #include "YkWndItemSort_OnInitialUpdatePrimitive_101eff10.h"
 
-void YkWndItemSort_OnInitialUpdatePrimitive_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndItemSort_OnInitialUpdatePrimitive_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkWndItemSort_OnInitialUpdatePrimitive(XI_CAST(unsigned char *, in_ecx), (uint32_t)(uint8_t)(in_eax)), 0u);
+    (YkWndItemSort_OnInitialUpdatePrimitive(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uint8_t)(in_eax)), 0u);
       return;
 /* COW_LIFTED END */
 }

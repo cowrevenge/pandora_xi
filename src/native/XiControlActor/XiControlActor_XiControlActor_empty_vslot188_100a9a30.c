@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_XiControlActor_empty_vslot188_100a9a30.h"
 
-void XiControlActor_XiControlActor_empty_vslot188(struct XiControlActor *self, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
+void XiControlActor_XiControlActor_empty_vslot188(struct XiControlActor *self, uint32_t arg1, uint32_t arg3, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ uint32_t eax;
     t2 = ((uint32_t)(uintptr_t)self->timer);
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-4)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (996))))((uint32_t)(uintptr_t)(self), 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)));
-    t4 = in_edx;
+    t4 = (*out_edx);
     if (t3 == 0u)
     {
         eax = t3;
@@ -48,7 +48,7 @@ uint32_t eax;
         t6 = ((uint32_t)(uintptr_t)self->timer);
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (704))))((uint32_t)(uintptr_t)(self), eax);
-        t8 = in_edx;
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }

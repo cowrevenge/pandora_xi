@@ -3,10 +3,8 @@
 #include "c_D3DXPlaneNormalize_102d934b.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXPlaneNormalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void c_D3DXPlaneNormalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -42,8 +40,8 @@ double d1;
     xi_stf32(pnx_sp0 + (-16), (float)((float)d5));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-    t6 = WithinEpsilon(cow_f2bits(d5), cow_f2bits((double)(float)1.0), cow_f2bits(d5), cow_f2bits((double)(float)1.0), &pnx_callee_st, &pnx_callee_top, 0u);
-    t7 = machine_edx;
+    t6 = WithinEpsilon(cow_f2bits(d5), cow_f2bits((double)(float)1.0), cow_f2bits(d5), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
+    t7 = (*out_edx);
     if (t6 == 0u)
     {
         eax = t6;

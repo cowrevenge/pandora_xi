@@ -5,9 +5,8 @@
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 #include "Processor_ApplyPair_1006ad50.h"
 
-void Camera_SetupMatrices(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Camera_SetupMatrices(unsigned char *self, uint32_t in_df, uint32_t in_edi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -75,35 +74,35 @@ double d1;
     t4 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     t5 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (36))))(t4, (uint32_t)(uintptr_t)(self + 0xc10u), (uint32_t)(uintptr_t)(self + 0xd10u), (uint32_t)(uintptr_t)(self + 0xd50u));
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc50u);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (uint32_t)(uintptr_t)((Processor_ApplyPair((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc50u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc10u), in_ecx, t7, esi, &pnx_callee_eax), 0u));
-    t9 = in_edx;
+    t8 = (uint32_t)(uintptr_t)((Processor_ApplyPair((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc50u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc10u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (*out_edx);
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbd0u);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    (Processor_ApplyPair((uint32_t)(uintptr_t)(self + 0xbd0u), (uint32_t)(uintptr_t)(self + 0xb50u), in_ecx, t9, esi, &pnx_callee_eax), 0u);
-    t10 = in_ecx;
+    (Processor_ApplyPair((uint32_t)(uintptr_t)(self + 0xbd0u), (uint32_t)(uintptr_t)(self + 0xb50u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (*out_ecx);
     *out_ecx = t10;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    (Processor_ApplyPair((uint32_t)(uintptr_t)(self + 0xc90u), (uint32_t)(uintptr_t)(self + 0xd10u), in_ecx, (uint32_t)(uintptr_t)(self + 0xc90u), esi, &pnx_callee_eax), 0u);
-    t11 = in_ecx;
-    t12 = in_edx;
+    (Processor_ApplyPair((uint32_t)(uintptr_t)(self + 0xc90u), (uint32_t)(uintptr_t)(self + 0xd10u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcd0u);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    t13 = (uint32_t)(uintptr_t)((Processor_ApplyPair((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcd0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd50u), in_ecx, t12, esi, &pnx_callee_eax), 0u));
-    t14 = in_edx;
+    t13 = (uint32_t)(uintptr_t)((Processor_ApplyPair((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcd0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd50u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t14 = (*out_edx);
     *out_edx = t14;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-16)));
-    t15 = (CAcc_fn_10009e00((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), &pnx_callee_eax), 0u);
-    t16 = in_edx;
+    t15 = (CAcc_fn_10009e00((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t16 = (*out_edx);
     t17 = xi_ld32(self + (3528));
     d18 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, t15) + (8)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_stf32(self + (3520), (float)((float)d18));
     *out_edx = t16;
-    t19 = (CAcc_fn_10009e00(t17, &pnx_callee_eax), 0u);
-    t20 = in_edx;
+    t19 = (CAcc_fn_10009e00(t17, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (*out_edx);
     t21 = xi_ld32(self + (3528));
     d22 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, t19) + (12)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_stf32(self + (3524), (float)((float)d22));

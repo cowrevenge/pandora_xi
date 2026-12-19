@@ -10,6 +10,6 @@ uint32_t XiFileManager_XiFileManager_forward_l(struct XiFileManager *self, uint3
 (void)arg1;
     (void)arg2;
     new_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_fileImpl))));
-    return XiFileImpl_XiFileImpl_request_temp_file_delete(XI_CAST(struct XiFileImpl *, new_ecx), arg1, arg2, 0u, 0u, 0u, 0u, &pnx_callee_edx);
+    return XiFileImpl_XiFileImpl_request_temp_file_delete(XI_CAST(struct XiFileImpl *, new_ecx), arg1, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx);
     return 0u;
 }

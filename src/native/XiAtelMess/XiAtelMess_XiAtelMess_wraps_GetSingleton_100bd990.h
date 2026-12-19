@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelMess_XiAtelMess_wraps_GetSingleton(uint32_t sp0, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t in_eax, uint32_t *out_ecx);
+void XiAtelMess_XiAtelMess_wraps_GetSingleton(uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_ecx);

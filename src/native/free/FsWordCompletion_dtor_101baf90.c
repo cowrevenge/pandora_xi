@@ -4,10 +4,10 @@
 #include "FsWordCategory_dtor_101ba5b0.h"
 #include "FsWordCompletion_unload_101bb9e0.h"
 
-void FsWordCompletion_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsWordCompletion_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,8 +28,8 @@ uint32_t eax;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(FsWordCompletion_unload((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx));
-        t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(FsWordCompletion_unload((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -39,8 +39,8 @@ L_101bafa9: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (FsWordCategory_dtor(XI_CAST(uint32_t *, esi - 0x1f0u), eax, esi - 0x1f0u, edx), 0u);
-    t4 = machine_edx;
+    t3 = (FsWordCategory_dtor(XI_CAST(uint32_t *, esi - 0x1f0u), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     if (edi != 1u)
     {
         eax = t3;

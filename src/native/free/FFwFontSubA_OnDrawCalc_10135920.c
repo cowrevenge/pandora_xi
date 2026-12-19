@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwFontSubA_OnDrawCalc_10135920.h"
+#include "CTkTitle_SetMessageNoUpper_10150cd0.h"
 #include "FFwFontSubA_OnDrawCalc_inner_step_101360c0.h"
 
-void FFwFontSubA_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FFwFontSubA_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,15 +40,15 @@ uint32_t eax;
             eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
             if ((uint8_t)arg1 == 0u)
             {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = in_edx;
                 goto L_10135949;
             }
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)(FFwFontSubA_OnDrawCalc_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-            t2 = in_ecx;
-            t3 = machine_edx;
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             if ((uint8_t)t1 == 0u)
             {
                 eax = t1;
@@ -62,11 +63,11 @@ L_10135949: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
             t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0xacu);
-            t5 = machine_edx;
+            t5 = (*out_edx);
             *out_edx = t5;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cd0u)(t4, 2u);
-            t6 = machine_edx;
+            (CTkTitle_SetMessageNoUpper(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t4, 2u, 2u), 0u);
+            t6 = (*out_edx);
             xi_st32(self + (34), (uint32_t)(0u));
             xi_st32(self + (38), (uint32_t)(0u));
             xi_st32(self + (42), (uint32_t)(0u));
@@ -98,7 +99,7 @@ L_10135989: ;
                 t8 = xi_ld32(self + (0));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
     t9 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (76))))((uint32_t)(uintptr_t)(self), 0u));
-                t10 = machine_edx;
+                t10 = (*out_edx);
                 eax = t9;
                 edx = t10;
             }

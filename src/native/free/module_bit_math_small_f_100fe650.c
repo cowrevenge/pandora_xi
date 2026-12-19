@@ -3,7 +3,7 @@
 #include "module_bit_math_small_f_100fe650.h"
 #include "module_bit_math_routine_a_100fe570.h"
 
-uint32_t module_bit_math_small_f(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t module_bit_math_small_f(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -12,8 +12,8 @@ uint32_t eax;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = (module_bit_math_routine_a(arg1, arg2, arg2, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (module_bit_math_routine_a(arg1, arg2, &pnx_callee_eax), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

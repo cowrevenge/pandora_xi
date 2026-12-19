@@ -3,7 +3,7 @@
 #include "CXiSchStatus_Unpack_step_MakeResult_i_1018d170.h"
 #include "CXiMainToCalc_MakeResult_i_1018d130.h"
 
-void CXiSchStatus_Unpack_step_MakeResult_i(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void CXiSchStatus_Unpack_step_MakeResult_i(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -15,7 +15,7 @@ void CXiSchStatus_Unpack_step_MakeResult_i(uint32_t *param_1, uint32_t *param_2,
       if (iVar1 == 1) {
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 36u)));
       }
-      (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, 0u), in_ecx, iVar1, in_edi, in_edx, in_esi, in_esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
+      (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), iVar1, in_edi, (*out_edx), in_esi, in_esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 0u)));
 ;
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 4u)));

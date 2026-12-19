@@ -6,12 +6,14 @@
 
 void FaqWndMainW_close_and_return()
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 const uint32_t self = (XI_GLOBAL(uint32_t, 0x106646A0u));
 
     if (self != 0u)
     {
-        (FaqMenu_close(0u, 0u), 0u);
+        (FaqMenu_close(0u, &pnx_callee_edx), 0u);
     }
 
-    FaqWndMainW_close_and_return_inner_step(0u, 0u, 0u);
+    FaqWndMainW_close_and_return_inner_step(0u, &pnx_callee_ecx, &pnx_callee_edx);
 }

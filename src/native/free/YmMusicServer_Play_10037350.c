@@ -5,10 +5,9 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "glow_tasks_walk_100749b0.h"
 
-void YmMusicServer_Play(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmMusicServer_Play(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,10 +30,10 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x5cu, 4u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
-        t4 = machine_edx;
+        t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t1 != 0u)
@@ -44,8 +43,8 @@ uint32_t eax;
             esi = t1;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
-            t5 = machine_edx;
+            CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, (*out_edx), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t5 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032a990u));
             if ((XI_GLOBAL(uint32_t, 0x10463948u)) == 0u)
             {
@@ -57,7 +56,7 @@ uint32_t eax;
                 edx = t5;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))))(ecx, 1u);
-                t6 = in_ecx;
+                t6 = (*out_ecx);
                 ecx = t6;
             }
             xi_st8(XI_PTR(unsigned char *, esi) + (53), (uint8_t)(0u));

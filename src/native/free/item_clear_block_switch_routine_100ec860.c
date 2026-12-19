@@ -3,7 +3,7 @@
 #include "item_clear_block_switch_routine_100ec860.h"
 #include "send_clear_block_small_100ed430.h"
 
-uint32_t item_clear_block_switch_routine(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t item_clear_block_switch_routine(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -75,7 +75,7 @@ L_100ec92a: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
     (send_clear_block_small(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     t3 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(XI_PTR(unsigned char *, t3) + (103696), (uint32_t)(8u));
     t4 = (XI_GLOBAL(uint32_t, 0x104dfd98u));

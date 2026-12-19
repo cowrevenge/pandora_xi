@@ -3,7 +3,7 @@
 #include "FDtXiGmParamInit_101131b0.h"
 #include "RecvPacketControl_100fc370.h"
 
-uint32_t FDtXiGmParamInit(uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FDtXiGmParamInit(uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,8 +24,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = RecvPacketControl(0xb5u, 0x101131f0u, eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t4 = RecvPacketControl(0xb6u, 0x101132b0u, eax);
     return (t4 & 0xffffff00u) | 1u;

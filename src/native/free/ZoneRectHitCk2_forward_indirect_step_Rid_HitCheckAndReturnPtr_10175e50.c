@@ -3,10 +3,8 @@
 #include "ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr_10175e50.h"
 #include "KO_Rid_HitCheckAndReturnPtr_101768a0.h"
 
-uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[164];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 124;
@@ -187,8 +185,8 @@ L_1017608b: ;
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60));
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-80)));
-    t16 = KO_Rid_HitCheckAndReturnPtr((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, ebp, ebx, edi, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
-    t17 = machine_edx;
+    t16 = KO_Rid_HitCheckAndReturnPtr((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, ebp, ebx, edi, esi, 0u, pnx_st, pnx_top, 0u);
+    t17 = (*out_edx);
     if (t16 != 0u)
     {
         edx = t17;

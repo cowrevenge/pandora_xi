@@ -3,7 +3,7 @@
 #include "forward_to_call_atexit_stub_m_stub_forward_helper_101e3400.h"
 #include "forward_to_call_atexit_stub_m_stub_forward_helper_inner_step_101e3320.h"
 
-void forward_to_call_atexit_stub_m_stub_forward_helper(uint32_t in_eax, uint32_t in_edx)
+void forward_to_call_atexit_stub_m_stub_forward_helper(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

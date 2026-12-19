@@ -3,9 +3,8 @@
 #include "FsMiscConfigMenu_OnDestroyPrimitive_1019a930.h"
 #include "gcConfSet2_100e46a0.h"
 
-void FsMiscConfigMenu_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsMiscConfigMenu_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,8 +16,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1019a936u: in_eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1019a936;
-    case 0x1019a944u: eax = machine_eax; edx = machine_edx; goto E_1019a944;
+    case 0x1019a936u: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1019a936;
+    case 0x1019a944u: eax = (*out_eax); edx = (*out_edx); goto E_1019a944;
     default: break;
     }
 E_1019a930:
@@ -34,8 +33,8 @@ E_1019a936:
         *out_eax = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t2 = gcConfSet2(0u, t1, &pnx_callee_eax);
-        t3 = machine_edx;
+        t2 = gcConfSet2(0u, t1, (uint32_t *)(uintptr_t)(out_eax));
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }

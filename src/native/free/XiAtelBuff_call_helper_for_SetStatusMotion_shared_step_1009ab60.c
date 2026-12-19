@@ -3,7 +3,7 @@
 #include "XiAtelBuff_call_helper_for_SetStatusMotion_shared_step_1009ab60.h"
 #include "CodeCHOCOBO_7XiEventFv_forward_helper_shared_step_1009ac20.h"
 
-void XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx)
+void XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);

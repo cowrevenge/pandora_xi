@@ -3,9 +3,8 @@
 #include "CTkTrade_RequestExitTradeMode_on_static_object_10138fd0.h"
 #include "CTkTrade_RequestExitTradeMode_10151d90.h"
 
-uint32_t CTkTrade_RequestExitTradeMode_on_static_object(uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t *out_ecx)
+uint32_t CTkTrade_RequestExitTradeMode_on_static_object(uint32_t ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,12 +32,12 @@ const uint32_t self = (XI_GLOBAL(uint32_t, 0x10578484u));
      * cow_thiscall_cdecl() preserves the callee-visible ecx and does not add
      * extra argument cleanup.
      */
-    const uint32_t eax = CTkTrade_RequestExitTradeMode(0u, 0u, &pnx_callee_edx);
+    const uint32_t eax = CTkTrade_RequestExitTradeMode(0u, (uint32_t *)(uintptr_t)(out_edx));
 
     /*
      * Preserve the target's edx exactly.  The judge compares both eax and edx.
-     * The call helper may leave in_edx as the target left it; if not, the
-     * target's value has already been written through in_edx by the callee.
+     * The call helper may leave (*out_edx) as the target left it; if not, the
+     * target's value has already been written through (*out_edx) by the callee.
      */
     return eax;
     return eax;

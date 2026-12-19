@@ -3,11 +3,11 @@
 #include "menu_shape_sheet_remove_step_GetHeadPosition_101203f0.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
+#include "free_strnicmp_10325d40_10325d40.h"
 
-uint32_t menu_shape_sheet_remove_step_GetHeadPosition(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_shape_sheet_remove_step_GetHeadPosition(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -32,7 +32,7 @@ uint32_t ebp;
     t1 = xi_ld32(self + (16));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-20)));
     t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t2));
     if ((int32_t)t1 <= 0)
     {
@@ -46,14 +46,14 @@ uint32_t ebp;
 L_10120409: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t4 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, &pnx_callee_edx);
+    t4 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x10u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4 + 0x24u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325d40u)(arg1, t4 + 0x24u, 0x10u, in_edi, in_esi);
-    t6 = machine_edx;
+    t5 = free_strnicmp_10325d40(arg1, t4 + 0x24u, 0x10u, in_eax, ebp, ebx, (*out_ecx), arg1, esi, arg1, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     if (t5 == 0u)
     {
         esi = t4;

@@ -3,7 +3,7 @@
 #include "XiEvent_EventIdle_100bcd10.h"
 #include "XiEvent_XiEvent_exec_prog_if_running_100bccd0.h"
 
-void XiEvent_EventIdle(unsigned char *self, uint32_t in_ecx)
+void XiEvent_EventIdle(unsigned char *self, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -56,8 +56,8 @@ L_100bcd5e: ;
             t3 = xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x26u));
             xi_st16(self + (598), (uint16_t)((uint16_t)t3));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            (XiEvent_XiEvent_exec_prog_if_running((struct XiEvent *)(uintptr_t)(uintptr_t)(self), (edx & 0xffff0000u) | t3, (edx & 0xffff0000u) | t3, &pnx_callee_eax, &pnx_callee_edx), 0u);
-            t4 = in_ecx;
+            (XiEvent_XiEvent_exec_prog_if_running((struct XiEvent *)(uintptr_t)(uintptr_t)(self), (edx & 0xffff0000u) | t3, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            t4 = (*out_ecx);
             xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x26u), (uint16_t)(xi_ld16(self + (598))));
         }
     }

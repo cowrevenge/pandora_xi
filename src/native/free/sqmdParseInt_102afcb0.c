@@ -2,17 +2,19 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdParseInt_102afcb0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
+#include "sqmdParseFloat_102afce0.h"
 
 uint32_t sqmdParseInt(uint32_t param_1, uint32_t eax, uint32_t ecx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
 const unsigned char *local_addr = pnx_sp0 - (4);
     /* push ecx; lea eax,[esp]; push eax; call FUN_102afce0; add esp,4 */
-    uint32_t result = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afce0u)((uint32_t)(uintptr_t)(local_addr));
+    uint32_t result = sqmdParseFloat((uint32_t)(uintptr_t)(local_addr), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
     /* test al,al ; je fail */
     if ((result & 0xFFu) == 0u)
@@ -25,7 +27,7 @@ const unsigned char *local_addr = pnx_sp0 - (4);
     xi_fpush(pnx_st, pnx_top, val);
 
     /* call __ftol */
-    uint32_t ftol_result = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    uint32_t ftol_result = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
 
     /* mov ecx,[esp+8] ? this is param_1 (the original stack arg) */
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(ftol_result));

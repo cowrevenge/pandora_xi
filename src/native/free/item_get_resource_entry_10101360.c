@@ -4,7 +4,7 @@
 #include "item_get_resource_entry_get_global_helper_10101350.h"
 #include "item_get_resource_entry_shared_step_10101470.h"
 
-uint32_t item_get_resource_entry(uint32_t arg1, uint32_t in_ecx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t item_get_resource_entry(uint32_t arg1, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -32,7 +32,7 @@ uint32_t eax;
     *out_ecx = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = (item_get_resource_entry_get_global_helper(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (4)) & 3u;
     t4 = arg_0x8;
     xi_st32(XI_PTR(unsigned char *, arg1) + (308), (uint32_t)(t3));

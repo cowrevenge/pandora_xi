@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "com_registrar_update_typelib_keys_inner_step_a_1000f370.h"
 
-uint32_t com_registrar_update_typelib_keys_inner_step_a(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t com_registrar_update_typelib_keys_inner_step_a(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_esi)
 {
     unsigned char pnx_frame[4228];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,11 +15,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1000f3aeu: eax = in_eax; loc_100c = xi_ld32(pnx_sp0 + (-4108)); goto E_1000f3ae;
-    case 0x1000f3bau: eax = in_eax; in_esi = xi_ld32(pnx_sp0 + (-4108)); *out_esi = xi_ld32(pnx_sp0 + (-4108)); goto E_1000f3ba;
+    case 0x1000f3aeu: eax = (*out_eax); loc_100c = xi_ld32(pnx_sp0 + (-4108)); goto E_1000f3ae;
+    case 0x1000f3bau: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-4108)); *out_esi = xi_ld32(pnx_sp0 + (-4108)); goto E_1000f3ba;
     case 0x1000f3c3u: in_esi = xi_ld32(pnx_sp0 + (-4108)); *out_esi = xi_ld32(pnx_sp0 + (-4108)); goto E_1000f3c3;
-    case 0x1000f3eau: eax = in_eax; goto E_1000f3ea;
-    case 0x1000f3f2u: eax = in_eax; goto E_1000f3f2;
+    case 0x1000f3eau: eax = (*out_eax); goto E_1000f3ea;
+    case 0x1000f3f2u: eax = (*out_eax); goto E_1000f3f2;
     case 0x1000f401u: in_esi = xi_ld32(pnx_sp0 + (-4108)); *out_esi = xi_ld32(pnx_sp0 + (-4108)); goto E_1000f401;
     default: break;
     }

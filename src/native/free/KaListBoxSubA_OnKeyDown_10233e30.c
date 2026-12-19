@@ -5,12 +5,12 @@
 #include "KaListBoxSubA_menu_guide_01_10233ba0.h"
 #include "KaListBox_DisableDrawScroll_10221c50.h"
 #include "KaListBox_DisableDraw_10221c30.h"
+#include "KaListBox_OnKeyDown_10222150.h"
 
-void KaListBoxSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KaListBoxSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,16 +31,16 @@ uint32_t eax;
     *out_eax = arg2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10222150u)(arg1, arg2);
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 L_10233e53: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)((KaListBoxSubA_do_ClearHelpMes_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)((KaListBoxSubA_do_ClearHelpMes_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (*out_edx);
     *out_edx = t4;
     return;
 L_10233e5e: ;
@@ -55,14 +55,14 @@ L_10233e5e: ;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (uint32_t)(uintptr_t)((KaListBox_DisableDraw((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
-        t6 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)((KaListBox_DisableDraw((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t6 = (*out_edx);
         *out_edx = t6;
-    t7 = (uint32_t)(uintptr_t)((KaListBox_DisableDrawScroll((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-        t8 = machine_edx;
+    t7 = (uint32_t)(uintptr_t)((KaListBox_DisableDrawScroll((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t8 = (*out_edx);
         *out_edx = t8;
-        t9 = (KaListBoxSubA_menu_guide_01(arg2 - 1u, eax, 0u, edx, 0u), 0u);
-        t10 = machine_edx;
+        t9 = (KaListBoxSubA_menu_guide_01(arg2 - 1u, eax, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }

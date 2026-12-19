@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t KaListBox_EnableDrawButton(unsigned char *self, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t saved_esi, uint32_t *out_edx, uint32_t *out_esi);
+uint32_t KaListBox_EnableDrawButton(unsigned char *self, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t *out_edx, uint32_t *out_esi);

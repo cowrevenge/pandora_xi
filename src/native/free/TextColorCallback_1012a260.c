@@ -3,7 +3,7 @@
 #include "TextColorCallback_1012a260.h"
 #include "NetCellFont_MapCode1BTo54_10129f80.h"
 
-uint32_t TextColorCallback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextColorCallback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -13,7 +13,7 @@ uint32_t eax;
 
     *out_ecx = (uint32_t)(uintptr_t)(self);
     t1 = NetCellFont_MapCode1BTo54(arg1);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if ((XI_GLOBAL(uint8_t, 0x1036e6e8u)) == 0u)
     {
         eax = t1;

@@ -6,10 +6,8 @@
 #include "POL_HANDLE_OpenLevelGet_100f1670.h"
 #include "POL_STATUS_ActiveContentsGet_100f1950.h"
 
-uint32_t POLSTAT_Init(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t POLSTAT_Init(uint32_t pnx_entry, uint32_t in_df, uint32_t in_edi, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -50,19 +48,19 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100f77bbu: eax = in_eax; ecx = in_ecx; edx = in_edx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-4)); goto E_100f77bb;
-    case 0x100f77d5u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f77d5;
-    case 0x100f77d8u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f77d8;
-    case 0x100f77ebu: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f77eb;
-    case 0x100f7803u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f7803;
-    case 0x100f780cu: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f780c;
-    case 0x100f7812u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f7812;
-    case 0x100f7817u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f7817;
-    case 0x100f782fu: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f782f;
-    case 0x100f7848u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f7848;
-    case 0x100f7861u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f7861;
-    case 0x100f788fu: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f788f;
-    case 0x100f78a8u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_edi = machine_edi; goto E_100f78a8;
+    case 0x100f77bbu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-4)); goto E_100f77bb;
+    case 0x100f77d5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f77d5;
+    case 0x100f77d8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f77d8;
+    case 0x100f77ebu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f77eb;
+    case 0x100f7803u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f7803;
+    case 0x100f780cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f780c;
+    case 0x100f7812u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f7812;
+    case 0x100f7817u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f7817;
+    case 0x100f782fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f782f;
+    case 0x100f7848u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f7848;
+    case 0x100f7861u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f7861;
+    case 0x100f788fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f788f;
+    case 0x100f78a8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = machine_edi; goto E_100f78a8;
     default: break;
     }
 E_100f7790:
@@ -74,7 +72,7 @@ E_100f7790:
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (NetCellFont_AllocRecord(3u, 0u, 0x100f18d0u, 0x100f1900u, &pnx_callee_eax), 0u);
+    t1 = (NetCellFont_AllocRecord(3u, 0u, 0x100f18d0u, 0x100f1900u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     eax = t1;
 E_100f77bb:
     t2 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -95,8 +93,8 @@ E_100f77d8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t3 = (NetCellFont_AllocRecord(1u, 0u, 0x100f16b0u, 0x100f16c0u, &pnx_callee_eax), 0u);
-    t4 = in_edx;
+    t3 = (NetCellFont_AllocRecord(1u, 0u, 0x100f16b0u, 0x100f16c0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_100f77eb:
@@ -165,7 +163,7 @@ E_100f7861:
     xi_st32(XI_PTR(unsigned char *, t23) + (16), (uint32_t)(0xffffffffu));
     *out_eax = 0xffffffffu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t24 = (POL_STATUS_ActiveContentsGet(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t24 = (POL_STATUS_ActiveContentsGet(eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     eax = t24;
 E_100f788f:
     t25 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -175,7 +173,7 @@ E_100f788f:
     xi_st32(XI_PTR(unsigned char *, t27) + (20), (uint32_t)(t26));
     *out_eax = t27;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t28 = POL_HANDLE_OpenLevelGet(0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t28 = POL_HANDLE_OpenLevelGet(0u, eax, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t28;
 E_100f78a8:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(eax));

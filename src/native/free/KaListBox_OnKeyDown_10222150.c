@@ -7,10 +7,9 @@
 #include "KaListBox_SetCursor_10221b90.h"
 #include "KaListBox_get_visible_count_10221d60.h"
 
-void KaListBox_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KaListBox_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -129,14 +128,14 @@ L_102221b7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edx) + (24))))((uint32_t)(uintptr_t)(self), 0x18u, arg2);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 L_102221d8: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edx) + (24))))((uint32_t)(uintptr_t)(self), 0x19u, arg2);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 L_102221e4: ;
@@ -152,9 +151,9 @@ L_102221eb: ;
 L_102221f0: ;
     *out_eax = (uint32_t)(int16_t)arg1;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = (uint32_t)(uintptr_t)(KaListBox_get_visible_count((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, edx, &pnx_callee_eax, &pnx_callee_edx));
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)(KaListBox_get_visible_count((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     eax = t5;
     ecx = t6;
     edx = t7;
@@ -166,8 +165,8 @@ L_102221f9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t2 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     eax = t2;
     ecx = t3;
     edx = t4;
@@ -186,9 +185,9 @@ L_102223c1: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t22 = (uint32_t)(uintptr_t)((KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_14, &pnx_callee_edx), 0u));
-    t23 = in_ecx;
-    t24 = machine_edx;
+    t22 = (uint32_t)(uintptr_t)((KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_14, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t23 = (*out_ecx);
+    t24 = (*out_edx);
     eax = t22;
     ecx = t23;
     edx = t24;
@@ -208,16 +207,16 @@ L_102223d1: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t25 = (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-            t26 = machine_edx;
+            t25 = (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t26 = (*out_edx);
             eax = t25;
             edx = t26;
         }
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), edi, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t27 = machine_edx;
+    (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), edi, eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t27 = (*out_edx);
     edx = t27;
 L_102223ed: ;
     *out_edx = edx;
@@ -229,9 +228,9 @@ L_1022223e: ;
         *out_eax = t18;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t19 = (uint32_t)(uintptr_t)((KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t18, &pnx_callee_edx), 0u));
-        t20 = in_ecx;
-        t21 = machine_edx;
+    t19 = (uint32_t)(uintptr_t)((KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t18, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t20 = (*out_ecx);
+        t21 = (*out_edx);
         if ((int32_t)(edi - ebp) >= 0)
         {
             eax = t19;
@@ -267,8 +266,8 @@ L_1022226a: ;
             *out_edx = t15;
             t16 = xi_ld32(self + (56));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            (KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)(self), t15, &pnx_callee_edx), 0u);
-            t17 = machine_edx;
+            (KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)(self), t15, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t17 = (*out_edx);
             if ((int32_t)(ebp + edi) < (int32_t)(xi_ld32(self + (64)) - 1u))
             {
                 eax = xi_ld32(self + (64));

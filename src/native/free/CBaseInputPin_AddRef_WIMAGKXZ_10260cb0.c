@@ -3,7 +3,7 @@
 #include "CBaseInputPin_AddRef_WIMAGKXZ_10260cb0.h"
 #include "CRendererInputPin_inner_release_1025fcc0.h"
 
-void CBaseInputPin_AddRef_WIMAGKXZ(uint32_t eax, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void CBaseInputPin_AddRef_WIMAGKXZ(uint32_t eax, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,7 +32,7 @@ void CBaseInputPin_AddRef_WIMAGKXZ(uint32_t eax, uint32_t in_eax, uint32_t in_ec
     }
     /* 0x10260cb8: jmp 0x1025fcc0 - a tail jump: no address pushed, no epilogue.  The target's own
        `ret` pops OUR CALLER's slot out, and our unit is entered the same way the original is. */
-    (CRendererInputPin_inner_release(in_ecx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4)))), 0u); return;
+    (CRendererInputPin_inner_release((*out_ecx), arg_0x4), 0u); return;
     return;
       return;
 /* COW_LIFTED END */

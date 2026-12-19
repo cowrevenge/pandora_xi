@@ -3,7 +3,7 @@
 #include "CRendererInputPin_CompleteConnect_1025fc80.h"
 #include "CBasePin_CompleteConnect_10262a00.h"
 
-void CRendererInputPin_CompleteConnect(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void CRendererInputPin_CompleteConnect(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

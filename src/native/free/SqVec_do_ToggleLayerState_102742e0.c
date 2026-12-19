@@ -3,7 +3,7 @@
 #include "SqVec_do_ToggleLayerState_102742e0.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 
-void SqVec_do_ToggleLayerState(uint32_t pnx_entry, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void SqVec_do_ToggleLayerState(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,8 +29,8 @@ uint32_t ecx;
 ;
     switch (pnx_entry)
     {
-    case 0x10274302u: ecx = in_ecx; edx = in_edx; esi = machine_esi; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10274302;
-    case 0x1027430eu: ecx = in_ecx; edx = in_edx; esi = machine_esi; edi = machine_edi; goto E_1027430e;
+    case 0x10274302u: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10274302;
+    case 0x1027430eu: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_1027430e;
     default: break;
     }
 E_102742e0:
@@ -47,8 +47,8 @@ E_102742e0:
     t4 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (20));
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (0)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10273ea0u)(t2, t1, 1u, in_edi, in_esi);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     ecx = t5;
     edx = t6;
     esi = t2;

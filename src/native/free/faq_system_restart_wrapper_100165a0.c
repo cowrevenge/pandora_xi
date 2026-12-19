@@ -3,13 +3,15 @@
 #include "faq_system_restart_wrapper_100165a0.h"
 #include "faq_system_restart_10017700.h"
 
-void faq_system_restart_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void faq_system_restart_wrapper(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (faq_system_restart(in_ecx, in_edx), 0u);
+    (faq_system_restart(&pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

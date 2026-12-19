@@ -5,12 +5,8 @@
 #include "XiActorHandle_GetActor_10081550.h"
 #include "ZoneMap_GetTargetGroundKindByte_get_member_helper_10168fc0.h"
 
-uint32_t ZoneMap_GetTargetGroundKindByte(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t ZoneMap_GetTargetGroundKindByte(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -28,16 +24,16 @@ double d3;
 ;
     switch (pnx_entry)
     {
-    case 0x10181944u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10181944;
-    case 0x1018194bu: eax = in_eax; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_1018194b;
-    case 0x1018198cu: eax = in_eax; edx = in_edx; goto E_1018198c;
-    case 0x10181991u: eax = in_eax; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_10181991;
+    case 0x10181944u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10181944;
+    case 0x1018194bu: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_1018194b;
+    case 0x1018198cu: eax = (*out_eax); edx = (*out_edx); goto E_1018198c;
+    case 0x10181991u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_10181991;
     default: break;
     }
 E_10181930:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-20)));
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 != 0u)
     {
         eax = t1;
@@ -65,8 +61,8 @@ E_1018194b:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
     t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
-    t6 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, cow_f2bits((double)(float)d3), t4, 0x41200000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0u, 0u, edx, 0u, 0u, cow_f2bits((double)(float)d3), 0x41200000u, &pnx_callee_st, &pnx_callee_top, 0u));
-    t7 = in_edx;
+    t6 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, cow_f2bits((double)(float)d3), t4, 0x41200000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0u, 0u, edx, 0u, 0u, cow_f2bits((double)(float)d3), 0x41200000u, pnx_st, pnx_top, 0u));
+    t7 = (*out_edx);
     if ((uint8_t)t6 != 0u)
     {
         eax = t6;
@@ -81,7 +77,7 @@ L_10181991: ;
 E_10181991:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t8 = (uint32_t)(uintptr_t)((ZoneMap_GetTargetGroundKindByte_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), &pnx_callee_eax), 0u));
+    t8 = (uint32_t)(uintptr_t)((ZoneMap_GetTargetGroundKindByte_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     return (t8 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x10377328u + t8));
     return eax;

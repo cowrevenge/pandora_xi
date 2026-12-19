@@ -3,7 +3,7 @@
 #include "CBaseAllocator_Decommit_102651b0.h"
 #include "CBaseAllocator_NotifySample_102650d0.h"
 
-uint32_t CBaseAllocator_Decommit(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseAllocator_Decommit(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -59,8 +59,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-24)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))((uint32_t)(uintptr_t)(self), edi);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (68)) != 0u)
     {
@@ -96,7 +96,7 @@ L_10265206: ;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (16))))(esi - 0xcu);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
         ebx = 1u;
@@ -110,14 +110,14 @@ L_10265206: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t9 = (CBaseAllocator_NotifySample(XI_CAST(unsigned char *, esi - 0xcu)), 0u);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     *out_edx = t11;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(t10, edi);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if (ebx != 0u)
     {
         ecx = t12;

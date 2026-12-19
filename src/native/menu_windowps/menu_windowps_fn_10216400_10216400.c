@@ -4,13 +4,13 @@
 #include "operator_delete_10311bf0.h"
 #include "sqKBSearchUnInit_103109ce.h"
 
-void menu_windowps_fn_10216400(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_windowps_fn_10216400(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (sqKBSearchUnInit(XI_CAST(unsigned char *, in_ecx), in_edx), 0u);
+    (sqKBSearchUnInit(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx)), 0u);
       if ((XI_GLOBAL(uint32_t, 0x1066454cu)) != 0) {
         operator_delete((XI_GLOBAL(uint32_t, 0x1066454cu)), in_eax);
         XI_GLOBAL(uint32_t, 0x1066454cu) = (uint32_t)(0);

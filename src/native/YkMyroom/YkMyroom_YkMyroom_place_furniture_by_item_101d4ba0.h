@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkMyroom_YkMyroom_place_furniture_by_item(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx);
+void YkMyroom_YkMyroom_place_furniture_by_item(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx);

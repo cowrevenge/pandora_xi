@@ -3,7 +3,7 @@
 #include "CYyObject_fn_1017abd0_1017abd0.h"
 #include "YmFreeMemSubO_vector_deleting_dtor_reset_member_helper_10171020.h"
 
-uint32_t CYyObject_fn_1017abd0(struct CYyObject *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CYyObject_fn_1017abd0(struct CYyObject *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,8 +39,8 @@ L_1017abf9: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         t1 = (YmFreeMemSubO_vector_deleting_dtor_reset_member_helper(XI_CAST(uint32_t *, esi - 0x1acu)), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (edi != 1u)
         {
             eax = t1;
@@ -58,7 +58,7 @@ L_1017abf9: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)((uint32_t)(uintptr_t)(self - 4u));
-        t4 = machine_edx;
+        t4 = (*out_edx);
         edx = t4;
     }
     *out_edx = edx;
@@ -68,8 +68,8 @@ L_1017ac20: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     t5 = (YmFreeMemSubO_vector_deleting_dtor_reset_member_helper(XI_PTRP(uint32_t *, self)), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t7;
@@ -82,7 +82,7 @@ L_1017ac20: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)((uint32_t)(uintptr_t)(self));
-        t8 = machine_edx;
+        t8 = (*out_edx);
         edx = t8;
     }
     *out_edx = edx;

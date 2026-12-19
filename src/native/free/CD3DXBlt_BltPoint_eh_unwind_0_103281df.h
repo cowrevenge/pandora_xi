@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CD3DXBlt_BltPoint_eh_unwind_0(uint32_t in_ebp, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t CD3DXBlt_BltPoint_eh_unwind_0(uint32_t in_ebp, uint32_t in_edx, uint32_t *out_edx);

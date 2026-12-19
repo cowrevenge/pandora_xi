@@ -4,10 +4,9 @@
 #include "font_usgaiji_shape_find_1011cec0.h"
 #include "menu_cnqframe_fn_1011c900_1011c900.h"
 
-uint32_t font_find_gaiji_shape_for_char(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t font_find_gaiji_shape_for_char(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,8 +48,8 @@ L_10190844: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         t1 = (menu_cnqframe_fn_1011c900(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             ecx = t2;
@@ -63,8 +62,8 @@ L_10190844: ;
         t4 = (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edi) + (0));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t5 = font_usgaiji_shape_find(t4, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
-        t6 = machine_edx;
+        t5 = font_usgaiji_shape_find(t4, ecx, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t6 = (*out_edx);
         eax = t5;
         ecx = loc_4 + t5;
         edx = t6;
@@ -78,8 +77,8 @@ L_10190875: ;
     t7 = xi_ld8(XI_PTR(unsigned char *, arg1 + esi + 1u)) | xi_ld8(XI_PTR(unsigned char *, edi) + (0)) << 8u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = font_usgaiji_shape_find(t7, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
-    t9 = machine_edx;
+    t8 = font_usgaiji_shape_find(t7, ecx, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = (*out_edx);
     eax = t8;
     ecx = loc_4 + t8;
     edx = t9;

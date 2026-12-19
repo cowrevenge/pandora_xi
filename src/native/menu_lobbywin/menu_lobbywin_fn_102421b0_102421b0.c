@@ -3,9 +3,8 @@
 #include "menu_lobbywin_fn_102421b0_102421b0.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 
-uint32_t menu_lobbywin_fn_102421b0(struct menu_lobbywin *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_lobbywin_fn_102421b0(struct menu_lobbywin *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -21,8 +20,8 @@ uint32_t eax = (XI_GLOBAL(uint32_t, 0x1066908cu));
 
     *out_eax = eax;
     *out_edx = edx;
-    (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), eax, in_ebx, ecx, in_edi, edx, in_esi, in_edi, edx, in_esi, eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), eax, in_ebx, ecx, in_edi, edx, in_esi, in_edi, edx, in_esi, eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

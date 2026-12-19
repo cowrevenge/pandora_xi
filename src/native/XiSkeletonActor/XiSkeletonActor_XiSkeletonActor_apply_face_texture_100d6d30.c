@@ -3,13 +3,12 @@
 #include "XiSkeletonActor_XiSkeletonActor_apply_face_texture_100d6d30.h"
 #include "CYyTexMng_FindByNameInResource_1003af10.h"
 
-void XiSkeletonActor_XiSkeletonActor_apply_face_texture(struct XiSkeletonActor *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void XiSkeletonActor_XiSkeletonActor_apply_face_texture(struct XiSkeletonActor *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -82,7 +81,7 @@ double d19;
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)((XI_GLOBAL(uint32_t, 0x1035f60cu))));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
-        t1 = CYyTexMng_FindByNameInResource(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (XI_GLOBAL(uint32_t, 0x1035f60cu)), eax, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047b970u)), in_edi, edx, esi, in_ebp, ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        t1 = CYyTexMng_FindByNameInResource(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (XI_GLOBAL(uint32_t, 0x1035f60cu)), eax, in_ebp, ebx, in_edi, esi, in_ebp, ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         self->field_0x868 = (uint32_t)(t1);
 ;
         t2 = (self->field_0x840) | 0x80000u;
@@ -201,7 +200,7 @@ L_100d6e3e: ;
     t14 = (self->sema);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t15 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (108))))((uint32_t)(uintptr_t)(self));
-    t16 = in_edx;
+    t16 = (*out_edx);
     if ((uint8_t)t15 == 0u)
     {
         eax = t15;
@@ -221,7 +220,7 @@ L_100d6e3e: ;
         *out_edx = (self->sema);
         t20 = (self->sema);
         ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (1052))))((uint32_t)(uintptr_t)(self));
-        t21 = in_edx;
+        t21 = (*out_edx);
         d22 = xi_fpop(pnx_st, pnx_top);
         XI_GLOBAL(float, 0x104570f8u) = (float)d22;
 ;
@@ -233,7 +232,7 @@ L_100d6e3e: ;
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
         t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (self->sema)) + (1032))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
-        t26 = in_ecx;
+        t26 = (*out_ecx);
         t27 = xi_ld32(XI_PTR(unsigned char *, t25) + (0));
         XI_GLOBAL(uint32_t, 0x10457268u) = (uint32_t)(t27);
 ;
@@ -246,7 +245,7 @@ L_100d6e3e: ;
     t28 = (self->sema);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t29 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (112))))((uint32_t)(uintptr_t)(self));
-    t30 = in_edx;
+    t30 = (*out_edx);
     if ((uint8_t)t29 == 0u)
     {
         eax = t29;
@@ -275,7 +274,7 @@ L_100d6e3e: ;
     t36 = (self->sema);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t36) + (116))))((uint32_t)(uintptr_t)(self));
-    t37 = in_edx;
+    t37 = (*out_edx);
     *out_eax = (self->sema);
     t38 = (self->sema);
     t39 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t38) + (120))))((uint32_t)(uintptr_t)(self));

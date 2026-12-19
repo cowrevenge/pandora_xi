@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

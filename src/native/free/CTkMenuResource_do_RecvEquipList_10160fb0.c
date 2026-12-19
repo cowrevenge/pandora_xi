@@ -4,7 +4,7 @@
 #include "CTkMenuResource_do_RecvEquipList_shared_step_100e4be0.h"
 #include "RecvEquipList_100e4c00.h"
 
-uint32_t CTkMenuResource_do_RecvEquipList(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkMenuResource_do_RecvEquipList(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -29,8 +29,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (CTkMenuResource_do_RecvEquipList_shared_step(eax, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)(uint16_t)t1 <= 0) goto L_10161004;
     ecx = t2;
     edx = t3;
@@ -42,8 +42,8 @@ L_10160fe1: ;
     t4 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t5 = RecvEquipList(t4, esi);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (t5 == 0u)
     {
         ecx = t6;

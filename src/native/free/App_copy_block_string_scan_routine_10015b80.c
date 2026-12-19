@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "App_copy_block_string_scan_routine_10015b80.h"
 
-void App_copy_block_string_scan_routine(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void App_copy_block_string_scan_routine(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[360];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ unsigned af;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-292), xi_ld32(pnx_sp0 + (-280)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)))(0x104u, (uint32_t)(uintptr_t)(pnx_sp0 + (-264)));   /* kernel32.dll!GetCurrentDirectoryA */
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     edi = arg1;
     eax = 0u;
     ecx = 0xffffffffu;

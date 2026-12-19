@@ -3,7 +3,7 @@
 #include "FDtLink_dtor_101100b0.h"
 #include "FDtObject_dtor_10112520.h"
 
-void FDtLink_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void FDtLink_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,7 +11,7 @@ void FDtLink_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t 
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10332ea0u);
 ;
-    pnx_tail_10112520_101100b0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
+    pnx_tail_10112520_101100b0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (*out_ecx))));
     return;
       return;
 /* COW_LIFTED END */

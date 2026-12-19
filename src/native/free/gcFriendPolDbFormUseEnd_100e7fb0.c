@@ -5,6 +5,8 @@
 
 void gcFriendPolDbFormUseEnd(uint32_t in_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,7 +22,7 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x104df770u));
     if (eax != 2u) goto L_100e7fd9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    gcFriendPolDbFormRelease(eax, ecx, in_edx); return;
+    gcFriendPolDbFormRelease(eax, &pnx_callee_ecx, &pnx_callee_edx); return;
 L_100e7fd9: ;
     return;
 }

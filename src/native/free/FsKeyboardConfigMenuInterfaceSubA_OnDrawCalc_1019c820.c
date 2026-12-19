@@ -5,10 +5,9 @@
 #include "FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -27,9 +26,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (FsKeyLayoutMenu_menu_key_topu_shared_step(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (FsKeyLayoutMenu_menu_key_topu_shared_step(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         ecx = t2;
@@ -50,7 +49,7 @@ uint32_t eax;
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)eax + xi_ld32(self + (20)) + 0x28u);
     xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(0u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(self + (40), (uint8_t)(0u));
     return;
 L_1019c879: ;
@@ -76,14 +75,14 @@ L_1019c89a: ;
     }
     eax = eax + 1u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(self + (40), (uint8_t)(0u));
     return;
 L_1019c8ae: ;
     xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0x29u), (uint8_t)(0u));
 L_1019c8b3: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(self + (40), (uint8_t)(0u));
     return;
 L_1019c8c2: ;
@@ -103,7 +102,7 @@ L_1019c8c2: ;
     return;
 L_1019c8e0: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_1019c8e5: ;
     xi_st8(self + (40), (uint8_t)(0u));
 L_1019c8e9: ;

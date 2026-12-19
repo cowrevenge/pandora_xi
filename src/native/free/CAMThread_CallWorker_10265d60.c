@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CAMThread_CallWorker_10265d60.h"
 
-uint32_t CAMThread_CallWorker(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CAMThread_CallWorker(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,8 +25,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x18u));
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (xi_ld32(self + (20)) != 0u)
     {
         edx = t2;
@@ -38,7 +38,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(ecx, (uint32_t)(uintptr_t)(self + 0x18u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return 0x80004005u;
 L_10265d86: ;
@@ -47,16 +47,16 @@ L_10265d86: ;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))))(t4, t4);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     t7 = xi_ld32(self + (8));
     *out_edx = t7;
     t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))))(t6, t7, 0xffffffffu);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     *out_edx = t10;
     t11 = xi_ld32(self + (16));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(t9, (uint32_t)(uintptr_t)(self + 0x18u));
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_edx = t12;
     return t11;
     return eax;

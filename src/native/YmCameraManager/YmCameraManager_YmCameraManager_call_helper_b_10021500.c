@@ -4,9 +4,8 @@
 #include "Camera_SetTargetIfMoved_1001e780.h"
 #include "YmCameraManager_CloseUp_1001ecb0.h"
 
-uint32_t YmCameraManager_YmCameraManager_call_helper_b(struct YmCameraManager *self, uint32_t arg0, uint32_t arg1, uint32_t entry_esi, uint32_t esi, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t YmCameraManager_YmCameraManager_call_helper_b(struct YmCameraManager *self, uint32_t arg0, uint32_t arg1, uint32_t entry_esi, uint32_t esi, uint32_t *out_eax, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -24,7 +23,7 @@ uint32_t YmCameraManager_YmCameraManager_call_helper_b(struct YmCameraManager *s
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_eax = arg0;
-    (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg0, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg0, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* Second call: thiscall FUN_1001ecb0(self, arg1)
        Original stack before call:
@@ -34,7 +33,7 @@ uint32_t YmCameraManager_YmCameraManager_call_helper_b(struct YmCameraManager *s
        The callee pops its one stack argument, leaving esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)). */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     *out_esi = (uint32_t)(uintptr_t)(self);
-    YmCameraManager_CloseUp(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    YmCameraManager_CloseUp(XI_PTRP(unsigned char *, self), arg1, 0u, 0u, 0u, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
 
     /* pop esi */
     *out_esi = entry_esi;
@@ -42,6 +41,6 @@ uint32_t YmCameraManager_YmCameraManager_call_helper_b(struct YmCameraManager *s
     /* ret 8 */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (12)));
 
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

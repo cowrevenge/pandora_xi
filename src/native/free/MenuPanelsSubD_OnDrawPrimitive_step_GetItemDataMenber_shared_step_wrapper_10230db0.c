@@ -3,7 +3,7 @@
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper_10230db0.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_102308e0.h"
 
-uint32_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
+uint32_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,7 +15,7 @@ uint32_t t1;
 L_10230dbb: ;
     t1 = (arg1 & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) - 0x2000u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(0u, t1, in_eax, in_ecx, in_of, in_pf, in_sf, in_zf, in_eax);
+    t2 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(0u, t1, in_eax, (*out_ecx), in_of, in_pf, in_sf, in_zf, in_eax);
     return (t2 & 0xffffff00u) | (uint8_t)t2 != 0u;
     return 0u;
 }

@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bda10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_XiAtelMess_MesDecode_inner_step_b_100bda10.h"
+#include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_10161250.h"
 
-uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step_b(uint32_t *sp0, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step_b(uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,6 +36,6 @@ const uint32_t obj = (XI_GLOBAL(uint32_t, 0x10578428u));
      * path uses ret 4, and the tail callee is treated as popping its own
      * stack argument.
      */
-    return ((uint32_t (*)(uint32_t))(uintptr_t)0x10161250u)(arg);
+    return MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step(XI_CAST(unsigned char *, arg), 0u, 0u, 0u, 0u, arg);
     return 0u;
 }

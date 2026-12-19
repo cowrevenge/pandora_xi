@@ -4,10 +4,9 @@
 #include "TextInputFiles_TestBit_101938d0.h"
 #include "config_get_value_10193850.h"
 
-uint32_t TextInputFiles_GetSettingMapped(uint32_t arg0, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t TextInputFiles_GetSettingMapped(uint32_t arg0, uint32_t eax, uint32_t edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t param_1 = 0u;
     uint32_t param_2 = 0u;
     unsigned char pnx_frame[72];
@@ -31,8 +30,8 @@ uint32_t r;
 
     /* Preserve edx exactly as the original would leave it after the tail call.
        Since the tail callee is invoked through the helper, copy its edx back. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
-    return TextInputFiles_TestBit(r, p2, 0u, &pnx_callee_edx);
+    return TextInputFiles_TestBit(r, p2, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return 0u;
 }

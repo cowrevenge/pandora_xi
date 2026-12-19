@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YmScheduler_fn_10071a30(struct YmScheduler *self, uint32_t eax, uint32_t in_edx, uint32_t *out_edx);
+uint32_t YmScheduler_fn_10071a30(struct YmScheduler *self, uint32_t eax, uint32_t *out_edx);

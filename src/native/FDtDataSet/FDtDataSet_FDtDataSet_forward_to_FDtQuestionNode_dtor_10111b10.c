@@ -3,11 +3,12 @@
 #include "FDtDataSet_FDtDataSet_forward_to_FDtQuestionNode_dtor_10111b10.h"
 #include "FDtQuestionNode_dtor_10110ca0.h"
 
-void FDtDataSet_FDtDataSet_forward_to_FDtQuestionNode_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void FDtDataSet_FDtDataSet_forward_to_FDtQuestionNode_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -17,7 +18,7 @@ void FDtDataSet_FDtDataSet_forward_to_FDtQuestionNode_dtor(uint32_t *param_1, ui
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10332f1cu);
 ;
-    pnx_tail_10110ca0_10111b10((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0u)), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebp), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
+    pnx_tail_10110ca0_10111b10((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0u)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebp), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

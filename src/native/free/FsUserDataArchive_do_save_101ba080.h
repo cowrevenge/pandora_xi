@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t FsUserDataArchive_do_save(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t FsUserDataArchive_do_save(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_edx);

@@ -3,7 +3,7 @@
 #include "YkWndSearchMain_fn_1020be90_1020be90.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndSearchMain_fn_1020be90(struct YkWndSearchMain *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndSearchMain_fn_1020be90(struct YkWndSearchMain *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -30,8 +30,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
     t4 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     eax = t4;

@@ -4,7 +4,7 @@
 #include "YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language_100e4910.h"
 #include "config_get_value_10193850.h"
 
-void YkWndPartySolo1_fn_10205a60(struct YkWndPartySolo1 *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndPartySolo1_fn_10205a60(struct YkWndPartySolo1 *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -35,9 +35,9 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (config_get_value(0x98u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (config_get_value(0x98u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         self->field_0x2c = (uint32_t)(t1);
 ;
         if (t1 != 0u)
@@ -62,8 +62,8 @@ uint32_t eax;
         *out_eax = t6;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t7 = (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(t6, eax, ecx, edx), 0u);
-        t8 = machine_edx;
+        t7 = (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(t6, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
         self->field_0x30 = (uint8_t)(1u);
 ;
         eax = t7;

@@ -3,10 +3,9 @@
 #include "TargetMenuSubB_copy_first_text_bounded_10154b30.h"
 #include "TargetMenuSubB_do_IsTypeOne_10258230.h"
 
-void TargetMenuSubB_copy_first_text_bounded(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+void TargetMenuSubB_copy_first_text_bounded(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,7 +17,7 @@ uint32_t eax;
     uint32_t t5;
     xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)(0u));
     t1 = xi_ld32(self + (16));
-    t2 = TargetMenuSubB_do_IsTypeOne(arg3, arg1, arg2, arg3, arg4, 0u, 0u, 0u, arg3, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    t2 = TargetMenuSubB_do_IsTypeOne(arg3, arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     if (t2 == 0u)
     {
         eax = t2;
@@ -32,8 +31,8 @@ uint32_t eax;
     t3 = xi_ld32(self + (24));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = TargetMenuSubB_do_IsTypeOne(arg3, arg1 + eax, arg2 - eax, arg3, arg4, 0u, 0u, 0u, arg3, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
-    t5 = in_edx;
+    t4 = TargetMenuSubB_do_IsTypeOne(arg3, arg1 + eax, arg2 - eax, arg3, arg4, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 }

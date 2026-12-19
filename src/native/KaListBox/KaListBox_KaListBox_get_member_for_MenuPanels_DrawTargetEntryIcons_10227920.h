@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons(uint32_t *param_1, uint32_t *out_eax);

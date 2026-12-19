@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_fn_1002d860_1002d860.h"
 
-void YmScheduler_fn_1002d860(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YmScheduler_fn_1002d860(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,9 +16,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1002d869u: in_eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; self = XI_CAST(struct YmScheduler *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d869;
-    case 0x1002d870u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; self = XI_CAST(struct YmScheduler *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d870;
-    case 0x1002d87eu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d87e;
+    case 0x1002d869u: in_eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct YmScheduler *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d869;
+    case 0x1002d870u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct YmScheduler *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d870;
+    case 0x1002d87eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d87e;
     default: break;
     }
 E_1002d860:
@@ -44,7 +44,7 @@ E_1002d870:
             t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(ecx, 1u);
-            t3 = machine_edx;
+            t3 = (*out_edx);
             self->field_0x5e = (uint32_t)(0u);
 ;
             eax = t2;

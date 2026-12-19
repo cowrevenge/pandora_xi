@@ -3,7 +3,7 @@
 #include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_e_100fce60.h"
 #include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step_100fcdd0.h"
 
-void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_e(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_e(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

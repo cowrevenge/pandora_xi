@@ -2,17 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCliinitProc_begin_zone_100f9a30.h"
 #include "fn_10312031_10312031.h"
+#include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_100f9940.h"
 #include "gcMainDivisionYouProcSet_100f0510.h"
 #include "gcZoneInit_100f9eb0.h"
 
-uint32_t gcLoginCliinitProc_begin_zone(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcLoginCliinitProc_begin_zone(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[376];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,19 +37,19 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100f9a46u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_edi = xi_ld32(pnx_sp0 + (-264)); in_esi = xi_ld32(pnx_sp0 + (-260)); *out_edi = xi_ld32(pnx_sp0 + (-264)); *out_esi = xi_ld32(pnx_sp0 + (-260)); goto E_100f9a46;
-    case 0x100f9a5bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9a5b;
-    case 0x100f9a65u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9a65;
-    case 0x100f9a72u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9a72;
-    case 0x100f9a79u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9a79;
-    case 0x100f9a89u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9a89;
-    case 0x100f9a90u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9a90;
-    case 0x100f9acau: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9aca;
-    case 0x100f9ad1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9ad1;
-    case 0x100f9adcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9adc;
-    case 0x100f9af2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9af2;
-    case 0x100f9b00u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9b00;
-    case 0x100f9b03u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f9b03;
+    case 0x100f9a46u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-264)); in_esi = xi_ld32(pnx_sp0 + (-260)); *out_edi = xi_ld32(pnx_sp0 + (-264)); *out_esi = xi_ld32(pnx_sp0 + (-260)); goto E_100f9a46;
+    case 0x100f9a5bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9a5b;
+    case 0x100f9a65u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9a65;
+    case 0x100f9a72u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9a72;
+    case 0x100f9a79u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9a79;
+    case 0x100f9a89u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9a89;
+    case 0x100f9a90u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9a90;
+    case 0x100f9acau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9aca;
+    case 0x100f9ad1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9ad1;
+    case 0x100f9adcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9adc;
+    case 0x100f9af2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9af2;
+    case 0x100f9b00u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9b00;
+    case 0x100f9b03u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f9b03;
     default: break;
     }
 E_100f9a30:
@@ -62,8 +60,8 @@ E_100f9a30:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-308), xi_ld32(pnx_sp0 + (-264)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329458u)))(arg2);   /* ws2_32.dll!ntohs */
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -74,8 +72,8 @@ E_100f9a46:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-256)));
-    t4 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), 0x10352ff0u, (uint16_t)eax, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-    t5 = machine_edx;
+    t4 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), 0x10352ff0u, (uint16_t)eax, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_100f9a5b:
@@ -83,9 +81,9 @@ E_100f9a5b:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-254));
     xi_st32(pnx_sp0 + (256), xi_ld32(pnx_sp0 + (-276)));
-    t6 = gcMainDivisionYouProcSet((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-254)), in_eax);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = gcMainDivisionYouProcSet((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-254)), (*out_eax));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     eax = t6;
     ecx = t7;
     edx = t8;
@@ -93,7 +91,7 @@ E_100f9a65:
     xi_st32(pnx_sp0 + (-284), (uint32_t)(arg9));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-280)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f9940u)(arg9);
+    t9 = gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(XI_CAST(unsigned char *, arg9), arg9, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t9;
 E_100f9a72:
     if ((uint8_t)eax == 0u) goto L_100f9ad1;
@@ -121,8 +119,8 @@ E_100f9a90:
     *out_eax = arg3;
     *out_ecx = arg1;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-264)));
-    t10 = gcZoneInit(0u, 0u, arg1, arg2, arg3, eax, arg4, arg5, arg8, arg9, arg10, in_df, eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t11 = in_ecx;
+    t10 = gcZoneInit(0u, 0u, arg1, arg2, arg3, eax, arg4, arg5, arg8, arg9, arg10, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = (*out_ecx);
     eax = t10;
     ecx = t11;
 E_100f9aca:

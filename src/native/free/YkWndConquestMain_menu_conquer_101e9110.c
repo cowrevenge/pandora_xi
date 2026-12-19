@@ -5,12 +5,11 @@
 #include "YkWndConquestData_Open_101e8500.h"
 #include "YkWndConquestMain_Close_101e6ca0.h"
 
-void YkWndConquestMain_menu_conquer(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndConquestMain_menu_conquer(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -46,7 +45,7 @@ uint32_t cf;
     if ((XI_GLOBAL(uint32_t, 0x10663648u)) != 0u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-        t1 = YkWndConquestData_Open(0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+        t1 = YkWndConquestData_Open(0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         if (t1 != 0u)
         {
             edi = t1;
@@ -75,8 +74,8 @@ uint32_t cf;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
             t4 = YkWndConquestMain_Close(t3, 1u);
-            t5 = in_ecx;
-            t6 = in_edx;
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             if ((uint8_t)t4 == 0u)
             {
                 eax = t4;
@@ -183,7 +182,7 @@ L_101e92d8: ;
             xi_st8(self + (22), (uint8_t)(t14 >> 6u & 1u));
             xi_st8(XI_PTRP(unsigned char *, self) + (23), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, edi) + (136))));
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10381f34u, 1u, 0u, ebx, 0x10621838u, edi, edx, esi, zf, ebx, edi, esi, 0x10381f34u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10381f34u, 1u, 0u, ebx, 0x10621838u, edi, edx, esi, zf, ebx, edi, esi, 0x10381f34u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         }
     }
     return;

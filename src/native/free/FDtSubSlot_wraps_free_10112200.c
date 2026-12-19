@@ -3,10 +3,9 @@
 #include "FDtSubSlot_wraps_free_10112200.h"
 #include "FDtSubSlot_wraps_free_10112200.h"
 
-uint32_t FDtSubSlot_wraps_free(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FDtSubSlot_wraps_free(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,7 +32,7 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 1u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
@@ -47,9 +46,9 @@ uint32_t eax;
     {
         ecx = t4;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t5 = FDtSubSlot_wraps_free(XI_CAST(unsigned char *, ecx), 1u, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t5 = FDtSubSlot_wraps_free(XI_CAST(unsigned char *, ecx), 1u, eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         eax = t5;
         ecx = t6;
         edx = t7;

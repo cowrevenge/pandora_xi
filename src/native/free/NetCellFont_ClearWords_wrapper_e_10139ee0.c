@@ -3,13 +3,13 @@
 #include "NetCellFont_ClearWords_wrapper_e_10139ee0.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void NetCellFont_ClearWords_wrapper_e(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void NetCellFont_ClearWords_wrapper_e(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, in_ecx)), 0u);
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x5a));
       xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));

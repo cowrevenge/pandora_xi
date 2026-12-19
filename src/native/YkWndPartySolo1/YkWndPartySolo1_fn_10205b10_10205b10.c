@@ -47,7 +47,7 @@ L_10205b3d: ;
         *out_ebx = esi + 1u;
         *out_edi = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-24)));
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), esi + 1u, 1u, 1u, ebx, 0u, edx, edx, &pnx_callee_edx), 0u);
+        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), esi + 1u, 1u, 1u, ebx, 0u, edx, &pnx_callee_edx), 0u);
         if (((self->field_0x2c) & 1u << (xi_ld8(XI_PTR(unsigned char *, 0x10385388u + esi + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) * 5u)) & 0x1fu)) == 0u)
         {
             eax = (self->field_0x2c);

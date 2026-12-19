@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t ZoneRectHitCk2_forward_indirect(unsigned char *self, uint32_t in_eax, uint32_t in_edx);
+uint32_t ZoneRectHitCk2_forward_indirect(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8);

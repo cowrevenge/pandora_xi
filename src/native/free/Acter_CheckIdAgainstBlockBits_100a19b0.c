@@ -3,7 +3,7 @@
 #include "Acter_CheckIdAgainstBlockBits_100a19b0.h"
 #include "NetCellFont_GetBlock2CFD8_100e47a0.h"
 
-uint32_t Acter_CheckIdAgainstBlockBits(uint32_t arg, uint32_t edx_after_call, uint32_t in_ecx, uint32_t *out_edx)
+uint32_t Acter_CheckIdAgainstBlockBits(uint32_t arg, uint32_t edx_after_call, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -11,7 +11,7 @@ uint32_t Acter_CheckIdAgainstBlockBits(uint32_t arg, uint32_t edx_after_call, ui
 const unsigned char *local = pnx_sp0 - (4);
     /* Original: push ecx; lea eax,[esp]; push eax; call ...
        The local slot initially contains the entry ecx. */
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ecx));
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((*out_ecx)));
 
     const uint32_t callee_eax = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47a0u)((uint32_t)(uintptr_t)(local));
 

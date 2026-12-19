@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqIOHooks_logic_small_102912d0.h"
 
-void SqIOHooks_logic_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4)
+void SqIOHooks_logic_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,8 +12,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102912dbu: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102912db;
-    case 0x102912e1u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102912e1;
+    case 0x102912dbu: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102912db;
+    case 0x102912e1u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102912e1;
     default: break;
     }
 E_102912d0:

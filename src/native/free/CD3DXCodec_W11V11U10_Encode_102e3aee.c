@@ -4,14 +4,11 @@
 #include "CD3DXCodec_Convert_102e17b2.h"
 #include "D3DX_codec_fpu_set_truncate_102e2005.h"
 
-void CD3DXCodec_W11V11U10_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXCodec_W11V11U10_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +33,7 @@ double d10;
         t1 = arg_0xc;
         *out_eax = in_eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-    t2 = (uint32_t)(uintptr_t)(CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, in_eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t2 = (uint32_t)(uintptr_t)(CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, in_eax, (uint32_t)(uintptr_t)(self), edx, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         arg_0xc = (uint32_t)(t2);
     }
     t3 = (arg1 & 3u) * 0x20u + (arg2 & 3u) * 4u + xi_ld32(self + (44));
@@ -46,7 +43,7 @@ double d10;
     t6 = xi_ld32(self + (4180));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-32)));
     (D3DX_codec_fpu_set_truncate(XI_CAST(unsigned char *, xi_ld32(self + (44))), pnx_fcw, &pnx_fcw), 0u);
-    t7 = in_edx;
+    t7 = (*out_edx);
     if (xi_ld32(self + (4184)) == 0u)
     {
         edx = t7;

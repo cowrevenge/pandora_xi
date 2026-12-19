@@ -5,7 +5,7 @@
 uint32_t Cell_clear_block_small(unsigned char *self, uint32_t in_df, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t addr = 0u;
-addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     uint32_t count = 0x40u;
     const uint32_t step = in_df ? 0xFFFFFFFCu : 4u;
 

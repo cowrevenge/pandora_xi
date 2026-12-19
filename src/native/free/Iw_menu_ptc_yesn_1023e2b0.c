@@ -5,7 +5,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "LobbyUi_WaitForState1_1023e4d0.h"
 
-void Iw_menu_ptc_yesn(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void Iw_menu_ptc_yesn(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -27,9 +27,9 @@ void Iw_menu_ptc_yesn(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (24), (uint32_t)(param_1));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (28), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (20), (uint32_t)(param_3));
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 0x103883c8u, 1, 0, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x103883c8u, 1, 0, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      iVar1 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30, (XI_GLOBAL(uint32_t, 0x10669004u)), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139208u, in_edx, 0u, &pnx_callee_edx), 0u);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 0x103883c8u, 1, 0, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 0x103883c8u, 1, 0, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      iVar1 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139208u, (*out_edx), 0u, &pnx_callee_edx), 0u);
       if (iVar1 < 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }

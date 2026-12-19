@@ -3,7 +3,7 @@
 #include "YkBitmap_dtor_wrapper_101c71d0.h"
 #include "YkBitmap_dtor_101c6c90.h"
 
-uint32_t YkBitmap_dtor_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkBitmap_dtor_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -14,7 +14,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = (uint32_t)(uintptr_t)((YkBitmap_dtor((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;

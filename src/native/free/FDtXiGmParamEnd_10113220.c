@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXiGmParamEnd_10113220.h"
 
-void FDtXiGmParamEnd(uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void FDtXiGmParamEnd(uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,8 +20,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(0xb5u, 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(0xb6u, 0u);
     return;

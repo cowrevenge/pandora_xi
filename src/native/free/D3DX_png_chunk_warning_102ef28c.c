@@ -45,6 +45,6 @@ const unsigned char *buf = pnx_sp0 - (84);
     *out_ebp = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (0));
 
     /* 102ef2b0: ret; eax/edx are whatever the last callee left in them. */
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

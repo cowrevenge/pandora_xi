@@ -3,7 +3,7 @@
 #include "IwLoadCharInfo_inner_step_100db6f0.h"
 #include "IwLoadCharInfo_inner_step_inner_step_100ef810.h"
 
-void IwLoadCharInfo_inner_step(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void IwLoadCharInfo_inner_step(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

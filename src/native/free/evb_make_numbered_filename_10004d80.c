@@ -4,7 +4,7 @@
 #include "evb_build_record_dir_path_10004dd0.h"
 #include "fn_10312031_10312031.h"
 
-void evb_make_numbered_filename(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void evb_make_numbered_filename(uint32_t param_1, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,7 +16,7 @@ void evb_make_numbered_filename(uint32_t param_1, uint32_t in_eax, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     iVar1 = (XI_GLOBAL(uint32_t, 0x10455b08u)) * 0x104 + 0x103d3cc0;
-      fn_10312031(0u, XI_CAST(unsigned char *, iVar1), 0x1034f8d4, 0x1034f8d4, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+      fn_10312031(0u, XI_CAST(unsigned char *, iVar1), 0x1034f8d4, 0x1034f8d4, (XI_GLOBAL(uint32_t, 0x10455b08u)), in_ebp, in_ecx, (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       (evb_build_record_dir_path(iVar1), 0u);
       XI_GLOBAL(uint32_t, 0x10455b08u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10455b08u)) + 1);
 ;

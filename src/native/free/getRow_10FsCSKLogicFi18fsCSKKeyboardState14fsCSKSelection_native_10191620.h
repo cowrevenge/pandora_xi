@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax);
+void getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax);

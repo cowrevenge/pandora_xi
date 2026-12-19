@@ -3,9 +3,8 @@
 #include "YkWndClinkItem_build_rows_101e3a20.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
-uint32_t YkWndClinkItem_build_rows(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndClinkItem_build_rows(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -25,8 +24,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
-    t1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)), 1u, eax, &pnx_callee_edx);
-    t2 = in_ecx;
+    t1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
     if ((uint8_t)t1 == 0u) goto L_101e3a6c;
     eax = t1;
     ecx = t2;
@@ -44,8 +43,8 @@ L_101e3a6c: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)), 2u, eax, &pnx_callee_edx);
-    t4 = in_edx;
+    t3 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)), 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;

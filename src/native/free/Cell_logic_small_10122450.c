@@ -4,7 +4,7 @@
 #include "Cell_switch_routine_i_10122480.h"
 #include "Cell_switch_routine_j_10122590.h"
 
-void Cell_logic_small(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void Cell_logic_small(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -15,9 +15,9 @@ void Cell_logic_small(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32
       if (cVar1 == '\0') {
         cVar1 = (Cell_switch_routine_j(in_esi, &pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
-          *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
         }
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

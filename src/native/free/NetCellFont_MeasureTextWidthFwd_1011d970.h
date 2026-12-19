@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void NetCellFont_MeasureTextWidthFwd(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void NetCellFont_MeasureTextWidthFwd(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_1011d440_1011d970(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);

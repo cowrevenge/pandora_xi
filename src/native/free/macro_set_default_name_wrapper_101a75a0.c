@@ -6,6 +6,7 @@
 void macro_set_default_name_wrapper(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,7 +20,7 @@ uint32_t eax;
     arg_0x8 = (uint32_t)(eax);
     arg_0x4 = (uint32_t)(ecx);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    macro_set_default_name(ecx, in_edx, eax, 0u, ecx, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx); return;
+    macro_set_default_name(ecx, in_edx, eax, 0u, ecx, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return;
     return;
 L_101a75bd: ;
     return;

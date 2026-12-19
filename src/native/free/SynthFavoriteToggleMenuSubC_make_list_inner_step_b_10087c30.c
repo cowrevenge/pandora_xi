@@ -3,7 +3,7 @@
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_b_10087c30.h"
 #include "CTkPersonaProf_OnDrawPrimitive_touch_globals_helper_10087b20.h"
 
-void SynthFavoriteToggleMenuSubC_make_list_inner_step_b(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void SynthFavoriteToggleMenuSubC_make_list_inner_step_b(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -13,7 +13,7 @@ void SynthFavoriteToggleMenuSubC_make_list_inner_step_b(uint32_t in_eax, uint32_
     uint8_t bVar3;
     int iVar4;
     uint32_t puVar5;
-    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
+    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper((*out_eax));
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }

@@ -3,7 +3,7 @@
 #include "player_actor_get_ground_flags_101cc4c0.h"
 #include "player_actor_get_ground_flags_read_members_helper_1009ab20.h"
 
-uint32_t player_actor_get_ground_flags(uint32_t in_eax, uint32_t in_edx)
+uint32_t player_actor_get_ground_flags(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -26,7 +26,7 @@ uint32_t eax;
     ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)eax * 4u));
     eax = (uint32_t)(int16_t)eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (player_actor_get_ground_flags_read_members_helper(XI_CAST(uint32_t *, ecx), eax, &pnx_callee_eax), 0u);
+    t1 = (player_actor_get_ground_flags_read_members_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
     return (t1 & 0xffffff00u) | (uint8_t)t1 == 1u;
 L_101cc4e4: ;
     return eax & 0xffffff00u;

@@ -6,11 +6,8 @@
 #include "YkPartyListBase_GetPartyLoot_10203130.h"
 #include "YkWndPartyLeader1_fn_101cc330_101cc330.h"
 
-void YkWndPartyMember_OnOK(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndPartyMember_OnOK(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[212];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 172;
@@ -31,19 +28,19 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1020528fu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1020528f;
-    case 0x102052a6u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_102052a6;
-    case 0x102052b0u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_102052b0;
-    case 0x102052b9u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_102052b9;
-    case 0x102052eeu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_102052ee;
-    case 0x102052fbu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_102052fb;
+    case 0x1020528fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1020528f;
+    case 0x102052a6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102052a6;
+    case 0x102052b0u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102052b0;
+    case 0x102052b9u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102052b9;
+    case 0x102052eeu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102052ee;
+    case 0x102052fbu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102052fb;
     default: break;
     }
 E_10205280:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-144), xi_ld32(pnx_sp0 + (-128)));
-    t1 = (YkWndPartyLeader1_fn_101cc330(in_eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (YkWndPartyLeader1_fn_101cc330((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -55,7 +52,7 @@ E_10205280:
 E_1020528f:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0xc2u));
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xc2u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xc2u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xc2u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xc2u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_102052a6: ;
 E_102052a6:
@@ -65,9 +62,9 @@ E_102052b0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    t3 = YkPartyListBase_GetPartyLoot(XI_CAST(unsigned char *, ecx), ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = YkPartyListBase_GetPartyLoot(XI_CAST(unsigned char *, ecx), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 == 0u)
     {
         eax = t3;
@@ -86,24 +83,24 @@ E_102052b9:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-132)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 2u);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     *out_edx = t8;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-120)));
     t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), t6, xi_ld32(pnx_sp0 + (-132)), xi_ld32(pnx_sp0 + (-128)), xi_ld32(pnx_sp0 + (-124)));
-    t10 = machine_edx;
+    t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-128)));
-    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
+    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax));
     return;
 L_102052ee: ;
 E_102052ee:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
 L_102052fb: ;
 E_102052fb:
     return;

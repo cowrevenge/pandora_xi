@@ -7,10 +7,9 @@
 #include "MeritConfirmMenuSubA_do_GetCurPos_1014b530.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
-void MeritConfirmMenuSubA_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void MeritConfirmMenuSubA_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -54,8 +53,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (uint32_t)(uintptr_t)((MeritConfirmMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((MeritConfirmMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (*out_edx);
     if (arg_0x4 == 0u)
     {
         eax = (t2 & 0xffffff00u) | arg_0x4;
@@ -76,11 +75,11 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = CTkMenuMng_fn_10161500(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10621900u))), esi, 0u, 0u, esi, esi, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = CTkMenuMng_fn_10161500(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10621900u))), esi, 0u, 0u, esi, esi, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
-    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t5, &pnx_callee_edx), 0u);
-    t7 = machine_edx;
+    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     t8 = (XI_GLOBAL(uint32_t, 0x106636a0u));
     xi_st32(XI_PTR(unsigned char *, t8) + (56), (uint32_t)(esi));
     xi_st32(XI_PTR(unsigned char *, t8) + (48), (uint32_t)(0x1014b060u));
@@ -90,8 +89,8 @@ L_1014a9d0: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = (uint32_t)(uintptr_t)((MeritConfirmMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax), 0u));
-    t13 = machine_edx;
+    t12 = (uint32_t)(uintptr_t)((MeritConfirmMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (*out_edx);
     if (arg_0x4 == 0u)
     {
         eax = (t12 & 0xffffff00u) | arg_0x4;
@@ -109,7 +108,7 @@ L_1014a9d0: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             t19 = (YkWindows_InitFields1CTo3C(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106636a0u)))), 0u);
-            t20 = machine_edx;
+            t20 = (*out_edx);
             eax = t19;
             edx = t20;
         }
@@ -119,11 +118,11 @@ L_1014a9d0: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t15 = (MeritConfirmMenuSubA_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), esi, &pnx_callee_edx), 0u);
-            t16 = machine_edx;
+            t15 = (MeritConfirmMenuSubA_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), esi, 0u, 0u, esi, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t16 = (*out_edx);
             *out_edx = t16;
-            (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t15, &pnx_callee_edx), 0u);
-            t17 = machine_edx;
+            (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t15, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t17 = (*out_edx);
             t18 = (XI_GLOBAL(uint32_t, 0x106636a0u));
             xi_st32(XI_PTR(unsigned char *, t18) + (48), (uint32_t)(0x1014b060u));
             xi_st32(XI_PTR(unsigned char *, t18) + (56), (uint32_t)(esi));
@@ -148,7 +147,7 @@ L_1014aa92: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t9 = (YkWindows_InitFields1CTo3C(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106636a0u)))), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
 L_1014aa9d: ;

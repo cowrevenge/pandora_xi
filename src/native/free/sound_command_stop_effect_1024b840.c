@@ -3,7 +3,7 @@
 #include "sound_command_stop_effect_1024b840.h"
 #include "sound_command_stop_effect_inner_step_1024afa0.h"
 
-uint32_t sound_command_stop_effect(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t sound_command_stop_effect(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,7 +26,7 @@ const unsigned char *arg_addr = pnx_sp0 + (4);
     (sound_command_stop_effect_inner_step(v), 0u);
 
     /* Preserve the target's eax and edx exactly. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return in_eax;
     return 0u;
 }

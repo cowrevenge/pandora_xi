@@ -1,11 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d43f5.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXGetImageInfoFromResourceA_102d43f5.h"
+#include "CD3DXResource_Open_102e7337.h"
 #include "CD3DXResource_ctor_102e72fd.h"
 #include "CD3DXResource_dtor_102e730a.h"
+#include "D3DXGetImageInfoFromFileInMemory_102d2840.h"
 
-uint32_t D3DXGetImageInfoFromResourceA(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t D3DXGetImageInfoFromResourceA(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -27,14 +34,14 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-20)));
     (CD3DXResource_ctor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102e7337u)(arg1, arg2, 1u, 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = CD3DXResource_Open(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), arg1, arg2, 1u, 0u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((int32_t)t2 < 0)
     {
         eax = t2;
@@ -51,14 +58,14 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d2840u)(t6, t5, arg3);
-        t8 = machine_edx;
+        t7 = (D3DXGetImageInfoFromFileInMemory(t6, t5, arg3, 0u, 0u, ecx, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     (CD3DXResource_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     return eax;
     return eax;

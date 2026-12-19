@@ -9,11 +9,13 @@
 #include "YmSchedulerTask_IsCasterKindOf_10062770.h"
 #include "YmSchedulerTask_IsTargetKindOf_100627d0.h"
 #include "YmSchedulerTask_fn_100573b0_100573b0.h"
+#include "YmSchedulerTask_fn_100573e0_100573e0.h"
 
-uint32_t YmSchedulerTask_YmSchedulerTask_ctor_base_a(struct YmSchedulerTask *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YmSchedulerTask_YmSchedulerTask_ctor_base_a(struct YmSchedulerTask *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,14 +39,14 @@ double d16;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    CMoTask_Constructor(XI_PTRP(unsigned char *, self), in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t1 = machine_edx;
+    CMoTask_Constructor(XI_PTRP(unsigned char *, self), in_eax, in_edx, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_edx);
     *out_edx = t1;
     t2 = (CMoAttachments_Construct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, 0u, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     (CMoOtTask_Clear(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0xb4u)), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     eax = (uint32_t)(uintptr_t)(self) + 0xc0u;
     ecx = 0x10u;
     edx = t4;
@@ -64,7 +66,7 @@ L_1005730b: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     (YmSchedulerTask_fn_100573b0(XI_PTRP(uint32_t *, self)), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (128)) == 0u)
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (144));
@@ -80,20 +82,20 @@ L_1005730b: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100573e0u)(eax, 0u, ecx);
-    t6 = machine_edx;
+    (YmSchedulerTask_fn_100573e0(XI_PTRP(struct YmSchedulerTask *, self), eax, 0u, ecx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = YmSchedulerTask_IsTargetKindOf(XI_CAST(unsigned char *, arg1), edx, edx, &pnx_callee_edx);
-    t8 = machine_edx;
+    t7 = YmSchedulerTask_IsTargetKindOf(XI_CAST(unsigned char *, arg1), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     *out_edx = t8;
-    t9 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, arg1), edx, edx, &pnx_callee_edx);
-    t10 = machine_edx;
+    t9 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, arg1), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     *out_edx = t10;
-    t11 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), t9, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t12 = machine_edx;
+    t11 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), t9, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     *out_edx = t12;
-    t13 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), t7, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t14 = machine_edx;
+    t13 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), t7, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (*out_edx);
     t15 = xi_ld8(XI_PTR(unsigned char *, arg1) + (324));
     self->field_0x144 = (uint8_t)((uint8_t)t15);
 ;

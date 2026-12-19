@@ -4,9 +4,8 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void YkWndFriendMenuMain_OnDestroyPrimitive(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndFriendMenuMain_OnDestroyPrimitive(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,7 +28,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t1 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -39,8 +38,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
-        t4 = machine_edx;
+        t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }

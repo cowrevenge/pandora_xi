@@ -3,7 +3,7 @@
 #include "FsFileThreadSync_end_101a0a40.h"
 #include "FsSleeper_reset_101b9630.h"
 
-void FsFileThreadSync_end(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsFileThreadSync_end(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

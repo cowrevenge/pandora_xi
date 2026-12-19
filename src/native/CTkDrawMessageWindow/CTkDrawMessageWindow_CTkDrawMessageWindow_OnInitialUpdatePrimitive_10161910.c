@@ -1,18 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10161910.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_CTkDrawMessageWindow_OnInitialUpdatePrimitive_10161910.h"
+#include "CTkDrawMessageWindow_fn_10162d60_10162d60.h"
 #include "CTkMsgWinData_StoreLogString_101295d0.h"
 #include "FsBufferedLog_close_1018ebf0.h"
 #include "FsBufferedLog_open_1018ebc0.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-void CTkDrawMessageWindow_CTkDrawMessageWindow_OnInitialUpdatePrimitive(struct CTkDrawMessageWindow *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkDrawMessageWindow_CTkDrawMessageWindow_OnInitialUpdatePrimitive(struct CTkDrawMessageWindow *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,8 +39,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036c98cu, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t2 = machine_edx;
+        t1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036c98cu, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10621934u) = (uint32_t)(t1);
 ;
         edx = t2;
@@ -49,14 +50,14 @@ uint32_t eax;
 ;
     *out_eax = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = FsBufferedLog_open(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x18)) + (409668))), edx, &pnx_callee_edx);
-    t5 = machine_edx;
-    t6 = CTkMsgWinData_StoreLogString(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x18)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, ((uint32_t)(uintptr_t)self->field_0x18), 0u, t5, 0u, t5, &pnx_callee_eax, &pnx_callee_edx);
+    t4 = FsBufferedLog_open(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x18)) + (409668))), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
+    t6 = CTkMsgWinData_StoreLogString(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x18)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, t5, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x18);
     t7 = ((uint32_t)(uintptr_t)self->field_0x18);
-    t8 = FsBufferedLog_close(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (409668))), t6, t6, &pnx_callee_eax);
-    t9 = machine_edx;
+    t8 = FsBufferedLog_close(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (409668))), t6, &pnx_callee_eax);
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t9;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10162d60u)(t8, (uint32_t)(uintptr_t)(self), t9); return;
+    CTkDrawMessageWindow_fn_10162d60(XI_PTRP(struct CTkDrawMessageWindow *, self), t9, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

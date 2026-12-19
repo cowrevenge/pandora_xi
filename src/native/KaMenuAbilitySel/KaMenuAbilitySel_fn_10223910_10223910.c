@@ -4,15 +4,17 @@
 #include "KaComDataBuf_dtor_1021e6d0.h"
 #include "operator_delete_10311bf0.h"
 
-void KaMenuAbilitySel_fn_10223910(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void KaMenuAbilitySel_fn_10223910(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KaComDataBuf_dtor(param_1, in_eax, param_1, in_edx), 0u);
+    (KaComDataBuf_dtor(param_1, (*out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, in_eax);
+        operator_delete(in_esi, (*out_eax));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

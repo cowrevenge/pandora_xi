@@ -4,7 +4,7 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "sceVu0InnerProduct_10027530.h"
 
-uint32_t Acter_update_mog_garden_object(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t Acter_update_mog_garden_object(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,15 +24,15 @@ double d2;
 ;
     switch (pnx_entry)
     {
-    case 0x10096057u: eax = in_eax; in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10096057;
-    case 0x10096064u: eax = in_eax; in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10096064;
-    case 0x1009606fu: eax = in_eax; ecx = in_ecx; goto E_1009606f;
-    case 0x10096084u: eax = in_eax; ecx = in_ecx; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_10096084;
-    case 0x10096086u: eax = in_eax; ecx = in_ecx; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_10096086;
-    case 0x10096095u: eax = in_eax; ecx = in_ecx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_10096095;
-    case 0x1009609eu: eax = in_eax; ecx = in_ecx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1009609e;
-    case 0x100960d7u: eax = in_eax; ecx = in_ecx; goto E_100960d7;
-    case 0x100960deu: eax = in_eax; ecx = in_ecx; loc_14 = xi_ld32(pnx_sp0 + (-20)); goto E_100960de;
+    case 0x10096057u: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10096057;
+    case 0x10096064u: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10096064;
+    case 0x1009606fu: eax = (*out_eax); ecx = (*out_ecx); goto E_1009606f;
+    case 0x10096084u: eax = (*out_eax); ecx = (*out_ecx); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_10096084;
+    case 0x10096086u: eax = (*out_eax); ecx = (*out_ecx); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_10096086;
+    case 0x10096095u: eax = (*out_eax); ecx = (*out_ecx); x0 = xi_st(pnx_st, pnx_top, 0); goto E_10096095;
+    case 0x1009609eu: eax = (*out_eax); ecx = (*out_ecx); x0 = xi_st(pnx_st, pnx_top, 0); goto E_1009609e;
+    case 0x100960d7u: eax = (*out_eax); ecx = (*out_ecx); goto E_100960d7;
+    case 0x100960deu: eax = (*out_eax); ecx = (*out_ecx); loc_14 = xi_ld32(pnx_sp0 + (-20)); goto E_100960de;
     default: break;
     }
 E_10096040:

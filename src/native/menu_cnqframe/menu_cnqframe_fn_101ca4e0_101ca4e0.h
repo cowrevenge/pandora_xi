@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t menu_cnqframe_fn_101ca4e0(struct menu_cnqframe *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t menu_cnqframe_fn_101ca4e0(struct menu_cnqframe *self, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx);

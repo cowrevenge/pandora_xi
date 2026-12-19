@@ -4,7 +4,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "operator_delete_10311bf0.h"
 
-void YmLoadResourceTask_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmLoadResourceTask_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,8 +29,8 @@ uint32_t eax;
         eax = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         operator_delete(eax, in_eax);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         xi_st32(self + (56), (uint32_t)(0u));
         ecx = t2;
         edx = t3;
@@ -40,7 +40,7 @@ uint32_t eax;
         eax = xi_ld32(self + (69));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         operator_delete(eax, in_eax);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         xi_st32(self + (69), (uint32_t)(0u));
         edx = t4;
     }

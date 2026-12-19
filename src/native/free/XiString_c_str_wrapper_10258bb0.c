@@ -3,7 +3,7 @@
 #include "XiString_c_str_wrapper_10258bb0.h"
 #include "XiString_c_str_1018d470.h"
 
-void XiString_c_str_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx)
+void XiString_c_str_wrapper(uint32_t param_1, uint32_t param_2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +14,7 @@ void XiString_c_str_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_ecx,
         (XiString_c_str(XI_CAST(uint32_t *, (param_1 + 4u)), &pnx_callee_eax), 0u);
         return;
       }
-      (XiString_c_str(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
+      (XiString_c_str(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -5,13 +5,12 @@
 #include "app_get_bg_height_10015690.h"
 #include "app_get_bg_width_10015680.h"
 
-void Model_CreateTranslucentTargets(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Model_CreateTranslucentTargets(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,16 +35,16 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (app_get_bg_height(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_edx = t3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t4 = (app_get_bg_width(&pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t6 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t4, t1, 0x10456d58u, 1u, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t7 = machine_edx;
+    t6 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t4, t1, 0x10456d58u, 1u, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10456d50u) = (uint32_t)(t6);
 ;
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104566e8u))) + (24)) == 0u)
@@ -61,14 +60,14 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t8 = (app_get_bg_height(&pnx_callee_eax), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     *out_edx = t10;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t11 = (app_get_bg_width(&pnx_callee_eax), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t13 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t11, t8, 0x10456d5cu, 1u, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t13 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t11, t8, 0x10456d5cu, 1u, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     XI_GLOBAL(uint32_t, 0x10456d54u) = (uint32_t)(t13);
 ;
     return;

@@ -3,7 +3,7 @@
 #include "main_forward_helper_10001e00.h"
 #include "main_forward_helper_inner_step_10001e30.h"
 
-void main_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void main_forward_helper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,7 +11,7 @@ void main_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 
     XI_GLOBAL(uint32_t, 0x103d3c88u) = (uint32_t)(0);
 ;
-    pnx_tail_10001e30_10001e00((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    pnx_tail_10001e30_10001e00((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(in_eax));
     return;
       return;
 /* COW_LIFTED END */

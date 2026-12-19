@@ -4,16 +4,15 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "Scene_GetTableValue_1025b580.h"
+#include "YkCommon_Init_101c8260.h"
 #include "file_buffer_alloc_and_read_101c8290.h"
 #include "file_read_whole_now_101c8380.h"
 
-void XiEvent_open_list_menu(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void XiEvent_open_list_menu(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,11 +35,11 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1020947eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020947e;
-    case 0x1020948cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020948c;
-    case 0x10209495u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10209495;
-    case 0x10209497u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10209497;
-    case 0x1020949du: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020949d;
+    case 0x1020947eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020947e;
+    case 0x1020948cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020948c;
+    case 0x10209495u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10209495;
+    case 0x10209497u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10209497;
+    case 0x1020949du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020949d;
     default: break;
     }
 E_10209430:
@@ -51,9 +50,9 @@ E_10209430:
     xi_st32(self + (36), (uint32_t)(arg2 * 0x3cu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103855bcu, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x103855bcu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103855bcu, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x103855bcu, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (xi_ld32(self + (132)) != 0u)
     {
         eax = xi_ld32(self + (132));
@@ -67,8 +66,8 @@ E_10209430:
 E_1020947e:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = Allocator_Generic(0x68u, in_eax, edx, &pnx_callee_edx);
-        t4 = machine_edx;
+        t3 = Allocator_Generic(0x68u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_edx);
         if (t3 == 0u)
         {
             edx = t4;
@@ -83,8 +82,8 @@ E_1020948c:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
-            t6 = machine_edx;
+            t5 = (YkCommon_Init(eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }
@@ -96,12 +95,12 @@ E_1020949d:
     *out_edx = edx;
     t7 = xi_ld32(self + (132));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, t7), 0xau, in_ebp, in_ebx, t7, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, 0xau, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
-    t11 = Scene_GetTableValue(0x1cu, t10, t10, &pnx_callee_edx);
-    t12 = machine_edx;
-    file_read_whole_now(0u, XI_CAST(unsigned char *, xi_ld32(self + (132))), t11, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (132))), in_edi, edx, in_esi, in_ebx, edx, in_esi, t11, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t8 = (file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, t7), 0xau, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, 0xau, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
+    t11 = Scene_GetTableValue(0x1cu, t10, t10, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_edx);
+    file_read_whole_now(0u, XI_CAST(unsigned char *, xi_ld32(self + (132))), t11, in_ebx, in_edi, edx, in_esi, in_ebx, in_esi, t11, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_esi = in_esi;
     return;
 }

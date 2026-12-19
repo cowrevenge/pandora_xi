@@ -6,9 +6,8 @@
 #include "YkWndShop_Close_10210840.h"
 #include "gcConfSysMesFilterLevelGet_100e48d0.h"
 
-uint32_t RecvBazarClose(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t RecvBazarClose(uint32_t pnx_entry, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[340];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 300;
@@ -32,10 +31,10 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101dcd29u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd29;
-    case 0x101dcd2eu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd2e;
-    case 0x101dcd42u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd42;
-    case 0x101dcd77u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd77;
+    case 0x101dcd29u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101dcd29;
+    case 0x101dcd2eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101dcd2e;
+    case 0x101dcd42u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101dcd42;
+    case 0x101dcd77u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101dcd77;
     default: break;
     }
 E_101dcd10:
@@ -52,8 +51,8 @@ E_101dcd10:
 E_101dcd29:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (-272), xi_ld32(pnx_sp0 + (-256)));
-        t1 = (YkWndShop_Close(ecx, eax, edx), 0u);
-        t2 = in_edx;
+        t1 = (YkWndShop_Close(ecx, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -64,11 +63,11 @@ E_101dcd2e:
     t3 = (XI_GLOBAL(uint32_t, 0x105781b8u));
     xi_st32(pnx_sp0 + (256), xi_ld32(pnx_sp0 + (-256)));
     t4 = (CTkInspect_StopBazar(), 0u);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     *out_edx = t6;
     t7 = gcConfSysMesFilterLevelGet();
-    t8 = in_edx;
+    t8 = (*out_edx);
     if ((uint8_t)t7 >= 2u)
     {
         eax = t7;
@@ -86,19 +85,19 @@ E_101dcd42:
         *out_ecx = arg3 + 4u;
         xi_st32(pnx_sp0 + (256), xi_ld32(pnx_sp0 + (-260)));
         t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x29u);
-        t10 = in_ecx;
+        t10 = (*out_ecx);
         xi_st32(pnx_sp0 + (-264), (uint32_t)(t9));
         xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
         xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-248)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), t9, arg3 + 4u, xi_ld32(pnx_sp0 + (-256)), xi_ld32(pnx_sp0 + (-252)));
-        t11 = in_edx;
+        t11 = (*out_edx);
         xi_st32(pnx_sp0 + (-260), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
         *out_edx = t11;
         xi_st32(pnx_sp0 + (248), xi_ld32(pnx_sp0 + (-256)));
-        t12 = CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
-        t13 = in_edx;
+        t12 = CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax));
+        t13 = (*out_edx);
         eax = t12;
         edx = t13;
     }

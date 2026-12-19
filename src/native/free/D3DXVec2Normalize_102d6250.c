@@ -4,5 +4,5 @@
 
 void D3DXVec2Normalize(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
 {
-return; return;
+((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4c8u))))(in_eax, (uint32_t)(uintptr_t)(self), in_edx); return; return;
 }

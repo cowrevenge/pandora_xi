@@ -4,9 +4,9 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "send_0x0BE_merits_wrapper_b_100e4bc0.h"
 
-void MeritConfirmMenu_menu_merit(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void MeritConfirmMenu_menu_merit(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,11 +26,11 @@ uint32_t eax;
         *out_eax = arg1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = (send_0x0BE_merits_wrapper_b(arg1, eax, 0u, edx), 0u);
-        t2 = machine_edx;
+        t1 = (send_0x0BE_merits_wrapper_b(arg1, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         *out_edx = t2;
-        t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371998u, edx, 0u, &pnx_callee_edx), 0u);
-        t4 = machine_edx;
+        t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371998u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }

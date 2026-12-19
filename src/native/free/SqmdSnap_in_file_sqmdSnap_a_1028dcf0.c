@@ -3,7 +3,7 @@
 #include "SqmdSnap_in_file_sqmdSnap_a_1028dcf0.h"
 #include "sqMemFree_10276110.h"
 
-void SqmdSnap_in_file_sqmdSnap_a(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void SqmdSnap_in_file_sqmdSnap_a(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -14,12 +14,12 @@ void SqmdSnap_in_file_sqmdSnap_a(uint32_t *param_1, uint32_t in_eax, uint32_t in
 
     if ((*(uint32_t *)((char *)(param_1) + 32u)) != 0) {
         if ((*(uint32_t *)((char *)(param_1) + 44u)) != 0) {
-          sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 44u))), 0x103ba65cu, 0x82, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 44u))), 0x103ba65cu, 0x82, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(0);
 ;
         }
         if ((*(uint32_t *)((char *)(param_1) + 48u)) != 0) {
-          sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 48u))), 0x103ba65cu, 0x83, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 48u))), 0x103ba65cu, 0x83, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0);
 ;
         }

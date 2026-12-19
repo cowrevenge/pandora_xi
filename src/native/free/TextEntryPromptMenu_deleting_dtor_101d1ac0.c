@@ -5,7 +5,7 @@
 #include "TextEntryPromptMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_102065a0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t TextEntryPromptMenu_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextEntryPromptMenu_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,14 +22,14 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x10338320u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (TextEntryPromptMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(eax, edx), 0u);
-    t2 = machine_edx;
+    t1 = (TextEntryPromptMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x10333360u));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
     *out_edx = t2;
     t3 = (CTkObject_dtor(), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t5;
@@ -42,7 +42,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         operator_delete((uint32_t)(uintptr_t)(self), eax);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         edx = t6;
     }
     *out_edx = edx;

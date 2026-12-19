@@ -7,14 +7,12 @@
 #include "player_in_mog_house_or_nomad_101cc070.h"
 #include "send_0x0C2_100e5110.h"
 
-void JobPointCategoryMenuSubA_OnCreate(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void JobPointCategoryMenuSubA_OnCreate(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -45,8 +43,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = JobPointCategoryMenuSubA_OnCreate_shared_step();
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if ((uint8_t)t1 != 0u)
         {
             ecx = t2;
@@ -59,18 +57,18 @@ uint32_t eax;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            (send_0x0C2(eax, ecx, edx, &pnx_callee_eax), 0u);
-            t4 = in_ecx;
-            t5 = machine_edx;
+            (send_0x0C2(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t4 = (*out_ecx);
+            t5 = (*out_edx);
             ecx = t4;
             edx = t5;
         }
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = player_in_mog_house_or_nomad(0u, edx, edx, &pnx_callee_edx);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t6 = player_in_mog_house_or_nomad(0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if ((uint8_t)t6 == 0u)
         {
             eax = t6;
@@ -82,7 +80,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t9 = player_can_use_item_gate();
-        t10 = machine_edx;
+        t10 = (*out_edx);
         if ((uint8_t)t9 != 0u)
         {
             eax = t9;
@@ -96,8 +94,8 @@ L_1014bbab: ;
         xi_st8(self + (90), (uint8_t)(0u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        (JobPointCategoryMenuSubA_do_SetItem(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t11 = machine_edx;
+        (JobPointCategoryMenuSubA_do_SetItem(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t11 = (*out_edx);
         t12 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(XI_PTR(unsigned char *, t12) + (185976), (uint32_t)(0x1014bbd0u));
         XI_GLOBAL(uint8_t, 0x1057844du) = (uint8_t)(0u);

@@ -3,7 +3,7 @@
 #include "sqskBone_set_rotation_10291600.h"
 #include "vec4_copy_1027a720.h"
 
-void sqskBone_set_rotation(uint32_t *sp0, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx)
+void sqskBone_set_rotation(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

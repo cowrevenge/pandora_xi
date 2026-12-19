@@ -8,11 +8,9 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "getMOTDSigForLang_100a29f0.h"
 
-uint32_t YmTask_OnMove(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmTask_OnMove(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -43,14 +41,14 @@ double d4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     d5 = xi_fr(pnx_fcw, d4 + (double)(int32_t)xi_ld32(self + (52)));
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t7 = machine_edx;
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     t8 = xi_ld32(self + (60));
     xi_st32(self + (52), (uint32_t)(t6));
     if ((int32_t)t8 >= (int32_t)t6)
@@ -72,8 +70,8 @@ double d4;
     eax = xi_ld32(self + (72));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = (uint32_t)(uintptr_t)((YmTask_fn_100a28e0((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, edx, edx, &pnx_callee_ebx), 0u));
-    t10 = machine_edx;
+    t9 = (uint32_t)(uintptr_t)((YmTask_fn_100a28e0((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
 L_100a28a2: ;
@@ -83,14 +81,14 @@ L_100a28a2: ;
     t18 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t19 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (24))))((uint32_t)(uintptr_t)(self), 1u));
-    t20 = machine_edx;
+    t20 = (*out_edx);
     *out_edx = t20;
     return (t19 & 0xffffff00u) | 1u;
 L_100a2871: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = (uint32_t)(uintptr_t)((getMOTDSigForLang(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_esi, in_esi, &pnx_callee_esi), 0u));
-    t12 = machine_edx;
+    t11 = (uint32_t)(uintptr_t)((getMOTDSigForLang(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u));
+    t12 = (*out_edx);
     eax = t11;
     edx = t12;
     goto L_100a28a2;
@@ -114,16 +112,16 @@ L_100a2894: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = (uint32_t)(uintptr_t)((YmTask_YmTask_wraps_WriteHeader((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, &pnx_callee_ebx), 0u));
-    t15 = machine_edx;
+    t14 = (uint32_t)(uintptr_t)((YmTask_YmTask_wraps_WriteHeader((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t15 = (*out_edx);
     eax = t14;
     edx = t15;
 L_100a289b: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = (uint32_t)(uintptr_t)((YmTask_YmTask_OnMove_step_ntTimeGetSec((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u));
-    t17 = machine_edx;
+    t16 = (uint32_t)(uintptr_t)((YmTask_YmTask_OnMove_step_ntTimeGetSec((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edx, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t17 = (*out_edx);
     eax = t16;
     edx = t17;
     goto L_100a28a2;

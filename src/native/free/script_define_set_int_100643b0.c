@@ -3,7 +3,7 @@
 #include "script_define_set_int_100643b0.h"
 #include "script_define_set_name_10064360.h"
 
-void script_define_set_int(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_edx)
+void script_define_set_int(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

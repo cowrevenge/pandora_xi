@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiOpeningSubA_deleting_dtor_step_ReleaseChain_10018ca0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
+#include "YmResource_fn_10071050_10071050.h"
 
-void CXiOpeningSubA_deleting_dtor_step_ReleaseChain(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CXiOpeningSubA_deleting_dtor_step_ReleaseChain(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,11 +33,11 @@ L_10018cb0: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, eax), eax, eax, edi, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-            t2 = machine_edx;
+            t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, eax), eax, eax, edi, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t2 = (*out_edx);
             *out_edx = t2;
-            ((uint32_t (*)(void))(uintptr_t)0x10071050u)();
-            t3 = machine_edx;
+            (YmResource_fn_10071050(eax, esi, edi, edx, esi), 0u);
+            t3 = (*out_edx);
             edx = t3;
         }
     }

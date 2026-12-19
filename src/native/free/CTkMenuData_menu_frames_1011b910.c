@@ -4,7 +4,7 @@
 #include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "fn_10312980_10312980.h"
 
-void CTkMenuData_menu_frames(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMenuData_menu_frames(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -53,8 +53,8 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t3;
     t5 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)(self), 0x1036c1e4u, 0xeu, 0u));
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (t5 != 0u)
     {
         ecx = t6;
@@ -82,8 +82,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t12 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)(self), 0x1036c1d4u, 0xeu, 0u));
-    t13 = in_ecx;
-    t14 = in_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if (t12 != 0u)
     {
         ecx = t13;
@@ -110,8 +110,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t19 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)(self), 0x1036c1c4u, 0xfu, 0u));
-    t20 = in_ecx;
-    t21 = in_edx;
+    t20 = (*out_ecx);
+    t21 = (*out_edx);
     if (t19 != 0u)
     {
         ecx = t20;
@@ -138,8 +138,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t26 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)(self), 0x1036c1b0u, 0x10u, 0u));
-    t27 = in_ecx;
-    t28 = in_edx;
+    t27 = (*out_ecx);
+    t28 = (*out_edx);
     if (t26 != 0u)
     {
         eax = t26;

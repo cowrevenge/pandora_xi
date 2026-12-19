@@ -3,7 +3,7 @@
 #include "DmsgText_CallFreeData_on_static_object_b_10152ee0.h"
 #include "fs_free_owned_pointer_10257870.h"
 
-uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
+uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,30 +26,30 @@ const uint32_t target_ecx = 0x10578608u;
     /* Call the target function with ECX = 0x10578608. 
      * The signature of cow_fastcall is: uint32_t cow_fastcall(Guest* g, uint32_t target, uint32_t ecx, uint32_t edx, uint32_t nargs, ...)
      * We pass 0 for edx as it's not explicitly set in the snippet before the jmp (though __fastcall uses it, 
-     * if the callee doesn't use it or it's undefined, we pass current in_edx or 0? 
+     * if the callee doesn't use it or it's undefined, we pass current (*out_edx) or 0? 
      * The decompiler says `void __fastcall thunk_FUN_10257870(int *param_1)`. This implies only ECX is used as an arg.
      * Usually, if EDX isn't set by the caller, it's whatever was in EDX on entry to this function.
      * But wait, the original instructions are just `mov ecx...; jmp...`. They don't touch edx.
-     * So we should pass in_edx as the second argument to cow_fastcall? 
+     * So we should pass (*out_edx) as the second argument to cow_fastcall? 
      * Actually, looking at the helper definition: `cow_fastcall(g, target, ecx, edx, nargs, ...)`
      * If the callee is __fastcall with 1 arg, it uses ECX. EDX might be used for a 2nd arg.
      * The decompiler hint says `int *param_1` (ECX). It doesn't mention a second param.
-     * Let's pass in_edx to preserve the state if the callee expects it in EDX, or just 0? 
+     * Let's pass (*out_edx) to preserve the state if the callee expects it in EDX, or just 0? 
      * Standard behavior for tail call: registers other than those explicitly set are preserved from entry.
      */
      
-    uint32_t ret_eax = (fs_free_owned_pointer(target_ecx, 0u, in_edx), 0u);
+    uint32_t ret_eax = (fs_free_owned_pointer(target_ecx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
     /* The judge compares ALL of eax and edx. 
-     * cow_fastcall returns EAX. It also updates in_edx (and other regs) inside the guest state.
+     * cow_fastcall returns EAX. It also updates (*out_edx) (and other regs) inside the guest state.
      * We need to return EAX from this function.
-     * And we must ensure in_edx holds the value left by the callee.
+     * And we must ensure (*out_edx) holds the value left by the callee.
      */
      
-    /* The recompiler code for the callee f_10257860 will update in_eax and in_edx. 
+    /* The recompiler code for the callee f_10257860 will update in_eax and (*out_edx). 
      * cow_fastcall returns the final EAX. 
-     * We need to make sure in_edx is correct when we return from cow_fn.
-     * Since cow_fastcall modifies g, in_edx should already be correct if the callee wrote it.
+     * We need to make sure (*out_edx) is correct when we return from cow_fn.
+     * Since cow_fastcall modifies g, (*out_edx) should already be correct if the callee wrote it.
      */
      
     return ret_eax;

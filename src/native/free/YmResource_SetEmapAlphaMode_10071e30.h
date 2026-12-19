@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YmResource_SetEmapAlphaMode(unsigned char *self, uint32_t param, uint32_t eax, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx);
+uint32_t YmResource_SetEmapAlphaMode(unsigned char *self, uint32_t param, uint32_t eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx);

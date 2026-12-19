@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102fc711.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "x3d_D3DXQuaternionLn_a_native_102fc711.h"
+#include "a_cos_1030a5e0.h"
 #include "pnx_simd.h"
 
-uint32_t x3d_D3DXQuaternionLn_a_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t x3d_D3DXQuaternionLn_a_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -18,9 +19,9 @@ uint32_t ecx;
 ;
     switch (pnx_entry)
     {
-    case 0x102fc757u: ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc757;
-    case 0x102fc78eu: ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc78e;
-    case 0x102fc799u: ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc799;
+    case 0x102fc757u: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc757;
+    case 0x102fc78eu: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc78e;
+    case 0x102fc799u: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc799;
     default: break;
     }
 E_102fc711:
@@ -43,7 +44,7 @@ E_102fc711:
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-12)));
 
     ((uint32_t (*)(void))(uintptr_t)0x1030a5e0u)();
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     ecx = t1;
 E_102fc757:
     { /* movq mm1, mm0 */ pnx_mm[1] = pnx_mm[0]; }

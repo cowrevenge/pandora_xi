@@ -5,9 +5,8 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t recv_0x115_fish(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x115_fish(unsigned char *self, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -52,15 +51,15 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = Allocator_Generic(8u, eax, edx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = Allocator_Generic(8u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10487ee4u) = (uint32_t)(t1);
 ;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = Allocator_Generic(0x38u, eax, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = Allocator_Generic(0x38u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     t6 = (XI_GLOBAL(uint32_t, 0x10487ee4u));
     XI_GLOBAL(uint32_t, 0x10487ee8u) = (uint32_t)(t4);
 ;
@@ -126,7 +125,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     t20 = menu_fulllog_fn_101cc4f0();
-    t21 = machine_edx;
+    t21 = (*out_edx);
     if (t20 == 0u)
     {
         eax = t20;
@@ -142,14 +141,14 @@ uint32_t eax;
     t22 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t22) + (708))))(ecx, 0x389u, ecx, 0x6e69616du, 0u, 0u);
-    t24 = machine_edx;
+    t24 = (*out_edx);
     *out_edx = t24;
     return (t23 & 0xffffff00u) | 1u;
 L_1009fe8f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    operator_delete(ecx, in_eax);
-    t25 = in_ecx;
-    t26 = machine_edx;
+    operator_delete(ecx, (*out_eax));
+    t25 = (*out_ecx);
+    t26 = (*out_edx);
     t27 = (XI_GLOBAL(uint32_t, 0x10487ee8u));
     XI_GLOBAL(uint32_t, 0x10487ee4u) = (uint32_t)(0u);
 ;
@@ -161,8 +160,8 @@ L_1009fea7: ;
     {
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t28 = operator_delete(eax, in_eax);
-        t29 = machine_edx;
+        t28 = operator_delete(eax, (*out_eax));
+        t29 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10487ee8u) = (uint32_t)(0u);
 ;
         eax = t28;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_bit_math_small_a_101577f0.h"
 
-uint32_t CTkInputCtrl_bit_math_small_a(unsigned char *self, uint32_t index, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CTkInputCtrl_bit_math_small_a(unsigned char *self, uint32_t index, uint32_t *out_edx)
 {
     uint32_t addr = 0u;
 uint32_t eax = index;
@@ -17,7 +17,7 @@ uint32_t eax = index;
         eax = (eax & 0xFFFFFF00u) | (uint32_t)xi_ld8(XI_PTR(unsigned char *, addr) + (0));
     }
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return eax;
     return eax;
 }

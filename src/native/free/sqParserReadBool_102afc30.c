@@ -4,9 +4,10 @@
 #include "sqParserIsDelimiter_102afbc0.h"
 #include "sqScript_TokenEquals_1028a170.h"
 
-uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_ecx, uint32_t arg_0x4)
+uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -33,7 +34,7 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_
     const uint32_t arg1     = arg_0x4;
 
     /* Seed the simulated "push ecx" slot. */
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ecx));
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((*out_ecx)));
 
     /*
       Before call 0x102afbc0, original esp is (uint32_t)(uintptr_t)(pnx_sp0 + (-12)).
@@ -67,7 +68,7 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_
     */
 
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    uint32_t r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e0u, 0u, 0u, 0u, 0u, 0u, esi);
+    uint32_t r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e0u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
     if (r == 0u)
@@ -86,7 +87,7 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_
     }
 
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10353b90u, 0u, 0u, 0u, 0u, 0u, esi);
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10353b90u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
     if (r == 0u)
@@ -96,7 +97,7 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_
     }
 
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e8u, 0u, 0u, 0u, 0u, 0u, esi);
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e8u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
     if (r == 0u)
@@ -115,7 +116,7 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_
     }
 
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10354010u, 0u, 0u, 0u, 0u, 0u, esi);
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10354010u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
     if (r != 0u)

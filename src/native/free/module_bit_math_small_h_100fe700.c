@@ -3,7 +3,7 @@
 #include "module_bit_math_small_h_100fe700.h"
 #include "module_bit_math_routine_b_100fe6b0.h"
 
-uint32_t module_bit_math_small_h(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t module_bit_math_small_h(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t in_eax, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t CF = 0u;
@@ -14,7 +14,7 @@ uint32_t callee_result;
     uint32_t param3;
     uint32_t mask;
 
-    (module_bit_math_routine_b(arg1, arg2, 0u, &pnx_callee_eax), 0u);
+    (module_bit_math_routine_b(arg1, arg2, &pnx_callee_eax), 0u);
 
     callee_result = in_eax;
     param3 = arg_0xc;
@@ -27,7 +27,7 @@ uint32_t callee_result;
     */
     mask = ((callee_result & 0xFFu) != 0u) ? 0xFFFFFFFFu : 0u;
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     *out_ecx = param3;
 
     return mask & param3;

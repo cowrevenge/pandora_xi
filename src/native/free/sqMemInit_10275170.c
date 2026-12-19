@@ -3,7 +3,7 @@
 #include "sqMemInit_10275170.h"
 #include "SqMem_InitBlock_102751b0.h"
 
-void sqMemInit(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqMemInit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,8 +25,8 @@ L_10275176: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (SqMem_InitBlock(XI_CAST(uint32_t *, esi)), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)(esi + 0x60u) < (int32_t)0x1099d1f8u)
     {
         eax = t1;

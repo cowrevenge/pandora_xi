@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CRendererInputPin_EndFlush_eh_unwind_1(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void CRendererInputPin_EndFlush_eh_unwind_1(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_1025e8c0_10327818(uint32_t a0);

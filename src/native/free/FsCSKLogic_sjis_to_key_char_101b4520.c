@@ -1,13 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b4520.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCSKLogic_sjis_to_key_char_101b4520.h"
+#include "FsSjisToAscii_101b4450.h"
 
 uint32_t FsCSKLogic_sjis_to_key_char(uint32_t arg1)
 {
 uint32_t eax;
     uint32_t t1;
 
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101b4450u)((uint16_t)arg1, 0u);
+    t1 = FsSjisToAscii((uint16_t)arg1, 0u, 0u);
     if ((uint8_t)t1 != 0xa5u)
     {
         eax = t1;

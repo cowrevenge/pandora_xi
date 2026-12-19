@@ -4,7 +4,7 @@
 #include "CTkMenuButton_set_state_10119d80.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.h"
 
-void CTkMenuCtrlData_set_button_state(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkMenuCtrlData_set_button_state(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,9 +14,9 @@ void CTkMenuCtrlData_set_button_state(uint32_t param_1, uint32_t param_2, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((0 < (short)param_2) && ((short)((int16_t)(param_2) <= (int16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (88)))))) {
-        iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, param_1), in_eax, param_2, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, param_1), in_eax, param_2, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (iVar1 != 0) {
-          (CTkMenuButton_set_state(XI_CAST(uint32_t *, in_ecx), param_3), 0u);
+          (CTkMenuButton_set_state(XI_CAST(uint32_t *, (*out_ecx)), param_3), 0u);
         }
       }
       return;

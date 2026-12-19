@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Shader_CreateVertexShader_10017810.h"
 
-uint32_t Shader_CreateVertexShader(unsigned char *self, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Shader_CreateVertexShader(unsigned char *self, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,10 +22,10 @@ uint32_t t1;
     t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))(t2, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u), 0u));
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     *out_edx = arg3;
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (300))))(t6, t3, arg3, t5);
-    t8 = in_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     return (t7 & 0xffffff00u) | (int32_t)t7 >= 0;
     return 0u;

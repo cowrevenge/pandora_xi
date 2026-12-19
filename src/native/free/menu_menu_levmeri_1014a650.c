@@ -7,12 +7,10 @@
 #include "menu_menu_levmeri_step_get_job_level_wrapper_c_1014a700.h"
 #include "operator_delete_10311bf0.h"
 
-void menu_menu_levmeri(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void menu_menu_levmeri(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,9 +36,9 @@ uint32_t eax;
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     t3 = xi_ld32(self + (80));
     xi_st32(self + (60), (uint32_t)(0u));
     xi_st8(self + (68), (uint8_t)(0x20u));
@@ -58,9 +56,9 @@ uint32_t eax;
         edx = t2;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = operator_delete(eax, in_eax);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = operator_delete(eax, (*out_eax));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         xi_st32(self + (80), (uint32_t)(0u));
         eax = t4;
         ecx = t5;
@@ -72,7 +70,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
         t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x1f80u, in_ebx, in_edi);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         if (t7 == 0u)
         {
             edx = t8;
@@ -89,8 +87,8 @@ L_1014a69e: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-            t9 = (item_list_row_reset_colors(XI_CAST(unsigned char *, edi), &pnx_callee_edx), 0u);
-            t10 = machine_edx;
+            t9 = (item_list_row_reset_colors(XI_CAST(unsigned char *, edi), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t10 = (*out_edx);
             if (ebp != 1u)
             {
                 eax = t9;
@@ -116,9 +114,9 @@ L_1014a6cd: ;
         *out_eax = arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t11 = (uint32_t)(uintptr_t)((menu_menu_levmeri_step_get_job_level_wrapper_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u));
-        t12 = machine_edx;
-        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103719fcu, 1u, 0u, ebx, 0x10621838u, edi, edx, in_esi, in_zf, ebx, edi, in_esi, 0x103719fcu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t11 = (uint32_t)(uintptr_t)((menu_menu_levmeri_step_get_job_level_wrapper_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+        t12 = (*out_edx);
+        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103719fcu, 1u, 0u, ebx, 0x10621838u, edi, edx, in_esi, in_zf, ebx, edi, in_esi, 0x103719fcu, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     }
     *out_esi = in_esi;
     return;

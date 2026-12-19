@@ -19,7 +19,7 @@ uint32_t t1;
         xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         *out_eax = arg1;
         xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (0)));
-        t1 = (Lobby_load_and_execute_scheduler((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), arg1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t1 = (Lobby_load_and_execute_scheduler((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), arg1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         XI_GLOBAL(uint32_t, 0x10669094u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0)));
 ;
     }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_bluinven_fn_101fd100(struct menu_bluinven *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+void menu_bluinven_fn_101fd100(struct menu_bluinven *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

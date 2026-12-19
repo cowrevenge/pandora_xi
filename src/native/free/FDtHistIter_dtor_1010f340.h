@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FDtHistIter_dtor(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void FDtHistIter_dtor(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_101122b0_1010f340(uint32_t a0);

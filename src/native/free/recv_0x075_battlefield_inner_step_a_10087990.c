@@ -5,7 +5,7 @@
 #include "XiActor_clear_flag_indirect_1009add0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void recv_0x075_battlefield_inner_step_a(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+void recv_0x075_battlefield_inner_step_a(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ uint32_t eax;
     *out_edx = arg5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = menu_fulllog_fn_101cc4f0();
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (t1 == 0u) goto L_100879db;
     eax = t1;
     ecx = t1;
@@ -41,7 +41,7 @@ uint32_t eax;
 L_100879d6: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    Acter_ReleaseTenSlots_wrapper(ecx, eax, edx); return;
+    Acter_ReleaseTenSlots_wrapper(ecx, eax, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_100879db: ;
     return;

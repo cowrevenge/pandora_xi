@@ -8,14 +8,12 @@
 #include "fn_10312031_10312031.h"
 #include "menu_button_rect_get_10117020.h"
 
-void KaMenuEvitem_global_state_routine_c(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void KaMenuEvitem_global_state_routine_c(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -50,16 +48,16 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg2));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-68)));
-    (KaBuffEntry_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-44)), arg2, arg4, (uint32_t)(uintptr_t)(pnx_sp0 + (-44)), edx, &pnx_callee_eax), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (KaBuffEntry_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-44)), arg2, arg4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     t3 = xi_ld16(XI_PTR(unsigned char *, 0x103865e4u + arg3 * 8u));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0xcu));
     *out_eax = t3;
     *out_edx = t2;
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, t3);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -76,8 +74,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-        t6 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44))), 0u, 0u, 0u, eax, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44)), 0u, edx, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-        t7 = machine_edx;
+        t6 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44))), 0u, 0u, 0u, eax, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
@@ -114,14 +112,14 @@ uint32_t eax;
                 *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52));
                 *out_edx = 0u;
                 xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                t10 = (menu_button_rect_get(XI_CAST(unsigned char *, arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)), &pnx_callee_edx), 0u);
-                t11 = machine_edx;
+                t10 = (menu_button_rect_get(XI_CAST(unsigned char *, arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t11 = (*out_edx);
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t9));
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0x10352ff0u));
                 xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
                 *out_ebx = arg4;
                 xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-60)));
-                fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), 0x10352ff0u, t9, eax, in_ebp, in_ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+                fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), 0x10352ff0u, t9, eax, in_ebp, in_ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 xi_st32(pnx_sp0 + (-84), (uint32_t)(0x3f800000u));
                 xi_st32(pnx_sp0 + (-88), (uint32_t)(0x3f800000u));
                 xi_st32(pnx_sp0 + (-92), (uint32_t)(1u));
@@ -134,8 +132,8 @@ uint32_t eax;
                 *out_eax = t12;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
                 xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-80)));
-                t14 = draw_string_right(0u, XI_CAST(unsigned char *, t13), t13, t12, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), arg4, 1u, 0x3f800000u, 0x3f800000u, in_ebx, t13, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_ebp, in_ebx, in_edi, in_esi, t13, t12, arg4, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-                t15 = machine_edx;
+                t14 = draw_string_right(0u, XI_CAST(unsigned char *, t13), t13, t12, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), arg4, 1u, 0x3f800000u, 0x3f800000u, in_ebx, t13, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_ebp, in_ebx, in_edi, in_esi, t13, t12, arg4, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t15 = (*out_edx);
                 eax = t14;
                 edx = t15;
             }
@@ -144,8 +142,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-68)));
-    t16 = (KaBuffEntry_dtor(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44)), edx), 0u);
-    t17 = machine_edx;
+    t16 = (KaBuffEntry_dtor(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t17;
     return;

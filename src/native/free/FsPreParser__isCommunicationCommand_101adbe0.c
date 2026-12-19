@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPreParser__isCommunicationCommand_101adbe0.h"
 
-uint32_t FsPreParser__isCommunicationCommand(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx)
+uint32_t FsPreParser__isCommunicationCommand(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +22,7 @@ unsigned af;
     uint32_t t3;
     uint32_t t4;
     unsigned zf;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = 0u;
 L_101adbea: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x1037ab98u + ebx));
@@ -40,7 +40,7 @@ L_101adbea: ;
     *out_ecx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(t1, arg1, t2, in_edi, in_esi);
-    t4 = in_ecx;
+    t4 = (*out_ecx);
     if (t3 != 0u)
     {
         eax = t3;

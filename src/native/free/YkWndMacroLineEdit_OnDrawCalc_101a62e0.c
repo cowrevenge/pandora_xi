@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMacroLineEdit_OnDrawCalc_101a62e0.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
 
-void YkWndMacroLineEdit_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndMacroLineEdit_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -31,8 +33,8 @@ uint32_t eax;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
-        t2 = machine_edx;
+        t1 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             eax = t1;
@@ -63,7 +65,7 @@ uint32_t eax;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 t5 = CTkMenuCtrlData_IsOnWindow(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
-                t6 = machine_edx;
+                t6 = (*out_edx);
                 if ((uint8_t)t5 == 0u)
                 {
                     eax = t5;
@@ -79,7 +81,7 @@ uint32_t eax;
                     t7 = xi_ld32(self + (0));
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))))((uint32_t)(uintptr_t)(self), 8u, 0u));
-                    t9 = machine_edx;
+                    t9 = (*out_edx);
                     eax = t8;
                     edx = t9;
                 }

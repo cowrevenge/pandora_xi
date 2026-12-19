@@ -7,11 +7,11 @@
 #include "StAvatar_UpdateCameraFollow_shared_step_1027aee0.h"
 #include "vec4_copy_1027a720.h"
 
-void SqMatrixConnect_do_vec4_copy(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqMatrixConnect_do_vec4_copy(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d1;
@@ -75,7 +75,7 @@ double d1;
     arg_0xc = (uint32_t)(0u);
     arg_0x8 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqQuat_Set((uint32_t *)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (20)))); return;
+    SqQuat_Set((uint32_t *)(uintptr_t)(arg_0x4), arg_0x8, arg_0xc, arg_0x10, arg_0x14); return;
     return;
 L_1027e789: ;
     d3 = (double)xi_as_f32(arg_0x10);
@@ -140,8 +140,8 @@ L_1027e7fd: ;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         (SqQuat_Negate(XI_CAST(uint32_t *, esi)), 0u);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         d15 = (double)xi_as_f32(arg_0x10);
         arg_0x10 = xi_as_u32((float)((float)-d15));
         ecx = t13;
@@ -152,8 +152,8 @@ L_1027e7fd: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t17 = StAvatar_UpdateCameraFollow_shared_step(t16, esi, pnx_st, pnx_top, 0u);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     d20 = xi_fpop(pnx_st, pnx_top);
     if (!(d20 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
@@ -169,7 +169,7 @@ L_1027e7fd: ;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         (SqQuat_Negate(XI_CAST(uint32_t *, esi)), 0u);
-        t21 = in_ecx;
+        t21 = (*out_ecx);
         ecx = t21;
     }
     t22 = arg_0x10;
@@ -194,8 +194,8 @@ L_1027e878: ;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         (SqQuat_Negate(XI_CAST(uint32_t *, edi)), 0u);
-        t25 = in_ecx;
-        t26 = machine_edx;
+        t25 = (*out_ecx);
+        t26 = (*out_edx);
         d27 = (double)xi_as_f32(arg_0x10);
         arg_0x10 = xi_as_u32((float)((float)-d27));
         ecx = t25;
@@ -206,8 +206,8 @@ L_1027e878: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t29 = StAvatar_UpdateCameraFollow_shared_step(edi, t28, pnx_st, pnx_top, 0u);
-    t30 = in_ecx;
-    t31 = machine_edx;
+    t30 = (*out_ecx);
+    t31 = (*out_edx);
     d32 = xi_fpop(pnx_st, pnx_top);
     if (!(d32 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {

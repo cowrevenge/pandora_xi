@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCategory_fn_101bc8e0_101bc8e0.h"
 
-void FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct FsWordCategory *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct FsWordCategory *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
@@ -13,7 +13,7 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101bc8eeu: eax = in_eax; edx = in_edx; goto E_101bc8ee;
+    case 0x101bc8eeu: eax = (*out_eax); edx = (*out_edx); goto E_101bc8ee;
     default: break;
     }
 E_101bc8e0:
@@ -22,7 +22,7 @@ E_101bc8e0:
     *out_edx = arg1;
     t2 = ((uint32_t)(uintptr_t)self->field_0x0);
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (4))))((uint32_t)(uintptr_t)(self), arg1, t1);
-    t4 = in_edx;
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_101bc8ee:

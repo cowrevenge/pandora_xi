@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "main_inner_step_c_10016820.h"
 
-void main_inner_step_c(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void main_inner_step_c(uint32_t pnx_entry, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,12 +22,12 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1001682bu: eax = in_eax; in_edx = machine_edx; in_esi = machine_esi; goto E_1001682b;
-    case 0x10016832u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_10016832;
-    case 0x10016843u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10016843;
-    case 0x10016849u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10016849;
-    case 0x10016858u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10016858;
-    case 0x1001685cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1001685c;
+    case 0x1001682bu: eax = (*out_eax); in_edx = (*out_edx); in_esi = machine_esi; goto E_1001682b;
+    case 0x10016832u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_10016832;
+    case 0x10016843u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10016843;
+    case 0x10016849u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10016849;
+    case 0x10016858u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10016858;
+    case 0x1001685cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1001685c;
     default: break;
     }
 E_10016820:
@@ -44,7 +44,7 @@ E_1001682b:
         xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-28)));
 
         ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293d8u)))(eax);   /* user32.dll!DestroyWindow */
-        t1 = machine_edx;
+        t1 = (*out_edx);
         edx = t1;
     }
 E_10016832:
@@ -58,7 +58,7 @@ E_10016832:
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
 
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293dcu)))(t3, t2);   /* user32.dll!UnregisterClassA */
-    t5 = in_ecx;
+    t5 = (*out_ecx);
     eax = t4;
     ecx = t5;
 E_10016843:
@@ -74,7 +74,7 @@ E_10016849:
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
 
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(esi))(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), 0u, 0u, 0u, 1u);
-    t7 = in_ecx;
+    t7 = (*out_ecx);
     eax = t6;
     ecx = t7;
 E_10016858:

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009fac0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x02F_dig_1009fac0.h"
+#include "CalcMove_fn_10095680_10095680.h"
+#include "CalcMove_fn_100956a0_100956a0.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-uint32_t recv_0x02F_dig(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x02F_dig(uint32_t arg3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -28,8 +30,8 @@ uint32_t eax;
     *out_ecx = t1;
     *out_edx = arg3;
     t2 = (spell_id_is_valid(t1, in_eax, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = in_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         eax = t2;
@@ -54,9 +56,9 @@ L_1009fad8: ;
     edx = (edx & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, edx) + (10)) & 0xfu);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095680u)(0xffu);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t5 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, ecx), 0xffu);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((uint8_t)t5 != 0u)
     {
         ecx = t6;
@@ -67,9 +69,9 @@ L_1009fad8: ;
     edx = t7;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(0xffu);
-    t9 = in_ecx;
-    t10 = in_edx;
+    t8 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, ecx), 0xffu);
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((uint8_t)t8 == 0u)
     {
         eax = t8;

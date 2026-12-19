@@ -2,15 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXText_Initialize_102f4b4c.h"
 #include "CD3DXText_OnResetDevice_102f4a63.h"
+#include "D3DXCreateSprite_102dadca.h"
 
-uint32_t CD3DXText_Initialize(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXText_Initialize(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[340];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -56,13 +54,13 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x102f4bc4u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_ebx = machine_ebx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-236)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-236)); goto E_102f4bc4;
-    case 0x102f4bd8u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_ebx = machine_ebx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; goto E_102f4bd8;
-    case 0x102f4c23u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; edi = machine_edi; goto E_102f4c23;
-    case 0x102f4c2au: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_102f4c2a;
-    case 0x102f4c49u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; self = XI_CAST(unsigned char *, machine_esi); goto E_102f4c49;
-    case 0x102f4c86u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; edi = machine_edi; goto E_102f4c86;
-    case 0x102f4c88u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; edi = machine_edi; loc_ec = xi_ld32(pnx_sp0 + (-236)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102f4c88;
+    case 0x102f4bc4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebx = machine_ebx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-236)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-236)); goto E_102f4bc4;
+    case 0x102f4bd8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebx = machine_ebx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; goto E_102f4bd8;
+    case 0x102f4c23u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; edi = machine_edi; goto E_102f4c23;
+    case 0x102f4c2au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_102f4c2a;
+    case 0x102f4c49u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; self = XI_CAST(unsigned char *, machine_esi); goto E_102f4c49;
+    case 0x102f4c86u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; edi = machine_edi; goto E_102f4c86;
+    case 0x102f4c88u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; edi = machine_edi; loc_ec = xi_ld32(pnx_sp0 + (-236)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102f4c88;
     default: break;
     }
 E_102f4b4c:
@@ -84,7 +82,7 @@ E_102f4b4c:
     xi_st32(pnx_sp0 + (-244), (uint32_t)(t2));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0))) + (36))))((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0))), t2, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)));
-    t3 = in_edx;
+    t3 = (*out_edx);
     t4 = xi_ld32(pnx_sp0 + (-220)) & 0x20000000u;
     xi_st32(self + (80), (uint32_t)(t4));
     xi_st32(self + (88), (uint32_t)(0x40u));
@@ -92,9 +90,9 @@ E_102f4b4c:
     xi_st32(self + (84), (uint32_t)(0x15u));
     *out_eax = t4;
     *out_edx = t3;
-    t5 = (uint32_t)(uintptr_t)(CD3DXText_OnResetDevice(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    t6 = in_ecx;
-    t7 = in_edx;
+    t5 = (uint32_t)(uintptr_t)(CD3DXText_OnResetDevice(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edi, edx, in_esi, ebx, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((int32_t)t5 < 0)
     {
         eax = t5;
@@ -114,8 +112,8 @@ E_102f4bc4:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-236)));
-    t9 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102dadcau)(t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu)));
-        t10 = in_edx;
+    t9 = (uint32_t)(uintptr_t)(D3DXCreateSprite(XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+        t10 = (*out_edx);
         if ((int32_t)t9 < 0)
         {
             eax = t9;
@@ -147,7 +145,7 @@ E_102f4bd8:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-244)));
             t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329050u)))(0u);   /* gdi32.dll!CreateCompatibleDC */
-            t12 = in_edx;
+            t12 = (*out_edx);
             xi_st32(self + (108), (uint32_t)(t11));
             if (t11 != 0u)
             {
@@ -186,8 +184,8 @@ E_102f4c2a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (244), xi_ld32(pnx_sp0 + (-244)));
     t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329040u)))(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x70u), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u, 0u);   /* gdi32.dll!CreateDIBSection */
-    t14 = in_ecx;
-    t15 = in_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     xi_st32(self + (152), (uint32_t)(t13));
     if (t13 == 0u) goto L_102f4c23;
     eax = t13;
@@ -203,24 +201,24 @@ E_102f4c49:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (244), xi_ld32(pnx_sp0 + (-244)));
     t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329044u)))(t16, 2u);   /* gdi32.dll!SetBkMode */
-    t18 = in_ecx;
-    t19 = in_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-248), (uint32_t)(0u));
     t20 = xi_ld32(self + (108));
     xi_st32(pnx_sp0 + (-252), (uint32_t)(t20));
     *out_ecx = t18;
     *out_edx = t19;
     t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329048u)))(t20, 0u);   /* gdi32.dll!SetBkColor */
-    t22 = in_ecx;
-    t23 = in_edx;
+    t22 = (*out_ecx);
+    t23 = (*out_edx);
     xi_st32(pnx_sp0 + (-248), (uint32_t)(0xffffffu));
     t24 = xi_ld32(self + (108));
     xi_st32(pnx_sp0 + (-252), (uint32_t)(t24));
     *out_ecx = t22;
     *out_edx = t23;
     t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032904cu)))(t24, 0xffffffu);   /* gdi32.dll!SetTextColor */
-    t26 = in_ecx;
-    t27 = in_edx;
+    t26 = (*out_ecx);
+    t27 = (*out_edx);
     t28 = xi_ld32(self + (152));
     xi_st32(pnx_sp0 + (-248), (uint32_t)(t28));
     t29 = xi_ld32(self + (108));

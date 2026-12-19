@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253a00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiPng_XiPng_free_buffers_10253a00.h"
+#include "YmFreeMem_prefixed_10028700.h"
 
-void XiPng_XiPng_free_buffers(struct XiPng *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiPng_XiPng_free_buffers(struct XiPng *self, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,8 +25,8 @@ uint32_t eax;
         eax = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(eax);
-        t2 = machine_edx;
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
+        t2 = (*out_edx);
         edx = t2;
     }
     if (((uint32_t)(uintptr_t)self->field_0x208) != 0u)

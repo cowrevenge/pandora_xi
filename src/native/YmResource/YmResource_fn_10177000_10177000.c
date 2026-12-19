@@ -3,7 +3,7 @@
 #include "YmResource_fn_10177000_10177000.h"
 #include "YmResource_dtor_thunk_10177020_10177020.h"
 
-void YmResource_fn_10177000(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void YmResource_fn_10177000(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

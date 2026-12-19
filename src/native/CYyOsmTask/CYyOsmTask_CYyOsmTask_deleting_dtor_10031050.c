@@ -3,7 +3,7 @@
 #include "CYyOsmTask_CYyOsmTask_deleting_dtor_10031050.h"
 #include "CYyOsmTask_CYyOsmTask_wraps_Nop_10031070.h"
 
-void CYyOsmTask_CYyOsmTask_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void CYyOsmTask_CYyOsmTask_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void CYyOsmTask_CYyOsmTask_deleting_dtor(uint32_t param_1, uint32_t param_2, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CYyOsmTask_CYyOsmTask_wraps_Nop(XI_CAST(struct CYyOsmTask *, param_1), in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (CYyOsmTask_CYyOsmTask_wraps_Nop(XI_CAST(struct CYyOsmTask *, param_1), (*out_eax), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
       }

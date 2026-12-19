@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndList_YkWndList_DestroyMenu(struct YkWndList *self, uint32_t in_edx);
+void YkWndList_YkWndList_DestroyMenu(struct YkWndList *self, uint32_t *out_edx);

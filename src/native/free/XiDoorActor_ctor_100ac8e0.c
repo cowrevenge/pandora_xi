@@ -1,19 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ac8e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDoorActor_ctor_100ac8e0.h"
+#include "CXiControlActor_Constructor_100a89e0.h"
 #include "OcclusionQuery_Init_1006c260.h"
 #include "XiActor_SetModel_10085010.h"
 #include "XiActor_fn_10085000_10085000.h"
+#include "glow_tasks_walk_100749b0.h"
 
-void XiDoorActor_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void XiDoorActor_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     uint32_t pvVar2;
     int iVar3;
-    ((uint32_t (*)(void))(uintptr_t)0x100a89e0u)();
+    CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       (OcclusionQuery_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x88c))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032fd58u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1636), (uint32_t)(0));
@@ -49,7 +53,7 @@ void XiDoorActor_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32
       (XiActor_SetModel(XI_CAST(uint32_t *, param_1), pvVar2), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (178)) | 1));
       xi_st8(XI_PTR(unsigned char *, param_1) + (176), (uint8_t)(1));
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(4u);
+      (glow_tasks_walk(param_1, 4u, 1u, param_1, 0u, (*out_edx), 0u), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

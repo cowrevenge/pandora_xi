@@ -11,12 +11,9 @@
 #include "YkWndList_GetCurPos_101f7100.h"
 #include "YmSePlayBeep_10037c50.h"
 
-uint32_t JobPointCategoryMenuSubA_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t JobPointCategoryMenuSubA_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -54,8 +51,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)((JobPointCategoryMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((JobPointCategoryMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     if ((uint32_t)(int16_t)arg1 == 5u)
     {
         edx = t2;
@@ -71,8 +68,8 @@ uint32_t eax;
     t3 = xi_ld32(self + (8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t3, 1u, t3, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t5 = machine_edx;
+    t4 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t3, 1u, t3, (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4 & 0xffffff00u;
 L_1014bca3: ;
@@ -80,16 +77,16 @@ L_1014bca3: ;
     t6 = xi_ld32(self + (8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t6, 1u, (uint32_t)(int16_t)arg1 - 5u, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t6, 1u, (uint32_t)(int16_t)arg1 - 5u, (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
     return t7 & 0xffffff00u;
 L_1014bcbe: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 5u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
-    t10 = machine_edx;
+    t9 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_ecx)));
+    t10 = (*out_edx);
     xi_st8(self + (90), (uint8_t)((uint8_t)t9));
     if (xi_ld8(self + (91)) == 0u)
     {
@@ -101,8 +98,8 @@ L_1014bcbe: ;
     edx = t10;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = (JobPointCategoryMenuSubA_do_get_entry_thunk_a(edi, in_eax, in_ecx, edi, edx, &pnx_callee_eax), 0u);
-    t12 = machine_edx;
+    t11 = (JobPointCategoryMenuSubA_do_get_entry_thunk_a(edi, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     if ((uint8_t)t11 != 0u)
     {
         eax = t11;
@@ -114,9 +111,9 @@ L_1014bcbe: ;
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t13 = (JobPointCategoryMenuSubA_do_get_entry_thunk(edi, in_eax, 0u, in_ecx, edx, &pnx_callee_eax), 0u);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t13 = (JobPointCategoryMenuSubA_do_get_entry_thunk(edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     if ((uint8_t)t13 == 0u)
     {
         eax = t13;
@@ -129,10 +126,10 @@ L_1014bcbe: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t17 = machine_edx;
-    t18 = (JobPointCategoryMenuSubA_OnKey_step_get_entry_thunk(0u, edi, t16, in_ecx, edi, t17, in_esi, t16, edi, t17, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t19 = machine_edx;
+    t16 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_edx);
+    t18 = (JobPointCategoryMenuSubA_OnKey_step_get_entry_thunk(0u, edi, t16, edi, t17, in_esi, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t19 = (*out_edx);
     *out_edx = t19;
     return (t18 & 0xffffff00u) | 1u;
 L_1014bcfb: ;
@@ -140,12 +137,12 @@ L_1014bcfb: ;
     *out_edx = edx;
     t20 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t21 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t20), 0xb2u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xb2u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t22 = in_ecx;
-    t23 = machine_edx;
+    t21 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t20), 0xb2u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xb2u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t22 = (*out_ecx);
+    t23 = (*out_edx);
     *out_edx = t23;
-    t24 = (YmSePlayBeep(XI_CAST(unsigned char *, t22), t22, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t25 = machine_edx;
+    t24 = (YmSePlayBeep(XI_CAST(unsigned char *, t22), t22, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t25 = (*out_edx);
     eax = t24;
     edx = t25;
 L_1014bd10: ;

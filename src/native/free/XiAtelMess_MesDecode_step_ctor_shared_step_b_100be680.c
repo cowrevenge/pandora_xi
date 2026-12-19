@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_MesDecode_step_ctor_shared_step_b_100be680.h"
 
-uint32_t XiAtelMess_MesDecode_step_ctor_shared_step_b(uint32_t dst, uint32_t value, uint32_t eax, uint32_t ecx, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t XiAtelMess_MesDecode_step_ctor_shared_step_b(uint32_t dst, uint32_t value, uint32_t eax, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx)
 {
 const uint8_t c = (uint8_t)value;
 
     /* mov cl, byte ptr [esp + 8] preserves the upper 24 bits of ecx. */
-    *out_ecx = (in_ecx & 0xFFFFFF00u) | (uint32_t)c;
+    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (uint32_t)c;
 
     /* Keep eax as the original would if a later write faults. */
     *out_eax = dst;

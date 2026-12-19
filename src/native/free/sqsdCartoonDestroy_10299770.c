@@ -3,7 +3,7 @@
 #include "sqsdCartoonDestroy_10299770.h"
 #include "sqMemFree_10276110.h"
 
-void sqsdCartoonDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sqsdCartoonDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -12,7 +12,7 @@ void sqsdCartoonDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bbfc8u, 0x44, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bbfc8u, 0x44, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

@@ -3,7 +3,7 @@
 #include "free_strcats_10317e25_10317e25.h"
 #include "fn_10317510_10317510.h"
 
-void free_strcats_10317e25(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_esi)
+void free_strcats_10317e25(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char pnx_frame[88];
@@ -27,7 +27,7 @@ uint32_t eax;
     {
         xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
         edi = arg2;
@@ -36,8 +36,8 @@ L_10317e33: ;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-        t2 = fn_10317510(0u, arg1, t1, eax, in_ecx, edi, edx, eax, edx, &pnx_callee_edi);
-        t3 = machine_edx;
+        t2 = fn_10317510(0u, arg1, t1, eax, (*out_ecx), edi, edx, eax, edx, &pnx_callee_edi);
+        t3 = (*out_edx);
         if (edi != 1u)
         {
             eax = t2;

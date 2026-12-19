@@ -3,8 +3,9 @@
 #include "YkMyroom_set_moogle_flag_100a17f0.h"
 #include "YkMyroom_fn_100a0080_100a0080.h"
 
-void YkMyroom_set_moogle_flag(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkMyroom_set_moogle_flag(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -12,8 +13,8 @@ uint32_t eax;
     uint32_t t3;
 
     *out_edx = in_edx;
-    t1 = (YkMyroom_fn_100a0080(eax, 0u, edx), 0u);
-    t2 = machine_edx;
+    t1 = (YkMyroom_fn_100a0080(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((uint32_t)(int16_t)t1 != 0u)
     {
         eax = (uint32_t)(int16_t)t1;

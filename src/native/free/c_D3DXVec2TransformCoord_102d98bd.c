@@ -3,10 +3,8 @@
 #include "c_D3DXVec2TransformCoord_102d98bd.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXVec2TransformCoord(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void c_D3DXVec2TransformCoord(uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +25,8 @@ double d1;
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t4 = WithinEpsilon(cow_f2bits((double)(float)(double)(float)d3), cow_f2bits((double)(float)1.0), cow_f2bits((double)(float)(double)(float)d3), cow_f2bits((double)(float)1.0), &pnx_callee_st, &pnx_callee_top, 0u);
-    t5 = in_edx;
+    t4 = WithinEpsilon(cow_f2bits((double)(float)(double)(float)d3), cow_f2bits((double)(float)1.0), cow_f2bits((double)(float)(double)(float)d3), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
+    t5 = (*out_edx);
     if (t4 != 0u)
     {
         edx = t5;

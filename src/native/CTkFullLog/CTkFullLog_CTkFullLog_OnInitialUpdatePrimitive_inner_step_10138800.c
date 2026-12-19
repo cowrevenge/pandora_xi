@@ -5,7 +5,7 @@
 #include "config_get_value_10193850.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step(struct CTkFullLog *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step(struct CTkFullLog *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
@@ -37,13 +37,13 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t1 = (config_get_value(0xb4u, in_eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (config_get_value(0xb4u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t2 = (*out_edx);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     t3 = xi_ld32(pnx_sp0 + (-8));
     t4 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(0u, t1);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, t4) + (1)) == 0xbu)
     {
         eax = t4;
@@ -68,7 +68,7 @@ L_10138836: ;
         eax = (eax & 0xffffff00u) | loc_8 >> 0x18u;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         t7 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(edi, eax);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         if (xi_ld8(XI_PTR(unsigned char *, t7) + (1)) == 1u)
         {
             eax = t7;
@@ -81,8 +81,8 @@ L_1013884c: ;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         t9 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(edi, eax);
-        t10 = in_ecx;
-        t11 = machine_edx;
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, loc_4) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t9) + (0))));
         eax = t9;
         edx = t11;
@@ -92,8 +92,8 @@ L_10138869: ;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         t12 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(edi + 1u, eax);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         if (xi_ld8(XI_PTR(unsigned char *, t12) + (1)) != 0xbu)
         {
             eax = t12;

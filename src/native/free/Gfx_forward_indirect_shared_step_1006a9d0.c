@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a9d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_forward_indirect_shared_step_1006a9d0.h"
+#include "YmFreeMem_prefixed_10028700.h"
 #include "operator_delete_10311bf0.h"
 
-void Gfx_forward_indirect_shared_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void Gfx_forward_indirect_shared_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,8 +38,8 @@ uint32_t eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             operator_delete(eax, eax);
-            t1 = in_ecx;
-            t2 = machine_edx;
+            t1 = (*out_ecx);
+            t2 = (*out_edx);
             xi_st32(self + (28), (uint32_t)(0u));
             ecx = t1;
             edx = t2;
@@ -47,9 +48,9 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(t3);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, t3), edx, t3), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }
@@ -59,7 +60,7 @@ uint32_t eax;
         t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (8))))(t6, eax);
-        t7 = in_ecx;
+        t7 = (*out_ecx);
         xi_st32(self + (4), (uint32_t)(0u));
         ecx = t7;
     }

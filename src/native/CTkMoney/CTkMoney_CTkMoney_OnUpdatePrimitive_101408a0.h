@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkMoney_CTkMoney_OnUpdatePrimitive(struct CTkMoney *self, uint32_t eax, uint32_t ecx, uint32_t final_eax, uint32_t final_edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx);
+uint32_t CTkMoney_CTkMoney_OnUpdatePrimitive(struct CTkMoney *self, uint32_t eax, uint32_t ecx, uint32_t final_eax, uint32_t final_edx, uint32_t in_eax, uint32_t *out_edx);

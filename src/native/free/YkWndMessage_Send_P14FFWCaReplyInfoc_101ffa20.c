@@ -5,9 +5,8 @@
 #include "NetCellFont_GetRecordWordFwd_100db780.h"
 #include "gcPMsgFriendCheck2_100f7680.h"
 
-void YkWndMessage_Send_P14FFWCaReplyInfoc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+void YkWndMessage_Send_P14FFWCaReplyInfoc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,10 +24,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101ffa29u: eax = machine_eax; ecx = in_ecx; in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffa29;
-    case 0x101ffa39u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffa39;
-    case 0x101ffaa3u: eax = machine_eax; ecx = in_ecx; in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffaa3;
-    case 0x101ffaaau: eax = machine_eax; ecx = in_ecx; in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffaaa;
+    case 0x101ffa29u: eax = (*out_eax); ecx = (*out_ecx); in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffa29;
+    case 0x101ffa39u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffa39;
+    case 0x101ffaa3u: eax = (*out_eax); ecx = (*out_ecx); in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffaa3;
+    case 0x101ffaaau: eax = (*out_eax); ecx = (*out_ecx); in_ebx = machine_ebx; in_esi = machine_esi; in_edi = machine_edi; goto E_101ffaaa;
     default: break;
     }
 E_101ffa20:
@@ -36,7 +35,7 @@ E_101ffa20:
     eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663ac8u));
 E_101ffa29:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, edi, 0u, esi, 0u, 0u, 0u, 0u, 0u, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, edi, 0u, esi, 0u, 0u, 0u, 0u, 0u, 0x7au, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

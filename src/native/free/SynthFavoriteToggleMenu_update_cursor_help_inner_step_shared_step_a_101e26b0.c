@@ -13,7 +13,7 @@ uint32_t eax;
     xi_st16(XI_PTR(unsigned char *, arg1) + (4), (uint16_t)(xi_ld16(self + (6))));
     xi_st16(XI_PTR(unsigned char *, arg1) + (6), (uint16_t)(xi_ld16(self + (8)) & 0x7fffu));
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xau);
     esi = arg1 + 8u;
 L_101e26d4: ;

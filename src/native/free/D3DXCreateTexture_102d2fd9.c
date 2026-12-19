@@ -3,7 +3,7 @@
 #include "D3DXCreateTexture_102d2fd9.h"
 #include "D3DXCheckTextureRequirements_102d2f60.h"
 
-uint32_t D3DXCreateTexture(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DXCreateTexture(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -59,8 +59,8 @@ L_102d2ff1: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-12)));
     t1 = (D3DXCheckTextureRequirements(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (16)), edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24)), arg7, eax, ecx, edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)t1 < 0)
     {
         eax = t1;
@@ -83,7 +83,7 @@ L_102d2ff1: ;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (80))))(ecx, arg1, arg2, arg3, arg4, edi, arg6, arg7, arg8);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         if ((int32_t)t5 < 0)
         {
             eax = t5;

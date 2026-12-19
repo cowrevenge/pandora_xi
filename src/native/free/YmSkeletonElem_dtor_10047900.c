@@ -2,13 +2,22 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSkeletonElem_dtor_10047900.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
+#include "YmElem_dtor_10044970.h"
 
-void YmSkeletonElem_dtor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmSkeletonElem_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,8 +44,8 @@ uint32_t eax;
         *out_edx = in_edx;
         t2 = xi_ld32(self + (260));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t3 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t4 = machine_edx;
+        t3 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t4 = (*out_edx);
         if (xi_ld32(self + (469)) == 0u)
         {
             eax = t3;
@@ -51,13 +60,13 @@ uint32_t eax;
             t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (24))))(ecx, 1u);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             eax = t6;
             edx = t7;
         }
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10044970u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
+    YmElem_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf); return;
     return;
 }

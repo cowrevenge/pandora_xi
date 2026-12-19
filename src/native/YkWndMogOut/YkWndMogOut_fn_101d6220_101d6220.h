@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndMogOut_fn_101d6220(struct YkWndMogOut *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx);
+void YkWndMogOut_fn_101d6220(struct YkWndMogOut *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);

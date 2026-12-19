@@ -4,7 +4,7 @@
 #include "CD3DXDwStack_ctor_102f5215.h"
 #include "CD3DXSzStack_ctor_102f52dd.h"
 
-uint32_t CD3DXAssembler_ctor(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CD3DXAssembler_ctor(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -43,29 +43,29 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-28)));
     t2 = (uint32_t)(uintptr_t)((CD3DXSzStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     *out_edx = t3;
     t4 = (uint32_t)(uintptr_t)((CD3DXDwStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u)), 0u));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     t6 = (uint32_t)(uintptr_t)((CD3DXDwStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u)), 0u));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     *out_edx = t7;
     t8 = (uint32_t)(uintptr_t)((CD3DXDwStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u)), 0u));
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     t10 = (uint32_t)(uintptr_t)((CD3DXDwStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u)), 0u));
-    t11 = machine_edx;
+    t11 = (*out_edx);
     *out_edx = t11;
     t12 = (uint32_t)(uintptr_t)((CD3DXDwStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u)), 0u));
-    t13 = machine_edx;
+    t13 = (*out_edx);
     *out_edx = t13;
     t14 = (uint32_t)(uintptr_t)((CD3DXDwStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u)), 0u));
-    t15 = machine_edx;
+    t15 = (*out_edx);
     *out_edx = t15;
     t16 = (uint32_t)(uintptr_t)((CD3DXDwStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u)), 0u));
-    t17 = machine_edx;
+    t17 = (*out_edx);
     (CD3DXSzStack_ctor((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x84u)), 0u);
     t18 = xi_ld32(pnx_sp0 + (-16));
     XI_GLOBAL(uint32_t, 0x109b2628u) = (uint32_t)(uintptr_t)(self);

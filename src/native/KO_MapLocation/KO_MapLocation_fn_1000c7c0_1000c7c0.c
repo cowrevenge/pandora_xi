@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_fn_1000c7c0_1000c7c0.h"
 
-void KO_MapLocation_fn_1000c7c0(struct KO_MapLocation *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KO_MapLocation_fn_1000c7c0(struct KO_MapLocation *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,8 +37,8 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))))(t1, eax);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         self->field_0x814 = (uint32_t)(0u);
 ;
         ecx = t2;
@@ -51,8 +51,8 @@ uint32_t eax;
         t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))))(ecx, eax);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         self->field_0x818 = (void *)(uintptr_t)(0u);
 ;
         ecx = t5;
@@ -65,8 +65,8 @@ uint32_t eax;
         t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (8))))(t7, eax);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         self->field_0x81c = (void *)(uintptr_t)(0u);
 ;
         ecx = t8;
@@ -79,8 +79,8 @@ uint32_t eax;
         t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (8))))(ecx, eax);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         self->field_0x820 = (void *)(uintptr_t)(0u);
 ;
         ecx = t11;
@@ -92,7 +92,7 @@ uint32_t eax;
         t13 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (8))))(t13, eax);
-        t14 = in_ecx;
+        t14 = (*out_ecx);
         self->field_0x824 = (void *)(uintptr_t)(0u);
 ;
         ecx = t14;

@@ -3,7 +3,7 @@
 #include "CMediaType_SetSampleSize_1026a370.h"
 #include "CMediaType_SetVariableSize_1026a390.h"
 
-void CMediaType_SetSampleSize(uint32_t param_1, uint32_t param_2, uint32_t in_edx)
+void CMediaType_SetSampleSize(uint32_t param_1, uint32_t param_2, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

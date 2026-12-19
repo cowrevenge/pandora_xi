@@ -3,7 +3,7 @@
 #include "CBaseList_RemoveTailI_10269c20.h"
 #include "CBaseList_RemoveI_10269c30.h"
 
-void CBaseList_RemoveTailI(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void CBaseList_RemoveTailI(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

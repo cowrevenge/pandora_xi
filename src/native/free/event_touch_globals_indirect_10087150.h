@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void event_touch_globals_indirect(uint32_t in_eax, uint32_t *out_eax);
+void event_touch_globals_indirect(uint32_t *out_eax);

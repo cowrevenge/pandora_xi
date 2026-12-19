@@ -6,11 +6,13 @@
 uint32_t send_0x114_map_markers_wrapper()
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (send_0x114_map_markers(eax, 0u, 0u, &pnx_callee_eax), 0u);
+    t1 = (send_0x114_map_markers(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d05e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkJpeg_fn_101d05e0_101d05e0.h"
+#include "YkGetYear_101c8d70.h"
 #include "fn_10312031_10312031.h"
 
-void YkJpeg_fn_101d05e0(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void YkJpeg_fn_101d05e0(uint32_t in_ebp, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,8 +15,8 @@ void YkJpeg_fn_101d05e0(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x101c8d70u)();
-      fn_10312031(0u, XI_CAST(unsigned char *, 0u), in_ecx, 275132280u, 272099448u, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    (YkGetYear((*out_eax), (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+      fn_10312031(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 275132280u, 272099448u, in_ebp, in_ecx, (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(0x10662f78u); return;
 /* COW_LIFTED END */
 }

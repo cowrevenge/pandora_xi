@@ -4,14 +4,11 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "debug_hex_dump_10108150.h"
 
-void FDtXiInit_do_debug_hex_dump(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FDtXiInit_do_debug_hex_dump(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,12 +20,12 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (debug_hex_dump(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (debug_hex_dump(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     t3 = (uint16_t)arg1 * 0x14u;
     *out_eax = t3;
-    t4 = Allocator_Generic(t3, in_eax, t2, &pnx_callee_edx);
+    t4 = Allocator_Generic(t3, (*out_eax), t2, (uint32_t *)(uintptr_t)(out_edx));
     XI_GLOBAL(uint32_t, 0x104e0b00u) = (uint32_t)(t4);
 ;
     if (t4 == 0u)

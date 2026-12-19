@@ -4,7 +4,7 @@
 #include "MenuPanels_TestBit_10223390.h"
 #include "known_abilities_bits_get_100e6020.h"
 
-void MenuPanels_do_known_abilities_bits_get(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void MenuPanels_do_known_abilities_bits_get(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +13,7 @@ void MenuPanels_do_known_abilities_bits_get(uint32_t param_1, uint32_t in_eax, u
     uint32_t uVar1;
     int iVar2;
     uVar1 = (known_abilities_bits_get(&pnx_callee_eax), 0u);
-      iVar2 = (MenuPanels_TestBit(in_ecx, uVar1, &pnx_callee_eax), 0u);
+      iVar2 = (MenuPanels_TestBit((*out_ecx), uVar1, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(iVar2 != 0); return;
 /* COW_LIFTED END */
 }

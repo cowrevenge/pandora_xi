@@ -32,7 +32,6 @@ uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, ui
        to keep the callee-visible stack address exact.
     */
     const unsigned char *frame = pnx_sp0 + (-40);
-    /* frame is expected to be (uint32_t)(uintptr_t)(pnx_sp0 + (-40)). */
     const uint32_t local_20 = (uint32_t)(uintptr_t)(frame) + 0x04u;  /* [ebp - 0x20] = (uint32_t)(uintptr_t)(pnx_sp0 + (-36)) */
     const uint32_t local_1c = (uint32_t)(uintptr_t)(frame) + 0x08u;  /* [ebp - 0x1c] = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)) */
     const uint32_t local_18 = (uint32_t)(uintptr_t)(frame) + 0x0cu;  /* [ebp - 0x18] = (uint32_t)(uintptr_t)(pnx_sp0 + (-28)) */

@@ -3,7 +3,7 @@
 #include "OnMove_wraps_SqsIopCommandEntry_102467f0.h"
 #include "SqsIopCommandEntry_1024c080.h"
 
-void OnMove_wraps_SqsIopCommandEntry(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void OnMove_wraps_SqsIopCommandEntry(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -13,7 +13,7 @@ void OnMove_wraps_SqsIopCommandEntry(uint32_t in_eax, uint32_t in_ebx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    SqsIopCommandEntry(0u, 0u, 10u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    SqsIopCommandEntry(0u, 0u, 10u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_eax, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

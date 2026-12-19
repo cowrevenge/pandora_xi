@@ -1,12 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102073f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_OnCreate_102073f0.h"
+#include "FaqHelp_Rebuild_1021c7e0.h"
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 #include "myroom_has_no_located_furniture_101cc1c0.h"
+#include "system_message_decode_and_put_100a1860.h"
 
-void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_OnCreate(struct YkWndItemCtrlPlnt *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_OnCreate(struct YkWndItemCtrlPlnt *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +38,7 @@ uint32_t eax;
     t1 = ((uint32_t)(uintptr_t)self->field_0x0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))))((uint32_t)(uintptr_t)(self));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (t2 == 9u)
     {
         eax = t2;
@@ -50,14 +56,14 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021c7e0u)(0u, 3u, 0x12u, 0u);
-    t5 = machine_edx;
+    t4 = FaqHelp_Rebuild(0u, XI_CAST(unsigned char *, ecx), 0u, 3u, 0x12u, 0u, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_edx);
     *out_ecx = (XI_GLOBAL(uint32_t, 0x106631d4u));
     *out_edx = t5;
     t6 = (XI_GLOBAL(uint32_t, 0x106631d4u));
     t7 = (YkMyroom_YkMyroom_IsRent(&pnx_callee_eax), 0u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
         eax = t7;
@@ -72,9 +78,9 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        t10 = (myroom_has_no_located_furniture(eax, ecx, edx, &pnx_callee_eax), 0u);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t10 = (myroom_has_no_located_furniture(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         if ((uint8_t)t10 == 0u)
         {
             eax = t10;
@@ -88,8 +94,8 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1860u)(0x3du);
-            t14 = machine_edx;
+            t13 = (system_message_decode_and_put(0u, 0x3du, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t14 = (*out_edx);
             eax = t13;
             edx = t14;
         }

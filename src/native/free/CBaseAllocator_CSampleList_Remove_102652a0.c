@@ -11,11 +11,11 @@ uint32_t eax;
     if (xi_ld32(self + (0)) == 0u)
     {
         eax = xi_ld32(self + (0));
-    edx = (uint32_t)(uintptr_t)(self);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_102652ce;
     }
     eax = xi_ld32(self + (0));
-    edx = (uint32_t)(uintptr_t)(self);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_102652ad: ;
     if (eax == arg1) goto L_102652bf;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (28)) != 0u)

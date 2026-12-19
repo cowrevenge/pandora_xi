@@ -3,7 +3,7 @@
 #include "YmSchedulerTask_actor_is_alive_100618a0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 
-void YmSchedulerTask_actor_is_alive(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void YmSchedulerTask_actor_is_alive(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

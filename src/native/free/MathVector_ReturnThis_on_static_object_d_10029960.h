@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MathVector_ReturnThis_on_static_object_d(uint32_t in_eax, uint32_t in_edx);
+void MathVector_ReturnThis_on_static_object_d(uint32_t in_eax, uint32_t *out_edx);
 extern void pnx_tail_10027990_10029960(uint32_t a0, uint32_t a1);

@@ -3,14 +3,12 @@
 #include "CTkItemData_do_do_GetEntryPtr_a_k_1015d1c0.h"
 #include "CTkItemData_do_GetEntryPtr_a_1015be00.h"
 
-uint32_t CTkItemData_do_do_GetEntryPtr_a_k(uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkItemData_do_do_GetEntryPtr_a_k(uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 uint32_t t1;
     uint32_t t2;
@@ -63,8 +61,8 @@ uint32_t t1;
     xi_st32(XI_PTR(unsigned char *, arg1) + (5516), (uint32_t)(arg1 + 0xb5u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (5360), (uint32_t)(arg1 + 0x14afu));
     *out_eax = arg1;
-    t1 = (CTkItemData_do_GetEntryPtr_a(0u, arg1, arg1 + 0xb8u, 1u, in_cf, in_eax, in_ebp, in_ebx, arg1 + 0xb8u, in_edi, arg1 + 0x14afu, in_esi, in_zf, in_edi, arg1 + 0x14afu, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t2 = in_edx;
+    t1 = (CTkItemData_do_GetEntryPtr_a(0u, arg1, arg1 + 0xb8u, 1u, in_cf, in_ebp, in_ebx, in_edi, arg1 + 0x14afu, in_esi, in_zf, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

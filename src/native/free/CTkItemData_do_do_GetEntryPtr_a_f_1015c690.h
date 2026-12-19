@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkItemData_do_do_GetEntryPtr_a_f(uint32_t param_1, uint32_t in_esi);
+void CTkItemData_do_do_GetEntryPtr_a_f(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf);

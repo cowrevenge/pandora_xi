@@ -3,7 +3,7 @@
 #include "YkWndConquestData_Open_101e8500.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 
-uint32_t YkWndConquestData_Open(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndConquestData_Open(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,7 +24,7 @@ L_101e852b: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, loc_8);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), 0u), 0u);
     return 0u;

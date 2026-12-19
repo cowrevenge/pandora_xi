@@ -3,16 +3,16 @@
 #include "XiTextInputContext_getCurrentPos_101c62c0.h"
 #include "FsCSKButtons_do_font_find_gaiji_shape_for_char_10190280.h"
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
+#include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "font_find_gaiji_shape_for_char_10190830.h"
 
-uint32_t XiTextInputContext_getCurrentPos(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiTextInputContext_getCurrentPos(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[1156];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,11 +35,11 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-1060), (uint32_t)(in_edi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-1088), xi_ld32(pnx_sp0 + (-1060)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101c6020u)();
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(XiTextInputContext_getDisplayString(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_esi));
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)(XiTextInputContext_getDisplayStringLen(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_esi));
-    t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)(XiTextInputContext_getDisplayStringLen(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_esi));
+    t4 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, t1) + (0)) != 0x7fu)
     {
         eax = t3;
@@ -61,8 +61,8 @@ L_101c62e3: ;
     *out_eax = eax;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-    t6 = (uint32_t)(uintptr_t)(FsCSKButtons_do_font_find_gaiji_shape_for_char(0u, edi, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), 0x41au, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6a4u), in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)(FsCSKButtons_do_font_find_gaiji_shape_for_char((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), edi, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), 0x41au, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6a4u), 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t7 = (*out_edx);
     if ((int32_t)t6 <= 0)
     {
         edx = t7;
@@ -97,8 +97,8 @@ L_101c6341: ;
     xi_st32(pnx_sp0 + (-1064), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052));
     xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1044)));
-    t8 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), eax, ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t9 = machine_edx;
+    t8 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), eax, (*out_edx), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-1056));
     *out_edi = xi_ld32(pnx_sp0 + (-1060));
     *out_edx = t9;

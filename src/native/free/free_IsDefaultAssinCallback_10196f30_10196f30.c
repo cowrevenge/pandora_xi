@@ -29,7 +29,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (72))))(ecx);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662770u)) + (0));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662770u)) + (0))) + (72))))(t2, (XI_GLOBAL(uint32_t, 0x10662770u)), xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662770u)) + (0))); return;
 L_10196f5b: ;
     return;
 }

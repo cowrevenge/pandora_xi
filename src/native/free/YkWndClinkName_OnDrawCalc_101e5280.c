@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkName_OnDrawCalc_101e5280.h"
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 
-void YkWndClinkName_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkWndClinkName_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,9 +35,9 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3eu, 3u, 0u, 0xffffffffu);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(CTkInputCtrl_fn_10123a70(0x3eu, 3u, 0u, (uint32_t)(uintptr_t)(self), (*out_edx), (*out_edx), 3u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -60,9 +62,9 @@ uint32_t eax;
 L_101e52c9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123a70u)(0x3eu, 2u, 0u, 0xffffffffu);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = CTkInputCtrl_fn_10123a70(0x3eu, 2u, 0u, ecx, (*out_edx), (*out_edx), 2u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
         eax = t5;

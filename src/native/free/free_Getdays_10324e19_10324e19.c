@@ -3,9 +3,8 @@
 #include "free_Getdays_10324e19_10324e19.h"
 #include "fn_10317480_10317480.h"
 
-uint32_t free_Getdays_10324e19(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_Getdays_10324e19(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,7 +40,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = 0u;
     esi = (XI_GLOBAL(uint32_t, 0x103d3814u));
@@ -52,14 +51,14 @@ L_10324e33: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t2 = fn_10317480(t1, eax, machine_edx, &pnx_callee_edx);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = fn_10317480(t1, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     *out_edx = t4;
     t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t6 = fn_10317480(t5, t2, machine_edx, &pnx_callee_edx);
-    t7 = machine_edx;
+    t6 = fn_10317480(t5, t2, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     if (loc_8 != 1u)
     {
         eax = ebx + t6;
@@ -76,7 +75,7 @@ L_10324e33: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
     t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312fd6u)(ebx + 1u, in_edi, in_esi);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     if (t8 == 0u)
     {
         edx = t9;
@@ -96,28 +95,28 @@ L_10324e6b: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
         t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10317500u)(esi + 1u, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), in_edi);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         *out_ecx = t11;
         *out_edx = t12;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-        t13 = fn_10317480(t10, t10, machine_edx, &pnx_callee_edx);
-        t14 = in_ecx;
-        t15 = machine_edx;
+        t13 = fn_10317480(t10, t10, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+        t14 = (*out_ecx);
+        t15 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, esi + t13 + 1u), (uint8_t)(0x3au));
         t16 = xi_ld32(XI_PTR(unsigned char *, edi) + (28));
         t17 = esi + t13 + 2u;
         *out_ecx = t14;
         *out_edx = t15;
         t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10317500u)(t17, t16, t10);
-        t19 = in_ecx;
-        t20 = machine_edx;
+        t19 = (*out_ecx);
+        t20 = (*out_edx);
         *out_ecx = t19;
         *out_edx = t20;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-        t21 = fn_10317480(t18, t18, machine_edx, &pnx_callee_edx);
-        t22 = in_ecx;
-        t23 = machine_edx;
+        t21 = fn_10317480(t18, t18, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+        t22 = (*out_ecx);
+        t23 = (*out_edx);
         if (ebx != 1u)
         {
             ecx = t22;

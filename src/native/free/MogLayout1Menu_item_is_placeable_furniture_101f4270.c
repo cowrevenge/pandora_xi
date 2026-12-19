@@ -4,7 +4,7 @@
 #include "YkMyroom_fn_100f1080_100f1080.h"
 #include "myroom_has_no_located_furniture_101cc1c0.h"
 
-uint32_t MogLayout1Menu_item_is_placeable_furniture(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MogLayout1Menu_item_is_placeable_furniture(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -44,9 +44,9 @@ L_101f4295: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (myroom_has_no_located_furniture(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (myroom_has_no_located_furniture(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;

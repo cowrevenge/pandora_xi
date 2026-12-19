@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CD3DXAssembler_dtor_eh_unwind_7(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void CD3DXAssembler_dtor_eh_unwind_7(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_102f5225_1032855c(uint32_t a0, uint32_t a1, uint32_t a2);

@@ -5,9 +5,9 @@
 #include "FFwTextLabel_ctor_10130fd0.h"
 #include "FFwTextLabel_set_base_vtable_10130fc0.h"
 
-void FFwTextLabel_draw_temp(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FFwTextLabel_draw_temp(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -16,7 +16,7 @@ uint32_t t1;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (0)));
-    (FFwTextLabel_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, &pnx_callee_eax), 0u);
+    (FFwTextLabel_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t *)(uintptr_t)(uintptr_t)(self), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
@@ -25,7 +25,7 @@ uint32_t t1;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (FFwTextLabelSubA_draw_string_with_shadow(arg1, arg2, arg3, arg4), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     (FFwTextLabel_set_base_vtable(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)))), 0u);
     return;
 }

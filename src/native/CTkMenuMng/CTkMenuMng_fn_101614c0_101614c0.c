@@ -8,6 +8,7 @@ uint32_t CTkMenuMng_fn_101614c0(struct CTkMenuMng *self, uint32_t in_ebp, uint32
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
@@ -23,7 +24,7 @@ uint32_t ecx;
     arg_0x4 = (uint32_t)(t1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t1;
-    return XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, t1), ecx, (uint16_t)t2, in_ebp, in_ebx, ecx, in_edi, t1, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    return XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, t1), ecx, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_101614ec: ;
     return 0u;
     return 0u;

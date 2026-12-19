@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eded0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "pol_viewer_api_slot_cc8_wrapper_100eded0.h"
+#include "sqPolconCheckMessageService_10310d12.h"
 
-uint32_t pol_viewer_api_slot_cc8_wrapper(uint32_t pnx_entry, uint32_t in_eax)
+uint32_t pol_viewer_api_slot_cc8_wrapper(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx)
 {
 uint32_t eax;
     uint32_t t1;
@@ -16,7 +17,7 @@ uint32_t eax;
     default: break;
     }
 E_100eded0:
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10310d12u)();
+    t1 = (sqPolconCheckMessageService(XI_CAST(unsigned char *, in_ecx), 0u), 0u);
     eax = t1;
 E_100eded5:
     if (eax == 0u) goto L_100edee2;

@@ -12,5 +12,5 @@ void CEnv_CEnv_wraps_cpu_detect_vendor(struct CEnv *self, uint32_t saved_esi, ui
 
     *out_esi = saved_esi;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    (CEnv_CEnv_UpdateStereoMode_wrapper((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
+    (CEnv_CEnv_UpdateStereoMode_wrapper((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
 }

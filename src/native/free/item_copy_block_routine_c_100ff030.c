@@ -3,7 +3,7 @@
 #include "item_copy_block_routine_c_100ff030.h"
 #include "item_bit_math_routine_100fefa0.h"
 
-uint32_t item_copy_block_routine_c(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t item_copy_block_routine_c(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -15,7 +15,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = item_bit_math_routine(arg1, arg2, arg2);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

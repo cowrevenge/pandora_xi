@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CYyModel_Destructor_shared_step(unsigned char *self, uint32_t in_ecx);
+void CYyModel_Destructor_shared_step(unsigned char *self, uint32_t *out_ecx);

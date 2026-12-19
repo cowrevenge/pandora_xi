@@ -3,7 +3,7 @@
 #include "FaqHelp_ResetEntryCtor_1021d250.h"
 #include "FaqHelp_Reset_1021d270.h"
 
-void FaqHelp_ResetEntryCtor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void FaqHelp_ResetEntryCtor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

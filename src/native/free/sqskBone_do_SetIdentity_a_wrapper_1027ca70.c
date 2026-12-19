@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027ca70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqskBone_do_SetIdentity_a_wrapper_1027ca70.h"
+#include "sqskBone_do_SetIdentity_a_wrapper_1027ca70.h"
 
-void sqskBone_do_SetIdentity_a_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void sqskBone_do_SetIdentity_a_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,7 +17,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = arg1;
 L_1027ca7a: ;
@@ -25,8 +26,8 @@ L_1027ca7a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10291800u)(t1, arg2, in_edi);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (108)) == 0u)
     {
         ecx = t2;
@@ -40,9 +41,9 @@ L_1027ca7a: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027ca70u)(eax, arg2);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        (sqskBone_do_SetIdentity_a_wrapper(XI_CAST(unsigned char *, eax), arg2, arg2, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }

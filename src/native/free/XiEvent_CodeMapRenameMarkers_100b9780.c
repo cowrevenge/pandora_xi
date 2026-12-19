@@ -4,11 +4,11 @@
 #include "XiEvent_XiEvent_close_map_window_100b2a60.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_open_mapframe_menu_100b2570.h"
+#include "YkWndMapMain_AddMark_iiff_101f8da0.h"
 #include "YkWndMapMain_RenameMark_101f8e30.h"
 
-void XiEvent_CodeMapRenameMarkers(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+void XiEvent_CodeMapRenameMarkers(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -50,12 +50,12 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-        t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t3 = (*out_edx);
         *out_edx = t3;
-    t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(4u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-        t5 = in_ecx;
-        t6 = machine_edx;
+    t4 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x10663888u)) != 0u)
         {
             eax = (XI_GLOBAL(uint32_t, 0x10663888u));
@@ -68,8 +68,8 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = (uint32_t)(int16_t)edi;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t7 = (XiEvent_open_mapframe_menu(4u, (uint32_t)(int16_t)edi, 0xffffffffu, 0u, 0u, ecx, edx, edx, &pnx_callee_edx), 0u);
-                t8 = machine_edx;
+                t7 = (XiEvent_open_mapframe_menu(4u, (uint32_t)(int16_t)edi, 0xffffffffu, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t8 = (*out_edx);
                 eax = t7;
                 edx = t8;
             }
@@ -79,20 +79,20 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101f8da0u)(1u, (uint32_t)(int16_t)ebp);
-            t10 = machine_edx;
+            t9 = (YkWndMapMain_AddMark_iiff((XI_GLOBAL(uint32_t, 0x10663888u)), 1u, (uint32_t)(int16_t)ebp, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t10 = (*out_edx);
             *out_edx = t10;
             t11 = (XI_GLOBAL(uint32_t, 0x10663888u));
             t12 = (YkWndMapMain_RenameMark(t11, 1u, (uint32_t)(int16_t)ebp, XI_CAST(uint32_t *, 0x103d3c84u)), 0u);
-            t13 = in_ecx;
-            t14 = machine_edx;
+            t13 = (*out_ecx);
+            t14 = (*out_edx);
             if ((uint8_t)ebx != 0u)
             {
                 eax = t12;
                 ecx = t13;
                 edx = t14;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                (XiEvent_XiEvent_close_map_window(eax, edx), 0u);
+                (XiEvent_XiEvent_close_map_window(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             }
         }
     }

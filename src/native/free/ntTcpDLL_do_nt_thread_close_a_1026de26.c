@@ -4,7 +4,7 @@
 #include "nt_thread_close_1026dae6.h"
 #include "perror_fragment_10316dab.h"
 
-void ntTcpDLL_do_nt_thread_close_a(uint32_t in_ecx, uint32_t in_edx)
+void ntTcpDLL_do_nt_thread_close_a(uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
@@ -19,7 +19,7 @@ void ntTcpDLL_do_nt_thread_close_a(uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (nt_thread_close(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x1099aeacu)), 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    (nt_thread_close(XI_CAST(unsigned char *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x1099aeacu)), 0u, (*out_edx), 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
       (perror_fragment(0u), 0u);
       return;
 /* COW_LIFTED END */

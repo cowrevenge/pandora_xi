@@ -3,9 +3,8 @@
 #include "CheckUse_i_shared_step_10101d00.h"
 #include "CheckUse_i_shared_step_inner_step_10101f00.h"
 
-void CheckUse_i_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx)
+void CheckUse_i_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -58,7 +57,7 @@ L_10101db7: ;
         goto L_10101d33;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-    t2 = CheckUse_i_shared_step_inner_step(arg1, arg2, arg3, loc_1c, loc_4, loc_20, loc_24, loc_8, loc_c, loc_10, loc_14, loc_18, arg3, in_ecx, arg1, arg1, &pnx_callee_ecx, &pnx_callee_edx);
+    t2 = CheckUse_i_shared_step_inner_step(arg1, arg2, arg3, loc_1c, loc_4, loc_20, loc_24, loc_8, loc_c, loc_10, loc_14, loc_18, arg3, arg1, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     return;
 L_10101d64: ;
     loc_1c = (loc_1c & 0xffffff00u) | 1u;

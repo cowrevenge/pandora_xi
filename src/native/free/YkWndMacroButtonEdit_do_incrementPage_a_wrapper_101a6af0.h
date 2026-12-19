@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndMacroButtonEdit_do_incrementPage_a_wrapper(uint32_t flag_byte, uint32_t arg0, uint32_t edx, uint32_t entry_eax, uint32_t entry_edx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t YkWndMacroButtonEdit_do_incrementPage_a_wrapper(uint32_t flag_byte, uint32_t arg0, uint32_t edx, uint32_t entry_eax, uint32_t entry_edx, uint32_t *out_eax, uint32_t *out_edx);

@@ -4,11 +4,10 @@
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_101cb990.h"
 
-uint32_t item_do_LoadItemDataNow_NOICON(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t item_do_LoadItemDataNow_NOICON(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,8 +32,8 @@ uint32_t eax;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg1 * 0x2cu + ecx + 0x9868u));
     *out_edx = arg1 * 5u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = machine_edx;
+    t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;
@@ -55,7 +54,7 @@ L_101cba00: ;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t6 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step(t5, t4, esi + 0x10u, arg2);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     *out_edx = t7;
     return t6;
     return eax;

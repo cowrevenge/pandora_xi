@@ -25,7 +25,7 @@ uint32_t CBasePin_ctor(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32
     xi_st32(self + (44), (uint32_t)(0u));
     xi_st32(self + (48), (uint32_t)(1u));
 
-    (CMediaType_ctor((uint32_t)(uintptr_t)(self + 0x34u), 0u, 0u, &pnx_callee_eax), 0u);
+    (CMediaType_ctor((uint32_t)(uintptr_t)(self + 0x34u), &pnx_callee_eax, &pnx_callee_edx), 0u);
 
     xi_st32(self + (128), (uint32_t)(0u));
     xi_st32(self + (132), (uint32_t)(0u));
@@ -67,6 +67,7 @@ uint32_t CBasePin_ctor(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32
             }
         }
     }
+
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

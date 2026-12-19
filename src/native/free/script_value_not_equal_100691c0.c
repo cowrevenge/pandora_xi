@@ -5,7 +5,7 @@
 #include "script_value_to_float_100699d0.h"
 #include "script_value_to_int_10069970.h"
 
-uint32_t script_value_not_equal(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t script_value_not_equal(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +33,7 @@ L_100691db: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     script_value_to_float((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_st, pnx_top, 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
     t3 = script_value_to_float(XI_CAST(unsigned char *, arg1), pnx_st, pnx_top, 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -50,14 +50,14 @@ L_1006920f: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t5 = CMoSchedularTask_Interpret_forward_helper_shared_step(XI_CAST(unsigned char *, arg1), 0u, pnx_st, pnx_top, 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     t7 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
     return t7 < t5;
 L_1006922d: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t8 = script_value_to_int(XI_CAST(unsigned char *, arg1), 0u, pnx_st, pnx_top, 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     t10 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u));
     return (t10 & 0xffffff00u) | (int32_t)t10 < (int32_t)t8;
     return eax;

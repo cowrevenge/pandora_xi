@@ -20,7 +20,7 @@ uint32_t eax;
         goto L_101deaea;
     }
 L_101deacb: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + (uint32_t)(int16_t)(self->field_0xe);
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + (uint32_t)(int16_t)(uintptr_t)(self->field_0xe);
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t3 = (self->field_0xe);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));

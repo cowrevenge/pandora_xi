@@ -4,7 +4,7 @@
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-uint32_t CTkEquip_CTkEquip_wraps_gcItemIndex(struct CTkEquip *self, uint32_t in_ecx, uint32_t *out_ecx)
+uint32_t CTkEquip_CTkEquip_wraps_gcItemIndex(struct CTkEquip *self, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -23,7 +23,7 @@ uint32_t eax;
     t2 = (self->field_0x8);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = equip_slot_index_from_id(t1, &pnx_callee_edx);
-    t4 = in_ecx;
+    t4 = (*out_ecx);
     if ((int16_t)t3 < 0) goto L_101317aa;
     eax = (uint32_t)(int16_t)t3;
     ecx = t4;

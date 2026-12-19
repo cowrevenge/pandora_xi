@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendFfxiCharValidCheck_100e7900.h"
 
-void gcFriendFfxiCharValidCheck(uint32_t param_1, uint32_t in_eax, uint32_t *out_eax)
+void gcFriendFfxiCharValidCheck(uint32_t param_1, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,6 +14,6 @@ void gcFriendFfxiCharValidCheck(uint32_t param_1, uint32_t in_eax, uint32_t *out
           xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (304)))) {
         uVar1 = 1;
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(uVar1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

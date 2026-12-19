@@ -4,13 +4,12 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "system_message_show_formatted_100a1ab0.h"
 
-uint32_t recv_0x082_guild_buy(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t recv_0x082_guild_buy(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -55,8 +54,8 @@ uint32_t eax;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-92)));
-    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x9bu, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x9bu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x9bu, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x9bu, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t2;
     return (t1 & 0xffffff00u) | 1u;
@@ -66,8 +65,8 @@ L_101ec697: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x9au, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x9au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x9au, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x9au, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;
@@ -77,8 +76,8 @@ L_101ec6a9: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t5 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0xa3u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xa3u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0xa3u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xa3u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t6;
     return (t5 & 0xffffff00u) | 1u;
@@ -94,8 +93,8 @@ L_101ec6bb: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t7 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x81u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x81u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t8 = machine_edx;
+    t7 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x81u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x81u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;
@@ -129,8 +128,8 @@ L_101ec6da: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t9 = system_message_show_formatted(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), in_df, eax, in_ebp, ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t10 = machine_edx;
+    t9 = system_message_show_formatted(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), in_df, in_ebp, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = (*out_edx);
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (7)) >= 0)
     {
         eax = (t9 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (7));
@@ -145,8 +144,8 @@ L_101ec6da: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-        t11 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x83u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x83u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-        t12 = machine_edx;
+        t11 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x83u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x83u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t12 = (*out_edx);
         eax = t11;
         edx = t12;
     }

@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205ab0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartySolo1_fn_10205ab0_10205ab0.h"
+#include "YkWndPartySubA_OnInitialUpdatePrimitive_10205570.h"
+#include "get_font_by_index_101c8c30.h"
 
-void YkWndPartySolo1_fn_10205ab0(uint32_t pnx_entry, struct YkWndPartySolo1 *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndPartySolo1_fn_10205ab0(uint32_t pnx_entry, struct YkWndPartySolo1 *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -20,16 +23,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10205ab8u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndPartySolo1 *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205ab8;
-    case 0x10205abfu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndPartySolo1 *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205abf;
+    case 0x10205ab8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndPartySolo1 *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205ab8;
+    case 0x10205abfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndPartySolo1 *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205abf;
     default: break;
     }
 E_10205ab0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10205570u)();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (YkWndPartySubA_OnInitialUpdatePrimitive(0u, XI_PTRP(unsigned char *, self), in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -37,8 +40,8 @@ E_10205ab8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
-    t5 = machine_edx;
+    t4 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_10205abf:

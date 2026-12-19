@@ -1,17 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fbb10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MapMenu_OnDestroyPrimitive_101fbb10.h"
+#include "YkWndTrack_YkWndTrack_GetCurEntry_101fb400.h"
 
-void MapMenu_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void MapMenu_OnDestroyPrimitive(uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101fb400u)();
-    t2 = machine_edx;
+    t1 = YkWndTrack_YkWndTrack_GetCurEntry(XI_CAST(struct YkWndTrack *, (XI_GLOBAL(uint32_t, 0x10663894u))), &pnx_callee_ecx);
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;

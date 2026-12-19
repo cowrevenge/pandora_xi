@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_do_doKeydown_inner_step_b(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx);
+void menu_do_doKeydown_inner_step_b(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx);

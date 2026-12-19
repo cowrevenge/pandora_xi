@@ -3,9 +3,8 @@
 #include "gcGuildGetList_100eb160.h"
 #include "gcGuildGetList_shared_step_100eaeb0.h"
 
-uint32_t gcGuildGetList(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t gcGuildGetList(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -13,8 +12,8 @@ uint32_t eax;
     uint32_t t3;
 
     *out_edx = in_edx;
-    t1 = gcGuildGetList_shared_step(arg1, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = gcGuildGetList_shared_step(arg1, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;

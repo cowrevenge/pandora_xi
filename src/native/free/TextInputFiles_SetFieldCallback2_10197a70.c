@@ -3,7 +3,7 @@
 #include "TextInputFiles_SetFieldCallback2_10197a70.h"
 #include "FsKeyboardConfigMenu_ConfigCallback_101978e0.h"
 
-uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx)
+uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned
      *   mov eax, 1
      *   ret
      *
-     * edx is whatever the callee left in in_edx; do not modify it here.
+     * edx is whatever the callee left in (*out_edx); do not modify it here.
      */
     return 1u;
     return eax;

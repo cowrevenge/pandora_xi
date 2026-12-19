@@ -8,7 +8,8 @@ uint32_t FDtHist_HasDefaultNode(unsigned char *self)
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
     uint32_t t1;
-    t1 = (uint32_t)(uintptr_t)((FDtHist_CurNode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax), 0u));
+
+    t1 = (uint32_t)(uintptr_t)((FDtHist_CurNode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     if (t1 == 0u)
     {
         eax = t1;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t recv_0x076_group_effects(uint32_t src_arg, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t recv_0x076_group_effects(uint32_t src_arg, uint32_t *out_ecx, uint32_t *out_edx);

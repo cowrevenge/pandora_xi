@@ -3,15 +3,16 @@
 #include "KaBuffData_ctor_wrapper_c_102587f0.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 
-void KaBuffData_ctor_wrapper_c(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void KaBuffData_ctor_wrapper_c(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033ce88u));
-      (KaBuffData_ctor(in_ecx, in_edx, &pnx_callee_eax), 0u);
+      (KaBuffData_ctor((*out_ecx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033ce8cu));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

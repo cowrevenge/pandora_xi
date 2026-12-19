@@ -39,7 +39,7 @@ E_101ae720:
     }
     esi = (XI_GLOBAL(uint32_t, 0x1037ade8u));
 E_101ae72e:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = in_ebx;
     edi = 0x1037ade8u;

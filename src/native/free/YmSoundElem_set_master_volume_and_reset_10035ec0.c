@@ -5,7 +5,7 @@
 #include "YmSoundElem__SetSystemVolume_100360a0.h"
 #include "YmSoundElem_fn_100360f0_100360f0.h"
 
-void YmSoundElem_set_master_volume_and_reset(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSoundElem_set_master_volume_and_reset(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,25 +28,25 @@ double d5;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035fb0u)(0x3f800000u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     *out_ecx = t3;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t6 = (YmSoundElem__SetEffectVolume(0x3f800000u, pnx_st, pnx_top, 0u), 0u);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t9 = (YmSoundElem__SetSystemVolume(0x3f800000u, pnx_st, pnx_top, 0u), 0u);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     arg_0x4 = (uint32_t)(0x3f800000u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t11;
     xi_fpush(pnx_st, pnx_top, d5);
-    YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, t11), t10, t10, t11, 0u, t11, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, t11), t10, t10, t11, 0u, t11, arg_0x4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

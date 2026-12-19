@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmKeyFrame_YmKeyFrame_set_key_100545a0.h"
 
-uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,13 +25,13 @@ double d1;
     ;
     switch (pnx_entry)
     {
-    case 0x100545beu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545be;
-    case 0x100545cfu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545cf;
-    case 0x100545d4u: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545d4;
-    case 0x100545d6u: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545d6;
-    case 0x100545e3u: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545e3;
-    case 0x100545fcu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = in_edx; esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545fc;
-    case 0x1005461fu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = in_edx; esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005461f;
+    case 0x100545beu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545be;
+    case 0x100545cfu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545cf;
+    case 0x100545d4u: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545d4;
+    case 0x100545d6u: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545d6;
+    case 0x100545e3u: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545e3;
+    case 0x100545fcu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = (*out_edx); esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100545fc;
+    case 0x1005461fu: eax = in_eax; self = XI_CAST(struct YmKeyFrame *, in_ecx); edx = (*out_edx); esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005461f;
     default: break;
     }
 E_100545a0:

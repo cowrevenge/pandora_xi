@@ -6,10 +6,9 @@
 #include "gcZoneActIndex_100fc2e0.h"
 #include "gcZoneCharID_100fc510.h"
 
-uint32_t GetActorNum_FUiPUiPUs_native(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t GetActorNum_FUiPUiPUs_native(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,24 +32,24 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100af193u: edx = in_edx; goto E_100af193;
-    case 0x100af1a2u: edx = in_edx; goto E_100af1a2;
-    case 0x100af1bfu: edx = in_edx; goto E_100af1bf;
-    case 0x100af1c8u: edx = in_edx; goto E_100af1c8;
-    case 0x100af1d1u: edx = in_edx; goto E_100af1d1;
-    case 0x100af1dau: edx = in_edx; goto E_100af1da;
-    case 0x100af1e3u: edx = in_edx; goto E_100af1e3;
-    case 0x100af1ecu: edx = in_edx; goto E_100af1ec;
-    case 0x100af1f1u: edx = in_edx; goto E_100af1f1;
-    case 0x100af1fau: eax = in_eax; edx = in_edx; goto E_100af1fa;
-    case 0x100af201u: eax = in_eax; edx = in_edx; goto E_100af201;
-    case 0x100af204u: eax = in_eax; edx = in_edx; goto E_100af204;
-    case 0x100af21bu: edx = in_edx; goto E_100af21b;
-    case 0x100af21eu: eax = in_eax; edx = in_edx; goto E_100af21e;
-    case 0x100af224u: eax = in_eax; edx = in_edx; goto E_100af224;
-    case 0x100af22bu: eax = in_eax; edx = in_edx; goto E_100af22b;
-    case 0x100af22eu: eax = in_eax; edx = in_edx; goto E_100af22e;
-    case 0x100af245u: edx = in_edx; goto E_100af245;
+    case 0x100af193u: edx = (*out_edx); goto E_100af193;
+    case 0x100af1a2u: edx = (*out_edx); goto E_100af1a2;
+    case 0x100af1bfu: edx = (*out_edx); goto E_100af1bf;
+    case 0x100af1c8u: edx = (*out_edx); goto E_100af1c8;
+    case 0x100af1d1u: edx = (*out_edx); goto E_100af1d1;
+    case 0x100af1dau: edx = (*out_edx); goto E_100af1da;
+    case 0x100af1e3u: edx = (*out_edx); goto E_100af1e3;
+    case 0x100af1ecu: edx = (*out_edx); goto E_100af1ec;
+    case 0x100af1f1u: edx = (*out_edx); goto E_100af1f1;
+    case 0x100af1fau: eax = (*out_eax); edx = (*out_edx); goto E_100af1fa;
+    case 0x100af201u: eax = (*out_eax); edx = (*out_edx); goto E_100af201;
+    case 0x100af204u: eax = (*out_eax); edx = (*out_edx); goto E_100af204;
+    case 0x100af21bu: edx = (*out_edx); goto E_100af21b;
+    case 0x100af21eu: eax = (*out_eax); edx = (*out_edx); goto E_100af21e;
+    case 0x100af224u: eax = (*out_eax); edx = (*out_edx); goto E_100af224;
+    case 0x100af22bu: eax = (*out_eax); edx = (*out_edx); goto E_100af22b;
+    case 0x100af22eu: eax = (*out_eax); edx = (*out_edx); goto E_100af22e;
+    case 0x100af245u: edx = (*out_edx); goto E_100af245;
     default: break;
     }
 E_100af180:
@@ -77,19 +76,19 @@ E_100af1a2:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = gcZoneCharID(&pnx_callee_edx);
-    t13 = in_edx;
+    t12 = gcZoneCharID((uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_edx);
     t14 = xi_ld32(XI_PTR(unsigned char *, t12) + (4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t14));
     *out_eax = t14;
-    t15 = (gcZoneActIndex(&pnx_callee_eax), 0u);
+    t15 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), 0u);
     xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)((uint16_t)t15));
     return (t15 & 0xffffff00u) | 1u;
 L_100af1bf: ;
 E_100af1bf:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = (XiEvent_find_group_member_index(1u, eax, arg1 - 0x7fffffc0u, edx, 0u, &pnx_callee_eax), 0u);
+    t9 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t9;
 L_100af1fa: ;
 E_100af1fa:
@@ -100,7 +99,7 @@ L_100af1c8: ;
 E_100af1c8:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (XiEvent_find_group_member_index(2u, eax, arg1 - 0x7fffffc0u, edx, 0u, &pnx_callee_eax), 0u);
+    t7 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t7;
 L_100af224: ;
 E_100af224:
@@ -111,21 +110,21 @@ L_100af1d1: ;
 E_100af1d1:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = (XiEvent_find_group_member_index(3u, eax, arg1 - 0x7fffffc0u, edx, 0u, &pnx_callee_eax), 0u);
+    t6 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t6;
     goto L_100af1fa;
 L_100af1da: ;
 E_100af1da:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = (XiEvent_find_group_member_index(4u, eax, arg1 - 0x7fffffc0u, edx, 0u, &pnx_callee_eax), 0u);
+    t5 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t5;
     goto L_100af224;
 L_100af1e3: ;
 E_100af1e3:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = (XiEvent_find_group_member_index(5u, eax, arg1 - 0x7fffffc0u, edx, 0u, &pnx_callee_eax), 0u);
+    t4 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t4;
     goto L_100af1fa;
 L_100af1ec: ;
@@ -135,14 +134,14 @@ L_100af21e: ;
 E_100af21e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (XiAtelMess_fn_100e8df0(eax, &pnx_callee_eax), 0u);
+    t3 = (XiAtelMess_fn_100e8df0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     eax = t3;
     goto L_100af224;
 L_100af1f1: ;
 E_100af1f1:
     *out_eax = arg1 + 0x44u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (XiAtelMess_fn_100e8df0(arg1 + 0x44u, &pnx_callee_eax), 0u);
+    t2 = (XiAtelMess_fn_100e8df0(arg1 + 0x44u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     eax = t2;
     goto L_100af1fa;
 L_100af204: ;

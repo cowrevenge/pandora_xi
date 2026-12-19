@@ -4,17 +4,18 @@
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_open_mapframe_menu_100b2570.h"
 
-void XiEvent_CodeOpenMapWithProps(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiEvent_CodeOpenMapWithProps(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     short sVar1;
     short sVar2;
-    sVar1 = (XiEvent_getwork(1u, in_eax, param_1, in_edx), 0u);
-      sVar2 = (XiEvent_getwork(3u, in_eax, param_1, in_edx), 0u);
-      (XiEvent_open_mapframe_menu(1, (int)sVar1, (int)sVar2, 0, 0, in_ecx, in_edx, in_edx, &pnx_callee_edx), 0u);
+    sVar1 = (XiEvent_getwork(1u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      sVar2 = (XiEvent_getwork(3u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (XiEvent_open_mapframe_menu(1, (int)sVar1, (int)sVar2, 0, 0, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));
       return;
 /* COW_LIFTED END */

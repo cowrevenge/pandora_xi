@@ -4,10 +4,8 @@
 #include "YmAttachments_fn_1003b5e0_1003b5e0.h"
 #include "YmAttachments_fn_1003b610_1003b610.h"
 
-void XiActor_DeleteAttachments(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
+void XiActor_DeleteAttachments(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -21,10 +19,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10082b1au: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b1a;
-    case 0x10082b26u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b26;
-    case 0x10082b2du: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b2d;
-    case 0x10082b39u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b39;
+    case 0x10082b1au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b1a;
+    case 0x10082b26u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b26;
+    case 0x10082b2du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b2d;
+    case 0x10082b39u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10082b39;
     default: break;
     }
 E_10082b10:
@@ -41,8 +39,8 @@ L_10082b1a: ;
 E_10082b1a:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YmAttachments_fn_1003b5e0(XI_CAST(struct YmAttachments *, ecx), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    t1 = (YmAttachments_fn_1003b5e0(XI_CAST(struct YmAttachments *, ecx), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if (xi_ld32(self + (104)) != 0u)
     {
         eax = t1;
@@ -60,8 +58,8 @@ L_10082b2d: ;
 E_10082b2d:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (YmAttachments_fn_1003b610(XI_CAST(struct YmAttachments *, ecx), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (YmAttachments_fn_1003b610(XI_CAST(struct YmAttachments *, ecx), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     if (xi_ld32(self + (108)) != 0u)
     {
         eax = t3;

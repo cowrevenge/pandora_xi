@@ -3,8 +3,10 @@
 #include "CXiDollActor_unlink_caster_attachments_body_100ac070.h"
 #include "CXiAtelActor_UnlinkCasterAttachments_10085c90.h"
 
-void CXiDollActor_unlink_caster_attachments_body(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
+void CXiDollActor_unlink_caster_attachments_body(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +24,7 @@ uint32_t eax;
     }
 E_100ac070:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (CXiAtelActor_UnlinkCasterAttachments(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, eax, (uint32_t)(uintptr_t)(self), in_edx, in_esi, &pnx_callee_esi), 0u);
+    (CXiAtelActor_UnlinkCasterAttachments(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_100ac07d:
     if (xi_ld32(self + (104)) == 0u)
     {

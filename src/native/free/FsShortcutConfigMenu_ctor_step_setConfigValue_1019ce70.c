@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsShortcutConfigMenu_ctor_step_setConfigValue_1019ce70.h"
 #include "FsConfig_setConfigValue_10193830.h"
+#include "FsShortcutConfigMenu_keyboardStoreToAssin_1019cfa0.h"
 
-void FsShortcutConfigMenu_ctor_step_setConfigValue(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void FsShortcutConfigMenu_ctor_step_setConfigValue(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -79,8 +80,8 @@ L_1019cf30: ;
     t1 = xi_ld8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) - 0x41u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (FsConfig_setConfigValue(edi, t1, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (FsConfig_setConfigValue(edi, t1, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t3 = (*out_edx);
     if ((int32_t)(edi + 1u) <= 137)
     {
         eax = t2;
@@ -92,6 +93,6 @@ L_1019cf30: ;
     edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1019cfa0u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
+    FsShortcutConfigMenu_keyboardStoreToAssin((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

@@ -3,7 +3,7 @@
 #include "CD3DXBufferA16_Init_102f5600.h"
 #include "CD3DXBuffer_Init_102f550d.h"
 
-void CD3DXBufferA16_Init(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CD3DXBufferA16_Init(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,8 +18,8 @@ uint32_t eax;
     xi_st32(self + (8), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)(CD3DXBuffer_Init((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1 + 0x10u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)t1 < 0)
     {
         eax = t1;

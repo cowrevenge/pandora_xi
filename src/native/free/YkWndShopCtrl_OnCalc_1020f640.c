@@ -4,12 +4,11 @@
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "CTkItemInfo_OpenInfo_1013e410.h"
 
-void YkWndShopCtrl_OnCalc(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_edx)
+void YkWndShopCtrl_OnCalc(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -58,7 +57,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), eax, ecx, edx, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), arg_0x4, arg_0x8, eax, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_1020f693: ;
     if (eax != 0u)
     {
@@ -67,8 +66,8 @@ L_1020f693: ;
         *out_edi = edi;
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t3 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t2, t1, 0u, 0u, 0u, 0u, 0u, edi, machine_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t4 = machine_edx;
+        t3 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t2, t1, 0u, 0u, 0u, 0u, 0u, edi, (*out_edx), esi, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }

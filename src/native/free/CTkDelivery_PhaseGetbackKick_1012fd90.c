@@ -4,7 +4,7 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "SendReqPost_get_100f7e70.h"
 
-void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,7 +12,7 @@ void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t in_eax, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     char cVar2;
-    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, in_edx, &pnx_callee_edx), 0u);
+    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, (*out_edx), &pnx_callee_edx), 0u);
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (444));
       if ((iVar1 < 0) || (7 < iVar1)) {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));

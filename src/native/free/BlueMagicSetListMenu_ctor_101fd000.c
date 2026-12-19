@@ -5,9 +5,8 @@
 #include "BlueMagicSetListMenu_init_fields_101fe430.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t BlueMagicSetListMenu_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t BlueMagicSetListMenu_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,8 +27,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st16(self + (14), (uint16_t)(0xffffu));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st8(self + (12), (uint8_t)(1u));
@@ -48,9 +47,9 @@ uint32_t eax;
         ecx = t1;
         edx = t2;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t3 = Allocator_Generic(0x14u, in_eax, edx, &pnx_callee_edx);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        t3 = Allocator_Generic(0x14u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         if (t3 == 0u)
         {
             ecx = t4;
@@ -66,8 +65,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
             (NetCellFont_ClearWords(XI_CAST(uint32_t *, edi + 4u)), 0u);
-            t6 = in_ecx;
-            t7 = machine_edx;
+            t6 = (*out_ecx);
+            t7 = (*out_edx);
             xi_st16(XI_PTR(unsigned char *, edi) + (14), (uint16_t)(0xffffu));
             xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(0u));
             xi_st8(XI_PTR(unsigned char *, edi) + (12), (uint8_t)(1u));
@@ -80,8 +79,8 @@ uint32_t eax;
     }
     if ((XI_GLOBAL(uint32_t, 0x10663ab4u)) != 0u) goto L_101fd0a2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t8 = Allocator_Generic(0x18u, in_eax, edx, &pnx_callee_edx);
-    t9 = machine_edx;
+    t8 = Allocator_Generic(0x18u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     if (t8 == 0u) goto L_101fd09c;
     eax = t8;
     edx = t9;

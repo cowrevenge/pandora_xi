@@ -3,7 +3,7 @@
 #include "KzOSM_KzOSM_SetEmapAlphaMode_1002a080.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-void KzOSM_KzOSM_SetEmapAlphaMode(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void KzOSM_KzOSM_SetEmapAlphaMode(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -5,7 +5,7 @@
 #include "M4fTranspose_1027f090.h"
 #include "SqMat44_Multiply_10280160.h"
 
-uint32_t sqgxShapeBegin_do_M4fTranspose(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqgxShapeBegin_do_M4fTranspose(uint32_t pnx_entry, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[548];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,15 +29,15 @@ double d1;
 ;
     switch (pnx_entry)
     {
-    case 0x10297455u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10297455;
-    case 0x1029746fu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1029746f;
-    case 0x10297489u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10297489;
-    case 0x1029749bu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1029749b;
-    case 0x102974b5u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_102974b5;
-    case 0x102974cfu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_102974cf;
-    case 0x102974e6u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_102974e6;
-    case 0x10297504u: eax = in_eax; ecx = in_ecx; edx = in_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10297504;
-    case 0x1029750cu: eax = in_eax; ecx = in_ecx; edx = in_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1029750c;
+    case 0x10297455u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10297455;
+    case 0x1029746fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1029746f;
+    case 0x10297489u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10297489;
+    case 0x1029749bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1029749b;
+    case 0x102974b5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102974b5;
+    case 0x102974cfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102974cf;
+    case 0x102974e6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102974e6;
+    case 0x10297504u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10297504;
+    case 0x1029750cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1029750c;
     default: break;
     }
 E_10297400:
@@ -54,7 +54,7 @@ E_10297400:
     xi_st32(pnx_sp0 + (-480), xi_ld32(pnx_sp0 + (-408)));
 
     (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), XI_CAST(uint32_t *, t3)), 0u);
-    t5 = in_ecx;
+    t5 = (*out_ecx);
     ecx = t5;
 E_10297455:
     t6 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x1c8u;
@@ -73,7 +73,7 @@ E_1029746f:
     xi_st32(pnx_sp0 + (416), xi_ld32(pnx_sp0 + (-424)));
 
     (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))), XI_CAST(uint32_t *, t8)), 0u);
-    t9 = in_edx;
+    t9 = (*out_edx);
     edx = t9;
 E_10297489:
     xi_st32(pnx_sp0 + (-436), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));

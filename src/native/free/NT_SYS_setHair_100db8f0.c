@@ -3,13 +3,13 @@
 #include "NT_SYS_setHair_100db8f0.h"
 #include "matsui_sethairno_100e3ed0.h"
 
-void NT_SYS_setHair(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void NT_SYS_setHair(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (matsui_sethairno(XI_CAST(uint32_t *, in_ecx), in_eax), 0u);
+    (matsui_sethairno(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax)), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

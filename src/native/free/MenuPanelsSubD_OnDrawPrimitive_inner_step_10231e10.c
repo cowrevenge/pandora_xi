@@ -7,14 +7,12 @@
 #include "MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a_10231e90.h"
 #include "forward_to_XiString_dtor_stub_10233120.h"
 
-void MenuPanelsSubD_OnDrawPrimitive_inner_step(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanelsSubD_OnDrawPrimitive_inner_step(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -45,7 +43,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-48)));
     t2 = (uint32_t)(uintptr_t)((MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((int32_t)t2 >= 0)
     {
         edx = t3;
@@ -59,14 +57,14 @@ uint32_t eax;
         t4 = xi_ld32(self + (8)) + 0xc4u;
         xi_st32(pnx_sp0 + (-76), (uint32_t)(t4));
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        (MenuPanelsSubC_do_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-40)), t4, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-40)), edi, edx, 0u, &pnx_callee_eax), 0u);
+        (MenuPanelsSubC_do_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-40)), t4, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, edi, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
         *out_eax = xi_ld32(self + (108));
         *out_edx = xi_ld32(self + (108)) * 0x25u;
         t5 = xi_ld32(self + (108));
-        t6 = MenuPanelsSubC_do_GetEntryPtr_method(0u, XI_CAST(unsigned char *, 0x10668380u + t5 * 0x94u), edi, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edx, in_esi, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t6 = MenuPanelsSubC_do_GetEntryPtr_method(0u, XI_CAST(unsigned char *, 0x10668380u + t5 * 0x94u), edi, in_ebx, edi, edx, in_esi, in_ebx, in_esi, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if (t6 != 0u)
         {
             eax = t6;
@@ -88,12 +86,12 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
         t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022f330u)(t9, edi, eax);
-        t11 = machine_edx;
+        t11 = (*out_edx);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t10));
         *out_edx = t11;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
-        t12 = (MenuPanelsSubC_do_GetTableEntry(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))), t10, xi_ld32(pnx_sp0 + (-56)), 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), edi, edx, in_esi, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t13 = machine_edx;
+        t12 = (MenuPanelsSubC_do_GetTableEntry(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))), t10, xi_ld32(pnx_sp0 + (-56)), 0u, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t13 = (*out_edx);
         (forward_to_XiString_dtor_stub(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))), eax, t13), 0u);
     }
     return;

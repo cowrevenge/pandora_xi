@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void recv_0x061_clistatus_inner_step(uint32_t param1, uint32_t *sp0, uint32_t arg_0x8);
+void recv_0x061_clistatus_inner_step(uint32_t param1, uint32_t arg_0x8);

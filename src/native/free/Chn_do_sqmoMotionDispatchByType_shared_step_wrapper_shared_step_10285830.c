@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step_10285830.h"
 
-uint32_t Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(uint32_t pnx_entry, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -13,8 +13,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1028583bu: eax = in_eax; ecx = in_ecx; goto E_1028583b;
-    case 0x10285849u: eax = in_eax; ecx = in_ecx; goto E_10285849;
+    case 0x1028583bu: eax = in_eax; ecx = (*out_ecx); goto E_1028583b;
+    case 0x10285849u: eax = in_eax; ecx = (*out_ecx); goto E_10285849;
     default: break;
     }
 E_10285830:

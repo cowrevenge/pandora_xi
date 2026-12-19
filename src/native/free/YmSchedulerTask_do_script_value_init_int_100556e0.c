@@ -4,7 +4,7 @@
 #include "YmSchedulerTask_interpret_actor_opcode_shared_step_10068340.h"
 #include "script_value_init_int_10068300.h"
 
-uint32_t YmSchedulerTask_do_script_value_init_int(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YmSchedulerTask_do_script_value_init_int(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,7 +42,7 @@ L_100556fb: ;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t8), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     return arg1;
 L_10055710: ;
@@ -50,7 +50,7 @@ L_10055710: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t6), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     *out_edx = t7;
     return arg1;
 L_10055725: ;
@@ -58,7 +58,7 @@ L_10055725: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t4), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return arg1;
 L_1005573a: ;
@@ -66,14 +66,14 @@ L_1005573a: ;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t2), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return arg1;
 L_1005574f: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     (script_value_init_int(XI_CAST(uint32_t *, arg1), 0u), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return arg1;
     return eax;

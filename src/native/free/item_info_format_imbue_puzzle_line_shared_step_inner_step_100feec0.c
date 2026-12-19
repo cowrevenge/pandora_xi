@@ -4,7 +4,7 @@
 #include "item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step_100fedc0.h"
 #include "item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step_100feea0.h"
 
-void item_info_format_imbue_puzzle_line_shared_step_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void item_info_format_imbue_puzzle_line_shared_step_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,11 +12,11 @@ void item_info_format_imbue_puzzle_line_shared_step_inner_step(uint32_t param_1,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint32_t uVar2;
-    cVar1 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step(in_ecx, in_eax, param_2);
+    cVar1 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step((*out_ecx), (*out_eax), param_2);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar2 = item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(in_ecx, param_3, param_2, in_ecx, &pnx_callee_ecx);
+      uVar2 = item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step((*out_ecx), param_3, param_2, &pnx_callee_ecx);
       *out_eax = (uint32_t)(uVar2); return;
 /* COW_LIFTED END */
 }

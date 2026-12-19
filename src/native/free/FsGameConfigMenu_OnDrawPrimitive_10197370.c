@@ -2,13 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsGameConfigMenu_OnDrawPrimitive_10197370.h"
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
+#include "FsGameConfigMenu_do_DrawButtonShape_10196b80.h"
 #include "Gfx_IsGammaSupported_10002be0.h"
+#include "menu_conf2win_fn_10196b10_10196b10.h"
 
-void FsGameConfigMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsGameConfigMenu_OnDrawPrimitive(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -57,24 +60,24 @@ uint32_t eax;
     t1 = xi_ld32(self + (44));
     *out_eax = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, 1u, 2u, eax, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
+    t2 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, 1u, 2u, eax, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t3 = xi_ld32(self + (36));
     t4 = xi_ld32(self + (64));
     t5 = (t2 & 0xffffff00u) | xi_ld8(self + (32)) == 1u;
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(3u, t5, t4, t3, 0x64u);
+    t6 = (uint32_t)(uintptr_t)((FsGameConfigMenu_do_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 3u, t5, t4, t3, 0x64u, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
     t7 = xi_ld32(self + (36));
     t8 = xi_ld32(self + (68));
     t9 = (t6 & 0xffffff00u) | xi_ld8(self + (33)) == 1u;
     *out_edx = (t8 & 0xffffff00u) | xi_ld8(self + (33));
     t10 = xi_ld8(self + (33));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(4u, t9, t8, t7, 0x64u);
-    t12 = in_ecx;
-    t13 = in_edx;
+    t11 = (uint32_t)(uintptr_t)((FsGameConfigMenu_do_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 4u, t9, t8, t7, 0x64u, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     *out_ecx = t12;
     *out_edx = t13;
     t14 = Gfx_IsGammaSupported();
-    t15 = in_ecx;
-    t16 = in_edx;
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if ((uint8_t)t14 != 1u)
     {
         eax = t14;
@@ -82,14 +85,14 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t29 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b10u)(5u, 0x3f800000u, 0x80507070u);
-        t30 = in_edx;
+    t29 = (uint32_t)(uintptr_t)((menu_conf2win_fn_10196b10((struct menu_conf2win *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 5u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi), 0u));
+        t30 = (*out_edx);
         *out_edx = t30;
-        t31 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b10u)(6u, 0x3f800000u, 0x80507070u);
-        t32 = in_edx;
+    t31 = (uint32_t)(uintptr_t)((menu_conf2win_fn_10196b10((struct menu_conf2win *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 6u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi), 0u));
+        t32 = (*out_edx);
         *out_edx = t32;
-        t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b10u)(7u, 0x3f800000u, 0x80507070u);
-        t34 = in_edx;
+    t33 = (uint32_t)(uintptr_t)((menu_conf2win_fn_10196b10((struct menu_conf2win *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 7u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi), 0u));
+        t34 = (*out_edx);
         eax = t33;
         edx = t34;
     }
@@ -101,31 +104,31 @@ uint32_t eax;
         t18 = (ecx & 0xffffff00u) | xi_ld8(self + (72)) == 1u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(5u, t18, t17, t17, 0x64u);
-        t19 = in_ecx;
-        t20 = in_edx;
+        (FsGameConfigMenu_do_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)(self), 5u, t18, t17, t17, 0x64u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t19 = (*out_ecx);
+        t20 = (*out_edx);
         t21 = xi_ld32(self + (80));
         t22 = (t20 & 0xffffff00u) | xi_ld8(self + (72)) == 2u;
         *out_edx = t22;
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(6u, t22, t21, t21, 0x64u);
-        t23 = in_edx;
+        (FsGameConfigMenu_do_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)(self), 6u, t22, t21, t21, 0x64u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t23 = (*out_edx);
         t24 = xi_ld32(self + (84));
         t25 = (t24 & 0xffffff00u) | xi_ld8(self + (72)) == 3u;
         *out_edx = (t23 & 0xffffff00u) | xi_ld8(self + (72));
         t26 = xi_ld8(self + (72));
-        t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196b80u)(7u, t25, t24, t24, 0x64u);
-        t28 = in_edx;
+    t27 = (uint32_t)(uintptr_t)((FsGameConfigMenu_do_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 7u, t25, t24, t24, 0x64u, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
+        t28 = (*out_edx);
         eax = t27;
         edx = t28;
     }
     t35 = xi_ld32(self + (52));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t36 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t35, 8u, 9u, eax, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
+    t36 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t35, 8u, 9u, eax, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t37 = xi_ld32(self + (56));
     *out_edx = t37;
-    t38 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t37, 0xau, 0xbu, eax, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
-    t39 = in_edx;
+    t38 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t37, 0xau, 0xbu, eax, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t39 = (*out_edx);
     *out_edx = t39;
     return;
 }

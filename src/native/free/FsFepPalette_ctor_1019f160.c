@@ -4,7 +4,7 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-void FsFepPalette_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsFepPalette_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,7 +15,7 @@ void FsFepPalette_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, in_ecx)), 0u);
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(param_3));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (32), (uint8_t)(0));
@@ -26,7 +26,7 @@ void FsFepPalette_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
       xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0x19c));
       xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(param_4));
-      uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272071868u, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272071868u, (*out_eax), 0u, 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(uVar1));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

@@ -6,7 +6,7 @@
 #include "YkWndCombine_do_game_get_member_indirect_b_shared_step_a_101e1d00.h"
 #include "YkWndCombine_do_game_get_member_indirect_b_shared_step_b_101e28b0.h"
 
-void YkWndCombine_Recv_inner_step_shared_step_inner_step(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx)
+void YkWndCombine_Recv_inner_step_shared_step_inner_step(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

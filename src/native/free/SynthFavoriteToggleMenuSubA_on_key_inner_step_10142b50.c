@@ -6,11 +6,13 @@
 uint32_t SynthFavoriteToggleMenuSubA_on_key_inner_step(uint32_t arg1)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
 
-    t1 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(arg1, eax, ecx, 0u, &pnx_callee_eax), 0u);
+    t1 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((int32_t)(XI_GLOBAL(uint32_t, 0x10371480u)) < 0)
     {
         eax = t1;

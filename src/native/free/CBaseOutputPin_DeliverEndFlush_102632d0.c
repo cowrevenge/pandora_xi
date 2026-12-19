@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseOutputPin_DeliverEndFlush_102632d0.h"
 
-uint32_t CBaseOutputPin_DeliverEndFlush(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t *out_eax)
+uint32_t CBaseOutputPin_DeliverEndFlush(uint32_t pnx_entry, unsigned char *self, uint32_t *out_eax)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,8 +12,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102632d7u: eax = in_eax; goto E_102632d7;
-    case 0x102632ddu: eax = in_eax; goto E_102632dd;
+    case 0x102632d7u: eax = (*out_eax); goto E_102632d7;
+    case 0x102632ddu: eax = (*out_eax); goto E_102632dd;
     default: break;
     }
 E_102632d0:

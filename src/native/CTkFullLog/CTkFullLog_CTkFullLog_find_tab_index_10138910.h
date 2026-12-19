@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkFullLog_CTkFullLog_find_tab_index(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_eax);
+void CTkFullLog_CTkFullLog_find_tab_index(uint32_t param_1, uint32_t param_2, uint32_t *out_eax);

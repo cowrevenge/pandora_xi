@@ -6,6 +6,7 @@
 uint32_t XiActor_XiActor_DefSchedularCall(struct XiActor *self, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t ecx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->atel_work)));
@@ -15,6 +16,6 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->atel_work)));
     }
 
     *out_ecx = ecx;
-    return XiAtelBuff_DefSchedularCall(XI_CAST(unsigned char *, ecx), ecx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    return XiAtelBuff_DefSchedularCall(XI_CAST(unsigned char *, ecx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return 0u;
 }

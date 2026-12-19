@@ -4,11 +4,11 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "NetCellFont_ClearWords_10126320.h"
 #include "YkWndBazarBuyCtrl_ctor_101ddf90.h"
+#include "YkWndBazarMessage_ctor_101dd000.h"
 #include "YkWndBazarSellCtrl_ctor_101de6b0.h"
 
-uint32_t YkWndBazarMenu_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndBazarMenu_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,8 +35,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st16(self + (14), (uint16_t)(0xffffu));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st8(self + (12), (uint8_t)(1u));
@@ -51,9 +51,9 @@ uint32_t eax;
         ecx = t1;
         edx = t2;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-        t3 = Allocator_Generic(0x37cu, in_eax, edx, &pnx_callee_edx);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        t3 = Allocator_Generic(0x37cu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         if (t3 == 0u)
         {
             ecx = t4;
@@ -67,9 +67,9 @@ uint32_t eax;
             edx = t5;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t6 = ((uint32_t (*)(void))(uintptr_t)0x101dd000u)();
-            t7 = in_ecx;
-            t8 = machine_edx;
+            t6 = (YkWndBazarMessage_ctor(eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (*out_ecx);
+            t8 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x10663484u) = (uint32_t)(t6);
 ;
             ecx = t7;
@@ -79,9 +79,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x10663488u)) == 0u)
     {
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-        t9 = Allocator_Generic(0xe4u, in_eax, edx, &pnx_callee_edx);
-        t10 = in_ecx;
-        t11 = machine_edx;
+        t9 = Allocator_Generic(0xe4u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         if (t9 == 0u)
         {
             ecx = t10;
@@ -97,8 +97,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             t12 = (YkWndBazarBuyCtrl_ctor(XI_CAST(uint32_t *, eax)), 0u);
-            t13 = in_ecx;
-            t14 = machine_edx;
+            t13 = (*out_ecx);
+            t14 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x10663488u) = (uint32_t)(t12);
 ;
             ecx = t13;
@@ -107,8 +107,8 @@ uint32_t eax;
     }
     if ((XI_GLOBAL(uint32_t, 0x1066348cu)) != 0u) goto L_101dcecf;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t15 = Allocator_Generic(0x14u, in_eax, edx, &pnx_callee_edx);
-    t16 = machine_edx;
+    t15 = Allocator_Generic(0x14u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t16 = (*out_edx);
     if (t15 == 0u) goto L_101dcec9;
     eax = t15;
     edx = t16;

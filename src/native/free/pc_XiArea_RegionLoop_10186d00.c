@@ -3,7 +3,7 @@
 #include "pc_XiArea_RegionLoop_10186d00.h"
 #include "XiZone_wraps_InitArea_10186d30.h"
 
-void pc_XiArea_RegionLoop(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void pc_XiArea_RegionLoop(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +15,7 @@ void pc_XiArea_RegionLoop(uint32_t param_1, uint32_t param_2, uint32_t in_eax, u
     iVar1 = 2;
       iVar2 = (int)param_1 + 0x60;
       do {
-        (XiZone_wraps_InitArea(param_2, iVar2, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (XiZone_wraps_InitArea(param_2, iVar2, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
         iVar2 = iVar2 + 0x78;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

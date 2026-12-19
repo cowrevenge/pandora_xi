@@ -9,6 +9,7 @@ if ((uint16_t)arg != 6u)
     {
         return in_eax;
     }
+
     addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3a8u));
     uint32_t al = (uint32_t)xi_ld8(XI_PTR(unsigned char *, addr) + (0));
     al = (al & 0xFDu) | 1u;

@@ -3,10 +3,9 @@
 #include "FDtQuestionNode_wraps_free_b_10112120.h"
 #include "FDtQuestionNode_wraps_free_b_10112120.h"
 
-void FDtQuestionNode_wraps_free_b(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FDtQuestionNode_wraps_free_b(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,7 +32,7 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 1u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
@@ -42,9 +41,9 @@ uint32_t eax;
     {
         esi = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = (FDtQuestionNode_wraps_free_b(XI_CAST(unsigned char *, esi), eax, esi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = (FDtQuestionNode_wraps_free_b(XI_CAST(unsigned char *, esi), eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(esi);
     }
     return;

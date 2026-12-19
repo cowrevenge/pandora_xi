@@ -4,8 +4,9 @@
 #include "CTkSpoolMsgBase_PresetEventMessageMode_10136870.h"
 #include "XiEvent_getwork_100af4b0.h"
 
-void XiEvent_CodeHideHud(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiEvent_CodeHideHud(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,24 +28,24 @@ uint32_t t1;
     t1 = (XI_GLOBAL(uint32_t, 0x104e2150u));
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2150u))) + (48));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
-    t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (*out_edx);
     *out_edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
-    t6 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_edx);
     *out_edx = t6;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     t7 = (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t2), 1u, t5, t3), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2154u))) + (48));
-    t10 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
-    t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (*out_edx);
     *out_edx = t11;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t12 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
-    t13 = machine_edx;
+    t12 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (*out_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t9), 1u, t12, t10), 0u);
     XI_GLOBAL(uint8_t, 0x10487fc9u) = (uint8_t)(1u);

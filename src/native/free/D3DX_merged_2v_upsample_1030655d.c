@@ -3,7 +3,7 @@
 #include "D3DX_merged_2v_upsample_1030655d.h"
 #include "D3DX_jcopy_sample_rows_102f58f5.h"
 
-void D3DX_merged_2v_upsample(unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x1c, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_merged_2v_upsample(unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x1c, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -78,7 +78,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-24)));
         t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (12))))(arg1, arg1, arg2, xi_ld32(XI_PTR(unsigned char *, arg3) + (0)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
-        t10 = machine_edx;
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }
@@ -97,7 +97,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
         t3 = (D3DX_jcopy_sample_rows(esi + 0x20u, 0u, t2, 0u, 1u, t1, in_edi, 0u, ebx, edi, esi), 0u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, esi) + (36), (uint8_t)(0u));
         eax = t3;
         edx = t4;

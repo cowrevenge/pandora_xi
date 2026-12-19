@@ -3,7 +3,7 @@
 #include "SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b50e0.h"
 #include "SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b4f30.h"
 
-uint32_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -73,14 +73,14 @@ double d11;
     t2 = xi_ld32(XI_PTR(unsigned char *, 0x103c01b0u + eax * 4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t3 = SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(t1, pnx_st, pnx_top, 0u);
-    t4 = in_ecx;
+    t4 = (*out_ecx);
     d5 = xi_fpop(pnx_st, pnx_top);
     t6 = xi_ld32(XI_PTR(unsigned char *, t3) + (8));
     arg_0x10 = (float)((float)d5);
     *out_ecx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t7 = SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(t6, pnx_st, pnx_top, 0u);
-    t8 = in_ecx;
+    t8 = (*out_ecx);
     d9 = xi_fpop(pnx_st, pnx_top);
     t10 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
     d11 = xi_fr(pnx_fcw, d9 * (double)arg_0x10);
@@ -88,7 +88,7 @@ double d11;
     *out_ecx = t8;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t12 = SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(t10, pnx_st, pnx_top, 0u);
-    t13 = in_ecx;
+    t13 = (*out_ecx);
     d14 = xi_fpop(pnx_st, pnx_top);
     t15 = xi_ld32(XI_PTR(unsigned char *, t12) + (4));
     d16 = xi_fr(pnx_fcw, d14 * (double)arg_0x10);
@@ -96,7 +96,7 @@ double d11;
     *out_ecx = t13;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t17 = SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(t15, pnx_st, pnx_top, 0u);
-    t18 = in_ecx;
+    t18 = (*out_ecx);
     d19 = xi_fpop(pnx_st, pnx_top);
     d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d19 * (double)arg_0x10) * xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103c0fbcu + t18)) * (double)xi_ldf32(XI_PTR(unsigned char *, t17) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103c0fb8u + t18)) * (double)xi_ldf32(XI_PTR(unsigned char *, t17) + (8)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103c0fb0u + t18)) * (double)xi_ldf32(XI_PTR(unsigned char *, t17) + (0)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x103c0fb4u + t18)) * (double)xi_ldf32(XI_PTR(unsigned char *, t17) + (4)))));
     xi_fpush(pnx_st, pnx_top, d20);

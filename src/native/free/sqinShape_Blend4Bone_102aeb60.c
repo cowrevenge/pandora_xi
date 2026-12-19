@@ -4,7 +4,7 @@
 #include "Mat4x4_TransformVec4_1027f000.h"
 #include "PackVec4_10274d60.h"
 
-void sqinShape_Blend4Bone(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqinShape_Blend4Bone(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -73,7 +73,7 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-140)));
     (PackVec4(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), t12, t11, t10, t9), 0u);
-    t13 = in_ecx;
+    t13 = (*out_ecx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0x103bef28u));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(arg5));
@@ -86,14 +86,14 @@ uint32_t t1;
     *out_edx = arg6;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-92)));
     (Mat4x4_TransformVec4(arg6, 0x103bef28u, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t15 = in_edx;
+    t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-112), (uint32_t)(0x103bef28u));
     xi_st32(pnx_sp0 + (-116), (uint32_t)(arg7));
     *out_ecx = arg7;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-104)));
     (Mat4x4_TransformVec4(arg7, 0x103bef28u, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t16 = in_ecx;
+    t16 = (*out_ecx);
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(0x103bef28u));
     xi_st32(pnx_sp0 + (-128), (uint32_t)(arg8));

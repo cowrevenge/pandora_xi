@@ -3,7 +3,7 @@
 #include "WinMain_Draw_wrapper_100172d0.h"
 #include "WinMain_Draw_10017310.h"
 
-void WinMain_Draw_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
+void WinMain_Draw_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,9 +13,9 @@ void WinMain_Draw_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (WinMain_Draw(param_1 + 4, 0x80800000, 0x80800000, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (WinMain_Draw((in_esi + 516u), 2147516416u, 2147516416u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (WinMain_Draw((in_esi + 1028u), 2147483776u, 2147483776u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (WinMain_Draw(param_1 + 4, 0x80800000, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (WinMain_Draw((in_esi + 516u), 2147516416u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (WinMain_Draw((in_esi + 1028u), 2147483776u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

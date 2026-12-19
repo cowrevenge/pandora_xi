@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003eb60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmMmdElem_DisableEffect_1003eb60.h"
+#include "RegisterWithProcessor_10045d40.h"
 
-void YmMmdElem_DisableEffect(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmMmdElem_DisableEffect(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -51,13 +60,13 @@ L_1003eb9e: ;
     esi = esi + xi_ld8(XI_PTR(unsigned char *, esi) + (2)) * 0x90u + 4u;
 L_1003ebb0: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10045d40u)();
+    (RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_df, in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t1 = xi_ld8(XI_PTR(unsigned char *, esi) + (2)) * 6u;
     *out_eax = t1;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     t2 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (144))))((XI_GLOBAL(uint32_t, 0x1047cf7cu)), 0x1047bbc8u, esi + 4u, 0x18u, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u)));
-    t4 = in_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return;
 }

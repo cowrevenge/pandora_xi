@@ -7,12 +7,11 @@
 #include "camera_manager_get_current_camera_10015250.h"
 #include "config_get_value_10193850.h"
 
-void XiActor_EnableUserControlCamera(uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiActor_EnableUserControlCamera(uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -47,9 +46,9 @@ uint32_t eax;
 ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -67,24 +66,24 @@ uint32_t eax;
         t4 = (XI_GLOBAL(uint32_t, 0x103581e8u));
         t5 = (XI_GLOBAL(uint32_t, 0x103581e4u));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t6 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t7 = machine_edx;
+        t6 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t6));
         xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         *out_edx = t7;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
         t8 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
-        t9 = machine_edx;
+        t9 = (*out_edx);
         *out_edx = t9;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        t10 = (Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-24)), eax, in_ebx, t8, in_edi, edx, in_esi, in_fswx, in_ebx, edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t10 = (Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-24)), eax, in_ebx, t8, in_edi, edx, in_esi, in_fswx, in_ebx, edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         *out_ecx = t11;
         *out_edx = t12;
         t13 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
-        t14 = in_ecx;
-        t15 = machine_edx;
+        t14 = (*out_ecx);
+        t15 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, t13) + (164), (uint32_t)(0u));
         xi_st8(XI_PTR(unsigned char *, t13) + (138), (uint8_t)(1u));
         eax = t13;
@@ -107,8 +106,8 @@ L_1008429f: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x49u));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t17 = (config_get_value(0x49u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t18 = in_ecx;
+    t17 = (config_get_value(0x49u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t18 = (*out_ecx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t17));
     xi_stf32(pnx_sp0 + (-20), (float)((float)(double)(float)(double)(int32_t)t17));
     t19 = cow_f2bits((double)(float)(double)(int32_t)t17);

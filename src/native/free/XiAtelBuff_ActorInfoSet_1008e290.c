@@ -6,7 +6,7 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "menu_raid2_fn_101cc550_101cc550.h"
 
-void XiAtelBuff_ActorInfoSet(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiAtelBuff_ActorInfoSet(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -40,7 +40,7 @@ void XiAtelBuff_ActorInfoSet(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
           xi_st32(XI_PTR(unsigned char *, param_1) + (464), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (464)) | 0x100));
         }
         if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (300)) >> 0x16 & 1) == 0) {
-          iVar2 = (menu_raid2_fn_101cc550(in_eax, in_ecx, in_edx), 0u);
+          iVar2 = (menu_raid2_fn_101cc550(in_eax, (*out_ecx), (*out_edx)), 0u);
           if (iVar2 != param_1) goto L_1008e34f;
           uVar3 = xi_ld32(XI_PTR(unsigned char *, param_1) + (464)) | 0x800;
         }
@@ -60,19 +60,19 @@ void XiAtelBuff_ActorInfoSet(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
       if (cVar1 == '\x04') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (464), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (464)) | 0x40));
       }
-      iVar2 = YkWndPartyLeader1_fn_100e8b80(0u, in_edx, 0u, &pnx_callee_edx);
+      iVar2 = YkWndPartyLeader1_fn_100e8b80(0u, (*out_edx), 0u, &pnx_callee_edx);
       while (iVar2 != 0) {
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (20)) == (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (120))) {
           xi_st32(XI_PTR(unsigned char *, param_1) + (464), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (464)) | 4));
         }
-        iVar2 = NetCellFont_SelectNext(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+        iVar2 = NetCellFont_SelectNext((*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
       }
-      iVar2 = YkWndPartyLeader1_fn_100e8b80(5u, in_edx, 5u, &pnx_callee_edx);
+      iVar2 = YkWndPartyLeader1_fn_100e8b80(5u, (*out_edx), 5u, &pnx_callee_edx);
       while (iVar2 != 0) {
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (20)) == (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (120))) {
           xi_st32(XI_PTR(unsigned char *, param_1) + (464), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (464)) | 8));
         }
-        iVar2 = NetCellFont_SelectNext(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+        iVar2 = NetCellFont_SelectNext((*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

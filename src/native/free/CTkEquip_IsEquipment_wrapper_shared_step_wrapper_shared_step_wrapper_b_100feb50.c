@@ -3,7 +3,7 @@
 #include "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_b_100feb50.h"
 #include "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_100fea90.h"
 
-uint32_t CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_b(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_b(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,12 +15,12 @@ uint32_t t1;
     uint32_t t5;
     *out_ecx = arg1;
     t1 = CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step(arg1, arg2, arg2);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     t3 = -((uint8_t)t1 != 0u) & arg3;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100feb30u)(t2, t3);
-    t5 = in_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;

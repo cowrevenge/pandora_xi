@@ -5,16 +5,17 @@
 #include "YmTask_dtor_forward_helper_inner_step_b_1021ed60.h"
 #include "menu_sortyn_fn_102225b0_102225b0.h"
 
-void YmTask_dtor_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YmTask_dtor_forward_helper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (YmTask_dtor_forward_helper_inner_step_a(), 0u);
-      (menu_sortyn_fn_102225b0(XI_CAST(struct menu_sortyn *, in_ecx), in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx), 0u);
-    pnx_tail_1021ed60_102217b0((uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx));
+      (menu_sortyn_fn_102225b0(XI_CAST(struct menu_sortyn *, (*out_ecx)), in_eax, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    pnx_tail_1021ed60_102217b0((uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

@@ -6,14 +6,12 @@
 #include "packet_byte_to_radians_100dd990.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-void RecvWpos_step_spell_id_is_valid_a(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void RecvWpos_step_spell_id_is_valid_a(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,7 +40,7 @@ double d13;
     *out_ecx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
     t2 = (spell_id_is_valid(t1, in_eax, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     if ((uint8_t)t2 == 0u) goto L_1009edbf;
     ecx = t3;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) == 0u) goto L_1009edbf;
@@ -79,8 +77,8 @@ double d13;
     *out_eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (20));
     *out_edx = t16;
     t17 = xi_ld16(XI_PTR(unsigned char *, arg1) + (20));
-    t18 = (XiAtelBuff_CopyAllPos(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t17 * 4u))), in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t17 * 4u))), in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t19 = in_edx;
+    t18 = (XiAtelBuff_CopyAllPos(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t17 * 4u))), in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t17 * 4u))), in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t19 = (*out_edx);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t19;
     XiAtelBuff_ReqExecHitCheck(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u))), (uint32_t *)(uintptr_t)(out_edx)); return;

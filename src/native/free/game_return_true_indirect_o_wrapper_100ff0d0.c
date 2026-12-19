@@ -3,7 +3,7 @@
 #include "game_return_true_indirect_o_wrapper_100ff0d0.h"
 #include "game_return_true_indirect_o_100ff0c0.h"
 
-uint32_t game_return_true_indirect_o_wrapper(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t game_return_true_indirect_o_wrapper(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -14,8 +14,8 @@ uint32_t edx;
     uint32_t t2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (game_return_true_indirect_o(arg2, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (game_return_true_indirect_o(&pnx_callee_eax), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t2;

@@ -4,7 +4,7 @@
 #include "operator_delete_10311bf0.h"
 #include "sound_cache_evict_shared_step_shared_step_10249cb0.h"
 
-void sound_cache_evict_shared_step(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sound_cache_evict_shared_step(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

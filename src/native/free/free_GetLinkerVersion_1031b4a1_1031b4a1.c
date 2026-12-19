@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_GetLinkerVersion_1031b4a1_1031b4a1.h"
 
-void free_GetLinkerVersion_1031b4a1(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_esi)
+void free_GetLinkerVersion_1031b4a1(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -13,9 +13,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1031b4b8u: eax = in_eax; ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1031b4b8;
-    case 0x1031b4bfu: eax = in_eax; ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1031b4bf;
-    case 0x1031b4ccu: eax = in_eax; ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1031b4cc;
+    case 0x1031b4b8u: eax = in_eax; ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1031b4b8;
+    case 0x1031b4bfu: eax = in_eax; ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1031b4bf;
+    case 0x1031b4ccu: eax = in_eax; ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1031b4cc;
     default: break;
     }
 E_1031b4a1:

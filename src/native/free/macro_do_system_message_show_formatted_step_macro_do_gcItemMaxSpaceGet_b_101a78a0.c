@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b_101a78a0.h"
 
-uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,7 +40,7 @@ L_101a78f4: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-32)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a7810u)(arg1, t1, arg3, arg4, in_edi, in_esi, in_ebx, 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((uint8_t)t2 == 1u) goto L_101a791b;
     eax = t2;
     edx = t3;

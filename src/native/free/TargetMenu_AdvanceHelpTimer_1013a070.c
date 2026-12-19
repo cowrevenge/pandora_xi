@@ -2,14 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_AdvanceHelpTimer_1013a070.h"
 #include "TargetMenu_AdvanceHelpTimer_call_helper_helper_1013a470.h"
+#include "TargetMenu_IsEvent_1013a060.h"
 #include "TargetMenu_wraps_IsEmpty_10150d60.h"
 #include "TkHelp_AdvanceTimer_1013a030.h"
 
-uint32_t TargetMenu_AdvanceHelpTimer(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t TargetMenu_AdvanceHelpTimer(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -37,8 +36,8 @@ uint32_t eax;
     eax = (XI_GLOBAL(uint32_t, 0x1057847cu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1013a060u)();
-    t2 = machine_edx;
+    t1 = (TargetMenu_IsEvent(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -52,8 +51,8 @@ uint32_t eax;
 L_1013a099: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (TargetMenu_AdvanceHelpTimer_call_helper_helper(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t3 = (TargetMenu_AdvanceHelpTimer_call_helper_helper(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;
@@ -63,8 +62,8 @@ L_1013a099: ;
     edx = t4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (TargetMenu_wraps_IsEmpty(eax, (XI_GLOBAL(uint32_t, 0x1057847cu)), edx, &pnx_callee_eax), 0u);
-    t6 = machine_edx;
+    t5 = (TargetMenu_wraps_IsEmpty(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
         eax = t5;
@@ -75,7 +74,7 @@ L_1013a099: ;
     return (eax & 0xffffff00u) | 1u;
 L_1013a0bb: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)(TkHelp_AdvanceTimer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx));
+    t7 = (uint32_t)(uintptr_t)(TkHelp_AdvanceTimer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     return (t7 & 0xffffff00u) | (uint8_t)t7 != 0u;
 L_1013a0c9: ;
     return eax & 0xffffff00u;

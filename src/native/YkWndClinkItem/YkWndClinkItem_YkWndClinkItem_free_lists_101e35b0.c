@@ -3,7 +3,7 @@
 #include "YkWndClinkItem_YkWndClinkItem_free_lists_101e35b0.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndClinkItem_YkWndClinkItem_free_lists(struct YkWndClinkItem *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndClinkItem_YkWndClinkItem_free_lists(struct YkWndClinkItem *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,9 +24,9 @@ uint32_t eax;
     {
         eax = (self->field_0x58);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        operator_delete(eax, in_eax);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        operator_delete(eax, (*out_eax));
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         self->field_0x58 = (uint32_t)(0u);
 ;
         ecx = t1;
@@ -41,8 +41,8 @@ uint32_t eax;
         eax = (self->field_0x54);
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = operator_delete(eax, in_eax);
-        t4 = machine_edx;
+        t3 = operator_delete(eax, (*out_eax));
+        t4 = (*out_edx);
         self->field_0x54 = (uint32_t)(0u);
 ;
         eax = t3;

@@ -17,7 +17,8 @@ uint32_t new_self;
     {
         callback = 0x101c4d50u;
     }
+
     new_self = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_fileImpl)));
-    return XiFileImpl_XiFileImpl_request_sys_file_write(XI_CAST(struct XiFileImpl *, new_self), a1, a2, a3, a4, a5, callback, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
+    return XiFileImpl_XiFileImpl_request_sys_file_write(XI_CAST(struct XiFileImpl *, new_self), a1, a2, a3, a4, a5, callback, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
     return 0u;
 }

@@ -3,7 +3,7 @@
 #include "Mdl_global_state_small_i_1026f830.h"
 #include "Chn_bit_math_small_1027dfc0.h"
 
-void Mdl_global_state_small_i(uint32_t param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Mdl_global_state_small_i(uint32_t param_1, uint32_t *param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

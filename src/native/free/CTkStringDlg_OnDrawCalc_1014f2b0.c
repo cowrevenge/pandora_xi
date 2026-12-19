@@ -6,14 +6,13 @@
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 #include "CTkStringDlg_SendOpe_1014f520.h"
 
-void CTkStringDlg_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void CTkStringDlg_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -39,7 +38,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
     t1 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, 0x10621838u), &pnx_callee_ecx);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -49,8 +48,8 @@ uint32_t eax;
     {
         edx = t2;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t3 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, 0x10621838u, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t4 = machine_edx;
+        t3 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, 0x10621838u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_edx);
         if ((uint8_t)t3 != 0u)
         {
             eax = t3;
@@ -94,8 +93,8 @@ uint32_t eax;
                         arg_0x4 = (uint32_t)(0u);
                         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        t7 = CTkMenuCtrlData_IsOnButton(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), eax, 0u, 0u, eax, 0u, machine_edx, 0u, 0u, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-                        t8 = machine_edx;
+                        t7 = CTkMenuCtrlData_IsOnButton(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), eax, 0u, 0u, eax, 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                        t8 = (*out_edx);
                         if ((int16_t)t7 <= 0)
                         {
                             eax = t7;
@@ -117,8 +116,8 @@ uint32_t eax;
                                 *out_eax = t9;
                                 *out_edx = edx;
                                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (uint32_t)(uintptr_t)((CTkStringDlg_SendOpe((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, 1u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 2u, 1u, &pnx_callee_edx), 0u));
-                                t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)((CTkStringDlg_SendOpe((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, 1u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 2u, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+                                t11 = (*out_edx);
                                 eax = t10;
                                 edx = t11;
                             }

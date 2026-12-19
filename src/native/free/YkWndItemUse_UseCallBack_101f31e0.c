@@ -5,7 +5,7 @@
 #include "YkWndItemUse_UseCancelCallBack_101f3230.h"
 #include "YkWndItem_GetCurData_101f1120.h"
 
-void YkWndItemUse_UseCallBack(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemUse_UseCallBack(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -31,8 +31,8 @@ uint32_t eax;
     t1 = (XI_GLOBAL(uint32_t, 0x10663740u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = YkWndItem_GetCurData(XI_CAST(unsigned char *, t1));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (arg_0x8 == 0u)
     {
         eax = t2;
@@ -53,8 +53,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
             t5 = (CTkItemInfo_show_for_item_shared_step(esi, &pnx_callee_eax), 0u);
-            t6 = in_ecx;
-            t7 = machine_edx;
+            t6 = (*out_ecx);
+            t7 = (*out_edx);
             if (t5 == 0x12u)
             {
                 eax = t5;
@@ -72,8 +72,8 @@ uint32_t eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
                 t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f0260u)(eax, t8, edi);
-                t10 = in_ecx;
-                t11 = machine_edx;
+                t10 = (*out_ecx);
+                t11 = (*out_edx);
                 eax = t9;
                 ecx = t10;
                 edx = t11;
@@ -84,5 +84,5 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    YkWndItemUse_UseCancelCallBack(0u, 0u, ecx, edi, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndItemUse_UseCancelCallBack(0u, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 }

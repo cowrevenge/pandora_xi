@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Occlusion_AreAll16FloatsAccepted_1006ca60.h"
 
-uint32_t Occlusion_AreAll16FloatsAccepted(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Occlusion_AreAll16FloatsAccepted(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,7 +16,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0u;
     edi = arg1;
@@ -26,8 +26,8 @@ L_1006ca68: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1006ca20u)(t1, in_edi);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;

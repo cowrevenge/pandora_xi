@@ -3,9 +3,8 @@
 #include "Matrix_Copy_wrapper_a_10028460.h"
 #include "Matrix_Copy_100279f0.h"
 
-void Matrix_Copy_wrapper_a(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void Matrix_Copy_wrapper_a(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 116;
@@ -48,8 +47,8 @@ L_10028479: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-80)));
-    t1 = (uint32_t)(uintptr_t)(Matrix_Copy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_edx));
-    t2 = in_edx;
+    t1 = (uint32_t)(uintptr_t)(Matrix_Copy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 }

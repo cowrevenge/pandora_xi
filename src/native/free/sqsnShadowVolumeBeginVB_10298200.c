@@ -3,11 +3,9 @@
 #include "sqsnShadowVolumeBeginVB_10298200.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqsnShadowVolumeBeginVB(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void sqsnShadowVolumeBeginVB(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,8 +40,8 @@ uint32_t eax;
     t3 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (332))))(t3, t2, 0u, t1, 0xcu);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         edx = t6;
@@ -55,8 +53,8 @@ uint32_t eax;
         edx = t6;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        sq_debug_printf(0x103bbc54u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t7 = in_edx;
+        sq_debug_printf(0x103bbc54u, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_edx);
         edx = t7;
     }
     *out_eax = (XI_GLOBAL(uint32_t, 0x1066941cu));
@@ -65,15 +63,15 @@ uint32_t eax;
     t9 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (304))))(t9, t8, 2u);
-    t11 = in_ecx;
-    t12 = in_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (t10 != 0u)
     {
         eax = t10;
         ecx = t11;
         edx = t12;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        sq_debug_printf(0x103bbc38u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(0x103bbc38u, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     }
     t13 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x140u;
     t14 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (316));

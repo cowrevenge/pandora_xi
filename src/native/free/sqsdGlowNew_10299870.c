@@ -4,7 +4,7 @@
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sqsdGlow_Init_10299890.h"
 
-void sqsdGlowNew(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void sqsdGlowNew(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -17,8 +17,8 @@ void sqsdGlowNew(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = sqMemPoolAlloc(0u, 0u, 1u, 100u, 272351340u, 33u, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      (sqsdGlow_Init(uVar1, in_eax, in_ecx, in_edx), 0u);
+    uVar1 = sqMemPoolAlloc(0u, 0u, 1u, 100u, 272351340u, 33u, (*out_eax), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      (sqsdGlow_Init(uVar1, (*out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

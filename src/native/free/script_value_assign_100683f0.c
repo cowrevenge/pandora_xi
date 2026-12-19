@@ -13,10 +13,9 @@
 #include "script_value_to_int_10069970.h"
 #include "script_value_to_string_10069a50.h"
 
-uint32_t script_value_assign(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t script_value_assign(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -64,7 +63,7 @@ unsigned af;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
         operator_delete((uint32_t)(uintptr_t)(xi_ld32(self + (0))), eax);
-        t1 = machine_edx;
+        t1 = (*out_edx);
         xi_st32(self + (4), (uint32_t)(0u));
         edx = t1;
     }
@@ -87,7 +86,7 @@ L_10068423: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t19 = script_value_to_int(XI_CAST(unsigned char *, esi), edx, pnx_st, pnx_top, 0u);
-    t20 = machine_edx;
+    t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t19));
     (ScriptMacro_SetDwordValue(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
     return (uint32_t)(uintptr_t)(self);
@@ -96,30 +95,30 @@ L_10068439: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t17 = CMoSchedularTask_Interpret_forward_helper_shared_step(XI_CAST(unsigned char *, esi), edx, pnx_st, pnx_top, 0u);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t17));
-    (script_value_assign_int(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
+    (script_value_assign_int(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (uint32_t)(uintptr_t)(self);
 L_1006844f: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t13 = script_value_to_float(XI_CAST(unsigned char *, esi), pnx_st, pnx_top, 0u);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     d16 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t14));
     xi_stf32(pnx_sp0 + (-12), (float)((float)(double)(float)d16));
-    (script_value_assign_float(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
+    (script_value_assign_float(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (uint32_t)(uintptr_t)(self);
 L_10068468: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t11 = (script_value_get_int_raw(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t11));
-    (script_value_assign_string(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
+    (script_value_assign_string(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (uint32_t)(uintptr_t)(self);
 L_1006847e: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
@@ -127,8 +126,8 @@ L_1006847e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t3 = script_value_to_string(XI_CAST(unsigned char *, esi), 0u, esi, edx, esi);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     edi = t3;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -144,7 +143,7 @@ L_1006847e: ;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(~ecx, in_edi, in_esi);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     arg_0x4 = (uint32_t)(t6);
     if (t6 == 0u)
     {
@@ -158,7 +157,7 @@ L_1006847e: ;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
         t8 = script_value_to_string(XI_CAST(unsigned char *, esi), 0u, esi, edx, esi);
-        t9 = in_ecx;
+        t9 = (*out_ecx);
         eax = t8;
         ecx = t9;
         edx = arg_0x4;
@@ -178,7 +177,7 @@ L_100684ae: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (ScriptMacro_AssignTyped((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 4u, eax, edx, &pnx_callee_edx), 0u);
+    (ScriptMacro_AssignTyped((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 4u, eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_100684c6: ;
     return (uint32_t)(uintptr_t)(self);
     return eax;

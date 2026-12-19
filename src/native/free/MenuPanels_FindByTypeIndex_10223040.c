@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10223040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_FindByTypeIndex_10223040.h"
+#include "KaMenuAbilitySel_make_ability_index_10223c90.h"
 
-uint32_t MenuPanels_FindByTypeIndex(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t MenuPanels_FindByTypeIndex(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,14 +22,14 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x1066714cu)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x1066714cu));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_102230ac;
     }
     eax = (XI_GLOBAL(uint32_t, 0x1066714cu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(void))(uintptr_t)0x10223c90u)();
-    t1 = machine_edx;
+    KaMenuAbilitySel_make_ability_index(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))), esi, esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))) + (5984)) <= 0)
     {
         eax = (XI_GLOBAL(uint32_t, 0x10667150u));

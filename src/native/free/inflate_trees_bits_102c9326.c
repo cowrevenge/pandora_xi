@@ -3,7 +3,7 @@
 #include "inflate_trees_bits_102c9326.h"
 #include "huft_build_102c93a5.h"
 
-uint32_t inflate_trees_bits(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t inflate_trees_bits(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -42,8 +42,8 @@ uint32_t eax;
     t2 = arg_0x14;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-12)));
     t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (32))))((uint32_t)(uintptr_t)(self), t1, 0x13u, 4u));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     arg_0x14 = (uint32_t)(t3);
     if (t3 != 0u)
     {
@@ -67,8 +67,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
         t6 = huft_build(0u, arg1, 0x13u, 0x13u, 0u, 0u, arg3, arg2, arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, ebx, ecx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebx, in_edi, esi, arg1, 0x13u, arg2, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if (t6 != 0xfffffffdu)
         {
             eax = t6;

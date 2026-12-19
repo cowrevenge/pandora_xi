@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxTextureDrawZ_10282100.h"
 
-void sqgxTextureDrawZ(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_esi)
+void sqgxTextureDrawZ(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,16 +22,16 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10282125u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10282125;
-    case 0x10282131u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10282131;
-    case 0x10282148u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_10282148;
-    case 0x10282151u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10282151;
-    case 0x10282159u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10282159;
-    case 0x1028216du: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1028216d;
-    case 0x10282182u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_10282182;
-    case 0x1028218cu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1028218c;
-    case 0x1028218eu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1028218e;
-    case 0x102821a5u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_102821a5;
+    case 0x10282125u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10282125;
+    case 0x10282131u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10282131;
+    case 0x10282148u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10282148;
+    case 0x10282151u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10282151;
+    case 0x10282159u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10282159;
+    case 0x1028216du: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1028216d;
+    case 0x10282182u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10282182;
+    case 0x1028218cu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1028218c;
+    case 0x1028218eu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1028218e;
+    case 0x102821a5u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_102821a5;
     default: break;
     }
 E_10282100:

@@ -3,7 +3,7 @@
 #include "menu_abisortw_fn_10221ef0_10221ef0.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 
-void menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
@@ -15,8 +15,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10221efau: in_eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; self = XI_CAST(struct menu_abisortw *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10221efa;
-    case 0x10221f0du: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct menu_abisortw *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10221f0d;
+    case 0x10221efau: in_eax = machine_eax; ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct menu_abisortw *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10221efa;
+    case 0x10221f0du: eax = machine_eax; ecx = (*out_ecx); self = XI_CAST(struct menu_abisortw *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10221f0d;
     default: break;
     }
 E_10221ef0:
@@ -29,7 +29,7 @@ E_10221ef0:
         ecx = (self->field_0x8);
 E_10221efa:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, ecx), 0u, 0u, eax, ecx, in_edx, in_edx, &pnx_callee_eax), 0u);
+        (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, ecx), 0u, 0u, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (self->field_0x8);
         xi_st8(XI_PTR(unsigned char *, t1) + (133), (uint8_t)(0u));
         eax = t1;

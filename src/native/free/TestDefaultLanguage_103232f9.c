@@ -5,9 +5,8 @@
 #include "LcidFromHexString_10323477.h"
 #include "fn_10317480_10317480.h"
 
-uint32_t TestDefaultLanguage(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TestDefaultLanguage(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[212];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 172;
@@ -31,11 +30,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1032331du: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1032331d;
-    case 0x1032332cu: eax = in_eax; edx = machine_edx; in_esi = machine_esi; goto E_1032332c;
-    case 0x10323332u: eax = in_eax; edx = machine_edx; in_esi = machine_esi; goto E_10323332;
-    case 0x10323352u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10323352;
-    case 0x10323356u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_10323356;
+    case 0x1032331du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1032331d;
+    case 0x1032332cu: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_1032332c;
+    case 0x10323332u: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_10323332;
+    case 0x10323352u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10323352;
+    case 0x10323356u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_10323356;
     default: break;
     }
 E_103232f9:
@@ -49,8 +48,8 @@ E_103232f9:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-144), xi_ld32(pnx_sp0 + (-124)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x109b2a3cu))))((uint32_t)(uintptr_t)(self), t1, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)), 0x78u));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0u)
     {
         loc_4 = in_ebp;
@@ -64,7 +63,7 @@ E_1032331d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
     t5 = LcidFromHexString(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)));
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (arg1 == t5) goto L_10323356;
     eax = t5;
     edx = t6;
@@ -78,12 +77,12 @@ E_10323332:
     t7 = (XI_GLOBAL(uint32_t, 0x109b2a2cu));
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-128)));
     t8 = GetPrimaryLen(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))), t7);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-136), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b2a2cu))));
     t11 = (XI_GLOBAL(uint32_t, 0x109b2a2cu));
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-132)));
-    t12 = fn_10317480(t11, t8, machine_edx, &pnx_callee_edx);
+    t12 = fn_10317480(t11, t8, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     if (t8 != t12) goto L_10323356;
     loc_4 = xi_ld32(pnx_sp0 + (-4));
 L_10323352: ;

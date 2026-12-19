@@ -15,10 +15,10 @@ double d1;
         {
             d1 = arg_0x10;
             xi_st8(XI_PTR(unsigned char *, arg2) + (9), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg2) + (9)) | 0x40u));
-            xi_stf64(XI_PTR(unsigned char *, arg2) + (224), (uint64_t)(d1));
+            xi_stf64(XI_PTR(unsigned char *, arg2) + (224), (double)(d1));
             d2 = arg_0x18;
             xi_st8(XI_PTR(unsigned char *, arg2) + (220), (uint8_t)((uint8_t)arg3));
-            xi_stf64(XI_PTR(unsigned char *, arg2) + (232), (uint64_t)(d2));
+            xi_stf64(XI_PTR(unsigned char *, arg2) + (232), (double)(d2));
         }
     }
     return;

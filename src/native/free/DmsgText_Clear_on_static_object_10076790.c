@@ -3,7 +3,7 @@
 #include "DmsgText_Clear_on_static_object_10076790.h"
 #include "DmsgText_Clear_10257b80.h"
 
-void DmsgText_Clear_on_static_object(uint32_t in_eax, uint32_t in_edx)
+void DmsgText_Clear_on_static_object(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

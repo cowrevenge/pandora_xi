@@ -3,11 +3,11 @@
 #include "XiSkeletonActor_XiSkeletonActor_part_is_shown_100d6180.h"
 #include "XiSkeletonActor_XiSkeletonActor_release_status_by_tag_100cef00.h"
 
-void XiSkeletonActor_XiSkeletonActor_part_is_shown(struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiSkeletonActor_XiSkeletonActor_part_is_shown(struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,8 +30,8 @@ uint32_t eax;
 L_100d61b6: ;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = XiSkeletonActor_XiSkeletonActor_release_status_by_tag(XI_PTRP(struct XiSkeletonActor *, self), eax, 0u, 0u, eax, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t2 = machine_edx;
+        t1 = XiSkeletonActor_XiSkeletonActor_release_status_by_tag(XI_PTRP(struct XiSkeletonActor *, self), eax, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             eax = t1;

@@ -4,8 +4,9 @@
 #include "CTkMenuMng_fn_10126510_10126510.h"
 #include "CTkMenuMng_fn_10126550_10126550.h"
 #include "Cell_FindEntryByName_get_member_ptr_helper_1011e290.h"
+#include "free_strnicmp_10325d40_10325d40.h"
 
-uint32_t Cell_FindEntryByName(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Cell_FindEntryByName(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[104];
@@ -33,7 +34,7 @@ uint32_t ebp;
     t1 = xi_ld32(self + (16));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-20)));
     t2 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t2));
     if ((int32_t)t1 <= 0)
     {
@@ -53,8 +54,8 @@ L_101204c9: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t4 + 0x24u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325d40u)(t4 + 0x24u, arg1, 0x10u, in_edi, in_esi);
-    t6 = machine_edx;
+    t5 = free_strnicmp_10325d40(t4 + 0x24u, arg1, 0x10u, in_eax, ebp, ebx, (*out_ecx), t4 + 0x24u, esi, t4 + 0x24u, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     if (t5 == 0u)
     {
         edx = t6;

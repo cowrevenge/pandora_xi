@@ -4,7 +4,7 @@
 #include "sqPolconSetNonOperationFunc_10311413.h"
 #include "sqPolconSetNonOperationTimeEnable_103113c6.h"
 
-void TextInputFiles_RunPairA(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void TextInputFiles_RunPairA(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,16 +18,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1019c3efu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1019c3ef;
-    case 0x1019c3f6u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1019c3f6;
+    case 0x1019c3efu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_1019c3ef;
+    case 0x1019c3f6u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_1019c3f6;
     default: break;
     }
 E_1019c3e0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (sqPolconSetNonOperationFunc(XI_CAST(unsigned char *, 0x1019c400u), edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;

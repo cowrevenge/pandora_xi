@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseInputPin_BreakConnect_10263550.h"
 
-uint32_t CBaseInputPin_BreakConnect(unsigned char *self, uint32_t in_ecx, uint32_t *out_eax)
+uint32_t CBaseInputPin_BreakConnect(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,7 +19,7 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(t1, eax);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     if ((int32_t)t2 < 0)
     {
         eax = t2;

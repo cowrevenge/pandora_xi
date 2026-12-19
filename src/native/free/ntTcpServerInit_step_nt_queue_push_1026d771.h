@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ntTcpServerInit_step_nt_queue_push(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf);
+void ntTcpServerInit_step_nt_queue_push(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf);

@@ -3,7 +3,7 @@
 #include "YkLocalTime_101c8910.h"
 #include "YkCommon_MapChar_101c87a0.h"
 
-uint32_t YkLocalTime(uint32_t arg0, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkLocalTime(uint32_t arg0, uint32_t arg1, uint32_t in_eax, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,7 +26,7 @@ uint32_t ebx = arg0;
             eax = in_eax;
 
             const uint32_t dl = arg_0x4;
-            *out_edx = (in_edx & 0xFFFFFF00u) | (dl & 0xFFu);
+            *out_edx = ((*out_edx) & 0xFFFFFF00u) | (dl & 0xFFu);
 
             esi = esi + eax;
 

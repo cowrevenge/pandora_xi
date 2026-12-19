@@ -3,7 +3,7 @@
 #include "user_dir_name_101c2800.h"
 #include "fn_10313560_10313560.h"
 
-uint32_t user_dir_name(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx)
+uint32_t user_dir_name(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];

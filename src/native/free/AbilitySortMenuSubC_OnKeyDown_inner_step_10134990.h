@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void AbilitySortMenuSubC_OnKeyDown_inner_step(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t arg_0x4, uint32_t *out_edx);
+void AbilitySortMenuSubC_OnKeyDown_inner_step(uint32_t pnx_entry, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx);

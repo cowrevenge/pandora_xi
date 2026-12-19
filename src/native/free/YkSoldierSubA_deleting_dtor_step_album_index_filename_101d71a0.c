@@ -4,8 +4,9 @@
 #include "CTkObject_dtor_10126330.h"
 #include "album_index_filename_101c6e70.h"
 
-void YkSoldierSubA_deleting_dtor_step_album_index_filename(uint32_t *param_1, uint32_t edi, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_edi, uint32_t *out_esi)
+void YkSoldierSubA_deleting_dtor_step_album_index_filename(uint32_t *param_1, uint32_t edi, uint32_t esi, uint32_t in_eax, uint32_t in_edi, uint32_t arg_0x0, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,7 +18,7 @@ void YkSoldierSubA_deleting_dtor_step_album_index_filename(uint32_t *param_1, ui
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10338608u);
 ;
       if (iVar1 != 0) {
-        (album_index_filename(in_edi, in_eax, in_edx), 0u);
+        (album_index_filename(in_edi, in_eax, 0u, 0u, &pnx_callee_edx), 0u);
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_edi);
         *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
 ;

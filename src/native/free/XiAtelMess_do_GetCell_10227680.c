@@ -7,10 +7,10 @@
 #include "forward_to_XiString_Assign_cstr_stub_a_10258990.h"
 #include "forward_to_XiString_Assign_cstr_stub_c_10258cc0.h"
 
-void XiAtelMess_do_GetCell(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+void XiAtelMess_do_GetCell(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -71,46 +71,46 @@ L_102276a7: ;
 L_102276b4: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t13 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
-    t14 = machine_edx;
+    t13 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t14 = (*out_edx);
     *out_edx = t14;
     (forward_to_XiString_Assign_cstr_stub_c(XI_CAST(unsigned char *, arg1), eax, edx), 0u);
-    t15 = machine_edx;
+    t15 = (*out_edx);
     *out_edx = t15;
     return;
 L_102276d0: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 1u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
-    t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 1u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t11 = (*out_edx);
     *out_edx = t11;
-    (forward_to_XiString_Assign_cstr_stub_a(eax, arg1, edx), 0u);
-    t12 = machine_edx;
+    (forward_to_XiString_Assign_cstr_stub_a(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     *out_edx = t12;
     return;
 L_102276ec: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 2u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
-    t8 = machine_edx;
+    t7 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 2u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t8 = (*out_edx);
     *out_edx = t8;
     (forward_to_XiString_Assign_cstr_stub(XI_CAST(unsigned char *, arg1), eax, edx), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 L_10227708: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 4u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 4u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t3 = (*out_edx);
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 3u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
-    t5 = machine_edx;
+    t4 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 3u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t5 = (*out_edx);
     *out_edx = t5;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    (XiString_Assign_cstr_wrapper(XI_CAST(unsigned char *, arg1), t4, t2, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t6 = machine_edx;
+    (XiString_Assign_cstr_wrapper(XI_CAST(unsigned char *, arg1), t4, t2, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     edx = t6;
 L_1022772d: ;
     *out_edx = edx;

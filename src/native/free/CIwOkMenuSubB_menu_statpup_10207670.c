@@ -6,12 +6,12 @@
 #include "CTkPersonaMain_menu_bluehelp_101ec220.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-void CIwOkMenuSubB_menu_statpup(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_edx)
+void CIwOkMenuSubB_menu_statpup(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,20 +35,20 @@ uint32_t edx;
     xi_st8(self + (28), (uint8_t)(1u));
 L_10207691: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0xfffffc19u, 0xfffffc19u, 0u, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_edx), 0u);
-    t1 = machine_edx;
-    (BlueMagicSetListMenu_open_list(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))), (XI_GLOBAL(uint32_t, 0x10664438u)), 0xfffffc19u, 0xfffffc19u, 0x81u, 0u, (XI_GLOBAL(uint32_t, 0x1066369cu)), 0u, t1, 0u, t1, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0xfffffc19u, 0xfffffc19u, 0u, 0u, 0u, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
+    (BlueMagicSetListMenu_open_list(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))), (XI_GLOBAL(uint32_t, 0x10664438u)), 0xfffffc19u, 0xfffffc19u, 0x81u, 0u, 0u, t1, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385554u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385554u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = machine_edx;
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385540u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385540u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385554u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385554u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385540u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385540u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return;
 L_102076f1: ;
     xi_st8(self + (28), (uint8_t)(0u));
     goto L_10207691;
 L_102076f7: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x57u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x57u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x57u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x57u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

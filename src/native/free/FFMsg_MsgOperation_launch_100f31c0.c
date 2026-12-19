@@ -3,11 +3,8 @@
 #include "FFMsg_MsgOperation_launch_100f31c0.h"
 #include "fn_10312eed_10312eed.h"
 
-uint32_t FFMsg_MsgOperation_launch(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax)
+uint32_t FFMsg_MsgOperation_launch(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,9 +28,9 @@ uint32_t eax;
     {
         eax = xi_ld32(self + (156));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_eax, 0u, 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (*out_eax), 0u, 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         xi_st32(self + (156), (uint32_t)(0u));
         ecx = t1;
         edx = t2;

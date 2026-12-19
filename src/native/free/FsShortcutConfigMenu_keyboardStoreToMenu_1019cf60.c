@@ -4,7 +4,7 @@
 #include "FsKeyboardConfigMenu_do_getKeyboardShiftH_1019d2b0.h"
 #include "FsShortcutConfigMenu_keyboardStoreToMenu_shared_step_10123670.h"
 
-void FsShortcutConfigMenu_keyboardStoreToMenu(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void FsShortcutConfigMenu_keyboardStoreToMenu(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -30,8 +30,8 @@ L_1019cf6a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = FsShortcutConfigMenu_keyboardStoreToMenu_shared_step((uint32_t)(uint16_t)(t1));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t2));
     if ((int32_t)(esi + 0xau) < (int32_t)0x1037a3b2u)
     {
@@ -46,6 +46,6 @@ L_1019cf6a: ;
     edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    FsKeyboardConfigMenu_do_getKeyboardShiftH(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662770u))), eax, (XI_GLOBAL(uint32_t, 0x10662770u)), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    FsKeyboardConfigMenu_do_getKeyboardShiftH(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662770u))), eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

@@ -5,10 +5,9 @@
 #include "SqVec_Length_102746e0.h"
 #include "SqgxContext_TestClipBounds_10284020.h"
 
-void SqsdPassTest_TestSeparationHalf(uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void SqsdPassTest_TestSeparationHalf(uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -34,8 +33,8 @@ double d1;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
     t4 = arg_0x4;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-28)));
-    t5 = SqVec_Length((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
-    t6 = in_ecx;
+    t5 = SqVec_Length((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), 0u, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
     d7 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t4 + 0x14u));
@@ -44,11 +43,11 @@ double d1;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
     (SqBounds_GetCenter(t4 + 0x14u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), pnx_st, pnx_top, 0u), 0u);
-    t9 = in_edx;
+    t9 = (*out_edx);
     t10 = arg_0x4;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-    SqgxContext_TestClipBounds((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), t10, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    SqgxContext_TestClipBounds((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), t10, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "x3d_D3DXMatrixShadow_102fd55d.h"
 #include "pnx_simd.h"
+#include "x3d_D3DXPlaneNormalize_10302728.h"
 
-void x3d_D3DXMatrixShadow(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t in_ebp, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void x3d_D3DXMatrixShadow(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -21,8 +22,8 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10302728u)((uint32_t)(uintptr_t)(pnx_sp0 + (-24)), arg3);
-    t1 = machine_edx;
+    (x3d_D3DXPlaneNormalize((uint32_t)(uintptr_t)(pnx_sp0 + (-24)), arg3, 0u, 0u), 0u);
+    t1 = (*out_edx);
     { /* movq mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[0] = pnx_ld64(A); }
     { /* movq mm1, qword ptr [ecx] */ uint32_t A = arg2; pnx_mm[1] = pnx_ld64(A); }
     { /* movq mm6, mm1 */ pnx_mm[6] = pnx_mm[1]; }

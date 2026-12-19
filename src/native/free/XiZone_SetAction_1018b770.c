@@ -5,10 +5,9 @@
 #include "SqsSePlay_10072290.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-void XiZone_SetAction(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiZone_SetAction(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -34,8 +33,8 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (0)));
-        SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 7u, arg1, edx, &pnx_callee_edx);
-        t1 = machine_edx;
+        SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 7u, arg1, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = (*out_edx);
         if (arg1 == 0u)
         {
             eax = arg1;
@@ -58,11 +57,11 @@ uint32_t eax;
                 *out_edx = arg2;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
                 t2 = (YmResourceFile_fn_10072fb0(arg1, &pnx_callee_eax), 0u);
-                t3 = machine_edx;
+                t3 = (*out_edx);
                 *out_edx = t3;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-                t4 = Scheduler_Execute(XI_CAST(unsigned char *, t2), arg2, arg3, 0u, 0u, t2, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
-                t5 = machine_edx;
+                t4 = Scheduler_Execute(XI_CAST(unsigned char *, t2), arg2, arg3, 0u, 0u, t2, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t5 = (*out_edx);
                 eax = t4;
                 edx = t5;
             }

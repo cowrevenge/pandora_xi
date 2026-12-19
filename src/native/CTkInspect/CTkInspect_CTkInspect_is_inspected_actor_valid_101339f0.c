@@ -5,7 +5,7 @@
 #include "XiAtelBuff_CheckId_1008b380.h"
 #include "gcEquipInspectedUniqNo_100e56e0.h"
 
-void CTkInspect_CTkInspect_is_inspected_actor_valid(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkInspect_CTkInspect_is_inspected_actor_valid(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -24,13 +24,13 @@ void CTkInspect_CTkInspect_is_inspected_actor_valid(uint32_t in_eax, uint32_t in
           if (this != (uint32_t)0x0) {
             uVar2 = (XiAtelBuff_CheckId(this, uVar1, &pnx_callee_eax), 0u);
             if (uVar2 != 0) {
-              uVar2 = TargetMenu_Is1FFDifferentFromActer(XI_CAST(unsigned char *, in_ecx), this);
+              uVar2 = TargetMenu_Is1FFDifferentFromActer(XI_CAST(unsigned char *, (*out_ecx)), this);
               *out_eax = (uint32_t)(uVar2); return;
             }
           }
           puVar3 = puVar3 + 4u * (uint32_t)(1);
         } while ((int)puVar3 < 0x10482ef0);
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar2 & 0xffffff00) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(uVar2 & 0xffffff00) & 0xffu)); return;
 /* COW_LIFTED END */
 }

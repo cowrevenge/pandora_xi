@@ -4,10 +4,9 @@
 #include "YmSePlayGetMessage_10038010.h"
 #include "config_get_value_10193850.h"
 
-void YkWndNetStat_wraps_YmSePlayGetMessage_a(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndNetStat_wraps_YmSePlayGetMessage_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -27,15 +26,15 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (config_get_value(0x48u, arg1, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = (config_get_value(0x48u, arg1, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0u) goto L_102010cc;
     eax = t2;
     ecx = t3;
     edx = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (YmSePlayGetMessage(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (YmSePlayGetMessage(XI_CAST(unsigned char *, ecx), edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(self + (8), (uint32_t)(xi_ld32(self + (0))));
     return;
 L_102010cc: ;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t FsShortcutManager_do_FindNearestToTarget_Mode1(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t FsShortcutManager_do_FindNearestToTarget_Mode1(uint32_t in_edx, uint32_t *out_edx);

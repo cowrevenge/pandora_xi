@@ -3,7 +3,7 @@
 #include "YkJpeg_HuffBlock_101d0970.h"
 #include "YkJpgBit_WriteBits_101d0910.h"
 
-void YkJpeg_HuffBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_ebx)
+void YkJpeg_HuffBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_ebx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ L_101d099b: ;
         *out_ebx = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         (YkJpgBit_WriteBits((unsigned char *)(uintptr_t)(uintptr_t)(self), t3), 0u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         arg_0x8 = (uint32_t)(arg_0x8 >> 1u);
         if (edi != 1u)
         {

@@ -6,6 +6,8 @@
 uint32_t MenuPanelsSubD_OnInitialUpdatePrimitive_step_send_0x117_unity_quest(uint32_t arg1, uint32_t in_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,7 +26,7 @@ uint32_t eax;
     return in_eax & 0xffffff00u;
 L_100871bd: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (send_0x117_unity_quest(2u, eax, 0u, 0u, &pnx_callee_eax), 0u);
+    t1 = (send_0x117_unity_quest(2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -39,7 +41,7 @@ L_100871d3: ;
     return in_eax & 0xffffff00u;
 L_100871df: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (send_0x117_unity_quest(1u, eax, 0u, 0u, &pnx_callee_eax), 0u);
+    t2 = (send_0x117_unity_quest(1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;
@@ -54,7 +56,7 @@ L_100871f5: ;
     return in_eax & 0xffffff00u;
 L_10087201: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (send_0x117_unity_quest(0u, eax, 0u, 0u, &pnx_callee_eax), 0u);
+    t3 = (send_0x117_unity_quest(0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;

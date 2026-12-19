@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bf710.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_fn_101bf710_101bf710.h"
+#include "fn_101c3e40_101c3e40.h"
 
-uint32_t XiFileImpl_fn_101bf710(struct XiFileImpl *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax)
+uint32_t XiFileImpl_fn_101bf710(struct XiFileImpl *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
     unsigned char pnx_frame[388];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,7 +35,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-316), (uint32_t)(arg1));
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (-320), xi_ld32(pnx_sp0 + (-300)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c3e40u)(arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284)), arg6);
+    t1 = fn_101c3e40(0u, arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284)), arg6, eax, in_ebp, ecx, in_edx, in_esi);
     if ((int32_t)t1 >= 0) goto L_101bf79c;
     eax = t1;
     return 0xffffffffu;

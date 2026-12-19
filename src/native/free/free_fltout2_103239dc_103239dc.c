@@ -3,7 +3,7 @@
 #include "free_fltout2_103239dc_103239dc.h"
 #include "free_dtold_10323a38_10323a38.h"
 
-uint32_t free_fltout2_103239dc(unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_fltout2_103239dc(unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +25,7 @@ uint32_t edi;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-44)));
     (free_dtold_10323a38((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4))), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44))));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0x11u));
@@ -37,8 +37,8 @@ uint32_t edi;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     *out_edx = t1;
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325fe2u)(xi_ld32(pnx_sp0 + (-76)), xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)), 0x11u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44)), in_edi, in_esi);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg3) + (8), (uint32_t)(t2));
     t5 = (uint32_t)(int8_t)xi_ld8(pnx_sp0 + (-42));
     xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t5));

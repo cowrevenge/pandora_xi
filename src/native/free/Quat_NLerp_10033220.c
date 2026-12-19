@@ -6,6 +6,7 @@
 void Quat_NLerp(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -79,7 +80,7 @@ L_1003325e: ;
     d13 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0xc);
     arg_0x8 = (float)((float)d13);
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-36)));
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, edx, &pnx_callee_eax), 0u);
+    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_eax, &pnx_callee_edx), 0u);
     d14 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (0))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-32)) * (double)arg_0xc));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d14));
     d15 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (4))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) * (double)arg_0xc));

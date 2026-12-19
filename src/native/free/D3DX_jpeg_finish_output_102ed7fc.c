@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jpeg_finish_output_102ed7fc.h"
 
-uint32_t D3DX_jpeg_finish_output(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DX_jpeg_finish_output(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,7 +27,7 @@ L_102ed812: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (380))) + (4))))((uint32_t)(uintptr_t)(self));
-    t1 = machine_edx;
+    t1 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0xd0u));
     edx = t1;
 L_102ed848: ;
@@ -42,7 +42,7 @@ L_102ed86a: ;
 L_102ed82b: ;
     if (eax == 0xd0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         goto L_102ed85f;
     }
@@ -52,7 +52,7 @@ L_102ed82b: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(t2);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     edx = t3;
     goto L_102ed848;
 L_102ed84b: ;
@@ -66,7 +66,7 @@ L_102ed84b: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))))(ecx);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;

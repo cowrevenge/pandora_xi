@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10095610.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneSetUp_wraps_send_0x118_unity_toggle_10095610.h"
+#include "send_0x118_unity_toggle_100fd680.h"
 
 void ZoneSetUp_wraps_send_0x118_unity_toggle(unsigned char *self, uint32_t ecx, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t r1 = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +43,7 @@ void ZoneSetUp_wraps_send_0x118_unity_toggle(unsigned char *self, uint32_t ecx, 
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     arg_0x8 = (uint32_t)(eax);
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100fd680u)(eax);
+    send_0x118_unity_toggle(XI_CAST(unsigned char *, eax), eax, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
     /* The original then adds esp, 0xc and returns.  The adapter restores esp. */
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));

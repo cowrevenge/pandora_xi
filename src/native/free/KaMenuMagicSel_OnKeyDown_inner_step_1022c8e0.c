@@ -38,13 +38,13 @@ L_1022c8fd: ;
 L_1022c910: ;
     if (ecx == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
         if (eax == 0u)
         {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {

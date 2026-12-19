@@ -3,10 +3,8 @@
 #include "CD3DXCodec_A4L4_Decode_102e4c18.h"
 #include "CD3DXCodec_ColorKey_102e23f6.h"
 
-void CD3DXCodec_A4L4_Decode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXCodec_A4L4_Decode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -63,8 +61,8 @@ L_102e4c4d: ;
         *out_edx = t5;
         t6 = xi_ld32(self + (4184));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t7 = (uint32_t)(uintptr_t)((CD3DXCodec_ColorKey((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
-        t8 = in_edx;
+    t7 = (uint32_t)(uintptr_t)((CD3DXCodec_ColorKey((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, 0u, pnx_st, pnx_top, 0u), 0u));
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }

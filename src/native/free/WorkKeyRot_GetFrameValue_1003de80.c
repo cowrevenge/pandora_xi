@@ -5,9 +5,8 @@
 #include "ElemCurve_EvaluateWithFlag34_100544d0.h"
 #include "free_CIfmod_103138fa_103138fa.h"
 
-uint32_t WorkKeyRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t WorkKeyRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,17 +36,17 @@ double d12;
     ;
     switch (pnx_entry)
     {
-    case 0x1003de87u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1003de87;
-    case 0x1003de91u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1003de91;
-    case 0x1003dea7u: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003dea7;
-    case 0x1003dea9u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1003dea9;
-    case 0x1003debfu: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003debf;
-    case 0x1003ded2u: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003ded2;
-    case 0x1003dee7u: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003dee7;
-    case 0x1003deedu: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003deed;
-    case 0x1003defau: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003defa;
-    case 0x1003df04u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_1003df04;
-    case 0x1003df0au: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003df0a;
+    case 0x1003de87u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1003de87;
+    case 0x1003de91u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1003de91;
+    case 0x1003dea7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003dea7;
+    case 0x1003dea9u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1003dea9;
+    case 0x1003debfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003debf;
+    case 0x1003ded2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003ded2;
+    case 0x1003dee7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003dee7;
+    case 0x1003deedu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003deed;
+    case 0x1003defau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003defa;
+    case 0x1003df04u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_1003df04;
+    case 0x1003df0au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1003df0a;
     default: break;
     }
 E_1003de80:
@@ -64,9 +63,9 @@ E_1003dea9:
         *out_edx = t8;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-        t9 = (ElemCurve_EvaluateWithFlag34(XI_CAST(unsigned char *, eax), t8, t7, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
-        t10 = in_ecx;
-        t11 = in_edx;
+        t9 = (ElemCurve_EvaluateWithFlag34(XI_CAST(unsigned char *, eax), t8, t7, edx, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         d12 = xi_fpop(pnx_st, pnx_top);
         eax = t9;
         ecx = t10;
@@ -84,9 +83,9 @@ E_1003de91:
         *out_edx = t1;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-        t3 = ElemCurve_EvaluateEaseIn(0u, XI_CAST(unsigned char *, eax), t2, t1, eax, edx, in_esi, in_fswx, t2, pnx_st, pnx_top, 0u, &pnx_callee_edx, &pnx_callee_esi);
-        t4 = in_ecx;
-        t5 = in_edx;
+        t3 = ElemCurve_EvaluateEaseIn(0u, XI_CAST(unsigned char *, eax), t2, t1, eax, edx, in_esi, in_fswx, t2, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         d6 = xi_fpop(pnx_st, pnx_top);
         eax = t3;
         ecx = t4;
@@ -103,7 +102,7 @@ E_1003debf:
     xi_fpush(pnx_st, pnx_top, d13);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t15 = free_CIfmod_103138fa(eax, &pnx_callee_edx);
+    t15 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
     d16 = xi_fpop(pnx_st, pnx_top);
     eax = t15;
     x0 = d16;

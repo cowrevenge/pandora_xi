@@ -4,9 +4,8 @@
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "FsSkb_FsSkb_paste_shape_item_101af6f0.h"
 
-void FsSkb_pasteShape(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+void FsSkb_pasteShape(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -35,8 +34,8 @@ uint32_t t1;
     *out_edx = in_edx;
     t2 = xi_ld16(XI_PTR(unsigned char *, t1) + (76));
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-20)));
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), arg1, 1u, 1u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-    t3 = machine_edx;
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), arg1, 1u, 1u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x80808080u));
     t4 = (t3 & 0xffffff00u) | (uint32_t)(int16_t)t2 == arg1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
@@ -46,7 +45,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t6));
     t7 = xi_ld32(pnx_sp0 + (-8)) + 1u;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t7));
-    (FsSkb_FsSkb_paste_shape_item(t7, t6, t5, t4, 0x80808080u), 0u);
+    (FsSkb_FsSkb_paste_shape_item(t7, t6, t5, t4, 0x80808080u, 0u, 0u, 0u, (*out_edx), 0u, 0u), 0u);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return;

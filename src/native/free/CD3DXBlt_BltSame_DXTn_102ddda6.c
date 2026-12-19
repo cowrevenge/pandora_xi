@@ -76,7 +76,7 @@ L_102dde44: ;
         loc_1c = t3;
         loc_10 = t4;
         eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4188));
-    loc_c = (uint32_t)(uintptr_t)(self);
+    loc_c = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_14 = 0u;
 L_102ddebe: ;
         if (eax == 0u)
@@ -115,7 +115,7 @@ L_102ddf05: ;
             loc_10 = t7;
             goto L_102ddebe;
         }
-    edx = (uint32_t)(uintptr_t)(self);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     eax = 0u;
     goto L_102ddf2f;

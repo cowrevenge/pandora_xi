@@ -3,7 +3,7 @@
 #include "tkstrncmp_1012a960.h"
 #include "tkstrncmp_inner_step_1012a9f0.h"
 
-void tkstrncmp(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void tkstrncmp(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -16,7 +16,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = in_edx;
     t1 = (uint32_t)(uintptr_t)((tkstrncmp_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;

@@ -6,11 +6,9 @@
 #include "fn_103134c6_103134c6.h"
 #include "forward_to_XiString_c_str_stub_b_102589a0.h"
 
-void XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_b(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_b(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,18 +32,18 @@ uint32_t ecx;
         *out_eax = (in_eax & 0xffffff00u) | 1u;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(ecx | 1u);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (KaBuffData_ctor_wrapper_b(0x10667194u, 0u, 0x10667194u, edx, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (KaBuffData_ctor_wrapper_b(0x10667194u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         *out_edx = t3;
-        fn_103134c6(0x10227440u, 0u, edx, 0u, ecx, &pnx_callee_ecx, &pnx_callee_edx);
-        t4 = machine_edx;
+        fn_103134c6(0x10227440u, 0u, edx, 0u, ecx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_edx);
         edx = t4;
     }
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (uint32_t)(uintptr_t)((XiAtelMess_do_GetCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10667194u, arg1, edx, 0u, edx, &pnx_callee_edx), 0u));
-    t6 = machine_edx;
-    (forward_to_XiString_c_str_stub_b(0u, 0x10667194u, edx), 0u);
+    t5 = (uint32_t)(uintptr_t)((XiAtelMess_do_GetCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10667194u, arg1, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_edx);
+    (forward_to_XiString_c_str_stub_b(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

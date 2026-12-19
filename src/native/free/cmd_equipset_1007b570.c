@@ -1,12 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007b570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_equipset_1007b570.h"
+#include "EquipSetMenuSubA_do_player_can_use_item_gate_a_101a7af0.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "equipset_number_is_valid_101a7ad0.h"
 #include "fn_10313979_10313979.h"
 
-uint32_t cmd_equipset(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_equipset(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -44,8 +50,8 @@ unsigned af;
     return -arg3;
 L_1007b58c: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x46u, 0u);
-    t2 = machine_edx;
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 0x46u, 0u, eax, ebx, in_edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t2;
@@ -60,12 +66,12 @@ L_1007b58c: ;
     t4 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = (fn_10313979(t3, 0u, 0xau, eax, ecx, edx), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_edx = t7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t8 = equipset_number_is_valid(t5, edx, edx, &pnx_callee_edx);
-    t9 = machine_edx;
+    t8 = equipset_number_is_valid(t5, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     if ((uint8_t)t8 != 0u)
     {
         edx = t9;
@@ -115,8 +121,8 @@ L_1007b5c7: ;
     *out_ebx = ebx;
     *out_edx = t10;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101a7af0u)(t10, loc_4);
-    t12 = machine_edx;
+    t11 = EquipSetMenuSubA_do_player_can_use_item_gate_a(0u, t10, loc_4, in_df, eax, in_ebp, ebx, ecx, edi, edx, esi, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = (*out_edx);
     if ((uint8_t)t11 != 0u)
     {
         edx = t12;

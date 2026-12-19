@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e6b80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString_101e6b80.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 
 uint32_t ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString(uint32_t arg1)
 {
@@ -31,7 +32,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-72)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 2u);
+    (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), 0u), 0u);
     if (arg1 == 2u)
     {
         eax = 0u;

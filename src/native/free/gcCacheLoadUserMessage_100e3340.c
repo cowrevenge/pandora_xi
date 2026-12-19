@@ -4,9 +4,8 @@
 #include "TextInputFiles_FileMngSubmitPathKind1_101c4790.h"
 #include "fn_10312090_10312090.h"
 
-void gcCacheLoadUserMessage(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void gcCacheLoadUserMessage(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[244];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 204;
@@ -40,7 +39,7 @@ uint32_t ecx;
             t2 = xi_ld32(pnx_sp0 + (-4));
             xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t2));
             xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-152)));
-            fn_10312090(arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-132)), arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-132)), in_edx, &pnx_callee_edx);
+            fn_10312090(arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-132)), arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-132)), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         }
     }
     return;

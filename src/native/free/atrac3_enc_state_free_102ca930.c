@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_state_free_102ca930.h"
 
-uint32_t atrac3_enc_state_free(uint32_t param, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t atrac3_enc_state_free(uint32_t param, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,6 +33,6 @@ if (param == 0u)
     ((uint32_t (*)(uint32_t))(uintptr_t)target)(adj);
 
     /* Preserve whatever eax/edx the tail callee left behind. */
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

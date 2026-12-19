@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtHist_do_CurNode_1010d190.h"
 #include "FDtHist_CurNode_1010d220.h"
+#include "FDtHist_addNode_1010d3e0.h"
 
-uint32_t FDtHist_do_CurNode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FDtHist_do_CurNode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,8 +50,8 @@ uint32_t eax;
     *out_edx = (in_edx & 0xffffff00u) | 1u;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (FDtHist_CurNode(XI_CAST(uint32_t *, arg1), eax, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (FDtHist_CurNode(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         edx = t3;
@@ -59,8 +63,8 @@ uint32_t eax;
         t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010d3e0u)(t4, 0u);
-        t5 = machine_edx;
+        FDtHist_addNode((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_edx);
         edx = t5;
     }
     *out_edx = edx;

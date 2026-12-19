@@ -3,7 +3,7 @@
 #include "CTkMenuMng_reset_gmtell_choices_1014e620.h"
 #include "menu_query_fn_1014def0_1014def0.h"
 
-void CTkMenuMng_reset_gmtell_choices(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkMenuMng_reset_gmtell_choices(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -16,7 +16,7 @@ void CTkMenuMng_reset_gmtell_choices(uint32_t *param_1, uint32_t in_eax, uint32_
 
     *(uint16_t *)((char *)(param_1) + 1352u) = (uint16_t)(0xffff);
 ;
-    pnx_tail_1014def0_1014e620((uint32_t)(uintptr_t)(XI_CAST(struct menu_query *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    pnx_tail_1014def0_1014e620((uint32_t)(uintptr_t)(XI_CAST(struct menu_query *, (*out_ecx))), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

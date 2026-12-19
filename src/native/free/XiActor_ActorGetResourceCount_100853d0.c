@@ -4,7 +4,7 @@
 #include "CMoResource_FindInScope_10072430.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 
-uint32_t XiActor_ActorGetResourceCount(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiActor_ActorGetResourceCount(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (480))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
-    t1 = in_edx;
+    t1 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-8)) == 0u)
     {
         edx = t1;
@@ -55,7 +55,7 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
             t2 = (YmResourceFile_FindResourceUnder(ecx, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), arg1, 0u), 0u);
-            t3 = in_edx;
+            t3 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
             {
                 edx = t3;
@@ -96,7 +96,7 @@ L_10085412: ;
                 t4 = xi_ld32(pnx_sp0 + (-8));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 t5 = (CMoResource_FindInScope(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), eax, arg1, 0u), 0u);
-                t6 = in_edx;
+                t6 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, t5) + (0)) == 0u)
                 {
                     edx = t6;

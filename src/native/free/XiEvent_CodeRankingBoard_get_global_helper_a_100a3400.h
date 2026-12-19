@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiEvent_CodeRankingBoard_get_global_helper_a(uint32_t in_eax, uint32_t *out_eax);
+void XiEvent_CodeRankingBoard_get_global_helper_a(uint32_t *out_eax);

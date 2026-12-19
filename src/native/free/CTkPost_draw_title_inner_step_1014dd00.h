@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkPost_draw_title_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx);
+void CTkPost_draw_title_inner_step(unsigned char *self, uint32_t arg1, uint32_t *out_ecx, uint32_t *out_edx);

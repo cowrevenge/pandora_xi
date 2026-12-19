@@ -3,7 +3,7 @@
 #include "DmsgText_CallFreeData_wrapper_10257de0.h"
 #include "operator_delete_10311bf0.h"
 
-void DmsgText_CallFreeData_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void DmsgText_CallFreeData_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

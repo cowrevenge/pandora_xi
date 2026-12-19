@@ -3,13 +3,14 @@
 #include "YmLfdElem_dtor_100548c0.h"
 #include "YmElem_dtor_10044970.h"
 
-void YmLfdElem_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
+void YmLfdElem_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -23,7 +24,7 @@ void YmLfdElem_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032b538u);
 ;
-    pnx_tail_10044970_100548c0((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0u)), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_pf), (uint32_t)(uintptr_t)(in_sf), (uint32_t)(uintptr_t)(in_zf), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(&pnx_callee_af), (uint32_t)(uintptr_t)(&pnx_callee_cf), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebp), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi), (uint32_t)(uintptr_t)(&pnx_callee_of), (uint32_t)(uintptr_t)(&pnx_callee_pf), (uint32_t)(uintptr_t)(&pnx_callee_sf), (uint32_t)(uintptr_t)(&pnx_callee_zf));
+    pnx_tail_10044970_100548c0((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0u)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_pf), (uint32_t)(uintptr_t)(in_sf), (uint32_t)(uintptr_t)(in_zf), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(&pnx_callee_af), (uint32_t)(uintptr_t)(&pnx_callee_cf), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebp), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi), (uint32_t)(uintptr_t)(&pnx_callee_of), (uint32_t)(uintptr_t)(&pnx_callee_pf), (uint32_t)(uintptr_t)(&pnx_callee_sf), (uint32_t)(uintptr_t)(&pnx_callee_zf));
     return;
       return;
 /* COW_LIFTED END */

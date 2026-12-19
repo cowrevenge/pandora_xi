@@ -3,9 +3,8 @@
 #include "free_filwbuf_10326275_10326275.h"
 #include "free_getbuf_10323b8a_10323b8a.h"
 
-uint32_t free_filwbuf_10326275(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t free_filwbuf_10326275(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,8 +46,8 @@ L_1032629b: ;
         eax = t2;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (free_getbuf_10323b8a(arg1, edx, edx, &pnx_callee_edx), 0u);
-        t3 = machine_edx;
+        (free_getbuf_10323b8a(arg1, edx, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_edx);
         ecx = arg1;
         edx = t3;
     }

@@ -5,10 +5,8 @@
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 #include "operator_delete_10311bf0.h"
 
-void TextInputFiles_ForwardOrExit_wrapper_a(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax)
+void TextInputFiles_ForwardOrExit_wrapper_a(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,18 +30,18 @@ uint32_t eax;
         eax = xi_ld32(self + (28));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = operator_delete(eax, in_eax);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = operator_delete(eax, (*out_eax));
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         eax = t1;
         ecx = t2;
         edx = t3;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = Allocator_Generic(0x880u, in_eax, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = Allocator_Generic(0x880u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     xi_st32(self + (28), (uint32_t)(t4));
-    TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), 0x5eu, t4, 0x880u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), 0x5eu, t4, 0x880u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return;
 }

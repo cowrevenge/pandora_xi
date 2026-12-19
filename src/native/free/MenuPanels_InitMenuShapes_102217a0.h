@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanels_InitMenuShapes(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi);
-extern void pnx_tail_1021ed30_102217a0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);
+void MenuPanels_InitMenuShapes(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx);
+extern void pnx_tail_1021ed30_102217a0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3);

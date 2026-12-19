@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10062fb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTaskSubB_vector_deleting_dtor_10062fb0.h"
+#include "ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b_10061380.h"
 
-void ActorColorDriveTaskSubB_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void ActorColorDriveTaskSubB_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,9 +47,9 @@ L_100614d5: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x10061380u)();
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = (ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(0u, XI_CAST(unsigned char *, esi - 0x88u), in_ebp, in_ebx, edi, edx, esi, in_ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         if (edi != 1u)
         {
             eax = t2;
@@ -59,7 +67,7 @@ L_100614d5: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)((uint32_t)(uintptr_t)(self - 0x38u));
-        t5 = machine_edx;
+        t5 = (*out_edx);
         edx = t5;
     }
     *out_edx = edx;
@@ -68,9 +76,9 @@ L_100614fc: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10061380u)();
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)((ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), in_ebp, in_ebx, edi, edx, esi, in_ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t8;
@@ -83,7 +91,7 @@ L_100614fc: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)((uint32_t)(uintptr_t)(self - 0x34u));
-        t9 = machine_edx;
+        t9 = (*out_edx);
         edx = t9;
     }
     *out_edx = edx;

@@ -3,7 +3,7 @@
 #include "VCalibrate2_fn_10181a80_10181a80.h"
 #include "zone_collision_get_bounds_10168f40.h"
 
-void VCalibrate2_fn_10181a80(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void VCalibrate2_fn_10181a80(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -11,7 +11,7 @@ void VCalibrate2_fn_10181a80(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (zone_collision_get_bounds(XI_CAST(unsigned char *, in_ecx), in_eax, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (zone_collision_get_bounds(XI_CAST(unsigned char *, (*out_ecx)), in_eax, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -3,7 +3,7 @@
 #include "FDtSendReportX_global_state_routine_10113c50.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FDtSendReportX_global_state_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FDtSendReportX_global_state_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,13 +20,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10113c59u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c59;
-    case 0x10113c5fu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c5f;
-    case 0x10113c73u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c73;
-    case 0x10113c7au: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c7a;
-    case 0x10113c82u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c82;
-    case 0x10113c8cu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c8c;
-    case 0x10113c95u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c95;
+    case 0x10113c59u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c59;
+    case 0x10113c5fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c5f;
+    case 0x10113c73u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c73;
+    case 0x10113c7au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c7a;
+    case 0x10113c82u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c82;
+    case 0x10113c8cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c8c;
+    case 0x10113c95u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10113c95;
     default: break;
     }
 E_10113c50:
@@ -41,7 +41,7 @@ E_10113c59:
         if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
         {
             eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -53,8 +53,8 @@ E_10113c5f:
             *out_edx = t1;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(arg4, t1, arg4);
-            t3 = in_ecx;
-            t4 = machine_edx;
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
             eax = t2;
             ecx = t3;
@@ -73,8 +73,8 @@ E_10113c82:
 E_10113c8c:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = operator_delete(arg1, machine_eax);
-            t6 = machine_edx;
+            t5 = operator_delete(arg1, (*out_eax));
+            t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }

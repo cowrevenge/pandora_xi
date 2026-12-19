@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkGift_CreateGiftMenber(uint32_t in_eax, uint32_t *out_eax);
+void CTkGift_CreateGiftMenber(uint32_t *out_eax);

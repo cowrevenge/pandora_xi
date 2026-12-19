@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a2920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMacroContainer_setBook_101a2920.h"
+#include "FsMacroContainer_setPage_101a2890.h"
 
 uint32_t FsMacroContainer_setBook(unsigned char *self, uint32_t arg1)
 {
@@ -26,7 +27,7 @@ L_101a2953: ;
     xi_st32(self + (7616), (uint32_t)(eax));
     t1 = xi_ld32(self + (7608));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101a2890u)(t1);
+    FsMacroContainer_setPage((unsigned char *)(uintptr_t)(uintptr_t)(self), t1);
     return xi_ld32(self + (7616));
 L_101a2941: ;
     if ((int32_t)arg1 >= 0)

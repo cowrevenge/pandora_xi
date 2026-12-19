@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_levmeri2_OnDestroy_step_free_buffers(unsigned char *self, uint32_t entry_edi, uint32_t entry_esi, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi);
+void menu_levmeri2_OnDestroy_step_free_buffers(unsigned char *self, uint32_t entry_edi, uint32_t entry_esi, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi);

@@ -6,10 +6,9 @@
 #include "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job_100fd3d0.h"
 #include "zone_is_monstrosity_lobby_10141b80.h"
 
-void menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(unsigned char *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,8 +33,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t1 = zone_is_monstrosity_lobby();
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if ((uint8_t)t1 != 0u)
         {
             eax = t1;
@@ -46,15 +45,15 @@ uint32_t eax;
             *out_edx = t5;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, 0u, eax, edi, 0u);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             if ((XI_GLOBAL(uint8_t, 0x1057825cu)) & 1u)
             {
                 edx = t7;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                t8 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-                t9 = in_ecx;
-                t10 = machine_edx;
+                t8 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t9 = (*out_ecx);
+                t10 = (*out_edx);
                 if (t8 != 0u)
                 {
                     eax = t8;

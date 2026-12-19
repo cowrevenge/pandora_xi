@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void RecvEquipClear(uint32_t in_edx, uint32_t *out_edx);
+void RecvEquipClear(uint32_t *out_edx);

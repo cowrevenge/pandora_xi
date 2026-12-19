@@ -5,7 +5,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndItem_Close_101f2600.h"
 
-void CTkEquip_CloseEquip(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkEquip_CloseEquip(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,10 +13,10 @@ void CTkEquip_CloseEquip(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YkWndItem_Close(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, in_edx, 0u, &pnx_callee_edx);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037656u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037912u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    YkWndItem_Close(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, 0u, &pnx_callee_edx);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037656u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037912u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

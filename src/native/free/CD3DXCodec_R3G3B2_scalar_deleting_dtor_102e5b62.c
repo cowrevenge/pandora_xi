@@ -4,7 +4,7 @@
 #include "CD3DXCodec_dtor_102e1799.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_R3G3B2_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CD3DXCodec_R3G3B2_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,7 +32,7 @@ uint32_t CD3DXCodec_R3G3B2_scalar_deleting_dtor(unsigned char *self, uint32_t ea
 
     /* call 0x102e5b7e
        No stack arguments.  The call site uses ecx as the object pointer. */
-    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
+    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* After the callee returns, esp is back to (uint32_t)(uintptr_t)(pnx_sp0 + (-4)). */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
@@ -53,7 +53,7 @@ uint32_t CD3DXCodec_R3G3B2_scalar_deleting_dtor(unsigned char *self, uint32_t ea
     /* pop esi */
     /* ret 4 */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    *out_edx = in_edx;   /* edx is whatever the last executed call left there */
+    *out_edx = (*out_edx);   /* edx is whatever the last executed call left there */
 
     return (uint32_t)(uintptr_t)(self);
     return 0u;

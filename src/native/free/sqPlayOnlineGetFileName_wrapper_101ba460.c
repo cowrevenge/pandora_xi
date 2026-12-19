@@ -3,9 +3,9 @@
 #include "sqPlayOnlineGetFileName_wrapper_101ba460.h"
 #include "sqPlayOnlineGetFileName_101ba390.h"
 
-uint32_t sqPlayOnlineGetFileName_wrapper(uint32_t arg0, uint32_t arg1, uint32_t ecx, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0xc, uint32_t *out_eax)
+uint32_t sqPlayOnlineGetFileName_wrapper(uint32_t arg0, uint32_t arg1, uint32_t ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0xc, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -28,8 +28,8 @@ if (arg0 != 0x18u)
     *out_eax = eax;
 
     /* push eax; call 0x101ba390 */
-    sqPlayOnlineGetFileName(0u, XI_CAST(unsigned char *, self), eax, eax, self, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    sqPlayOnlineGetFileName(0u, XI_CAST(unsigned char *, self), eax, in_edi, in_edx, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

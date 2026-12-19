@@ -3,7 +3,7 @@
 #include "XiPng_ctor_10253930.h"
 #include "XiPng_XiPng_clear_102539e0.h"
 
-void XiPng_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void XiPng_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

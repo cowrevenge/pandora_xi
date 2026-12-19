@@ -6,6 +6,7 @@
 
 void Gfx_SetGammaB(uint32_t arg1)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -27,7 +28,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
         t2 = xi_ld32(pnx_sp0 + (-4));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
-        (Gfx_SetGammaRGB(t2, t1, arg1, eax, 0u), 0u);
+        (Gfx_SetGammaRGB(t2, t1, arg1, eax, &pnx_callee_edx), 0u);
     }
     return;
 }

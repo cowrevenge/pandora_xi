@@ -3,9 +3,8 @@
 #include "XiDateTime_SetDayKeepTime_1018bff0.h"
 #include "Time_Normalize_1018bc40.h"
 
-uint32_t XiDateTime_SetDayKeepTime(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiDateTime_SetDayKeepTime(unsigned char *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,8 +19,8 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (uint32_t)(uintptr_t)((Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, 0u, 0u, &pnx_callee_edx), 0u));
-    t5 = in_edx;
+    t4 = (uint32_t)(uintptr_t)((Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;

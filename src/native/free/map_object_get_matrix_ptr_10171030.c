@@ -23,7 +23,7 @@ uint32_t eax;
 
     if ((int32_t)arg1 >= 4)
     {
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {

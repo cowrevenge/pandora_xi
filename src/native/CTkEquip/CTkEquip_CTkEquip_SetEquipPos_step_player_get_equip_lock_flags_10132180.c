@@ -3,7 +3,7 @@
 #include "CTkEquip_CTkEquip_SetEquipPos_step_player_get_equip_lock_flags_10132180.h"
 #include "menu_level_fn_100fd350_100fd350.h"
 
-void CTkEquip_CTkEquip_SetEquipPos_step_player_get_equip_lock_flags(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkEquip_CTkEquip_SetEquipPos_step_player_get_equip_lock_flags(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

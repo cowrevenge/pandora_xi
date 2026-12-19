@@ -14,7 +14,7 @@ uint32_t ecx;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10664530u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (TargetMenu_SetText_wrapper(XI_CAST(unsigned char *, ecx), 0x19u, 0u, 0u, &pnx_callee_edx), 0u);
+        (TargetMenu_SetText_wrapper(XI_CAST(unsigned char *, ecx), 0x19u, 0u, &pnx_callee_edx), 0u);
     }
     return;
 }

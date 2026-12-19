@@ -5,10 +5,10 @@
 #include "CTkInspect_item_row_is_valid_step_Set_a_10135400.h"
 #include "CTkInspect_item_row_is_valid_step_Set_b_10135300.h"
 
-uint32_t CTkInspect_CTkInspect_item_row_is_valid(struct CTkInspect *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t CTkInspect_CTkInspect_item_row_is_valid(struct CTkInspect *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,20 +30,20 @@ L_101354ed: ;
     return (uint32_t)(int16_t)arg2 - 2u & 0xffffff00u;
 L_10135502: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = CTkInspect_item_row_is_valid_step_Set(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), arg1, arg1, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = in_edx;
+    t1 = CTkInspect_item_row_is_valid_step_Set(XI_PTRP(unsigned char *, self), arg1, arg1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
 L_1013550b: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = CTkInspect_item_row_is_valid_step_Set_a(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), arg1, arg1, &pnx_callee_eax, &pnx_callee_edx);
-    t4 = in_edx;
+    t3 = CTkInspect_item_row_is_valid_step_Set_a(XI_PTRP(unsigned char *, self), arg1, arg1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     *out_edx = t4;
     return t3;
 L_10135514: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = CTkInspect_item_row_is_valid_step_Set_b(0u, XI_PTRP(unsigned char *, self), arg1, in_eax, (uint32_t)(uintptr_t)(self), arg1, in_esi, arg1, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
-    t6 = in_edx;
+    t5 = CTkInspect_item_row_is_valid_step_Set_b(0u, XI_PTRP(unsigned char *, self), arg1, arg1, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = (*out_edx);
     *out_edx = t6;
     return t5;
     return 0u;

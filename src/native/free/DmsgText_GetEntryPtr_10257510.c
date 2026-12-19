@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_GetEntryPtr_10257510.h"
 
-uint32_t DmsgText_GetEntryPtr(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t DmsgText_GetEntryPtr(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
@@ -10,13 +10,13 @@ uint32_t eax;
     switch (pnx_entry)
     {
     case 0x10257518u: eax = in_eax; goto E_10257518;
-    case 0x1025751bu: eax = in_eax; edx = in_edx; goto E_1025751b;
-    case 0x10257528u: eax = in_eax; edx = in_edx; goto E_10257528;
-    case 0x1025752bu: edx = in_edx; goto E_1025752b;
-    case 0x10257533u: eax = in_eax; edx = in_edx; goto E_10257533;
-    case 0x10257536u: edx = in_edx; goto E_10257536;
-    case 0x10257542u: eax = in_eax; edx = in_edx; goto E_10257542;
-    case 0x10257545u: eax = in_eax; edx = in_edx; goto E_10257545;
+    case 0x1025751bu: eax = in_eax; edx = (*out_edx); goto E_1025751b;
+    case 0x10257528u: eax = in_eax; edx = (*out_edx); goto E_10257528;
+    case 0x1025752bu: edx = (*out_edx); goto E_1025752b;
+    case 0x10257533u: eax = in_eax; edx = (*out_edx); goto E_10257533;
+    case 0x10257536u: edx = (*out_edx); goto E_10257536;
+    case 0x10257542u: eax = in_eax; edx = (*out_edx); goto E_10257542;
+    case 0x10257545u: eax = in_eax; edx = (*out_edx); goto E_10257545;
     default: break;
     }
 E_10257510:

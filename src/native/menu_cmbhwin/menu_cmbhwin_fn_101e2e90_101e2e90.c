@@ -9,11 +9,9 @@
 #include "menu_tskill2_fn_101e0d90_101e0d90.h"
 #include "synth_history_get_entry_101e1b10.h"
 
-void menu_cmbhwin_fn_101e2e90(struct menu_cmbhwin *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+void menu_cmbhwin_fn_101e2e90(struct menu_cmbhwin *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -53,9 +51,9 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, arg1), eax, arg1, edx, &pnx_callee_ecx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, arg1), eax, arg1, edx, (uint32_t *)(uintptr_t)(out_ecx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)arg2 == 0u)
     {
         eax = t1;
@@ -72,11 +70,11 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
         t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x1edu);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         *out_edx = t5;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
         t6 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
@@ -100,8 +98,8 @@ uint32_t eax;
                         *out_edi = (uint32_t)(uintptr_t)(self);
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        t9 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), t8, 0u, 0u, 0u, eax, machine_edx, &pnx_callee_eax), 0u);
-                        t10 = machine_edx;
+                        t9 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), t8, 0u, 0u, 0u, eax, (*out_edx), &pnx_callee_eax), 0u);
+                        t10 = (*out_edx);
                         eax = t9;
                         edx = t10;
                     }
@@ -118,7 +116,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         t11 = (synth_history_get_entry(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106634b8u))), 0u, esi, &pnx_callee_eax), 0u);
-        t12 = machine_edx;
+        t12 = (*out_edx);
         if (t11 == 0u)
         {
             eax = t11;
@@ -133,13 +131,13 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t13 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step(XI_CAST(unsigned char *, eax), 0x106634d4u, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
-            t14 = machine_edx;
+            t13 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step(XI_CAST(unsigned char *, eax), 0x106634d4u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t14 = (*out_edx);
             *out_edx = t14;
             t15 = (XI_GLOBAL(uint32_t, 0x106634acu));
             t16 = (menu_tskill2_fn_101e06c0(t15), 0u);
-            t17 = in_ecx;
-            t18 = machine_edx;
+            t17 = (*out_ecx);
+            t18 = (*out_edx);
             eax = t16;
             ecx = t17;
             edx = t18;
@@ -162,8 +160,8 @@ L_101e2f3d: ;
                 t22 = (XI_GLOBAL(uint32_t, 0x106634acu));
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 t23 = (menu_tskill2_fn_101e0d90(XI_CAST(struct menu_tskill2 *, t22), t21, t20, eax, t19), 0u);
-                t24 = in_ecx;
-                t25 = machine_edx;
+                t24 = (*out_ecx);
+                t25 = (*out_edx);
                 eax = t23;
                 ecx = t24;
                 edx = t25;

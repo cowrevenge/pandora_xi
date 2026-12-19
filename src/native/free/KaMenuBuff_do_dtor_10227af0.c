@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227af0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuBuff_do_dtor_10227af0.h"
+#include "KaListBox_dtor_102270b0.h"
 #include "KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper_102270e0.h"
 #include "KaMenuBuff_LBoxOnDrawCalc_get_member_helper_10227110.h"
+#include "MenuPanels_do_dtor_102272b0.h"
 
-uint32_t KaMenuBuff_do_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KaMenuBuff_do_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -48,8 +50,8 @@ L_10227b1d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
     t1 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)t1 >= 0)
     {
         eax = t1;
@@ -90,8 +92,8 @@ L_10227b2f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t4 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == arg1)
     {
         edx = t6;
@@ -106,8 +108,8 @@ L_10227b43: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t7 = (uint32_t)(uintptr_t)((KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uint32_t *)(uintptr_t)(uintptr_t)(esi * 0x10u + (uint32_t)(uintptr_t)(self) + 0x68u), &pnx_callee_eax), 0u));
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 != 0u)
     {
         eax = t7;
@@ -122,9 +124,9 @@ L_10227b43: ;
     *out_edx = edx;
     t10 = (XI_GLOBAL(uint32_t, 0x106671b4u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102272b0u)(ecx, arg1);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t11 = MenuPanels_do_dtor(XI_CAST(unsigned char *, t10), ecx, arg1, 0u, ebx, 0u, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((int32_t)t11 > 0)
     {
         eax = t11;
@@ -148,13 +150,13 @@ L_10227b6a: ;
     goto L_10227b72;
 L_10227b96: ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(void))(uintptr_t)0x102270b0u)();
+    (KaListBox_dtor((uint32_t)(uintptr_t)(eax * 0x10u + self + 0x68u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return loc_4;
 L_10227bae: ;
     t14 = (uint32_t)(uintptr_t)(ebx * 0x10u + (uint32_t)(uintptr_t)(self) + 0x68u);
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102272b0u)(t14, arg1);
+    t15 = MenuPanels_do_dtor(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671b4u))), t14, arg1, 0u, ebx, 0u, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     if ((int32_t)t15 <= 0) goto L_10227be2;
     xi_st8(XI_PTRP(unsigned char *, ebx + (uint32_t)(uintptr_t)(self) + 0x268u), (uint8_t)(1u));
     return ebx;

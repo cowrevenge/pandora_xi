@@ -3,7 +3,7 @@
 #include "menu_abisortw_fn_10225370_10225370.h"
 #include "menu_abisortw_fn_10225330_10225330.h"
 
-void menu_abisortw_fn_10225370(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void menu_abisortw_fn_10225370(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -13,7 +13,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = menu_abisortw_fn_10225330();
-    t2 = machine_edx;
+    t2 = (*out_edx);
     eax = t1;
     ecx = 0u;
     edx = t2;

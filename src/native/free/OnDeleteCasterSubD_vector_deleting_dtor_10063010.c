@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnDeleteCasterSubD_vector_deleting_dtor_10063010.h"
+#include "free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0_100622c0.h"
 
-uint32_t OnDeleteCasterSubD_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t in_edx, uint32_t saved_edx)
+uint32_t OnDeleteCasterSubD_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t in_ebx, uint32_t in_fswx, uint32_t saved_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     uint32_t esi = 0u;
 esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
     uint8_t bl = (uint8_t)(flag & 0xFF);
@@ -74,10 +78,10 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             // 100623d7: mov ecx, esi
             // 100623d9: call 0x100622c0
             // edx is not set. It retains its value from before the loop or previous calls.
-            // We must preserve in_edx across calls if the callee doesn't change it? 
-            // Actually, cow_fastcall will handle register passing. We need to pass current in_edx as the second reg arg.
+            // We must preserve (*out_edx) across calls if the callee doesn't change it? 
+            // Actually, cow_fastcall will handle register passing. We need to pass current (*out_edx) as the second reg arg.
             
-            ((uint32_t (*)(void))(uintptr_t)0x100622c0u)();
+            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, call_arg), in_ebx, edi, saved_edx, esi, in_fswx, edi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             
             loop_count--;
             if (loop_count == 0) break;
@@ -139,7 +143,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         {
             current_esi -= 0x78u;
             
-            ((uint32_t (*)(void))(uintptr_t)0x100622c0u)();
+            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, current_esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             
             count--;
         }
@@ -179,7 +183,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             // Here we are passing a value (ebp) as an argument.
             // If we use cow_cdecl, it will push ebp onto the stack and call.
             
-            uint32_t saved_edx = in_edx; // Preserve edx? The call might clobber it.
+            uint32_t saved_edx = (*out_edx); // Preserve edx? The call might clobber it.
                                          // Original code doesn't save/restore edx around this call explicitly in registers, 
                                          // but since we are simulating, we just let the callee do what it wants.
                                          // However, we need to ensure we don't lose track of our own state if needed.
@@ -196,7 +200,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         // mov ecx, esi
         // call 0x100622c0
         
-        ((uint32_t (*)(void))(uintptr_t)0x100622c0u)();
+        (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         
         if ((bl & 1) != 0)
         {

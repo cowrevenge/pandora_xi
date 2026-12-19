@@ -11,6 +11,6 @@ const uint32_t p = xi_ld32(self + (2288));
     {
         return 0u;
     }
-    return (FDtHist_CurNode(XI_CAST(uint32_t *, p), 0u, &pnx_callee_eax), 0u);
+    return (FDtHist_CurNode(XI_CAST(uint32_t *, p), &pnx_callee_eax), 0u);
     return 0u;
 }

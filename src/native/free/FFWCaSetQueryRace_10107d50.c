@@ -3,7 +3,7 @@
 #include "FFWCaSetQueryRace_10107d50.h"
 #include "FFWCaSetQueryRace_inner_step_10107d90.h"
 
-uint32_t FFWCaSetQueryRace(uint32_t param1, uint32_t param2, uint32_t sp0, uint32_t call_eax, uint32_t ebx, uint32_t saved_ebx, uint32_t *out_ebx)
+uint32_t FFWCaSetQueryRace(uint32_t param1, uint32_t param2, uint32_t call_eax, uint32_t ebx, uint32_t saved_ebx, uint32_t *out_ebx)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);

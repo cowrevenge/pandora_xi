@@ -5,9 +5,8 @@
 #include "call_timeSetEvent_10266b20.h"
 #include "free_alldiv_10316840_10316840.h"
 
-uint32_t CBaseRenderer_schedule_end_of_stream_timer(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseRenderer_schedule_end_of_stream_timer(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -59,8 +58,8 @@ uint32_t eax;
     eax = xi_ld32(self + (24));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_edx));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
 L_1025f42b: ;
@@ -75,7 +74,7 @@ L_1025f42b: ;
     t6 = xi_ld32(self + (32));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (12))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x2710u));
     t8 = t3 + t4 + (t5 + t6 < t5) - xi_ld32(pnx_sp0 + (-4)) - (t5 + t6 < xi_ld32(pnx_sp0 + (-8)));
@@ -87,9 +86,9 @@ L_1025f42b: ;
     *out_edx = t7;
     t10 = xi_ld32(pnx_sp0 + (-4));
     t11 = xi_ld32(pnx_sp0 + (-8));
-    t12 = free_alldiv_10316840(t9, t8, 0x2710u, 0u, &pnx_callee_edx);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t12 = free_alldiv_10316840(t9, t8, 0x2710u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if ((int32_t)t12 >= 50)
     {
         eax = t12;
@@ -101,8 +100,8 @@ L_1025f42b: ;
     edx = t14;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t15 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_edx));
-    t16 = machine_edx;
+    t15 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t16 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t16;
     return t15;
@@ -116,7 +115,7 @@ L_1025f47b: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t17 = (uint32_t)(uintptr_t)((call_timeSetEvent(0u, eax, 0xau, 0x1025f380u, (uint32_t)(uintptr_t)(self), 0u), 0u));
-    t18 = machine_edx;
+    t18 = (*out_edx);
     xi_st32(self + (192), (uint32_t)(t17));
     if (t17 != 0u)
     {
@@ -127,8 +126,8 @@ L_1025f47b: ;
     edx = t18;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t19 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_edx));
-    t20 = machine_edx;
+    t19 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t20 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t20;
     return t19;

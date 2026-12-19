@@ -5,7 +5,7 @@
 #include "sqmoFrameChannel_GetFramePtr_102943d0.h"
 #include "sqmoKeyChannel_Sample_10292dd0.h"
 
-void sqmoChannelMotion_Dispatch(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void sqmoChannelMotion_Dispatch(uint32_t *param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -23,15 +23,15 @@ void sqmoChannelMotion_Dispatch(uint32_t *param_1, uint32_t param_2, uint32_t in
     uint32_t uVar2;
     piVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 40u)));
       if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0x50001) {
-        uVar2 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, piVar1), param_2, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+        uVar2 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, piVar1), param_2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         *out_eax = (uint32_t)(uVar2); return;
       }
       if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0x50003) {
-        uVar2 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, 0u), in_ecx, piVar1, param_2, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, piVar1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        uVar2 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), piVar1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, piVar1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(uVar2); return;
       }
-      sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103bbb20u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(272316316u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103bbb20u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

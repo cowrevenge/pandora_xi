@@ -6,11 +6,9 @@
 #include "CTkMenuMng_fn_10126510_10126510.h"
 #include "CTkMenuMng_fn_10126550_10126550.h"
 
-void CTkMenuCtrlData_SetCursolShape(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkMenuCtrlData_SetCursolShape(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
@@ -32,7 +30,7 @@ uint32_t ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
     if (t1 == 0u)
     {
@@ -45,7 +43,7 @@ L_1011ab04: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t3 = CTkMenuMng_fn_10126550((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3) + (0)) == 2u)
     {
         ecx = t3;
@@ -62,9 +60,9 @@ L_1011ab27: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = (CTkMenuCursol_set_shape(XI_CAST(uint32_t *, ecx), arg1, arg2, arg3), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
-    (CTkDrawCtrlCursol_ShapeCalc(XI_CAST(unsigned char *, t6), t5, t6, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
+    (CTkDrawCtrlCursol_ShapeCalc(XI_CAST(unsigned char *, t6), t5, t6, (*out_edx), (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_1011ab40: ;
     return;
 }

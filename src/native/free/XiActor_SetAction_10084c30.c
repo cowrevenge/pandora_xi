@@ -6,10 +6,9 @@
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-uint32_t XiActor_SetAction(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiActor_SetAction(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -38,7 +37,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (476))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))));
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
     {
@@ -53,8 +52,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), edx, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         eax = t4;
@@ -74,7 +73,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     t8 = (CMoResource_FindInScope(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), t7, 7u, arg1), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (0))));
     if (xi_ld32(XI_PTR(unsigned char *, t8) + (0)) == 0u)
     {
@@ -93,11 +92,11 @@ uint32_t eax;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
     t10 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     *out_edx = t11;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    t12 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, t10), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t10, machine_edx, &pnx_callee_eax, &pnx_callee_edx));
-    t13 = machine_edx;
+    t12 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, t10), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t10, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t13 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t13;
     return (t12 & 0xffffff00u) | 1u;

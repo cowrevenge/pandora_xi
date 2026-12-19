@@ -4,13 +4,13 @@
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
 #include "FsConfig_setConfigValue_10193830.h"
 #include "player_can_use_item_gate_10097d50.h"
+#include "send_0x053_lockstyle_b_100e5520.h"
 #include "style_lock_cooldown_elapsed_101a7d00.h"
 
-uint32_t lockstyle_send_or_error(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t lockstyle_send_or_error(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,8 +36,8 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = player_can_use_item_gate();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         ecx = t2;
@@ -51,8 +51,8 @@ L_101a7fdc: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t4 = style_lock_cooldown_elapsed();
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {
         ecx = t5;
@@ -61,15 +61,15 @@ L_101a7fdc: ;
     }
     edx = t6;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x22u, eax, (XI_GLOBAL(uint32_t, 0x10578158u)), in_edi, edx, in_esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t7 = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x22u, eax, (XI_GLOBAL(uint32_t, 0x10578158u)), in_edi, edx, in_esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return (t7 & 0xffffff00u) | 1u;
 L_101a7ff5: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e5520u)(4u, arg1);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = send_0x053_lockstyle_b(XI_CAST(unsigned char *, 4u), arg1, arg1, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((uint8_t)t8 == 0u)
     {
         eax = t8;
@@ -86,11 +86,11 @@ L_101a7ff5: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t11 = ((uint32_t (*)(void))(uintptr_t)0x100dc120u)();
-        t12 = in_ecx;
-        t13 = machine_edx;
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106627e4u) = (uint32_t)(t11);
 ;
-        t14 = (FsConfig_setConfigValue(0xbfu, 1u, t11, in_ecx, machine_edx, &pnx_callee_eax), 0u);
+        t14 = (FsConfig_setConfigValue(0xbfu, 1u, t11, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
         eax = t14;
     }
     return (eax & 0xffffff00u) | (uint8_t)ebx;

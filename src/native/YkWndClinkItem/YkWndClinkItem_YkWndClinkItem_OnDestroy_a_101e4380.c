@@ -5,9 +5,8 @@
 #include "YkWndClinkItem_CloseClinkItem_101e4570.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndClinkItem_YkWndClinkItem_OnDestroy_a(uint32_t pnx_entry, struct YkWndClinkItem *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndClinkItem_YkWndClinkItem_OnDestroy_a(uint32_t pnx_entry, struct YkWndClinkItem *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,12 +27,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101e43a5u: eax = in_eax; self = XI_CAST(struct YkWndClinkItem *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43a5;
-    case 0x101e43acu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43ac;
-    case 0x101e43c2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43c2;
-    case 0x101e43ceu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43ce;
-    case 0x101e43d5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43d5;
-    case 0x101e43e1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43e1;
+    case 0x101e43a5u: eax = (*out_eax); self = XI_CAST(struct YkWndClinkItem *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43a5;
+    case 0x101e43acu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43ac;
+    case 0x101e43c2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43c2;
+    case 0x101e43ceu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43ce;
+    case 0x101e43d5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43d5;
+    case 0x101e43e1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndClinkItem *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101e43e1;
     default: break;
     }
 E_101e4380:
@@ -58,16 +57,16 @@ E_101e43a5:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self), 0u, 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
 E_101e43ac:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f330u, edx, 0u, &pnx_callee_edx), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f330u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((self->field_0x70) == 0u)
     {
         ecx = t3;
@@ -80,9 +79,9 @@ E_101e43ac:
         edx = t4;
 E_101e43c2:
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        operator_delete(eax, in_eax);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        operator_delete(eax, (*out_eax));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         self->field_0x70 = (uint32_t)(0u);
 ;
         ecx = t5;
@@ -99,8 +98,8 @@ E_101e43ce:
 E_101e43d5:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t7 = operator_delete(eax, in_eax);
-        t8 = machine_edx;
+        t7 = operator_delete(eax, (*out_eax));
+        t8 = (*out_edx);
         self->field_0x74 = (uint32_t)(0u);
 ;
         eax = t7;
@@ -110,8 +109,8 @@ E_101e43e1:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = (YkWndClinkItem_CloseClinkItem(XI_PTRP(unsigned char *, self), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t10 = machine_edx;
+    t9 = (YkWndClinkItem_CloseClinkItem(XI_PTRP(unsigned char *, self), edx, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t10 = (*out_edx);
     self->field_0x65 = (uint8_t)(0u);
 ;
     *out_ebx = in_ebx;

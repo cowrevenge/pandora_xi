@@ -3,11 +3,10 @@
 #include "send_0x11A_wrapper_100996e0.h"
 #include "send_0x11A_100fd620.h"
 
-uint32_t send_0x11A_wrapper(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t send_0x11A_wrapper(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -15,8 +14,8 @@ uint32_t eax;
     uint32_t t3;
 
     *out_edx = in_edx;
-    t1 = send_0x11A(XI_CAST(unsigned char *, in_ecx), 0u, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = send_0x11A(XI_CAST(unsigned char *, in_ecx), edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

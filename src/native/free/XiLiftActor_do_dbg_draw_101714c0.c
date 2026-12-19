@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101714c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiLiftActor_do_dbg_draw_101714c0.h"
+#include "dbg_draw_1016c060.h"
 
 void XiLiftActor_do_dbg_draw(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
@@ -72,7 +73,7 @@ double d10;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (-208), xi_ld32(pnx_sp0 + (-144)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1016c060u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)));
+    (dbg_draw((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), pnx_st, pnx_top, 0u), 0u);
     t4 = xi_ld32(XI_PTRP(unsigned char *, arg1 * 0xcu + (uint32_t)(uintptr_t)(self) + 0x38u));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
@@ -99,7 +100,7 @@ double d10;
     d8 = (double)(float)xi_fr(pnx_fcw, cos(cow_bits2f(t4)));
     xi_stf32(pnx_sp0 + (-88), (float)((float)d8));
     xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-156)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1016c060u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)));
+    (dbg_draw((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), pnx_st, pnx_top, 0u), 0u);
     d9 = (double)(float)(double)xi_ldf32(XI_PTRP(unsigned char *, arg1 * 0xcu + (uint32_t)(uintptr_t)(self) + 0x3cu));
     xi_stf32(pnx_sp0 + (-132), (float)((float)d9));
     xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
@@ -126,7 +127,7 @@ double d10;
     d13 = (double)(float)xi_fr(pnx_fcw, cos((double)xi_ldf32(XI_PTRP(unsigned char *, arg1 * 0xcu + (uint32_t)(uintptr_t)(self) + 0x3cu))));
     xi_stf32(pnx_sp0 + (-88), (float)((float)d13));
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-168)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1016c060u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)));
+    (dbg_draw((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), pnx_st, pnx_top, 0u), 0u);
     t14 = xi_ld32(XI_PTRP(unsigned char *, arg1 * 0xcu + (uint32_t)(uintptr_t)(self) + 0x40u));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
@@ -153,7 +154,7 @@ double d10;
     d18 = (double)(float)xi_fr(pnx_fcw, cos(cow_bits2f(t14)));
     xi_stf32(pnx_sp0 + (-108), (float)((float)d18));
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-180)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1016c060u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)));
+    (dbg_draw((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), pnx_st, pnx_top, 0u), 0u);
     t19 = xi_ld32(XI_PTRP(unsigned char *, arg1 * 0xcu + (uint32_t)(uintptr_t)(self) + 8u));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t19));
     t20 = xi_ld32(XI_PTRP(unsigned char *, arg1 * 0xcu + (uint32_t)(uintptr_t)(self) + 0xcu));
@@ -178,6 +179,6 @@ double d10;
     t22 = (uint32_t)(uintptr_t)(arg1 * 0x40u + (uint32_t)(uintptr_t)(self) + 0x98u);
     xi_st32(pnx_sp0 + (-204), (uint32_t)(t22));
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-192)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1016c060u)(t22, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)));
+    (dbg_draw(t22, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), pnx_st, pnx_top, 0u), 0u);
     return;
 }

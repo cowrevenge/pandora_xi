@@ -4,10 +4,8 @@
 #include "free_freeptd_1031a0b4_1031a0b4.h"
 #include "free_getptd_1031a04d_1031a04d.h"
 
-void free_endthread_10315141(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void free_endthread_10315141(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -31,14 +29,14 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1031514au: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = machine_esi; goto E_1031514a;
-    case 0x1031514cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_1031514c;
-    case 0x10315152u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315152;
-    case 0x10315158u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315158;
-    case 0x10315160u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315160;
-    case 0x10315168u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315168;
-    case 0x1031516fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1031516f;
-    case 0x10315175u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315175;
+    case 0x1031514au: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = machine_esi; goto E_1031514a;
+    case 0x1031514cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_1031514c;
+    case 0x10315152u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10315152;
+    case 0x10315158u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10315158;
+    case 0x10315160u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10315160;
+    case 0x10315168u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10315168;
+    case 0x1031516fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1031516f;
+    case 0x10315175u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10315175;
     default: break;
     }
 E_10315141:
@@ -55,9 +53,10 @@ E_1031514a:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (0)));
+
     t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self)));
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         eax = t1;
         ecx = t2;
         edx = t3;
@@ -67,9 +66,9 @@ E_1031514c:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-    t4 = free_getptd_1031a04d(XI_CAST(unsigned char *, ecx), eax, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = free_getptd_1031a04d(XI_CAST(unsigned char *, ecx), eax, ecx, 0u, edx, esi, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
@@ -102,8 +101,8 @@ E_10315168:
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
         t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)))(eax);   /* kernel32.dll!CloseHandle */
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         eax = t7;
         ecx = t8;
         edx = t9;
@@ -113,8 +112,8 @@ E_1031516f:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t10 = (free_freeptd_1031a0b4(XI_CAST(unsigned char *, ecx), esi, in_eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t11 = machine_edx;
+    t10 = (free_freeptd_1031a0b4(XI_CAST(unsigned char *, ecx), esi, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     eax = t10;
     edx = t11;
 E_10315175:

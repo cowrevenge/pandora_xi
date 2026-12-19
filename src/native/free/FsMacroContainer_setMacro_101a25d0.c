@@ -4,7 +4,7 @@
 #include "FsMacro_setLine_101a18a0.h"
 #include "FsMacro_setName_101a1940.h"
 
-void FsMacroContainer_setMacro(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_edx)
+void FsMacroContainer_setMacro(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -22,7 +22,7 @@ void FsMacroContainer_setMacro(uint32_t param_1, uint32_t param_2, uint32_t para
           if (xi_ld8(XI_PTR(unsigned char *, param_3) + (0)) == '\0') {
             return;
           }
-          iVar2 = FsMacro_setLine(XI_CAST(unsigned char *, param_1), iVar1, param_3, 0u, param_2, in_edx, &pnx_callee_edx);
+          iVar2 = FsMacro_setLine(XI_CAST(unsigned char *, param_1), iVar1, param_3, 0u, param_2, (*out_edx), &pnx_callee_edx);
           if (iVar2 < 0) {
             return;
           }

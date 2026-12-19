@@ -1,14 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002d8e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_fn_1002d8e0_1002d8e0.h"
+#include "YmScheduler_fn_1002d8f0_1002d8f0.h"
 
-void YmScheduler_fn_1002d8e0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YmScheduler_fn_1002d8e0(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x1002d8f0u)();
+    (YmScheduler_fn_1002d8f0(0u, XI_CAST(struct YmScheduler *, 0u), (*out_ecx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

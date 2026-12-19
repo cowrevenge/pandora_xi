@@ -3,7 +3,7 @@
 #include "YmScheduler_fn_10071aa0_10071aa0.h"
 #include "YmScheduler_dtor_10071de0.h"
 
-uint32_t YmScheduler_fn_10071aa0(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_ecx, uint32_t in_esi, uint32_t result, uint32_t arg_0x4, uint32_t *out_esi)
+uint32_t YmScheduler_fn_10071aa0(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_esi, uint32_t result, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
@@ -14,10 +14,10 @@ uint32_t YmScheduler_fn_10071aa0(uint32_t eax, uint32_t ecx, uint32_t edx, uint3
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
     /* mov esi, ecx */
-    *out_esi = in_ecx;
+    *out_esi = (*out_ecx);
 
     /* call 0x10071de0 */
-    (YmScheduler_dtor(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    (YmScheduler_dtor(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
     /* test byte ptr [esp + 8], 1 */

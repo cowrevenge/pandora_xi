@@ -3,14 +3,16 @@
 #include "call_XiInfoRead_stub_a_102536c0.h"
 #include "XiInfoRead_102532c0.h"
 
-void call_XiInfoRead_stub_a(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void call_XiInfoRead_stub_a(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiInfoRead(2u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    (XiInfoRead(2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

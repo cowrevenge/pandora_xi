@@ -6,11 +6,10 @@
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-uint32_t CTkDelivery_CTkDelivery_CanEnterDeliveryBox(struct CTkDelivery *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CTkDelivery_CTkDelivery_CanEnterDeliveryBox(struct CTkDelivery *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,9 +26,9 @@ uint32_t eax;
     uint32_t t7;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0x20000u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0x20000u, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -47,8 +46,8 @@ uint32_t eax;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (196)) != 0u) goto L_1012f183;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_PTRP(uint32_t *, self), eax, &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    t4 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
+    t5 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {
         eax = t4;
@@ -81,7 +80,7 @@ L_1012f168: ;
         goto L_1012f198;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x51u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x51u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x51u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x51u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return t6 & 0xffffff00u;
 L_1012f183: ;
     if ((uint8_t)arg1 == 0u)
@@ -91,7 +90,7 @@ L_1012f183: ;
     else
     {
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t7 = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 3u, eax, (XI_GLOBAL(uint32_t, 0x10578158u)), in_edi, edx, in_esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        t7 = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 3u, eax, (XI_GLOBAL(uint32_t, 0x10578158u)), in_edi, edx, in_esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         eax = t7;
     }
 L_1012f198: ;

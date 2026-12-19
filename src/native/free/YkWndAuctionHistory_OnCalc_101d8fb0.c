@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d8fb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndAuctionHistory_OnCalc_101d8fb0.h"
+#include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
+#include "CTkItemInfo_Open_1013e3b0.h"
 
-void YkWndAuctionHistory_OnCalc(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkWndAuctionHistory_OnCalc(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,8 +29,8 @@ uint32_t eax;
         eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))) + (8));
         ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e3b0u)(0u, 1u, 0u, 0u);
-        t2 = machine_edx;
+        t1 = (CTkItemInfo_Open(XI_CAST(unsigned char *, ecx), 0u, 1u, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         eax = t1;
         ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
         edx = t2;
@@ -42,8 +45,8 @@ uint32_t eax;
         t3 = (eax & 0xffff0000u) | xi_ld16(self + (2200));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e260u)(t3, 0u, 0u, 0u);
-        t5 = machine_edx;
+        t4 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, ecx), t3, 0u, 0u, 0u, t3, (*out_edx), &pnx_callee_eax), 0u);
+        t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }

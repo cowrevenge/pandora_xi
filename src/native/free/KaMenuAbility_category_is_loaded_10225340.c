@@ -3,7 +3,7 @@
 #include "KaMenuAbility_category_is_loaded_10225340.h"
 #include "menu_abisortw_fn_10225330_10225330.h"
 
-void KaMenuAbility_category_is_loaded(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void KaMenuAbility_category_is_loaded(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,10 +14,10 @@ void KaMenuAbility_category_is_loaded(uint32_t in_eax, uint32_t in_ecx, uint32_t
       iVar2 = 0;
       do {
         if (xi_ld32(XI_PTR(unsigned char *, 0x10667034u + 4u * (uint32_t)(iVar2 * 2))) == cVar1) {
-          *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10667035u + 4u * (uint32_t)(iVar2 * 2)))) & 0xffu)); return;
+          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10667035u + 4u * (uint32_t)(iVar2 * 2)))) & 0xffu)); return;
         }
         iVar2 = iVar2 + 1;
       } while (iVar2 < 8);
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
 /* COW_LIFTED END */
 }

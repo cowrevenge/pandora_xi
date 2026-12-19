@@ -8,6 +8,7 @@ if ((self->m_inputOn) == 0u)
     {
         return 0u;
     }
+
     return (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_currentContext)));
     return 0u;
 }

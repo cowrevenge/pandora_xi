@@ -7,9 +7,9 @@
 #include "CYyModel_Destructor_shared_step_a_100252f0.h"
 #include "CYyModel_Destructor_shared_step_b_1001d1f0.h"
 
-void CYyModel_Destructor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CYyModel_Destructor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,7 +43,7 @@ uint32_t eax;
         t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))))(ecx, 1u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         xi_st32(self + (68), (uint32_t)(0u));
         eax = t3;
         edx = t4;
@@ -52,16 +52,16 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t5 = (uint32_t)(uintptr_t)((CYyModel_Destructor_reset_member_helper_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x9cu)), 0u));
-    t6 = machine_edx;
-    t7 = (uint32_t)(uintptr_t)((CYyModel_Destructor_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u)), 0u));
-    t8 = machine_edx;
+    t6 = (*out_edx);
+    t7 = (uint32_t)(uintptr_t)((CYyModel_Destructor_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), &pnx_callee_ecx), 0u));
+    t8 = (*out_edx);
     *out_edx = t8;
     t9 = (uint32_t)(uintptr_t)((CYyModel_Destructor_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8cu)), 0u));
-    t10 = machine_edx;
-    t11 = (uint32_t)(uintptr_t)((CYyModel_Destructor_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u), t10, t10, &pnx_callee_edx), 0u));
-    t12 = machine_edx;
+    t10 = (*out_edx);
+    t11 = (uint32_t)(uintptr_t)((CYyModel_Destructor_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u), t10, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t12;
-    CYyModel_Destructor_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x48u), (uint32_t)(uintptr_t)(self + 0x48u)); return;
+    CYyModel_Destructor_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x48u), &pnx_callee_ecx); return;
     return;
 }

@@ -4,7 +4,7 @@
 #include "CD3DXCodec_dtor_102e1799.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_A4R4G4B4_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t CD3DXCodec_A4R4G4B4_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -14,7 +14,7 @@ uint32_t CD3DXCodec_A4R4G4B4_scalar_deleting_dtor(unsigned char *self, uint32_t 
        102e5b28: call 0x102e5b41
        The call site passes ecx = (uint32_t)(uintptr_t)(self).  The callee is described as __fastcall,
        so use cow_fastcall and preserve the incoming edx for the callee. */
-    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, in_edx), 0u);
+    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* 102e5b2d: test byte ptr [esp + 8], 1
        102e5b32: je 0x102e5b3b
@@ -36,7 +36,7 @@ uint32_t CD3DXCodec_A4R4G4B4_scalar_deleting_dtor(unsigned char *self, uint32_t 
        102e5b3d: pop esi
        102e5b3e: ret 4
        eax is returned as self.  edx is whatever the last executed call left in
-       in_edx, which matches the original. */
+       (*out_edx), which matches the original. */
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

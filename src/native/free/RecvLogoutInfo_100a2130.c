@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvLogoutInfo_100a2130.h"
 
-uint32_t RecvLogoutInfo(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t RecvLogoutInfo(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,10 +15,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100a2139u: eax = machine_eax; in_edx = machine_edx; goto E_100a2139;
-    case 0x100a213cu: eax = machine_eax; in_edx = machine_edx; goto E_100a213c;
-    case 0x100a2145u: eax = machine_eax; in_edx = machine_edx; goto E_100a2145;
-    case 0x100a2152u: eax = machine_eax; edx = machine_edx; goto E_100a2152;
+    case 0x100a2139u: eax = (*out_eax); in_edx = (*out_edx); goto E_100a2139;
+    case 0x100a213cu: eax = (*out_eax); in_edx = (*out_edx); goto E_100a213c;
+    case 0x100a2145u: eax = (*out_eax); in_edx = (*out_edx); goto E_100a2145;
+    case 0x100a2152u: eax = (*out_eax); edx = (*out_edx); goto E_100a2152;
     default: break;
     }
 E_100a2130:
@@ -42,7 +42,7 @@ E_100a2145:
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(arg3, t1);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }

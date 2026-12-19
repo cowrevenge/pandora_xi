@@ -5,9 +5,8 @@
 #include "DmsgText_AppendNode_1025a880.h"
 #include "DmsgText_HasNoHead_1025aab0.h"
 
-void DmsgText_AppendNode_wrapper(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void DmsgText_AppendNode_wrapper(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,8 +18,8 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = Allocator_Generic(0x10u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = Allocator_Generic(0x10u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -38,9 +37,9 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)((DmsgText_AppendNode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_edx), 0u));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)((DmsgText_AppendNode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t5;

@@ -10,5 +10,5 @@ void free_un_inc_1031acf6(uint32_t arg0, uint32_t arg1)
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-free_ungetwc_lk_10324484(arg0, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
+free_ungetwc_lk_10324484(arg0, arg1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
 }

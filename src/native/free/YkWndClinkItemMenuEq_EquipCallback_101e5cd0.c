@@ -4,11 +4,9 @@
 #include "gcGroupComlinkActiveSet_100e95e0.h"
 #include "item_container_is_accessible_101cb7a0.h"
 
-void YkWndClinkItemMenuEq_EquipCallback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndClinkItemMenuEq_EquipCallback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,9 +45,9 @@ L_101e5ce6: ;
         *out_ecx = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t2 = gcGroupComlinkActiveSet(XI_CAST(unsigned char *, eax), t1, arg1, 1u, 0x1037f448u, 0u, 0u, 0u, arg1, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = gcGroupComlinkActiveSet(XI_CAST(unsigned char *, eax), t1, arg1, 1u, 0x1037f448u, 0u, 0u, 0u, arg1, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         if ((uint8_t)t2 == 0u)
         {
             eax = t2;
@@ -63,8 +61,8 @@ L_101e5ce6: ;
             t5 = (XI_GLOBAL(uint8_t, 0x10663559u));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             t6 = item_container_is_accessible(t5, (uint8_t)arg1);
-            t7 = in_ecx;
-            t8 = machine_edx;
+            t7 = (*out_ecx);
+            t8 = (*out_edx);
             if (t6 == 0u)
             {
                 edx = t8;

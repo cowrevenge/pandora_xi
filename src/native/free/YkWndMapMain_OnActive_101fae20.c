@@ -3,7 +3,7 @@
 #include "YkWndMapMain_OnActive_101fae20.h"
 #include "YkWndMapMain_YkWndMapMain_edit_mark_input_101f8b90.h"
 
-uint32_t YkWndMapMain_OnActive(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4)
+uint32_t YkWndMapMain_OnActive(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -18,7 +18,7 @@ uint32_t YkWndMapMain_OnActive(uint32_t *param_1, uint32_t param_2, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((param_2 == '\0') && ((*(uint16_t *)((char *)(param_1) + 22u)) == 1)) {
-        return (YkWndMapMain_YkWndMapMain_edit_mark_input(XI_CAST(struct YkWndMapMain *, in_ecx), in_edx, 0u, 0u, 0u, in_edx, in_edx, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        return (YkWndMapMain_YkWndMapMain_edit_mark_input(XI_CAST(struct YkWndMapMain *, (*out_ecx)), (*out_edx), 0u, 0u, (*out_edx), arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
         return 1;
       }
       return 0;

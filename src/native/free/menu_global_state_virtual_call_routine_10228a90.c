@@ -3,7 +3,7 @@
 #include "menu_global_state_virtual_call_routine_10228a90.h"
 #include "operator_delete_10311bf0.h"
 
-void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +33,7 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 1u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106671c0u) = (uint32_t)(0u);
 ;
         eax = t2;
@@ -46,7 +46,7 @@ uint32_t eax;
         t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (0))))(ecx, 1u);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106671c4u) = (uint32_t)(0u);
 ;
         edx = t5;
@@ -61,8 +61,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))))(ecx, 1u);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106671c8u) = (uint32_t)(0u);
 ;
         ecx = t6;
@@ -77,8 +77,8 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x106671ccu));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t8 = operator_delete(eax, machine_eax);
-        t9 = machine_edx;
+        t8 = operator_delete(eax, (*out_eax));
+        t9 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106671ccu) = (uint32_t)(0u);
 ;
         eax = t8;

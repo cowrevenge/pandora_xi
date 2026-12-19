@@ -4,9 +4,8 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YkWndImage_CalcAlpha(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndImage_CalcAlpha(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -64,12 +63,12 @@ double d13;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t4 = CTkInputCtrl_fn_10014cf0(t3, 0u, pnx_st, pnx_top, 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
     d8 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)(int32_t)t3));
     xi_fpush(pnx_st, pnx_top, d8);
-    t9 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
+    t9 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     if ((int32_t)t9 >= 0)
     {
         eax = t9;
@@ -85,14 +84,14 @@ L_101ef008: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t10 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     d13 = xi_fpop(pnx_st, pnx_top);
     *out_ecx = t11;
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)(XI_GLOBAL(float, 0x1033a058u))) + (double)(int32_t)arg_0x4);
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t16 = in_ecx;
+    t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t16 = (*out_ecx);
     if ((int32_t)t15 <= 128)
     {
         eax = t15;
@@ -126,12 +125,12 @@ L_101ef05f: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t18 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-    t19 = in_ecx;
-    t20 = machine_edx;
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     d21 = xi_fpop(pnx_st, pnx_top);
     d22 = xi_fr(pnx_fcw, (double)arg_0x4 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d21 * (double)(XI_GLOBAL(float, 0x10329a08u))) * (double)(XI_GLOBAL(float, 0x1033a058u))));
     xi_fpush(pnx_st, pnx_top, d22);
-    t23 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
+    t23 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     if ((int32_t)t23 >= 0)
     {
         eax = t23;

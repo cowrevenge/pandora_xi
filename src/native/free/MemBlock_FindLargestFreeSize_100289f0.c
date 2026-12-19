@@ -3,7 +3,7 @@
 #include "MemBlock_FindLargestFreeSize_100289f0.h"
 #include "MemBlock_GetSize_10028b90.h"
 
-uint32_t MemBlock_FindLargestFreeSize(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MemBlock_FindLargestFreeSize(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -28,7 +28,7 @@ L_100289fd: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         t1 = (MemBlock_GetSize(esi, &pnx_callee_eax), 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         if ((int32_t)edi >= (int32_t)t1)
         {
             edx = t2;
@@ -41,7 +41,7 @@ L_100289fd: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
             t3 = (MemBlock_GetSize(esi, &pnx_callee_eax), 0u);
-            t4 = machine_edx;
+            t4 = (*out_edx);
             edx = t4;
             edi = t3;
         }

@@ -3,16 +3,14 @@
 #include "YmElem_DisableEffect_100564f0.h"
 #include "RegisterWithProcessor_10045d40.h"
 
-void YmElem_DisableEffect(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void YmElem_DisableEffect(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[144];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 104;
@@ -68,7 +66,7 @@ L_10056512: ;
     xi_stf32(pnx_sp0 + (-12), (float)((float)(double)(float)x0));
     xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)x0));
     xi_st32(pnx_sp0 + (-76), xi_ld32(pnx_sp0 + (-12)));
-    (RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_esi, cow_f2bits((double)(float)-x0), cow_f2bits((double)(float)-x0), in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_esi, cow_f2bits((double)(float)-x0), cow_f2bits((double)(float)-x0), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0xcu));
@@ -79,7 +77,7 @@ L_10056512: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-52)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (144))))((XI_GLOBAL(uint32_t, 0x1047cf7cu)), 0x1047bbc8u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), 0xcu, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u)));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return;
 }

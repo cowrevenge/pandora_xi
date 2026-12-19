@@ -1,13 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d5e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPost_PhaseAcceptGetWait_1014d5e0.h"
+#include "CTkPost_checkErrOnGet_1014d930.h"
 #include "CTkPost_commonTimeOutCheck_1014d910.h"
 #include "CTkPost_syncFocusPostwork_1014d8e0.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkPost_PhaseAcceptGetWait(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkPost_PhaseAcceptGetWait(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -49,17 +50,17 @@ uint32_t eax;
                 if (eax != 1u)
                 {
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-                    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+                    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182220));
                     *out_eax = t1;
                     *out_edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
                     t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-                    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014d930u)(t1);
-                    t4 = machine_edx;
+                    t3 = (CTkPost_checkErrOnGet(t1, t1), 0u);
+                    t4 = (*out_edx);
                     xi_st32(self + (28), (uint32_t)(0xffffffffu));
                     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((CTkPost_syncFocusPostwork((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx), 0u));
-                    t6 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)((CTkPost_syncFocusPostwork((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+                    t6 = (*out_edx);
                     eax = t5;
                     edx = t6;
                 }

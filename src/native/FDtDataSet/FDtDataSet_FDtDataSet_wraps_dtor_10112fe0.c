@@ -6,10 +6,11 @@
 
 void FDtDataSet_FDtDataSet_wraps_dtor(struct FDtDataSet *self)
 {
+    uint32_t pnx_callee_edx = 0u;
 self->field_0x0 = (void *)(uintptr_t)(0x10332f70u);
 ;
 
     (XiFileManager_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x8e8u)), 0u);
 
-    (FDtFileParser_dtor((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
+    (FDtFileParser_dtor((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
 }

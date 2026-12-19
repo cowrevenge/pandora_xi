@@ -7,10 +7,9 @@
 #include "config_get_value_10193850.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkItemDataMenber_Init(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkItemDataMenber_Init(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -65,9 +64,9 @@ double d16;
         eax = (in_eax & 0xffffff00u) | xi_ld8(self + (34));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-20)));
-    t1 = (uint32_t)(uintptr_t)(CKaTarget_GetTargetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), machine_edx, &pnx_callee_edx));
-        t2 = in_ecx;
-        t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(CKaTarget_GetTargetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), (uint32_t *)(uintptr_t)(out_edx)));
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (t1 == 0u)
         {
             eax = t1;
@@ -90,8 +89,8 @@ double d16;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
             t8 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
             t9 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (444))))(edi);
-            t10 = in_ecx;
-            t11 = machine_edx;
+            t10 = (*out_ecx);
+            t11 = (*out_edx);
             t12 = xi_ld32(XI_PTR(unsigned char *, t9) + (8));
             xi_st8(self + (34), (uint8_t)(1u));
             xi_st32(self + (24), (uint32_t)(t12));
@@ -104,20 +103,20 @@ double d16;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t13 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     d16 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t15;
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t18 = machine_edx;
+    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(int16_t)t17));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0xc4u));
     d19 = (double)(float)(double)(int32_t)(uint32_t)(int16_t)t17;
     xi_stf32(pnx_sp0 + (-8), (float)((float)d19));
     *out_edx = t18;
-    t20 = (config_get_value(0xc4u, t17, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t21 = machine_edx;
+    t20 = (config_get_value(0xc4u, t17, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t20));
     t22 = arg_0x4;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t22));

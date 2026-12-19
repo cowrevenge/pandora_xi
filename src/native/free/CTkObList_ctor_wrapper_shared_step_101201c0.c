@@ -3,7 +3,7 @@
 #include "CTkObList_ctor_wrapper_shared_step_101201c0.h"
 #include "CTkObList_RemoveAll_101265d0.h"
 
-void CTkObList_ctor_wrapper_shared_step(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_esi)
+void CTkObList_ctor_wrapper_shared_step(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t arg_0x0, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,7 +26,7 @@ void CTkObList_ctor_wrapper_shared_step(uint32_t param_1, uint32_t esi, uint32_t
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
       { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
-      (CTkObList_RemoveAll(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx), 0u);
+      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (*out_ecx)), in_eax, (*out_ecx), (*out_edx)), 0u);
     return;
       return;
 /* COW_LIFTED END */

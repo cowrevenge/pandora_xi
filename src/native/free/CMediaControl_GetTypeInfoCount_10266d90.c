@@ -3,7 +3,7 @@
 #include "CMediaControl_GetTypeInfoCount_10266d90.h"
 #include "CBaseDispatch_GetTypeInfoCount_10266ba0.h"
 
-uint32_t CMediaControl_GetTypeInfoCount(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CMediaControl_GetTypeInfoCount(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t *out_edx)
 {
 const uint32_t adj = arg1 + 0x10u;
 
@@ -17,9 +17,9 @@ const uint32_t adj = arg1 + 0x10u;
 
     /*
      * The tail-called target leaves eax and edx.  cow_stdcall returns eax and
-     * updates in_edx from the executed callee.  Preserve that exact edx.
+     * updates (*out_edx) from the executed callee.  Preserve that exact edx.
      */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return result;
     return 0u;

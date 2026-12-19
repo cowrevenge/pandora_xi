@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063090.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnDeleteCasterSubF_vector_deleting_dtor_10063090.h"
+#include "free_dt__Q215YmSchedulerTask36LockCasterMagic_2743ymschdecript_cppFv_10062600_10062600.h"
 
-uint32_t OnDeleteCasterSubF_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t OnDeleteCasterSubF_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t esi = 0u;
 esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
     uint8_t bl = (uint8_t)(flag & 0xFF);
@@ -29,7 +31,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             
             while (edi != 0)
             {
-                ((uint32_t (*)(void))(uintptr_t)0x10062600u)();
+                (free_dt__Q215YmSchedulerTask36LockCasterMagic_2743ymschdecript_cppFv_10062600(XI_CAST(unsigned char *, loop_esi), 0, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 edi--;
                 if (edi == 0) break;
                 loop_esi -= 0x78u;
@@ -41,7 +43,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp);
         }
         
-        *out_edx = in_edx; // edx is not modified in this path explicitly by the instructions shown, 
+        *out_edx = (*out_edx); // edx is not modified in this path explicitly by the instructions shown, 
                          // but callee calls might modify it. The prompt says "Leave in eax and edx exactly what the original leaves".
                          // Since we don't know what the callees do to edx, we must assume they preserve or modify it as per their contract.
                          // However, cow_fastcall/cow_stdcall helpers usually handle register preservation according to convention.
@@ -67,7 +69,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
     }
     else
     {
-        ((uint32_t (*)(void))(uintptr_t)0x10062600u)();
+        (free_dt__Q215YmSchedulerTask36LockCasterMagic_2743ymschdecript_cppFv_10062600(XI_CAST(unsigned char *, esi), 0, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         
         if (bl & 1)
         {

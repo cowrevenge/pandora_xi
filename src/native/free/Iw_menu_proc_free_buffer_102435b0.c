@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102435b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Iw_menu_proc_free_buffer_102435b0.h"
+#include "XiAtelBuff_dtor_1008a7b0.h"
 
-uint32_t Iw_menu_proc_free_buffer(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Iw_menu_proc_free_buffer(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,12 +28,12 @@ L_102435b7: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x1008a7b0u)();
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, esi), esi, esi, esi, 0u, &pnx_callee_esi), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         *out_edx = t3;
         t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0u));
         eax = t4;
         edx = t5;

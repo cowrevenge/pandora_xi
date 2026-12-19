@@ -4,21 +4,23 @@
 #include "SqgxTexture_FreeSlot_10281a90.h"
 #include "sqrdTextureFind_in_file_sqimImage_10298560.h"
 
-void SqgxTexture_FreeSlot_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void SqgxTexture_FreeSlot_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 28u)) != 0) {
-        (sqrdTextureFind_in_file_sqimImage(XI_CAST(uint32_t *, in_eax), in_eax, in_ecx, in_edx), 0u);
+        (sqrdTextureFind_in_file_sqimImage(XI_CAST(uint32_t *, in_eax), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       if (((int32_t)(-1) < (int32_t)((*(uint32_t *)((char *)(param_1) + 20u))))) {
-        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, in_ecx), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 20u))), 0u, &pnx_callee_eax), 0u);
+        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 20u))), 0u, &pnx_callee_eax), 0u);
       }
       if (((int32_t)(-1) < (int32_t)((*(uint32_t *)((char *)(param_1) + 24u))))) {
-        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, in_ecx), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 24u))), 0u, &pnx_callee_eax), 0u);
+        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 24u))), 0u, &pnx_callee_eax), 0u);
       }
       return;
 /* COW_LIFTED END */

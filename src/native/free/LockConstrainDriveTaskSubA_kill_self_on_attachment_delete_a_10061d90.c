@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a_10061d90.h"
 
-uint32_t LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a(unsigned char *self, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t ecx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
@@ -21,7 +21,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         *out_ecx = ecx;
     }
 
-    *out_eax = (in_eax & 0xFFFFFF00u) | 1u;
-    return in_eax;
+    *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;
+    return (*out_eax);
     return 0u;
 }

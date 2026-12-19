@@ -4,7 +4,7 @@
 #include "TextInputFiles_CopyMcrEntry_101a1740.h"
 #include "YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step_101a1810.h"
 
-uint32_t YkWndMacroButtonEdit_wraps_CopyMcrEntry(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMacroButtonEdit_wraps_CopyMcrEntry(unsigned char *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,7 +29,7 @@ uint32_t eax;
     *out_edx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step(XI_CAST(unsigned char *, t1), arg1);
-    t3 = in_edx;
+    t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         eax = t2;

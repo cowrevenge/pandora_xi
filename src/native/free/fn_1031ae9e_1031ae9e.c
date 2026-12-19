@@ -3,7 +3,7 @@
 #include "fn_1031ae9e_1031ae9e.h"
 #include "fn_1031ae50_1031ae50.h"
 
-uint32_t fn_1031ae9e(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t fn_1031ae9e(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,7 +16,7 @@ double d1;
     double xin0 = xi_st(pnx_st, pnx_top, 0);
     switch (pnx_entry)
     {
-    case 0x1001031ae50u: in_eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_ebp = machine_ebp; goto E_1001031ae50;
+    case 0x1001031ae50u: in_eax = machine_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = machine_ebp; goto E_1001031ae50;
     default: break;
     }
 E_1031ae9e:
@@ -37,6 +37,6 @@ E_1031aebb:
 L_1001031ae50: ;
 E_1001031ae50:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(fn_1031ae50(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_ebp, (uint32_t)(uintptr_t)(self), in_edx, in_fswx, in_ebp, in_edx, pnx_st, pnx_top, 0u));
+    return (uint32_t)(uintptr_t)(fn_1031ae50(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_ebp, in_edx, in_fswx, in_ebp, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     return 0u;
 }

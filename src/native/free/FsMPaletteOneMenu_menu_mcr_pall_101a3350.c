@@ -3,7 +3,7 @@
 #include "FsMPaletteOneMenu_menu_mcr_pall_101a3350.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void FsMPaletteOneMenu_menu_mcr_pall(uint32_t *param_1, uint32_t in_eax, uint32_t in_edx)
+void FsMPaletteOneMenu_menu_mcr_pall(uint32_t *param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -17,7 +17,7 @@ void FsMPaletteOneMenu_menu_mcr_pall(uint32_t *param_1, uint32_t in_eax, uint32_
         if ((int8_t)(*(uint8_t *)((char *)(param_1) + 12u)) != '\x02') goto L_101a3374;
         pcVar1 = 0x1037633cu;
       }
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), pcVar1, in_edx, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), pcVar1, (*out_edx), 0u, &pnx_callee_edx), 0u);
     L_101a3374:
       *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
 ;

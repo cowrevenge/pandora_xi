@@ -3,7 +3,7 @@
 #include "CBaseFilter_QueryFilterInfo_102618c0.h"
 #include "wide_string_copy_bounded_102660b0.h"
 
-uint32_t CBaseFilter_QueryFilterInfo(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CBaseFilter_QueryFilterInfo(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,7 +27,7 @@ L_102618d2: ;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         wide_string_copy_bounded((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, 0x80u);
-        t1 = machine_edx;
+        t1 = (*out_edx);
         edx = t1;
     }
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
@@ -38,7 +38,7 @@ L_102618d2: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (4))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         edx = t3;
     }
     *out_edx = edx;

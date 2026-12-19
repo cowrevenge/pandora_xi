@@ -3,7 +3,7 @@
 #include "forward_to_TextInputFiles_ClearTwoBuffers_stub_101bcf70.h"
 #include "TextInputFiles_ClearTwoBuffers_101bcf30.h"
 
-void forward_to_TextInputFiles_ClearTwoBuffers_stub(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void forward_to_TextInputFiles_ClearTwoBuffers_stub(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,7 +11,7 @@ void forward_to_TextInputFiles_ClearTwoBuffers_stub(uint32_t *param_1, uint32_t 
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10337c5cu);
 ;
-    pnx_tail_101bcf30_101bcf70((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u));
+    pnx_tail_101bcf30_101bcf70((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

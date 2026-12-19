@@ -4,7 +4,7 @@
 #include "CXiActor_GetModelByteEE_10084400.h"
 #include "XiSkeletonActor_fn_100d7090_100d7090.h"
 
-uint32_t CXiSkeletonActorRes_OnMove(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CXiSkeletonActorRes_OnMove(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -37,8 +37,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((XiSkeletonActor_fn_100d7090((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         ecx = t2;
@@ -56,7 +56,7 @@ uint32_t eax;
         t4 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))(ecx, 1u);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
@@ -86,7 +86,7 @@ L_100d70bf: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t8 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (484))))(edi);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     if ((uint8_t)t8 != 1u)
     {
         eax = t8;
@@ -99,14 +99,14 @@ L_100d70bf: ;
     t10 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t11 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (24))))((uint32_t)(uintptr_t)(self), 1u));
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_edx = t12;
     return (t11 & 0xffffff00u) | 1u;
 L_100d70e9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(self + (56))))(edi, (uint32_t)(uintptr_t)(self));
-    t13 = machine_edx;
+    t13 = (*out_edx);
     t14 = xi_ld32(self + (60)) + 1u;
     xi_st32(self + (60), (uint32_t)(t14));
     *out_edx = t13;
@@ -117,7 +117,7 @@ L_100d70fd: ;
     t15 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t16 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t15) + (772))))(edi);
-    t17 = machine_edx;
+    t17 = (*out_edx);
     if ((uint8_t)t16 != 0u)
     {
         edx = t17;
@@ -128,7 +128,7 @@ L_100d70fd: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t18 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, edi));
-    t19 = machine_edx;
+    t19 = (*out_edx);
     if (t18 == 0u)
     {
         eax = t18;

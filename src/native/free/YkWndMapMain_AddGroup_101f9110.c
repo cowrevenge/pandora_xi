@@ -7,6 +7,7 @@
 void YkWndMapMain_AddGroup(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -157,7 +158,7 @@ L_101f91dc: ;
         *out_edi = edi;
         *out_ebp = ebp;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        (YkWndMapMain_SetKind((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 2u, edx, edx, &pnx_callee_eax), 0u);
+        (YkWndMapMain_SetKind((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 2u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     }
 L_101f9285: ;
     *out_ebx = in_ebx;

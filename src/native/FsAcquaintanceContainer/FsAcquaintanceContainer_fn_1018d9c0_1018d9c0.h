@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsAcquaintanceContainer_fn_1018d9c0(uint32_t param_1, uint32_t param_2, uint32_t in_edx);
+void FsAcquaintanceContainer_fn_1018d9c0(uint32_t param_1, uint32_t param_2, uint32_t *out_edx);

@@ -3,9 +3,8 @@
 #include "CBaseAllocator_dtor_10264c60.h"
 #include "CBaseObject_dtor_10265980.h"
 
-void CBaseAllocator_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CBaseAllocator_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -46,8 +45,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))))((uint32_t)(uintptr_t)(self), eax);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         ecx = t2;
         edx = t3;
     }
@@ -59,8 +58,8 @@ uint32_t eax;
         t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))))(t4, eax);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         ecx = t5;
         edx = t6;
     }
@@ -69,9 +68,9 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103292f4u))))(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u)));
-    t8 = machine_edx;
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
-    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (uint32_t)(uintptr_t)(self + 4u), t8, t8, &pnx_callee_edx), 0u);
+    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), t8, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t9));
     return;

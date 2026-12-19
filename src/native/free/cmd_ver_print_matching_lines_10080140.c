@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_ver_print_matching_lines_10080140.h"
 #include "FsBufferedLog_setBlockMode_1018ee20.h"
+#include "fn_10311ef0_10311ef0.h"
 
-uint32_t cmd_ver_print_matching_lines(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_ver_print_matching_lines(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,12 +51,12 @@ L_1008017a: ;
     t1 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = (FsBufferedLog_setBlockMode(xi_ld32(XI_PTR(unsigned char *, t1) + (409668)), 1u), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057815cu))) + (409668));
     t5 = (FsBufferedLog_setBlockMode(t4, 1u), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((int16_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) < 0)
     {
         edx = t7;
@@ -84,9 +88,9 @@ L_100801ab: ;
                 eax = eax & arg3;
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(esi, arg2);
-                t10 = in_ecx;
-                t11 = machine_edx;
+                t9 = fn_10311ef0(0u, esi, arg2, eax, (*out_ecx), in_edi, edx, esi, eax, edx, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t10 = (*out_ecx);
+                t11 = (*out_edx);
                 if (t9 == 0u)
                 {
                     eax = t9;
@@ -102,8 +106,8 @@ L_100801ab: ;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
                     t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10077e30u)(esi, in_edi);
-                    t13 = in_ecx;
-                    t14 = machine_edx;
+                    t13 = (*out_ecx);
+                    t14 = (*out_edx);
                     eax = t12;
                     ecx = t13;
                     edx = t14;
@@ -122,7 +126,7 @@ L_100801ab: ;
     t15 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t16 = (FsBufferedLog_setBlockMode(xi_ld32(XI_PTR(unsigned char *, t15) + (409668)), 0u), 0u);
-    t17 = machine_edx;
+    t17 = (*out_edx);
     (FsBufferedLog_setBlockMode(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057815cu))) + (409668)), 0u), 0u);
     *out_ebx = in_ebx;
     return ebp;

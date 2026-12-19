@@ -4,10 +4,9 @@
 #include "YmResource_AddRef_10071e90.h"
 #include "fn_10026e90_10026e90.h"
 
-void KzAfterImage_KzAfterImage_init_trail(struct KzAfterImage *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KzAfterImage_KzAfterImage_init_trail(struct KzAfterImage *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,17 +36,17 @@ uint32_t eax;
 ;
     *out_eax = (uint32_t)(uintptr_t)(self) + 0x14ccu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14ccu), arg3, &pnx_callee_edx);
+    t1 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14ccu), arg3, (uint32_t *)(uintptr_t)(out_edx));
     *out_edx = (uint32_t)(uintptr_t)(self) + 0x14dcu;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    fn_10026e90((uint32_t)(uintptr_t)(self + 0x14dcu), arg4, &pnx_callee_edx);
-    t2 = in_edx;
+    fn_10026e90((uint32_t)(uintptr_t)(self + 0x14dcu), arg4, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     *out_ecx = (uint32_t)(uintptr_t)(self) + 0x14ecu;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    fn_10026e90((uint32_t)(uintptr_t)(self + 0x14ecu), arg5, &pnx_callee_edx);
-    t3 = in_ecx;
+    fn_10026e90((uint32_t)(uintptr_t)(self + 0x14ecu), arg5, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    fn_10026e90((uint32_t)(uintptr_t)(self + 0x14fcu), arg6, &pnx_callee_edx);
+    fn_10026e90((uint32_t)(uintptr_t)(self + 0x14fcu), arg6, (uint32_t *)(uintptr_t)(out_edx));
     self->field_0x150c = (uint32_t)(arg7);
 ;
     self->field_0x1510 = (uint32_t)(arg8);
@@ -60,8 +59,8 @@ uint32_t eax;
 ;
     *out_edx = (uint32_t)(uintptr_t)(self) + 0x1520u;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-    fn_10026e90((uint32_t)(uintptr_t)(self + 0x1520u), arg11, &pnx_callee_edx);
-    t4 = in_edx;
+    fn_10026e90((uint32_t)(uintptr_t)(self + 0x1520u), arg11, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     self->field_0x14b8 = (uint32_t)(0u);
 ;
     self->field_0x14bc = (uint32_t)(arg2);
@@ -73,7 +72,7 @@ uint32_t eax;
         if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) != 0u)
         {
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-8)));
-            (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     return;

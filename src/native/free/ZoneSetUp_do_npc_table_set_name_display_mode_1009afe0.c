@@ -6,9 +6,8 @@
 #include "config_get_value_10193850.h"
 #include "npc_table_set_name_display_mode_1008aa80.h"
 
-void ZoneSetUp_do_npc_table_set_name_display_mode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx)
+void ZoneSetUp_do_npc_table_set_name_display_mode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -160,18 +159,18 @@ L_1009b1ca: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t3 = (npc_table_set_name_display_mode((uint16_t)arg1, eax), 0u);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     *out_ecx = t4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
     t6 = (XiEvent_CodeEntityRenderFlagsMulti_shared_step_c((uint16_t)arg1, ebp), 0u);
-    t7 = in_ecx;
-    t8 = in_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     *out_ecx = t7;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
     (XiEvent_CodeEntityRenderFlagsMulti_shared_step_b((uint16_t)arg1, 0u), 0u);
-    t9 = in_ecx;
-    t10 = in_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((uint16_t)arg1 == (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)))
     {
         ecx = t9;
@@ -184,8 +183,8 @@ L_1009b1ca: ;
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (238)) != 0u) goto L_1009b29a;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
-    t11 = (config_get_value(0xa5u, eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
-    t12 = in_ecx;
+    t11 = (config_get_value(0xa5u, eax, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (*out_ecx);
     if (t11 == 0u)
     {
         ecx = t12;

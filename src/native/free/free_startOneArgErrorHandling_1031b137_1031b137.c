@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_startOneArgErrorHandling_1031b137_1031b137.h"
 
-uint32_t free_startOneArgErrorHandling_1031b137(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_startOneArgErrorHandling_1031b137(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,7 +27,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-28)));
     t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10324571u)(in_edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), in_eax, (uint32_t)(uintptr_t)(self)));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     /* 1031b163 fld qword ptr [ebp-8]: the double whose ADDRESS the helper at 10324571 was handed
        (edi = ecx + 0x18 = &ebp-8) comes back as st(0). The fstp above and this fld cancel, so net
        x87 depth is zero: this overwrites st(0), it does not push. */

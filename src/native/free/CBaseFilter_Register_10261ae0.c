@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10261ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseFilter_Register_10261ae0.h"
+#include "AMovieSetupRegisterFilter_10265710.h"
 
-uint32_t CBaseFilter_Register(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseFilter_Register(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -33,10 +38,10 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10261af4u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261af4;
-    case 0x10261afdu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261afd;
-    case 0x10261b22u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_10261b22;
-    case 0x10261b39u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_10261b39;
+    case 0x10261af4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261af4;
+    case 0x10261afdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261afd;
+    case 0x10261b22u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10261b22;
+    case 0x10261b39u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_10261b39;
     default: break;
     }
 E_10261ae0:
@@ -46,8 +51,8 @@ E_10261ae0:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (-16));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (32))))(arg1 - 0x10u);
-    t3 = in_ecx;
-    t4 = in_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;
@@ -68,8 +73,8 @@ E_10261afd:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b8u)))(0u);   /* ole32.dll!CoInitialize */
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x1033e858u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
@@ -79,8 +84,8 @@ E_10261afd:
     *out_ecx = t5;
     *out_edx = t6;
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103294a4u))))(0x1033fe18u, 0u, 1u, 0x1033e858u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));   /* ole32.dll!CoCreateInstance */
-    t8 = in_ecx;
-    t9 = in_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((int32_t)t7 < 0)
     {
         eax = t7;
@@ -96,15 +101,15 @@ E_10261b22:
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10265710u)(esi, arg1, 1u);
-        t10 = in_ecx;
+        AMovieSetupRegisterFilter(XI_CAST(unsigned char *, arg1), esi, arg1, 1u, 0u, esi, esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t10 = (*out_ecx);
         xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
         *out_eax = arg1;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t11 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (8))))(t10, arg1);
-        t13 = in_ecx;
-        t14 = in_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         eax = t12;
         ecx = t13;
         edx = t14;
@@ -115,11 +120,11 @@ E_10261b39:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t15 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294c0u)))();   /* ole32.dll!CoFreeUnusedLibraries */
-    t16 = in_ecx;
-    t17 = in_edx;
+    t16 = (*out_ecx);
+    t17 = (*out_edx);
     *out_edx = t17;
     ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b4u)))();   /* ole32.dll!CoUninitialize */
-    t18 = in_edx;
+    t18 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t18;
     return 0u;

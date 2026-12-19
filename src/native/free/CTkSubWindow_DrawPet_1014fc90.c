@@ -4,7 +4,7 @@
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "CTkTarget_fn_101cb090_101cb090.h"
 
-void CTkSubWindow_DrawPet(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkSubWindow_DrawPet(unsigned char *self, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, in_ecx, in_edx), 0u);
+    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, (*out_ecx), (*out_edx)), 0u);
     if (t1 == 0u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

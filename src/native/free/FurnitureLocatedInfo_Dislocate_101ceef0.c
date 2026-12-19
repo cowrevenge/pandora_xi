@@ -4,7 +4,7 @@
 #include "YkFurniture_CanHang_101cebe0.h"
 #include "YkFurniture_GetY_101cead0.h"
 
-void FurnitureLocatedInfo_Dislocate(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+void FurnitureLocatedInfo_Dislocate(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -25,8 +25,8 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = YkFurniture_CanHang(XI_CAST(unsigned char *, arg1));
-    t2 = in_ecx;
-    t3 = in_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t3;
@@ -68,8 +68,8 @@ L_101cef3c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t4 = (YkFurniture_GetY(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         ecx = t5;

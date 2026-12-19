@@ -3,17 +3,16 @@
 #include "CIwServMenu_OnInitialUpdatePrimitive_10238aa0.h"
 #include "CTkMenuCtrlData_RePosition_10119110.h"
 #include "CTkMenuMng_fn_101602f0_101602f0.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_setString_101c5f30.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
-void CIwServMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CIwServMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -43,8 +42,8 @@ uint32_t eax;
     xi_st8(XI_PTR(unsigned char *, t1) + (93), (uint8_t)(0u));
     t2 = (XI_GLOBAL(uint32_t, 0x10662da0u));
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
-    t3 = in_ecx;
+    (TextInputFiles_CloseTextInput(t2, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
     eax = 0x103d3c84u;
     ecx = t3;
 L_10238ac4: ;
@@ -61,11 +60,11 @@ L_10238ac4: ;
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u - 0x103d3c84u);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = XiTextInputContext_setString(XI_CAST(unsigned char *, xi_ld32(self + (56))), 0x103d3c84u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (56))), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = XiTextInputContext_setString(XI_CAST(unsigned char *, xi_ld32(self + (56))), 0x103d3c84u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     t7 = xi_ld32(self + (56));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t7));
-    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t7, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, &pnx_callee_eax), 0u);
+    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t7, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (133), (uint8_t)(0u));
@@ -78,14 +77,14 @@ L_10238ac4: ;
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x103879d8u))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     t9 = (XI_GLOBAL(uint32_t, 0x103879d8u));
-    t10 = (CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, 1u, 0u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t10 = (CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, 1u, 0u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t11));
     t12 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t12));
     *out_edx = t12;
-    t13 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t12, t11, t10, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, machine_edx, in_esi, t10, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t14 = machine_edx;
+    t13 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t12, t11, t10, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, (*out_edx), in_esi, t10, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t14 = (*out_edx);
     *out_edx = t14;
     return;
 }

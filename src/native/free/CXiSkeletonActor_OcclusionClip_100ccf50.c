@@ -7,10 +7,9 @@
 #include "app_get_bg_width_10015680.h"
 #include "occlusion_query_entry_1006c280.h"
 
-void CXiSkeletonActor_OcclusionClip(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CXiSkeletonActor_OcclusionClip(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -47,7 +46,7 @@ double d16;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-28)));
     t1 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
         eax = t1;
@@ -60,7 +59,7 @@ double d16;
     t3 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (772))))((uint32_t)(uintptr_t)(self)));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {
         eax = t4;
@@ -95,8 +94,8 @@ double d16;
     t12 = (XI_GLOBAL(uint32_t, 0x10456d58u));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-48)));
     t13 = (app_get_bg_height(&pnx_callee_eax), 0u);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint16_t)t13));
     d16 = (double)(float)(double)(int32_t)(uint16_t)t13;
@@ -105,7 +104,7 @@ double d16;
     *out_ecx = t14;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
     t17 = (app_get_bg_width(&pnx_callee_eax), 0u);
-    t18 = in_ecx;
+    t18 = (*out_ecx);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t18));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint16_t)t17));
     d19 = (double)(float)(double)(int32_t)(uint16_t)t17;
@@ -116,8 +115,8 @@ double d16;
     *out_eax = (uint16_t)t17;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-28)));
-    t21 = (uint32_t)(uintptr_t)(occlusion_query_entry((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8f0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t20, cow_f2bits(d19), xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), 1u, 1u, 0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx));
-    t22 = machine_edx;
+    t21 = (uint32_t)(uintptr_t)(occlusion_query_entry((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8f0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t20, cow_f2bits(d19), xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), 1u, 1u, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t22 = (*out_edx);
     if (t21 != 0u)
     {
         eax = t21;
@@ -131,8 +130,8 @@ L_100cd01a: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t23 = (uint32_t)(uintptr_t)((KzObject_fn_1002c270((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), 0u, edx, 0u), 0u));
-    t24 = machine_edx;
+    t23 = (uint32_t)(uintptr_t)((KzObject_fn_1002c270((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t24 = (*out_edx);
     t25 = xi_ld8(self + (178));
     xi_st8(self + (176), (uint8_t)(1u));
     xi_st8(self + (178), (uint8_t)((uint8_t)(t25 | 1u)));

@@ -3,8 +3,9 @@
 #include "StAvatar_do_sqgx_texture_acquire_wrapper_a_10271ee0.h"
 #include "sqgx_texture_acquire_wrapper_a_1028ec90.h"
 
-void StAvatar_do_sqgx_texture_acquire_wrapper_a(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void StAvatar_do_sqgx_texture_acquire_wrapper_a(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,12 +20,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10271eedu: eax = in_eax; in_edx = machine_edx; goto E_10271eed;
-    case 0x10271ef8u: eax = in_eax; in_edx = machine_edx; goto E_10271ef8;
-    case 0x10271f08u: eax = in_eax; in_edx = machine_edx; goto E_10271f08;
-    case 0x10271f0du: eax = in_eax; in_edx = machine_edx; goto E_10271f0d;
-    case 0x10271f1au: eax = in_eax; in_edx = machine_edx; goto E_10271f1a;
-    case 0x10271f2bu: eax = in_eax; edx = machine_edx; goto E_10271f2b;
+    case 0x10271eedu: eax = (*out_eax); in_edx = (*out_edx); goto E_10271eed;
+    case 0x10271ef8u: eax = (*out_eax); in_edx = (*out_edx); goto E_10271ef8;
+    case 0x10271f08u: eax = (*out_eax); in_edx = (*out_edx); goto E_10271f08;
+    case 0x10271f0du: eax = (*out_eax); in_edx = (*out_edx); goto E_10271f0d;
+    case 0x10271f1au: eax = (*out_eax); in_edx = (*out_edx); goto E_10271f1a;
+    case 0x10271f2bu: eax = (*out_eax); edx = (*out_edx); goto E_10271f2b;
     default: break;
     }
 E_10271ee0:
@@ -48,8 +49,8 @@ E_10271ef8:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (sqgx_texture_acquire_wrapper_a(0x1099b13cu, eax, eax, eax, 0u, edx), 0u);
-    t2 = machine_edx;
+    t1 = (sqgx_texture_acquire_wrapper_a(0x1099b13cu, eax, eax, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 L_10271f08: ;
@@ -77,8 +78,8 @@ E_10271f1a:
             *out_eax = eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t5 = (sqgx_texture_acquire_wrapper_a(0x1099b13cu, 1u, 0u, eax, 0u, edx), 0u);
-            t6 = machine_edx;
+            t5 = (sqgx_texture_acquire_wrapper_a(0x1099b13cu, 1u, 0u, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }

@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f5500.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_DeleteMessage_100f5500.h"
+#include "sqPlayOnlineMessageAbort_103103d5.h"
+#include "sqPlayOnlineMessageDeleteCheck_10310401.h"
+#include "sqPlayOnlineMessageDelete_103103f6.h"
 
-void FFMsg_MsgOperation__PMsg_DeleteMessage(uint32_t *param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FFMsg_MsgOperation__PMsg_DeleteMessage(uint32_t *param_1, uint32_t param_2, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -18,7 +21,7 @@ void FFMsg_MsgOperation__PMsg_DeleteMessage(uint32_t *param_1, uint32_t param_2,
       case 1:
     iVar2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u)));
         if (-1 < iVar2) {
-          iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10310401u)(iVar2);
+          iVar2 = (sqPlayOnlineMessageDeleteCheck(XI_CAST(unsigned char *, in_ecx), (*out_edx)), 0u);
           if (iVar2 == 0) {
             *out_eax = (uint32_t)(0x16); return;
           }
@@ -40,7 +43,7 @@ void FFMsg_MsgOperation__PMsg_DeleteMessage(uint32_t *param_1, uint32_t param_2,
         break;
       case 2:
         if (((int32_t)(-1) < (int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u))))) {
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x103103d5u)((uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u))));
+          (sqPlayOnlineMessageAbort(XI_CAST(unsigned char *, in_ecx), (*out_edx)), 0u);
           *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0xffffffff);
 ;
         }
@@ -50,7 +53,7 @@ void FFMsg_MsgOperation__PMsg_DeleteMessage(uint32_t *param_1, uint32_t param_2,
       default:
         *out_eax = (uint32_t)(0x15); return;
       }
-      uVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103103f6u)(uVar1);
+      uVar1 = (sqPlayOnlineMessageDelete(XI_CAST(unsigned char *, in_ecx), (*out_edx)), 0u);
       *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(uVar1);
 ;
       *out_eax = (uint32_t)(0x16); return;

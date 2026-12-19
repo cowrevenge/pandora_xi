@@ -3,7 +3,7 @@
 #include "gcRecvGuildOpen_100eae80.h"
 #include "gcGuildGetList_shared_step_100eaeb0.h"
 
-void gcRecvGuildOpen(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcRecvGuildOpen(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -18,6 +18,6 @@ void gcRecvGuildOpen(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t
       if (iVar1 != 0) {
         xi_st8(XI_PTR(unsigned char *, iVar1) + (1), (uint8_t)(0));
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

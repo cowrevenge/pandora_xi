@@ -3,9 +3,8 @@
 #include "Acter_UpdateFrame_step_OpenMyroomMenu_10097af0.h"
 #include "YkMyroom_fn_101d6110_101d6110.h"
 
-void Acter_UpdateFrame_step_OpenMyroomMenu(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Acter_UpdateFrame_step_OpenMyroomMenu(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,7 +19,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint8_t, 0x1047faaeu)) == 0u) goto L_10097b3b;
     eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047faaeu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (YkMyroom_fn_101d6110(0u, 0u, 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_edx), 0u);
+    (YkMyroom_fn_101d6110(0u, 0u, 0u, (*out_edx), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint8_t, 0x1047faaeu) = (uint8_t)(0u);
 ;
     return;
@@ -31,7 +30,7 @@ L_10097b1d: ;
         {
             eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047faaeu));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            (YkMyroom_fn_101d6110(1u, 0u, 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_edx), 0u);
+            (YkMyroom_fn_101d6110(1u, 0u, 0u, (*out_edx), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             XI_GLOBAL(uint8_t, 0x1047faaeu) = (uint8_t)(0u);
 ;
         }

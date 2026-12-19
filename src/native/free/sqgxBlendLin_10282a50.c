@@ -3,9 +3,8 @@
 #include "sqgxBlendLin_10282a50.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void sqgxBlendLin(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void sqgxBlendLin(uint32_t in_eax, uint32_t in_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,8 +31,8 @@ double d1;
     d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x10329a20u))) + (XI_GLOBAL(double, 0x1032ab90u)));
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t3 = machine_edx;
+    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if ((int32_t)t2 <= 255)
     {
         edx = t3;
@@ -54,14 +53,14 @@ double d1;
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (200))))(t4, eax, 0x1bu, 1u);
-    t5 = in_ecx;
+    t5 = (*out_ecx);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     t6 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (200))))(t5, (XI_GLOBAL(uint32_t, 0x1066941cu)), 0xabu, 1u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     t8 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (200))))(t8, (XI_GLOBAL(uint32_t, 0x1066941cu)), 0x13u, 2u);
-    t9 = in_ecx;
+    t9 = (*out_ecx);
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (200))))(t9, (XI_GLOBAL(uint32_t, 0x1066941cu)), 0x14u, 2u);
     return;
 L_10282ad1: ;

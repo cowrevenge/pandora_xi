@@ -3,7 +3,7 @@
 #include "TargetMenu_bit_math_routine_a_10157310.h"
 #include "TargetMenu_copy_block_routine_101572c0.h"
 
-uint32_t TargetMenu_bit_math_routine_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
+uint32_t TargetMenu_bit_math_routine_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -39,7 +39,7 @@ L_1015731d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (uint32_t)(uintptr_t)((TargetMenu_copy_block_routine((uint32_t)(uintptr_t)(self), t1, &pnx_callee_eax), 0u));
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return t2 + 4u;
 L_10157355: ;

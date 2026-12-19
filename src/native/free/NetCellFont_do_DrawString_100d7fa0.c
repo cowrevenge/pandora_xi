@@ -3,14 +3,12 @@
 #include "NetCellFont_do_DrawString_100d7fa0.h"
 #include "Font_DrawString_10038720.h"
 
-uint32_t NetCellFont_do_DrawString(uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t NetCellFont_do_DrawString(uint32_t in_ebp, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -57,9 +55,9 @@ L_100d7fd8: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        Font_DrawString(0u, XI_CAST(unsigned char *, in_ecx), t3, cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, in_ecx, edi, machine_edx, esi, t3, in_ebp, edi, machine_edx, esi, cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        Font_DrawString(0u, XI_CAST(unsigned char *, (*out_ecx)), t3, cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, (*out_ecx), edi, (*out_edx), esi, t3, in_ebp, edi, (*out_edx), esi, cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048b6b4u))) + (4808)))
         {
             eax = (XI_GLOBAL(uint32_t, 0x1048b6b4u));

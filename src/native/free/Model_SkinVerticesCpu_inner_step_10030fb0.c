@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Model_SkinVerticesCpu_inner_step_10030fb0.h"
 
-void Model_SkinVerticesCpu_inner_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void Model_SkinVerticesCpu_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,7 +19,7 @@ uint32_t ebp;
     uint32_t t5;
     if ((int32_t)xi_ld32(self + (16)) <= 0)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -32,8 +32,8 @@ L_10030fc7: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(t1, t1);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(self + (16)))
         {
             edx = t3;

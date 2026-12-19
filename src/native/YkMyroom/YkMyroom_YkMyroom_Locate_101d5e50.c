@@ -5,9 +5,9 @@
 #include "YkFurniture_DeletedAllChildren_101cea70.h"
 #include "YkMyroom_fn_101d5e40_101d5e40.h"
 
-void YkMyroom_YkMyroom_Locate(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkMyroom_YkMyroom_Locate(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -23,8 +23,8 @@ uint32_t eax;
     uint32_t t4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = FurnitureLocatedInfo_Locate(XI_CAST(unsigned char *, (self->l_info)), arg1, edx, edx, arg1, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = FurnitureLocatedInfo_Locate(XI_CAST(unsigned char *, (self->l_info)), arg1, arg1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, arg1) + (47), (uint8_t)((uint8_t)t1));
     if ((uint8_t)t1 != 0u)
     {
@@ -42,7 +42,7 @@ L_101d5e77: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
             t3 = (YkFurniture_DeletedAllChildren(XI_CAST(uint32_t *, ecx)), 0u);
-            t4 = machine_edx;
+            t4 = (*out_edx);
             eax = t3;
             edx = t4;
         }
@@ -59,7 +59,7 @@ L_101d5e77: ;
             goto L_101d5e72;
         }
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        (YkMyroom_fn_101d5e40(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
+        (YkMyroom_fn_101d5e40(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

@@ -5,13 +5,9 @@
 #include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 
-uint32_t SqsdGlow_ApplyShader(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SqsdGlow_ApplyShader(uint32_t arg1, uint32_t arg2, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -41,7 +37,7 @@ double d3;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg2));
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-52)));
-    t1 = (SqsdPassTest_TestSeparationHalf(arg2, edx, 0u, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (SqsdPassTest_TestSeparationHalf(arg2, arg2, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (t1 != 2u) goto L_10299a1d;
     eax = t1;
     edx = (uint32_t)((int32_t)t1 >> 0x1fu);
@@ -88,12 +84,12 @@ L_10299a48: ;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
     t6 = (SqgxContext_SetViewportVec4(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)))), 0u);
-    t7 = in_ecx;
-    t8 = in_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0x400000u));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
-    t9 = (sqgxContext_SelectShaderMode(0x400000u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t9 = (sqgxContext_SelectShaderMode(0x400000u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t9 & 0xffffff00u) | (uint8_t)(t9 | 0xffu);
     return eax;
 }

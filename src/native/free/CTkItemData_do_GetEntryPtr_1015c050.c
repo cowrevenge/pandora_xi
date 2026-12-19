@@ -4,10 +4,9 @@
 #include "CTkItemData_do_GetEntryPtr_shared_step_102574f0.h"
 #include "DmsgText_GetEntryPtr_10257510.h"
 
-void CTkItemData_do_GetEntryPtr(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkItemData_do_GetEntryPtr(uint32_t arg1, uint32_t arg2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,14 +34,14 @@ L_1015c067: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = in_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 1u)
     {
         ecx = t2;
         edx = t3;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = DmsgText_GetEntryPtr(0u, arg2, 0u, eax, edx, &pnx_callee_edx);
+        t4 = DmsgText_GetEntryPtr(0u, arg2, 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t4));
     }
     return;

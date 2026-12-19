@@ -3,7 +3,7 @@
 #include "registry_create_ffxi_key_wrapper_wrapper_inner_step_10017590.h"
 #include "Shader_do__snprintf_a_shared_step_10018f80.h"
 
-uint32_t registry_create_ffxi_key_wrapper_wrapper_inner_step(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t registry_create_ffxi_key_wrapper_wrapper_inner_step(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
@@ -45,7 +45,7 @@ L_100175ab: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
     t2 = (uint32_t)(uintptr_t)(Shader_do__snprintf_a_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), t1, &pnx_callee_eax));
-            t3 = machine_edx;
+            t3 = (*out_edx);
             if ((uint8_t)t2 != 1u)
             {
                 edx = t3;

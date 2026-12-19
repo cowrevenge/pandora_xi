@@ -3,7 +3,7 @@
 #include "SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_102b4e80.h"
 #include "SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b4f30.h"
 
-uint32_t SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -54,14 +54,14 @@ double d10;
     t2 = xi_ld32(XI_PTR(unsigned char *, 0x103c01b0u + edx * 4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(t1, pnx_st, pnx_top, 0u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     t5 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0));
     arg_0xc = (float)((float)d4);
     *out_ecx = t5;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(t5, pnx_st, pnx_top, 0u);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     d7 = xi_fpop(pnx_st, pnx_top);
     t8 = xi_ld32(XI_PTR(unsigned char *, arg4) + (4));
     d9 = xi_fr(pnx_fcw, d7 * (double)arg_0xc);

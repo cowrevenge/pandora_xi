@@ -3,7 +3,7 @@
 #include "KzObject_KzObject_sum_part_vertex_counts_1002a700.h"
 #include "KzObject_GetOsmResFile_10029e70.h"
 
-void KzObject_KzObject_sum_part_vertex_counts(uint32_t pnx_entry, struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void KzObject_KzObject_sum_part_vertex_counts(uint32_t pnx_entry, struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[116];
@@ -21,10 +21,10 @@ uint32_t ebp;
 ;
     switch (pnx_entry)
     {
-    case 0x1002a71eu: ecx = in_ecx; in_ebx = machine_ebx; in_ebp = machine_ebp; esi = machine_esi; self = XI_CAST(struct KzObject *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-16)); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_edi = xi_ld32(pnx_sp0 + (-16)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1002a71e;
-    case 0x1002a728u: ecx = in_ecx; esi = machine_esi; self = XI_CAST(struct KzObject *, machine_edi); in_ebp = xi_ld32(pnx_sp0 + (-24)); in_ebx = xi_ld32(pnx_sp0 + (-20)); in_edi = xi_ld32(pnx_sp0 + (-16)); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_ebp = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-16)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1002a728;
-    case 0x1002a745u: ecx = in_ecx; ebx = machine_ebx; ebp = machine_ebp; esi = machine_esi; goto E_1002a745;
-    case 0x1002a747u: ecx = in_ecx; ebx = machine_ebx; ebp = machine_ebp; esi = machine_esi; loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_1002a747;
+    case 0x1002a71eu: ecx = (*out_ecx); in_ebx = machine_ebx; in_ebp = machine_ebp; esi = machine_esi; self = XI_CAST(struct KzObject *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-16)); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_edi = xi_ld32(pnx_sp0 + (-16)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1002a71e;
+    case 0x1002a728u: ecx = (*out_ecx); esi = machine_esi; self = XI_CAST(struct KzObject *, machine_edi); in_ebp = xi_ld32(pnx_sp0 + (-24)); in_ebx = xi_ld32(pnx_sp0 + (-20)); in_edi = xi_ld32(pnx_sp0 + (-16)); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_ebp = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-16)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1002a728;
+    case 0x1002a745u: ecx = (*out_ecx); ebx = machine_ebx; ebp = machine_ebp; esi = machine_esi; goto E_1002a745;
+    case 0x1002a747u: ecx = (*out_ecx); ebx = machine_ebx; ebp = machine_ebp; esi = machine_esi; loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_1002a747;
     default: break;
     }
 E_1002a700:
@@ -35,7 +35,7 @@ E_1002a700:
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-16)));
     t1 = (KzObject_GetOsmResFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == t2)
     {
         ebx = in_ebx;

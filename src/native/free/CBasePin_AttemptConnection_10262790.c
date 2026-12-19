@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBasePin_AttemptConnection_10262790.h"
 
-uint32_t CBasePin_AttemptConnection(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CBasePin_AttemptConnection(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,7 +37,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (40))))((uint32_t)(uintptr_t)(self), arg1));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((int32_t)t2 >= 0)
     {
         edx = t3;
@@ -54,7 +54,7 @@ L_102627b6: ;
     t4 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (32))))((uint32_t)(uintptr_t)(self), arg2));
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (t5 != 0u)
     {
         eax = t5;
@@ -71,7 +71,7 @@ L_102627b6: ;
     *out_edx = xi_ld32(self + (0));
     t8 = xi_ld32(self + (0));
     t9 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (36))))((uint32_t)(uintptr_t)(self), arg2));
-    t10 = machine_edx;
+    t10 = (*out_edx);
     if ((int32_t)t9 < 0)
     {
         eax = t9;
@@ -95,8 +95,8 @@ L_102627b6: ;
     t13 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t14 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (48))))((uint32_t)(uintptr_t)(self), arg1));
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if ((int32_t)t14 >= 0)
     {
         edi = t14;
@@ -115,7 +115,7 @@ L_1026281b: ;
     t19 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (44))))((uint32_t)(uintptr_t)(self));
-    t20 = machine_edx;
+    t20 = (*out_edx);
     if (xi_ld32(self + (24)) != 0u)
     {
         eax = xi_ld32(self + (24));

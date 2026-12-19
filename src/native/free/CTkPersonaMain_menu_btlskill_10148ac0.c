@@ -3,19 +3,19 @@
 #include "CTkPersonaMain_menu_btlskill_10148ac0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void CTkPersonaMain_menu_btlskill(uint32_t in_eax, uint32_t in_edx)
+void CTkPersonaMain_menu_btlskill(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046376u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046356u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046336u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046316u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046296u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046276u, in_edx, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046376u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046356u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046336u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046316u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046296u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272046276u, (*out_edx), 0u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -3,7 +3,7 @@
 #include "MenuPanels_forward_indirect_e_1022bde0.h"
 #include "MenuPanels_forward_indirect_e_inner_step_1022bdf0.h"
 
-void MenuPanels_forward_indirect_e(uint32_t in_eax, uint32_t in_edx)
+void MenuPanels_forward_indirect_e(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

@@ -4,9 +4,8 @@
 #include "CTkMsgWinData_fn_10129cd0_10129cd0.h"
 #include "CTkMsgWinData_fn_10129d00_10129d00.h"
 
-uint32_t CTkMsgWinData_fn_10129c70(struct CTkMsgWinData *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkMsgWinData_fn_10129c70(struct CTkMsgWinData *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,9 +19,9 @@ uint32_t eax;
     uint32_t t5;
     t1 = arg_0x4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    t2 = CTkMsgWinData_fn_10129cd0(t1, in_edx, &pnx_callee_edx);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = CTkMsgWinData_fn_10129cd0(t1, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;

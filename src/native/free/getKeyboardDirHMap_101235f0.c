@@ -6,7 +6,7 @@
 #include "getKeyboardDirHMap_shared_step_b_10121530.h"
 #include "getKeyboardDirHMap_shared_step_c_10121200.h"
 
-void getKeyboardDirHMap(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void getKeyboardDirHMap(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KzOSM_fn_10029dd0(struct KzOSM *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+void KzOSM_fn_10029dd0(struct KzOSM *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx);

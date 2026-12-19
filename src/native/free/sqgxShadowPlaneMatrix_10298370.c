@@ -4,9 +4,8 @@
 #include "SqVec_Dot_10274890.h"
 #include "SqVec_Normalize_10274910.h"
 
-void sqgxShadowPlaneMatrix(uint32_t arg1, uint32_t in_ecx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
+void sqgxShadowPlaneMatrix(uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,8 +38,8 @@ double d10;
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
-    (SqVec_Normalize((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t4 = in_ecx;
+    (SqVec_Normalize((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, 0u, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    t4 = (*out_ecx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     t5 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x12cu;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t5));

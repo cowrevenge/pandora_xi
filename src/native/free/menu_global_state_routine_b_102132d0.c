@@ -1,13 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102132d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_global_state_routine_b_102132d0.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_getString_101c5e50.h"
+#include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "fn_10312090_10312090.h"
+#include "menu_do_doKeydown_10212aa0.h"
 
-void menu_global_state_routine_b(uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_global_state_routine_b(uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,15 +39,15 @@ uint32_t eax;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (268));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
-        t2 = machine_edx;
+        t1 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6870u)(0u);
-    t3 = machine_edx;
+    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, edi, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg3) + (268), (uint32_t)(0u));
     if (arg1 == 0u)
     {
@@ -57,8 +61,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10212aa0u)(6u, 0u);
-    t5 = machine_edx;
+    t4 = (menu_do_doKeydown(0u, XI_CAST(unsigned char *, arg3), 6u, 0u, in_ebx, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_10213321: ;
@@ -71,13 +75,13 @@ L_10213321: ;
             t6 = xi_ld32(XI_PTR(unsigned char *, arg3) + (264));
             t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg3) + (264))) + (36));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-            t8 = XiTextInputContext_getString(XI_CAST(unsigned char *, t7), 1u, 0u, t6, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
-            t9 = in_ecx;
-            t10 = machine_edx;
+            t8 = XiTextInputContext_getString(XI_CAST(unsigned char *, t7), 1u, 0u, t6, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t9 = (*out_ecx);
+            t10 = (*out_edx);
             *out_edx = t10;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-            t11 = fn_10312090(edi, t8, 0x20u, t8, machine_edx, &pnx_callee_edx);
-            t12 = machine_edx;
+            t11 = fn_10312090(edi, t8, 0x20u, t8, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+            t12 = (*out_edx);
             eax = t11;
             edx = t12;
         }

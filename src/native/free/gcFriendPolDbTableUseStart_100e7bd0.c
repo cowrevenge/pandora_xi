@@ -6,9 +6,8 @@
 #include "free_stat_wrapper_102536d0_102536d0.h"
 #include "pol_viewer_api_slot_408_1031033b.h"
 
-uint32_t gcFriendPolDbTableUseStart(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcFriendPolDbTableUseStart(uint32_t pnx_entry, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[620];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 580;
@@ -32,13 +31,13 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100e7bf4u: eax = in_eax; ecx = in_ecx; goto E_100e7bf4;
-    case 0x100e7bfeu: eax = in_eax; ecx = in_ecx; goto E_100e7bfe;
-    case 0x100e7c1bu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100e7c1b;
-    case 0x100e7c3au: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100e7c3a;
-    case 0x100e7c4cu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100e7c4c;
-    case 0x100e7c83u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100e7c83;
-    case 0x100e7c8cu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100e7c8c;
+    case 0x100e7bf4u: eax = (*out_eax); ecx = (*out_ecx); goto E_100e7bf4;
+    case 0x100e7bfeu: eax = (*out_eax); ecx = (*out_ecx); goto E_100e7bfe;
+    case 0x100e7c1bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100e7c1b;
+    case 0x100e7c3au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100e7c3a;
+    case 0x100e7c4cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100e7c4c;
+    case 0x100e7c83u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100e7c83;
+    case 0x100e7c8cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100e7c8c;
     default: break;
     }
 E_100e7bd0:
@@ -61,7 +60,7 @@ E_100e7bfe:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     xi_st32(pnx_sp0 + (-552), xi_ld32(pnx_sp0 + (-512)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ff10u)(0x14u, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u, 0u);
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     ecx = t1;
 E_100e7c1b:
     xi_st32(pnx_sp0 + (-532), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
@@ -73,7 +72,7 @@ E_100e7c1b:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     xi_st32(pnx_sp0 + (512), xi_ld32(pnx_sp0 + (-528)));
     t3 = (pol_viewer_api_slot_408(XI_CAST(unsigned char *, t2), edx), 0u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_100e7c3a:
@@ -98,9 +97,9 @@ E_100e7c4c:
     *out_ecx = t8;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (544), xi_ld32(pnx_sp0 + (-524)));
-    t10 = (NetCellFont_AcquireIfFree(0xau, 0x100f19a0u, 0x100f19b0u, eax, ecx, edx, 0u, &pnx_callee_eax), 0u);
-    t11 = in_ecx;
-    t12 = in_edx;
+    t10 = (NetCellFont_AcquireIfFree(0xau, 0x100f19a0u, 0x100f19b0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     eax = t10;
     ecx = t11;
     edx = t12;
@@ -108,8 +107,8 @@ E_100e7c83:
     xi_st32(pnx_sp0 + (-528), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (524), xi_ld32(pnx_sp0 + (-512)));
-    (NetCellFont_InitEntry(eax, xi_ld32(pnx_sp0 + (-524)), xi_ld32(pnx_sp0 + (-520)), 0x100e7cf0u, &pnx_callee_eax), 0u);
-    t13 = in_edx;
+    (NetCellFont_InitEntry(eax, xi_ld32(pnx_sp0 + (-524)), xi_ld32(pnx_sp0 + (-520)), 0x100e7cf0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (*out_edx);
     edx = t13;
 E_100e7c8c:
     *out_edx = edx;

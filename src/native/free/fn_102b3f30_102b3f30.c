@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_102b3f30_102b3f30.h"
 
-uint32_t fn_102b3f30(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fn_102b3f30(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,20 +36,20 @@ uint32_t ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1, 4u, 1u, arg2);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1 + 4u, 4u, 1u, arg2);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-48)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1 + 8u, 4u, 1u, arg2);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) != 1u)
     {
         ecx = t8;
@@ -63,13 +63,13 @@ uint32_t ecx;
         *out_ecx = arg1 + 0xcu;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-16)));
         t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1 + 0xcu, 4u, 1u, arg2);
-        t11 = in_ecx;
+        t11 = (*out_ecx);
         *out_ecx = t11;
         *out_edx = arg1 + 0x10u;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
         t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1 + 0x10u, 4u, 1u, arg2);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         ecx = t13;
         edx = t14;
         esi = esi + t10 + t12;
@@ -78,8 +78,8 @@ uint32_t ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
     t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1 + 0x14u, 4u, 1u, arg2);
-    t16 = in_ecx;
-    t17 = machine_edx;
+    t16 = (*out_ecx);
+    t17 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) != 1u)
     {
         edx = t17;
@@ -94,12 +94,12 @@ uint32_t ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1 + 0x18u, 4u, 1u, arg2);
-        t19 = in_ecx;
-        t20 = machine_edx;
+        t19 = (*out_ecx);
+        t20 = (*out_edx);
         *out_edx = t20;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
         t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292200u)(arg1 + 0x1cu, 4u, 1u, arg2);
-        t22 = machine_edx;
+        t22 = (*out_edx);
         edx = t22;
         esi = esi + t18 + t21;
     }

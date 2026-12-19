@@ -3,7 +3,7 @@
 #include "pol_message_request_open_shared_step_wrapper_100f75c0.h"
 #include "pol_message_request_open_shared_step_100f2550.h"
 
-uint32_t pol_message_request_open_shared_step_wrapper(uint32_t arg4, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t pol_message_request_open_shared_step_wrapper(uint32_t arg4, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
@@ -29,7 +29,7 @@ L_100f75d0: ;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (0)));
     t1 = pol_message_request_open_shared_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, 0u, arg3, arg4, &pnx_callee_eax);
-    t2 = in_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

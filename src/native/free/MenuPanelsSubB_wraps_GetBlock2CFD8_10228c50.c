@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10228c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubB_wraps_GetBlock2CFD8_10228c50.h"
+#include "NetCellFont_GetBlock2CFD8_100e47a0.h"
+#include "send_0x0DB_config_language_wrapper_b_100e4610.h"
 
-void MenuPanelsSubB_wraps_GetBlock2CFD8(unsigned char *self, uint32_t sp0, uint32_t in_eax)
+void MenuPanelsSubB_wraps_GetBlock2CFD8(unsigned char *self, uint32_t in_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -16,7 +21,7 @@ const unsigned char *local = pnx_sp0 - (4);
     const uint32_t ecx = xi_ld32(self + (100));
     xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(ecx));
 
-    ((uint32_t (*)(void))(uintptr_t)0x100e4610u)();
+    (send_0x0DB_config_language_wrapper_b(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     if ((in_eax & 0xFFu) == 0u)
     {

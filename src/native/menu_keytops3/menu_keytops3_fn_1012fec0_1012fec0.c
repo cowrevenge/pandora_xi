@@ -5,8 +5,10 @@
 #include "CTkStringDlg_SetMode_1014f250.h"
 #include "menu_keytops3_fn_10130360_10130360.h"
 
-void menu_keytops3_fn_1012fec0(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_keytops3_fn_1012fec0(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -23,9 +25,9 @@ void menu_keytops3_fn_1012fec0(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
         iVar2 = iVar2 + -1;
       } while (iVar2 != 0);
       uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 46u);
-      (CTkStringDlg_SetCaptionString(XI_CAST(unsigned char *, in_ecx), uVar1, 0u, in_edx), 0u);
+      (CTkStringDlg_SetCaptionString(XI_CAST(unsigned char *, (*out_ecx)), uVar1, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578470u))) + (348), (uint16_t)(0));
-      (CTkStringDlg_SetMode(XI_CAST(uint32_t *, in_ecx), 1u, in_eax, in_edx), 0u);
+      (CTkStringDlg_SetMode(XI_CAST(uint32_t *, (*out_ecx)), 1u, in_eax, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578470u))) + (24), (uint32_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (436), (uint16_t)(0x16));
       return;

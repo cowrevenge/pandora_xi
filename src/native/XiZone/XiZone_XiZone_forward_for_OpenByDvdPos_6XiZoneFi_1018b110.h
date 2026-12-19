@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t in_eax, uint32_t in_edx);
+void XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t in_eax, uint32_t *out_edx);
 extern void pnx_tail_1018b8e0_1018b110(uint32_t a0, uint32_t a1, uint32_t a2);

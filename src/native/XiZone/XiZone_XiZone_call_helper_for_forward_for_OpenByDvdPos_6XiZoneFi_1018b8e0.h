@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t param_1, uint32_t in_eax, uint32_t in_edx);
+void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);

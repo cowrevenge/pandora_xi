@@ -8,7 +8,6 @@ uint32_t debug_print_md5(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[348];
@@ -23,12 +22,12 @@ uint32_t t1;
     *out_ecx = arg2;
     xi_st32(pnx_sp0 + (-280), xi_ld32(pnx_sp0 + (-260)));
     t1 = (NetCellFont_AddOne(arg2, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-268), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(0x1036c178u));
     xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-256)));
-    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), 0x1036c178u, t1, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), 0x1036c178u, t1, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     return t1;
 L_10116d70: ;
     return arg2 + 1u;

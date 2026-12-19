@@ -3,9 +3,8 @@
 #include "XiAtelBuff_do_rand_10089ee0.h"
 #include "rand_103149e0.h"
 
-void XiAtelBuff_do_rand(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
+void XiAtelBuff_do_rand(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -23,12 +22,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10089ee9u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = machine_esi; goto E_10089ee9;
-    case 0x10089efdu: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089efd;
-    case 0x10089f02u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089f02;
-    case 0x10089f13u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089f13;
-    case 0x10089f18u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089f18;
-    case 0x10089f31u: eax = in_eax; edx = machine_edx; in_esi = machine_esi; goto E_10089f31;
+    case 0x10089ee9u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = machine_esi; goto E_10089ee9;
+    case 0x10089efdu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089efd;
+    case 0x10089f02u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089f02;
+    case 0x10089f13u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089f13;
+    case 0x10089f18u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10089f18;
+    case 0x10089f31u: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_10089f31;
     default: break;
     }
 E_10089ee0:
@@ -37,7 +36,7 @@ E_10089ee0:
 E_10089ee9:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, &pnx_callee_edx));
+    t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = xi_divs(t1, 0x33u);
     t3 = xi_mods(t1, 0x33u);
     if (t3 != 0u)
@@ -56,7 +55,7 @@ E_10089efd:
 E_10089f02:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = rand(XI_CAST(unsigned char *, 0x33u), edx, edx, &pnx_callee_edx);
+    t4 = rand(XI_CAST(unsigned char *, 0x33u), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
     t5 = xi_divs(t4, 0x33u);
     t6 = xi_mods(t4, 0x33u);
     if (t6 != 0u)

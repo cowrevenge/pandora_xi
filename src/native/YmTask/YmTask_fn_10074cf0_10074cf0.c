@@ -3,7 +3,7 @@
 #include "YmTask_fn_10074cf0_10074cf0.h"
 #include "CMoTask_Release_10074ab0.h"
 
-void YmTask_fn_10074cf0(uint32_t pnx_entry, struct YmTask *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+void YmTask_fn_10074cf0(uint32_t pnx_entry, struct YmTask *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[84];
@@ -17,14 +17,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10074cfdu: in_eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074cfd;
-    case 0x10074d01u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d01;
-    case 0x10074d07u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d07;
-    case 0x10074d0bu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d0b;
-    case 0x10074d10u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d10;
-    case 0x10074d15u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d15;
-    case 0x10074d1au: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d1a;
-    case 0x10074d21u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d21;
+    case 0x10074cfdu: in_eax = machine_eax; ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074cfd;
+    case 0x10074d01u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d01;
+    case 0x10074d07u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d07;
+    case 0x10074d0bu: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d0b;
+    case 0x10074d10u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d10;
+    case 0x10074d15u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d15;
+    case 0x10074d1au: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmTask *, machine_ebx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d1a;
+    case 0x10074d21u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10074d21;
     default: break;
     }
 E_10074cf0:
@@ -58,7 +58,7 @@ L_10074d1a: ;
 E_10074d1a:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = CMoTask_Release(XI_CAST(unsigned char *, ecx), eax, &pnx_callee_eax);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
     goto L_10074d01;

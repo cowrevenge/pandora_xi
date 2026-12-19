@@ -10,10 +10,9 @@
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "forward_to_help_set_member_indirect_a_stub_102213b0.h"
 
-void Help_UpdateFromFlags(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void Help_UpdateFromFlags(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -44,8 +43,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = KmItem_fn_100fc160();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((t1 >> 8u & 0x10u) != 0u)
     {
         eax = t1;
@@ -57,7 +56,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t4 = KmItem_fn_100fc160();
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if ((t4 >> 8u & 8u) != 0u)
     {
         eax = t4;
@@ -78,8 +77,8 @@ L_100872db: ;
         ecx = (XI_GLOBAL(uint32_t, 0x105781f8u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = Help_UpdateFromFlags_inner_step(XI_CAST(unsigned char *, ecx + 0x20u), XI_CAST(uint32_t *, 0x80000000u), 0x80000000u);
-        t7 = machine_edx;
+        t6 = Help_UpdateFromFlags_inner_step(XI_CAST(unsigned char *, ecx + 0x20u), 0x80000000u);
+        t7 = (*out_edx);
         eax = t6;
         ecx = (XI_GLOBAL(uint32_t, 0x105781f8u));
         edx = t7;
@@ -92,9 +91,9 @@ L_100872db: ;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                (Help_wraps_help_message_table_get(XI_CAST(unsigned char *, ecx + 0x20u), 0x80000000u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-                t10 = in_ecx;
-                t11 = machine_edx;
+                (Help_wraps_help_message_table_get(XI_CAST(unsigned char *, ecx + 0x20u), 0x80000000u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t10 = (*out_ecx);
+                t11 = (*out_edx);
                 ecx = t10;
                 edx = t11;
             }
@@ -109,8 +108,8 @@ L_100872db: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
                 (Help_UpdateFromFlags_inner_step_b(XI_CAST(uint32_t *, ecx + 0x20u), 0x80000000u), 0u);
-                t8 = in_ecx;
-                t9 = machine_edx;
+                t8 = (*out_ecx);
+                t9 = (*out_edx);
                 ecx = t8;
                 edx = t9;
             }
@@ -120,8 +119,8 @@ L_100872db: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t12 = KmItem_fn_100fc160();
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if ((t12 & 0x200000u) != 0u)
     {
         eax = t12;
@@ -133,7 +132,7 @@ L_100872db: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t15 = KmItem_fn_100fc160();
-    t16 = machine_edx;
+    t16 = (*out_edx);
     if ((t15 >> 8u & 8u) != 0u)
     {
         eax = t15;
@@ -155,7 +154,7 @@ L_10087348: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t17 = Help_UpdateFromFlags_inner_step_a(XI_CAST(unsigned char *, ecx + 0x20u), 0x40000000u);
-        t18 = machine_edx;
+        t18 = (*out_edx);
         eax = t17;
         ecx = (XI_GLOBAL(uint32_t, 0x105781f8u));
         edx = t18;
@@ -179,14 +178,14 @@ L_10087384: ;
         {
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            (Help_wraps_help_message_table_get_a(XI_CAST(unsigned char *, ecx + 0x20u), 0x40000000u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-            t19 = machine_edx;
+            (Help_wraps_help_message_table_get_a(XI_CAST(unsigned char *, ecx + 0x20u), 0x40000000u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t19 = (*out_edx);
             if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0u)
             {
                 eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
                 edx = t19;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                (forward_to_help_set_member_indirect_a_stub(eax, eax + 0x20u, machine_edx), 0u);
+                (forward_to_help_set_member_indirect_a_stub(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             }
         }
     }

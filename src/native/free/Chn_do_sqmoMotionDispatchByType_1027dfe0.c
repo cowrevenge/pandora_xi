@@ -5,9 +5,10 @@
 #include "game_in_file_sqmoMixerMotion_b_shared_step_1028d910.h"
 #include "sqmoMotionDispatchByType_1028d930.h"
 
-void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,7 +34,7 @@ double d10;
         *out_edx = t4;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t5 = (game_in_file_sqmoMixerMotion_b_shared_step(XI_CAST(unsigned char *, arg2), t4, arg2, t4), 0u);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
@@ -43,8 +44,8 @@ double d10;
         *out_eax = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t2 = (sqmoMotionDispatchByType(arg2, arg2, eax, 0u, 0u, arg2, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-        t3 = machine_edx;
+        t2 = (sqmoMotionDispatchByType(arg2, arg2, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
@@ -64,8 +65,8 @@ double d10;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), esi, eax, 0u, edx, esi), 0u);
-    t9 = machine_edx;
+    (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), esi, eax, esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg3) + (156)) == 0x3f800000u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (156));

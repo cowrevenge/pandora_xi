@@ -3,7 +3,7 @@
 #include "gcConfGmLevelGet_101cc350.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t gcConfGmLevelGet(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+uint32_t gcConfGmLevelGet(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;

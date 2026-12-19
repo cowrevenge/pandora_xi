@@ -4,11 +4,11 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "NetCellFont_SelectNext_100e8c70.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
+#include "send_0x077_group_change2_100e9420.h"
 
-void YkWndPartyMember_menu_prty(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndPartyMember_menu_prty(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,9 +24,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)(YkWndPartyLeader1_fn_100e8b80((uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_edx));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(YkWndPartyLeader1_fn_100e8b80((uint32_t)(uintptr_t)(self), edx, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -42,18 +42,18 @@ L_1020531e: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e9420u)(0u, eax + 2u, 5u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        send_0x077_group_change2(XI_CAST(unsigned char *, 0u), eax + 2u, 5u, 5u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if (t6 != 0u)
     {
         eax = t6;
@@ -65,6 +65,6 @@ L_1020531e: ;
     edx = t8;
 L_1020533d: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385498u, edx, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385498u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

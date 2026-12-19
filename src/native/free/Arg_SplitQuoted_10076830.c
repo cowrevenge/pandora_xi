@@ -4,7 +4,7 @@
 #include "Arg_CopyCharOrPair_100769f0.h"
 #include "Arg_StripQuotes_10076a70.h"
 
-uint32_t Arg_SplitQuoted(uint32_t arg5, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x18, uint32_t *out_ebx, uint32_t *out_ecx)
+uint32_t Arg_SplitQuoted(uint32_t arg5, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x18, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -75,8 +75,8 @@ L_100768a3: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t6 = Arg_CopyCharOrPair(esi, ebx, edi, edx);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if (t6 == 0u)
     {
         eax = t6;
@@ -133,8 +133,8 @@ L_1007697a: ;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t15 = Arg_CopyCharOrPair(esi, ebx, edi, edx);
-        t16 = in_ecx;
-        t17 = machine_edx;
+        t16 = (*out_ecx);
+        t17 = (*out_edx);
         if (t15 == 0u)
         {
             ebx = ebx + t15;
@@ -199,8 +199,8 @@ L_100768e9: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));
     t9 = Arg_CopyCharOrPair(esi, ebx, edi, edx);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if (t9 == 0u)
     {
         eax = t9;

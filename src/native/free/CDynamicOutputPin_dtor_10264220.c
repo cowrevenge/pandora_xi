@@ -3,7 +3,7 @@
 #include "CDynamicOutputPin_dtor_10264220.h"
 #include "CBasePin_dtor_10262560.h"
 
-void CDynamicOutputPin_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CDynamicOutputPin_dtor(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,8 +39,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))((uint32_t)(uintptr_t)(self), eax);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         ecx = t3;
         edx = t4;
     }
@@ -50,8 +50,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, eax);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         ecx = t5;
         edx = t6;
     }
@@ -59,9 +59,9 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103292f4u))))(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa4u)));
-    t8 = machine_edx;
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t8;
-    CBasePin_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), t7, t8, 0u, 0u, t8, (uint32_t *)(uintptr_t)(out_eax)); return;
+    CBasePin_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), t8, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

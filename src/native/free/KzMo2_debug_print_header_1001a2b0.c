@@ -4,7 +4,7 @@
 #include "Font_QueueText_100384b0.h"
 #include "free_snprintf_10313507_10313507.h"
 
-uint32_t KzMo2_debug_print_header(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KzMo2_debug_print_header(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[1168];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,7 +42,7 @@ double d12;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (-1100), xi_ld32(pnx_sp0 + (-1024)));
     free_snprintf_10313507((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0x400u, 0x1035108cu, t1, in_edi, in_esi);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-1052), (uint32_t)(0u));
     d3 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) + (double)(XI_GLOBAL(float, 0x1032a1acu)));
     arg_0x8 = xi_as_u32((float)((float)d3));
@@ -60,7 +60,7 @@ double d12;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1048), xi_ld32(pnx_sp0 + (-1056)));
     free_snprintf_10313507((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0x400u, 0x1035107cu, t5, (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), arg1);
-    t6 = in_edx;
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-1084), (uint32_t)(0u));
     d7 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) + (double)(XI_GLOBAL(float, 0x1032a1acu)));
     arg_0x8 = xi_as_u32((float)((float)d7));
@@ -71,7 +71,7 @@ double d12;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1056), xi_ld32(pnx_sp0 + (-1080)));
     (Font_QueueText((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), arg1, t8, 0u, 0u), 0u);
-    t9 = in_ecx;
+    t9 = (*out_ecx);
     t10 = (uint32_t)(int16_t)xi_ld16(self + (52));
     xi_st32(pnx_sp0 + (-1036), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(0x10351070u));
@@ -90,8 +90,8 @@ double d12;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1024), xi_ld32(pnx_sp0 + (-1048)));
     (Font_QueueText((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), arg1, t13, 0u, 0u), 0u);
-    t14 = in_ecx;
-    t15 = in_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     d16 = (double)xi_ldf32(self + (54));
     xi_stf64(pnx_sp0 + (-1040), (double)(d16));
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(0x10351064u));
@@ -101,8 +101,8 @@ double d12;
     *out_edx = t15;
     xi_st32(pnx_sp0 + (1048), xi_ld32(pnx_sp0 + (-1028)));
     t17 = free_snprintf_10313507((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), 0x400u, 0x10351064u, cow_dlo(d16), cow_dhi(d16), in_edi);
-    t18 = in_ecx;
-    t19 = in_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-1036), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(t18));
     d20 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 + (double)(XI_GLOBAL(float, 0x1032a1acu)));
@@ -112,7 +112,7 @@ double d12;
     *out_edx = t19;
     xi_st32(pnx_sp0 + (1028), xi_ld32(pnx_sp0 + (-1032)));
     t21 = (Font_QueueText((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), arg1, cow_f2bits(d20), 0u, 0u), 0u);
-    t22 = in_edx;
+    t22 = (*out_edx);
     *out_edx = t22;
     return t21;
     return 0u;

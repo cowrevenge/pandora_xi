@@ -8,7 +8,8 @@ uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    ecx = (uint32_t)(uintptr_t)(self);
+
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = arg1;
     esi = arg2;
 L_1026609b: ;

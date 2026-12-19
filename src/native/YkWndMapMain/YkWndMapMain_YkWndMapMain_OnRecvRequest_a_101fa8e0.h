@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndMapMain_YkWndMapMain_OnRecvRequest_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void YkWndMapMain_YkWndMapMain_OnRecvRequest_a(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

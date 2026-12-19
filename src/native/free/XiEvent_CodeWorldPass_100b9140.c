@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeWorldPass_100b9140.h"
 
-void XiEvent_CodeWorldPass(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiEvent_CodeWorldPass(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -46,8 +46,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x1bu, 0u, 0u);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 == 0u) goto L_100b9207;
     eax = t3;
     ecx = t4;
@@ -73,8 +73,8 @@ L_100b91ca: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x1bu, 0u, 0u);
-    t9 = in_ecx;
-    t10 = in_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if (t8 == 0u) goto L_100b9207;
     eax = t8;
     ecx = t9;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YmResource_fn_100ac2f0(struct YmResource *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_ecx, uint32_t *out_ecx);
+uint32_t YmResource_fn_100ac2f0(struct YmResource *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx);

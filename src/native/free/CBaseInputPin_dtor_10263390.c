@@ -3,7 +3,7 @@
 #include "CBaseInputPin_dtor_10263390.h"
 #include "CBasePin_dtor_10262560.h"
 
-void CBaseInputPin_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CBaseInputPin_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[96];
@@ -41,14 +41,14 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         xi_st32(self + (156), (uint32_t)(0u));
         eax = t2;
         edx = t3;
     }
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (CBasePin_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, edx, 0u, 0u, edx, &pnx_callee_eax), 0u);
+    (CBasePin_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t4));
     return;

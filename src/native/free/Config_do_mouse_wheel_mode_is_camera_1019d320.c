@@ -4,7 +4,7 @@
 #include "isModKeyboardB_101236b0.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-void Config_do_mouse_wheel_mode_is_camera(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Config_do_mouse_wheel_mode_is_camera(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +14,7 @@ void Config_do_mouse_wheel_mode_is_camera(uint32_t param_1, uint32_t in_eax, uin
     uVar1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
       if ((char)uVar1 != '\0') {
         (isModKeyboardB(0xaa, (((uint32_t)(((uint32_t)uVar1 >> 8)) & 0xffffffu) << 8 | ((uint32_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (69))) & 0xffu))), 0u);
-        (isModKeyboardB(0xa9, (((uint32_t)(((uint32_t)in_ecx >> 8)) & 0xffffffu) << 8 | ((uint32_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (70))) & 0xffu))), 0u);
+        (isModKeyboardB(0xa9, (((uint32_t)(((uint32_t)(*out_ecx) >> 8)) & 0xffffffu) << 8 | ((uint32_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (70))) & 0xffu))), 0u);
       }
       return;
 /* COW_LIFTED END */

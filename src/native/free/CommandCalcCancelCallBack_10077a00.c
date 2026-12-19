@@ -3,12 +3,12 @@
 #include "CommandCalcCancelCallBack_10077a00.h"
 #include "FsMacroContainer_stopMacro_101a1cb0.h"
 
-void CommandCalcCancelCallBack(uint32_t ecx, uint32_t in_eax, uint32_t *out_eax)
+void CommandCalcCancelCallBack(uint32_t ecx, uint32_t *out_eax)
 {
 const uint8_t flag = (XI_GLOBAL(uint8_t, 0x1047d496u));
 
     /* mov al, byte ptr [0x1047d496] */
-    *out_eax = (in_eax & 0xFFFFFF00u) | (uint32_t)flag;
+    *out_eax = ((*out_eax) & 0xFFFFFF00u) | (uint32_t)flag;
 
     /* test al, al / je */
     if (flag == 0)

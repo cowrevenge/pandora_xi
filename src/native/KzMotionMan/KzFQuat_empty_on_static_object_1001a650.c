@@ -3,7 +3,7 @@
 #include "KzFQuat_empty_on_static_object_1001a650.h"
 #include "KzFQuat_fn_10032a70_10032a70.h"
 
-void KzFQuat_empty_on_static_object(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void KzFQuat_empty_on_static_object(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

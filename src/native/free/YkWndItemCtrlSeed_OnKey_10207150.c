@@ -2,16 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlSeed_OnKey_10207150.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#include "YkWndItem_Close_101f2600.h"
 #include "YkWndItem_Open_101f23a0.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
+#include "system_message_decode_and_put_100a1860.h"
 
-void YkWndItemCtrlSeed_OnKey(uint32_t arg4, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemCtrlSeed_OnKey(uint32_t arg4, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -50,14 +51,14 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
-    t1 = machine_edx;
+    YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x10664420u));
     t2 = (XI_GLOBAL(uint32_t, 0x10664420u));
-    t3 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t2, eax, in_ebx, (XI_GLOBAL(uint32_t, 0x10663740u)), in_edi, edx, in_esi, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t3 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t2, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664420u))) + (10));
-    t5 = (YkWndList_SetCurPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t4, 0u, t3, (XI_GLOBAL(uint32_t, 0x10663740u)), 0u, t4, t4, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t6 = machine_edx;
+    t5 = (YkWndList_SetCurPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t4, 0u, 0u, t3, 0u, 0u, 0u, t4, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_10207194: ;
@@ -65,28 +66,28 @@ L_10207194: ;
     *out_edx = in_edx;
     t7 = (XI_GLOBAL(uint32_t, 0x10663740u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = YkWndItem_Close(XI_CAST(unsigned char *, t7), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     *out_edx = t10;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, 0x30u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_eax = arg4;
     *out_edx = t12;
     t13 = (XI_GLOBAL(uint32_t, 0x10664520u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t14 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t13), 0x102070c0u, arg4, t11, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t14 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t13), 0x102070c0u, arg4, t11, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     *out_ecx = t15;
     *out_edx = t16;
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1860u)(0x53u);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t17 = (system_message_decode_and_put(0u, 0x53u, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     *out_edx = t19;
-    t20 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t18), t18, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t21 = machine_edx;
+    t20 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t18), t18, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (*out_edx);
     eax = t20;
     edx = t21;
 L_102071d8: ;

@@ -6,5 +6,5 @@ void CMoProcessor_fn_1006cc70(struct CMoProcessor *self, uint32_t in_edx)
 {
 ;
 
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (156))))(((uint32_t)(uintptr_t)self->field_0x0), (uint32_t)(uintptr_t)(self), in_edx); return;
 }

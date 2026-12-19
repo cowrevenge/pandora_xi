@@ -7,14 +7,13 @@
 #include "YkMyroom_ChangeMode_101d3380.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-void CTkInspect_CTkInspect_OnCreate(struct CTkInspect *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkInspect_CTkInspect_OnCreate(struct CTkInspect *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,8 +33,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f5b4u, edx, esi, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f5b4u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((self->field_0x14f) == 0xffu)
     {
         eax = t1;
@@ -53,8 +52,8 @@ uint32_t eax;
 L_1013358a: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t3 = equip_slot_index_from_id(esi, &pnx_callee_edx);
-        t4 = machine_edx;
+        t3 = equip_slot_index_from_id(esi, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_edx);
         if ((int16_t)t3 >= 0)
         {
             eax = t3;
@@ -62,13 +61,13 @@ L_1013358a: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
             t5 = (CTkInspect_OnCreate_shared_step((uint32_t)(int16_t)eax, &pnx_callee_eax), 0u);
-            t6 = machine_edx;
+            t6 = (*out_edx);
             if (t5 == 8u)
             {
                 eax = t5;
                 edx = t6;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, esi, eax, (uint32_t)(uintptr_t)((self->field_0x8)), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, esi, eax, (uint32_t)(uintptr_t)((self->field_0x8)), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             }
         }
         if ((int32_t)(esi + 1u) <= (int16_t)xi_ld16(XI_PTR(unsigned char *, (self->field_0x8)) + (88)))
@@ -84,8 +83,8 @@ L_101335bf: ;
         *out_eax = eax;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t9 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 4u, t8, t7, in_ebx, (XI_GLOBAL(uint32_t, 0x106631d4u)), in_edi, edx, esi, in_zf, in_ebp, in_ebx, in_edi, edx, esi, 4u, t8, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t10 = machine_edx;
+        t9 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 4u, t8, t7, in_edi, edx, esi, in_zf, in_ebp, in_ebx, in_edi, esi, 4u, t8, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }

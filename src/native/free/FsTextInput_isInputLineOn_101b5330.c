@@ -4,7 +4,7 @@
 #include "FsCandidateItem_copy_from_101b45c0.h"
 #include "FsCandidateItem_set_base_vtable_101b45b0.h"
 
-void FsTextInput_isInputLineOn(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsTextInput_isInputLineOn(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -13,7 +13,7 @@ void FsTextInput_isInputLineOn(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FsCandidateItem_copy_from(XI_CAST(unsigned char *, in_ecx), XI_CAST(uint32_t *, in_eax)), 0u);
+    (FsCandidateItem_copy_from(XI_CAST(unsigned char *, (*out_ecx)), XI_CAST(uint32_t *, (*out_eax))), 0u);
       (FsCandidateItem_set_base_vtable(XI_CAST(uint32_t *, ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))))), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

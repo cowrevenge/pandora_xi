@@ -3,7 +3,7 @@
 #include "SendReqPost_reject_100f7e40.h"
 #include "wng_print_100f7bc0.h"
 
-void SendReqPost_reject(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void SendReqPost_reject(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,7 +15,7 @@ void SendReqPost_reject(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uin
     if ((param_2 < 0) || (7 < param_2)) {
         *out_eax = (uint32_t)(0); return;
       }
-      iVar1 = wng_print(XI_CAST(unsigned char *, in_ecx), 9, 1, param_2, 0xffffffff, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      iVar1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 9, 1, param_2, 0xffffffff, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(iVar1 != 0); return;
 /* COW_LIFTED END */
 }

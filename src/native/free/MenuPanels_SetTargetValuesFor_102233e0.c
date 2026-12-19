@@ -5,9 +5,10 @@
 #include "CTkInputCtrl_fn_10157860_10157860.h"
 #include "menu_abisortw_fn_10224160_10224160.h"
 
-void MenuPanels_SetTargetValuesFor(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanels_SetTargetValuesFor(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -47,8 +48,8 @@ uint32_t eax;
         *out_eax = (in_eax & 0xffffff00u) | 1u;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-        t1 = (menu_abisortw_fn_10224160(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10667148u))), arg1, eax, (XI_GLOBAL(uint32_t, 0x10667148u)), edx, &pnx_callee_eax), 0u);
-        t2 = machine_edx;
+        t1 = (menu_abisortw_fn_10224160(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10667148u))), arg1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         if (t1 == 0u)
         {
             eax = t1;
@@ -73,8 +74,8 @@ L_1022344c: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t3 = (menu_abisortw_fn_10224160(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10667148u))), loc_18, eax, (XI_GLOBAL(uint32_t, 0x10667148u)), edx, &pnx_callee_eax), 0u);
-        t4 = machine_edx;
+        t3 = (menu_abisortw_fn_10224160(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10667148u))), loc_18, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         if (t3 == 0u)
         {
             edx = t4;
@@ -98,7 +99,7 @@ L_10223470: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t6 = (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t5), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 2u), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
     (CTkInputCtrl_fn_10157860(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), esi, arg1), 0u);

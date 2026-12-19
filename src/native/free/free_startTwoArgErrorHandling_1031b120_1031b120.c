@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_startTwoArgErrorHandling_1031b120_1031b120.h"
 
-uint32_t free_startTwoArgErrorHandling_1031b120(uint32_t eax, uint32_t ebp, uint32_t in_eax, uint32_t old_ebp, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp)
+uint32_t free_startTwoArgErrorHandling_1031b120(uint32_t eax, uint32_t ebp, uint32_t old_ebp, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp)
 {
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -13,7 +13,7 @@ uint32_t free_startTwoArgErrorHandling_1031b120(uint32_t eax, uint32_t ebp, uint
     const uint32_t ebp_val = (uint32_t)(uintptr_t)(new_esp) + 0x20u;
 
     /* mov [ebp-0x20], eax */
-    xi_st32(XI_PTR(unsigned char *, ebp_val) + (-32), (uint32_t)(in_eax));
+    xi_st32(XI_PTR(unsigned char *, ebp_val) + (-32), (uint32_t)((*out_eax)));
 
     /* mov eax, [ebp+0x18]; mov [ebp-0x10], eax */
     const uint32_t arg5 = xi_ld32(XI_PTR(unsigned char *, ebp_val) + (24));

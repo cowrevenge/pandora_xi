@@ -6,12 +6,9 @@
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "menu_abisortw_fn_10222b90_10222b90.h"
 
-void AbilitySortMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void AbilitySortMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,16 +34,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1013fa78u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013fa78;
-    case 0x1013fa83u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013fa83;
-    case 0x1013fa8au: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013fa8a;
-    case 0x1013fa9bu: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013fa9b;
-    case 0x1013faacu: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013faac;
-    case 0x1013fabdu: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013fabd;
-    case 0x1013facdu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1013facd;
-    case 0x1013fad5u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013fad5;
-    case 0x1013fae6u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1013fae6;
-    case 0x1013faf2u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1013faf2;
+    case 0x1013fa78u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013fa78;
+    case 0x1013fa83u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013fa83;
+    case 0x1013fa8au: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013fa8a;
+    case 0x1013fa9bu: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013fa9b;
+    case 0x1013faacu: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013faac;
+    case 0x1013fabdu: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013fabd;
+    case 0x1013facdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1013facd;
+    case 0x1013fad5u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013fad5;
+    case 0x1013fae6u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013fae6;
+    case 0x1013faf2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1013faf2;
     default: break;
     }
 E_1013fa70:
@@ -81,8 +78,8 @@ E_1013fa8a:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t15 = (menu_abisortw_fn_10222b90(4u, 0u, 0u, 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t16 = machine_edx;
+    t15 = (menu_abisortw_fn_10222b90(4u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (*out_edx);
     *out_edx = t16;
     return;
 L_1013fa9b: ;
@@ -90,8 +87,8 @@ E_1013fa9b:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = (menu_abisortw_fn_10222b90(1u, 1u, 1u, 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t14 = machine_edx;
+    t13 = (menu_abisortw_fn_10222b90(1u, 1u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (*out_edx);
     *out_edx = t14;
     return;
 L_1013faac: ;
@@ -99,17 +96,17 @@ E_1013faac:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = (menu_abisortw_fn_10222b90(3u, 1u, 1u, 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t12 = machine_edx;
+    t11 = (menu_abisortw_fn_10222b90(3u, 1u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     *out_edx = t12;
     return;
 L_1013fabd: ;
 E_1013fabd:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x7fu, 0u, (uint32_t)(int16_t)arg2 - 1u, 0u, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 0x7fu, 0u, (uint32_t)(int16_t)arg2 - 1u, 0u, in_edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         eax = t6;
@@ -123,8 +120,8 @@ E_1013facd:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = (AbilitySortMenu_do_SetTargetActionCallBack(0u, eax, ecx, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t10 = machine_edx;
+    t9 = (AbilitySortMenu_do_SetTargetActionCallBack(0u, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (*out_edx);
     *out_edx = t10;
     return;
 L_1013fad5: ;
@@ -132,8 +129,8 @@ E_1013fad5:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = (menu_abisortw_fn_10222b90(2u, 0u, 1u, 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t5 = machine_edx;
+    t4 = (menu_abisortw_fn_10222b90(2u, 0u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_1013fae6: ;
@@ -141,8 +138,8 @@ E_1013fae6:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (KaMenuMount_Open(1u, 1u, eax, 0u, ecx, 0u, edx, 0u, 0u), 0u);
-    t3 = machine_edx;
+    t2 = (KaMenuMount_Open(1u, 1u, eax, 0u, ecx, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 L_1013faf2: ;

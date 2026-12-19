@@ -3,7 +3,7 @@
 #include "YkWndBazarMenu_OnInitialUpdatePrimitive_101dcf80.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void YkWndBazarMenu_OnInitialUpdatePrimitive(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndBazarMenu_OnInitialUpdatePrimitive(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -14,7 +14,7 @@ void YkWndBazarMenu_OnInitialUpdatePrimitive(uint32_t *param_1, uint32_t in_eax,
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 8u)) != 0) {
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), 16u, 3u, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 16u, 3u, in_eax, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

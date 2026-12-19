@@ -4,7 +4,7 @@
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
-uint32_t YkWndClinkItem_fn_101e3510(struct YkWndClinkItem *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t YkWndClinkItem_fn_101e3510(struct YkWndClinkItem *self, uint32_t arg1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -24,7 +24,7 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (YkWndClinkItem_fn_101e34d0((uint32_t)(uintptr_t)(self), eax, 0u, &pnx_callee_eax), 0u);
+    t1 = (YkWndClinkItem_fn_101e34d0((uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_edx), 0u);
     if (t1 == 0u)
     {
         eax = t1;
@@ -38,7 +38,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t2 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)), 1u, eax, &pnx_callee_edx);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     if ((uint8_t)t2 == 0u) goto L_101e3565;
     eax = t2;
     ecx = t3;
@@ -59,7 +59,7 @@ L_101e3565: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t5 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)), 2u, eax, &pnx_callee_edx);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     if ((uint8_t)t5 == 0u)
     {
         eax = t5;

@@ -3,14 +3,13 @@
 #include "TargetMenuSubF_get_second_form_raw_101564b0.h"
 #include "TargetMenuSubF_do_PickFormString_b_101557c0.h"
 
-void TargetMenuSubF_get_second_form_raw(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void TargetMenuSubF_get_second_form_raw(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,7 +23,7 @@ uint32_t t1;
     uint32_t t7;
     if (xi_ld32(self + (4)) != 0u) goto L_101564bc;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (20))))((uint32_t)(uintptr_t)(xi_ld32(self + (0))), (uint32_t)(uintptr_t)(self), in_edx); return;
 L_101564bc: ;
     t1 = xi_ld32(self + (32));
     t2 = xi_ld32(self + (36));
@@ -34,8 +33,8 @@ L_101564bc: ;
     *out_eax = t5;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = (TargetMenuSubF_do_PickFormString_b(t5, t4, t3, arg1, arg2, arg3, arg4, t2, t1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t7 = machine_edx;
+    t6 = (TargetMenuSubF_do_PickFormString_b(t5, t4, t3, arg1, arg2, arg3, arg4, t2, t1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (*out_edx);
     *out_edx = t7;
     return;
 }

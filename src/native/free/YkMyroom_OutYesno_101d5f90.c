@@ -4,13 +4,11 @@
 #include "XiDoorActor_OpenDoor_100ad1e0.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 
-void YkMyroom_OutYesno(uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkMyroom_OutYesno(uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,8 +27,8 @@ uint32_t eax;
     else
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 4u, 0u, (in_eax & 0xffffff00u) | (uint8_t)arg2, 0u, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 4u, 0u, (in_eax & 0xffffff00u) | (uint8_t)arg2, 0u, in_edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             eax = t1;
@@ -50,8 +48,8 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                t3 = (XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))) + (56))), 0u, eax, in_edi, edx, in_esi, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-                t4 = machine_edx;
+                t3 = (XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))) + (56))), 0u, in_edi, edx, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t4 = (*out_edx);
                 eax = t3;
                 edx = t4;
             }

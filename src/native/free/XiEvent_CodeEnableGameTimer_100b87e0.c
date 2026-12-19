@@ -3,7 +3,7 @@
 #include "XiEvent_CodeEnableGameTimer_100b87e0.h"
 #include "EnableGameTimer_10XiDateTimeFv_native_1018c4d0.h"
 
-void XiEvent_CodeEnableGameTimer(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
+void XiEvent_CodeEnableGameTimer(unsigned char *self, uint32_t in_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

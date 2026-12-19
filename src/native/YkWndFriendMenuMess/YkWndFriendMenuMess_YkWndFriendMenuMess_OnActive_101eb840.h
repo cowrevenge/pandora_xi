@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndFriendMenuMess_YkWndFriendMenuMess_OnActive(struct YkWndFriendMenuMess *self, uint32_t param, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx);
+uint32_t YkWndFriendMenuMess_YkWndFriendMenuMess_OnActive(struct YkWndFriendMenuMess *self, uint32_t param, uint32_t in_eax, uint32_t *out_edx);

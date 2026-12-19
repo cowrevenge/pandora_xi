@@ -4,11 +4,9 @@
 #include "YkWndCombine_Recv_inner_step_shared_step_101e1c90.h"
 #include "YkWndCombine_do_DatEntryCtor_101e2490.h"
 
-void YkWndCombine_IsSelected_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndCombine_IsSelected_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,11 +26,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101e1a8cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); goto E_101e1a8c;
-    case 0x101e1aafu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; goto E_101e1aaf;
-    case 0x101e1ab7u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; goto E_101e1ab7;
-    case 0x101e1acdu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; goto E_101e1acd;
-    case 0x101e1ad3u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_101e1ad3;
+    case 0x101e1a8cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); goto E_101e1a8c;
+    case 0x101e1aafu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; goto E_101e1aaf;
+    case 0x101e1ab7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; goto E_101e1ab7;
+    case 0x101e1acdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_ebx); esi = machine_esi; edi = machine_edi; goto E_101e1acd;
+    case 0x101e1ad3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_101e1ad3;
     default: break;
     }
 E_101e1a70:
@@ -61,8 +59,8 @@ E_101e1a8c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-44)));
-    t1 = YkWndCombine_do_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), esi, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = YkWndCombine_do_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), esi, 0u, 0u, 0u, eax, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t2;
@@ -79,8 +77,8 @@ E_101e1ab7:
             xi_st32(pnx_sp0 + (-32), (uint32_t)(2u));
             *out_ebx = (uint32_t)(uintptr_t)(self);
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            (YkWndCombine_Recv_inner_step_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 1u, eax, (uint32_t)(uintptr_t)(self), edi, edx, esi, edx, esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
-            t3 = machine_edx;
+            (YkWndCombine_Recv_inner_step_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 1u, eax, edi, edx, esi, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t3 = (*out_edx);
             edx = t3;
         }
     }

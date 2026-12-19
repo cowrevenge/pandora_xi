@@ -3,10 +3,11 @@
 #include "free_dt__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv_10060190_10060190.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "Time_Normalize_1018bc40.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "YmResource_dtor_1003b5c0.h"
 
-uint32_t free_dt__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv_10060190(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_dt__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv_10060190(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,8 +29,8 @@ uint32_t eax;
     xi_st32(self + (52), (uint32_t)(0x1032b940u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -40,24 +41,24 @@ uint32_t eax;
         edx = t2;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
-        t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+        t4 = (*out_edx);
         *out_eax = t3 + 0x5fcu;
         *out_edx = t4;
-        t5 = (Time_Normalize(XI_CAST(unsigned char *, t3 + 0x5fcu), 0u, eax, edx, &pnx_callee_edx), 0u);
-        t6 = machine_edx;
+        t5 = (Time_Normalize(XI_CAST(unsigned char *, t3 + 0x5fcu), 0u, eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x1003b5c0u)();
-    t8 = machine_edx;
+    t7 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (*out_edx);
     *out_edx = t8;
     t9 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, edx), 0u));
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if (arg1 & 1u)
     {
         eax = t9;

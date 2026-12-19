@@ -7,10 +7,8 @@
 #include "menu_bluinven_fn_101fda20_101fda20.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,9 +41,9 @@ uint32_t eax;
     {
         eax = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        operator_delete(eax, in_eax);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        operator_delete(eax, (*out_eax));
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
         ecx = t2;
         edx = t3;
@@ -55,8 +53,8 @@ uint32_t eax;
         t4 = xi_ld32(self + (8)) * 0x54u;
         t5 = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t6 = Allocator_Generic(t4, in_eax, edx, &pnx_callee_edx);
-        t7 = machine_edx;
+        t6 = Allocator_Generic(t4, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_edx);
         if (t6 == 0u)
         {
             edx = t7;
@@ -76,8 +74,8 @@ L_101fe8e8: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-                t8 = (item_list_row_reset_colors(XI_CAST(unsigned char *, edi), &pnx_callee_edx), 0u);
-                t9 = machine_edx;
+                t8 = (item_list_row_reset_colors(XI_CAST(unsigned char *, edi), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t9 = (*out_edx);
                 if (esi != 1u)
                 {
                     eax = t8;
@@ -95,8 +93,8 @@ L_101fe8e8: ;
 L_101fe900: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t10 = (menu_bluinven_fn_101fda20((XI_GLOBAL(uint32_t, 0x10663aacu)), esi, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    t10 = (menu_bluinven_fn_101fda20((XI_GLOBAL(uint32_t, 0x10663aacu)), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (*out_edx);
     if (t10 == 0xffffu)
     {
         edx = t11;
@@ -106,8 +104,8 @@ L_101fe900: ;
         eax = t10;
         edx = t11;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0x80509050u, 0xffffffffu, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax), 0u);
-        t12 = machine_edx;
+        (YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0x80509050u, 0xffffffffu, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (*out_edx);
         edx = t12;
     }
     if ((int32_t)(esi + 1u) < 12)

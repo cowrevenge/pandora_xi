@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiTimer_CXiTimer_update_high_resolution_100193b0.h"
 
-uint32_t CXiTimer_CXiTimer_update_high_resolution(uint32_t pnx_entry, struct CXiTimer *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiTimer_CXiTimer_update_high_resolution(uint32_t pnx_entry, struct CXiTimer *self, uint32_t in_eax, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,9 +19,9 @@ double d4;
 ;
     switch (pnx_entry)
     {
-    case 0x100193c1u: eax = in_eax; edx = in_edx; self = XI_CAST(struct CXiTimer *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_100193c1;
-    case 0x100193fdu: eax = in_eax; edx = in_edx; self = XI_CAST(struct CXiTimer *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_100193fd;
-    case 0x10019412u: eax = in_eax; edx = in_edx; self = XI_CAST(struct CXiTimer *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10019412;
+    case 0x100193c1u: eax = in_eax; edx = (*out_edx); self = XI_CAST(struct CXiTimer *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_100193c1;
+    case 0x100193fdu: eax = in_eax; edx = (*out_edx); self = XI_CAST(struct CXiTimer *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_100193fd;
+    case 0x10019412u: eax = in_eax; edx = (*out_edx); self = XI_CAST(struct CXiTimer *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10019412;
     default: break;
     }
 E_100193b0:

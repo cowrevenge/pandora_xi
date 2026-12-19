@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10164aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwHnYesNo_OnUpdatePrimitive_10164aa0.h"
+#include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 
-uint32_t CIwHnYesNo_OnUpdatePrimitive(unsigned char *self, uint32_t eax_in, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CIwHnYesNo_OnUpdatePrimitive(unsigned char *self, uint32_t eax_in, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
 const uint32_t edx = xi_ld32(self + (8));
     const uint16_t inc_val = (uint16_t)(xi_ld16(self + (44)) + 1u);
 
@@ -16,9 +20,9 @@ const uint32_t edx = xi_ld32(self + (8));
     *out_ecx = ecx;
     *out_edx = edx;
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118170u)(eax);
+    (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), eax, in_ebx, ecx, in_edi, edx, in_esi, in_edi, edx, in_esi, eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
-    *out_edx = in_edx;
-    return in_eax;
+    *out_edx = (*out_edx);
+    return (*out_eax);
     return eax;
 }

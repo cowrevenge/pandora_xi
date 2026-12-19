@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sound_thread_proc_inner_step_inner_step_1024c190.h"
 
-void sound_thread_proc_inner_step_inner_step(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void sound_thread_proc_inner_step_inner_step(uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ L_1024c1a8: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10388c18u + eax * 4u))))(esi + 4u);
-            t1 = machine_edx;
+            t1 = (*out_edx);
             ecx = (XI_GLOBAL(uint32_t, 0x106690e8u));
             edx = t1;
         }

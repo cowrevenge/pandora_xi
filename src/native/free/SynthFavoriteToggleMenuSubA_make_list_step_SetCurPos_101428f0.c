@@ -4,11 +4,11 @@
 #include "CTkItemData_GetItemDataMenber_wrapper_shared_step_10141e70.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
-void SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,8 +21,8 @@ uint32_t eax;
     uint32_t t2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((int32_t)t1 <= 0)
     {
         eax = t1;
@@ -55,10 +55,10 @@ L_10142918: ;
     edx = edx + 1u;
 L_10142924: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, eax, ecx, edi, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 L_10142930: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, eax, ecx, edi, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

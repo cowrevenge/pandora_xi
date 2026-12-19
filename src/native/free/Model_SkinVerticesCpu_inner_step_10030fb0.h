@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Model_SkinVerticesCpu_inner_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void Model_SkinVerticesCpu_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t forward_to_XiString_c_str_stub_d(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t forward_to_XiString_c_str_stub_d(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx);

@@ -3,7 +3,7 @@
 #include "Cursor_GetFlagBit4_wrapper_10124290.h"
 #include "Cursor_GetFlagBit4_10124110.h"
 
-void Cursor_GetFlagBit4_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void Cursor_GetFlagBit4_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -21,7 +21,7 @@ void Cursor_GetFlagBit4_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_e
       case 0x50:
       case 0x51:
       case 0x52:
-        cVar1 = (Cursor_GetFlagBit4(in_ecx, 69u, &pnx_callee_eax), 0u);
+        cVar1 = (Cursor_GetFlagBit4((*out_ecx), 69u, &pnx_callee_eax), 0u);
         *out_eax = (uint32_t)(cVar1 == '\0'); return;
       default:
         *out_eax = (uint32_t)(0); return;

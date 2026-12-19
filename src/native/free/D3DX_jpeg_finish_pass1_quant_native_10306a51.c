@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jpeg_finish_pass1_quant_native_10306a51.h"
 
-uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,12 +16,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10306a5du: self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_eax = in_edi; esi = 0u; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a5d;
-    case 0x10306a60u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a60;
-    case 0x10306a66u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a66;
-    case 0x10306a6cu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a6c;
-    case 0x10306a71u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a71;
-    case 0x10306a77u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a77;
+    case 0x10306a5du: self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); in_eax = in_edi; esi = 0u; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a5d;
+    case 0x10306a60u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a60;
+    case 0x10306a66u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a66;
+    case 0x10306a6cu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a6c;
+    case 0x10306a71u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a71;
+    case 0x10306a77u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); esi = in_esi; edi = in_edi; *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10306a77;
     default: break;
     }
 E_10306a51:

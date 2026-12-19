@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseRenderer_CompleteStateChange_1025e770.h"
 
-uint32_t CBaseRenderer_CompleteStateChange(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CBaseRenderer_CompleteStateChange(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +33,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))))(t1, t1);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return 0u;
 L_1025e78d: ;
@@ -42,7 +42,7 @@ L_1025e78d: ;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))))(ecx, t3);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return 0u;
 L_1025e7a3: ;
@@ -51,8 +51,8 @@ L_1025e7a3: ;
     t5 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (160))))((uint32_t)(uintptr_t)(self)));
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if (t6 != 1u)
     {
         eax = t6;
@@ -70,7 +70,7 @@ L_1025e7a3: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))))(t9, t9);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return 0u;
 L_1025e7ca: ;
@@ -78,7 +78,7 @@ L_1025e7ca: ;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291fcu))))(ecx, t11);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_edx = t12;
     return 1u;
     return eax;

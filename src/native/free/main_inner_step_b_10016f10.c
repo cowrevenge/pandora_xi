@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "main_inner_step_b_10016f10.h"
 
-void main_inner_step_b(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void main_inner_step_b(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,7 +16,7 @@ uint32_t eax;
     {
         if ((XI_GLOBAL(uint32_t, 0x10456a3cu)) == 0u)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -25,8 +25,8 @@ uint32_t eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             ((uint32_t (*)(uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self));
-            t1 = in_ecx;
-            t2 = machine_edx;
+            t1 = (*out_ecx);
+            t2 = (*out_edx);
             ecx = t1;
             edx = t2;
         }

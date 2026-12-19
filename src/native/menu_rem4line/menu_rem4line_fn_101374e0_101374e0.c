@@ -2,16 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_rem4line_fn_101374e0_101374e0.h"
 #include "CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a_10136500.h"
+#include "CTkMenuMng_fn_10126580_10126580.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 #include "CTkObList_RemoveAll_101265d0.h"
 #include "CTkObject_dtor_10126330.h"
+#include "menu_rem4line_fn_10136800_10136800.h"
 #include "operator_delete_10311bf0.h"
 
-void menu_rem4line_fn_101374e0(struct menu_rem4line *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void menu_rem4line_fn_101374e0(struct menu_rem4line *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -43,10 +43,10 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
     t1 = (CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a(XI_PTRP(uint32_t *, self)), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t3 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t3));
     if (t3 == 0u)
     {
@@ -67,12 +67,12 @@ L_101374fe: ;
         xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        t5 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, &pnx_callee_edx);
-        t6 = machine_edx;
+        t5 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
         *out_edx = t6;
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10126580u)(eax);
-        t8 = machine_edx;
+        t7 = (CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(uintptr_t)(self) + 0x14u), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
         if (t5 == 0u)
         {
             edx = t8;
@@ -87,12 +87,12 @@ L_101374fe: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
             t9 = (CTkObject_dtor(), 0u);
-            t10 = in_ecx;
-            t11 = machine_edx;
+            t10 = (*out_ecx);
+            t11 = (*out_edx);
             xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
             *out_edx = t11;
             operator_delete(edi, eax);
-            t12 = machine_edx;
+            t12 = (*out_edx);
             edx = t12;
         }
         if (xi_ld32(pnx_sp0 + (-4)) != 0u)
@@ -108,10 +108,10 @@ L_101374fe: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
     t13 = (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), edx), 0u);
-    t14 = machine_edx;
+    t14 = (*out_edx);
     *out_edx = t14;
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10136800u)();
-    t16 = machine_edx;
+    t15 = (menu_rem4line_fn_10136800(XI_PTRP(struct menu_rem4line *, self), ebx, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (*out_edx);
     *out_ebx = ebx;
     *out_edi = edi;
     *out_edx = t16;

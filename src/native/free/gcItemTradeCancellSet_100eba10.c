@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcItemTradeCancellSet_100eba10.h"
 
-uint32_t gcItemTradeCancellSet(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t gcItemTradeCancellSet(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,7 +24,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x33u, 1u, 1u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;

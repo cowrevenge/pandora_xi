@@ -3,7 +3,7 @@
 #include "sqimTM2HeaderDump_102a6030.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqimTM2HeaderDump(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sqimTM2HeaderDump(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -12,11 +12,11 @@ void sqimTM2HeaderDump(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sq_debug_printf(272359268u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103bdf4cu, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103bdf34u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103bdf1cu, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103bdf08u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sq_debug_printf(272359268u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103bdf4cu, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103bdf34u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103bdf1cu, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(0x103bdf08u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

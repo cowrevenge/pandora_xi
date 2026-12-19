@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x072_100999a0.h"
 
-uint32_t recv_0x072(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x072(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,12 +16,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100999abu: eax = machine_eax; in_edx = machine_edx; goto E_100999ab;
-    case 0x100999b4u: eax = machine_eax; in_edx = machine_edx; goto E_100999b4;
-    case 0x100999cau: eax = machine_eax; in_edx = machine_edx; goto E_100999ca;
-    case 0x100999ceu: eax = machine_eax; in_edx = machine_edx; goto E_100999ce;
-    case 0x100999d7u: eax = machine_eax; in_edx = machine_edx; goto E_100999d7;
-    case 0x100999eau: eax = machine_eax; edx = machine_edx; goto E_100999ea;
+    case 0x100999abu: eax = (*out_eax); in_edx = (*out_edx); goto E_100999ab;
+    case 0x100999b4u: eax = (*out_eax); in_edx = (*out_edx); goto E_100999b4;
+    case 0x100999cau: eax = (*out_eax); in_edx = (*out_edx); goto E_100999ca;
+    case 0x100999ceu: eax = (*out_eax); in_edx = (*out_edx); goto E_100999ce;
+    case 0x100999d7u: eax = (*out_eax); in_edx = (*out_edx); goto E_100999d7;
+    case 0x100999eau: eax = (*out_eax); edx = (*out_edx); goto E_100999ea;
     default: break;
     }
 E_100999a0:
@@ -43,7 +43,7 @@ E_100999b4:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(arg3 + 8u, arg3 + 8u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10487e9cu) = (uint32_t)(0u);
 ;
     *out_edx = t2;
@@ -70,7 +70,7 @@ E_100999d7:
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(arg3 + 8u, arg3 + 8u);
-            t4 = machine_edx;
+            t4 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x10487ea0u) = (uint32_t)(0u);
 ;
             eax = t3;

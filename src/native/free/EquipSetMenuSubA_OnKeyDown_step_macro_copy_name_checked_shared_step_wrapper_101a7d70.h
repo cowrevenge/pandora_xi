@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

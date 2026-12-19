@@ -9,12 +9,12 @@
 #include "FDtNodeSlotIter_Prev_10112470.h"
 #include "FDtNodeSlotIter_Slot_101124b0.h"
 
-uint32_t FDtHistIter__fixCurrentPos(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FDtHistIter__fixCurrentPos(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,7 +41,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (uint32_t)(uintptr_t)(FDtNodeSlotIter_IsDone((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), in_eax));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -61,7 +61,7 @@ L_1010f4b2: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t3 = (uint32_t)(uintptr_t)((FDtNodeSlotIter_Slot((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), 0u));
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (36)) == 0u)
     {
         eax = t3;
@@ -72,8 +72,8 @@ L_1010f4b2: ;
     esi = xi_ld32(XI_PTR(unsigned char *, t3) + (36));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (FDtCondition_IsEmpty(XI_CAST(uint32_t *, esi), eax, &pnx_callee_eax), 0u);
-    t6 = machine_edx;
+    t5 = (FDtCondition_IsEmpty(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+    t6 = (*out_edx);
     if ((uint8_t)t5 != 0u)
     {
         eax = t5;
@@ -83,10 +83,10 @@ L_1010f4b2: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t7 = FDtHistIter__fixCurrentPos_shared_step(XI_CAST(unsigned char *, xi_ld32(self + (0))), esi, esi + 0xcu);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
-    t9 = FDtCondition_Eval(XI_CAST(unsigned char *, esi), t7, 0u, esi, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t10 = machine_edx;
+    t9 = FDtCondition_Eval(XI_CAST(unsigned char *, esi), t7, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = (*out_edx);
     if ((uint8_t)t9 != 0u)
     {
         eax = t9;
@@ -99,8 +99,8 @@ L_1010f4b2: ;
         eax = (eax & 0xffffff00u) | (uint8_t)arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = (uint32_t)(uintptr_t)(FDtNodeSlotIter_Next((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, machine_edx));
-        t14 = machine_edx;
+    t13 = (uint32_t)(uintptr_t)(FDtNodeSlotIter_Next((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, (uint32_t *)(uintptr_t)(out_edx)));
+        t14 = (*out_edx);
         eax = t13;
         edx = t14;
     }
@@ -109,15 +109,15 @@ L_1010f4b2: ;
         eax = (eax & 0xffffff00u) | (uint8_t)arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t11 = (uint32_t)(uintptr_t)(FDtNodeSlotIter_Prev((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, machine_edx));
-        t12 = machine_edx;
+    t11 = (uint32_t)(uintptr_t)(FDtNodeSlotIter_Prev((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, (uint32_t *)(uintptr_t)(out_edx)));
+        t12 = (*out_edx);
         eax = t11;
         edx = t12;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t15 = (uint32_t)(uintptr_t)(FDtNodeSlotIter_IsDone((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax));
-    t16 = machine_edx;
+    t16 = (*out_edx);
     if ((uint8_t)t15 == 0u)
     {
         eax = t15;

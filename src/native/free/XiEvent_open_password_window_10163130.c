@@ -15,17 +15,12 @@
 #include "text_input_get_line_height_1019ed10.h"
 #include "text_input_scale_x_1019ed40.h"
 
-void XiEvent_open_password_window(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiEvent_open_password_window(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -86,8 +81,8 @@ double d11;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x58u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-8)));
-        t1 = Allocator_Generic(0x58u, in_eax, in_edx, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = Allocator_Generic(0x58u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         if (t1 == 0u)
         {
             edx = t2;
@@ -100,8 +95,8 @@ double d11;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            t3 = (XiEvent_open_password_window_inner_step(eax, eax, edx, &pnx_callee_eax), 0u);
-            t4 = machine_edx;
+            t3 = (XiEvent_open_password_window_inner_step((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t4 = (*out_edx);
             eax = t3;
             edx = t4;
         }
@@ -115,11 +110,11 @@ double d11;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t5 = (YmResourceFile_ReferenceLoad(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0x18891u, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047d128u)), edi, edx, in_esi, ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t6 = machine_edx;
+        t5 = (YmResourceFile_ReferenceLoad(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0x18891u, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047d128u)), edi, edx, in_esi, ebp, edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t6 = (*out_edx);
         t7 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
         xi_st32(self + (16), (uint32_t)(t7));
-        (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, t7) + (0)), t7, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))), machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, t7) + (0)), t7, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         loc_10 = xi_ld32(pnx_sp0 + (-16));
     }
     if (xi_ld32(self + (12)) == 0u)
@@ -153,12 +148,12 @@ double d11;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t14));
         *out_edx = t13;
         t15 = xi_ld32(self + (12));
-        t16 = credits_load_from_data(XI_CAST(unsigned char *, t15), t14, t13, t12, t14, ebx, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
-        t17 = in_ecx;
-        t18 = machine_edx;
+        t16 = credits_load_from_data(XI_CAST(unsigned char *, t15), t14, t13, t12, t14, ebx, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         *out_edx = t18;
         t19 = menu_fulllog_fn_101cc4f0();
-        t20 = machine_edx;
+        t20 = (*out_edx);
         if (t19 == 0u)
         {
             eax = t19;
@@ -173,29 +168,29 @@ double d11;
             *out_eax = eax + 0x7cu;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t21 = (XiEvent_open_password_window_forward_helper(eax, (uint32_t)(uintptr_t)(xi_ld32(self + (12))), edx), 0u);
-            t22 = machine_edx;
+            t21 = (XiEvent_open_password_window_forward_helper(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t22 = (*out_edx);
             eax = t21;
             edx = t22;
         }
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t23 = (text_input_get_line_height(XI_CAST(unsigned char *, xi_ld32(self + (12))), eax, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-        t24 = machine_edx;
+        t23 = (text_input_get_line_height(XI_CAST(unsigned char *, xi_ld32(self + (12))), eax, (*out_edx), pnx_st, pnx_top, 0u), 0u);
+        t24 = (*out_edx);
         *out_edx = t24;
-        t25 = (TextInputFiles_GetScaleTimes0(XI_CAST(unsigned char *, xi_ld32(self + (12))), t23, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-        t26 = machine_edx;
+        t25 = (TextInputFiles_GetScaleTimes0(XI_CAST(unsigned char *, xi_ld32(self + (12))), t23, (*out_edx), pnx_st, pnx_top, 0u), 0u);
+        t26 = (*out_edx);
         *out_edx = t26;
-        t27 = (text_input_get_char_width(XI_CAST(unsigned char *, xi_ld32(self + (12))), t25, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-        t28 = machine_edx;
+        t27 = (text_input_get_char_width(XI_CAST(unsigned char *, xi_ld32(self + (12))), t25, (*out_edx), pnx_st, pnx_top, 0u), 0u);
+        t28 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x10u));
         *out_edx = t28;
-        t29 = (text_input_scale_x(XI_CAST(unsigned char *, xi_ld32(self + (12))), 0x10u, t27, (uint32_t)(uintptr_t)(xi_ld32(self + (12))), machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-        t30 = machine_edx;
+        t29 = (text_input_scale_x(XI_CAST(unsigned char *, xi_ld32(self + (12))), 0x10u, t27, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t30 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x100u));
         t31 = xi_ld32(self + (12));
         arg_0x4 = (uint32_t)(t29);
-        t32 = (text_input_scale_x(XI_CAST(unsigned char *, t31), 0x100u, t29, t31, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t32 = (text_input_scale_x(XI_CAST(unsigned char *, t31), 0x100u, t29, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t33 = arg_0x4;
         t34 = (XI_GLOBAL(uint16_t, 0x106218bau));
         t35 = (XI_GLOBAL(uint16_t, 0x106218b6u));
@@ -208,7 +203,7 @@ double d11;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t36));
         t37 = xi_ld32(pnx_sp0 + (-8));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t37));
-        (password_window_open((unsigned char *)(uintptr_t)(uintptr_t)(self), t37, t36, 0xff000000u, &pnx_callee_eax), 0u);
+        (password_window_open((unsigned char *)(uintptr_t)(uintptr_t)(self), t37, t36, 0xff000000u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         ebx = xi_ld32(pnx_sp0 + (-20));
         ebp = xi_ld32(pnx_sp0 + (-24));
         edi = xi_ld32(pnx_sp0 + (-28));

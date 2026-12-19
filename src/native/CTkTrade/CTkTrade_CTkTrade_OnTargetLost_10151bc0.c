@@ -4,7 +4,7 @@
 #include "CTkTrade_RequestExitTradeMode_10151d90.h"
 #include "CTkTrade_TradeCancel_10151340.h"
 
-uint32_t CTkTrade_CTkTrade_OnTargetLost(uint32_t *param_1, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_esi)
+uint32_t CTkTrade_CTkTrade_OnTargetLost(uint32_t *param_1, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t arg_0x0, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -20,7 +20,7 @@ uint32_t CTkTrade_CTkTrade_OnTargetLost(uint32_t *param_1, uint32_t esi, uint32_
       }
       CTkTrade_TradeCancel(XI_CAST(unsigned char *, in_ecx), in_eax, &pnx_callee_eax);
       { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
-      return CTkTrade_RequestExitTradeMode(in_edx, in_edx, &pnx_callee_edx);
+      return CTkTrade_RequestExitTradeMode((*out_edx), &pnx_callee_edx);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

@@ -7,6 +7,8 @@
 
 void LobbyThread_menu_ptcbgwin_step_SYS_getChrStatus(uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_df, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -21,8 +23,6 @@ const uint32_t self_global = 0x103601BCu;
     */
     const unsigned char *esp_after_pushes = pnx_sp0 + (-80);
     const unsigned char *ebp = pnx_sp0 - (64);
-    /* Preserve the values that the original restores from its pushes. */
-
     uint32_t ebx = 0u;
 
     for (;;)
@@ -37,7 +37,7 @@ const uint32_t self_global = 0x103601BCu;
         *out_esi = saved_esi;
         *out_edi = saved_edi;
 
-        uint32_t status = (NT_SYS_getChrStatus(ebx, 0u, self, 0u), 0u);
+        uint32_t status = (NT_SYS_getChrStatus(self, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         if (status == 0u)
             goto next;
@@ -55,7 +55,7 @@ const uint32_t self_global = 0x103601BCu;
         *out_esi = saved_esi;
         *out_edi = cmp_str;
 
-        uint32_t esi = (NT_SYS_getChrName(ebx, 0u, self, 0u), 0u);
+        uint32_t esi = (NT_SYS_getChrName(self, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         uint32_t edi = cmp_str;
         uint32_t ecx = 2u;
         uint32_t zf = 0u;

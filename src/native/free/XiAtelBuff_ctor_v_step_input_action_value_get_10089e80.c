@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_ctor_v_step_input_action_value_get_10089e80.h"
 
-uint32_t XiAtelBuff_ctor_v_step_input_action_value_get(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t XiAtelBuff_ctor_v_step_input_action_value_get(uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
 {
 double d2;
     uint32_t eax;
@@ -12,7 +12,7 @@ double d2;
     double x0;
 
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123970u)(arg1, arg2);
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     d2 = xi_fpop(pnx_st, pnx_top);
     t3 = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (0));
     if ((uint8_t)t3 == 0u)

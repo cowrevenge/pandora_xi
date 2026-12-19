@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "query_window_get_or_create_1015ea30.h"
 
-void CTkMenuMng_CreateQueryWindow(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void CTkMenuMng_CreateQueryWindow(uint32_t param_1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,8 +15,8 @@ void CTkMenuMng_CreateQueryWindow(uint32_t param_1, uint32_t in_eax, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    query_window_get_or_create(XI_CAST(unsigned char *, param_1), in_eax, in_edx, in_edx);
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), in_esi, 272065200u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272065200u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    query_window_get_or_create(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), &pnx_callee_edx);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), in_esi, 272065200u, 1u, 0u, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272065200u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x1057845cu))); return;
 /* COW_LIFTED END */
 }

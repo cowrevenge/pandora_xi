@@ -6,7 +6,7 @@
 #include "sqgxAmbient_102833a0.h"
 #include "sqgxColor_10283350.h"
 
-void SqgxLighting_ApplyLighting(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqgxLighting_ApplyLighting(uint32_t arg1, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,13 +39,13 @@ double d4;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-20)));
     t5 = (sqgxColor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
-    t6 = in_edx;
+    t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t7));
     *out_ecx = t7;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
     t8 = (sqgxAmbient(t7), 0u);
-    t9 = in_ecx;
+    t9 = (*out_ecx);
     t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
@@ -57,6 +57,6 @@ double d4;
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t13));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    (Drawable_wraps_SetInverseFactor(t13, t12, t11, 0u, 0u), 0u);
+    (Drawable_wraps_SetInverseFactor(t13, t12, t11, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

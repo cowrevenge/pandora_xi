@@ -3,7 +3,7 @@
 #include "script_line_buffer_set_1006b520.h"
 #include "fn_1006b630_1006b630.h"
 
-void script_line_buffer_set(unsigned char *self, uint32_t src, uint32_t sp0, uint32_t entry_edx, uint32_t entry_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void script_line_buffer_set(unsigned char *self, uint32_t src, uint32_t entry_edx, uint32_t entry_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t esi = 0u;
     unsigned char pnx_frame[72];

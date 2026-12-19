@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBaseRenderer_dtor_eh_unwind_2(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void CBaseRenderer_dtor_eh_unwind_2(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_10265bb0_10327593(uint32_t a0);

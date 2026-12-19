@@ -5,11 +5,12 @@
 #include "free_lock_file_103171ad_103171ad.h"
 #include "free_unlock_file_103171ff_103171ff.h"
 
-void fn_10313de9(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void fn_10313de9(uint32_t param_1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -17,9 +18,9 @@ void fn_10313de9(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    (free_lock_file_103171ad(in_esi, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      uVar1 = free_ftell_lk_10313e0b(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_esi, in_ecx, in_edi, in_edx, in_esi, in_zf, in_eax, in_ebx, in_edi, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      (free_unlock_file_103171ff(0u, 0u, in_esi, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (free_lock_file_103171ad(in_esi, (*out_eax), 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
+      uVar1 = free_ftell_lk_10313e0b(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_esi, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      (free_unlock_file_103171ff(0u, 0u, in_esi, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

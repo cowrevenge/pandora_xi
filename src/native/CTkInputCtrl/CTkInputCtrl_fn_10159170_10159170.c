@@ -3,8 +3,10 @@
 #include "CTkInputCtrl_fn_10159170_10159170.h"
 #include "gcConfGmLevelGet_101cc350.h"
 
-void CTkInputCtrl_fn_10159170(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkInputCtrl_fn_10159170(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -27,7 +29,7 @@ void CTkInputCtrl_fn_10159170(uint32_t *param_1, uint32_t param_2, uint32_t in_e
           puVar2 = puVar2 + 4u * (uint32_t)(3);
         } while (uVar3 != 0);
       }
-      cVar1 = gcConfGmLevelGet(0u, 0u, in_eax, in_ecx, in_edx);
+      cVar1 = gcConfGmLevelGet(0u, 0u, in_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 100u) = (uint32_t)(uVar5);
 ;
       if ((cVar1 != '\0') && ((param_2 & 4) != 0)) {

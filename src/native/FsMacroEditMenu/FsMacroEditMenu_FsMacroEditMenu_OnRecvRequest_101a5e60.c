@@ -7,11 +7,10 @@
 #include "FsMacroEdit_close_edit_menus_101a4590.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void FsMacroEditMenu_FsMacroEditMenu_OnRecvRequest(struct FsMacroEditMenu *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void FsMacroEditMenu_FsMacroEditMenu_OnRecvRequest(struct FsMacroEditMenu *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,8 +38,8 @@ uint32_t eax;
 L_101a5e78: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 0x10621838u), 0x103798b8u, 0x10621838u, 0u, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t2 = machine_edx;
+    t1 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 0x10621838u), 0x103798b8u, 0x10621838u, 0u, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -51,17 +50,17 @@ L_101a5e78: ;
         eax = t1;
         edx = t2;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = (FsMacroEditMenu_OnDestroyPrimitive(XI_PTRP(uint32_t *, self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
-        t4 = machine_edx;
+        t3 = (FsMacroEditMenu_OnDestroyPrimitive(XI_PTRP(uint32_t *, self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         *out_edx = t4;
-        t5 = (FsMacroEditMenu_switch_menu(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_macroEditor)), 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_edx), 0u);
-        t6 = machine_edx;
+        t5 = (FsMacroEditMenu_switch_menu(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_macroEditor)), 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         *out_edx = t6;
-        t7 = (FsMacroEdit_close_edit_menus(eax, edx), 0u);
-        t8 = machine_edx;
+        t7 = (FsMacroEdit_close_edit_menus(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
         *out_edx = t8;
-        t9 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
-        t10 = machine_edx;
+        t9 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }

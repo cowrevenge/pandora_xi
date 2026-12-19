@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "bumpmap_assemble_shader_10177240.h"
 #include "BumpmapShader_source_length_10177350.h"
+#include "D3DXAssembleShader_102daa2d.h"
 #include "D3DXGetErrorStringA_102daa91.h"
 #include "Gfx_CompilePixelShader_get_member_helper_10177340.h"
 
-uint32_t bumpmap_assemble_shader(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t bumpmap_assemble_shader(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[616];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 576;
@@ -38,16 +38,16 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10177259u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-520)); *out_esi = xi_ld32(pnx_sp0 + (-520)); goto E_10177259;
-    case 0x10177261u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; goto E_10177261;
-    case 0x10177267u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; goto E_10177267;
-    case 0x10177279u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; goto E_10177279;
-    case 0x1017727du: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; goto E_1017727d;
-    case 0x1017729du: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_1017729d;
-    case 0x101772adu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_101772ad;
-    case 0x101772bfu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_101772bf;
-    case 0x101772c9u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_101772c9;
-    case 0x101772cau: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_101772ca;
+    case 0x10177259u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-520)); *out_esi = xi_ld32(pnx_sp0 + (-520)); goto E_10177259;
+    case 0x10177261u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = machine_edi; goto E_10177261;
+    case 0x10177267u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = machine_edi; goto E_10177267;
+    case 0x10177279u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = machine_edi; goto E_10177279;
+    case 0x1017727du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = machine_edi; goto E_1017727d;
+    case 0x1017729du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_1017729d;
+    case 0x101772adu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_101772ad;
+    case 0x101772bfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_101772bf;
+    case 0x101772c9u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_101772c9;
+    case 0x101772cau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_101772ca;
     default: break;
     }
 E_10177240:
@@ -60,7 +60,7 @@ E_10177240:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-548), xi_ld32(pnx_sp0 + (-536)));
     t1 = (uint32_t)(uintptr_t)(BumpmapShader_source_length((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_10177259:
@@ -68,9 +68,9 @@ E_10177259:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (536), xi_ld32(pnx_sp0 + (-540)));
-    t3 = (uint32_t)(uintptr_t)((Gfx_CompilePixelShader_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)((Gfx_CompilePixelShader_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     eax = t3;
     ecx = t4;
     edx = t5;
@@ -79,8 +79,8 @@ E_10177261:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-520)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102daa2du)(eax, xi_ld32(pnx_sp0 + (-540)), xi_ld32(pnx_sp0 + (-536)), xi_ld32(pnx_sp0 + (-532)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), xi_ld32(pnx_sp0 + (-524)));
-    t7 = machine_edx;
+    t6 = D3DXAssembleShader(eax, xi_ld32(pnx_sp0 + (-540)), xi_ld32(pnx_sp0 + (-536)), xi_ld32(pnx_sp0 + (-532)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516)), xi_ld32(pnx_sp0 + (-524)), 0u, edi, esi, 0u, 0u, 0u, 0u, 0u);
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
 E_10177267:
@@ -109,7 +109,7 @@ E_1017727d:
         t11 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0));
         xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-524)));
         t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (12))))(t9, t8, arg2, 0u);
-        t13 = in_ecx;
+        t13 = (*out_ecx);
         eax = t12;
         ecx = t13;
         esi = t10;
@@ -122,8 +122,8 @@ E_1017729d:
         *out_edx = arg3;
         xi_st32(pnx_sp0 + (524), xi_ld32(pnx_sp0 + (-524)));
         t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (300))))(ecx, esi, arg3, eax);
-        t15 = in_ecx;
-        t16 = machine_edx;
+        t15 = (*out_ecx);
+        t16 = (*out_edx);
         eax = t14;
         ecx = t15;
         edx = t16;
@@ -134,7 +134,7 @@ E_101772ad:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (524), xi_ld32(pnx_sp0 + (-524)));
         D3DXGetErrorStringA(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u, edi, esi);
-        t17 = machine_edx;
+        t17 = (*out_edx);
         edx = t17;
         esi = eax;
 E_101772bf:

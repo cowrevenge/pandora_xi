@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "effect_list_walk_10055520.h"
 
-void effect_list_walk(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void effect_list_walk(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,7 +21,7 @@ uint32_t eax;
         if (eax + xi_ld32(self + (8)) * 0x20u != 0u)
         {
             esi = eax + xi_ld32(self + (8)) * 0x20u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
 L_10055533: ;
             t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
@@ -29,8 +29,8 @@ L_10055533: ;
             t2 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (8))))(ecx, t1);
-            t3 = in_ecx;
-            t4 = machine_edx;
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0u));
             if (t2 != 0u)
             {

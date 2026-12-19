@@ -5,14 +5,11 @@
 #include "free_old_sbh_new_region_1031c756_1031c756.h"
 #include "free_sbh_heap_init_1031b7ed_1031b7ed.h"
 
-uint32_t free_heap_init_1031b616(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_heap_init_1031b616(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,17 +31,17 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1031b62du: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b62d;
-    case 0x1031b636u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b636;
-    case 0x1031b63bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b63b;
-    case 0x1031b645u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b645;
-    case 0x1031b64fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b64f;
-    case 0x1031b652u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b652;
-    case 0x1031b657u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b657;
-    case 0x1031b65cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b65c;
-    case 0x1031b660u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b660;
-    case 0x1031b66cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b66c;
-    case 0x1031b66fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1031b66f;
+    case 0x1031b62du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b62d;
+    case 0x1031b636u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b636;
+    case 0x1031b63bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b63b;
+    case 0x1031b645u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b645;
+    case 0x1031b64fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b64f;
+    case 0x1031b652u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b652;
+    case 0x1031b657u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b657;
+    case 0x1031b65cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b65c;
+    case 0x1031b660u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b660;
+    case 0x1031b66cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b66c;
+    case 0x1031b66fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1031b66f;
     default: break;
     }
 E_1031b616:
@@ -53,8 +50,8 @@ E_1031b616:
     *out_edx = in_edx;
 
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290bcu)))(arg1 == 0u, 0x1000u, 0u);   /* kernel32.dll!HeapCreate */
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -66,9 +63,9 @@ E_1031b636:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t4 = free_heap_select_1031b4ce(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = free_heap_select_1031b4ce(0u, XI_CAST(unsigned char *, ecx), in_ebp, in_ebx, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
@@ -80,8 +77,8 @@ E_1031b645:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t7 = free_sbh_heap_init_1031b7ed(0u, 0x3f8u, in_eax);
-    t8 = machine_edx;
+    t7 = free_sbh_heap_init_1031b7ed(0u, 0x3f8u, (*out_eax));
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 E_1031b64f:
@@ -103,9 +100,9 @@ E_1031b657:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t9 = free_old_sbh_new_region_1031c756(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, eax, in_ebp, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = free_old_sbh_new_region_1031c756(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, eax, in_ebp, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     eax = t9;
     ecx = t10;
     edx = t11;

@@ -3,7 +3,7 @@
 #include "cmd_friendlist_1007ca90.h"
 #include "YkWndFriendMain_OpenFriend_101eb660.h"
 
-void cmd_friendlist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void cmd_friendlist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -16,7 +16,7 @@ void cmd_friendlist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((XI_GLOBAL(uint32_t, 0x10663684u)) != 0) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663684u))) + (8)) == 0)) {
-        (YkWndFriendMain_OpenFriend(0u, XI_CAST(unsigned char *, 0u), in_ecx, 0u, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YkWndFriendMain_OpenFriend(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0u, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */

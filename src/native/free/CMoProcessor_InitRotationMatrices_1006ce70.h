@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CMoProcessor_InitRotationMatrices(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void CMoProcessor_InitRotationMatrices(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx);

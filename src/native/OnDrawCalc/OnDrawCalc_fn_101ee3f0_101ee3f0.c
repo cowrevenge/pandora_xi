@@ -3,7 +3,7 @@
 #include "OnDrawCalc_fn_101ee3f0_101ee3f0.h"
 #include "YkCommon_MeasureText_101c9550.h"
 
-void OnDrawCalc_fn_101ee3f0(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void OnDrawCalc_fn_101ee3f0(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -14,7 +14,7 @@ void OnDrawCalc_fn_101ee3f0(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YkCommon_MeasureText(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_eax, in_ecx, in_edi, in_edx, in_esi, in_eax, in_ebx, in_edi, in_esi, in_eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    YkCommon_MeasureText(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_eax, in_ecx, in_edi, (*out_edx), in_esi, param_1, in_ebx, in_edi, in_esi, in_eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

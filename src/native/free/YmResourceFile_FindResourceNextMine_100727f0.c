@@ -4,7 +4,7 @@
 #include "CMoResource_FindInScope_10072430.h"
 #include "YmResourceFile_FindResourceNextMine_shared_step_10072850.h"
 
-uint32_t YmResourceFile_FindResourceNextMine(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YmResourceFile_FindResourceNextMine(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -18,7 +18,7 @@ uint32_t t1;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (CMoResource_FindInScope(XI_CAST(uint32_t *, arg1), arg2, arg3, arg4), 0u);
-    t1 = in_edx;
+    t1 = (*out_edx);
     *out_edx = t1;
     return arg1;
 L_10072819: ;
@@ -28,7 +28,7 @@ L_10072819: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     (YmResourceFile_FindResourceNextMine_shared_step(arg1, arg2, arg3, arg4 & arg5, arg5, t2, 0u, arg3, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return arg1;
     return 0u;

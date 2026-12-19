@@ -3,9 +3,8 @@
 #include "type_info_operator_eq_native_10315a44.h"
 #include "fn_10320960_10320960.h"
 
-uint32_t type_info_operator_eq_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t type_info_operator_eq_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -18,14 +17,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10315a55u: eax = in_eax; edx = machine_edx; edi = in_edi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4)) - 0x9u); goto E_10315a55;
+    case 0x10315a55u: eax = in_eax; edx = (*out_edx); edi = in_edi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4)) - 0x9u); goto E_10315a55;
     default: break;
     }
 E_10315a44:
     *out_edx = in_edx;
 
-    t1 = (uint32_t)(uintptr_t)(fn_10320960(0u, arg1 + 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 9u), in_cf, arg1 + 9u, in_ecx, machine_edx, arg1 + 9u, &pnx_callee_edx));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(fn_10320960(0u, arg1 + 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 9u), in_cf, arg1 + 9u, (*out_ecx), (*out_edx), arg1 + 9u, (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_edx);
     t3 = in_edi;
     eax = t1;
     edx = t2;

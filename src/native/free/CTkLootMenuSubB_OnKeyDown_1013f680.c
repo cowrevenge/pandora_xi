@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkLootMenuSubB_OnKeyDown_1013f680.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "KaMenuMagicOpenMenu_1022b220.h"
 
-void CTkLootMenuSubB_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkLootMenuSubB_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -48,12 +48,12 @@ L_1013f6dc: ;
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022b220u)(eax, 0u, 0u);
-    t2 = machine_edx;
+    (KaMenuMagicOpenMenu(eax, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u), 0u);
+    t2 = (*out_edx);
     t3 = xi_ld32(self + (8));
     *out_edx = t2;
-    t4 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t3, 1u, t3, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t5 = machine_edx;
+    t4 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t3, 1u, t3, (*out_edx), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t5;
     return;
@@ -85,8 +85,8 @@ L_1013f6fd: ;
     t6 = xi_ld32(self + (8));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t6, 1u, (uint32_t)(int16_t)arg1 - 4u, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t6, 1u, (uint32_t)(int16_t)arg1 - 4u, (*out_edx), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_1013f70d: ;

@@ -3,12 +3,10 @@
 #include "RecvStdChat_step_send_0x0B6_chat_name_100a40a0.h"
 #include "send_0x0B6_chat_name_100e3570.h"
 
-void RecvStdChat_step_send_0x0B6_chat_name(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void RecvStdChat_step_send_0x0B6_chat_name(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
@@ -29,16 +27,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100a40a9u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40a9;
-    case 0x100a40b5u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40b5;
-    case 0x100a40c4u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40c4;
-    case 0x100a40c8u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40c8;
-    case 0x100a40cfu: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40cf;
-    case 0x100a40d4u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40d4;
-    case 0x100a40e1u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40e1;
-    case 0x100a40edu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40ed;
-    case 0x100a40fcu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a40fc;
-    case 0x100a4100u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100a4100;
+    case 0x100a40a9u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40a9;
+    case 0x100a40b5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40b5;
+    case 0x100a40c4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40c4;
+    case 0x100a40c8u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40c8;
+    case 0x100a40cfu: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40cf;
+    case 0x100a40d4u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40d4;
+    case 0x100a40e1u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40e1;
+    case 0x100a40edu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40ed;
+    case 0x100a40fcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a40fc;
+    case 0x100a4100u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100a4100;
     default: break;
     }
 E_100a40a0:
@@ -50,14 +48,14 @@ E_100a40a9:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x82u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
 E_100a40b5:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, 0u, arg1, 0u, 0u, in_ecx, edi, machine_edx, esi, 0u, 0u, 0u, 0u, arg1, 0u, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, 0u, arg1, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_100a40c4:
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -84,12 +82,12 @@ E_100a40e1:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x83u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_100a40ed:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, 0u, eax, 0u, 0u, in_ecx, edi, machine_edx, esi, 0u, 0u, 0u, 0u, eax, 0u, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, 0u, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_100a40fc:
     *out_esi = in_esi;
     *out_edi = in_edi;

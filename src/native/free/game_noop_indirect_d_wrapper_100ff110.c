@@ -3,7 +3,7 @@
 #include "game_noop_indirect_d_wrapper_100ff110.h"
 #include "game_noop_indirect_d_100ff100.h"
 
-void game_noop_indirect_d_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void game_noop_indirect_d_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -13,6 +13,6 @@ void game_noop_indirect_d_wrapper(uint32_t param_1, uint32_t param_2, uint32_t p
       if ((cVar1 == '\0') || (1 < param_4)) {
         *out_eax = (uint32_t)(0); return;
       }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_ecx + 4 + param_4 * 4))); return;
+      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (*out_ecx) + 4 + param_4 * 4))); return;
 /* COW_LIFTED END */
 }

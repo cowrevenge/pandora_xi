@@ -6,7 +6,7 @@
 #include "SqMatrixConnect_IsConnected_1027e460.h"
 #include "SqMatrixConnect_UpdateRange_1027e470.h"
 
-void Mdl_do_IsConnected(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Mdl_do_IsConnected(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;

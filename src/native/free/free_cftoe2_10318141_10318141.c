@@ -4,11 +4,9 @@
 #include "fn_10317500_10317500.h"
 #include "free_shift_103183e3_103183e3.h"
 
-uint32_t free_cftoe2_10318141(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_cftoe2_10318141(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,8 +36,8 @@ uint32_t eax;
         t1 = arg1 + (xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) == 0x2du);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        (free_shift_103183e3(XI_CAST(unsigned char *, in_ecx), t1, (int32_t)arg2 > 0, t1, in_ecx, machine_edx, 0u, machine_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t2 = machine_edx;
+        (free_shift_103183e3(XI_CAST(unsigned char *, (*out_ecx)), t1, (int32_t)arg2 > 0, t1, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         edx = t2;
     }
     if (xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) != 0x2du)

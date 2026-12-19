@@ -3,7 +3,7 @@
 #include "XiTextInputContext_dtor_101be870.h"
 #include "XiFileImpl_uninit_101beb70.h"
 
-void XiTextInputContext_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void XiTextInputContext_dtor(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,8 +24,8 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x10337c84u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     XiFileImpl_uninit((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_eax);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (xi_ld32(self + (128)) == 0u)
     {
         ecx = t1;
@@ -45,8 +45,8 @@ L_101be892: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
             ((uint32_t (*)(uint32_t))(uintptr_t)0x101907d0u)(eax);
-            t3 = in_ecx;
-            t4 = machine_edx;
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             ecx = t3;
             edx = t4;
         }
@@ -68,8 +68,8 @@ L_101be892: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
         ((uint32_t (*)(uint32_t))(uintptr_t)0x101907d0u)(eax);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         xi_st32(self + (192), (uint32_t)(0u));
         ecx = t6;
         edx = t7;

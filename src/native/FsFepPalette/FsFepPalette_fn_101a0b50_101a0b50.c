@@ -3,7 +3,7 @@
 #include "FsFepPalette_fn_101a0b50_101a0b50.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FsFepPalette_fn_101a0b50(struct FsFepPalette *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FsFepPalette_fn_101a0b50(struct FsFepPalette *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,7 +44,7 @@ L_101a0b70: ;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         operator_delete((uint32_t)(uintptr_t)(self - 4u), eax);
-        t1 = machine_edx;
+        t1 = (*out_edx);
         edx = t1;
     }
     *out_edx = edx;
@@ -61,7 +61,7 @@ L_101a0b94: ;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg1;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
         operator_delete((uint32_t)(uintptr_t)(self), eax);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         edx = t2;
     }
     *out_edx = edx;

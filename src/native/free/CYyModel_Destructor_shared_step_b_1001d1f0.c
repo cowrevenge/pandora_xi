@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyModel_Destructor_shared_step_b_1001d1f0.h"
 
-void CYyModel_Destructor_shared_step_b(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CYyModel_Destructor_shared_step_b(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,7 +23,7 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x1032a340u));
     if (t1 == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -33,8 +33,8 @@ uint32_t eax;
         t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (8))))(t2, eax);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(0u));
         ecx = t3;
         edx = t4;
@@ -46,8 +46,8 @@ uint32_t eax;
         t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))))(ecx, eax);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
         ecx = t6;
         edx = t7;
@@ -58,7 +58,7 @@ uint32_t eax;
         t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (8))))(t8, eax);
-        t9 = in_ecx;
+        t9 = (*out_ecx);
         xi_st32(self + (16), (uint32_t)(0u));
         ecx = t9;
     }

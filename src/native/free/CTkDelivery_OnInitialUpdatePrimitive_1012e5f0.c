@@ -3,7 +3,7 @@
 #include "CTkDelivery_OnInitialUpdatePrimitive_1012e5f0.h"
 #include "CTkStringDlg_SetMode_1014f250.h"
 
-void CTkDelivery_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkDelivery_OnInitialUpdatePrimitive(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,8 +35,8 @@ uint32_t eax;
         *out_eax = 0xffffffffu;
         *out_edx = 1u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = (CTkStringDlg_SetMode(XI_CAST(uint32_t *, ecx), 1u, eax, edx), 0u);
-        t2 = in_edx;
+        t1 = (CTkStringDlg_SetMode(XI_CAST(uint32_t *, ecx), 1u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }

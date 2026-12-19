@@ -6,6 +6,7 @@ uint32_t FsBufferedLog_pager_enter(unsigned char *self, uint32_t *out_ecx, uint3
 {
     uint32_t addr = 0u;
 *out_edx = (uint32_t)(uintptr_t)(self);
+
     addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
     for (uint32_t i = 0u; i < 0x14u; ++i)
     {

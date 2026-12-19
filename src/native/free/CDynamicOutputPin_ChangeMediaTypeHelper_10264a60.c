@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CDynamicOutputPin_ChangeMediaTypeHelper_10264a60.h"
 
-uint32_t CDynamicOutputPin_ChangeMediaTypeHelper(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CDynamicOutputPin_ChangeMediaTypeHelper(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,7 +49,7 @@ uint32_t eax;
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (0));
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-28)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (16))))(ecx, t1, ecx, arg1);
-    t4 = in_edx;
+    t4 = (*out_edx);
     if ((int32_t)t3 < 0)
     {
         eax = t3;
@@ -79,7 +79,7 @@ uint32_t eax;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (20))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
-            t7 = in_edx;
+            t7 = (*out_edx);
             if (0u)
             {
                 edx = t7;
@@ -105,7 +105,7 @@ uint32_t eax;
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     t11 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (60))))((uint32_t)(uintptr_t)(self), t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-            t12 = in_ecx;
+            t12 = (*out_ecx);
             if ((int32_t)t11 < 0)
             {
                 eax = t11;

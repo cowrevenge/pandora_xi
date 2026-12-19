@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelMess_XiAtelMess_wraps_GetObjectOnce_a(struct XiAtelMess *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx);
+void XiAtelMess_XiAtelMess_wraps_GetObjectOnce_a(struct XiAtelMess *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx);

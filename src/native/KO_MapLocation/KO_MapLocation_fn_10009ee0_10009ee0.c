@@ -3,11 +3,10 @@
 #include "KO_MapLocation_fn_10009ee0_10009ee0.h"
 #include "KO_MapLocation_fn_10009f20_10009f20.h"
 
-void KO_MapLocation_fn_10009ee0(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+void KO_MapLocation_fn_10009ee0(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,8 +24,8 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-4)));
-    KO_MapLocation_fn_10009f20(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t1 = in_edx;
+    KO_MapLocation_fn_10009f20(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = (*out_edx);
     *out_edx = t1;
     return;
 }

@@ -7,6 +7,7 @@
 void KzFreeMFIFO(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -29,7 +30,7 @@ uint32_t eax;
 E_1002b390:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (Skel_get_first_entry_data(eax, 0u, 0u, &pnx_callee_eax), 0u);
+    t1 = (Skel_get_first_entry_data(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     eax = t1;
 E_1002b39e:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x12u + eax + 6u));

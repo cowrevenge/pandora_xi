@@ -4,9 +4,8 @@
 #include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
 
-uint32_t XiActor_FindActor(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiActor_FindActor(uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,8 +25,8 @@ uint32_t cf;
     uint32_t t7;
     uint32_t t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (XiActor_GetHead(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (XiActor_GetHead((*out_eax), (*out_ecx), in_edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (*out_edx);
     if (t1 == 0u) goto L_100841fd;
     edx = t2;
     edi = t1;
@@ -38,8 +37,8 @@ L_100841b3: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (204))))(edi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
@@ -77,8 +76,8 @@ L_100841e3: ;
 L_100841ec: ;
     if (eax == 0u) goto L_10084204;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = (XiActor_GetNext(XI_CAST(uint32_t *, edi), eax, edi, edx, &pnx_callee_eax), 0u);
-    t8 = machine_edx;
+    t7 = (XiActor_GetNext(XI_CAST(uint32_t *, edi), eax, edi, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (*out_edx);
     if (t7 != 0u)
     {
         edx = t8;

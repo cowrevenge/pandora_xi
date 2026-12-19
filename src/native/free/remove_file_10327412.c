@@ -3,7 +3,7 @@
 #include "remove_file_10327412.h"
 #include "free_dosmaperr_10319c16_10319c16.h"
 
-uint32_t remove_file(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t remove_file(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,19 +21,19 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10327422u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10327422;
-    case 0x1032742au: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1032742a;
-    case 0x1032742cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1032742c;
-    case 0x10327430u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10327430;
-    case 0x1032743bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1032743b;
+    case 0x10327422u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10327422;
+    case 0x1032742au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1032742a;
+    case 0x1032742cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1032742c;
+    case 0x10327430u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10327430;
+    case 0x1032743bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1032743b;
     default: break;
     }
 E_10327412:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329208u)))(arg1, 0u);   /* kernel32.dll!CreateDirectoryA */
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         ecx = t2;
@@ -52,8 +52,8 @@ E_10327422:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t4 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329168u)))();   /* kernel32.dll!GetLastError */
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         eax = t4;
         ecx = t5;
         edx = t6;
@@ -63,7 +63,7 @@ E_1032742c:
 E_10327430:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (free_dosmaperr_10319c16(eax, in_eax, ecx, edx), 0u);
+    t7 = (free_dosmaperr_10319c16(eax, (*out_eax), ecx, edx), 0u);
     return 0xffffffffu;
 L_1032743b: ;
 E_1032743b:

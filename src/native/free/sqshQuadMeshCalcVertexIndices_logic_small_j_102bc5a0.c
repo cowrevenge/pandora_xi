@@ -4,7 +4,7 @@
 #include "sqshQuadMeshCalcVertexIndices_logic_small_102bc450.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_e_102bc500.h"
 
-void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t sp0, uint32_t param1, uint32_t param2, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi)
+void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t param1, uint32_t param2, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi)
 {
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);

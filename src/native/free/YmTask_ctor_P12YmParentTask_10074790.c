@@ -5,7 +5,7 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "YmTask_fn_100749f0_100749f0.h"
 
-void YmTask_ctor_P12YmParentTask(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void YmTask_ctor_P12YmParentTask(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,8 +13,8 @@ void YmTask_ctor_P12YmParentTask(uint32_t param_1, uint32_t param_2, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032c978u));
-      (YmTask_fn_100748f0(XI_CAST(struct YmTask *, param_1), in_edx, &pnx_callee_edx), 0u);
-      (YmTask_fn_100749f0(in_esi, in_eax, in_esi, in_edx), 0u);
+      (YmTask_fn_100748f0(XI_CAST(struct YmTask *, param_1), (*out_edx), &pnx_callee_edx), 0u);
+      (YmTask_fn_100749f0(in_esi, (*out_eax), in_esi, (*out_edx)), 0u);
       (YmParentTask_Link(XI_CAST(unsigned char *, in_esi), param_2, param_2), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

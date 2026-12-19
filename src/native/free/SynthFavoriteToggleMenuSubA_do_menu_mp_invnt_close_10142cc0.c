@@ -7,10 +7,9 @@
 #include "SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber_10142770.h"
 #include "menu_mp_invnt_close_101425a0.h"
 
-void SynthFavoriteToggleMenuSubA_do_menu_mp_invnt_close(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void SynthFavoriteToggleMenuSubA_do_menu_mp_invnt_close(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,22 +38,22 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = (SynthFavoriteToggleMenuSubA_on_key_shared_step(arg1), 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         *out_edx = t2;
-        (menu_mp_invnt_close(eax, edx), 0u);
-        t3 = machine_edx;
+        (menu_mp_invnt_close(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_edx);
         t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))) + (8));
         *out_edx = t3;
         t5 = (XI_GLOBAL(uint32_t, 0x10578204u));
-        t6 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t4, 1u, t4, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t7 = machine_edx;
+        t6 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t4, 1u, t4, (*out_edx), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         *out_edx = t7;
         (CTkItemInfo_fn_1013bf40(t5), 0u);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         *out_edx = t9;
-        t10 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(arg1, eax, 0u, edx, &pnx_callee_eax), 0u);
-        t11 = machine_edx;
+        t10 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (*out_edx);
         t12 = (XI_GLOBAL(uint32_t, 0x10578284u));
         XI_GLOBAL(uint32_t, 0x10371480u) = (uint32_t)(t10);
 ;

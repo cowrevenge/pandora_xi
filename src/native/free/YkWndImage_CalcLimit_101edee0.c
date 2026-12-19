@@ -3,7 +3,7 @@
 #include "YkWndImage_CalcLimit_101edee0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,7 +42,7 @@ double d1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         d5 = xi_fpop(pnx_st, pnx_top);
         if (xi_ld8(self + (216)) == 1u)
         {

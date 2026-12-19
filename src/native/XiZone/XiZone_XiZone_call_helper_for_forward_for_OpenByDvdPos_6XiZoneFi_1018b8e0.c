@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi_1018b8e0.h"
 
-void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

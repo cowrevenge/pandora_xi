@@ -3,34 +3,35 @@
 #include "YmResource_fn_100ac320_100ac320.h"
 #include "CXiAtelActor_UnlinkTargetAttachments_10085cf0.h"
 
-uint32_t YmResource_fn_100ac320(struct YmResource *self, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t YmResource_fn_100ac320(struct YmResource *self, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 uint32_t adjusted_self = (uint32_t)(uintptr_t)(self) - 0xc4u;
     uint32_t eax_val;
 
     /* Call FUN_10085cf0 with ecx=adjusted_self and stack arg=arg */
     /* The callee is thiscall, returns void (but clobbers registers), ret 4 means callee pops arg */
-    (CXiAtelActor_UnlinkTargetAttachments(0u, XI_CAST(unsigned char *, adjusted_self), arg, in_eax, adjusted_self, in_edx, in_esi, &pnx_callee_esi), 0u);
+    (CXiAtelActor_UnlinkTargetAttachments(0u, XI_CAST(unsigned char *, adjusted_self), arg, in_eax, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     /* Check [esi + 0x68] where esi is adjusted_self */
     eax_val = xi_ld32(XI_PTR(unsigned char *, adjusted_self) + (104));
     if (eax_val != 0) {
-        *out_edx = in_edx; /* edx holds whatever the previous call left */
+        *out_edx = (*out_edx); /* edx holds whatever the previous call left */
         return eax_val;
     }
 
     /* Check [esi + 0x6c] */
     eax_val = xi_ld32(XI_PTR(unsigned char *, adjusted_self) + (108));
     if (eax_val != 0) {
-        *out_edx = in_edx;
+        *out_edx = (*out_edx);
         return eax_val;
     }
 
     /* Check [esi + 0x84] */
     eax_val = xi_ld32(XI_PTR(unsigned char *, adjusted_self) + (132));
     if (eax_val != 0) {
-        *out_edx = in_edx;
+        *out_edx = (*out_edx);
         return eax_val;
     }
 

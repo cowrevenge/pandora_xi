@@ -4,7 +4,7 @@
 #include "FsGameConfigMenu_ctor_10196980.h"
 #include "Settings_CacheValues_1019d8b0.h"
 
-void TextInputFiles_CtorCachingSettings(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void TextInputFiles_CtorCachingSettings(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,9 +12,9 @@ void TextInputFiles_CtorCachingSettings(uint32_t param_1, uint32_t in_eax, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10337140u));
-      (Settings_CacheValues(in_esi, in_eax, in_esi, in_edx), 0u);
+      (Settings_CacheValues(in_esi, (*out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

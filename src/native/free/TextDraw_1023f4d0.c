@@ -6,12 +6,11 @@
 #include "XiString_dtor_1018d250.h"
 #include "fn_10315210_10315210.h"
 
-void TextDraw(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void TextDraw(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -73,9 +72,9 @@ L_1023f4ea: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-24)));
-    t4 = fn_10315210(ecx, XI_CAST(unsigned char *, esi), 0xau, loc_1c, eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = fn_10315210(ecx, XI_CAST(unsigned char *, esi), 0xau, loc_1c, eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         eax = t4;
@@ -105,12 +104,12 @@ L_1023f4ea: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t7 = XiString_ctor_from_cstr_len(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), esi, ecx, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, edx, esi, edx, &pnx_callee_eax);
-    t8 = machine_edx;
+    t7 = XiString_ctor_from_cstr_len(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), esi, ecx, edi, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     t9 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), &pnx_callee_eax), 0u);
-    t10 = in_ecx;
+    t10 = (*out_ecx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t9));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(ebp));
     t11 = arg_0x8;
@@ -118,7 +117,7 @@ L_1023f4ea: ;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-4)));
     t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t11, ebp, t9, 0u, 0x80808080u, xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)), xi_ld32(pnx_sp0 + (-8)));
-    t13 = machine_edx;
+    t13 = (*out_edx);
     if (ebx == 0u)
     {
         eax = t12;
@@ -130,9 +129,9 @@ L_1023f4ea: ;
     ebp = ebp + 0x10u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-28)));
-    t14 = (XiString_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, edx), 0u);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t14 = (XiString_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     eax = t14;
     ecx = t15;
     edx = t16;
@@ -144,7 +143,7 @@ L_1023f4ea: ;
     goto L_1023f4ea;
 L_1023f54a: ;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    (XiString_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, edx), 0u);
+    (XiString_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));

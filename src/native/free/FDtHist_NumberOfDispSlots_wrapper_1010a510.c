@@ -3,7 +3,7 @@
 #include "FDtHist_NumberOfDispSlots_wrapper_1010a510.h"
 #include "FDtHist_NumberOfDispSlots_1010f1c0.h"
 
-void FDtHist_NumberOfDispSlots_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FDtHist_NumberOfDispSlots_wrapper(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +14,7 @@ void FDtHist_NumberOfDispSlots_wrapper(uint32_t *param_1, uint32_t in_eax, uint3
     if ((*(uint32_t *)((char *)(param_1) + 2288u)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar1 = FDtHist_NumberOfDispSlots(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+      uVar1 = FDtHist_NumberOfDispSlots(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

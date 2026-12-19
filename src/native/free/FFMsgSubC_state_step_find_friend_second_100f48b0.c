@@ -3,9 +3,8 @@
 #include "FFMsgSubC_state_step_find_friend_second_100f48b0.h"
 #include "free_aullshr_103152d0_103152d0.h"
 
-uint32_t FFMsgSubC_state_step_find_friend_second(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsgSubC_state_step_find_friend_second(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[280];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 240;
@@ -56,7 +55,7 @@ L_100f48e8: ;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (-212), xi_ld32(pnx_sp0 + (-164)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f6df0u)(t5, t4, t3, t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-176)), in_edi, in_esi, in_ebx, xi_ld32(pnx_sp0 + (-176)), xi_ld32(pnx_sp0 + (-172)), xi_ld32(pnx_sp0 + (-168)));
-    t7 = in_edx;
+    t7 = (*out_edx);
     if (t6 == 0u)
     {
         edx = t7;
@@ -74,12 +73,12 @@ L_100f48e8: ;
             *out_ecx = 0u;
             xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-184)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f3010u)(arg1 + 0x44u, edi + 0xa0u, 0x10u, xi_ld32(pnx_sp0 + (-188)));
-            t8 = in_ecx;
+            t8 = (*out_ecx);
             t9 = xi_ld32(XI_PTR(unsigned char *, edi) + (152));
             t10 = xi_ld32(XI_PTR(unsigned char *, edi) + (156));
             xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-188)));
-            t11 = free_aullshr_103152d0(XI_CAST(unsigned char *, (t8 & 0xffffff00u) | 0x2du), t9, t10, &pnx_callee_edx);
-            t12 = in_edx;
+            t11 = free_aullshr_103152d0(XI_CAST(unsigned char *, (t8 & 0xffffff00u) | 0x2du), t9, t10, (uint32_t *)(uintptr_t)(out_edx));
+            t12 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (64), (uint32_t)(t11 & 0x3fu));
             xi_st8(XI_PTR(unsigned char *, arg1) + (205), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (205)) + 1u)));
             edx = t12;

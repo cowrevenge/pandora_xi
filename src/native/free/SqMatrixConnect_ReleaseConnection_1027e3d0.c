@@ -5,10 +5,8 @@
 #include "SqObject_Release_10285760.h"
 #include "SqcoConnector_Init_1028d710.h"
 
-uint32_t SqMatrixConnect_ReleaseConnection(uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqMatrixConnect_ReleaseConnection(uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -54,9 +52,9 @@ uint32_t eax;
                 *out_ecx = ecx;
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-4)));
-                (SqObject_Release(eax, edx, edx, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-                t3 = in_ecx;
-                t4 = machine_edx;
+                (SqObject_Release(eax, edx, edx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t3 = (*out_ecx);
+                t4 = (*out_edx);
                 ecx = t3;
                 edx = t4;
             }
@@ -64,8 +62,8 @@ uint32_t eax;
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = (SqObject_Release((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), edx, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), &pnx_callee_ecx, &pnx_callee_edx), 0u);
-            t6 = machine_edx;
+            t5 = (SqObject_Release((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), edx, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }
@@ -75,8 +73,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t7 = (SqcoConnector_Init(XI_CAST(uint32_t *, esi + 0x20u)), 0u);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(2u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));

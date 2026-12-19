@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMenuMess_YkWndFriendMenuMess_OnActive_101eb840.h"
 
-uint32_t YkWndFriendMenuMess_YkWndFriendMenuMess_OnActive(struct YkWndFriendMenuMess *self, uint32_t param, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkWndFriendMenuMess_YkWndFriendMenuMess_OnActive(struct YkWndFriendMenuMess *self, uint32_t param, uint32_t in_eax, uint32_t *out_edx)
 {
 uint32_t eax = (in_eax & 0xFFFFFF00u) | (uint8_t)param;
 
@@ -12,7 +12,7 @@ uint32_t eax = (in_eax & 0xFFFFFF00u) | (uint8_t)param;
 ;
     }
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return eax;
     return eax;
 }

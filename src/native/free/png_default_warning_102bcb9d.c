@@ -3,10 +3,8 @@
 #include "png_default_warning_102bcb9d.h"
 #include "fn_10314d95_10314d95.h"
 
-void png_default_warning(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx)
+void png_default_warning(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -57,8 +55,8 @@ L_102bcbc8: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103c7bf4u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x103d03e0u));
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-20)));
-    fn_10314d95(XI_CAST(unsigned char *, in_ecx), 0x103d03e0u, 0x103c7bf4u, in_eax, 0u, in_ecx, 0u, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t3 = machine_edx;
+    fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c7bf4u, in_eax, 0u, (*out_ecx), 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     edx = t3;
 L_102bcc06: ;
     *out_edi = xi_ld32(pnx_sp0 + (-24));
@@ -70,8 +68,8 @@ L_102bcbf3: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x103c7be0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103d03e0u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    fn_10314d95(XI_CAST(unsigned char *, in_ecx), 0x103d03e0u, 0x103c7be0u, in_eax, 0u, in_ecx, 0u, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t4 = machine_edx;
+    fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c7be0u, in_eax, 0u, (*out_ecx), 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     edx = t4;
     goto L_102bcc06;
 }

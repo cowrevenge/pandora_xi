@@ -5,9 +5,8 @@
 #include "DmsgText_GetEntryPtr_10257510.h"
 #include "DmsgText_GetRowBase_10257890.h"
 
-uint32_t DmsgText_GetCell(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t DmsgText_GetCell(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,13 +26,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102578e0u: eax = in_eax; ecx = in_ecx; in_esi = machine_esi; goto E_102578e0;
-    case 0x102578e5u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_esi = machine_esi; goto E_102578e5;
-    case 0x102578ecu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_esi = machine_esi; goto E_102578ec;
-    case 0x10257900u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_esi = machine_esi; goto E_10257900;
-    case 0x10257906u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_esi = machine_esi; goto E_10257906;
-    case 0x10257911u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_esi = machine_esi; goto E_10257911;
-    case 0x10257917u: eax = in_eax; ecx = in_ecx; edx = in_edx; in_esi = machine_esi; goto E_10257917;
+    case 0x102578e0u: eax = (*out_eax); ecx = (*out_ecx); in_esi = machine_esi; goto E_102578e0;
+    case 0x102578e5u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_esi = machine_esi; goto E_102578e5;
+    case 0x102578ecu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_esi = machine_esi; goto E_102578ec;
+    case 0x10257900u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_10257900;
+    case 0x10257906u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_esi = machine_esi; goto E_10257906;
+    case 0x10257911u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_10257911;
+    case 0x10257917u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_10257917;
     default: break;
     }
 E_102578d0:
@@ -56,8 +55,8 @@ E_102578ec:
     *out_eax = arg2;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = DmsgText_GetDataOrDefault(t3, arg1, arg2, t2, &pnx_callee_edx);
-    t5 = in_edx;
+    t4 = DmsgText_GetDataOrDefault(t3, arg1, arg2, t2, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_10257900:
@@ -69,9 +68,9 @@ E_10257906:
     *out_eax = arg2;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (uint32_t)(uintptr_t)(DmsgText_GetRowBase((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, &pnx_callee_edx));
-    t7 = in_ecx;
-    t8 = in_edx;
+    t6 = (uint32_t)(uintptr_t)(DmsgText_GetRowBase((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t *)(uintptr_t)(out_edx)));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     eax = t6;
     ecx = t7;
     edx = t8;
@@ -79,8 +78,8 @@ E_10257911:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t9 = DmsgText_GetEntryPtr(0u, eax, arg2, eax, edx, &pnx_callee_edx);
-    t10 = in_edx;
+    t9 = DmsgText_GetEntryPtr(0u, eax, arg2, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
 E_10257917:

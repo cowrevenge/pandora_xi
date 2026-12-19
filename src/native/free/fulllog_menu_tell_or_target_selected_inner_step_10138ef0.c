@@ -26,7 +26,7 @@ L_10138f00: ;
     }
     return eax & 0xffffff00u;
 L_10138f0e: ;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = in_ebx;
     esi = eax + 0x18u;
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu);

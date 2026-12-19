@@ -45,7 +45,7 @@ E_100ed650:
     else
     {
 E_100ed666:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         ebx = 0u;
         esi = 0u;
 L_100ed66c: ;

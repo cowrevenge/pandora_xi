@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqshDispListDestroy_inner_step(uint32_t sp0, uint32_t *param, uint32_t eax);
+void sqshDispListDestroy_inner_step(uint32_t *param, uint32_t eax);

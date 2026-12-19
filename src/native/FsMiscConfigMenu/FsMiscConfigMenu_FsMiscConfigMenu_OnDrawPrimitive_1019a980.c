@@ -6,11 +6,10 @@
 #include "FsKeyLayoutMenu_OnDrawPrimitive_10196a90.h"
 #include "menu_conf3win_fn_1019ae80_1019ae80.h"
 
-uint32_t FsMiscConfigMenu_FsMiscConfigMenu_OnDrawPrimitive(struct FsMiscConfigMenu *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsMiscConfigMenu_FsMiscConfigMenu_OnDrawPrimitive(struct FsMiscConfigMenu *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -40,30 +39,30 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (FsKeyLayoutMenu_OnDrawPrimitive(XI_PTRP(unsigned char *, self), t1, 1u, 2u, 5u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t3 = machine_edx;
+    t2 = (FsKeyLayoutMenu_OnDrawPrimitive(XI_PTRP(unsigned char *, self), t1, 1u, 2u, 5u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     t4 = (self->field_0x38);
-    t5 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t4, 3u, 4u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    t5 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t4, 3u, 4u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (self->field_0x40);
     *out_edx = t6;
-    (FsKeyLayoutMenu_OnDrawPrimitive(XI_PTRP(unsigned char *, self), t6, 7u, 8u, 6u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t7 = machine_edx;
+    (FsKeyLayoutMenu_OnDrawPrimitive(XI_PTRP(unsigned char *, self), t6, 7u, 8u, 6u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     t8 = (self->field_0x44);
     *out_eax = t8;
-    t9 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t8, 0xau, 9u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    t9 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t8, 0xau, 9u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (self->field_0x24) - 0x19u;
     t11 = (self->field_0x48) - 0x19u;
     t12 = (t9 & 0xffffff00u) | (self->field_0x20) == 1u;
     *out_edx = (t11 & 0xffffff00u) | (self->field_0x20);
     t13 = (self->field_0x20);
     t14 = (FsGameConfigMenu_do_DrawButtonShape(XI_PTRP(unsigned char *, self), 0xbu, t12, t11, t10, 0x19u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t15 = machine_edx;
+    t15 = (*out_edx);
     t16 = (self->field_0x4c);
     t17 = (menu_conf3win_fn_1019ae80(XI_PTRP(struct menu_conf3win *, self), t16, 0xdu, 0xcu, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi), 0u);
     t18 = (self->field_0x54);
     *out_edx = t18;
-    t19 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t18, 0xeu, 0xfu, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t20 = machine_edx;
+    t19 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t18, 0xeu, 0xfu, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (*out_edx);
     *out_edx = t20;
     return t19;
     return 0u;

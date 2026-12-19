@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t App_Constructor(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t App_Constructor(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);

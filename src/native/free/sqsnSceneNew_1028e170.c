@@ -4,7 +4,7 @@
 #include "SqsnScene_Init_1028e370.h"
 #include "sqMemPoolAlloc_10275da0.h"
 
-void sqsnSceneNew(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void sqsnSceneNew(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -17,7 +17,7 @@ void sqsnSceneNew(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = sqMemPoolAlloc(0u, 0u, 1u, 112u, 272344724u, 44u, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    uVar1 = sqMemPoolAlloc(0u, 0u, 1u, 112u, 272344724u, 44u, (*out_eax), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       (SqsnScene_Init(uVar1, uVar1), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */

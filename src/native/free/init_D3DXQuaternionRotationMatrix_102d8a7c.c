@@ -12,7 +12,7 @@ uint32_t init_D3DXQuaternionRotationMatrix(uint32_t eax, uint32_t edx, uint32_t 
 /* 102d8a7c: push 1
        102d8a7e: call 0x102e7670
        The callee is stdcall and ends with ret 4, so it pops its one argument word. */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 102d8a83: jmp dword ptr [0x103cc470]
        This is a tail call to an imported function reached through its import slot.

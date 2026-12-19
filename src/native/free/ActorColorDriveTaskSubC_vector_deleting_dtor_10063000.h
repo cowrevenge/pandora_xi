@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t ActorColorDriveTaskSubC_vector_deleting_dtor(uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx);
+uint32_t ActorColorDriveTaskSubC_vector_deleting_dtor(uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx);

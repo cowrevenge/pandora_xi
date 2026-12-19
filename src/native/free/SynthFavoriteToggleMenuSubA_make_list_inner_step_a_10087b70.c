@@ -3,7 +3,7 @@
 #include "SynthFavoriteToggleMenuSubA_make_list_inner_step_a_10087b70.h"
 #include "CTkPersonaProf_OnDrawPrimitive_touch_globals_helper_10087b20.h"
 
-uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step_a(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_esi)
+uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step_a(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -14,12 +14,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10087b79u: eax = machine_eax; ecx = in_ecx; in_esi = machine_esi; goto E_10087b79;
-    case 0x10087b81u: ecx = in_ecx; in_esi = machine_esi; goto E_10087b81;
-    case 0x10087b88u: ecx = in_ecx; in_esi = machine_esi; goto E_10087b88;
+    case 0x10087b79u: eax = machine_eax; ecx = (*out_ecx); in_esi = machine_esi; goto E_10087b79;
+    case 0x10087b81u: ecx = (*out_ecx); in_esi = machine_esi; goto E_10087b81;
+    case 0x10087b88u: ecx = (*out_ecx); in_esi = machine_esi; goto E_10087b88;
     case 0x10087b93u: in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10087b93;
-    case 0x10087b98u: ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10087b98;
-    case 0x10087bb4u: eax = machine_eax; ecx = in_ecx; in_esi = machine_esi; goto E_10087bb4;
+    case 0x10087b98u: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10087b98;
+    case 0x10087bb4u: eax = machine_eax; ecx = (*out_ecx); in_esi = machine_esi; goto E_10087bb4;
     default: break;
     }
 E_10087b70:

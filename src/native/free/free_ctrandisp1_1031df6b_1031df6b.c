@@ -4,7 +4,7 @@
 #include "free_cintrindisp1_fragment_1031de33_1031de33.h"
 #include "free_fload_1031df9e_1031df9e.h"
 
-uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_ebx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[808];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,9 +32,9 @@ double d12;
 ;
     switch (pnx_entry)
     {
-    case 0x1031df80u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_ebx = machine_ebx; in_ebp = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1031df80;
-    case 0x1031df96u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1031df96;
-    case 0x1031df9bu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1031df9b;
+    case 0x1031df80u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebx = machine_ebx; in_ebp = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1031df80;
+    case 0x1031df96u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1031df96;
+    case 0x1031df9bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1031df9b;
     default: break;
     }
 E_1031df6b:
@@ -48,9 +48,9 @@ E_1031df6b:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-740), xi_ld32(pnx_sp0 + (-728)));
 
-    t3 = free_fload_1031df9e(in_ecx, t2, t1, 0u, ebx, t2, pnx_st, pnx_top, 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = free_fload_1031df9e((*out_ecx), t2, t1, 0u, ebx, t2, pnx_st, pnx_top, 0u);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     d6 = xi_fpop(pnx_st, pnx_top);
     eax = t3;
     ecx = t4;
@@ -65,8 +65,8 @@ E_1031df80:
     xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
 
     t8 = ((uint32_t (*)(void))(uintptr_t)0x1031af50u)();
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     t11 = machine_ebx;
     d12 = xi_fpop(pnx_st, pnx_top);
     eax = t8;
@@ -82,7 +82,7 @@ E_1031df96:
     xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
 
     t13 = ((uint32_t (*)(void))(uintptr_t)0x1031de33u)();
-    t14 = machine_edx;
+    t14 = (*out_edx);
     eax = t13;
     edx = t14;
 E_1031df9b:

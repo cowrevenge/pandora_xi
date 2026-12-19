@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fbd00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapList_OnDestroyPrimitive_101fbd00.h"
+#include "YkWndMapList_DisableEdit_101fbe40.h"
 
-void YkWndMapList_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkWndMapList_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,8 +23,8 @@ uint32_t eax;
     {
         eax = xi_ld32(self + (56));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101fbe40u)(0u);
-        t1 = machine_edx;
+        (YkWndMapList_DisableEdit(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, eax, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t1 = (*out_edx);
         edx = t1;
     }
     t2 = (XI_GLOBAL(uint32_t, 0x10663888u));

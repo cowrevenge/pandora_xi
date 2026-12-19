@@ -54,7 +54,7 @@ E_100fc70a:
         of = ((arg1 & 7u) - 1u | 0xfffffff8u) + 1u == 0x80000000u;
     }
 E_100fc70f:
-    return ((uint8_t)(1u << (ecx & 0x1fu)) & xi_ld8(XI_PTR(unsigned char *, esi + ((uint16_t)arg1 >> 3u) + 0x3c409u))) != 0u;
+return (uint32_t)(uintptr_t)(((uint8_t)(1u << (ecx & 0x1fu)) & xi_ld8(XI_PTR(unsigned char *, esi + ((uint16_t)arg1 >> 3u) + 0x3c409u))) != 0u);
 L_100fc72a: ;
 E_100fc72a:
     return 0u;

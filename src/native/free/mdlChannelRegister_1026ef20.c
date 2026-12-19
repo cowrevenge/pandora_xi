@@ -4,11 +4,9 @@
 #include "SqChannelDefaults_InitDefaults_1027db00.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t mdlChannelRegister(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t mdlChannelRegister(uint32_t arg1, uint32_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,7 +44,7 @@ uint32_t eax;
     *out_ecx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     (SqChannelDefaults_InitDefaults(XI_CAST(uint32_t *, t1)), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if (arg1 == 0xffffffffu)
     {
         esi = eax * 0xc0u;
@@ -70,15 +68,15 @@ L_1026ef67: ;
     xi_fpush(pnx_st, pnx_top, xin1);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027dce0u)(t5, arg2);
-    t8 = in_ecx;
-    t9 = in_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 != 0u) goto L_1026efa2;
     eax = t7;
     ecx = t8;
     edx = t9;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t10 = sq_debug_printf(0x103b1b04u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t10 = sq_debug_printf(0x103b1b04u, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     return 0xffffffffu;
 L_1026efa2: ;
@@ -90,7 +88,7 @@ L_1026efa2: ;
 L_1026efb2: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = sq_debug_printf(0x103b1ac0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t12 = sq_debug_printf(0x103b1ac0u, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return 0xffffffffu;
     return eax;
 }

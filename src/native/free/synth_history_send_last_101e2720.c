@@ -3,9 +3,12 @@
 #include "synth_history_send_last_101e2720.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_101e2700.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a_101e26b0.h"
+#include "YkWndCombine_Send_wrapper_101e2300.h"
 
-void synth_history_send_last(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void synth_history_send_last(unsigned char *self, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[204];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 164;
@@ -53,7 +56,7 @@ L_101e2738: ;
     xi_st16(pnx_sp0 + (-12), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (-136), xi_ld32(pnx_sp0 + (-128)));
     t1 = (uint32_t)(uintptr_t)(SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -62,14 +65,14 @@ L_101e2738: ;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-        t3 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, ecx, edx), 0u);
-        t4 = in_edx;
+        t3 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         if (t3 == 0u)
         {
             eax = t3;
             edx = t4;
             xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-            ((uint32_t (*)(void))(uintptr_t)0x101e2300u)();
+            (YkWndCombine_Send_wrapper(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     *out_ebx = xi_ld32(pnx_sp0 + (-124));

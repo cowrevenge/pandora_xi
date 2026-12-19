@@ -3,9 +3,8 @@
 #include "YkWndListItem_do_GetItemDataMenber_wrapper_101444f0.h"
 #include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
 
-uint32_t YkWndListItem_do_GetItemDataMenber_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndListItem_do_GetItemDataMenber_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,9 +30,9 @@ L_101444fb: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = YkWndListItem_do_GetItemDataMenber(t1, edx, edx, &pnx_callee_edx);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = YkWndListItem_do_GetItemDataMenber(t1, eax, 0u, 0u, edi, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     eax = t2;
     ecx = t3;
     edx = t4;

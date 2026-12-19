@@ -3,7 +3,7 @@
 #include "DmsgText_bit_math_routine_10257e50.h"
 #include "operator_delete_10311bf0.h"
 
-void DmsgText_bit_math_routine(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void DmsgText_bit_math_routine(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,11 +23,11 @@ uint32_t eax;
     uint32_t t8;
     if (xi_ld32(self + (20)) == xi_ld32(self + (24)))
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         goto L_10257e95;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebp = xi_ld32(self + (24));
     esi = xi_ld32(self + (20));
@@ -60,15 +60,15 @@ L_10257e95: ;
     t3 = xi_ld32(self + (20));
     *out_eax = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = operator_delete(t3, in_eax);
-    t5 = machine_edx;
+    t4 = operator_delete(t3, (*out_eax));
+    t5 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st32(self + (24), (uint32_t)(0u));
     xi_st32(self + (28), (uint32_t)(0u));
     t6 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t7 = operator_delete(t6, in_eax);
-    t8 = machine_edx;
+    t7 = operator_delete(t6, (*out_eax));
+    t8 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(0u));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st32(self + (12), (uint32_t)(0u));
@@ -76,9 +76,9 @@ L_10257e95: ;
     return;
 L_10257e7c: ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    operator_delete(eax, in_eax);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    operator_delete(eax, (*out_eax));
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     ecx = t1;
     edx = t2;
     goto L_10257e85;

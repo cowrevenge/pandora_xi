@@ -3,7 +3,7 @@
 #include "D3DX_h2v2_upsample_1030576c.h"
 #include "D3DX_jcopy_sample_rows_102f58f5.h"
 
-void D3DX_h2v2_upsample(uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edx)
+void D3DX_h2v2_upsample(uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -61,7 +61,7 @@ L_103057af: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         t4 = (D3DX_jcopy_sample_rows(ebx, esi, ebx, esi + 1u, 1u, t3, in_edi, 0u, ebx, 0u, esi), 0u);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         arg_0x10 = (uint32_t)(arg_0x10 + 4u);
         if ((int32_t)(esi + 2u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (272)))
         {

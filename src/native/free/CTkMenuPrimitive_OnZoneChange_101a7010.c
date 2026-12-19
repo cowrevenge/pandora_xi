@@ -5,7 +5,7 @@
 #include "CTkMenuPrimitive_OnZoneChange_set_global_helper_a_100e5f20.h"
 #include "menu_mcresmn_fn_100e5e70_100e5e70.h"
 
-void CTkMenuPrimitive_OnZoneChange(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkMenuPrimitive_OnZoneChange(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

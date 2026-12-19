@@ -7,11 +7,9 @@
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_sub_10027120.h"
 
-void YmCameraManager_YmCameraManager_move_toward_target(struct YmCameraManager *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmCameraManager_YmCameraManager_move_toward_target(struct YmCameraManager *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -49,14 +47,14 @@ double d1;
         *out_eax = arg1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-24)));
-        t2 = (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
         *out_edx = t4;
-        t5 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), eax, 0u, edx), 0u);
-        t6 = machine_edx;
+        t5 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         d7 = xi_fpop(pnx_st, pnx_top);
         d8 = (double)arg_0x8;
         if (d7 < d8)
@@ -75,15 +73,15 @@ double d1;
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
             t9 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x50u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x44u)), 0u);
-            t10 = in_ecx;
+            t10 = (*out_ecx);
             xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
             xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
             *out_ecx = t10;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
             (YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t9, 0u, pnx_st, pnx_top, 0u), 0u);
-            t11 = in_ecx;
-            t12 = machine_edx;
+            t11 = (*out_ecx);
+            t12 = (*out_edx);
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u));
             d13 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-16)) * (double)arg_0xc);
@@ -96,7 +94,7 @@ double d1;
             *out_edx = t12;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
             t16 = (vec3_add_inplace(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x44u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
-            t17 = machine_edx;
+            t17 = (*out_edx);
             eax = t16;
             edx = t17;
         }

@@ -5,6 +5,6 @@
 uint32_t CMoSchedularTask_Interpret_read_members_helper_l(unsigned char *self)
 {
 const uint32_t ptr = xi_ld32(self + (12));
-    return (uint32_t)(int32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ptr) + (30));
+return (uint32_t)(uintptr_t)((uint32_t)(int32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ptr) + (30)));
     return 0u;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CMoOtTask_IsEnvmap(uint32_t in_eax, uint32_t *out_eax);
+void CMoOtTask_IsEnvmap(uint32_t *out_eax);

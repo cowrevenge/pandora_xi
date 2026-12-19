@@ -4,7 +4,7 @@
 #include "fn_10311f70_10311f70.h"
 #include "operator_delete_10311bf0.h"
 
-void script_file_close_and_free(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void script_file_close_and_free(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -14,7 +14,7 @@ void script_file_close_and_free(uint32_t param_1, uint32_t in_eax, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) != 0) {
-        fn_10311f70(XI_CAST(unsigned char *, param_1), in_eax, in_eax, 0u, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
+        fn_10311f70(XI_CAST(unsigned char *, param_1), in_eax, in_eax, 0u, 0u, (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
         operator_delete(xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), in_eax);
         xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
         xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));

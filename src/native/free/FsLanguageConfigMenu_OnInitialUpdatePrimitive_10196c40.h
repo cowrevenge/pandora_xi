@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsLanguageConfigMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx);
+void FsLanguageConfigMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx);

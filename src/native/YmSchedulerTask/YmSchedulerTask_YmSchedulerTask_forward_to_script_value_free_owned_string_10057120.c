@@ -5,6 +5,7 @@
 
 void YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(struct YmSchedulerTask *self, uint32_t in_eax, uint32_t in_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -14,7 +15,7 @@ uint32_t ecx;
     XI_GLOBAL(uint8_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 2u));
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    script_value_free_owned_string(0x1047befcu, (in_eax & 0xffffff00u) | 2u, in_edx); return;
+    script_value_free_owned_string(0x1047befcu, (in_eax & 0xffffff00u) | 2u, &pnx_callee_edx); return;
 L_1005713e: ;
     return;
 }

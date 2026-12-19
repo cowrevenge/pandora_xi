@@ -3,7 +3,7 @@
 #include "YkCommon_forward_indirect_100bd750.h"
 #include "MenuPanels_do_FreeBuffer_101c8050.h"
 
-void YkCommon_forward_indirect(uint32_t in_eax, uint32_t in_edx)
+void YkCommon_forward_indirect(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

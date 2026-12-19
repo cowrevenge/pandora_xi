@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100adf70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ElemIdle_wraps_is_event_cutscene_flag_set_100adf70.h"
+#include "CTkMenuMng_fn_10087070_10087070.h"
 
 uint32_t ElemIdle_wraps_is_event_cutscene_flag_set(uint32_t param_1)
 {
-const uint32_t r = ((uint32_t (*)(uint32_t))(uintptr_t)0x10087070u)(0u);
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+const uint32_t r = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, 0u), 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
 
     if ((uint8_t)r != 0u)
     {

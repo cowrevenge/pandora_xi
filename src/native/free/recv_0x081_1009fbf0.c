@@ -4,9 +4,8 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t recv_0x081(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x081(unsigned char *self, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,14 +42,14 @@ uint32_t eax;
         goto L_1009fd1f;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = Allocator_Generic(4u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = Allocator_Generic(4u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10487edcu) = (uint32_t)(t1);
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = Allocator_Generic(0x30u, in_eax, t3, &pnx_callee_edx);
-    t5 = in_ecx;
+    t4 = Allocator_Generic(0x30u, (*out_eax), t3, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
     t6 = (XI_GLOBAL(uint32_t, 0x10487edcu));
     XI_GLOBAL(uint32_t, 0x10487ee0u) = (uint32_t)(t4);
 ;
@@ -96,9 +95,9 @@ uint32_t eax;
     return (t18 & 0xffffff00u) | 1u;
 L_1009fcf0: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    operator_delete(edx, in_eax);
-    t19 = in_ecx;
-    t20 = machine_edx;
+    operator_delete(edx, (*out_eax));
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     t21 = (XI_GLOBAL(uint32_t, 0x10487ee0u));
     XI_GLOBAL(uint32_t, 0x10487edcu) = (uint32_t)(0u);
 ;
@@ -110,8 +109,8 @@ L_1009fd08: ;
     {
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t22 = operator_delete(eax, in_eax);
-        t23 = machine_edx;
+        t22 = operator_delete(eax, (*out_eax));
+        t23 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10487ee0u) = (uint32_t)(0u);
 ;
         eax = t22;

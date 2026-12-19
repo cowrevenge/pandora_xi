@@ -3,7 +3,7 @@
 #include "script_value_ctor_empty_string_10067930.h"
 #include "script_value_set_string_100679e0.h"
 
-void script_value_ctor_empty_string(uint32_t param_1, uint32_t in_edx, uint32_t *out_eax)
+void script_value_ctor_empty_string(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +14,7 @@ void script_value_ctor_empty_string(uint32_t param_1, uint32_t in_edx, uint32_t 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      (script_value_set_string(XI_CAST(unsigned char *, param_1), 0x103d3c84u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (script_value_set_string(XI_CAST(unsigned char *, param_1), 0x103d3c84u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

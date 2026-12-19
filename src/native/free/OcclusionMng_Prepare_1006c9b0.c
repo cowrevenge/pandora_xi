@@ -3,10 +3,9 @@
 #include "OcclusionMng_Prepare_1006c9b0.h"
 #include "CMoOcclusionMng_OcclusionMng_CreateTarget_1006c220.h"
 
-void OcclusionMng_Prepare(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+void OcclusionMng_Prepare(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,8 +34,8 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x1047c004u));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-40)));
-        (CMoOcclusionMng_OcclusionMng_CreateTarget(0u, XI_CAST(unsigned char *, ecx), eax, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t1 = machine_edx;
+        (CMoOcclusionMng_OcclusionMng_CreateTarget(0u, XI_CAST(unsigned char *, ecx), edx, in_esi, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t1 = (*out_edx);
         edx = t1;
     }
     if (xi_ld32(self + (4)) == 0u)
@@ -52,7 +51,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t3));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (32))))(xi_ld32(XI_PTR(unsigned char *, t3) + (0)), t3, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)));
-        t4 = machine_edx;
+        t4 = (*out_edx);
         t5 = xi_ld32(pnx_sp0 + (-36));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t5));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, t5) + (0)), t5);
@@ -72,7 +71,7 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (4))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax);
-            t9 = machine_edx;
+            t9 = (*out_edx);
             edx = t9;
         }
         xi_st16(self + (0), (uint16_t)(0u));

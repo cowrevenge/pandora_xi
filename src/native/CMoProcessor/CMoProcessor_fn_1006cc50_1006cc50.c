@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoProcessor_fn_1006cc50_1006cc50.h"
 
-uint32_t CMoProcessor_fn_1006cc50(struct CMoProcessor *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_eax)
+uint32_t CMoProcessor_fn_1006cc50(struct CMoProcessor *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_eax)
 {
 const uint32_t vtable = ((uint32_t)(uintptr_t)self->field_0x0);
     const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (44));
@@ -25,6 +25,6 @@ const uint32_t vtable = ((uint32_t)(uintptr_t)self->field_0x0);
     *out_eax = vtable;
     ((uint32_t (*)(void))(uintptr_t)(target))();
 
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

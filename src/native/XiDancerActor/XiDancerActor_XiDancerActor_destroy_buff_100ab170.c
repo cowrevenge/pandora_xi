@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ab170.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDancerActor_XiDancerActor_destroy_buff_100ab170.h"
+#include "XiAtelBuff_dtor_1008a7b0.h"
 
-void XiDancerActor_XiDancerActor_destroy_buff(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiDancerActor_XiDancerActor_destroy_buff(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,12 +30,12 @@ uint32_t eax;
         *out_edx = in_edx;
         t1 = xi_ld16(XI_PTR(unsigned char *, esi) + (116));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x1008a7b0u)();
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, esi), esi, esi, esi, 0u, &pnx_callee_esi), 0u);
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         *out_edx = t4;
         t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t1 * 4u), (uint32_t)(0u));
         eax = t5;
         edx = t6;

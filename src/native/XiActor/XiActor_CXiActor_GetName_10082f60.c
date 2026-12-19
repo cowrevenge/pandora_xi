@@ -4,7 +4,7 @@
 #include "CXiActor_IsInModelSlotTable_10085490.h"
 #include "CXiActor_build_display_name_100979b0.h"
 
-uint32_t XiActor_CXiActor_GetName(struct XiActor *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t XiActor_CXiActor_GetName(struct XiActor *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,7 +24,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = CXiActor_IsInModelSlotTable(XI_PTRP(unsigned char *, self));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t2;
@@ -35,7 +35,7 @@ uint32_t eax;
         t3 = (self->atel_work);
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t4 = CXiActor_build_display_name(XI_CAST(unsigned char *, t3), 0u, edx, 0u);
-        t5 = in_ecx;
+        t5 = (*out_ecx);
         eax = t4;
         ecx = t5;
         edx = 0x1047d4f8u;

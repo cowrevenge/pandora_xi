@@ -4,8 +4,9 @@
 #include "RecvClose_100df930.h"
 #include "send_0x04E_auc_100df8e0.h"
 
-uint32_t PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -54,7 +55,7 @@ uint32_t eax;
     t3 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t4 = send_0x04E_auc(4u, 0u);
-    t5 = in_edx;
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -68,7 +69,7 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(arg4));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = (RecvClose(eax, 0u, 0u, edx), 0u);
+    t6 = (RecvClose(eax, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t6 & 0xffffff00u) | 1u;
 L_100dfa18: ;
     return eax & 0xffffff00u;

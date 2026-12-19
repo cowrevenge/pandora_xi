@@ -8,6 +8,7 @@ uint32_t cl;
 
     *(uint16_t *)((char *)(obj) + 2u) = (uint16_t)((uint16_t)value);
 ;
+
     cl = (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(obj) + 5u)));
     cl = (cl + 1u) & 0xFFu;
 

@@ -26,6 +26,6 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-92), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-76)));
-    YkWndListItem_do_Draw(arg1, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-72)), 0x80808080u, 1u, 0u, 0u, edi, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    YkWndListItem_do_Draw(arg1, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-72)), 0x80808080u, 1u, 0u, 0u, edi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return;
 }

@@ -2,13 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarFini_102504f0.h"
 #include "MoTask_KillAllGlobalSlots_10035f00.h"
+#include "SceneRecord_in_file_chasm_b_10273940.h"
+#include "StAvatar_ReleaseResources_1024d2e0.h"
+#include "StAvatar_StopAndFreeBuffers_1024d7b0.h"
+#include "YmSoundElem_SetSystemVolume_10036070.h"
 #include "scnFini_10271b60.h"
 
-uint32_t StAvatarFini(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t StAvatarFini(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,7 +43,7 @@ uint32_t ecx;
     {
         if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) != 1u)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -47,9 +51,9 @@ uint32_t ecx;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1024d7b0u)(arg1);
-            t1 = in_ecx;
-            t2 = machine_edx;
+            StAvatar_StopAndFreeBuffers(0u, arg1, in_eax, in_ebx, ecx, in_edi, edx, in_esi, in_eax, in_ebx, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t1 = (*out_ecx);
+            t2 = (*out_edx);
             ecx = t1;
             edx = t2;
         }
@@ -57,31 +61,31 @@ uint32_t ecx;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10273940u)(arg1 + 0x280u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        t3 = (SceneRecord_in_file_chasm_b(arg1 + 0x280u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         *out_ecx = t4;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
         t6 = ((uint32_t (*)(void))(uintptr_t)0x1026e920u)();
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         *out_ecx = t7;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1024d2e0u)(arg1, 1u, arg1 + 0x280u);
-        t10 = in_ecx;
-        t11 = machine_edx;
+        t9 = StAvatar_ReleaseResources(XI_CAST(unsigned char *, arg1), 1u, arg1 + 0x280u, ecx, 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
         t12 = (scnFini(t10, t11), 0u);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         *out_ecx = t13;
-        t15 = (MoTask_KillAllGlobalSlots(0u, in_eax, in_ecx, t14, in_eax, t14, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t16 = in_ecx;
-        t17 = machine_edx;
+        t15 = (MoTask_KillAllGlobalSlots(0u, (*out_eax), (*out_ecx), t14, (*out_eax), t14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (*out_ecx);
+        t17 = (*out_edx);
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10036070u)(0x3f800000u);
+        (YmSoundElem_SetSystemVolume(0x3f800000u, t17, t17, 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t18 = (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0xffffff00u) | (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0xfeu);
         xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t18));
     }

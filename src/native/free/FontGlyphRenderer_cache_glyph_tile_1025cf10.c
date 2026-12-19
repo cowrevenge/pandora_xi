@@ -6,12 +6,11 @@
 #include "FontGlyphCache_tile_rect_1025d690.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t FontGlyphRenderer_cache_glyph_tile(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t FontGlyphRenderer_cache_glyph_tile(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -153,7 +152,7 @@ L_1025cfb9: ;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (44))) + (0));
         t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (44))) + (0));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (28))))(xi_ld32(XI_PTR(unsigned char *, esi) + (44)), ebx, t6);
-        t8 = in_edx;
+        t8 = (*out_edx);
         t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (68));
         xi_st16(XI_PTR(unsigned char *, ebp * 0x24u + t9 + 0x18u), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (52)) * xi_ld16(XI_PTR(unsigned char *, ebp * 0x24u + t9)))));
         t10 = xi_ld16(XI_PTR(unsigned char *, ebp * 0x24u + xi_ld32(XI_PTR(unsigned char *, esi) + (68)) + 4u));
@@ -230,15 +229,15 @@ L_1025d10c: ;
         t45 = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t45) + (0))) + (24))))(t45, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edx);
-        t46 = in_ecx;
-        t47 = in_edx;
+        t46 = (*out_ecx);
+        t47 = (*out_edx);
         t48 = (uint32_t)(int8_t)xi_ld8(pnx_sp0 + (-43));
         arg_0x4 = (uint32_t)(t48);
         *out_edx = t47;
         d49 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)xi_ldf32(self + (12)));
         xi_fpush(pnx_st, pnx_top, d49);
-        t50 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-        t51 = in_edx;
+        t50 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+        t51 = (*out_edx);
         t52 = xi_ld32(pnx_sp0 + (-56));
         arg_0x4 = (uint32_t)(t33 + t50);
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t52 + 2u));
@@ -269,18 +268,18 @@ L_1025d0de: ;
     t24 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (40))))((uint32_t)(uintptr_t)(self));
-    t25 = in_edx;
+    t25 = (*out_edx);
     *out_eax = xi_ld32(self + (0));
     t26 = xi_ld32(self + (0));
     t27 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (44))))((uint32_t)(uintptr_t)(self)));
     *out_edx = xi_ld32(self + (0));
     t28 = xi_ld32(self + (0));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t28) + (36))))((uint32_t)(uintptr_t)(self));
-    t29 = in_edx;
+    t29 = (*out_edx);
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
     t30 = (t29 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg_0xc) + (0));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t30));
-    FontGlyphCache_render_glyph_tile(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t30, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, edx, esi, ebp, ebx, in_edi, esi, t30, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    FontGlyphCache_render_glyph_tile(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t30, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), ebp, ebx, in_edi, esi, ebp, ebx, in_edi, esi, t30, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     edx = arg_0x10;
     goto L_1025d10c;
     return eax;

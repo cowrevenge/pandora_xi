@@ -5,10 +5,8 @@
 #include "CTkObList_GetNext_10126520.h"
 #include "SjisFontDrawInRectHSpace_1011e6d0.h"
 
-void Cell_ResolveTextureList(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Cell_ResolveTextureList(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
@@ -34,8 +32,8 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = xi_ld32(self + (20));
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t2));
     if ((int32_t)t1 <= 0)
     {
@@ -54,8 +52,8 @@ L_10120088: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -67,8 +65,8 @@ L_10120088: ;
         edx = t5;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t6 = SjisFontDrawInRectHSpace(XI_CAST(unsigned char *, eax), eax, 0u, 0u, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
-        t7 = machine_edx;
+        t6 = SjisFontDrawInRectHSpace(XI_CAST(unsigned char *, eax), 0u, 0u, edi, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }

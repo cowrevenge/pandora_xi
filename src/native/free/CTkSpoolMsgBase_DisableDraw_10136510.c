@@ -20,13 +20,13 @@ uint32_t eax;
     }
     eax = (in_eax & 0xffffff00u) | xi_ld8(self + (72));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, &pnx_callee_edx), 0u);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (105), (uint8_t)(0u));
     return;
 L_1013653c: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, &pnx_callee_edx), 0u);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (105), (uint8_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (106), (uint8_t)(0u));

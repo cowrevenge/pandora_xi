@@ -4,11 +4,9 @@
 #include "CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.h"
 #include "Menu_GetFocusedItem_10160c90.h"
 
-uint32_t CTkMenuCtrlData_CTkMenuCtrlData_is_focused_and_drawable(uint32_t pnx_entry, struct CTkMenuCtrlData *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_CTkMenuCtrlData_is_focused_and_drawable(uint32_t pnx_entry, struct CTkMenuCtrlData *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,20 +20,20 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101187b1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CTkMenuCtrlData *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187b1;
-    case 0x101187bbu: ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CTkMenuCtrlData *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187bb;
-    case 0x101187c1u: ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CTkMenuCtrlData *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187c1;
-    case 0x101187cdu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187cd;
-    case 0x101187d4u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187d4;
-    case 0x101187dau: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187da;
-    case 0x101187e1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187e1;
+    case 0x101187b1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CTkMenuCtrlData *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187b1;
+    case 0x101187bbu: ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CTkMenuCtrlData *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187bb;
+    case 0x101187c1u: ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CTkMenuCtrlData *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187c1;
+    case 0x101187cdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187cd;
+    case 0x101187d4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187d4;
+    case 0x101187dau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187da;
+    case 0x101187e1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101187e1;
     default: break;
     }
 E_101187a0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (*out_edx);
     if (t1 != self) goto L_101187e1;
     edx = t2;
 E_101187b1:
@@ -45,7 +43,7 @@ E_101187bb:
 E_101187c1:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_PTRP(struct CTkMenuCtrlData *, self), arg1, eax, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, edx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t3 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_PTRP(struct CTkMenuCtrlData *, self), arg1, eax, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t3 == 0u) goto L_101187e1;
     eax = t3;
 E_101187cd:

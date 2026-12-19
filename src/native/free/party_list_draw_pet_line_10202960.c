@@ -5,15 +5,14 @@
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "CTkTarget_fn_101cb090_101cb090.h"
+#include "TextInputFiles_GetSettingMapped_101938b0.h"
 #include "actor_model_is_mount_range_10098320.h"
 #include "draw_tp_number_10202900.h"
 #include "menu_raid2_fn_10202c20_10202c20.h"
 
-uint32_t party_list_draw_pet_line(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t party_list_draw_pet_line(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,9 +45,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, in_ecx, machine_edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, (*out_ecx), (*out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -62,8 +61,8 @@ uint32_t eax;
 L_10202976: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, in_ecx), 3u, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 3u, eax, (*out_ecx), (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         edx = t5;
@@ -75,7 +74,7 @@ L_1020298b: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t6 = (menu_raid2_fn_10202c20(&pnx_callee_eax), 0u);
-    t7 = in_ecx;
+    t7 = (*out_ecx);
     if ((uint8_t)t6 == 0u)
     {
         ecx = t7;
@@ -100,11 +99,11 @@ L_1020299d: ;
         *out_edx = ebx + 0x1au;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t10 = (uint32_t)(uintptr_t)((CTkTarget_fn_101cb090(ebx + 0x1au, arg2 + 7u, t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u), eax, ecx, edx), 0u));
-        t11 = machine_edx;
+        t11 = (*out_edx);
         *out_edx = t11;
-        t12 = (actor_model_is_mount_range(XI_CAST(uint32_t *, esi), t10, &pnx_callee_eax), 0u);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t12 = (actor_model_is_mount_range(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         if ((uint8_t)t12 != 0u)
         {
             ecx = t13;
@@ -119,8 +118,8 @@ L_1020299d: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
             t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101938b0u)(0xaeu);
-            t16 = in_ecx;
-            t17 = machine_edx;
+            t16 = (*out_ecx);
+            t17 = (*out_edx);
             if ((uint8_t)t15 == 0u)
             {
                 ecx = t16;
@@ -132,12 +131,12 @@ L_1020299d: ;
                 edx = t17;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-                t18 = (Acter_GetDwordIfIdMatch(eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-                t19 = machine_edx;
+                t18 = (Acter_GetDwordIfIdMatch(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t19 = (*out_edx);
                 *out_ebx = ebx;
                 *out_ecx = (uint32_t)(uintptr_t)(self);
                 (draw_tp_number(ebx + 0x30u, arg2 + 0xau, t18, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u), 0u);
-                t20 = in_ecx;
+                t20 = (*out_ecx);
                 ecx = t20;
             }
         }

@@ -5,14 +5,12 @@
 #include "CTkInspect_CTkInspect_do_GetSlotForEntry_101334c0.h"
 #include "YkMyroom_fn_100f1080_100f1080.h"
 
-uint32_t YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_DispFilter(struct YkWndMyroomBankCtrlMove *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_DispFilter(struct YkWndMyroomBankCtrlMove *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -57,8 +55,8 @@ L_101dbdd3: ;
 L_101dbdea: ;
     t2 = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t2, eax, 0u, (XI_GLOBAL(uint32_t, 0x105781a8u)), t2, t2, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t2, eax, 0u, t2, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         edx = t4;
@@ -74,9 +72,9 @@ L_101dbe08: ;
     *out_edx = edx;
     t6 = (XI_GLOBAL(uint32_t, 0x105781b8u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_CAST(struct CTkInspect *, t6), t5, 0xffffffffu, 1u, in_ebp, in_ebx, t6, in_edi, machine_edx, esi, t5, in_ebp, in_ebx, in_edi, machine_edx, esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_CAST(struct CTkInspect *, t6), t5, 0xffffffffu, 1u, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_ebp, in_ebx, in_edi, esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {
         eax = t7;
@@ -91,8 +89,8 @@ L_101dbe31: ;
     t10 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_CAST(struct CTkInspect *, (XI_GLOBAL(uint32_t, 0x105781b8u))), t10, 0xffffffffu, 9u, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x105781b8u)), in_edi, machine_edx, esi, eax, in_ebp, in_ebx, in_edi, machine_edx, esi, 9u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t12 = machine_edx;
+    t11 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_CAST(struct CTkInspect *, (XI_GLOBAL(uint32_t, 0x105781b8u))), t10, 0xffffffffu, 9u, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_ebp, in_ebx, in_edi, esi, 9u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         edx = t12;
@@ -129,7 +127,7 @@ L_101dbe7b: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t13 = (YkMyroom_fn_100f1080(&pnx_callee_eax), 0u);
-    t14 = machine_edx;
+    t14 = (*out_edx);
     *out_edx = xi_ld8(XI_PTR(unsigned char *, arg1) + (17)) & 3u;
     return (-(t13 != (xi_ld8(XI_PTR(unsigned char *, arg1) + (17)) & 3u)) & 0x1fdfe0u) - 0x7fbfbfc0u;
 L_101dbea1: ;

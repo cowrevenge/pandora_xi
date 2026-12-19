@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102fd724.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "x3d_D3DXMatrixRotationX_102fd724.h"
+#include "a_cos_1030a5e0.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXMatrixRotationX(uint32_t arg1, uint32_t eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void x3d_D3DXMatrixRotationX(uint32_t arg1, uint32_t eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
@@ -20,8 +23,8 @@ uint32_t t1;
     { /* movd mm0, dword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (8)); pnx_mm[0] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1030a5e0u)();
-    t1 = machine_edx;
+    a_cos(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = (*out_edx);
     { /* movq mm4, mm0 */ pnx_mm[4] = pnx_mm[0]; }
     { /* pxor mm1, mm1 */ pnx_mm[1] = mmx_pxor(pnx_mm[1], pnx_mm[1]); }
     { /* movq mm2, qword ptr [0x10348548] */ uint32_t A = 0x10348548u; pnx_mm[2] = pnx_ld64(A); }

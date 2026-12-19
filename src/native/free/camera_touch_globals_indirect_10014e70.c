@@ -5,6 +5,6 @@
 uint32_t camera_touch_globals_indirect(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
 xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (764)));
-    return (XI_GLOBAL(uint32_t, 0x104568fcu));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104568fcu)));
     return 0u;
 }

@@ -3,7 +3,7 @@
 #include "send_0x111_1007fc70.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
-void send_0x111(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void send_0x111(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -12,7 +12,7 @@ void send_0x111(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 0x111, 0, 0, 0u, 0u, in_edx, in_edx, 0x111, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x111, 0, 0, 0u, 0u, (*out_edx), (*out_edx), 0x111, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }

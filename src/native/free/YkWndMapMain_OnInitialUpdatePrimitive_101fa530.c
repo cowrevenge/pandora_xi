@@ -9,7 +9,7 @@ uint32_t YkWndMapMain_OnInitialUpdatePrimitive(uint32_t edx_after_call, uint32_t
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-(OnDrawCalc_fn_101ee440(XI_CAST(struct OnDrawCalc *, in_ecx), 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+(OnDrawCalc_fn_101ee440(XI_CAST(struct OnDrawCalc *, in_ecx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
 
     const uint32_t eax = (XI_GLOBAL(uint32_t, 0x10663894u));

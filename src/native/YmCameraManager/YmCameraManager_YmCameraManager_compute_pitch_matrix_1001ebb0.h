@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmCameraManager_YmCameraManager_compute_pitch_matrix(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);
+void YmCameraManager_YmCameraManager_compute_pitch_matrix(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);

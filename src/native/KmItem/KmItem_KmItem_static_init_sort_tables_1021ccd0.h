@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KmItem_KmItem_static_init_sort_tables(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx);
+void KmItem_KmItem_static_init_sort_tables(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx);

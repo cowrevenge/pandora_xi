@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_lnowin_fn_1013f320(uint32_t in_edx);
+void menu_lnowin_fn_1013f320(uint32_t *out_edx);

@@ -3,8 +3,9 @@
 #include "FDtHist_SetAttrValue_step_AllocFromPool0_1010e1d0.h"
 #include "FDtDataSet_fn_101085e0_101085e0.h"
 
-uint32_t FDtHist_SetAttrValue_step_AllocFromPool0(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+uint32_t FDtHist_SetAttrValue_step_AllocFromPool0(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -14,7 +15,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (FDtDataSet_fn_101085e0(0xcu, in_eax, in_ecx, in_edx), 0u);
+    t1 = (FDtDataSet_fn_101085e0(0xcu, in_eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     if (t1 == 0u)
     {
         eax = 0u;

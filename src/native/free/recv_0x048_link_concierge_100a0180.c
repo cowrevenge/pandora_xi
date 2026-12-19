@@ -3,7 +3,7 @@
 #include "recv_0x048_link_concierge_100a0180.h"
 #include "linkshell_message_table_clear_10093b50.h"
 
-uint32_t recv_0x048_link_concierge(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x048_link_concierge(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,7 +49,7 @@ L_100a0198: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
         t1 = (linkshell_message_table_clear(), 0u);
-        t2 = in_edx;
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }

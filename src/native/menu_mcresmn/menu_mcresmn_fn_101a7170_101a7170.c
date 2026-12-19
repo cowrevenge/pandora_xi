@@ -5,10 +5,8 @@
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "macro_set_default_name_b_101a8990.h"
 
-void menu_mcresmn_fn_101a7170(uint32_t pnx_entry, struct menu_mcresmn *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void menu_mcresmn_fn_101a7170(uint32_t pnx_entry, struct menu_mcresmn *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -28,11 +26,11 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101a719au: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a719a;
-    case 0x101a71a1u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71a1;
-    case 0x101a71afu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71af;
-    case 0x101a71c3u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71c3;
-    case 0x101a71ceu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71ce;
+    case 0x101a719au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a719a;
+    case 0x101a71a1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71a1;
+    case 0x101a71afu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71af;
+    case 0x101a71c3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct menu_mcresmn *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71c3;
+    case 0x101a71ceu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a71ce;
     default: break;
     }
 E_101a7170:
@@ -55,15 +53,15 @@ E_101a717b:
 E_101a7182:
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = XiTextInputContext_getString(XI_CAST(unsigned char *, ecx), 0u, 0u, (in_eax & 0xffffff00u) | (uint8_t)arg1, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
-            t2 = in_ecx;
-            t3 = machine_edx;
+            t1 = XiTextInputContext_getString(XI_CAST(unsigned char *, ecx), 0u, 0u, (in_eax & 0xffffff00u) | (uint8_t)arg1, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             t4 = (t1 & 0xffffff00u) | (self->field_0x20);
             t5 = (t2 & 0xffffff00u) | (self->field_0x24);
             *out_eax = t4;
             *out_edx = t3;
             t6 = (macro_set_default_name_b(XI_CAST(unsigned char *, (self->field_0x14)), t5, t4, t1, eax, 0u, (uint32_t)(uintptr_t)((self->field_0x14)), 0u, edx, 0u), 0u);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             eax = t6;
             edx = t7;
         }
@@ -78,7 +76,7 @@ E_101a71a1:
         t8 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (12))))(ecx, 1u);
-        t10 = machine_edx;
+        t10 = (*out_edx);
         self->field_0x1c = (uint32_t)(0u);
 ;
         eax = t9;
@@ -86,7 +84,7 @@ E_101a71a1:
     }
 E_101a71af:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
+    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (((uint32_t)(uintptr_t)self->field_0x8) != 0u)
     {
         eax = ((uint32_t)(uintptr_t)self->field_0x8);

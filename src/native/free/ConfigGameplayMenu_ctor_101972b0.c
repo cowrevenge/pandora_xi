@@ -3,7 +3,7 @@
 #include "ConfigGameplayMenu_ctor_101972b0.h"
 #include "FsGameConfigMenu_ctor_10196980.h"
 
-void ConfigGameplayMenu_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void ConfigGameplayMenu_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void ConfigGameplayMenu_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0xffffffff));

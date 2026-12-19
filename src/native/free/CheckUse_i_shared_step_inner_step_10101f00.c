@@ -3,7 +3,7 @@
 #include "CheckUse_i_shared_step_inner_step_10101f00.h"
 #include "CheckUse_i_shared_step_inner_step_inner_step_10102030.h"
 
-uint32_t CheckUse_i_shared_step_inner_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CheckUse_i_shared_step_inner_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -63,8 +63,8 @@ L_10101f49: ;
             *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg11;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t2 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0xc8u, eax, ecx, edx);
-            t3 = in_ecx;
-            t4 = machine_edx;
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             eax = t2;
             ecx = t3 & 0xffffff00u;
             edx = t4;
@@ -118,8 +118,8 @@ L_10101f9c: ;
             *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg9;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t6 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0xc8u, eax, ecx, edx);
-            t7 = in_ecx;
-            t8 = machine_edx;
+            t7 = (*out_ecx);
+            t8 = (*out_edx);
             eax = t6;
             ecx = t7 & 0xffffff00u;
             edx = t8;

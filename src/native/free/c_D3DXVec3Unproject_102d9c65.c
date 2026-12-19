@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "c_D3DXVec3Unproject_102d9c65.h"
 
-uint32_t c_D3DXVec3Unproject(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t c_D3DXVec3Unproject(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[180];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -46,23 +46,23 @@ uint32_t al_m48;
     case 0x102d9d1bu: in_edi = xi_ld32(pnx_sp0 + (-96)); in_esi = xi_ld32(pnx_sp0 + (-92)); in_ebx = xi_ld32(pnx_sp0 + (-88)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-88)); *out_edi = xi_ld32(pnx_sp0 + (-96)); *out_esi = xi_ld32(pnx_sp0 + (-92)); goto E_102d9d1b;
     case 0x102d9d1cu: al_m54 = xi_ld32(pnx_sp0 + (-100)); in_edi = xi_ld32(pnx_sp0 + (-96)); in_esi = xi_ld32(pnx_sp0 + (-92)); in_ebx = xi_ld32(pnx_sp0 + (-88)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-88)); *out_edi = xi_ld32(pnx_sp0 + (-96)); *out_esi = xi_ld32(pnx_sp0 + (-92)); goto E_102d9d1c;
     case 0x102d9d1fu: in_edi = xi_ld32(pnx_sp0 + (-96)); in_esi = xi_ld32(pnx_sp0 + (-92)); in_ebx = xi_ld32(pnx_sp0 + (-88)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-88)); *out_edi = xi_ld32(pnx_sp0 + (-96)); *out_esi = xi_ld32(pnx_sp0 + (-92)); goto E_102d9d1f;
-    case 0x102d9d2bu: ecx = in_ecx; edx = in_edx; goto E_102d9d2b;
-    case 0x102d9d31u: ecx = in_ecx; edx = in_edx; al_m58 = xi_ld32(pnx_sp0 + (-104)); al_m54 = xi_ld32(pnx_sp0 + (-100)); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d31;
-    case 0x102d9d3bu: ecx = in_ecx; edx = in_edx; goto E_102d9d3b;
-    case 0x102d9d40u: ecx = in_ecx; edx = in_edx; al_m54 = xi_ld32(pnx_sp0 + (-100)); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d40;
-    case 0x102d9d4bu: ecx = in_ecx; edx = in_edx; al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d4b;
-    case 0x102d9d52u: ecx = in_ecx; edx = in_edx; al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d52;
-    case 0x102d9d5au: ecx = in_ecx; edx = in_edx; al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d5a;
-    case 0x102d9d60u: ecx = in_ecx; edx = in_edx; al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d60;
-    case 0x102d9d6fu: edx = in_edx; al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9d6f;
-    case 0x102d9d75u: edx = in_edx; al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9d75;
-    case 0x102d9d8eu: edx = in_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d8e;
-    case 0x102d9d94u: edx = in_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d94;
-    case 0x102d9da1u: edx = in_edx; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9da1;
-    case 0x102d9da7u: edx = in_edx; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9da7;
-    case 0x102d9dcfu: ecx = in_ecx; edx = in_edx; al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9dcf;
-    case 0x102d9ddau: ecx = in_ecx; edx = in_edx; al_m58 = xi_ld32(pnx_sp0 + (-104)); al_m54 = xi_ld32(pnx_sp0 + (-100)); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9dda;
-    case 0x102d9de0u: ecx = in_ecx; edx = in_edx; goto E_102d9de0;
+    case 0x102d9d2bu: ecx = (*out_ecx); edx = (*out_edx); goto E_102d9d2b;
+    case 0x102d9d31u: ecx = (*out_ecx); edx = (*out_edx); al_m58 = xi_ld32(pnx_sp0 + (-104)); al_m54 = xi_ld32(pnx_sp0 + (-100)); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d31;
+    case 0x102d9d3bu: ecx = (*out_ecx); edx = (*out_edx); goto E_102d9d3b;
+    case 0x102d9d40u: ecx = (*out_ecx); edx = (*out_edx); al_m54 = xi_ld32(pnx_sp0 + (-100)); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d40;
+    case 0x102d9d4bu: ecx = (*out_ecx); edx = (*out_edx); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d4b;
+    case 0x102d9d52u: ecx = (*out_ecx); edx = (*out_edx); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9d52;
+    case 0x102d9d5au: ecx = (*out_ecx); edx = (*out_edx); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d5a;
+    case 0x102d9d60u: ecx = (*out_ecx); edx = (*out_edx); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d60;
+    case 0x102d9d6fu: edx = (*out_edx); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9d6f;
+    case 0x102d9d75u: edx = (*out_edx); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9d75;
+    case 0x102d9d8eu: edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d8e;
+    case 0x102d9d94u: edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d9d94;
+    case 0x102d9da1u: edx = (*out_edx); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9da1;
+    case 0x102d9da7u: edx = (*out_edx); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; goto E_102d9da7;
+    case 0x102d9dcfu: ecx = (*out_ecx); edx = (*out_edx); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9dcf;
+    case 0x102d9ddau: ecx = (*out_ecx); edx = (*out_edx); al_m58 = xi_ld32(pnx_sp0 + (-104)); al_m54 = xi_ld32(pnx_sp0 + (-100)); al_m50 = xi_ld32(pnx_sp0 + (-96)); al_m4c = xi_ld32(pnx_sp0 + (-92)); al_m48 = xi_ld32(pnx_sp0 + (-88)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9dda;
+    case 0x102d9de0u: ecx = (*out_ecx); edx = (*out_edx); goto E_102d9de0;
     default: break;
     }
 E_102d9c65:
@@ -206,7 +206,7 @@ E_102d9dda:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-116), xi_ld32(pnx_sp0 + (-96)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d67f1u)(arg1, al_m58, al_m54);
-    t14 = in_edx;
+    t14 = (*out_edx);
     edx = t14;
 E_102d9de0:
     *out_ebx = xi_ld32(pnx_sp0 + (-88));
@@ -233,8 +233,8 @@ E_102d9d40:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d7455u)((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), 0u, al_m54);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     ecx = t6;
     edx = t7;
     loc_4 = xi_ld32(pnx_sp0 + (-4));
@@ -272,8 +272,8 @@ E_102d9d31:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d6f23u)((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), al_m58, al_m54);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     ecx = t4;
     edx = t5;
 E_102d9d3b:
@@ -324,8 +324,8 @@ E_102d9d1f:
     *out_edx = arg4 != 0u;
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d6f23u)((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), arg6, arg5);
-    t2 = in_ecx;
-    t3 = in_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     ecx = t2;
     edx = t3;
 E_102d9d2b:

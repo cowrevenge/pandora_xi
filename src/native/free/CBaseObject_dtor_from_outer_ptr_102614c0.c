@@ -5,6 +5,7 @@
 
 void CBaseObject_dtor_from_outer_ptr(unsigned char *self)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 if ((uint32_t)(uintptr_t)(self) != 0u)
     {
@@ -15,5 +16,5 @@ if ((uint32_t)(uintptr_t)(self) != 0u)
         self = (unsigned char *)(uintptr_t)(0u);
     }
 
-    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_edx), 0u);
+    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 }

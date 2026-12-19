@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f6aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsgSubN_state_step_begin_file_read_100f6aa0.h"
+#include "FFMsgSubN_state_step_begin_file_read_inner_step_100f44b0.h"
+#include "FFMsg_MsgOperation_InitMessageRecvOperation_100f3240.h"
 
-uint32_t FFMsgSubN_state_step_begin_file_read(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsgSubN_state_step_begin_file_read(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -24,17 +28,17 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100f6ab8u: in_eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-16)); in_esi = xi_ld32(pnx_sp0 + (-12)); in_ebx = xi_ld32(pnx_sp0 + (-8)); *out_ebx = xi_ld32(pnx_sp0 + (-8)); *out_edi = xi_ld32(pnx_sp0 + (-16)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_100f6ab8;
-    case 0x100f6acdu: eax = machine_eax; edx = machine_edx; goto E_100f6acd;
-    case 0x100f6ad4u: eax = machine_eax; edx = machine_edx; goto E_100f6ad4;
-    case 0x100f6ad7u: eax = machine_eax; edx = machine_edx; esi = machine_esi; loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_100f6ad7;
-    case 0x100f6ae6u: eax = machine_eax; edx = machine_edx; esi = machine_esi; goto E_100f6ae6;
-    case 0x100f6aedu: eax = machine_eax; edx = machine_edx; esi = machine_esi; goto E_100f6aed;
-    case 0x100f6af5u: eax = machine_eax; edx = machine_edx; esi = machine_esi; goto E_100f6af5;
-    case 0x100f6affu: eax = machine_eax; edx = machine_edx; esi = machine_esi; goto E_100f6aff;
-    case 0x100f6b07u: eax = machine_eax; edx = machine_edx; esi = machine_esi; goto E_100f6b07;
-    case 0x100f6b10u: eax = machine_eax; edx = machine_edx; esi = machine_esi; goto E_100f6b10;
-    case 0x100f6b12u: eax = machine_eax; edx = machine_edx; esi = machine_esi; goto E_100f6b12;
+    case 0x100f6ab8u: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-16)); in_esi = xi_ld32(pnx_sp0 + (-12)); in_ebx = xi_ld32(pnx_sp0 + (-8)); *out_ebx = xi_ld32(pnx_sp0 + (-8)); *out_edi = xi_ld32(pnx_sp0 + (-16)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_100f6ab8;
+    case 0x100f6acdu: eax = (*out_eax); edx = (*out_edx); goto E_100f6acd;
+    case 0x100f6ad4u: eax = (*out_eax); edx = (*out_edx); goto E_100f6ad4;
+    case 0x100f6ad7u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_100f6ad7;
+    case 0x100f6ae6u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100f6ae6;
+    case 0x100f6aedu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100f6aed;
+    case 0x100f6af5u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100f6af5;
+    case 0x100f6affu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100f6aff;
+    case 0x100f6b07u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100f6b07;
+    case 0x100f6b10u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100f6b10;
+    case 0x100f6b12u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100f6b12;
     default: break;
     }
 E_100f6aa0:
@@ -62,7 +66,7 @@ E_100f6ab8:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
         t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ff1bu)(1u, arg1 + 0xe48u, 0x200u, 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
 E_100f6acd:
@@ -90,8 +94,8 @@ E_100f6ad7:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f44b0u)(arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0u);
-    t4 = machine_edx;
+    t3 = FFMsgSubN_state_step_begin_file_read_inner_step(0u, XI_CAST(unsigned char *, arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0u, in_edi, edx, esi, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_100f6ae6:
@@ -118,8 +122,8 @@ E_100f6aff:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f3240u)(eax);
-    t6 = machine_edx;
+    t5 = FFMsg_MsgOperation_InitMessageRecvOperation(0u, XI_CAST(unsigned char *, arg1), eax, in_edi, edx, esi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_100f6b07:

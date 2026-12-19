@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvScenarioItem_10098710.h"
 
-uint32_t RecvScenarioItem(uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t RecvScenarioItem(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -91,7 +91,7 @@ L_10098741: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(ecx);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }

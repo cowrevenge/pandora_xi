@@ -6,10 +6,8 @@
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t XiSkeletonActor_XiSkeletonActor_release_status_by_tag(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiSkeletonActor_XiSkeletonActor_release_status_by_tag(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -51,7 +49,7 @@ L_100cef11: ;
     t2 = (self->sema);
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-8)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (492))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 7u, t1);
-    t4 = in_edx;
+    t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) != 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
@@ -71,12 +69,12 @@ L_100cef37: ;
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t12 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, arg3), eax, arg3, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t13 = in_ecx;
-        t14 = in_edx;
+        t12 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, arg3), eax, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
-        t15 = operator_delete(arg3, in_eax);
-        t16 = in_edx;
+        t15 = operator_delete(arg3, (*out_eax));
+        t16 = (*out_edx);
         eax = t15;
         edx = t16;
     }
@@ -93,7 +91,7 @@ L_100cef56: ;
     t5 = (self->sema);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (492))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 7u, arg1);
-    t7 = in_edx;
+    t7 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t6) + (0)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t6) + (0));
@@ -110,12 +108,12 @@ L_100cef6e: ;
     *out_eax = eax;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-    t8 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
-    t9 = in_edx;
+    t8 = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t9 = (*out_edx);
     *out_edx = t9;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));
-    t10 = Scheduler_Execute(XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t8, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t11 = in_edx;
+    t10 = Scheduler_Execute(XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t8, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edi = xi_ld32(pnx_sp0 + (-8));
     *out_edx = t11;

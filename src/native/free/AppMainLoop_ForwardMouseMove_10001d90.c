@@ -5,11 +5,10 @@
 #include "CTkMouse_OnMouseMove_10124640.h"
 #include "FontGlyphCache_AddToCounter_1025e230.h"
 
-void AppMainLoop_ForwardMouseMove(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void AppMainLoop_ForwardMouseMove(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
@@ -28,7 +27,7 @@ uint32_t edx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
     t1 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, 0x10621838u), &pnx_callee_ecx);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t2;
@@ -43,7 +42,7 @@ uint32_t edx;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMouse_OnMouseMove(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), t5, t4 >> 0x1fu, 0u, (XI_GLOBAL(uint32_t, 0x104e1d4cu)), machine_edx, 0u, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (CTkMouse_OnMouseMove(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), t5, t4 >> 0x1fu, 0u, (XI_GLOBAL(uint32_t, 0x104e1d4cu)), (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 L_10001dd8: ;
     q6 = (int64_t)cow_muls(0x88888889u, (uint32_t)(int16_t)arg1);

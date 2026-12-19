@@ -5,14 +5,12 @@
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 #include "FsMPaletteOneMenu_fn_101a3d00_101a3d00.h"
 
-void FsMPaletteOneMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsMPaletteOneMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -47,9 +45,9 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(CTkInputCtrl_fn_10123a70(0x3eu, 0x89u, 4u, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, 0x89u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(CTkInputCtrl_fn_10123a70(0x3eu, 0x89u, 4u, (uint32_t)(uintptr_t)(self), (*out_edx), (*out_edx), 0x89u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t3;
@@ -60,9 +58,9 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = CTkInputCtrl_fn_10123a70(0x3eu, 0x8au, 4u, ecx, machine_edx, machine_edx, 0x8au, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = CTkInputCtrl_fn_10123a70(0x3eu, 0x8au, 4u, ecx, (*out_edx), (*out_edx), 0x8au, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {
         edx = t6;
@@ -73,9 +71,9 @@ uint32_t eax;
     edx = t6;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = CTkInputCtrl_fn_10123a70(0x3eu, 0x76u, 4u, ecx, machine_edx, machine_edx, 0x76u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = CTkInputCtrl_fn_10123a70(0x3eu, 0x76u, 4u, ecx, (*out_edx), (*out_edx), 0x76u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
         edx = t9;
@@ -86,8 +84,8 @@ uint32_t eax;
     edx = t9;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = CTkInputCtrl_fn_10123a70(0x3eu, 0x77u, 4u, ecx, machine_edx, machine_edx, 0x77u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t11 = machine_edx;
+    t10 = CTkInputCtrl_fn_10123a70(0x3eu, 0x77u, 4u, ecx, (*out_edx), (*out_edx), 0x77u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     if ((uint8_t)t10 != 0u)
     {
         edx = t11;
@@ -119,7 +117,7 @@ L_101a3a92: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t12 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, xi_ld32(self + (8))), eax, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-    t13 = machine_edx;
+    t13 = (*out_edx);
     if (t12 == 0u)
     {
         eax = t12;
@@ -135,8 +133,8 @@ L_101a3a92: ;
     xi_st8(self + (41), (uint8_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t15 = machine_edx;
+    t14 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t15 = (*out_edx);
     *out_edx = t15;
     return;
 L_101a3a8e: ;
@@ -147,7 +145,7 @@ L_101a3ac7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t16 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, xi_ld32(self + (8))), eax, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-    t17 = machine_edx;
+    t17 = (*out_edx);
     if (t16 == 0u)
     {
         eax = t16;
@@ -160,8 +158,8 @@ L_101a3ac7: ;
     xi_st8(self + (41), (uint8_t)(3u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t18 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t19 = machine_edx;
+    t18 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t19 = (*out_edx);
     *out_edx = t19;
     return;
 L_101a3aea: ;
@@ -170,8 +168,8 @@ L_101a3aea: ;
     t20 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t21 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, t20), eax, t20, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-    t22 = in_ecx;
-    t23 = machine_edx;
+    t22 = (*out_ecx);
+    t23 = (*out_edx);
     if (t21 == 0u)
     {
         eax = t21;
@@ -190,8 +188,8 @@ L_101a3aea: ;
 L_101a3b05: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t24 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t25 = machine_edx;
+    t24 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t25 = (*out_edx);
     *out_edx = t25;
     return;
 }

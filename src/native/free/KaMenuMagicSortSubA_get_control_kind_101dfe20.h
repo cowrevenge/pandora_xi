@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaMenuMagicSortSubA_get_control_kind(uint32_t in_eax, uint32_t *out_eax);
+void KaMenuMagicSortSubA_get_control_kind(uint32_t *out_eax);

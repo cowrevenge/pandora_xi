@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResource_fn_100abd50_100abd50.h"
 
-uint32_t YmResource_fn_100abd50(struct YmResource *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmResource_fn_100abd50(struct YmResource *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t ecx = (uint32_t)(uintptr_t)(self) + 0xFFFFFF3Cu;   /* add ecx, 0xffffff3c */
 
@@ -18,7 +18,7 @@ uint32_t ecx = (uint32_t)(uintptr_t)(self) + 0xFFFFFF3Cu;   /* add ecx, 0xffffff
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx, 1u);
 
         eax = in_eax;
-        edx = in_edx;
+        edx = (*out_edx);
     }
 
     eax = (eax & 0xFFFFFF00u) | 1u;       /* mov al, 1 */

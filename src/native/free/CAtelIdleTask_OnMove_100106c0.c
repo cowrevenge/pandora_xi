@@ -4,12 +4,11 @@
 #include "YkMyroom2_SysMove_101d5370.h"
 #include "YkMyroom_YkMyroom_idle_update_101d4a20.h"
 
-uint32_t CAtelIdleTask_OnMove(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CAtelIdleTask_OnMove(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,7 +34,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(void))(uintptr_t)0x10096640u)();
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x106631d4u)) == 0u)
     {
         eax = t1;
@@ -48,8 +47,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (YkMyroom_YkMyroom_idle_update(0u, XI_CAST(struct YkMyroom *, ecx), eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, in_zf, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t4 = machine_edx;
+    t3 = (YkMyroom_YkMyroom_idle_update(0u, XI_CAST(struct YkMyroom *, ecx), in_ebp, in_ebx, in_edi, edx, in_esi, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
     return t3 & 0xffffff00u;
 L_100106e3: ;
@@ -59,8 +58,8 @@ L_100106e3: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t5 = (YkMyroom2_SysMove(XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t6 = machine_edx;
+        t5 = (YkMyroom2_SysMove(XI_CAST(unsigned char *, ecx), eax, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }

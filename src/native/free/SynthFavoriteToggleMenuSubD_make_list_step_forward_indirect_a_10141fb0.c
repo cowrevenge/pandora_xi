@@ -4,7 +4,7 @@
 #include "CTkMenuWind_forward_indirect_a_10141ec0.h"
 #include "zone_is_monstrosity_lobby_10141b80.h"
 
-uint32_t SynthFavoriteToggleMenuSubD_make_list_step_forward_indirect_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SynthFavoriteToggleMenuSubD_make_list_step_forward_indirect_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,9 +18,9 @@ uint32_t ecx;
     *out_eax = arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (CTkMenuWind_forward_indirect_a(arg1, 0u, ecx, edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (CTkMenuWind_forward_indirect_a(arg1, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != (uint8_t)arg2)
     {
         ecx = (t2 & 0xffffff00u) | (uint8_t)arg2;

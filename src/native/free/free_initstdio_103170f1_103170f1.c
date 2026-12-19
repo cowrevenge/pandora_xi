@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103170f1.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_initstdio_103170f1_103170f1.h"
+#include "fn_103175f0_103175f0.h"
 
-void free_initstdio_103170f1(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void free_initstdio_103170f1(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,8 +32,8 @@ L_1031710b: ;
 ;
 L_10317110: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103175f0u)(eax, 4u);
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(fn_103175f0(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 4u, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fs_base, in_edi, in_edx, in_esi, 4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109f8414u) = (uint32_t)(t1);
 ;
     if (t1 == 0u)
@@ -35,8 +42,8 @@ L_10317110: ;
         XI_GLOBAL(uint32_t, 0x109f9420u) = (uint32_t)(0x14u);
 ;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103175f0u)(0x14u, 4u);
-        t4 = machine_edx;
+        t3 = fn_103175f0(0u, XI_CAST(unsigned char *, 4u), 0x14u, 4u, in_ebp, in_ebx, 4u, in_edi, edx, in_esi, in_fs_base, in_edi, edx, in_esi, 4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x109f8414u) = (uint32_t)(t3);
 ;
         if (t3 == 0u)

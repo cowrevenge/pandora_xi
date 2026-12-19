@@ -3,7 +3,7 @@
 #include "ChatLog_AddMessage7Code37B_wrapper_10080370.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-void ChatLog_AddMessage7Code37B_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void ChatLog_AddMessage7Code37B_wrapper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void ChatLog_AddMessage7Code37B_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 158u, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, in_edx, 158u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), in_eax, 158u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (*out_edx), 158u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

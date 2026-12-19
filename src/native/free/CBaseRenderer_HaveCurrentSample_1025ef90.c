@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseRenderer_HaveCurrentSample_1025ef90.h"
 
-uint32_t CBaseRenderer_HaveCurrentSample(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CBaseRenderer_HaveCurrentSample(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -13,11 +13,11 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x94u));
-    t1 = machine_edx;
+    t1 = (*out_edx);
     t2 = xi_ld32(self + (108)) != 0u;
     *out_edx = t1;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))((uint32_t)(uintptr_t)(xi_ld32(self + (108))), (uint32_t)(uintptr_t)(self + 0x94u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return t2;
     return 0u;

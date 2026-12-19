@@ -3,7 +3,7 @@
 #include "gcConfGet_inner_step_a_100ad8f0.h"
 #include "config_get_value_10193850.h"
 
-uint32_t gcConfGet_inner_step_a(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t gcConfGet_inner_step_a(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -11,7 +11,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (config_get_value(0x13u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t1 = (config_get_value(0x13u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
     t2 = xi_ld8(XI_PTR(unsigned char *, 0x1035cae0u + (uint16_t)arg1));
     xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)((uint8_t)t2));
     if ((uint8_t)t2 == 0u)

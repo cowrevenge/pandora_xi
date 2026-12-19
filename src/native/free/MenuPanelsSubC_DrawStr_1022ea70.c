@@ -5,10 +5,9 @@
 #include "KaListBox_EnableDrawButton_10221cb0.h"
 #include "MenuPanelsSubC_do_SetLoadMes_1022dcf0.h"
 
-void MenuPanelsSubC_DrawStr(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanelsSubC_DrawStr(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,11 +27,11 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(KaListBox_EnableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(KaListBox_EnableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t2 = (*out_edx);
     *out_edx = t2;
-    (MenuPanelsSubC_do_SetLoadMes((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0u, 0u, 0u, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t3 = machine_edx;
+    (MenuPanelsSubC_do_SetLoadMes((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     t4 = (XI_GLOBAL(uint32_t, 0x105781f8u));
     arg_0x4 = (uint32_t)(1u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));

@@ -4,14 +4,12 @@
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
 #include "FFMsg_MsgOperation_checkMessageLimit_100f6980.h"
 
-uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnUnreadFolder(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnUnreadFolder(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -52,15 +50,15 @@ L_100f66a2: ;
     *out_edx = arg1 + 0xc48u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ff10u)(7u, arg1 + 0xc48u, 0x200u, 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 L_100f66d6: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = (FFMsg_MsgOperation_checkMessageLimit(0u, XI_CAST(unsigned char *, arg1), ebx, in_df, eax, in_ebp, ebx, arg1, edi, edx, in_esi, ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t4 = machine_edx;
+    t3 = (FFMsg_MsgOperation_checkMessageLimit(0u, XI_CAST(unsigned char *, arg1), ebx, in_df, in_ebp, ebx, edi, in_esi, in_sf, ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (*out_edx);
     arg_0x8 = (uint32_t)(t3);
     if (t3 != 0x17u)
     {
@@ -80,8 +78,8 @@ L_100f6702: ;
             *out_edx = arg1 + 0xe48u;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10310422u)(edi - 0x3eu, arg1 + 0xe48u);
-            t5 = in_ecx;
-            t6 = machine_edx;
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (10)) == 0u)
             {
                 ecx = (t5 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (10));
@@ -107,8 +105,8 @@ L_100f6702: ;
             }
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t7 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, 0u), 0u, eax, ecx, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-            t8 = machine_edx;
+            t7 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t8 = (*out_edx);
             if (t7 != 0x16u)
             {
                 edx = t8;
@@ -118,8 +116,8 @@ L_100f6702: ;
 L_100f676a: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t9 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(1u, XI_CAST(unsigned char *, 0u), 0u, eax, ecx, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-            t10 = machine_edx;
+            t9 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(1u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t10 = (*out_edx);
             if (t9 == 0x16u)
             {
                 edx = t10;

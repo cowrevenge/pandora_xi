@@ -3,7 +3,7 @@
 #include "sqVtx_in_file_sqVtx_102a9a10.h"
 #include "sqMemFree_10276110.h"
 
-void sqVtx_in_file_sqVtx(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sqVtx_in_file_sqVtx(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,7 +15,7 @@ void sqVtx_in_file_sqVtx(uint32_t param_1, uint32_t param_2, uint32_t in_eax, ui
     if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0x18 + param_2 * 4)) != 0) {
         iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x54 + param_2 * 4));
         if (iVar1 != 0) {
-          sqMemFree(iVar1, 0x103be750u, 0x170, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree(iVar1, 0x103be750u, 0x170, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         }
         xi_st32(XI_PTR(unsigned char *, param_1 + 0x54 + param_2 * 4), (uint32_t)(0));
         xi_st32(XI_PTR(unsigned char *, param_1 + 0x18 + param_2 * 4), (uint32_t)(0));

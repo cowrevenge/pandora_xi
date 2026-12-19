@@ -2,15 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YNCallBack_Pvc_1022d240.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "KaMenuMagicSel_Create_1022c3a0.h"
 #include "YNCallBack_Pvc_step_Init_1022c070.h"
 
-void YNCallBack_Pvc(uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YNCallBack_Pvc(uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,17 +37,17 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (104));
         t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (100));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (YNCallBack_Pvc_step_Init(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a7cu))), t2, t1, in_df, (XI_GLOBAL(uint32_t, 0x10667a70u)), in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10667a7cu)), in_edi, machine_edx, in_esi, in_of, in_pf, in_sf, in_zf, (XI_GLOBAL(uint32_t, 0x10667a70u)), in_ebx, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YNCallBack_Pvc_step_Init(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a7cu))), t2, t1, in_df, (XI_GLOBAL(uint32_t, 0x10667a70u)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (104));
         t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (100));
         *out_edx = t4;
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022c3a0u)(t4, 1u, t3);
-        t5 = machine_edx;
+        (KaMenuMagicSel_Create(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))), t4, 1u, t3, in_ebp, in_ebx, in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (*out_edx);
         t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (8));
         *out_eax = (XI_GLOBAL(uint32_t, 0x10667a70u));
         t7 = (XI_GLOBAL(uint32_t, 0x10667a70u));
-        t8 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t6, 0u, t5, &pnx_callee_edx), 0u);
-        t9 = machine_edx;
+        t8 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t6, 0u, t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
         eax = t8;
         edx = t9;
     }

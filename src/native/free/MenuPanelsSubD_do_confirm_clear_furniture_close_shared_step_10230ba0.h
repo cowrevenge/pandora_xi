@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanelsSubD_do_confirm_clear_furniture_close_shared_step(uint32_t param_1, uint32_t in_eax, uint32_t *out_eax);
+void MenuPanelsSubD_do_confirm_clear_furniture_close_shared_step(uint32_t param_1, uint32_t *out_eax);

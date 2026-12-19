@@ -3,14 +3,14 @@
 #include "TargetMenu_ClearEntry1Flags_1012bf50.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 
-void TargetMenu_ClearEntry1Flags(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void TargetMenu_ClearEntry1Flags(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, in_ecx), 1u, 0u, in_edx, in_edx, &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, (*out_edx), &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

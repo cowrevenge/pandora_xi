@@ -3,9 +3,8 @@
 #include "YmParentTask_Resume_10074a50.h"
 #include "YmParentTask_Resume_10074a50.h"
 
-void YmParentTask_Resume(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmParentTask_Resume(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,8 +24,8 @@ uint32_t eax;
     esi = xi_ld32(self + (36));
 L_10074a5b: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (YmParentTask_Resume(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    t1 = (YmParentTask_Resume(XI_CAST(unsigned char *, esi), eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (40)) != 0u)
     {
         eax = t1;

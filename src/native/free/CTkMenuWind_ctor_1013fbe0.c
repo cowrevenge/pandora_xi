@@ -4,7 +4,7 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-void CTkMenuWind_ctor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkMenuWind_ctor(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,7 +15,7 @@ void CTkMenuWind_ctor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, in_ecx)), 0u);
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       *(uint16_t *)((char *)(param_1) + 14u) = (uint16_t)(0xffff);
 ;
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
@@ -26,7 +26,7 @@ void CTkMenuWind_ctor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint3
 ;
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
 ;
-      piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272039860u, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272039860u, (*out_eax), 0u, 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (piVar1 != (uint32_t)0x0) {
         *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (92)));
 ;

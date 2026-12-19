@@ -2,14 +2,21 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_shape_sheet_load_1011e360.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkMenuMng_fn_10126480_10126480.h"
+#include "CTkObList_GetAt_10126460.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 #include "NetCellFont_ClearWords_10126320.h"
+#include "menu_shape_sheet_load_step_SjisFontDrawInRectHSpace_1011e4e0.h"
 
-uint32_t menu_shape_sheet_load(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_shape_sheet_load(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -53,8 +60,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-8)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011e4b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), arg1, 1u, in_edi, in_esi, in_ebp, in_ebx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (xi_ld8(pnx_sp0 + (-8)) != 0u)
     {
         eax = (t1 & 0xffffff00u) | xi_ld8(pnx_sp0 + (-8));
@@ -74,8 +81,8 @@ uint32_t eax;
 L_1011e391: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0xd0u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t4 = Allocator_Generic(0xd0u, in_eax, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = Allocator_Generic(0xd0u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -94,13 +101,13 @@ L_1011e391: ;
     xi_st32(XI_PTR(unsigned char *, ebp) + (76), (uint32_t)(eax));
     *out_eax = eax;
     *out_edx = arg1;
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011e4e0u)(arg1);
-    t7 = machine_edx;
+    t6 = (menu_shape_sheet_load_step_SjisFontDrawInRectHSpace(0u, XI_CAST(unsigned char *, ebp), arg1, ebx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(ebp));
     *out_edx = t7;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10126480u)(ebp);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    (CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)(self + 4u), ebp, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((int32_t)(ebx + 1u) < (int32_t)(uint8_t)xi_ld32(pnx_sp0 + (-8)))
     {
         ecx = t8;
@@ -112,8 +119,8 @@ L_1011e391: ;
 L_1011e3dd: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t10 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), 0u));
-    t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t11 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t10));
     if (t10 != 0u)
     {
@@ -133,9 +140,9 @@ L_1011e3fb: ;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10126460u)(eax);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t12 = (CTkObList_GetAt(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     t15 = xi_ld16(XI_PTR(unsigned char *, t12) + (192));
     xi_st16(self + (32), (uint16_t)((uint16_t)t15));
     xi_st16(self + (34), (uint16_t)((uint16_t)t15));
@@ -153,9 +160,9 @@ L_1011e42b: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t17 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, &pnx_callee_edx);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t17 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     if (t17 == 0u)
     {
         edx = t19;
@@ -217,7 +224,7 @@ L_1011e445: ;
     edx = (uint8_t)xi_ld32(pnx_sp0 + (-8));
 L_1011e490: ;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t20 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), 0u));
+    t20 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

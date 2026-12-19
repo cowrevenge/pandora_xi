@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxTextureClutAdd_102819f0.h"
 
-uint32_t sqgxTextureClutAdd(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t sqgxTextureClutAdd(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     unsigned char pnx_frame[1116];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,14 +19,14 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10281a00u: eax = in_eax; ecx = in_ecx; in_ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a00;
-    case 0x10281a08u: eax = in_eax; ecx = in_ecx; in_ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a08;
-    case 0x10281a11u: eax = in_eax; ecx = in_ecx; in_ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a11;
-    case 0x10281a2bu: eax = in_eax; ecx = in_ecx; ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a2b;
-    case 0x10281a44u: eax = in_eax; ecx = in_ecx; ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a44;
-    case 0x10281a4au: eax = in_eax; ecx = in_ecx; ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a4a;
-    case 0x10281a51u: eax = in_eax; ecx = in_ecx; ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a51;
-    case 0x10281a5bu: eax = in_eax; ecx = in_ecx; ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a5b;
+    case 0x10281a00u: eax = in_eax; ecx = (*out_ecx); in_ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a00;
+    case 0x10281a08u: eax = in_eax; ecx = (*out_ecx); in_ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a08;
+    case 0x10281a11u: eax = in_eax; ecx = (*out_ecx); in_ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a11;
+    case 0x10281a2bu: eax = in_eax; ecx = (*out_ecx); ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a2b;
+    case 0x10281a44u: eax = in_eax; ecx = (*out_ecx); ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a44;
+    case 0x10281a4au: eax = in_eax; ecx = (*out_ecx); ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a4a;
+    case 0x10281a51u: eax = in_eax; ecx = (*out_ecx); ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a51;
+    case 0x10281a5bu: eax = in_eax; ecx = (*out_ecx); ebx = machine_ebx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-1036)); in_esi = xi_ld32(pnx_sp0 + (-1032)); in_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_ebx = xi_ld32(pnx_sp0 + (-1028)); *out_edi = xi_ld32(pnx_sp0 + (-1036)); *out_esi = xi_ld32(pnx_sp0 + (-1032)); goto E_10281a5b;
     default: break;
     }
 E_102819f0:

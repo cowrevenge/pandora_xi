@@ -3,7 +3,7 @@
 #include "sqhiNodeValidate_10291c30.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqhiNodeValidate(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void sqhiNodeValidate(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -12,7 +12,7 @@ void sqhiNodeValidate(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sq_debug_printf(272346984u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0xff) & 0xffu)); return;
+    sq_debug_printf(272346984u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0xff) & 0xffu)); return;
 /* COW_LIFTED END */
 }

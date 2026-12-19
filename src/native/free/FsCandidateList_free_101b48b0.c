@@ -3,7 +3,7 @@
 #include "FsCandidateList_free_101b48b0.h"
 #include "operator_delete_10311bf0.h"
 
-void FsCandidateList_free(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsCandidateList_free(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,14 +36,14 @@ uint32_t eax;
             t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 3u);
-            t3 = machine_edx;
+            t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }
         t4 = xi_ld32(self + (8664));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        operator_delete(t4, machine_eax);
-        t5 = machine_edx;
+        operator_delete(t4, (*out_eax));
+        t5 = (*out_edx);
         edx = t5;
     }
     xi_st8(self + (8672), (uint8_t)(0u));

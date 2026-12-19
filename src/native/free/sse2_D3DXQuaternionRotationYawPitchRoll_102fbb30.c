@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sse2_D3DXQuaternionRotationYawPitchRoll_102fbb30.h"
 #include "pnx_simd.h"
+#include "sse2_SinCos4_10309cd0.h"
 
-void sse2_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx, uint32_t *out_esi)
+void sse2_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -32,8 +33,8 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-84)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10309cd0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
-    t1 = in_edx;
+    (sse2_SinCos4((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), 0u, 0u), 0u);
+    t1 = (*out_edx);
     t2 = in_esi;
     { /* movaps xmm0, xmmword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-80)); pnx_xmm[0] = pnx_ld128(A); }
     { /* movaps xmm1, xmmword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); pnx_xmm[1] = pnx_ld128(A); }

@@ -3,12 +3,11 @@
 #include "D3DX_inflate_trees_bits_1030bdaf.h"
 #include "D3DX_huft_build_1030ba2a.h"
 
-uint32_t D3DX_inflate_trees_bits(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x14, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_inflate_trees_bits(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x14, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,8 +43,8 @@ uint32_t eax;
     t2 = arg_0x14;
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-12)));
     t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (32))))((uint32_t)(uintptr_t)(self), t1, 0x13u, 4u));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     arg_0x14 = (uint32_t)(t3);
     if (t3 != 0u)
     {
@@ -66,9 +65,9 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t6 = D3DX_huft_build(0u, arg1, 0x13u, 0x13u, 0u, 0u, arg3, arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, in_ebp, ebx, in_ecx, in_edi, machine_edx, esi, in_of, in_pf, in_sf, in_zf, arg2, ebx, esi, arg1, 0x13u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t6 = D3DX_huft_build(0u, arg1, 0x13u, 0x13u, 0u, 0u, arg3, arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, in_ebp, ebx, (*out_ecx), in_edi, esi, in_of, in_pf, in_sf, in_zf, arg2, ebx, esi, arg1, 0x13u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if (t6 != 0xfffffffdu)
         {
             eax = t6;
@@ -103,7 +102,7 @@ L_1030be1d: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (36))))(ecx, t10, t9);
-        t11 = machine_edx;
+        t11 = (*out_edx);
         eax = ebx;
         edx = t11;
         ebx = xi_ld32(pnx_sp0 + (-16));

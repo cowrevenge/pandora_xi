@@ -4,7 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "XiEvent_getwork_100af4b0.h"
 
-void XiEvent_CodeWait(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+void XiEvent_CodeWait(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +33,7 @@ double d1;
         eax = (xi_ld16(self + (600)) << 5u & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, eax, (uint32_t)(uintptr_t)(self), 0u), 0u));
+    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t3 = xi_ld16(self + (600));
         xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t3 * 0x20u + 0x3cu), (float)((float)(double)(int32_t)t2));
         eax = t2;

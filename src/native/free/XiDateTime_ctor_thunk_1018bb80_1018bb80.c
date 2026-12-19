@@ -3,7 +3,7 @@
 #include "XiDateTime_ctor_thunk_1018bb80_1018bb80.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-void XiDateTime_ctor_thunk_1018bb80(uint32_t in_eax, uint32_t in_edx)
+void XiDateTime_ctor_thunk_1018bb80(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

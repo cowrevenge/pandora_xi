@@ -3,7 +3,7 @@
 #include "sqmdModel_GetItemName_wrapper_b_10279b80.h"
 #include "sqmdModel_GetItemName_10279ad0.h"
 
-void sqmdModel_GetItemName_wrapper_b(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void sqmdModel_GetItemName_wrapper_b(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -13,7 +13,7 @@ void sqmdModel_GetItemName_wrapper_b(uint32_t param_1, uint32_t param_2, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sqmdModel_GetItemName(0u, 0u, in_ecx, 2u, in_eax, in_edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    sqmdModel_GetItemName(0u, 0u, (*out_ecx), 2u, in_eax, (*out_edx), in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

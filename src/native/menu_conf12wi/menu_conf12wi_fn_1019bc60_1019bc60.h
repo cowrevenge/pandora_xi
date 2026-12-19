@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_conf12wi_fn_1019bc60(struct menu_conf12wi *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void menu_conf12wi_fn_1019bc60(struct menu_conf12wi *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx);

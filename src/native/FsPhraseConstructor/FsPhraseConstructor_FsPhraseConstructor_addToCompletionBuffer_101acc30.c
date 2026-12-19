@@ -9,14 +9,11 @@
 #include "FsTextInput_IsMarkerAt_101ad1b0.h"
 #include "TextInputFiles_GetUsed_101bc9b0.h"
 
-uint32_t FsPhraseConstructor_FsPhraseConstructor_addToCompletionBuffer(uint32_t pnx_entry, struct FsPhraseConstructor *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsPhraseConstructor_FsPhraseConstructor_addToCompletionBuffer(uint32_t pnx_entry, struct FsPhraseConstructor *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[172];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -77,40 +74,40 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101acc44u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-84)); in_esi = xi_ld32(pnx_sp0 + (-80)); in_ebp = xi_ld32(pnx_sp0 + (-76)); in_ebx = xi_ld32(pnx_sp0 + (-72)); *out_ebp = xi_ld32(pnx_sp0 + (-76)); *out_ebx = xi_ld32(pnx_sp0 + (-72)); *out_edi = xi_ld32(pnx_sp0 + (-84)); *out_esi = xi_ld32(pnx_sp0 + (-80)); goto E_101acc44;
-    case 0x101acc55u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acc55;
-    case 0x101accb8u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accb8;
-    case 0x101accc4u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accc4;
-    case 0x101accd2u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accd2;
-    case 0x101accd6u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accd6;
-    case 0x101accf2u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accf2;
-    case 0x101acd09u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd09;
-    case 0x101acd2bu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd2b;
-    case 0x101acd43u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd43;
-    case 0x101acd55u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd55;
-    case 0x101acd69u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd69;
-    case 0x101acd6fu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acd6f;
-    case 0x101acd7cu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd7c;
-    case 0x101acdadu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acdad;
-    case 0x101acdbfu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdbf;
-    case 0x101acdc4u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acdc4;
-    case 0x101acdc5u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdc5;
-    case 0x101acdcdu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdcd;
-    case 0x101acdcfu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdcf;
-    case 0x101acdd7u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdd7;
-    case 0x101ace09u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace09;
-    case 0x101ace1au: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace1a;
-    case 0x101ace26u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace26;
-    case 0x101ace39u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace39;
-    case 0x101ace92u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; edi = machine_edi; goto E_101ace92;
-    case 0x101ace9fu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101ace9f;
-    case 0x101aceabu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101aceab;
-    case 0x101acebcu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acebc;
-    case 0x101acec5u: eax = machine_eax; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acec5;
-    case 0x101acee6u: eax = machine_eax; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acee6;
-    case 0x101acef0u: eax = machine_eax; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acef0;
-    case 0x101acefau: eax = machine_eax; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acefa;
-    case 0x101acf16u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acf16;
+    case 0x101acc44u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-84)); in_esi = xi_ld32(pnx_sp0 + (-80)); in_ebp = xi_ld32(pnx_sp0 + (-76)); in_ebx = xi_ld32(pnx_sp0 + (-72)); *out_ebp = xi_ld32(pnx_sp0 + (-76)); *out_ebx = xi_ld32(pnx_sp0 + (-72)); *out_edi = xi_ld32(pnx_sp0 + (-84)); *out_esi = xi_ld32(pnx_sp0 + (-80)); goto E_101acc44;
+    case 0x101acc55u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acc55;
+    case 0x101accb8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accb8;
+    case 0x101accc4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accc4;
+    case 0x101accd2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accd2;
+    case 0x101accd6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accd6;
+    case 0x101accf2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101accf2;
+    case 0x101acd09u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd09;
+    case 0x101acd2bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd2b;
+    case 0x101acd43u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd43;
+    case 0x101acd55u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd55;
+    case 0x101acd69u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd69;
+    case 0x101acd6fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acd6f;
+    case 0x101acd7cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acd7c;
+    case 0x101acdadu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acdad;
+    case 0x101acdbfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdbf;
+    case 0x101acdc4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101acdc4;
+    case 0x101acdc5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdc5;
+    case 0x101acdcdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdcd;
+    case 0x101acdcfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdcf;
+    case 0x101acdd7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acdd7;
+    case 0x101ace09u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace09;
+    case 0x101ace1au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace1a;
+    case 0x101ace26u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace26;
+    case 0x101ace39u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101ace39;
+    case 0x101ace92u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; edi = machine_edi; goto E_101ace92;
+    case 0x101ace9fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101ace9f;
+    case 0x101aceabu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; goto E_101aceab;
+    case 0x101acebcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acebc;
+    case 0x101acec5u: eax = (*out_eax); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acec5;
+    case 0x101acee6u: eax = (*out_eax); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acee6;
+    case 0x101acef0u: eax = (*out_eax); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acef0;
+    case 0x101acefau: eax = (*out_eax); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acefa;
+    case 0x101acf16u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; self = XI_CAST(struct FsPhraseConstructor *, machine_esi); edi = machine_edi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101acf16;
     default: break;
     }
 E_101acc30:
@@ -131,7 +128,7 @@ E_101acc44:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-104), xi_ld32(pnx_sp0 + (-84)));
     t1 = (FsPhraseConstructor_fn_101acf40(XI_CAST(struct FsPhraseConstructor *, edi), 0u, 0u, 0u, 0u), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (ebp != 1u)
     {
         eax = t1;
@@ -153,8 +150,8 @@ E_101acc55:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (16))))(t3);
-    t6 = machine_edx;
-    t7 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, t3), &pnx_callee_eax), 0u);
+    t6 = (*out_edx);
+    t7 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, t3), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t8 = xi_ld32(XI_PTR(unsigned char *, t3) + (20));
     xi_st8(pnx_sp0 + (-64), (uint8_t)(0u));
     xi_st8(pnx_sp0 + (-63), (uint8_t)(0u));
@@ -165,12 +162,12 @@ E_101acc55:
     t9 = xi_ld32(pnx_sp0 + (-64));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t9));
     *out_edx = t9;
-    t10 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t7, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    t10 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (*out_edx);
     *out_edx = t11;
-    t12 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))), t10, &pnx_callee_eax), 0u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t12 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if ((uint8_t)t12 != (uint8_t)t10)
     {
         ecx = t13;
@@ -207,7 +204,7 @@ E_101accd6:
     xi_st32(pnx_sp0 + (-92), (uint32_t)(ebp));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t16 = FsPhraseConstructor_FsPhraseConstructor_addString(0u, XI_PTRP(struct FsPhraseConstructor *, self), ebp, t15, in_af, in_cf, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t16 = FsPhraseConstructor_FsPhraseConstructor_addString(0u, XI_PTRP(struct FsPhraseConstructor *, self), ebp, t15, in_af, in_cf, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = xi_ld32(pnx_sp0 + (-72));
     *out_esi = xi_ld32(pnx_sp0 + (-80));
     *out_edi = xi_ld32(pnx_sp0 + (-84));
@@ -250,8 +247,8 @@ E_101acd55:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
         t19 = (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 0x74u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
-        t20 = in_ecx;
-        t21 = machine_edx;
+        t20 = (*out_ecx);
+        t21 = (*out_edx);
         self->m_enteredStack = (uint32_t)((self->m_enteredStack) + 1u);
 ;
         eax = t19;
@@ -275,8 +272,8 @@ E_101acd6f:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
     t22 = FsTextInput_IsMarkerAt(ebp, edi);
-    t23 = in_ecx;
-    t24 = machine_edx;
+    t23 = (*out_ecx);
+    t24 = (*out_edx);
     if ((uint8_t)t22 == 0u)
     {
         ecx = t23;
@@ -315,8 +312,8 @@ E_101acdad:
             xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
             xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
             (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
-            t30 = in_ecx;
-            t31 = machine_edx;
+            t30 = (*out_ecx);
+            t31 = (*out_edx);
             t32 = xi_ld32(pnx_sp0 + (-4)) + 1u;
             xi_st32(pnx_sp0 + (-4), (uint32_t)(t32));
             ecx = t30;
@@ -363,8 +360,8 @@ E_101ace09:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
         (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 8u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
-        t35 = in_ecx;
-        t36 = machine_edx;
+        t35 = (*out_ecx);
+        t36 = (*out_edx);
         self->m_stack = (uint32_t)((self->m_stack) + 1u);
 ;
         ecx = t35;
@@ -380,8 +377,8 @@ E_101ace26:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
         (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 0x40u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
-        t37 = in_ecx;
-        t38 = machine_edx;
+        t37 = (*out_ecx);
+        t38 = (*out_edx);
         self->m_backupStack = (uint32_t)((self->m_backupStack) + 1u);
 ;
         ecx = t37;
@@ -417,7 +414,7 @@ E_101acec5:
     self->m_enteredStack = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    FsPhraseConstructor_FsPhraseConstructor_finalizeCompletionBuffer(XI_PTRP(struct FsPhraseConstructor *, self), 0u, ebp, ebx, edi, edx, 0u);
+    FsPhraseConstructor_FsPhraseConstructor_finalizeCompletionBuffer(XI_PTRP(struct FsPhraseConstructor *, self), 0u, ebp, ebx, edi, 0u, (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = xi_ld32(pnx_sp0 + (-72));
     *out_esi = xi_ld32(pnx_sp0 + (-80));
     *out_edi = xi_ld32(pnx_sp0 + (-84));
@@ -440,7 +437,7 @@ E_101aceab:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
         (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 8u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)))), 0u);
-        t44 = machine_edx;
+        t44 = (*out_edx);
         self->m_stack = (uint32_t)((self->m_stack) + 1u);
 ;
         edx = t44;

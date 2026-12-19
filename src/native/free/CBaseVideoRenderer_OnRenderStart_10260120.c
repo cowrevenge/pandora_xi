@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseVideoRenderer_OnRenderStart_10260120.h"
 
-uint32_t CBaseVideoRenderer_OnRenderStart(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CBaseVideoRenderer_OnRenderStart(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,11 +22,11 @@ uint32_t t1;
     t3 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (180))))((uint32_t)(uintptr_t)(self), t2, t1));
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     *out_edx = t6;
     t7 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)))();   /* winmm.dll!timeGetTime */
-    t8 = in_edx;
+    t8 = (*out_edx);
     xi_st32(self + (252), (uint32_t)(t7));
     *out_edx = t8;
     return t7;

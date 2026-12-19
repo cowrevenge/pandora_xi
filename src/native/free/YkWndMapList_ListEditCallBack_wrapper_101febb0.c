@@ -4,7 +4,7 @@
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndMapList_ListEditCallBack_101fd1f0.h"
 
-void YkWndMapList_ListEditCallBack_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkWndMapList_ListEditCallBack_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -18,7 +18,7 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     (YkWndMapList_ListEditCallBack(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663aacu))), arg1, 1u), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     t2 = (XI_GLOBAL(uint32_t, 0x10663ab4u));
     xi_st8(XI_PTR(unsigned char *, t2) + (16), (uint8_t)(1u));
     xi_st8(XI_PTR(unsigned char *, t2) + (18), (uint8_t)(1u));

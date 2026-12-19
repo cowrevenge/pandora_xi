@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_SetAdditiveBlend_1011bdc0.h"
 
-void Gfx_SetAdditiveBlend(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void Gfx_SetAdditiveBlend(uint32_t pnx_entry, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,9 +18,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1011bdd5u: eax = in_eax; edx = in_edx; goto E_1011bdd5;
-    case 0x1011bdebu: eax = in_eax; edx = in_edx; goto E_1011bdeb;
-    case 0x1011be01u: eax = in_eax; edx = in_edx; goto E_1011be01;
+    case 0x1011bdd5u: eax = (*out_eax); edx = (*out_edx); goto E_1011bdd5;
+    case 0x1011bdebu: eax = (*out_eax); edx = (*out_edx); goto E_1011bdeb;
+    case 0x1011be01u: eax = (*out_eax); edx = (*out_edx); goto E_1011be01;
     default: break;
     }
 E_1011bdc0:
@@ -37,7 +37,7 @@ E_1011bdeb:
     t4 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, t3) + (0)), t3, 0x14u, 2u);
-    t6 = in_edx;
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_1011be01:

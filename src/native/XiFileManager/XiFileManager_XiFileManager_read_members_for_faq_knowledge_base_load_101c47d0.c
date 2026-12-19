@@ -13,7 +13,7 @@ void XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(uint32
     default: break;
     }
 E_101c47d0:
-    XiFileImpl_fn_101bf710(XI_CAST(struct XiFileImpl *, ((uint32_t)(uintptr_t)self->m_fileImpl)), arg1, arg2, arg3, arg4, arg5, 0u, 0u, 0u, 0u, &pnx_callee_eax);
+    XiFileImpl_fn_101bf710(XI_CAST(struct XiFileImpl *, ((uint32_t)(uintptr_t)self->m_fileImpl)), arg1, arg2, arg3, arg4, arg5, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
 E_101c47f3:
     return;
 }

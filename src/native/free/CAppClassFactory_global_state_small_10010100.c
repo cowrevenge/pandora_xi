@@ -24,6 +24,7 @@ xi_st32(self + (0), (uint32_t)(0u));
 
     /* Restore the callee-saved register exactly as the original push/pop esi does. */
     *out_esi = saved_esi;
+
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

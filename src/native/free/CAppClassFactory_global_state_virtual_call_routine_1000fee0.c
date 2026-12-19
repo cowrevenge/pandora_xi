@@ -4,9 +4,8 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CAppClassFactory_global_state_virtual_call_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CAppClassFactory_global_state_virtual_call_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,9 +28,9 @@ uint32_t eax;
     uint32_t t9;
     if (arg1 != 0u) goto L_1000ff61;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = Allocator_Generic(8u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = Allocator_Generic(8u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t3;
@@ -54,8 +53,8 @@ uint32_t eax;
         *out_edx = arg2;
         t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (0))))(arg3, esi, arg2, arg3);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if (t6 == 0u)
         {
             edx = t8;
@@ -73,10 +72,10 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
             t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329194u))))(ecx, 0x10456704u);
-            t10 = in_ecx;
-            t11 = machine_edx;
-            operator_delete(esi, in_eax);
-            t12 = machine_edx;
+            t10 = (*out_ecx);
+            t11 = (*out_edx);
+            operator_delete(esi, (*out_eax));
+            t12 = (*out_edx);
             edx = t12;
         }
     }

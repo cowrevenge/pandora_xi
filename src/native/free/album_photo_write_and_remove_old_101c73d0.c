@@ -1,12 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c73d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "album_photo_write_and_remove_old_101c73d0.h"
+#include "TextInputFiles_FileMngSubmitPathKind3_101c4920.h"
+#include "TextInputFiles_FileMngSubmitPathKind6_101c49e0.h"
 #include "XiFileManager_XiFileManager_forward_for_album_photo_make_filenames_101c4c90.h"
 #include "YkWndMapMain_fn_101c8c50_101c8c50.h"
 
-uint32_t album_photo_write_and_remove_old(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t album_photo_write_and_remove_old(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -32,14 +33,14 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101c73dfu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); in_ebx = xi_ld32(pnx_sp0 + (-16)); *out_ebx = xi_ld32(pnx_sp0 + (-16)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101c73df;
-    case 0x101c73edu: eax = in_eax; ecx = in_ecx; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); in_ebx = xi_ld32(pnx_sp0 + (-16)); *out_ebx = xi_ld32(pnx_sp0 + (-16)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101c73ed;
-    case 0x101c7403u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_101c7403;
-    case 0x101c7411u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); goto E_101c7411;
-    case 0x101c7461u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_101c7461;
-    case 0x101c746fu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); goto E_101c746f;
-    case 0x101c7488u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_101c7488;
-    case 0x101c74a4u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_101c74a4;
+    case 0x101c73dfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); in_ebx = xi_ld32(pnx_sp0 + (-16)); *out_ebx = xi_ld32(pnx_sp0 + (-16)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101c73df;
+    case 0x101c73edu: eax = (*out_eax); ecx = (*out_ecx); esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); in_ebx = xi_ld32(pnx_sp0 + (-16)); *out_ebx = xi_ld32(pnx_sp0 + (-16)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101c73ed;
+    case 0x101c7403u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101c7403;
+    case 0x101c7411u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); goto E_101c7411;
+    case 0x101c7461u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101c7461;
+    case 0x101c746fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); goto E_101c746f;
+    case 0x101c7488u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101c7488;
+    case 0x101c74a4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101c74a4;
     default: break;
     }
 E_101c73d0:
@@ -64,7 +65,7 @@ E_101c73ed:
     t1 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-24)));
     t2 = (XiFileManager_XiFileManager_forward_for_album_photo_make_filenames(eax, t1, edx), 0u);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;
@@ -89,8 +90,8 @@ E_101c7411:
     xi_st16(pnx_sp0 + (-6), (uint16_t)((uint16_t)t7));
     *out_edx = t5;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t8 = (YkWndMapMain_fn_101c8c50(t5, t4, &pnx_callee_eax), 0u);
-    t9 = in_edx;
+    t8 = (YkWndMapMain_fn_101c8c50(t5, t4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -100,8 +101,8 @@ E_101c7411:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = t9;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c4920u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), 0xcu, 0u, 0u);
-    t11 = in_edx;
+    t10 = (TextInputFiles_FileMngSubmitPathKind3(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
+    t11 = (*out_edx);
     if ((int32_t)t10 >= 0)
     {
         eax = t10;
@@ -125,8 +126,8 @@ E_101c746f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c4920u)(arg1, t12, esi, 1u, 0u);
-    t14 = in_edx;
+    t13 = (TextInputFiles_FileMngSubmitPathKind3(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
+    t14 = (*out_edx);
     if ((int32_t)t13 >= 0) goto L_101c74a4;
     eax = t13;
     edx = t14;
@@ -134,7 +135,7 @@ E_101c7488:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101c49e0u)(arg1, 0u);
+    (TextInputFiles_FileMngSubmitPathKind6(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), 0u, edx, esi), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

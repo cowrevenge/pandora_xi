@@ -3,7 +3,7 @@
 #include "YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language_100e4910.h"
 #include "send_0x0DB_config_language_100e4630.h"
 
-void YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

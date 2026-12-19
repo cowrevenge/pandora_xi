@@ -11,7 +11,7 @@ void KzResfList_dtor(unsigned char *self, uint32_t saved_esi, uint32_t *out_esi)
 xi_st32(self + (0), (uint32_t)(0x1032a2e0u));
 
     *out_esi = (uint32_t)(uintptr_t)(self);
-    (KzResfList_KzResfList_release_owned((struct KzResfList *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (KzResfList_KzResfList_release_owned((struct KzResfList *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     *out_esi = saved_esi;
 
     (KzNode_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);

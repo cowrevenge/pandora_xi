@@ -3,12 +3,11 @@
 #include "D3DX_jpeg_start_output_102ed7a2.h"
 #include "D3DX_output_pass_setup_102ed5d8.h"
 
-void D3DX_jpeg_start_output(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_jpeg_start_output(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,7 +37,7 @@ uint32_t eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(t1, arg1);
-            t2 = machine_edx;
+            t2 = (*out_edx);
             edx = t2;
         }
     }
@@ -70,8 +69,8 @@ uint32_t eax;
     *out_esi = arg1;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = D3DX_output_pass_setup(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = D3DX_output_pass_setup(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
     return;

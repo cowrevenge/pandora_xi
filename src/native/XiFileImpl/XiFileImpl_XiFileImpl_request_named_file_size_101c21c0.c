@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c21c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_XiFileImpl_request_named_file_size_101c21c0.h"
+#include "FsFileThreadManager_FsFileThreadManager_addFileEvent_1019f8b0.h"
+#include "TextInputFiles_FormatPathByKind_101c3e90.h"
+#include "XiFileImpl__getFileName_101c3a90.h"
 
-uint32_t XiFileImpl_XiFileImpl_request_named_file_size(struct XiFileImpl *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax)
+uint32_t XiFileImpl_XiFileImpl_request_named_file_size(struct XiFileImpl *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[640];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 600;
@@ -34,7 +44,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-260), (uint32_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     xi_st32(pnx_sp0 + (-572), xi_ld32(pnx_sp0 + (-556)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101c3a90u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)));
+    t1 = XiFileImpl__getFileName(0u, XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if ((int32_t)t1 >= 0) goto L_101c223f;
     eax = t1;
     return 0xffffffffu;
@@ -45,10 +55,10 @@ L_101c223f: ;
     xi_st32(pnx_sp0 + (-544), (uint32_t)(5u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540));
     xi_st32(pnx_sp0 + (556), xi_ld32(pnx_sp0 + (-556)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c3e90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540)), 0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)));
+    t2 = TextInputFiles_FormatPathByKind(0u, XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540)), 0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, in_edx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-560), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548))));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f8b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548)));
+    t3 = FsFileThreadManager_FsFileThreadManager_addFileEvent(XI_CAST(struct FsFileThreadManager *, (self->m_threadManager)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548)), &pnx_callee_edx);
     t4 = ((int32_t)t3 >= 0) * 2u - 1u;
     return t4;
     return eax;

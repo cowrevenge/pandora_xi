@@ -5,6 +5,8 @@
 
 uint32_t sqmdIO_path_has_extension(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t *out_ebx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -52,7 +54,7 @@ L_1028a21d: ;
     t2 = arg1 + edx - ecx;
     *out_ebx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t2, arg2, 0u, ecx, edx, edx, t2);
+    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t2, arg2, 0u, edx, t2, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return (-t3 & 0xffffff00u) | (uint8_t)((-(t3 != 0u) & 1u) - 1u);
     return eax;

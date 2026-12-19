@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax);
+uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t *out_eax);

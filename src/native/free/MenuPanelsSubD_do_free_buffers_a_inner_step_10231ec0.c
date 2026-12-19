@@ -6,7 +6,7 @@
 #include "MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step_102333f0.h"
 #include "MenuPanelsSubD_do_free_buffers_a_shared_step_10231f50.h"
 
-uint32_t MenuPanelsSubD_do_free_buffers_a_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MenuPanelsSubD_do_free_buffers_a_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,14 +29,14 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10231eefu: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10231eef;
-    case 0x10231ef5u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231ef5;
-    case 0x10231f09u: eax = in_eax; ecx = in_ecx; edx = in_edx; edi = machine_edi; goto E_10231f09;
-    case 0x10231f11u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231f11;
-    case 0x10231f27u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231f27;
-    case 0x10231f2cu: eax = in_eax; ecx = in_ecx; edx = in_edx; edi = machine_edi; goto E_10231f2c;
-    case 0x10231f37u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231f37;
-    case 0x10231f3fu: eax = in_eax; ecx = in_ecx; edx = in_edx; edi = machine_edi; goto E_10231f3f;
+    case 0x10231eefu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10231eef;
+    case 0x10231ef5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231ef5;
+    case 0x10231f09u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); edi = machine_edi; goto E_10231f09;
+    case 0x10231f11u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231f11;
+    case 0x10231f27u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231f27;
+    case 0x10231f2cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); edi = machine_edi; goto E_10231f2c;
+    case 0x10231f37u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10231f37;
+    case 0x10231f3fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); edi = machine_edi; goto E_10231f3f;
     default: break;
     }
 E_10231ec0:
@@ -55,8 +55,8 @@ E_10231ec0:
     t3 = xi_ld32(self + (108));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-28)));
     t4 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(XI_CAST(unsigned char *, 0x10668380u + t1 * 4u + t3 * 0x90u), t2);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
@@ -78,8 +78,8 @@ E_10231f11:
     *out_edx = xi_ld32(self + (108)) * 9u;
     t7 = xi_ld32(self + (108));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (MenuPanelsSubC_OnDrawPrimitive_forward_helper(eax, 0x10668380u + t7 * 0x94u, edx), 0u);
-    t9 = in_edx;
+    t8 = (MenuPanelsSubC_OnDrawPrimitive_forward_helper(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     eax = t8;
     edx = t9;
 E_10231f27:

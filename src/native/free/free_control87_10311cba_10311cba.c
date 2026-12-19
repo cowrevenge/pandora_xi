@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_control87_10311cba_10311cba.h"
 
-uint32_t free_control87_10311cba(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fcw, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_fcw)
+uint32_t free_control87_10311cba(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fcw, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_fcw)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,8 +19,8 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311d30u)(t1, in_esi, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (uint16_t)in_fcw)));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     t5 = (t2 & ~arg_0x8) | (arg1 & arg_0x8);
     t6 = arg_0x8;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));

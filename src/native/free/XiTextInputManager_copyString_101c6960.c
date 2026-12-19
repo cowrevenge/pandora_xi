@@ -21,7 +21,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-464), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-468), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452))));
     xi_st32(pnx_sp0 + (-472), xi_ld32(pnx_sp0 + (-460)));
-    t1 = FsTextInput_copyDecidedString(XI_CAST(unsigned char *, xi_ld32(self + (12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452)), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t1 = FsTextInput_copyDecidedString(XI_CAST(unsigned char *, xi_ld32(self + (12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452)), 0u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     eax = t1;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452));
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452));

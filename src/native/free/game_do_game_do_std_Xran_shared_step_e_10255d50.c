@@ -13,7 +13,7 @@ if (src == end)
     }
     const unsigned char *slot = pnx_sp0 + (-4);
     /* push esi */
-    xi_st32(pnx_sp0 + (0), (uint32_t)((uint32_t)(uintptr_t)(slot)));
+    xi_st32(pnx_sp0 + (0), (uint32_t)(uintptr_t)(slot));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_esi));
 
     do
@@ -29,5 +29,5 @@ if (src == end)
 
     /* pop esi */
     *out_esi = xi_ld32(pnx_sp0 + (-4));
-    xi_st32(pnx_sp0 + (4), (uint32_t)((uint32_t)(uintptr_t)(slot) + 4u));
+    xi_st32(pnx_sp0 + (4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(slot) + 4u));
 }

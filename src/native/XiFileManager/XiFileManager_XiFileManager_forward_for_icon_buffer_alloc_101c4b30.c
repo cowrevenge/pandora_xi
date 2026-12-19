@@ -3,13 +3,13 @@
 #include "XiFileManager_XiFileManager_forward_for_icon_buffer_alloc_101c4b30.h"
 #include "XiFileImpl_XiFileImpl_wait_file_by_kind_101c1be0.h"
 
-void XiFileManager_XiFileManager_forward_for_icon_buffer_alloc(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiFileManager_XiFileManager_forward_for_icon_buffer_alloc(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_101c1be0_101c4b30((uint32_t)(uintptr_t)(XI_CAST(struct XiFileImpl *, in_ecx)), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ebx));
+    pnx_tail_101c1be0_101c4b30((uint32_t)(uintptr_t)(XI_CAST(struct XiFileImpl *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ebx));
     return;
       return;
 /* COW_LIFTED END */

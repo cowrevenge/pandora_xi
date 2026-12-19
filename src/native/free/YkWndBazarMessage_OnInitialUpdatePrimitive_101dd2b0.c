@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dd2b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBazarMessage_OnInitialUpdatePrimitive_101dd2b0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "menu_itemctrl_fn_101dd0b0_101dd0b0.h"
 
-void YkWndBazarMessage_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndBazarMessage_OnInitialUpdatePrimitive(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,9 +43,9 @@ L_101dd2ca: ;
     *out_eax = t3;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101dd0b0u)(0u);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t4 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd0b0((struct menu_itemctrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (xi_ld8(self + (22)) != 0u)
     {
         eax = (t4 & 0xffffff00u) | xi_ld8(self + (22));
@@ -57,14 +61,14 @@ L_101dd2ca: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0xfu);
-        t8 = in_edx;
+        t8 = (*out_edx);
         *out_ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
         *out_edx = t8;
         t9 = (XI_GLOBAL(uint32_t, 0x1057847cu));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
         t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t7, 2u);
-        t11 = in_ecx;
-        t12 = in_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         eax = t10;
         ecx = t11;
         edx = t12;
@@ -73,11 +77,11 @@ L_101dd2ca: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x32u);
-    t14 = in_edx;
+    t14 = (*out_edx);
     *out_edx = t14;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t13, 2u);
-    t16 = in_edx;
+    t15 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
+    t16 = (*out_edx);
     *out_edx = t16;
     return;
 }

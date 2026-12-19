@@ -7,11 +7,9 @@
 #include "YkWndBazarSellCtrl_DispFilter_shared_step_a_101cb960.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
-uint32_t YkWndItemCtrlTrade_DispFilter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndItemCtrlTrade_DispFilter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -51,7 +49,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
     t1 = (YkWndBazarSellCtrl_DispFilter_shared_step_a(arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -71,7 +69,7 @@ L_10150e94: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t3 = (YkWndBazarSellCtrl_DispFilter_shared_step(arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         edx = t4;
@@ -89,8 +87,8 @@ L_10150eba: ;
     t5 = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t5, 0u, 0u, (XI_GLOBAL(uint32_t, 0x105781a8u)), t5, t5, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t7 = machine_edx;
+    t6 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t5, 0u, 0u, t5, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         edx = t7;
@@ -115,8 +113,8 @@ L_10150ef4: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 1u, eax, &pnx_callee_edx);
-    t9 = in_ecx;
+    t8 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
     if ((uint8_t)t8 == 0u)
     {
         ecx = t9;
@@ -135,7 +133,7 @@ L_10150ef4: ;
     t10 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t11 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (84))))((uint32_t)(uintptr_t)(self)));
-    t12 = machine_edx;
+    t12 = (*out_edx);
     if ((uint8_t)xi_ld32(pnx_sp0 + (-4)) != t11)
     {
         ecx = (uint8_t)xi_ld32(pnx_sp0 + (-4));
@@ -154,9 +152,9 @@ L_10150f3a: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t13 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 2u, eax, &pnx_callee_edx);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t13 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     if ((uint8_t)t13 == 0u)
     {
         edx = t15;
@@ -172,7 +170,7 @@ L_10150f3a: ;
     t16 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t17 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t16) + (84))))((uint32_t)(uintptr_t)(self)));
-    t18 = machine_edx;
+    t18 = (*out_edx);
     if ((uint8_t)xi_ld32(pnx_sp0 + (-4)) != t17)
     {
         edx = t18;
@@ -189,7 +187,7 @@ L_10150f80: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t19));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t20 = CTkTrade_IsSelectedItem(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578484u))), t19);
-    t21 = machine_edx;
+    t21 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
     *out_ebp = xi_ld32(pnx_sp0 + (-8));

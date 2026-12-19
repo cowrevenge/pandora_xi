@@ -4,11 +4,9 @@
 #include "gcConfGmLevelGet_101cc350.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void AbilitySortMenuSubI_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void AbilitySortMenuSubI_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -27,13 +25,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1012e03au: ecx = in_ecx; in_edx = machine_edx; goto E_1012e03a;
-    case 0x1012e03du: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_1012e03d;
-    case 0x1012e053u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1012e053;
-    case 0x1012e063u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e063;
-    case 0x1012e06au: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e06a;
-    case 0x1012e06cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e06c;
-    case 0x1012e091u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e091;
+    case 0x1012e03au: ecx = (*out_ecx); in_edx = (*out_edx); goto E_1012e03a;
+    case 0x1012e03du: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); goto E_1012e03d;
+    case 0x1012e053u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1012e053;
+    case 0x1012e063u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e063;
+    case 0x1012e06au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e06a;
+    case 0x1012e06cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e06c;
+    case 0x1012e091u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1012e091;
     default: break;
     }
 E_1012e030:
@@ -55,9 +53,9 @@ E_1012e053:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = gcConfGmLevelGet(1u, 0u, (uint32_t)(int16_t)arg1 - 5u, in_ecx, machine_edx);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = gcConfGmLevelGet(1u, 0u, (uint32_t)(int16_t)arg1 - 5u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;
@@ -79,10 +77,10 @@ E_1012e06c:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, loc_4);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x1012e0a0u, 0u, t5, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t8 = machine_edx;
+    t7 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x1012e0a0u, 0u, t5, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_1012e091: ;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_IncMan_1032351a_1032351a.h"
 
-void free_IncMan_1032351a(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void free_IncMan_1032351a(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,8 +35,8 @@ uint32_t eax;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325e41u)(xi_ld32(XI_PTR(unsigned char *, t5) + (0)), t6, t5, in_edi);
-    t8 = in_ecx;
-    t9 = in_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((int32_t)(t1 - 1u) >= 0)
     {
         eax = t7;
@@ -51,8 +51,8 @@ L_10323553: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325e41u)(xi_ld32(XI_PTR(unsigned char *, edi) + (0)), 1u, edi, in_edi);
-        t11 = in_ecx;
-        t12 = in_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         if ((int32_t)(esi - 1u) >= 0)
         {
             eax = t10;

@@ -4,9 +4,8 @@
 #include "GetPrimaryLen_103234b0.h"
 #include "fn_10317480_10317480.h"
 
-void GetLcidFromLanguage(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void GetLcidFromLanguage(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -26,22 +25,22 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10323095u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10323095;
-    case 0x103230a5u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230a5;
-    case 0x103230b1u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230b1;
-    case 0x103230bcu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230bc;
-    case 0x103230c2u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230c2;
-    case 0x103230cfu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230cf;
-    case 0x103230d8u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230d8;
-    case 0x103230dfu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230df;
+    case 0x10323095u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10323095;
+    case 0x103230a5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230a5;
+    case 0x103230b1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230b1;
+    case 0x103230bcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230bc;
+    case 0x103230c2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230c2;
+    case 0x103230cfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230cf;
+    case 0x103230d8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230d8;
+    case 0x103230dfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103230df;
     default: break;
     }
 E_1032308a:
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x109b2a2cu));
 
-    t2 = fn_10317480(t1, in_eax, machine_edx, &pnx_callee_edx);
-    t3 = machine_edx;
+    t2 = fn_10317480(t1, in_eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
     loc_4 = t1;
@@ -60,7 +59,7 @@ E_103230b1:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
         t6 = GetPrimaryLen(XI_CAST(unsigned char *, ecx), t5);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
         loc_4 = t5;

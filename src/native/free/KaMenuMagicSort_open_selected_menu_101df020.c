@@ -8,13 +8,11 @@
 #include "KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper_101df130.h"
 #include "NetCellFont_GetTableByteForTens_10101bc0.h"
 
-void KaMenuMagicSort_open_selected_menu(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void KaMenuMagicSort_open_selected_menu(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -56,7 +54,7 @@ L_101df04c: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t6 = NetCellFont_GetTableByteForTens(t5);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st8(self + (95), (uint8_t)((uint8_t)t6));
     ecx = (XI_GLOBAL(uint8_t, 0x10485641u));
     edx = t7;
@@ -64,22 +62,22 @@ L_101df04c: ;
 L_101df08d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t8 = KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(XI_CAST(unsigned char *, loc_c), loc_c, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t9 = machine_edx;
+    t8 = KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(XI_CAST(unsigned char *, loc_c), loc_c, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     xi_st8(self + (94), (uint8_t)((uint8_t)t8));
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105783e4u))) + (28), (uint8_t)(2u));
     *out_edx = t9;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t10 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036f818u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1036f818u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t11 = machine_edx;
-    t12 = (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0xfffffc19u, 0xfffffc19u, 0u, 0u, 0u, 0u, t11, 0u, t11, &pnx_callee_edx), 0u);
+    t10 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036f818u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1036f818u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = (*out_edx);
+    t12 = (CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0xfffffc19u, 0xfffffc19u, 0u, 0u, 0u, 0u, t11, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (XI_GLOBAL(uint32_t, 0x106634a8u));
-    (BlueMagicSetListMenu_open_list(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))), t13, 0xfffffc19u, 0xfffffc19u, 0x81u, 0u, (XI_GLOBAL(uint32_t, 0x1066369cu)), 0u, t13, 0u, t13, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t14 = machine_edx;
+    (BlueMagicSetListMenu_open_list(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))), t13, 0xfffffc19u, 0xfffffc19u, 0x81u, 0u, 0u, t13, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (*out_edx);
     *out_edx = t14;
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1037f220u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1037f220u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t15 = machine_edx;
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1037f20cu, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1037f20cu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1037f220u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1037f220u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t15 = (*out_edx);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1037f20cu, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1037f20cu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return;
 L_101df069: ;
     if ((uint8_t)ecx != 0x10u) goto L_101df124;
@@ -89,8 +87,8 @@ L_101df069: ;
     *out_edx = t1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t2 = NetCellFont_GetTableByteForTens(t1);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st8(self + (95), (uint8_t)((uint8_t)t2));
     ecx = t3;
     edx = t4;
@@ -98,7 +96,7 @@ L_101df069: ;
     goto L_101df08d;
 L_101df117: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x57u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x57u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x57u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x57u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
 L_101df124: ;
     return;
 }

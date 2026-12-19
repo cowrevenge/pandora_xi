@@ -2,71 +2,71 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 99.8% native, 10.5% judged gold on the 32-bit judge (2,252 gold of 8,650 judged there), pass rate 26.0% (gold / judged). 2,194 of that gold survived the sabotage control on that judge.
+## Pandora XI: 100.0% native, 11.1% judged gold on the 32-bit judge (2,387 gold of 8,659 judged there), pass rate 27.6% (gold / judged). 2,323 of that gold survived the sabotage control on that judge.
 
-Measured at commit 1af8d5715, 2026-12-18 15:46 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit 55bfc25b2, 2026-12-19 11:51 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (32,234 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
+x64 DLL: LINKED (32,330 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
 
 ```
-native   ####################  99.8%  21,457 / 21,505 functions
-judged   ##..................  10.5%  2,252 / 21,505  (32-bit judge; 8,650 rows judged there)
+native   #################### 100.0%  21,497 / 21,505 functions
+judged   ##..................  11.1%  2,387 / 21,505  (32-bit judge; 8,659 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 21,457 | 99.8% |
-| of which judged gold (x64 backlog store) | 4,854 | 22.6% |
-| compiled x64, not judged yet | 16,651 | 77.4% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 21,497 | 100.0% |
+| of which judged gold (x64 backlog store) | 4,858 | 22.6% |
+| compiled x64, not judged yet | 16,647 | 77.4% |
 | judged, failed (vendor lift is the reference) | 7,564 | 35.2% |
-| still vendor lift, not native yet | 48 | 0.2% |
+| still vendor lift, not native yet | 8 | 0.0% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 | | |
 | :-- | --: |
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 2,252 |
-| of those, survived the sabotage control on THAT judge | 2,194 |
-| rows judged on the 32-bit judge so far | 8,650 |
-| gold rows re-proved against the bytes on disk this run | 2,188 of 2,252 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 2,387 |
+| of those, survived the sabotage control on THAT judge | 2,323 |
+| rows judged on the 32-bit judge so far | 8,659 |
+| gold rows re-proved against the bytes on disk this run | 1,976 of 2,387 |
 | machine-model tier (guess until the 32-bit judge says gold) | 270 |
 |   pnxm_ externs the x64 link leaves unresolved | pnxm_rt_call_indirect, pnxm_rt_cpuid |
-| gold rows still current against the code they LINKED | 2,223 of 2,252 (29 re-ask pending) |
+| gold rows still current against the code they LINKED | 2,282 of 2,387 (105 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
-| raw call (a unit that still calls a constant address is not native) | 4,775 |
+| raw call (a unit that still calls a constant address is not native) | 2,845 |
 | not converted (no unit on disk) | 0 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 8,650 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,287 units   2,055 gold   3,135 judged there   65.6%
-  makes calls to another unit by name         8,988 units      79 gold   3,351 judged there    2.4%
-  calls through a raw address                 4,775 units       0 gold   1,601 judged there    0.0%
-  has pnx_frame                               9,920 units      36 gold   3,489 judged there    1.0%
-  x87                                         1,789 units     106 gold     819 judged there   12.9%
+unit texts on disk this run; gold and judged are the 32-bit judge, 8,659 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   6,288 units   2,183 gold   3,142 judged there   69.5%
+  makes calls to another unit by name        10,922 units      80 gold   3,961 judged there    2.0%
+  calls through a raw address                 2,845 units       0 gold     994 judged there    0.0%
+  has pnx_frame                               9,900 units      35 gold   3,480 judged there    1.0%
+  x87                                         1,791 units     111 gold     820 judged there   13.5%
 
-Raw-address call sites left: 11,145 (in 4,775 units, 2,905 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
-Fixed-offset accesses left: 43,198 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,397 units) - counted this run
+Raw-address call sites left: 7,007 (in 2,845 units, 1,543 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
+Fixed-offset accesses left: 43,872 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 8,544 units) - counted this run
 Classes offset-free / total: 0 / 514
 
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 48 still guest-shaped and listed) | 21,505 |
+| Units on disk (generated, incl. 8 still guest-shaped and listed) | 21,505 |
 | Registry entries (what nativeize shipped) | 21,505 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,370 |
 | Unknown fields | 1,193 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 461,705 |
+| HAZARDS.csv rows | 525,335 |
 
-Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
+Biggest blockers (top 6, units each, from native_refusals.csv): guest call: bridge target not native yet 72 | guest plumbing left after rewrite 62 | esp used beyond a push or a slot 44 | no cow_fn_<e>(Guest*) body 17 | callee 0x102f7710 reads/writes machine registers 8 | callee 0x10080dc0 not native yet (cow_cdecl) 5
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 240 (recorded at 5dc622b55; this board at 1af8d5715) | class: pass 240: the seam stub (PNX_STUB_SEAM222) is NOT machinery-broken - my first ON-arm run returned no_adapter/link_error because it shared the prover scratch with the live drain, and with a private scratch 10043e40 reaches the real verdict pass 222 recorded (fail, callee-saved register, blocks=3/3, clean=0). Walled with a named reopen condition instead of shipped, because turning it on still takes three proven-gold rows to fail. | group taken: the reference-stub seam gate (the three rows pass 222 cost gold). Also measured, no rule needed: 42 of the machine tier 45 nocompile rows have MOVED fingerprints and 0 have the same one, so pass 239 fixes are sufficient there and the stale pool will re-ask them. | rule changed: none shipped (a rule that gains 0 is not shipped; a switch that costs 3 gold is not flipped). Evidence instruments added: build/seam3_240.py (two-arm re-judge, private scratch), seamwhat240.py (the switch does not change the shim text at all), seamstub240.py (the generated stub and its symbols), whocalls240.py (cow_thiscall_cdecl is static inline in layout/cow_call.h - my missing-symbol reading scanned the wrong file set), seamwhy240.py (the prover log per arm), machnc240.py (stale-ness of the machine nocompile bucket). | +270 native, +100 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 6 (level-2 headings)
+Last pass: pass 241 (recorded at ec44d8b1e; this board at 55bfc25b2) | class: pass 241: machine tier fault cell (63 rows) - the import-thunk theory is REFUTED with numbers. build/machtgt241.py classifies every call target of every machine row whose first mismatch is fault, read from generated/FFXiMain.unpacked.dll: 2 of 63 call an import thunk, 33 all-code, 10 with no call target in the text. Also shipped a board honesty fix: tools/status.py read m[last][sha] for the recorded-at provenance while every recorder writes commit, so the line named an older commit than the board describes. | group taken: machine tier (270 rows), biggest failed cell = fault 63; its smallest unit 1011df80 (1,494 B, blocks=10/10) faults on side B at @00000000 while side A completes (COWDIFF FAIL first at state 48 (fault) 0/-1073741819, esp=0fbc37d4/0fbc37a0). One attempt spent on the cell; the call helpers are faithful ports of layout/cow_call.h, so the next attempt must trace side B to the faulting instruction, not guess at the target. | rule changed: none shipped for the cell (a guess touching 145 rows is the expensive kind). tools/status.py provenance fix via build/patch_boardsha241.py (commit preferred, sha fallback). Instruments: build/machfail241.py (cells by first mismatch + sizes), build/machtgt241.py (guest byte classifier with a known-answer control: 0x100014a0 must map and be non-zero; PE32 vs PE32+ ImageBase offsets; RVA vs absolute), build/machone241.py (one row: unit text, verdict, prover log). | +270 native, +100 gold, x64 errors 0 -> 0  |  groups in notes/WALL.md: 6 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

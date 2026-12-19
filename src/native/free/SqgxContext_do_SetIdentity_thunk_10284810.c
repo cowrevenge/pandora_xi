@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_do_SetIdentity_thunk_10284810.h"
 
-void SqgxContext_do_SetIdentity_thunk(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqgxContext_do_SetIdentity_thunk(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,12 +19,12 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = in_edx;
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027eb10u)(t1);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     t4 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x1c8u;
     *out_ecx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027eb10u)(t4);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     t7 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x2ecu;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t))(uintptr_t)0x1027eb10u)(t7);

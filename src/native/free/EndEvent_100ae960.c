@@ -7,13 +7,10 @@
 #include "XiEvent_ResetActersAndGlobals_100ae3f0.h"
 #include "send_0x05B_eventend_b_100a0660.h"
 
-void EndEvent(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void EndEvent(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -45,9 +42,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = send_0x05B_eventend_b(ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = send_0x05B_eventend_b((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 1u)
     {
         eax = t1;
@@ -63,9 +60,9 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t4 = (XiEvent_ResetActersAndGlobals(0u, eax, 0u, ecx, 0u, edx, 0u, 0u, 0u, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = (XiEvent_ResetActersAndGlobals(0u, eax, 0u, ecx, 0u, edx, 0u, 0u, 0u, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         eax = t4;
         ecx = t5;
         edx = t6;
@@ -75,13 +72,13 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9b0u)(t7);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     t10 = (XI_GLOBAL(uint32_t, 0x106671b8u));
-    t11 = (KaListBox_EnableDraw(XI_CAST(unsigned char *, t10), t9, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t12 = in_ecx;
-    t13 = machine_edx;
-    t14 = (XiActor_fn_100852d0(0u, machine_eax, t13, 0u, machine_eax, t13, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t15 = machine_edx;
+    t11 = (KaListBox_EnableDraw(XI_CAST(unsigned char *, t10), t9, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
+    t14 = (XiActor_fn_100852d0(0u, (*out_eax), t13, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t15 = (*out_edx);
     t16 = (XI_GLOBAL(uint32_t, 0x10621944u));
     XI_GLOBAL(uint8_t, 0x1065cb20u) = (uint8_t)(0u);
 ;
@@ -91,7 +88,7 @@ uint32_t eax;
     edx = t15;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    CodeOPENPASSWIN_do_ZeroDwords(XI_CAST(unsigned char *, ecx), 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
+    CodeOPENPASSWIN_do_ZeroDwords(XI_CAST(unsigned char *, ecx), 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_100ae9ab: ;
     return;

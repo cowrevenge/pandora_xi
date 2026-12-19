@@ -4,10 +4,9 @@
 #include "exception_dtor_10327511.h"
 #include "std_string_Tidy_10255380.h"
 
-void std_out_of_range_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_edx)
+void std_out_of_range_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -31,10 +30,10 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-24)));
-    t2 = (uint32_t)(uintptr_t)((std_string_Tidy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 1u, 0x103270f0u, machine_edx), 0u));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((std_string_Tidy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 1u, 0x103270f0u, (*out_edx)), 0u));
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
-    exception_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    exception_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t4));
     return;

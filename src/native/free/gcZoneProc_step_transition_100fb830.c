@@ -4,13 +4,12 @@
 #include "StepCalc_100fba40.h"
 #include "advance_touch_globals_indirect_a_wrapper_100f91c0.h"
 #include "gcZoneCreate_100fb920.h"
+#include "gcZoneProc_step_transition_inner_step_10103700.h"
 #include "send_0x011_zone_transition_100fbb40.h"
 
-uint32_t gcZoneProc_step_transition(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcZoneProc_step_transition(uint32_t in_eax, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -53,7 +52,7 @@ uint32_t eax;
     if (xi_ld8(XI_PTR(unsigned char *, esi) + (13)) != 0u) goto L_100fb912;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (send_0x011_zone_transition(XI_CAST(uint32_t *, esi), eax, ecx, edx, &pnx_callee_eax), 0u);
+    t2 = (send_0x011_zone_transition(XI_CAST(uint32_t *, esi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t2 & 0xffffff00u) | 1u;
 L_100fb86a: ;
     t3 = xi_ld8(XI_PTR(unsigned char *, esi) + (246841));
@@ -63,8 +62,8 @@ L_100fb86a: ;
         xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10103700u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)));
-        t11 = in_ecx;
+        gcZoneProc_step_transition_inner_step((uint32_t)(uintptr_t)(pnx_sp0 + (4)), (uint32_t)0);
+        t11 = (*out_ecx);
         t12 = arg_0x4;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t12));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x10361e0cu));
@@ -78,9 +77,9 @@ L_100fb86a: ;
         *out_ecx = t14;
         *out_edx = esi + 0x30c0u;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t15 = StepCalc(t14, esi + 0x3c394u, esi + 0x30c0u, t13, esi + 0x3c3a4u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t16 = in_ecx;
-        t17 = in_edx;
+        t15 = StepCalc(t14, esi + 0x3c394u, esi + 0x30c0u, t13, esi + 0x3c3a4u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t16 = (*out_ecx);
+        t17 = (*out_edx);
         eax = t15;
         ecx = t16;
         edx = t17;
@@ -89,7 +88,7 @@ L_100fb86a: ;
     {
         xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103700u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+        t4 = gcZoneProc_step_transition_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)0);
         t5 = arg_0x4;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t5));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x10361e0cu));
@@ -103,9 +102,9 @@ L_100fb86a: ;
         *out_ecx = esi + 0x30c0u;
         *out_edx = esi + 0x3c394u;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t8 = gcZoneCreate(t7, esi + 0x3c394u, esi + 0x30c0u, t6, esi + 0x3c3a4u, 0x10361e0cu, t5, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t9 = in_ecx;
-        t10 = in_edx;
+        t8 = gcZoneCreate(t7, esi + 0x3c394u, esi + 0x30c0u, t6, esi + 0x3c3a4u, 0x10361e0cu, t5, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t9 = (*out_ecx);
+        t10 = (*out_edx);
         eax = t8;
         ecx = t9;
         edx = t10;
@@ -117,7 +116,7 @@ L_100fb86a: ;
             xi_st8(XI_PTR(unsigned char *, esi) + (12), (uint8_t)(2u));
             xi_st32(pnx_sp0 + (-8), (uint32_t)(esi + 0x41a8u));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-            t18 = (advance_touch_globals_indirect_a_wrapper(esi + 0x41a8u, eax, ecx, edx, &pnx_callee_eax), 0u);
+            t18 = (advance_touch_globals_indirect_a_wrapper(esi + 0x41a8u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t18;
         }
     }

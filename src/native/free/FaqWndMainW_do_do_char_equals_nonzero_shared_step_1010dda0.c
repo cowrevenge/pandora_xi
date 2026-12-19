@@ -3,7 +3,7 @@
 #include "FaqWndMainW_do_do_char_equals_nonzero_shared_step_1010dda0.h"
 #include "FaqWndMainW_do_char_equals_nonzero_shared_step_1010dcc0.h"
 
-void FaqWndMainW_do_do_char_equals_nonzero_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void FaqWndMainW_do_do_char_equals_nonzero_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -139,7 +139,7 @@ L_1010de39: ;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-40)));
     t1 = (uint32_t)(uintptr_t)(FaqWndMainW_do_char_equals_nonzero_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-    t2 = in_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 }

@@ -4,7 +4,7 @@
 #include "CD3DXCodec_dtor_102e1799.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t saved_edx, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_edx, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,7 +12,7 @@ uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t 
 /* 102e57db: mov esi, ecx */
     /* The original keeps ecx unchanged here, and the first call is a fastcall-style
        thunk with the object pointer in ecx.  edx is whatever the caller left there. */
-    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, in_edx), 0u);
+    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* 102e57e2: test byte ptr [esp + 8], 1
        After the initial push esi, [esp + 8] is the first stack argument. */
@@ -36,12 +36,12 @@ uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t 
     /* edx is whatever the last executed call left there.  If no second call was
        taken, that is the result of the first thunk; otherwise it is the result of
        FUN_10311bf0.  If neither call modified edx, preserve the entry value. */
-    if (in_edx == saved_edx && in_edx == 0u)
+    if ((*out_edx) == saved_edx && (*out_edx) == 0u)
     {
         /* No reliable way to distinguish "callee wrote zero" from "callee did not
-           write edx" without callee semantics.  The helpers update in_edx when the
+           write edx" without callee semantics.  The helpers update (*out_edx) when the
            callee writes it, so this branch is only a conservative fallback for the
-           case where the guest model left in_edx untouched. */
+           case where the guest model left (*out_edx) untouched. */
         *out_edx = saved_edx;
     }
 

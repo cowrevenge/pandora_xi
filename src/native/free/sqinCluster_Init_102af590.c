@@ -4,7 +4,7 @@
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 #include "SqdfShape_InitCallbacks_102af190.h"
 
-void sqinCluster_Init(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void sqinCluster_Init(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,8 +20,8 @@ uint32_t t1;
     *out_eax = arg1 + 0x1cu;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102af190u)(arg1 + 0x1cu);
-    t2 = machine_edx;
+    t1 = (SqdfShape_InitCallbacks(arg1 + 0x1cu, arg1 + 0x1cu), 0u);
+    t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (88), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     (SqMatrixConnect_SetIdentity(arg1 + 0x5cu, 0u, 0u, 0u), 0u);

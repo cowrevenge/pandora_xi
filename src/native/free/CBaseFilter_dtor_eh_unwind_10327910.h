@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBaseFilter_dtor_eh_unwind(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void CBaseFilter_dtor_eh_unwind(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_102614c0_10327910(uint32_t a0);

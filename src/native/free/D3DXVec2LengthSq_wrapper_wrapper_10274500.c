@@ -3,7 +3,7 @@
 #include "D3DXVec2LengthSq_wrapper_wrapper_10274500.h"
 #include "D3DXVec2LengthSq_wrapper_10274480.h"
 
-void D3DXVec2LengthSq_wrapper_wrapper(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void D3DXVec2LengthSq_wrapper_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
 double d4;
     double d5;
@@ -20,8 +20,8 @@ double d4;
     *out_ecx = arg1;
     *out_edx = in_edx;
     t1 = D3DXVec2LengthSq_wrapper(arg1, pnx_st, pnx_top, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     if (d4 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {

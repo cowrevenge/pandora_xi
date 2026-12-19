@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig__findConfigSubject_10193b40.h"
 
-void FsConfig__findConfigSubject(uint32_t pnx_entry, unsigned char *self, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
+void FsConfig__findConfigSubject(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,8 +12,8 @@ uint32_t ecx;
     ;
     switch (pnx_entry)
     {
-    case 0x10193b50u: ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b50;
-    case 0x10193b5du: ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b5d;
+    case 0x10193b50u: ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b50;
+    case 0x10193b5du: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b5d;
     default: break;
     }
 E_10193b40:

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CDx_virtual_call_small_10009680.h"
 
-uint32_t CDx_virtual_call_small(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CDx_virtual_call_small(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +25,7 @@ uint32_t t1;
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (144))))(t4, t5, 0u, 0u, t4, t3, t2, t1);
-    t8 = in_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     return t7;
     return 0u;

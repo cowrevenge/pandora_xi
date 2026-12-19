@@ -3,7 +3,7 @@
 #include "KO_wraps_ResetDbgBoxList_101718e0.h"
 #include "ZoneMap_ResetDbgBoxList_10174770.h"
 
-void KO_wraps_ResetDbgBoxList(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void KO_wraps_ResetDbgBoxList(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

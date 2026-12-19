@@ -3,7 +3,7 @@
 #include "XiEvent_do_shared_step_100e9920.h"
 #include "RecvGroupAttr_shared_step_100e9a70.h"
 
-uint32_t XiEvent_do_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiEvent_do_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -64,7 +64,7 @@ uint32_t eax;
     *out_edx = (t5 & 0xffffff00u) | t6;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t9 = RecvGroupAttr_shared_step(0u, eax, 0u, 0u, edi, esi);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return (t9 & 0xffffff00u) | 1u;
 L_100e99a4: ;

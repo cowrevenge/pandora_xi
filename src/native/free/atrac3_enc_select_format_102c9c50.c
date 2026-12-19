@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c9c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_select_format_102c9c50.h"
+#include "atrac3_enc_state_alloc_init_102ca3b0.h"
 
 uint32_t atrac3_enc_select_format(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -69,7 +76,7 @@ L_102c9c9c: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, 0x103437d0u + eax * 4u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-32)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ca3b0u)(2u, t7, 0xac44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), edx);
+    t9 = atrac3_enc_state_alloc_init(0u, 2u, t7, 0xac44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), edx, in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
     if (t9 != 0u)
     {
         ebx = 0u;

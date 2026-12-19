@@ -7,13 +7,11 @@
 #include "Processor_InitIdentityMatrices_1006ef70.h"
 #include "VectorCtorIterator_CallForEachElement_10001070.h"
 
-void CMoProcessor_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMoProcessor_ctor(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,8 +42,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(void))(uintptr_t)0x1006cce0u)();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x1047cf78u)) == 0u)
     {
         eax = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047cf78u));
@@ -60,9 +58,9 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = Mem_AllocDefault(0xbb0u, edx, edx, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = Mem_AllocDefault(0xbb0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -74,13 +72,13 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c434u));
     *out_eax = esi + 0x810u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (VectorCtorIterator_CallForEachElement(0u, esi + 0x810u, 0x40u, 4u, 0x1006cc30u, in_eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t8 = machine_edx;
+    t7 = (VectorCtorIterator_CallForEachElement(0u, esi + 0x810u, 0x40u, 4u, 0x1006cc30u, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t8 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c368u));
-    t9 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, t7, t8, t8, &pnx_callee_edx), 0u);
-    t10 = machine_edx;
+    t9 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, t7, t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c298u));
-    t11 = (Processor_InitIdentityMatrices(XI_CAST(unsigned char *, esi), 0u, t9, t10, t10, &pnx_callee_edx), 0u);
+    t11 = (Processor_InitIdentityMatrices(XI_CAST(unsigned char *, esi), 0u, t9, t10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint32_t, 0x1047cf7cu) = (uint32_t)(esi);
 ;
     return;
@@ -94,8 +92,8 @@ L_1006cbb3: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = Mem_AllocDefault(0xbb0u, edx, edx, &pnx_callee_edx);
-    t13 = machine_edx;
+    t12 = Mem_AllocDefault(0xbb0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_edx);
     if (t12 == 0u)
     {
         eax = t12;
@@ -106,10 +104,10 @@ L_1006cbb3: ;
     esi = t12;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c368u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, eax, edx, edx, &pnx_callee_edx), 0u);
-    t15 = machine_edx;
+    t14 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c1c8u));
-    t16 = (ProcessorInit_InitMatrices(XI_CAST(unsigned char *, esi), 0u, t14, t15, t15, &pnx_callee_edx), 0u);
+    t16 = (ProcessorInit_InitMatrices(XI_CAST(unsigned char *, esi), 0u, t14, t15, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint32_t, 0x1047cf7cu) = (uint32_t)(esi);
 ;
     return;
@@ -117,8 +115,8 @@ L_1006cbf1: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = Mem_AllocDefault(0xaa0u, edx, edx, &pnx_callee_edx);
-    t18 = machine_edx;
+    t17 = Mem_AllocDefault(0xaa0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t18 = (*out_edx);
     if (t17 == 0u)
     {
         eax = t17;
@@ -129,7 +127,7 @@ L_1006cbf1: ;
     esi = t17;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c368u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, eax, edx, edx, &pnx_callee_edx), 0u);
+    t19 = (CMoProcessor_InitRotationMatrices(XI_CAST(unsigned char *, esi), 0u, eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint32_t, 0x1047cf7cu) = (uint32_t)(esi);
 ;
     return;

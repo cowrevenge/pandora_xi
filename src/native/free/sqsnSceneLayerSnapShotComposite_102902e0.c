@@ -10,8 +10,6 @@ void sqsnSceneLayerSnapShotComposite(uint32_t arg1, uint32_t arg2, uint32_t in_e
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[344];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 304;
@@ -75,6 +73,6 @@ L_10290408: ;
     xi_stf32(pnx_sp0 + (-268), (float)((float)(double)(float)(double)(int32_t)t3));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-276), xi_ld32(pnx_sp0 + (-264)));
-    (SqgxTextureImage_CompositeBlendPasses(0u, XI_CAST(unsigned char *, t3), cow_f2bits((double)(float)(double)(int32_t)t3), ecx, in_edi, in_edx, in_esi, in_edi, in_edx, in_esi, t3, cow_f2bits((double)(float)(double)(int32_t)t3), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (SqgxTextureImage_CompositeBlendPasses(0u, XI_CAST(unsigned char *, t3), cow_f2bits((double)(float)(double)(int32_t)t3), in_edx, in_esi, in_edi, in_esi, t3, cow_f2bits((double)(float)(double)(int32_t)t3), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 }

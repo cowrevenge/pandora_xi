@@ -4,7 +4,7 @@
 #include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "YkWndItem_GetCurData_101f1120.h"
 
-void YkWndItem_remember_cursor_container(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndItem_remember_cursor_container(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

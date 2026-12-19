@@ -3,12 +3,13 @@
 #include "ntTcpDLLRequestResetError_10115820.h"
 #include "ntTcpDLLRequestResetError_step_nt_queue_push_1026d035.h"
 
-void ntTcpDLLRequestResetError(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void ntTcpDLLRequestResetError(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
@@ -23,7 +24,7 @@ void ntTcpDLLRequestResetError(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
         *out_eax = (uint32_t)(0); return;
       }
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (192760)) == 6) {
-        (ntTcpDLLRequestResetError_step_nt_queue_push(param_1 + 0x2f0d4, 0u, in_ecx, in_edx, in_edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+        (ntTcpDLLRequestResetError_step_nt_queue_push(param_1 + 0x2f0d4, 0u, (*out_edx), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
       }
       xi_st32(XI_PTR(unsigned char *, iVar1) + (316), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (324008), (uint32_t)(9));

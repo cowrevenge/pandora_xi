@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_do_malloc_10253740.h"
+#include "XiPng_wraps_free_10253820.h"
 
-uint32_t png_do_malloc(uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t png_do_malloc(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +34,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312fd6u)(eax * 3u, in_edi, in_esi);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(t1));
     if (t1 == 0u) goto L_10253819;
     eax = t1;
@@ -59,13 +61,13 @@ L_10253784: ;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312fd6u)(t5 * 4u, in_edi, in_esi);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t10));
     *out_edx = t11;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312fd6u)(t12, t5 * 4u, in_edi);
-    t14 = machine_edx;
+    t14 = (*out_edx);
     t15 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(t13));
     if (t15 == 0u)
@@ -120,7 +122,7 @@ L_10253807: ;
     return 1u;
 L_10253810: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10253820u)(arg1, in_edi, in_esi);
+    (XiPng_wraps_free(XI_CAST(unsigned char *, ecx), arg1, 0u, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_10253819: ;
     return 0u;
     return eax;

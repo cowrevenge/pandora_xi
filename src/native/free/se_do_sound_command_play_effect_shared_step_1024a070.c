@@ -4,9 +4,8 @@
 #include "sound_command_play_effect_shared_step_1024a740.h"
 #include "sound_command_set_listener_a_step_se_open_wave_file_shared_step_a_10249d30.h"
 
-void se_do_sound_command_play_effect_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void se_do_sound_command_play_effect_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,8 +38,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))((uint32_t)(uintptr_t)(self), 0x106690ccu);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (arg2 != 0u)
     {
         eax = arg2;
@@ -62,11 +61,11 @@ L_1024a093: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t4 = (sound_command_play_effect_shared_step(0u, t3), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         *out_edx = t6;
         t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10249d60u)(esi, 0u, t3);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }
@@ -81,16 +80,16 @@ L_1024a093: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(ecx, 0x106690ccu);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return;
 L_1024a0cc: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg1, &pnx_callee_edx);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t11 = sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg1, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if (t11 == 0u)
     {
         eax = t11;
@@ -108,13 +107,13 @@ L_1024a0cc: ;
         *out_edx = t14;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t15 = (sound_command_play_effect_shared_step(0u, t14), 0u);
-        t16 = in_ecx;
-        t17 = machine_edx;
+        t16 = (*out_ecx);
+        t17 = (*out_edx);
         *out_ecx = t16;
         *out_edx = t17;
         t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10249d60u)(esi, 0u, t14);
-        t19 = in_ecx;
-        t20 = machine_edx;
+        t19 = (*out_ecx);
+        t20 = (*out_edx);
         eax = t18;
         ecx = t19;
         edx = t20;
@@ -124,7 +123,7 @@ L_1024a0ef: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(ecx, 0x106690ccu);
-    t22 = machine_edx;
+    t22 = (*out_edx);
     *out_edx = t22;
     return;
 }

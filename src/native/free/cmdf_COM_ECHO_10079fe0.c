@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10079fe0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_ECHO_10079fe0.h"
+#include "ChatLog_AddMessage_10127c00.h"
 
-uint32_t cmdf_COM_ECHO(unsigned char *self, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t cmdf_COM_ECHO(unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -31,8 +38,8 @@ uint32_t eax;
         xi_st8(pnx_sp0 + (-4), (uint8_t)(0xceu));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, 1u, 0u);
-        t2 = machine_edx;
+        ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t1), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, 1u, 0u, in_af, in_cf, in_df, eax, in_ebp, in_ebx, t1, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = (*out_edx);
         edx = t2;
     }
     *out_edx = edx;

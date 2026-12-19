@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void rect_clear_on_static_object_e(uint32_t in_eax, uint32_t in_edx);
+void rect_clear_on_static_object_e(uint32_t in_eax, uint32_t *out_edx);
 extern void pnx_tail_10257880_10152900(uint32_t a0);

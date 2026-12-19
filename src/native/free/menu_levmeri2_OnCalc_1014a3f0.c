@@ -6,10 +6,9 @@
 #include "StatusMeritPointsMenuSubA_do_GetCurPos_1014a3a0.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
-void menu_levmeri2_OnCalc(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_levmeri2_OnCalc(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +26,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((StatusMeritPointsMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((StatusMeritPointsMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     if ((uint8_t)arg1 == 0u)
     {
         eax = (t1 & 0xffffff00u) | (uint8_t)arg1;
@@ -46,7 +45,7 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             t8 = (YkWindows_InitFields1CTo3C(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106636a0u)))), 0u);
-            t9 = machine_edx;
+            t9 = (*out_edx);
             eax = t8;
             edx = t9;
         }
@@ -56,11 +55,11 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = (MeritConfirmMenuSubA_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), esi, &pnx_callee_edx), 0u);
-            t5 = machine_edx;
+            t4 = (MeritConfirmMenuSubA_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), esi, 0u, 0u, esi, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (*out_edx);
             *out_edx = t5;
-            (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t4, &pnx_callee_edx), 0u);
-            t6 = machine_edx;
+            (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (*out_edx);
             t7 = (XI_GLOBAL(uint32_t, 0x106636a0u));
             xi_st32(XI_PTR(unsigned char *, t7) + (48), (uint32_t)(0x1014a610u));
             xi_st32(XI_PTR(unsigned char *, t7) + (56), (uint32_t)(esi));

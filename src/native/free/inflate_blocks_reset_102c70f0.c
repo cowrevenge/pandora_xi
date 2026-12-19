@@ -3,7 +3,7 @@
 #include "inflate_blocks_reset_102c70f0.h"
 #include "inflate_codes_free_102c9315.h"
 
-void inflate_blocks_reset(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void inflate_blocks_reset(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,7 +49,7 @@ L_102c7116: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (36))))(ecx, t3, t2);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     eax = t4;
     ecx = t2;
     edx = t5;
@@ -59,7 +59,7 @@ L_102c7121: ;
         t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
         (inflate_codes_free(0u, XI_CAST(unsigned char *, ecx), t6, arg2), 0u);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         ecx = arg2;
         edx = t7;
     }

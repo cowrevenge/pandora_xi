@@ -4,7 +4,7 @@
 #include "CheckUse_i_shared_step_a_100fcbc0.h"
 #include "menu_statpup_OnDrawCalc_shared_step_10207960.h"
 
-uint32_t YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_shared_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_shared_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,8 +23,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = menu_statpup_OnDrawCalc_shared_step(t1);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     t5 = (t3 & 0xffffff00u) | xi_ld8(self + (28));
     t6 = CheckUse_i_shared_step_a(t5, 0x1200u, t2, eax);
     return (uint8_t)t6;

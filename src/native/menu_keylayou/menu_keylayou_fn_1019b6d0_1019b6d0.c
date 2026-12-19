@@ -8,11 +8,10 @@
 #include "KeyLayoutMenu_draw_buttons_step_GetButtonStatus_1019b830.h"
 #include "menu_keylayou_fn_1019b800_1019b800.h"
 
-void menu_keylayou_fn_1019b6d0(struct menu_keylayou *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void menu_keylayou_fn_1019b6d0(struct menu_keylayou *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -64,8 +63,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
         t1 = (CTkMenuMng_CTkMenuMng_set_FrameRes(XI_CAST(uint32_t *, 0x10621838u), 0xffffffffu), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         eax = t1;
         ecx = (t2 & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x106218b8u));
         edx = t3;
@@ -88,8 +87,8 @@ L_1019b717: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
         t4 = (CTkMenuMng_CTkMenuMng_set_member_for_KeyLayoutMenu_draw_buttons(XI_CAST(uint32_t *, 0x10621838u), 0xffffffffu), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         eax = (t4 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x106218edu));
         ecx = t5;
         edx = t6;
@@ -106,8 +105,8 @@ L_1019b72d: ;
 ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t7 = (FsConfig_setConfigValue(0x9du, 1u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-        t8 = machine_edx;
+        t7 = (FsConfig_setConfigValue(0x9du, 1u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
         ebx = in_ebx & 0xffffff00u;
@@ -125,18 +124,18 @@ L_1019b72d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t9 = (CTkMenuMng_CTkMenuMng_set_FrameRes(XI_CAST(uint32_t *, 0x10621838u), ebp), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     t11 = (CTkMenuMng_CTkMenuMng_set_member_for_KeyLayoutMenu_draw_buttons(XI_CAST(uint32_t *, 0x10621838u), edi), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     if ((uint8_t)ebx == 0u)
     {
         eax = t11;
         edx = t12;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        (KeyLayoutMenu_draw_buttons_step_GetButtonStatus(XI_PTRP(unsigned char *, self), 0xcu, edx, edx, &pnx_callee_edx), 0u);
-        t14 = machine_edx;
+        (KeyLayoutMenu_draw_buttons_step_GetButtonStatus(XI_PTRP(unsigned char *, self), 0xcu, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (*out_edx);
         edx = t14;
     }
     else
@@ -145,8 +144,8 @@ L_1019b72d: ;
         edx = t12;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        (menu_keylayou_fn_1019b800(XI_PTRP(uint32_t *, self), 0xcu, eax, (uint32_t)(uintptr_t)(self), edx), 0u);
-        t13 = machine_edx;
+        (menu_keylayou_fn_1019b800(XI_PTRP(uint32_t *, self), 0xcu, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (*out_edx);
         edx = t13;
     }
     t15 = (self->field_0x38);
@@ -154,8 +153,8 @@ L_1019b72d: ;
     *out_eax = t15;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t16 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t15, 0xcu, 0xdu, eax, edi, edx, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t17 = machine_edx;
+    t16 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t15, 0xcu, 0xdu, eax, ebp, ebx, edi, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_edx);
     if (loc_4 >> 0x18u == 0u)
     {
         eax = (t16 & 0xffffff00u) | loc_4 >> 0x18u;
@@ -167,14 +166,14 @@ L_1019b72d: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t18 = (menu_keylayou_fn_1019b800(XI_PTRP(uint32_t *, self), 0xeu, eax, (uint32_t)(uintptr_t)(self), edx), 0u);
-    t19 = machine_edx;
+    t18 = (menu_keylayou_fn_1019b800(XI_PTRP(uint32_t *, self), 0xeu, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (*out_edx);
     *out_edx = t19;
-    t20 = (menu_keylayou_fn_1019b800(XI_PTRP(uint32_t *, self), 0xfu, eax, (uint32_t)(uintptr_t)(self), edx), 0u);
-    t21 = machine_edx;
+    t20 = (menu_keylayou_fn_1019b800(XI_PTRP(uint32_t *, self), 0xfu, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (*out_edx);
     t22 = (self->field_0x3c);
     *out_ebx = ebx;
-    (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t22, 0xeu, 0xfu, eax, edi, edx, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t22, 0xeu, 0xfu, eax, ebp, ebx, edi, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = in_ebx;
     return;
 L_1019b782: ;
@@ -185,9 +184,9 @@ L_1019b7cc: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t23 = (KeyLayoutMenu_draw_buttons_step_GetButtonStatus(XI_PTRP(unsigned char *, self), 0xeu, edx, edx, &pnx_callee_edx), 0u);
-    t24 = machine_edx;
-    (KeyLayoutMenu_draw_buttons_step_GetButtonStatus(XI_PTRP(unsigned char *, self), 0xfu, edx, edx, &pnx_callee_edx), 0u);
+    t23 = (KeyLayoutMenu_draw_buttons_step_GetButtonStatus(XI_PTRP(unsigned char *, self), 0xeu, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (*out_edx);
+    (KeyLayoutMenu_draw_buttons_step_GetButtonStatus(XI_PTRP(unsigned char *, self), 0xfu, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = in_ebx;
     return;
 }

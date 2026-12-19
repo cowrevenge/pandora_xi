@@ -7,6 +7,8 @@
 void CTkItemInfo_draw_rows_step_mojishadow(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -71,7 +73,7 @@ L_1013d3ce: ;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            (mojishadow(edi, t5, eax, t4, 0x80808080u, ecx, edx), 0u);
+            (mojishadow(edi, t5, eax, t4, 0x80808080u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
     }
     return;

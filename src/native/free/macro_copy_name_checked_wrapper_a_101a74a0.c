@@ -4,7 +4,7 @@
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 #include "macro_copy_name_checked_101a73f0.h"
 
-void macro_copy_name_checked_wrapper_a(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi)
+void macro_copy_name_checked_wrapper_a(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];

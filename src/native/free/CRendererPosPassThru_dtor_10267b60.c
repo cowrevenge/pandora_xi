@@ -2,10 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CRendererPosPassThru_dtor_10267b60.h"
 #include "CBaseObject_dtor_10265980.h"
+#include "CUnknown_release_inner_10266b90.h"
 
-void CRendererPosPassThru_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void CRendererPosPassThru_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -30,7 +31,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103292f4u))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x14u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint32_t)(uintptr_t)(self) == 8u)
     {
         edx = t2;
@@ -45,7 +46,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10266b90u)();
+    t3 = (CUnknown_release_inner(eax + 0x10u, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     if (eax == 0u)
     {
@@ -60,7 +61,7 @@ uint32_t eax;
     ecx = esi + 4u;
 L_10267bc2: ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (CBaseObject_dtor(XI_CAST(unsigned char *, ecx), ecx, edx, edx, &pnx_callee_edx), 0u);
+    (CBaseObject_dtor(XI_CAST(unsigned char *, ecx), edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = xi_ld32(pnx_sp0 + (-12));
     t5 = xi_ld32(pnx_sp0 + (-20));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t4));

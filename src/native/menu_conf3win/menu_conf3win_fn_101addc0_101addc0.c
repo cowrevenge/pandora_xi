@@ -2,13 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_conf3win_fn_101addc0_101addc0.h"
 #include "ShapeMng_FindShape_10120450.h"
+#include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
-uint32_t menu_conf3win_fn_101addc0(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_conf3win_fn_101addc0(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,8 +25,8 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10073ba0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0x31u, arg1);
-    t2 = machine_edx;
+    t1 = (YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0x31u, arg1, eax, in_ecx), 0u);
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u) goto L_101addfb;
     eax = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     edx = t2;
@@ -34,7 +34,7 @@ uint32_t eax;
     eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(eax + 0x30u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), eax + 0x30u, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t3 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), eax + 0x30u, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return xi_ld32(XI_PTR(unsigned char *, arg2 * 4u + xi_ld32(XI_PTR(unsigned char *, t3) + (0))));
 L_101addfb: ;
     return 0u;

@@ -1,12 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10321437.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CallCatchBlock_10321437.h"
+#include "CallCatchBlock_restore_state_10321504.h"
 #include "free_getptd_1031a04d_1031a04d.h"
 
-uint32_t CallCatchBlock(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CallCatchBlock(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -48,24 +48,24 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t2));
     *out_eax = t2;
     xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-60)));
-    t3 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     t6 = xi_ld32(XI_PTR(unsigned char *, t3) + (108));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
     *out_eax = t6;
-    t7 = free_getptd_1031a04d(XI_CAST(unsigned char *, t4), 0u, t4, 0u, t5, 0u, t5, &pnx_callee_eax, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = free_getptd_1031a04d(XI_CAST(unsigned char *, t4), 0u, t4, 0u, t5, 0u, t5, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     t10 = xi_ld32(XI_PTR(unsigned char *, t7) + (112));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t10));
     *out_eax = t10;
-    t11 = free_getptd_1031a04d(XI_CAST(unsigned char *, t8), 0u, t8, 0u, t9, 0u, t9, &pnx_callee_eax, &pnx_callee_edx);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t11 = free_getptd_1031a04d(XI_CAST(unsigned char *, t8), 0u, t8, 0u, t9, 0u, t9, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t11) + (108), (uint32_t)(arg1));
-    t14 = free_getptd_1031a04d(XI_CAST(unsigned char *, t12), 0u, t12, 0u, t13, 0u, t13, &pnx_callee_eax, &pnx_callee_edx);
-    t15 = machine_edx;
+    t14 = free_getptd_1031a04d(XI_CAST(unsigned char *, t12), 0u, t12, 0u, t13, 0u, t13, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t14) + (112), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
@@ -78,8 +78,8 @@ uint32_t t1;
     *out_edx = t15;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-52)));
     t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316387u)(arg2, arg4, arg5, arg6, arg7, in_edi, in_esi);
-    t17 = in_ecx;
-    t18 = machine_edx;
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t16));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
@@ -87,7 +87,7 @@ uint32_t t1;
     *out_edi = arg1;
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-    ((uint32_t (*)(void))(uintptr_t)0x10321504u)();
+    (CallCatchBlock_restore_state(0u, XI_CAST(unsigned char *, t17), in_ebp, in_edi, t18, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = xi_ld32(pnx_sp0 + (-20));
     t20 = xi_ld32(pnx_sp0 + (-48));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t19));

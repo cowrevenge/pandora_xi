@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBaseVideoRenderer_CBaseVideoRenderer_inner_query_interface(uint32_t pnx_entry, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4);
+void CBaseVideoRenderer_CBaseVideoRenderer_inner_query_interface(uint32_t pnx_entry, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx);

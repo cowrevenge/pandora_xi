@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet(struct CTkMenuPrimitive *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet(struct CTkMenuPrimitive *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);

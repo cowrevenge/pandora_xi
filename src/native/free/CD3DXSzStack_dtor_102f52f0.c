@@ -3,7 +3,7 @@
 #include "CD3DXSzStack_dtor_102f52f0.h"
 #include "operator_delete_10311bf0.h"
 
-void CD3DXSzStack_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXSzStack_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +39,7 @@ L_102f5300: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             t1 = operator_delete(eax, eax);
-            t2 = machine_edx;
+            t2 = (*out_edx);
             ecx = eax;
             eax = t1;
             edx = t2;

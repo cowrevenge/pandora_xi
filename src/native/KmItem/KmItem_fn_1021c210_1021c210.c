@@ -7,11 +7,10 @@
 #include "FaqHelp_Reset_1021d270.h"
 #include "FaqHelp_SetId_1021d380.h"
 
-uint32_t KmItem_fn_1021c210(struct KmItem *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t KmItem_fn_1021c210(struct KmItem *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -52,8 +51,8 @@ uint32_t eax;
     edi = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), xi_ld16(XI_PTR(unsigned char *, arg1) + (0)), eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edi, edx, in_esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t5 = machine_edx;
+    t4 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), xi_ld16(XI_PTR(unsigned char *, arg1) + (0)), eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edi, edx, in_esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         edx = t5;
@@ -68,8 +67,8 @@ uint32_t eax;
 L_1021c296: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = FaqHelp_AppendEntry(XI_PTRP(unsigned char *, self), arg1, edi, ebx, edi, &pnx_callee_edx);
-    t11 = machine_edx;
+    t10 = FaqHelp_AppendEntry(XI_PTRP(unsigned char *, self), arg1, edi, ebx, edi, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     if (ebx == 0u)
     {
         eax = t10;
@@ -86,8 +85,8 @@ L_1021c2aa: ;
     *out_edx = edx;
     t13 = arg_0x8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t14 = (FaqHelp_SetId(t13 + 0x6cu, t12, edi, eax, edx, &pnx_callee_eax), 0u);
-    t15 = machine_edx;
+    t14 = (FaqHelp_SetId(t13 + 0x6cu, t12, edi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_edx);
     if ((uint8_t)t14 == 1u)
     {
         eax = t14;
@@ -102,8 +101,8 @@ L_1021c2aa: ;
         {
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t16 = FaqHelp_RemoveByKey(XI_PTRP(unsigned char *, self), edi, edi, &pnx_callee_edx);
-            t17 = machine_edx;
+            t16 = FaqHelp_RemoveByKey(XI_PTRP(unsigned char *, self), edi, edi, (uint32_t *)(uintptr_t)(out_edx));
+            t17 = (*out_edx);
             eax = t16;
             edx = t17;
         }
@@ -119,7 +118,7 @@ L_1021c25c: ;
     }
     eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), (uint16_t)eax, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edi, edx, in_esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t6 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), (uint16_t)eax, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edi, edx, in_esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t6 == 0u)
     {
         ebx = t6;
@@ -133,10 +132,10 @@ L_1021c25c: ;
     t7 = arg_0x8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     (FaqHelp_Reset(XI_CAST(uint32_t *, t7 + 0x6cu), &pnx_callee_eax), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
-    FaqHelp_RemoveByKey(XI_PTRP(unsigned char *, self), edi, edi, &pnx_callee_edx);
-    t9 = machine_edx;
+    FaqHelp_RemoveByKey(XI_PTRP(unsigned char *, self), edi, edi, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     edx = t9;
     goto L_1021c296;
     return eax;

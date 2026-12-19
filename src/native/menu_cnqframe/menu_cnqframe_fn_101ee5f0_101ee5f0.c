@@ -11,12 +11,12 @@ uint32_t edx;
         edx = in_edx;
         goto L_101ee60c;
     }
-    if ((int32_t)arg1 >= (int16_t)(self->field_0x74))
+    if ((int32_t)arg1 >= (int16_t)(uintptr_t)(self->field_0x74))
     {
-        edx = (uint32_t)(int16_t)(self->field_0x74);
+        edx = (uint32_t)(int16_t)(uintptr_t)(self->field_0x74);
         goto L_101ee60c;
     }
-    edx = (uint32_t)(int16_t)(self->field_0x74);
+    edx = (uint32_t)(int16_t)(uintptr_t)(self->field_0x74);
     *out_edx = edx;
     return xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + ((uint32_t)(uintptr_t)self->field_0x84)));
 L_101ee60c: ;

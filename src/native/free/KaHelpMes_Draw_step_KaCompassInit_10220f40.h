@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaHelpMes_Draw_step_KaCompassInit(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_eax);
+void KaHelpMes_Draw_step_KaCompassInit(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax);

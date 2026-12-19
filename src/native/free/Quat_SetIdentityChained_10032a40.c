@@ -3,7 +3,7 @@
 #include "Quat_SetIdentityChained_10032a40.h"
 #include "Quat_SetIdentityB_10032a50.h"
 
-void Quat_SetIdentityChained(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void Quat_SetIdentityChained(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

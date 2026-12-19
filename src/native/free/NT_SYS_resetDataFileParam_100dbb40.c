@@ -3,7 +3,7 @@
 #include "NT_SYS_resetDataFileParam_100dbb40.h"
 #include "nt_sys_clear_restart_flags_10017660.h"
 
-void NT_SYS_resetDataFileParam(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void NT_SYS_resetDataFileParam(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

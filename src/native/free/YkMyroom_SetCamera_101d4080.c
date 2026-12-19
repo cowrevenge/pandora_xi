@@ -7,11 +7,10 @@
 #include "YmCameraManager_CloseUp_1001ecb0.h"
 #include "YmCameraManager_YmCameraManager_get_target_distance_1001ee30.h"
 
-void YkMyroom_SetCamera(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkMyroom_SetCamera(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -103,7 +102,7 @@ L_101d40cf: ;
 L_101d40d7: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-56)));
-    t4 = (YkMyroom_fn_101d6030(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t4 = (YkMyroom_fn_101d6030(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     d5 = (double)xi_ldf32(pnx_sp0 + (-48));
     if (!(d5 < -(double)xi_ldf32(XI_PTR(unsigned char *, t4) + (0))))
     {
@@ -242,16 +241,16 @@ L_101d40d7: ;
     xi_stf32(pnx_sp0 + (-24), (float)((float)d35));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), esi, 0u, edx, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t36 = machine_edx;
+    (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), esi, 0u, edx, esi, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t36 = (*out_edx);
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     *out_edx = t36;
     t37 = (Camera_SetPosition(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), eax, esi, edx), 0u);
-    t38 = machine_edx;
+    t38 = (*out_edx);
     *out_edx = t38;
     t39 = YmCameraManager_YmCameraManager_get_target_distance(XI_CAST(struct YmCameraManager *, esi), eax, pnx_st, pnx_top, 0u);
-    t40 = machine_edx;
+    t40 = (*out_edx);
     d41 = xi_fpop(pnx_st, pnx_top);
     if (xi_ld8(self + (36)) != 0u)
     {
@@ -264,11 +263,11 @@ L_101d40d7: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t42 = (YkMyroom_fn_101d6030(eax, ecx, edx, &pnx_callee_eax), 0u);
-        t43 = machine_edx;
+        t42 = (YkMyroom_fn_101d6030(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t43 = (*out_edx);
         t44 = xi_ld32(XI_PTR(unsigned char *, t42) + (4));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t44));
-        t45 = YmCameraManager_CloseUp(XI_CAST(unsigned char *, esi), t44, esi, 0u, edx, esi, edx, t44, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        t45 = YmCameraManager_CloseUp(XI_CAST(unsigned char *, esi), t44, 0u, edx, esi, t44, pnx_st, pnx_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         eax = t45;
     }
     *out_esi = xi_ld32(pnx_sp0 + (-52));

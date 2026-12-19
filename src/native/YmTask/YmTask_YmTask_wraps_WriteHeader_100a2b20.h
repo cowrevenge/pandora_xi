@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmTask_YmTask_wraps_WriteHeader(struct YmTask *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx);
+void YmTask_YmTask_wraps_WriteHeader(struct YmTask *self, uint32_t in_ebx, uint32_t *out_ebx, uint32_t *out_edx);

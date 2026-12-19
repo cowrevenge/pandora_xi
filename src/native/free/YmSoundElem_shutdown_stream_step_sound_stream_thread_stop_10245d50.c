@@ -1,10 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10245d50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSoundElem_shutdown_stream_step_sound_stream_thread_stop_10245d50.h"
+#include "YmSoundElem_do_forward_indirect_a_1024be00.h"
 #include "operator_delete_10311bf0.h"
+#include "sound_stream_thread_stop_10245db0.h"
 
-void YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax)
+void YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,8 +44,8 @@ uint32_t eax;
         {
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10245db0u)(eax);
-            t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((sound_stream_thread_stop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+            t2 = (*out_edx);
             eax = t1;
             edx = t2;
         }
@@ -53,12 +59,12 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x106690b0u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x1024be00u)();
-        t4 = in_ecx;
-        t5 = machine_edx;
-        operator_delete(ecx, in_eax);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t3 = (YmSoundElem_do_forward_indirect_a(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
+        operator_delete(ecx, (*out_eax));
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         ecx = t6;
         edx = t7;
     }
@@ -73,7 +79,7 @@ uint32_t eax;
         t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
         t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (8))))(t8, eax);
-        t10 = in_ecx;
+        t10 = (*out_ecx);
         XI_GLOBAL(uint32_t, 0x106690f4u) = (uint32_t)(0u);
 ;
         eax = t9;
@@ -81,6 +87,6 @@ uint32_t eax;
     }
     t11 = xi_ld32(self + (12));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    operator_delete(t11, in_eax);
+    operator_delete(t11, (*out_eax));
     return;
 }

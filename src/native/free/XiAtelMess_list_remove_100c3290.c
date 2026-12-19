@@ -4,7 +4,7 @@
 #include "XiAtelMess_fn_100c3050_100c3050.h"
 #include "operator_delete_10311bf0.h"
 
-void XiAtelMess_list_remove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_esi)
+void XiAtelMess_list_remove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,14 +26,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100c3297u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c3297;
-    case 0x100c329fu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c329f;
-    case 0x100c32a3u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32a3;
-    case 0x100c32aau: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32aa;
-    case 0x100c32b3u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32b3;
-    case 0x100c32bau: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32ba;
-    case 0x100c32d4u: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32d4;
-    case 0x100c32edu: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32ed;
+    case 0x100c3297u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c3297;
+    case 0x100c329fu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c329f;
+    case 0x100c32a3u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32a3;
+    case 0x100c32aau: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32aa;
+    case 0x100c32b3u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32b3;
+    case 0x100c32bau: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32ba;
+    case 0x100c32d4u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32d4;
+    case 0x100c32edu: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c32ed;
     default: break;
     }
 E_100c3290:
@@ -66,9 +66,9 @@ E_100c32ba:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t5 = (XiAtelMess_fn_100c3050(arg1, eax, t4), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
-    operator_delete(arg1, in_eax);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
+    operator_delete(arg1, (*out_eax));
     *out_esi = in_esi;
     return;
 L_100c32d4: ;
@@ -79,9 +79,9 @@ E_100c32d4:
     *out_eax = t9;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t10 = (XiAtelMess_fn_100c3050(arg1, eax, edx), 0u);
-    t11 = in_ecx;
-    t12 = machine_edx;
-    operator_delete(arg1, in_eax);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
+    operator_delete(arg1, (*out_eax));
 L_100c32ed: ;
 E_100c32ed:
     *out_esi = in_esi;

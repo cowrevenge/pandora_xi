@@ -3,11 +3,10 @@
 #include "CD3DXCodec_QuantizeColorKey_102e232a.h"
 #include "CD3DXCodec_Convert_102e17b2.h"
 
-void CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -48,11 +47,11 @@ uint32_t edx;
 ;
     switch (pnx_entry)
     {
-    case 0x102e2385u: in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-52)); in_esi = xi_ld32(pnx_sp0 + (-48)); in_ebx = xi_ld32(pnx_sp0 + (-44)); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_10 = xi_ld32(pnx_sp0 + (-16)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-44)); *out_edi = xi_ld32(pnx_sp0 + (-52)); *out_esi = xi_ld32(pnx_sp0 + (-48)); goto E_102e2385;
-    case 0x102e23aau: edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_102e23aa;
-    case 0x102e23b6u: edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); loc_34 = xi_ld32(pnx_sp0 + (-52)); loc_30 = xi_ld32(pnx_sp0 + (-48)); loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102e23b6;
-    case 0x102e23c3u: edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_102e23c3;
-    case 0x102e23cdu: edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_102e23cd;
+    case 0x102e2385u: in_edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-52)); in_esi = xi_ld32(pnx_sp0 + (-48)); in_ebx = xi_ld32(pnx_sp0 + (-44)); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_10 = xi_ld32(pnx_sp0 + (-16)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-44)); *out_edi = xi_ld32(pnx_sp0 + (-52)); *out_esi = xi_ld32(pnx_sp0 + (-48)); goto E_102e2385;
+    case 0x102e23aau: edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_102e23aa;
+    case 0x102e23b6u: edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); loc_34 = xi_ld32(pnx_sp0 + (-52)); loc_30 = xi_ld32(pnx_sp0 + (-48)); loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102e23b6;
+    case 0x102e23c3u: edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_102e23c3;
+    case 0x102e23cdu: edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_102e23cd;
     default: break;
     }
 E_102e232a:
@@ -107,8 +106,8 @@ E_102e2385:
         xi_st32(self + (4172), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-52)));
-        CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x1cu), in_eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t10 = machine_edx;
+        CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x1cu), in_eax, (uint32_t)(uintptr_t)(self), edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t10 = (*out_edx);
         edx = t10;
 E_102e23aa:
         t11 = xi_ld32(pnx_sp0 + (-8));
@@ -132,7 +131,7 @@ E_102e23b6:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (8))))((uint32_t)(uintptr_t)(self), 0u, 0u, (uint32_t)(uintptr_t)(self + 0x1cu));
-    t13 = machine_edx;
+    t13 = (*out_edx);
     edx = t13;
 E_102e23c3:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu));
@@ -141,7 +140,7 @@ E_102e23c3:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4))))((uint32_t)(uintptr_t)(self), 0u, 0u, (uint32_t)(uintptr_t)(self + 0x1cu));
-    t14 = machine_edx;
+    t14 = (*out_edx);
     edx = t14;
 E_102e23cd:
     t15 = xi_ld32(pnx_sp0 + (-16));

@@ -3,7 +3,7 @@
 #include "YkWndCombine_send_or_beep_step_gcItemIndex_101e1f40.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 
-uint32_t YkWndCombine_send_or_beep_step_gcItemIndex(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_ecx)
+uint32_t YkWndCombine_send_or_beep_step_gcItemIndex(unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
@@ -32,7 +32,7 @@ L_101e1f61: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
     t1 = CTkInspect_fn_100eb490(0u, loc_8, &pnx_callee_edx);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -76,7 +76,7 @@ L_101e1fd4: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t3 = CTkInspect_fn_100eb490(0u, loc_8, &pnx_callee_edx);
-    t4 = in_ecx;
+    t4 = (*out_ecx);
     if (t3 == 0u)
     {
         eax = t3;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmKeyFrame_YmKeyFrame_advance_10054650.h"
 
-uint32_t YmKeyFrame_YmKeyFrame_advance(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t YmKeyFrame_YmKeyFrame_advance(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_fswx, uint32_t machine_eax, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,13 +21,13 @@ double d1;
     ;
     switch (pnx_entry)
     {
-    case 0x10054664u: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_10054664;
-    case 0x10054675u: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_10054675;
-    case 0x1005467au: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_1005467a;
-    case 0x1005467cu: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_1005467c;
-    case 0x10054689u: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_10054689;
-    case 0x100546a2u: eax = machine_eax; ecx = in_ecx; edx = in_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100546a2;
-    case 0x100546bfu: eax = machine_eax; ecx = in_ecx; edx = in_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100546bf;
+    case 0x10054664u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054664;
+    case 0x10054675u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054675;
+    case 0x1005467au: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_1005467a;
+    case 0x1005467cu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_1005467c;
+    case 0x10054689u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054689;
+    case 0x100546a2u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100546a2;
+    case 0x100546bfu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100546bf;
     default: break;
     }
 E_10054650:

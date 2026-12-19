@@ -3,7 +3,7 @@
 #include "YNCallBack_send_scenario_item_1022b040.h"
 #include "SendScenarioItem_10097f10.h"
 
-void YNCallBack_send_scenario_item(unsigned char *self, uint32_t arg0, uint32_t sp0, uint32_t arg_0x4)
+void YNCallBack_send_scenario_item(unsigned char *self, uint32_t arg0, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -22,5 +22,5 @@ const unsigned char *local = pnx_sp0 - (4);
     const uint32_t arg_val = arg_0x4;
 
     xi_st32(pnx_sp0 + (8), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(local) - 4u));
-    SendScenarioItem((uint32_t)(uintptr_t)(local_val), arg_val, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    SendScenarioItem((uint32_t)(uintptr_t)(local_val), arg_val, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 }

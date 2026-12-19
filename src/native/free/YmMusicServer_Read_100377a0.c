@@ -6,10 +6,9 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "glow_tasks_walk_100749b0.h"
 
-uint32_t YmMusicServer_Read(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmMusicServer_Read(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -82,8 +81,8 @@ L_100377df: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t4 = FsShortcutConfigMenu_OnInitialUpdatePrimitive_shared_step(esi);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((int8_t)t4 >= 0)
     {
         eax = t4;
@@ -117,10 +116,10 @@ L_100377f4: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x5cu, 4u);
-        t8 = in_edx;
+        t8 = (*out_edx);
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-        t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, &pnx_callee_edx), 0u);
-        t10 = in_edx;
+        t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_edx);
         XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t7 == 0u)
@@ -133,8 +132,8 @@ L_100377f4: ;
             edx = t10;
             esi = t7;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-            t11 = in_edx;
+            CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t11 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032a990u));
             if ((XI_GLOBAL(uint32_t, 0x10463948u)) == 0u)
             {
@@ -146,7 +145,7 @@ L_100377f4: ;
                 edx = t11;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))))(ecx, 1u);
-                t12 = in_ecx;
+                t12 = (*out_ecx);
                 ecx = t12;
             }
             xi_st8(XI_PTR(unsigned char *, esi) + (53), (uint8_t)(0u));

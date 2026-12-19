@@ -5,13 +5,11 @@
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "config_bit_test_10193960.h"
 
-void FsChatFilterConfigMenu_fn_101983b0(uint32_t pnx_entry, struct FsChatFilterConfigMenu *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FsChatFilterConfigMenu_fn_101983b0(uint32_t pnx_entry, struct FsChatFilterConfigMenu *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -47,11 +45,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101983d1u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_101983d1;
-    case 0x10198439u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); goto E_10198439;
-    case 0x1019844au: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); goto E_1019844a;
-    case 0x10198459u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); goto E_10198459;
-    case 0x10198469u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; goto E_10198469;
+    case 0x101983d1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_101983d1;
+    case 0x10198439u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); goto E_10198439;
+    case 0x1019844au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); goto E_1019844a;
+    case 0x10198459u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; self = XI_CAST(struct FsChatFilterConfigMenu *, machine_esi); loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); goto E_10198459;
+    case 0x10198469u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; goto E_10198469;
     default: break;
     }
 E_101983b0:
@@ -80,9 +78,9 @@ E_101983d1:
     t1 = ((uint32_t)(uintptr_t)self->field_0x8);
     t2 = (self->field_0x18);
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-24)));
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), eax + 1u, 1u, 1u, ebx, 0u, edx, edx, &pnx_callee_edx), 0u);
-    t3 = in_ecx;
-    t4 = in_edx;
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), eax + 1u, 1u, 1u, ebx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x80808080u));
     t5 = xi_ld16(XI_PTR(unsigned char *, 0x10379b08u + eax * 4u + t2 * 4u + 2u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
@@ -98,7 +96,7 @@ E_101983d1:
     *out_edx = t8;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101907e0u)(t8, t7, t6, 0x80808080u, xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)), xi_ld32(pnx_sp0 + (-8)));
-    t9 = in_edx;
+    t9 = (*out_edx);
     t10 = (self->field_0x30);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t10));
     t11 = xi_ld8(XI_PTR(unsigned char *, 0x10379b08u + eax * 4u + t2 * 4u));
@@ -140,8 +138,8 @@ E_10198439:
 E_10198459:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-24)));
-    (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), loc_2c, loc_28, 0x80808080u, 0u, 0u, in_ebp, ebx, ecx, in_edi, edx, in_esi, in_fswx, in_ebp, ebx, in_edi, edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t17 = in_edx;
+    (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), loc_2c, loc_28, 0x80808080u, 0u, 0u, in_ebp, ebx, ecx, in_edi, edx, in_esi, in_fswx, in_ebp, ebx, in_edi, edx, in_esi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t17 = (*out_edx);
     if ((int32_t)ebx < 14)
     {
         eax = ebx;

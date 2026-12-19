@@ -4,7 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "vec3_add_inplace_10026f20.h"
 
-void XiControlActor_ActorMoveControl(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiControlActor_ActorMoveControl(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,8 +34,8 @@ double d10;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     d5 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (280)) - d4);
     d6 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (280)) - d4);
@@ -67,8 +67,8 @@ L_100aae3c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t7 = (uint32_t)(uintptr_t)((vec3_add_inplace(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u)), 0u));
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     d10 = (double)(float)xi_fr(pnx_fcw, loc_4_f - (double)(XI_GLOBAL(float, 0x1032961cu)));
     d11 = xi_fr(pnx_fcw, loc_4_f - (double)(XI_GLOBAL(float, 0x1032961cu)));
     if ((xi_fsw(d11, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
@@ -109,8 +109,8 @@ L_100aaea0: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t12 = (uint32_t)(uintptr_t)((vec3_add_inplace(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u)), 0u));
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         d15 = (double)(float)xi_fr(pnx_fcw, loc_4_f - (double)(XI_GLOBAL(float, 0x1032961cu)));
         d16 = xi_fr(pnx_fcw, loc_4_f - (double)(XI_GLOBAL(float, 0x1032961cu)));
         if ((xi_fsw(d16, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)

@@ -3,8 +3,9 @@
 #include "StAvatar_CheckBuffersReady_10253180.h"
 #include "XiFileManager_fn_101c4a30_101c4a30.h"
 
-uint32_t StAvatar_CheckBuffersReady(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t StAvatar_CheckBuffersReady(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +28,8 @@ uint32_t eax;
             *out_eax = t1;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = (XiFileManager_fn_101c4a30(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
-            t3 = machine_edx;
+            t2 = (XiFileManager_fn_101c4a30(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t3 = (*out_edx);
             if ((uint8_t)t2 == 0u)
             {
                 eax = t2;
@@ -44,7 +45,7 @@ uint32_t eax;
             t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t6 = (XiFileManager_fn_101c4a30(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
+            t6 = (XiFileManager_fn_101c4a30(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             if ((uint8_t)t6 != 0u)
             {
                 t7 = (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0xffffff00u) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) | 0x10u);

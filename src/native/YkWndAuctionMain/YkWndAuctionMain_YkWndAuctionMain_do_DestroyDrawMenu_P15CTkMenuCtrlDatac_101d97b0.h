@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndAuctionMain_YkWndAuctionMain_do_DestroyDrawMenu_P15CTkMenuCtrlDatac(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);
+void YkWndAuctionMain_YkWndAuctionMain_do_DestroyDrawMenu_P15CTkMenuCtrlDatac(uint32_t pnx_entry, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);

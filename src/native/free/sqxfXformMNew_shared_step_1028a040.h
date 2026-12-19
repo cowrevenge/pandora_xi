@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqxfXformMNew_shared_step(uint32_t sp0, uint32_t param1, uint32_t param2, uint32_t arg_0x4, uint32_t arg_0x8);
+void sqxfXformMNew_shared_step(uint32_t param1, uint32_t param2, uint32_t arg_0x4, uint32_t arg_0x8);

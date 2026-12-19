@@ -7,10 +7,9 @@
 #include "YkWndParty_ctor_10205500.h"
 #include "Yk_InitBase_101f67c0.h"
 
-void YkWndPartyLeader1_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+void YkWndPartyLeader1_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -89,9 +88,9 @@ uint32_t eax;
     else
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = Allocator_Generic(0x60u, in_eax, in_edx, &pnx_callee_edx);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = Allocator_Generic(0x60u, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (t1 == 0u)
         {
             ecx = t2;
@@ -106,8 +105,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             (CTkMyRoom_fn_10144f40(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t4 = in_ecx;
-            t5 = machine_edx;
+            t4 = (*out_ecx);
+            t5 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033b078u));
             XI_GLOBAL(uint32_t, 0x106643a8u) = (uint32_t)(esi);
 ;
@@ -118,9 +117,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643acu)) == 0u)
     {
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-        t6 = Allocator_Generic(0x40u, in_eax, edx, &pnx_callee_edx);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t6 = Allocator_Generic(0x40u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if (t6 == 0u)
         {
             ecx = t7;
@@ -135,8 +134,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             (CTkMyRoom_fn_10144f40(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t9 = in_ecx;
-            t10 = machine_edx;
+            t9 = (*out_ecx);
+            t10 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033b028u));
             XI_GLOBAL(uint32_t, 0x106643acu) = (uint32_t)(esi);
 ;
@@ -147,9 +146,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643b0u)) == 0u)
     {
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-        t11 = Allocator_Generic(0x40u, in_eax, edx, &pnx_callee_edx);
-        t12 = in_ecx;
-        t13 = machine_edx;
+        t11 = Allocator_Generic(0x40u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         if (t11 == 0u)
         {
             ecx = t12;
@@ -164,8 +163,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             (CTkMyRoom_fn_10144f40(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t14 = in_ecx;
-            t15 = machine_edx;
+            t14 = (*out_ecx);
+            t15 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033afd8u));
             XI_GLOBAL(uint32_t, 0x106643b0u) = (uint32_t)(esi);
 ;
@@ -176,9 +175,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643b4u)) == 0u)
     {
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-        t16 = Allocator_Generic(0x89cu, in_eax, edx, &pnx_callee_edx);
-        t17 = in_ecx;
-        t18 = machine_edx;
+        t16 = Allocator_Generic(0x89cu, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         if (t16 == 0u)
         {
             ecx = t17;
@@ -192,9 +191,9 @@ uint32_t eax;
             esi = t16;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            Yk_InitBase(XI_CAST(unsigned char *, esi), 0u, esi, edx, edx, &pnx_callee_edx);
-            t19 = in_ecx;
-            t20 = machine_edx;
+            Yk_InitBase(XI_CAST(unsigned char *, esi), 0u, esi, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+            t19 = (*out_ecx);
+            t20 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033af48u));
             XI_GLOBAL(uint32_t, 0x106643b4u) = (uint32_t)(esi);
 ;
@@ -205,9 +204,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643b8u)) == 0u)
     {
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t21 = Allocator_Generic(0x30u, in_eax, edx, &pnx_callee_edx);
-        t22 = in_ecx;
-        t23 = machine_edx;
+        t21 = Allocator_Generic(0x30u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t22 = (*out_ecx);
+        t23 = (*out_edx);
         if (t21 == 0u)
         {
             ecx = t22;
@@ -221,9 +220,9 @@ uint32_t eax;
             esi = t21;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            (YkWndParty_ctor(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t24 = in_ecx;
-            t25 = machine_edx;
+            (YkWndParty_ctor(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t24 = (*out_ecx);
+            t25 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033aef8u));
             xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(2u));
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(2u));
@@ -236,9 +235,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643bcu)) == 0u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t26 = Allocator_Generic(0x38u, in_eax, edx, &pnx_callee_edx);
-        t27 = in_ecx;
-        t28 = machine_edx;
+        t26 = Allocator_Generic(0x38u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t27 = (*out_ecx);
+        t28 = (*out_edx);
         if (t26 == 0u)
         {
             ecx = t27;
@@ -252,9 +251,9 @@ uint32_t eax;
             esi = t26;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            (YkWndParty_ctor(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t29 = in_ecx;
-            t30 = machine_edx;
+            (YkWndParty_ctor(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t29 = (*out_ecx);
+            t30 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033aea8u));
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(2u));
             xi_st8(XI_PTR(unsigned char *, esi) + (48), (uint8_t)(0u));
@@ -267,9 +266,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643c0u)) == 0u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t31 = Allocator_Generic(0x1cu, in_eax, edx, &pnx_callee_edx);
-        t32 = in_ecx;
-        t33 = machine_edx;
+        t31 = Allocator_Generic(0x1cu, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t32 = (*out_ecx);
+        t33 = (*out_edx);
         if (t31 == 0u)
         {
             ecx = t32;
@@ -284,8 +283,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
             (CTkMyRoom_fn_10144f40(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t34 = in_ecx;
-            t35 = machine_edx;
+            t34 = (*out_ecx);
+            t35 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033ae60u));
             xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0u));
             XI_GLOBAL(uint32_t, 0x106643c0u) = (uint32_t)(esi);
@@ -297,9 +296,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643c4u)) == 0u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t36 = Allocator_Generic(0x30u, in_eax, edx, &pnx_callee_edx);
-        t37 = in_ecx;
-        t38 = machine_edx;
+        t36 = Allocator_Generic(0x30u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t37 = (*out_ecx);
+        t38 = (*out_edx);
         if (t36 == 0u)
         {
             ecx = t37;
@@ -313,9 +312,9 @@ uint32_t eax;
             esi = t36;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            (YkWndParty_ctor(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t39 = in_ecx;
-            t40 = machine_edx;
+            (YkWndParty_ctor(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t39 = (*out_ecx);
+            t40 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033ae10u));
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(3u));
             XI_GLOBAL(uint32_t, 0x106643c4u) = (uint32_t)(esi);
@@ -327,9 +326,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643c8u)) == 0u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t41 = Allocator_Generic(0x30u, in_eax, edx, &pnx_callee_edx);
-        t42 = in_ecx;
-        t43 = machine_edx;
+        t41 = Allocator_Generic(0x30u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t42 = (*out_ecx);
+        t43 = (*out_edx);
         if (t41 == 0u)
         {
             ecx = t42;
@@ -343,9 +342,9 @@ uint32_t eax;
             esi = t41;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            (YkWndParty_ctor(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t44 = in_ecx;
-            t45 = machine_edx;
+            (YkWndParty_ctor(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t44 = (*out_ecx);
+            t45 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033adc0u));
             xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(1u));
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(3u));
@@ -358,9 +357,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643ccu)) == 0u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t46 = Allocator_Generic(0x30u, in_eax, edx, &pnx_callee_edx);
-        t47 = in_ecx;
-        t48 = machine_edx;
+        t46 = Allocator_Generic(0x30u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t47 = (*out_ecx);
+        t48 = (*out_edx);
         if (t46 == 0u)
         {
             ecx = t47;
@@ -374,9 +373,9 @@ uint32_t eax;
             esi = t46;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            (YkWndParty_ctor(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t49 = in_ecx;
-            t50 = machine_edx;
+            (YkWndParty_ctor(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t49 = (*out_ecx);
+            t50 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033ad70u));
             xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(1u));
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(3u));
@@ -389,9 +388,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643d0u)) == 0u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t51 = Allocator_Generic(0x2cu, in_eax, edx, &pnx_callee_edx);
-        t52 = in_ecx;
-        t53 = machine_edx;
+        t51 = Allocator_Generic(0x2cu, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t52 = (*out_ecx);
+        t53 = (*out_edx);
         if (t51 == 0u)
         {
             ecx = t52;
@@ -405,9 +404,9 @@ uint32_t eax;
             esi = t51;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            (YkWndParty_ctor(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t54 = in_ecx;
-            t55 = machine_edx;
+            (YkWndParty_ctor(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t54 = (*out_ecx);
+            t55 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033ad20u));
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(3u));
             XI_GLOBAL(uint32_t, 0x106643d0u) = (uint32_t)(esi);
@@ -419,9 +418,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643d4u)) == 0u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t56 = Allocator_Generic(0x2cu, in_eax, edx, &pnx_callee_edx);
-        t57 = in_ecx;
-        t58 = machine_edx;
+        t56 = Allocator_Generic(0x2cu, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t57 = (*out_ecx);
+        t58 = (*out_edx);
         if (t56 == 0u)
         {
             ecx = t57;
@@ -435,9 +434,9 @@ uint32_t eax;
             esi = t56;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            (YkWndParty_ctor(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-            t59 = in_ecx;
-            t60 = machine_edx;
+            (YkWndParty_ctor(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t59 = (*out_ecx);
+            t60 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033acd0u));
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(3u));
             XI_GLOBAL(uint32_t, 0x106643d4u) = (uint32_t)(esi);
@@ -452,8 +451,8 @@ uint32_t eax;
         goto L_10201a73;
     }
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t61 = Allocator_Generic(0x28u, in_eax, edx, &pnx_callee_edx);
-    t62 = machine_edx;
+    t61 = Allocator_Generic(0x28u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t62 = (*out_edx);
     if (t61 == 0u)
     {
         eax = t61;
@@ -462,7 +461,7 @@ uint32_t eax;
     eax = t61;
     edx = t62;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t63 = (PartyInviteMenu_ctor(eax, eax, eax, edx, &pnx_callee_eax), 0u);
+    t63 = (PartyInviteMenu_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint32_t, 0x106643d8u) = (uint32_t)(t63);
 ;
     return;

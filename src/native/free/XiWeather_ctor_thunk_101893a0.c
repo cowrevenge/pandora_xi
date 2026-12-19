@@ -3,7 +3,7 @@
 #include "XiWeather_ctor_thunk_101893a0.h"
 #include "WeatherRes_InitKeyDefaults_10189400.h"
 
-void XiWeather_ctor_thunk(uint32_t in_eax, uint32_t in_edx)
+void XiWeather_ctor_thunk(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

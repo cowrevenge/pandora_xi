@@ -3,7 +3,7 @@
 #include "CTkDelivery_PhaseCheckPostReceipt_1012f410.h"
 #include "SendReqPost_check_100f7d70.h"
 
-void CTkDelivery_PhaseCheckPostReceipt(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void CTkDelivery_PhaseCheckPostReceipt(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

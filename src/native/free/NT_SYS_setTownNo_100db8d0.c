@@ -3,13 +3,13 @@
 #include "NT_SYS_setTownNo_100db8d0.h"
 #include "matsui_settownno_100e3e70.h"
 
-void NT_SYS_setTownNo(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void NT_SYS_setTownNo(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (matsui_settownno(in_ecx, in_eax, in_edx), 0u);
+    (matsui_settownno((*out_ecx), (*out_eax), (*out_edx)), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

@@ -5,7 +5,7 @@
 #include "item_bag_window_open_101dae10.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
-void cmd_bank2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void cmd_bank2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -18,12 +18,12 @@ void cmd_bank2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    iVar2 = (menu_roomlist_fn_100f97a0(in_eax, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ecx, in_edx, &pnx_callee_eax), 0u);
+    iVar2 = (menu_roomlist_fn_100f97a0((*out_eax), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if (iVar2 == 0) {
-        CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, 0u), in_ecx, 35u, in_ecx, in_edi, in_edx, in_esi, in_edi, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, 0u), (*out_ecx), 35u, in_ecx, in_edi, (*out_edx), in_esi, in_edi, (*out_edx), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       }
       else {
-        cVar1 = item_bag_window_open(0u, 0u, (XI_GLOBAL(uint32_t, 0x10663778u)), 9, 0, 0, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ebx, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+        cVar1 = item_bag_window_open(0u, 0u, (XI_GLOBAL(uint32_t, 0x10663778u)), 9, 0, 0, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)(-param_3); return;
         }

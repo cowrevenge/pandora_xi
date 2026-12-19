@@ -6,12 +6,13 @@
 void Quat_SetIdentityChained_wrapper(uint32_t in_edi, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 *out_esi = 0x1045b820u;
     *out_edi = 0x100u;
 
     for (;;)
     {
-        (Quat_SetIdentityChained(in_esi, 0u, 0u, &pnx_callee_eax), 0u);
+        (Quat_SetIdentityChained(in_esi, &pnx_callee_eax, &pnx_callee_edx), 0u);
 
         in_esi += 0x34u;
         in_edi -= 1u;

@@ -4,7 +4,7 @@
 #include "ActorHandle_Constructor_100814a0.h"
 #include "ActorHandle_Destructor_100814e0.h"
 
-uint32_t cmdf_COM_BUGDB_FAQ(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cmdf_COM_BUGDB_FAQ(unsigned char *self, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +33,7 @@ L_100816f5: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-12)));
     t1 = (ActorHandle_Constructor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     (ActorHandle_Destructor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
 L_10081707: ;
     return 0u;

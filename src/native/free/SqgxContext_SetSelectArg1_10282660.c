@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_SetSelectArg1_10282660.h"
 
-void SqgxContext_SetSelectArg1(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void SqgxContext_SetSelectArg1(uint32_t pnx_entry, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,8 +19,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1028266fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1028266f;
-    case 0x102826dfu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102826df;
+    case 0x1028266fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1028266f;
+    case 0x102826dfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102826df;
     default: break;
     }
 E_10282660:
@@ -44,7 +44,7 @@ E_1028266f:
         *out_edx = t3;
         t4 = (XI_GLOBAL(uint32_t, 0x1066941cu));
         t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, t4) + (0)), t4, t3, 5u, 2u);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }

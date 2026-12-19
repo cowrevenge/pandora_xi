@@ -5,11 +5,10 @@
 #include "MemBlock_GetSize_10028b90.h"
 #include "fn_10026e90_10026e90.h"
 
-void Mem_DrawHeapUsageBar(uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Mem_DrawHeapUsageBar(uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[188];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 148;
@@ -153,8 +152,8 @@ double d21;
     t17 = xi_ld32(XI_PTR(unsigned char *, t16) + (0));
     t18 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (200))))(t17, t16, 7u, 0u);
-    t19 = in_ecx;
-    t20 = in_edx;
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     if (arg1 == 0u)
     {
         edx = t20;
@@ -178,13 +177,13 @@ L_1002977e: ;
         xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-100)));
-        t22 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), &pnx_callee_edx);
+        t22 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
         xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
         xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-108)));
-        fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-40)), (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), &pnx_callee_edx);
-        t23 = in_edx;
+        fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-40)), (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t *)(uintptr_t)(out_edx));
+        t23 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 1u)
         {
             eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
@@ -207,7 +206,7 @@ L_1002977e: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-100)));
         t24 = (MemBlock_GetSize(esi, &pnx_callee_eax), 0u);
-        t25 = in_edx;
+        t25 = (*out_edx);
         arg_0x14 = (uint32_t)(t24);
         xi_st32(pnx_sp0 + (-104), (uint32_t)(0x44u));
         t26 = (XI_GLOBAL(uint32_t, 0x1045666cu));
@@ -226,9 +225,9 @@ L_1002977e: ;
         *out_ebx = 0x40800000u;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
         t30 = (XI_GLOBAL(uint32_t, 0x1045666cu));
-        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t30), 5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-80)), 0x14u, 0u, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-        t31 = in_ecx;
-        t32 = in_edx;
+        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t30), 5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-80)), 0x14u, 0u, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+        t31 = (*out_ecx);
+        t32 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) != 0u)
         {
             ecx = t31;

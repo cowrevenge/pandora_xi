@@ -3,7 +3,7 @@
 #include "CAppObject_Release_10010130.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CAppObject_Release(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CAppObject_Release(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,10 +39,10 @@ uint32_t ecx;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329194u))))(ecx, 0x10456704u);
-            t3 = in_ecx;
-            t4 = machine_edx;
-            operator_delete(arg1, machine_eax);
-            t5 = machine_edx;
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
+            operator_delete(arg1, (*out_eax));
+            t5 = (*out_edx);
             edx = t5;
         }
     }

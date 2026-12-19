@@ -2,18 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_set_unknown_chunk_location_native_102c8b4d.h"
 
-uint32_t png_set_unknown_chunk_location_native(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t png_set_unknown_chunk_location_native(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
     ;
     switch (pnx_entry)
     {
-    case 0x102c8b54u: in_eax = machine_eax; in_edx = machine_edx; goto E_102c8b54;
-    case 0x102c8b5cu: eax = machine_eax; in_edx = machine_edx; goto E_102c8b5c;
-    case 0x102c8b64u: in_edx = machine_edx; goto E_102c8b64;
-    case 0x102c8b6cu: in_edx = machine_edx; goto E_102c8b6c;
-    case 0x102c8b7du: eax = machine_eax; edx = machine_edx; goto E_102c8b7d;
+    case 0x102c8b54u: in_eax = machine_eax; in_edx = (*out_edx); goto E_102c8b54;
+    case 0x102c8b5cu: eax = machine_eax; in_edx = (*out_edx); goto E_102c8b5c;
+    case 0x102c8b64u: in_edx = (*out_edx); goto E_102c8b64;
+    case 0x102c8b6cu: in_edx = (*out_edx); goto E_102c8b6c;
+    case 0x102c8b7du: eax = machine_eax; edx = (*out_edx); goto E_102c8b7d;
     default: break;
     }
 E_102c8b4d:

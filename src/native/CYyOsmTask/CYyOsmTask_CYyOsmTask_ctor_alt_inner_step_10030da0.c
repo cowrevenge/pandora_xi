@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10030da0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_10030da0.h"
+#include "CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step_10030ef0.h"
 #include "operator_delete_10311bf0.h"
 
-void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct CYyOsmTask *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct CYyOsmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,14 +36,14 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10030ef0u)();
-    t1 = machine_edx;
+    (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(XI_PTRP(struct CYyOsmTask *, self)), 0u);
+    t1 = (*out_edx);
     t2 = (self->field_0x8);
     t3 = (self->field_0x10);
     *out_edx = t1;
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c0u))))(t3, t3, t2, 1u, 0xffffffffu);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((self->field_0x8) == 0u)
     {
         ecx = t4;
@@ -68,10 +69,10 @@ L_10030dd2: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(ebx))(ecx, eax, 0u);
-                t6 = machine_edx;
+                t6 = (*out_edx);
                 t7 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + (self->field_0x8)));
                 ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))))(t7, t7);
-                t8 = in_ecx;
+                t8 = (*out_ecx);
                 t9 = (self->field_0x8);
                 xi_st32(XI_PTR(unsigned char *, edi * 4u + t9), (uint32_t)(0u));
                 ecx = t8;
@@ -86,8 +87,8 @@ L_10030dd2: ;
         t10 = (self->field_0x8);
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         operator_delete(t10, in_eax);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         self->field_0x8 = (uint32_t)(0u);
 ;
         ecx = t11;
@@ -115,8 +116,8 @@ L_10030e25: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))))(ecx, eax);
-                t13 = in_ecx;
-                t14 = machine_edx;
+                t13 = (*out_ecx);
+                t14 = (*out_edx);
                 ecx = t13;
                 edx = t14;
             }
@@ -131,8 +132,8 @@ L_10030e25: ;
         t15 = ((uint32_t)(uintptr_t)self->field_0x4);
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         operator_delete(t15, in_eax);
-        t16 = in_ecx;
-        t17 = machine_edx;
+        t16 = (*out_ecx);
+        t17 = (*out_edx);
         self->field_0x4 = (void *)(uintptr_t)(0u);
 ;
         ecx = t16;
@@ -153,8 +154,8 @@ L_10030e65: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))))(ecx, eax);
-            t18 = in_ecx;
-            t19 = machine_edx;
+            t18 = (*out_ecx);
+            t19 = (*out_edx);
             ecx = t18;
             edx = t19;
         }

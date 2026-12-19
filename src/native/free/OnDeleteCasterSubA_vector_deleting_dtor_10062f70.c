@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10062f70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnDeleteCasterSubA_vector_deleting_dtor_10062f70.h"
+#include "OnDeleteCasterSubA_wraps_dtor_10060b10.h"
 
 uint32_t OnDeleteCasterSubA_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t esi = 0u;
 esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
     uint8_t bl = (uint8_t)(flag & 0xFFu);
@@ -23,7 +25,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             esi -= 0x7Cu;
             do
             {
-                ((uint32_t (*)(void))(uintptr_t)0x10060b10u)();
+                (OnDeleteCasterSubA_wraps_dtor(XI_CAST(unsigned char *, esi), 0, &pnx_callee_edx), 0u);
                 edi--;
                 if (edi == 0) break;
                 esi -= 0x7Cu;
@@ -39,7 +41,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
     }
     else
     {
-        ((uint32_t (*)(void))(uintptr_t)0x10060b10u)();
+        (OnDeleteCasterSubA_wraps_dtor(XI_CAST(unsigned char *, esi), 0, &pnx_callee_edx), 0u);
 
         if (bl & 1)
         {

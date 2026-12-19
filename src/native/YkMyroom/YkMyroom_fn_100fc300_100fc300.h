@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkMyroom_fn_100fc300(uint32_t in_eax, uint32_t *out_eax);
+void YkMyroom_fn_100fc300(uint32_t *out_eax);

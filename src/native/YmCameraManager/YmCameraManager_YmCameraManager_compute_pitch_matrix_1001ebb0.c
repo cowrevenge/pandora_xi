@@ -4,13 +4,11 @@
 #include "YmCameraManager_MakeMatrix_10021c10.h"
 #include "vec2_length_10027680.h"
 
-void YmCameraManager_YmCameraManager_compute_pitch_matrix(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YmCameraManager_YmCameraManager_compute_pitch_matrix(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,14 +33,14 @@ double d1;
     ;
     switch (pnx_entry)
     {
-    case 0x1001ebe7u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ebe7;
-    case 0x1001ebf5u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ebf5;
-    case 0x1001ec06u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec06;
-    case 0x1001ec14u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec14;
-    case 0x1001ec23u: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec23;
-    case 0x1001ec33u: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec33;
-    case 0x1001ec3bu: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec3b;
-    case 0x1001ec60u: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec60;
+    case 0x1001ebe7u: eax = (*out_eax); in_edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ebe7;
+    case 0x1001ebf5u: eax = (*out_eax); in_edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ebf5;
+    case 0x1001ec06u: eax = (*out_eax); in_edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec06;
+    case 0x1001ec14u: eax = (*out_eax); in_edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec14;
+    case 0x1001ec23u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec23;
+    case 0x1001ec33u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec33;
+    case 0x1001ec3bu: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec3b;
+    case 0x1001ec60u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-12)); loc_8_f = xi_ldf32(pnx_sp0 + (-8)); loc_4_f = xi_ldf32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001ec60;
     default: break;
     }
 E_1001ebb0:
@@ -78,7 +76,7 @@ E_1001ec14:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t7 = vec2_length(cow_f2bits(loc_4_f), cow_f2bits(loc_8_f), cow_f2bits(loc_8_f), pnx_st, pnx_top, 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     d9 = xi_fpop(pnx_st, pnx_top);
     eax = t7;
     edx = t8;
@@ -103,7 +101,7 @@ E_1001ec3b:
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t12 = YmCameraManager_MakeMatrix(XI_PTRP(unsigned char *, self), 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t12 = YmCameraManager_MakeMatrix(XI_PTRP(unsigned char *, self), 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t12;
 E_1001ec60:
     *out_esi = in_esi;

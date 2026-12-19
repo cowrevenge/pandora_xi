@@ -4,7 +4,7 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoFrameChannel_Apply_10294500.h"
 
-void SqmoFrameChannel_in_file_sqmoFrameChannel(uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void SqmoFrameChannel_in_file_sqmoFrameChannel(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -28,14 +28,14 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (SqMem_AllocZeroed(t1, 4u, 0x103bb558u, 0x20eu, eax, ecx, edi, edx, 0u, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(t2));
     xi_st8(XI_PTR(unsigned char *, arg1) + (60), (uint8_t)(0u));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
     t5 = (SqMem_AllocZeroed(t4, 1u, 0x103bb558u, 0x218u, eax, ecx, edi, edx, 0u, &pnx_callee_eax), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     xi_st32(XI_PTR(unsigned char *, arg1) + (56), (uint32_t)(t5));
     if ((int32_t)t7 <= 0)
@@ -64,8 +64,8 @@ L_1029486f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
     (SqmoFrameChannel_Apply(arg1, edi, ecx, edx), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)))
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));

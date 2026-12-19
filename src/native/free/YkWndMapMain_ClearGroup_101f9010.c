@@ -8,6 +8,7 @@ uint32_t eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
+
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3f4u);
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8a0u);
     edi = 2u;

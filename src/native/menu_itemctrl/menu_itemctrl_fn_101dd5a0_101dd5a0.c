@@ -3,9 +3,8 @@
 #include "menu_itemctrl_fn_101dd5a0_101dd5a0.h"
 #include "fn_10312090_10312090.h"
 
-void menu_itemctrl_fn_101dd5a0(struct menu_itemctrl *self, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_itemctrl_fn_101dd5a0(struct menu_itemctrl *self, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -77,9 +76,9 @@ L_101dd625: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t4 = fn_10312090(edi, esi, 0x29u, eax, in_edx, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t4 = fn_10312090(edi, esi, 0x29u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (ebx != 1u)
     {
         eax = t4;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkInspect_CTkInspect_EndLine(struct CTkInspect *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+void CTkInspect_CTkInspect_EndLine(struct CTkInspect *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

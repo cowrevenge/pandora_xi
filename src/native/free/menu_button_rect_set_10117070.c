@@ -1,12 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10117070.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_button_rect_set_10117070.h"
+#include "CTkMenuCtrlData_BlurFrame_P8KaWindowssss_10119020.h"
 #include "CTkMenuCtrlData_GetButtonScale_10118980.h"
 
 void menu_button_rect_set(unsigned char *self, uint32_t arg_0x4, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,13 +37,13 @@ L_10117099: ;
 L_1011709c: ;
     t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (58));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CTkMenuCtrlData_GetButtonScale(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), eax, t1, 0u, edx, edx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_GetButtonScale(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), eax, t1, 0u, 0u, edx, 0u, &pnx_callee_edi, &pnx_callee_edx), 0u);
     return;
 L_101170b0: ;
     t2 = xi_ld32(self + (4));
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10119020u)(eax, t2, edx); return;
+    CTkMenuCtrlData_BlurFrame_P8KaWindowssss(XI_CAST(unsigned char *, edx), t2, 0u, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

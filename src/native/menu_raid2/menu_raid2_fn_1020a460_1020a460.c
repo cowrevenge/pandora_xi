@@ -4,10 +4,9 @@
 #include "YkWndList_SetItem_101f7020.h"
 #include "operator_delete_10311bf0.h"
 
-void menu_raid2_fn_1020a460(struct menu_raid2 *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_raid2_fn_1020a460(struct menu_raid2 *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,9 +26,9 @@ uint32_t eax;
 ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x106644e4u)) == 0u)
     {
         eax = t1;
@@ -53,8 +52,8 @@ uint32_t eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
                 operator_delete(eax, eax);
-                t4 = in_ecx;
-                t5 = machine_edx;
+                t4 = (*out_ecx);
+                t5 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(0u));
                 ecx = t4;
                 edx = t5;

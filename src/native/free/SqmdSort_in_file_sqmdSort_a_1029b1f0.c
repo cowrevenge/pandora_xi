@@ -3,11 +3,10 @@
 #include "SqmdSort_in_file_sqmdSort_a_1029b1f0.h"
 #include "sqMemFree_10276110.h"
 
-void SqmdSort_in_file_sqmdSort_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void SqmdSort_in_file_sqmdSort_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,8 +31,8 @@ L_1029b1ff: ;
         eax = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (52))));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        sqMemFree(eax, 0x103bc66cu, 0x68u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t1 = machine_edx;
+        sqMemFree(eax, 0x103bc66cu, 0x68u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = (*out_edx);
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
         xi_st32(XI_PTR(unsigned char *, esi * 4u + t2), (uint32_t)(0u));
         ecx = t2;
@@ -47,6 +46,6 @@ L_1029b1ff: ;
 L_1029b22b: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    sqMemFree(t3, 0x103bc66cu, 0x69u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sqMemFree(t3, 0x103bc66cu, 0x69u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

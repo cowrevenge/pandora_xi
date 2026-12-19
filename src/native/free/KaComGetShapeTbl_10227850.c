@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaComGetShapeTbl_10227850.h"
 #include "KaComGetShapeTbl_shared_step_10227060.h"
+#include "KaMenuMagicSel_dtor_102218c0.h"
 
-void KaComGetShapeTbl(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KaComGetShapeTbl(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +28,7 @@ L_1022786a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (KaComGetShapeTbl_shared_step(XI_CAST(unsigned char *, esi - 0x10u), &pnx_callee_ecx), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (ebx != 1u)
     {
         eax = t1;
@@ -39,6 +41,6 @@ L_1022786a: ;
     edx = t2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102218c0u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
+    KaMenuMagicSel_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), esi, &pnx_callee_ecx, &pnx_callee_esi); return;
     return;
 }

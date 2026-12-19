@@ -3,7 +3,7 @@
 #include "send_0x0DB_config_language_wrapper_b_100e4610.h"
 #include "send_0x0DB_config_language_100e4630.h"
 
-void send_0x0DB_config_language_wrapper_b(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void send_0x0DB_config_language_wrapper_b(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

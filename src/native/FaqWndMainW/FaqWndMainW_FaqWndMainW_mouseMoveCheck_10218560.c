@@ -19,20 +19,20 @@ uint32_t eax;
     if ((uint8_t)eax == 1u) goto L_10218580;
     if ((uint8_t)eax != 2u) goto L_102185ba;
 L_10218580: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) < (int16_t)(self->field_0x52))
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) < (int16_t)(uintptr_t)(self->field_0x52))
     {
-        eax = (uint32_t)(int16_t)(self->field_0x52);
+        eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x52);
         goto L_102185ba;
     }
-    eax = (uint32_t)(int16_t)(self->field_0x52);
+    eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x52);
     edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     if ((int32_t)edx >= (int32_t)(eax + (self->field_0x5a))) goto L_102185ba;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) < (int16_t)(self->field_0x54))
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) < (int16_t)(uintptr_t)(self->field_0x54))
     {
-        eax = (uint32_t)(int16_t)(self->field_0x54);
+        eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x54);
         goto L_102185ba;
     }
-    eax = (uint32_t)(int16_t)(self->field_0x54);
+    eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x54);
     edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     return (int32_t)edx < (int32_t)(eax + (self->field_0x5c));
 L_102185ba: ;

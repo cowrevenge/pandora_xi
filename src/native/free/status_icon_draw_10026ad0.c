@@ -3,11 +3,10 @@
 #include "status_icon_draw_10026ad0.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void status_icon_draw(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void status_icon_draw(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t in_fswx, uint32_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -65,7 +64,7 @@ L_10026af3: ;
         t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (244))))(ecx, t1, 0u, ecx);
-        t4 = in_edx;
+        t4 = (*out_edx);
         d5 = (double)arg_0xc;
         if (d5 != (double)(XI_GLOBAL(float, 0x1032961cu)))
         {
@@ -105,10 +104,10 @@ L_10026af3: ;
         t18 = xi_ld32(XI_PTR(unsigned char *, t17) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
         t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (304))))((XI_GLOBAL(uint32_t, 0x1045666cu)), t17, 0x144u);
-        t20 = in_edx;
+        t20 = (*out_edx);
         *out_edx = t20;
-    t21 = (uint32_t)(uintptr_t)(KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 0x1cu, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx));
-        t22 = in_edx;
+    t21 = (uint32_t)(uintptr_t)(KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 0x1cu, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
+        t22 = (*out_edx);
         d23 = (double)arg_0xc;
         if (d23 == (double)(XI_GLOBAL(float, 0x1032961cu)))
         {

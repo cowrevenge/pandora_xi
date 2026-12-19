@@ -3,14 +3,14 @@
 #include "game_in_file_sqshSuQuadMesh_c_102b72c0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 
-void game_in_file_sqshSuQuadMesh_c(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void game_in_file_sqshSuQuadMesh_c(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (SqMem_AllocZeroed(param_2, 0x28, 0x103c2193u + 1, 0x15c, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+    uVar1 = (SqMem_AllocZeroed(param_2, 0x28, 0x103c2193u + 1, 0x15c, in_eax, (*out_ecx), 0u, (*out_edx), 0u, &pnx_callee_eax), 0u);
       *(uint32_t *)((char *)(param_1) + 72u) = (uint32_t)(param_2);
 ;
       *(uint32_t *)((char *)(param_1) + 76u) = (uint32_t)(uVar1);

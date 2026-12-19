@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f17b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "POL_PossibleCheck_wrapper_100f17b0.h"
+#include "POL_PossibleCheck_100f1410.h"
 
-uint32_t POL_PossibleCheck_wrapper(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t POL_PossibleCheck_wrapper(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,9 +16,9 @@ uint32_t eax;
     uint32_t t3;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1410u)(1u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = POL_PossibleCheck(XI_CAST(unsigned char *, 1u), 1u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         ecx = t2;

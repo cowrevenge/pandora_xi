@@ -5,10 +5,9 @@
 #include "XiActorHandle_GetActor_10081550.h"
 #include "YmScheduler_IsLoadedSchedulerMoving_10062ed0.h"
 
-void menu_mp_mnnm_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void menu_mp_mnnm_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,9 +30,9 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -45,8 +44,8 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0x113bdu, 0x72617473u, eax, eax, 0u, 0u, edx, 0u, edx, 0x113bdu, &pnx_callee_eax, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0x113bdu, 0x72617473u, eax, eax, 0u, 0u, edx, 0u, 0x113bdu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {
         eax = t4;
@@ -61,15 +60,15 @@ L_101423d2: ;
 L_101423d9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetButtonStatus_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetButtonStatus_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t7 = (*out_edx);
     *out_edx = t7;
     return;
 L_101423e6: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetButtonStatus_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, eax, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t9 = machine_edx;
+    t8 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetButtonStatus_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 }

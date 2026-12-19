@@ -4,7 +4,7 @@
 #include "bitset_test_offset_30_101939a0.h"
 #include "config_bit_test_10193960.h"
 
-uint32_t FsChatFilterConfigMenu__getIcon(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_ecx)
+uint32_t FsChatFilterConfigMenu__getIcon(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -68,7 +68,7 @@ L_101982a8: ;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t3 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax), 0u));
-    t4 = in_ecx;
+    t4 = (*out_ecx);
     if ((uint8_t)t3 == 0u)
     {
         ecx = t4;

@@ -3,7 +3,7 @@
 #include "cpu_do_malloc_wrapper_inner_step_1000df30.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t cpu_do_malloc_wrapper_inner_step(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cpu_do_malloc_wrapper_inner_step(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,14 +32,14 @@ L_1000df45: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(t1, t1);
-    t5 = in_ecx;
+    t5 = (*out_ecx);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
     t6 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(t5, t6);
-    t8 = in_ecx;
-    t9 = machine_edx;
-    operator_delete(t3, in_eax);
-    t10 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
+    operator_delete(t3, (*out_eax));
+    t10 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)))
     {
         edx = t10;

@@ -3,7 +3,7 @@
 #include "menu_do_doKeydown_inner_step_b_10214660.h"
 #include "menu_do_C_a_102146f0.h"
 
-void menu_do_doKeydown_inner_step_b(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx)
+void menu_do_doKeydown_inner_step_b(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,7 +11,7 @@ void menu_do_doKeydown_inner_step_b(uint32_t param_1, uint32_t param_2, uint32_t
     int iVar1;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xc + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (336)) * 4));
       (menu_do_C_a(XI_CAST(unsigned char *, param_1), param_2, (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (364)) + (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (362)) +
-                           (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (26)) + (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (22)), in_edx), 0u);
+                           (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (26)) + (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (22)), (*out_edx)), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqrdTextureDestroy_in_file_sqsdAniso(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void sqrdTextureDestroy_in_file_sqsdAniso(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

@@ -6,9 +6,8 @@
 #include "XiFileManager_sysFileExists_101c4c70.h"
 #include "xiGetTime_100dbe10.h"
 
-void gcCacheGetInstallTime(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void gcCacheGetInstallTime(uint32_t pnx_entry, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -31,13 +30,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100e322du: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_100e322d;
-    case 0x100e3242u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e3242;
-    case 0x100e3250u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e3250;
-    case 0x100e326fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e326f;
-    case 0x100e3278u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e3278;
-    case 0x100e32a5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e32a5;
-    case 0x100e32bfu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_100e32bf;
+    case 0x100e322du: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_100e322d;
+    case 0x100e3242u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e3242;
+    case 0x100e3250u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e3250;
+    case 0x100e326fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e326f;
+    case 0x100e3278u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e3278;
+    case 0x100e32a5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e32a5;
+    case 0x100e32bfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_100e32bf;
     default: break;
     }
 E_100e3220:
@@ -60,9 +59,9 @@ E_100e3242:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t2 = (XiFileManager_sysFileExists(eax, ecx, edx), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = (XiFileManager_sysFileExists(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         if ((uint8_t)t2 == 0u)
         {
             ecx = t3;
@@ -77,9 +76,9 @@ E_100e3250:
         *out_edx = edx;
         t5 = (XI_GLOBAL(uint32_t, 0x10662dccu));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = (TextInputFiles_FileMngSubmitPath3F4Kind1(eax, t5, edx), 0u);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t6 = (TextInputFiles_FileMngSubmitPath3F4Kind1(t5, 0x10361d7cu, 0x104ae8b0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if ((int32_t)t6 < 0)
         {
             eax = t6;
@@ -100,15 +99,15 @@ E_100e3278:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = xiGetTime(0u, XI_CAST(unsigned char *, ecx), edx, edx, &pnx_callee_edx);
-        t10 = machine_edx;
+        t9 = xiGetTime(0u, XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t10 = (*out_edx);
         t11 = (XI_GLOBAL(uint32_t, 0x10662dccu));
         XI_GLOBAL(uint32_t, 0x104ae8b0u) = (uint32_t)(t9);
 ;
         XI_GLOBAL(uint32_t, 0x104ae8b4u) = (uint32_t)(0xffffffffu);
 ;
-        (TextInputFiles_FileMngQueuePath3F4Kind3(eax, t11, edx), 0u);
-        t12 = in_ecx;
+        (TextInputFiles_FileMngQueuePath3F4Kind3(t11, 0x10361d7cu, 0x104ae8b0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (*out_ecx);
         ecx = t12;
 L_100e32a5: ;
 E_100e32a5:

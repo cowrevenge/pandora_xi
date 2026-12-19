@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void item_sort_container_auto(uint32_t arg1, uint32_t in_edx);
+void item_sort_container_auto(uint32_t arg1, uint32_t *out_edx);

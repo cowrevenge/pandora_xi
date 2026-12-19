@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003b4a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyVbMng_fn_1003b4a0_1003b4a0.h"
+#include "CYyVbMng_fn_1003b4e0_1003b4e0.h"
 
-void CYyVbMng_fn_1003b4a0(struct CYyVbMng *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CYyVbMng_fn_1003b4a0(struct CYyVbMng *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +28,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         self->field_0x1c = (uint32_t)(0u);
 ;
         eax = t1;
@@ -34,7 +36,7 @@ uint32_t eax;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1003b4e0u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
+    CYyVbMng_fn_1003b4e0(0u, XI_PTRP(struct CYyVbMng *, self), eax, (uint32_t)(uintptr_t)(self), edx, in_esi, &pnx_callee_esi); return;
     return;
 L_1003b4ce: ;
     return;

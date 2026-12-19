@@ -4,7 +4,7 @@
 #include "KzObject_fn_1002a3b0_1002a3b0.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-void XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -18,7 +18,7 @@ void XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce(uint32_t param_1, uint32
     uint32_t piVar1;
     if (((xi_ld8(XI_PTR(unsigned char *, param_1) + (48)) & 4) == 0) && (piVar1 = (uint32_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(param_1, &pnx_callee_eax), 0u), xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) != 0)) {
         do {
-          (KzObject_fn_1002a3b0(0u, XI_CAST(struct KzObject *, 0u), in_ecx, param_2, param_1, param_3, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          (KzObject_fn_1002a3b0(0u, XI_CAST(struct KzObject *, 0u), (*out_ecx), param_2, param_1, param_3, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
           piVar1 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) + 4);
         } while (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) != 0);
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12)), 1, 0x18, 0);

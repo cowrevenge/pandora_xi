@@ -3,9 +3,10 @@
 #include "gcCacheParseSearchString2_100e3180.h"
 #include "FFWCaBuildQueryExInfo2_10106fd0.h"
 
-void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_ecx, uint32_t in_edx)
+void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,7 +15,7 @@ void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t para
     if (param_2 == (uint32_t)0x0) {
         param_2 = 0x103d3c84u;
       }
-      (FFWCaBuildQueryExInfo2(param_1, param_2, param_3, param_4, param_5, 0, 0x100e3070u, 0x100e3130u, in_ecx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (FFWCaBuildQueryExInfo2(param_1, param_2, param_3, param_4, param_5, 0, 0x100e3070u, 0x100e3130u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -28,7 +28,7 @@ uint32_t ebp;
 
     xi_st8(XI_PTR(unsigned char *, arg2) + (0), (uint8_t)(2u));
     xi_st8(XI_PTR(unsigned char *, arg2) + (1), (uint8_t)(0x83u));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = 3u;
     ebp = arg1;

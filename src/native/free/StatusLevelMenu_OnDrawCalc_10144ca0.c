@@ -4,11 +4,9 @@
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "gcZoneSendQue_SetIfNotQueued_10097fd0.h"
 
-void StatusLevelMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StatusLevelMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,9 +40,9 @@ uint32_t eax;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t2 = gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, 0x10147010u), 0u, 0u, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-            t3 = in_ecx;
-            t4 = machine_edx;
+            t2 = gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, 0x10147010u), 0u, 0u, ecx, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             if ((uint8_t)t2 == 0u)
             {
                 eax = t2;
@@ -77,8 +75,8 @@ uint32_t eax;
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                    t5 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x40u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-                    t6 = machine_edx;
+                    t5 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x40u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t6 = (*out_edx);
                     eax = t5;
                     edx = t6;
                 }

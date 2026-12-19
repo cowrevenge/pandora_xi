@@ -6,12 +6,11 @@
 #include "YkWndImage_SetPosAuto_101ef990.h"
 #include "YkWndTrack_YkWndTrack_GetCurEntry_101fb400.h"
 
-uint32_t YkWndTrack_YkWndTrack_OnKey(struct YkWndTrack *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t YkWndTrack_YkWndTrack_OnKey(struct YkWndTrack *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -42,8 +41,8 @@ double d7;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = YkWndTrack_YkWndTrack_GetCurEntry(XI_PTRP(struct YkWndTrack *, self), (uint32_t)(uintptr_t)(self));
-        t2 = machine_edx;
+        t1 = YkWndTrack_YkWndTrack_GetCurEntry(XI_PTRP(struct YkWndTrack *, self), (uint32_t *)(uintptr_t)(out_ecx));
+        t2 = (*out_edx);
         if (t1 == 0u)
         {
             eax = t1;
@@ -69,15 +68,15 @@ double d7;
                 d7 = (double)(float)(double)(int32_t)arg_0x4;
                 *out_edx = (uint32_t)(int16_t)t4;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                (YkWndImage_SetPosAuto(XI_CAST(unsigned char *, t5), cow_f2bits(d7), cow_f2bits((double)(float)(double)(int32_t)t6), 0u, cow_f2bits(d7), cow_f2bits((double)(float)(double)(int32_t)t6), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-                t8 = machine_edx;
+                (YkWndImage_SetPosAuto(XI_CAST(unsigned char *, t5), cow_f2bits(d7), cow_f2bits((double)(float)(double)(int32_t)t6), cow_f2bits((double)(float)(double)(int32_t)t6), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t8 = (*out_edx);
                 *out_edx = t8;
-                t9 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385040u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385040u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-                t10 = in_ecx;
-                t11 = machine_edx;
+                t9 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385040u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385040u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t10 = (*out_ecx);
+                t11 = (*out_edx);
                 *out_edx = t11;
-                t12 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t10), t10, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-                t13 = machine_edx;
+                t12 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t10), t10, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t13 = (*out_edx);
                 eax = t12;
                 edx = t13;
             }

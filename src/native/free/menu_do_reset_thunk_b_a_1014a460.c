@@ -6,7 +6,7 @@
 #include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a_101612d0.h"
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_shared_step_1014a260.h"
 
-uint32_t menu_do_reset_thunk_b_a(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_do_reset_thunk_b_a(uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,8 +31,8 @@ uint32_t eax;
     uint32_t t9;
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, eax, (XI_GLOBAL(uint32_t, 0x10578428u)), in_edx), 0u);
-    t3 = machine_edx;
+    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, eax, 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -47,8 +47,8 @@ uint32_t eax;
     t4 = (XI_GLOBAL(uint32_t, 0x10578428u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t5 = MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a(0u, edi, eax, ecx);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (t5 == 0u)
     {
         eax = t5;
@@ -78,7 +78,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t8 = CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step();
-    t9 = machine_edx;
+    t9 = (*out_edx);
     if (t8 == 0u)
     {
         eax = t8;
@@ -91,8 +91,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t10 = MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(esi);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if ((uint8_t)t10 == 0u)
     {
         eax = t10;

@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_10214060_10214040(uint32_t a0);

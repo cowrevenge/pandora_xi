@@ -6,10 +6,9 @@
 #include "cmd_parse_option_index_1007b6a0.h"
 #include "config_get_value_10193850.h"
 
-uint32_t cmd_layoutctrl(uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t cmd_layoutctrl(uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,8 +32,8 @@ uint32_t eax;
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     t3 = cmd_parse_option_index(XI_CAST(unsigned char *, t1), t1, 0x10357aa0u, 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 == 1u)
     {
         eax = t3 - 1u;
@@ -53,8 +52,8 @@ uint32_t eax;
     eax = eax - 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (config_get_value(0xc1u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t7 = machine_edx;
+    t6 = (config_get_value(0xc1u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t7 = (*out_edx);
     if (t6 == 0u)
     {
         edx = t7;
@@ -67,28 +66,28 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), esi, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t8 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), esi, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     *out_edx = t8;
     return arg3;
 L_1007ea8a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    (FsConfig_setConfigValue(0xc1u, 1u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t9 = machine_edx;
+    (FsConfig_setConfigValue(0xc1u, 1u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t9 = (*out_edx);
     *out_edx = t9;
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x132u, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x132u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t10 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x132u, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x132u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     *out_edx = t10;
     return arg3;
 L_1007eaae: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (FsConfig_setConfigValue(0xc1u, 0u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    (FsConfig_setConfigValue(0xc1u, 0u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t11 = (*out_edx);
     *out_edx = t11;
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x131u, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x131u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t12 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x131u, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x131u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_edx);
     *out_edx = t12;
     return arg3;
     return eax;

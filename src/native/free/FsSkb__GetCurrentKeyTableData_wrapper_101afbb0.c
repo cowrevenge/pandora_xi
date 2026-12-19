@@ -45,6 +45,7 @@ uint32_t r630;
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edi = edi;
     *out_eax = old;
+
     rb40 = (uint32_t)(uintptr_t)((FsSkb__GetCurrentKeyTableData_wrapper_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, &pnx_callee_eax), 0u));
     /* 101afbcb: test al, al / 101afbcd: je */
     if ((uint8_t)rb40 == 0u)

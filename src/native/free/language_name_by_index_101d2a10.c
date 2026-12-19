@@ -4,10 +4,9 @@
 #include "CTkMsgWinData_fn_101d29c0_101d29c0.h"
 #include "free_strcmpi_10314060_10314060.h"
 
-void language_name_by_index(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void language_name_by_index(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,8 +30,8 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (CTkMsgWinData_fn_101d29c0(4u, 0u, eax, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -42,9 +41,9 @@ uint32_t eax;
     ecx = t2;
     edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb84u, in_eax, 0u, 0u, ecx, edx, 0u, edx, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb84u, in_eax, 0u, 0u, ecx, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         edx = t6;
@@ -53,9 +52,9 @@ uint32_t eax;
     ecx = t5;
     edx = t6;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb7cu, in_eax, 0u, 0u, ecx, edx, 0u, edx, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb7cu, in_eax, 0u, 0u, ecx, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 != 0u)
     {
         ecx = t8;
@@ -68,9 +67,9 @@ uint32_t eax;
     return;
 L_101d2a5f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb74u, in_eax, 0u, 0u, ecx, edx, 0u, edx, &pnx_callee_edx);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t10 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb74u, in_eax, 0u, 0u, ecx, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (t10 != 0u)
     {
         ecx = t11;
@@ -83,8 +82,8 @@ L_101d2a5f: ;
     return;
 L_101d2a84: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb6cu, in_eax, 0u, 0u, ecx, edx, 0u, edx, &pnx_callee_edx);
-    t14 = machine_edx;
+    t13 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb6cu, in_eax, 0u, 0u, ecx, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = (*out_edx);
     if (t13 != 0u)
     {
         edx = t14;

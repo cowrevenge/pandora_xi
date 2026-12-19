@@ -6,10 +6,9 @@
 #include "CD3DXRenderToEnvMap_ctor_102ea02e.h"
 #include "CD3DXRenderToEnvMap_scalar_deleting_dtor_102da79f.h"
 
-uint32_t D3DXCreateRenderToEnvMap(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t D3DXCreateRenderToEnvMap(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,8 +28,8 @@ uint32_t eax;
         if (arg6 != 0u)
         {
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t1 = Allocator_Generic(0x494u, in_eax, in_edx, &pnx_callee_edx);
-            t2 = machine_edx;
+            t1 = Allocator_Generic(0x494u, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+            t2 = (*out_edx);
             if (t1 == 0u)
             {
                 edx = t2;
@@ -43,7 +42,7 @@ uint32_t eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
                 t3 = (CD3DXRenderToEnvMap_ctor(eax, &pnx_callee_eax), 0u);
-                t4 = machine_edx;
+                t4 = (*out_edx);
                 edx = t4;
                 esi = t3;
             }
@@ -51,7 +50,7 @@ uint32_t eax;
             {
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 t5 = CD3DXRenderToEnvMap_Init(XI_CAST(unsigned char *, esi), arg1, arg2, 1u, arg3, arg4, arg5);
-                t6 = machine_edx;
+                t6 = (*out_edx);
                 if ((int32_t)t5 >= 0)
                 {
                     edx = t6;
@@ -64,7 +63,7 @@ uint32_t eax;
                     edi = t5;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                     CD3DXRenderToEnvMap_scalar_deleting_dtor(XI_CAST(unsigned char *, esi), 1u, esi, esi, 1u);
-                    t7 = machine_edx;
+                    t7 = (*out_edx);
                     eax = edi;
                     edx = t7;
                 }

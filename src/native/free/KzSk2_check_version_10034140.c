@@ -4,7 +4,7 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "Kz_check_version_noop_10017d50.h"
 
-void KzSk2_check_version(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KzSk2_check_version(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,14 +28,14 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         (Kz_check_version_noop(), 0u);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         t3 = xi_ld8(self + (48));
         *out_eax = t3;
         *out_edx = t2;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
         t4 = (ErrorReport_NoOpVarargsA(), 0u);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }

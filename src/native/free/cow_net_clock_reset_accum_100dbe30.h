@@ -2,6 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
+#include "constants.h"
 typedef struct PnxNetClockReset
 {
     uint32_t seconds_value; /* what +0x0c takes from the query's eax (0x100dbe42) */

@@ -4,7 +4,7 @@
 #include "menu_windowps_OnKeyDown_step_TestBit64_inner_step_10193a40.h"
 #include "menu_windowps_fn_10193a10_10193a10.h"
 
-void menu_windowps_fn_1019a810(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_windowps_fn_1019a810(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

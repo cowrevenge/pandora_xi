@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "registry_read_region_code_100160c0.h"
 
-uint32_t registry_read_region_code(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t registry_read_region_code(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,15 +23,15 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100160d0u: eax = in_eax; ecx = in_ecx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-16)); in_ebx = xi_ld32(pnx_sp0 + (-12)); *out_ebx = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-16)); goto E_100160d0;
-    case 0x100160d2u: eax = in_eax; ecx = in_ecx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-16)); in_ebx = xi_ld32(pnx_sp0 + (-12)); *out_ebx = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-16)); goto E_100160d2;
-    case 0x100160f9u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_100160f9;
-    case 0x100160fdu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_100160fd;
-    case 0x1001612au: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_1001612a;
-    case 0x1001612eu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_1001612e;
-    case 0x10016137u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; esi = machine_esi; goto E_10016137;
-    case 0x1001613bu: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; esi = machine_esi; goto E_1001613b;
-    case 0x10016142u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; esi = machine_esi; goto E_10016142;
+    case 0x100160d0u: eax = (*out_eax); ecx = (*out_ecx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-16)); in_ebx = xi_ld32(pnx_sp0 + (-12)); *out_ebx = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-16)); goto E_100160d0;
+    case 0x100160d2u: eax = (*out_eax); ecx = (*out_ecx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-16)); in_ebx = xi_ld32(pnx_sp0 + (-12)); *out_ebx = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-16)); goto E_100160d2;
+    case 0x100160f9u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_100160f9;
+    case 0x100160fdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_100160fd;
+    case 0x1001612au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_1001612a;
+    case 0x1001612eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; ebx = machine_ebx & 0xffffff00u; goto E_1001612e;
+    case 0x10016137u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; goto E_10016137;
+    case 0x1001613bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; goto E_1001613b;
+    case 0x10016142u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; goto E_10016142;
     default: break;
     }
 E_100160c0:
@@ -82,8 +82,8 @@ E_100160fd:
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
         t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032900cu))))(t3, 0x1034f498u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));   /* advapi32.dll!RegQueryValueExA */
-        t5 = in_ecx;
-        t6 = in_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         eax = t4;
         ecx = t5;
         edx = t6;

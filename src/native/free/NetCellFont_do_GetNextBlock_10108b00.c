@@ -4,14 +4,12 @@
 #include "NetCellFont_GetNextBlock_10108870.h"
 #include "debug_hex_dump_with_address_10108b50.h"
 
-void NetCellFont_do_GetNextBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void NetCellFont_do_GetNextBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -55,8 +53,8 @@ L_10108b13: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (uint32_t)(uintptr_t)((NetCellFont_GetNextBlock((uint32_t)(uintptr_t)(self), eax, &pnx_callee_eax), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -69,7 +67,7 @@ L_10108b32: ;
     {
         *out_ebx = ebx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (debug_hex_dump_with_address((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0u, 0u, 0u, arg1, 0u, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, 0u, 0u, 0u, 0u, 0u, arg1, 0u, ebx, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (debug_hex_dump_with_address((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0u, 0u, 0u, arg1, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
     *out_ebx = in_ebx;
     return;

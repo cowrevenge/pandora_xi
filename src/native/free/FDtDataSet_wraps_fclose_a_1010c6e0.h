@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FDtDataSet_wraps_fclose_a(uint32_t param_1, uint32_t in_eax, uint32_t in_edx);
+void FDtDataSet_wraps_fclose_a(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);

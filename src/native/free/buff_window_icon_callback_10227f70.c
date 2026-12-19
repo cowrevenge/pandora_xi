@@ -11,10 +11,9 @@
 #include "ntGameTimeGet_101039e0.h"
 #include "status_icon_draw_10026ad0.h"
 
-void buff_window_icon_callback(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void buff_window_icon_callback(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -52,12 +51,12 @@ double d14;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     t3 = arg_0x14;
     *out_edx = t2;
-    t4 = (buff_window_icon_callback_shared_step(arg1, t3, eax, arg1, edx, &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (buff_window_icon_callback_shared_step(arg1, t3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -72,8 +71,8 @@ double d14;
         edi = t4;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t7 = (config_get_value(0xc3u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-        t8 = machine_edx;
+        t7 = (config_get_value(0xc3u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+        t8 = (*out_edx);
         if (t7 == 0u)
         {
             edx = t8;
@@ -92,7 +91,7 @@ double d14;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 t9 = (buff_window_icon_callback_read_members_helper_a(edi, &pnx_callee_eax), 0u);
-                t10 = machine_edx;
+                t10 = (*out_edx);
                 if (t9 == 0xffu)
                 {
                     edx = t10;
@@ -118,8 +117,8 @@ double d14;
                         d14 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (648)) * (double)(XI_GLOBAL(float, 0x1033c280u)));
                         xi_fpush(pnx_st, pnx_top, d14);
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-                        t16 = machine_edx;
+                        t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+                        t16 = (*out_edx);
                         edx = t16;
                         ebx = ((0x40u - t15 | 0xffff8000u) << 8u | 0x40u - t15) << 8u | 0x40u - t15;
                     }
@@ -129,7 +128,7 @@ double d14;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t17 = (buff_window_icon_callback_read_members_helper(edi, &pnx_callee_eax), 0u);
-        t18 = machine_edx;
+        t18 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, arg1 + arg_0x14 + 0x2d0u), (uint8_t)((uint8_t)t17));
         t19 = (MenuPanels_DrawTargetEntryIcons_get_member_helper(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
         t20 = (XI_GLOBAL(uint32_t, 0x106671b8u));
@@ -145,8 +144,8 @@ double d14;
             edx = t19;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t21 = (KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons(XI_CAST(uint32_t *, ecx), eax, &pnx_callee_eax), 0u);
-            t22 = machine_edx;
+            t21 = (KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+            t22 = (*out_edx);
             if ((uint8_t)t21 != 1u)
             {
                 edx = t22;
@@ -161,8 +160,8 @@ double d14;
         *out_eax = arg3 + 1u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t24 = (status_icon_draw(XI_CAST(unsigned char *, edx), arg3 + 1u, arg4 + 1u, t23, ebx, 0u, t23, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t25 = machine_edx;
+        t24 = (status_icon_draw(XI_CAST(unsigned char *, edx), arg3 + 1u, arg4 + 1u, t23, ebx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t25 = (*out_edx);
         eax = t24;
         edx = t25;
     }

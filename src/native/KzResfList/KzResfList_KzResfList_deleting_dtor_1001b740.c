@@ -3,7 +3,7 @@
 #include "KzResfList_KzResfList_deleting_dtor_1001b740.h"
 #include "KzResfList_dtor_1001b760.h"
 
-void KzResfList_KzResfList_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void KzResfList_KzResfList_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -4,7 +4,7 @@
 #include "CMediaType_ctor_1026a150.h"
 #include "CMediaType_dtor_1026a140.h"
 
-uint32_t CEnumMediaTypes_Skip(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CEnumMediaTypes_Skip(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[172];
@@ -50,7 +50,7 @@ L_102623c7: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0));
     xi_st32(pnx_sp0 + (-104), xi_ld32(pnx_sp0 + (-92)));
     t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (16))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (8)));
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (t3 == xi_ld32(XI_PTR(unsigned char *, arg1) + (12)))
     {
         edx = t4;
@@ -69,7 +69,7 @@ L_102623f0: ;
     t8 = arg2 + xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    (CMediaType_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-84)), 0u, edx, &pnx_callee_eax), 0u);
+    (CMediaType_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-84)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84))));
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) - 1u;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(t9));
@@ -78,10 +78,10 @@ L_102623f0: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0));
     t10 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0));
     t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (52))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (8)), t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)));
-    t12 = machine_edx;
+    t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
-    (CMediaType_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-84)), 0u, t12), 0u);
-    t13 = machine_edx;
+    (CMediaType_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-84)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (*out_edx);
     t14 = xi_ld32(pnx_sp0 + (-12));
     t15 = xi_ld32(pnx_sp0 + (-88));
     t16 = xi_ld32(pnx_sp0 + (-92));

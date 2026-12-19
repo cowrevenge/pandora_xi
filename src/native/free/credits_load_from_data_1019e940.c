@@ -7,11 +7,11 @@
 #include "credits_do_isShortcutAssined_1019ea00.h"
 #include "credits_find_menu_shape_file_1019dff0.h"
 
-uint32_t credits_load_from_data(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t credits_load_from_data(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,8 +41,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (uint32_t)(uintptr_t)((credits_find_menu_shape_file((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, edx, &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((credits_find_menu_shape_file((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (*out_edx);
     if ((int32_t)t2 >= 0)
     {
         eax = t2;
@@ -54,7 +54,7 @@ uint32_t eax;
 L_1019e965: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), arg1, eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx, in_esi, edx, &pnx_callee_edx, &pnx_callee_esi);
+    t4 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), arg1, eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx, in_esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((int32_t)t4 >= 0)
     {
         edi = t4;
@@ -65,7 +65,7 @@ L_1019e965: ;
 L_1019e984: ;
     t5 = edi + xi_ld8(self + (85)) + xi_ld8(self + (86)) + 1u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0x2cu), XI_CAST(unsigned char *, t5), 0x1037a868u, in_ebx, 0u, eax, 0u, edi, edx, 0u, edi, edx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0x2cu), XI_CAST(unsigned char *, t5), 0x1037a868u, in_ebx, 0u, eax, 0u, edi, edx, 0u, edi, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t6 = edi + xi_ld8(self + (85)) + xi_ld8(self + (86)) + 1u;
     t7 = xi_ld8(self + (85));
     xi_st32(self + (48), (uint32_t)(t6));
@@ -75,8 +75,8 @@ L_1019e9be: ;
     *out_eax = eax;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t9 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), arg1, t8, edi, 0u, eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
-    t10 = machine_edx;
+    t9 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), arg1, t8, edi, 0u, eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = (*out_edx);
     if ((int32_t)t9 < (int32_t)edi)
     {
         eax = t9;
@@ -85,7 +85,7 @@ L_1019e9be: ;
     eax = t9;
     edx = t10;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (credits_do_isShortcutAssined((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx), 0u);
+    (credits_do_isShortcutAssined((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(self + (76), (uint32_t)(arg2));
     xi_st32(self + (80), (uint32_t)(arg3));
     return 1u;

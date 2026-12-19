@@ -4,7 +4,7 @@
 #include "MenuPanels_ClearHeaderFields_102281c0.h"
 #include "MenuPanels_ConstructBuffersAt8_shared_step_10227080.h"
 
-uint32_t MenuPanels_ConstructBuffersAt8(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MenuPanels_ConstructBuffersAt8(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +25,7 @@ L_1022820d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, esi), eax, edx);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (edi != 1u)
     {
         eax = t1;

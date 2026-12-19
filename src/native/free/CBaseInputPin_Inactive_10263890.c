@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseInputPin_Inactive_10263890.h"
 
-uint32_t CBaseInputPin_Inactive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CBaseInputPin_Inactive(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,7 +26,7 @@ L_102638a5: ;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (24))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax);
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return t2;
     return eax;

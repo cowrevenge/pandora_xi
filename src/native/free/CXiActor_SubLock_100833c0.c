@@ -4,7 +4,7 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "XiActor_GetActorLockFlag_100833f0.h"
 
-void CXiActor_SubLock(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CXiActor_SubLock(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -21,8 +21,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((XiActor_GetActorLockFlag((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint16_t)t1 != 0u)
     {
         edx = t3;
@@ -35,7 +35,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t4 = (ErrorReport_NoOpVarargsA(), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_100833dc: ;

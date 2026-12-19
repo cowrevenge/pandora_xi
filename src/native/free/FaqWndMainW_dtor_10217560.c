@@ -3,7 +3,7 @@
 #include "FaqWndMainW_dtor_10217560.h"
 #include "CTkObject_dtor_10126330.h"
 
-void FaqWndMainW_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FaqWndMainW_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ L_10217576: ;
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (12))))(ecx, 1u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }

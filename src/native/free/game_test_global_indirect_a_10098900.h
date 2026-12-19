@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_test_global_indirect_a(uint32_t in_eax, uint32_t *out_eax);
+void game_test_global_indirect_a(uint32_t *out_eax);

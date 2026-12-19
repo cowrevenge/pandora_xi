@@ -4,7 +4,7 @@
 #include "SqVec_Dot_10274890.h"
 #include "SqVec_Sub_102749e0.h"
 
-uint32_t SqVec_do_Dot(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqVec_do_Dot(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,8 +37,8 @@ double d10;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-16)));
     t2 = SqVec_Dot(t1, t1, pnx_st, pnx_top, 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     arg_0xc = (float)((float)d5);
     if (!(d5 < (XI_GLOBAL(double, 0x10340b18u))))
@@ -62,13 +62,13 @@ L_1027478e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
     (SqVec_Sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
     t7 = SqVec_Dot((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), esi, pnx_st, pnx_top, 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     d9 = xi_fpop(pnx_st, pnx_top);
     d10 = xi_fr(pnx_fcw, d9 / (double)arg_0xc);
     d11 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (4))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)));

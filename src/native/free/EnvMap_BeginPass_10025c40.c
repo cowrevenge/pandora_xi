@@ -7,10 +7,9 @@
 #include "TexRef_SetTexture_10075960.h"
 #include "matrix44_set_identity_100279b0.h"
 
-uint32_t EnvMap_BeginPass(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t EnvMap_BeginPass(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
@@ -62,7 +61,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-64)));
     t1 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10456e88u)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10456e88u));
@@ -93,7 +92,7 @@ L_10025c67: ;
         *out_edx = arg2;
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
         (TexRef_SetTexture(XI_CAST(unsigned char *, eax + 0x30u), 0u), 0u);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         edx = t5;
     }
     xi_st32(pnx_sp0 + (-68), (uint32_t)(8u));
@@ -141,7 +140,7 @@ L_10025c67: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
             t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t10) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, t10) + (0)), t10, 0x80u, 7u);
-            t12 = machine_edx;
+            t12 = (*out_edx);
             eax = t11;
             edx = t12;
         }
@@ -151,7 +150,7 @@ L_10025c67: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(arg3));
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)((XI_GLOBAL(uint32_t, 0x10456e74u))));
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x10456e78u))));
-    (Mat4_PreMultiply(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg3, 0u, 0u, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (Mat4_PreMultiply(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg3, 0u, 0u, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(0x89u));
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
@@ -178,7 +177,7 @@ L_10025c67: ;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t17));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (148))))(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0)), t17, 0x10u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
-    t18 = machine_edx;
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(0x18u));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
@@ -283,7 +282,7 @@ L_10025c67: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x10456e8cu));
     t36 = (XI_GLOBAL(uint32_t, 0x10456e8cu));
     t37 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0)), t35, 0x3cu, t36);
-    t38 = machine_edx;
+    t38 = (*out_edx);
     t39 = (MathVector_Nop(), 0u);
     return (t39 & 0xffffff00u) | 1u;
     return eax;

@@ -7,6 +7,7 @@ void ZoneMap_logic_small(unsigned char *self, uint32_t *out_edx)
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
+
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x355c8u);
     esi = 0x3e7u;
 L_1017b4bc: ;

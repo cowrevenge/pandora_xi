@@ -5,14 +5,17 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "KaHelpMes_ClearHelpMes_102211b0.h"
+#include "KaListBox_OnKeyDown_10222150.h"
 #include "KaMenuMagicSel_OnKeyDown_inner_step_1022c8e0.h"
+#include "KaMenuMagicSel_SelectTarget_1022c7a0.h"
 #include "YmSePlayBeep_10037c50.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
-void KaMenuMagicSel_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void KaMenuMagicSel_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -68,8 +71,8 @@ uint32_t eax;
     *out_eax = arg2;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10222150u)(arg1, arg2);
-    t2 = in_edx;
+    t1 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 L_1022ca6a: ;
@@ -90,20 +93,20 @@ L_1022ca6a: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (192))) + (8));
     *out_eax = t3;
     t4 = xi_ld32(self + (192));
-    t5 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, 0u, t4, &pnx_callee_edx), 0u);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t5 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, 0u, t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_edx = t7;
-    t8 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t6), t6, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t9 = in_edx;
+    t8 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t6), t6, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 L_1022caad: ;
     t10 = xi_ld32(self + (8));
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t10, 1u, (uint32_t)(int16_t)arg1 - 6u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t12 = in_edx;
+    t11 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t10, 1u, (uint32_t)(int16_t)arg1 - 6u, (*out_edx), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     *out_edx = t12;
     return;
 L_1022cac2: ;
@@ -117,9 +120,9 @@ L_1022cac2: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 5u;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x1022c7a0u)();
-    t14 = in_ecx;
-    t15 = in_edx;
+    t13 = (uint32_t)(uintptr_t)(KaMenuMagicSel_SelectTarget(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebx, in_edi, edx, in_esi, in_edi, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     if ((uint8_t)t13 != 0u)
     {
         eax = t13;
@@ -133,8 +136,8 @@ L_1022cac2: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t17 = in_edx;
+    t16 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t17;
     return;
@@ -144,8 +147,8 @@ L_1022cae3: ;
     *out_eax = arg2;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10222150u)(arg1, arg2);
-    t19 = in_edx;
+    t18 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t19 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t19;
     return;
@@ -160,7 +163,7 @@ L_1022cb17: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     (KaHelpMes_ClearHelpMes((XI_GLOBAL(uint32_t, 0x105781f8u)) + 0x20u, 2u, edx), 0u);
-    t20 = in_edx;
+    t20 = (*out_edx);
     if (xi_ld32(self + (192)) == 0u)
     {
         eax = xi_ld32(self + (192));
@@ -172,8 +175,8 @@ L_1022cb17: ;
         t21 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t22 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t21, 0u, t21, &pnx_callee_edx), 0u);
-        t23 = in_edx;
+        t22 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t21, 0u, t21, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t23 = (*out_edx);
         eax = t22;
         edx = t23;
     }
@@ -190,8 +193,8 @@ L_1022cb48: ;
     *out_eax = t24;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t25 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, (uint32_t)(int16_t)arg1 - 5u), (uint32_t)(int16_t)arg1 - 5u, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t26 = in_edx;
+    t25 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, (uint32_t)(int16_t)arg1 - 5u), (uint32_t)(int16_t)arg1 - 5u, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t26 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t26;
     return;
@@ -201,8 +204,8 @@ L_1022cb6a: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t27 = (uint32_t)(uintptr_t)((KaMenuMagicSel_OnKeyDown_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u), 0u));
-    t28 = in_ecx;
-    t29 = in_edx;
+    t28 = (*out_ecx);
+    t29 = (*out_edx);
     xi_st32(self + (108), (uint32_t)(1u));
     xi_st8(self + (188), (uint8_t)(0u));
     eax = t27;
@@ -212,8 +215,8 @@ L_1022cb7e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t30 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t31 = in_edx;
+    t30 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t31 = (*out_edx);
     eax = t30;
     edx = t31;
 L_1022cb83: ;

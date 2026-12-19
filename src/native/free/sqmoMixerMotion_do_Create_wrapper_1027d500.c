@@ -3,7 +3,7 @@
 #include "sqmoMixerMotion_do_Create_wrapper_1027d500.h"
 #include "SqmoPlaybackChannel_Create_wrapper_10292ba0.h"
 
-uint32_t sqmoMixerMotion_do_Create_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmoMixerMotion_do_Create_wrapper(uint32_t arg1, uint32_t arg2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -26,8 +26,8 @@ uint32_t eax;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     *out_ecx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = (SqmoPlaybackChannel_Create_wrapper(t4, t3, t2, t1, eax, ecx, 0u, &pnx_callee_eax), 0u);
-    t6 = in_ecx;
+    t5 = (SqmoPlaybackChannel_Create_wrapper(t4, t3, t2, t1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_ecx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
@@ -59,7 +59,7 @@ L_1027d544: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102930c0u)(edi, arg2);
-    t8 = in_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     return edi;
     return eax;

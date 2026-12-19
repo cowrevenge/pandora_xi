@@ -3,7 +3,7 @@
 #include "FsTextInput_convertFirstWord_101b72b0.h"
 #include "FsPhraseConstructor_FsPhraseConstructor_convertFirstWord_101acac0.h"
 
-void FsTextInput_convertFirstWord(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void FsTextInput_convertFirstWord(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;

@@ -5,7 +5,7 @@
 #include "SqMatrixConnect_Zero_1027eb20.h"
 #include "sq_matrix44_copy_1027eb30.h"
 
-void SqhiNode_Init(uint32_t *param_1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void SqhiNode_Init(uint32_t *param_1, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -35,10 +35,10 @@ void SqhiNode_Init(uint32_t *param_1, uint32_t in_ecx, uint32_t in_edi, uint32_t
 ;
       *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(0);
 ;
-      (SqMatrixConnect_SetIdentity(in_edi, 0u, in_ecx, in_edx), 0u);
+      (SqMatrixConnect_SetIdentity(in_edi, 0u, (*out_ecx), (*out_edx)), 0u);
       *(uint8_t *)((char *)(param_1) + 116u) = (uint8_t)(0xff);
 ;
-      SqMatrixConnect_Zero((in_esi + 120u), in_edx, 0u, in_edx);
+      SqMatrixConnect_Zero((in_esi + 120u), (*out_edx), 0u, (*out_edx));
       (sq_matrix44_copy((in_esi + 184u), in_edi, 0u), 0u);
       return;
 /* COW_LIFTED END */

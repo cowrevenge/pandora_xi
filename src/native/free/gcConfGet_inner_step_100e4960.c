@@ -28,7 +28,7 @@ uint32_t eax;
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (184288));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (184296), (uint32_t)(t2));
     *out_edx = arg1;
-    return (xi_ld32(XI_PTR(unsigned char *, (arg1 >> 0x1eu) * 4u + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2cfe4u)) & arg1 & 0x3fffffffu) != 0u;
+return (uint32_t)(uintptr_t)((xi_ld32(XI_PTR(unsigned char *, (arg1 >> 0x1eu) * 4u + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2cfe4u)) & arg1 & 0x3fffffffu) != 0u);
 L_100e49b3: ;
     *out_edx = edx;
     return eax & 0xffffff00u;

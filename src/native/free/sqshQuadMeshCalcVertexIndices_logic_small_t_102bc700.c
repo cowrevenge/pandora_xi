@@ -4,7 +4,7 @@
 #include "sqshQuadMeshCalcVertexIndices_logic_small_b_102bc4a0.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_m_102bc600.h"
 
-uint32_t sqshQuadMeshCalcVertexIndices_logic_small_t(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t entry_esi, uint32_t esi, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t sqshQuadMeshCalcVertexIndices_logic_small_t(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t entry_esi, uint32_t esi, uint32_t *out_eax, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,6 +41,6 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_t(uint32_t param1, uint32_t p
     *out_esi = entry_esi;
 
     /* eax and edx are whatever the last call left behind. */
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

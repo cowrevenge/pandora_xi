@@ -6,6 +6,7 @@
 void KzFQuat_KzFQuat_add(struct KzFQuat *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -16,7 +17,7 @@ double d1;
 ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-20)));
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, 0u, &pnx_callee_eax), 0u);
+    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_eax, &pnx_callee_edx), 0u);
     d1 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)) + (double)(self->field_0x0));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d1));
     d2 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)) + (double)(self->field_0x4));

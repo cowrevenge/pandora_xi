@@ -2,10 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMenuDrawInit_step_gcConfFlagGet_a_101aafe0.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
+#include "NetCellFont_GetBlock2CFD8_100e47a0.h"
 #include "gcConfFlagGet_100e47c0.h"
 #include "send_0x0DB_config_language_wrapper_b_100e4610.h"
 
-void FsMenuDrawInit_step_gcConfFlagGet_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void FsMenuDrawInit_step_gcConfFlagGet_a(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
@@ -30,8 +31,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-4)));
     t1 = gcConfFlagGet(0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 1u)
     {
         ecx = t2;
@@ -41,8 +42,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47a0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         if ((uint8_t)t4 != 0u)
         {
             ecx = t5;
@@ -54,9 +55,9 @@ uint32_t eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t7 = (send_0x0DB_config_language_wrapper_b(ecx, edx, &pnx_callee_eax), 0u);
-                t8 = in_ecx;
-                t9 = machine_edx;
+                t7 = (send_0x0DB_config_language_wrapper_b(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t8 = (*out_ecx);
+                t9 = (*out_edx);
                 if ((uint8_t)t7 == 0u)
                 {
                     eax = t7;

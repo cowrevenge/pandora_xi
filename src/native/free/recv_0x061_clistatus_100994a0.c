@@ -3,7 +3,7 @@
 #include "recv_0x061_clistatus_100994a0.h"
 #include "recv_0x061_clistatus_inner_step_100f9920.h"
 
-uint32_t recv_0x061_clistatus(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x061_clistatus(uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -116,7 +116,7 @@ uint32_t eax;
     XI_GLOBAL(uint32_t, 0x10485694u) = (uint32_t)(t22);
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (recv_0x061_clistatus_inner_step(t22, XI_CAST(uint32_t *, t23), t20), 0u);
+    (recv_0x061_clistatus_inner_step(t22, t23), 0u);
     t24 = xi_ld32(XI_PTR(unsigned char *, arg3) + (100));
     XI_GLOBAL(uint32_t, 0x10485698u) = (uint32_t)(t24);
 ;
@@ -167,7 +167,7 @@ L_100995e9: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
         t30 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(ecx);
-        t31 = in_edx;
+        t31 = (*out_edx);
         eax = t30;
         edx = t31;
     }

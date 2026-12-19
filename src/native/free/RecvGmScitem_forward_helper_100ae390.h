@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void RecvGmScitem_forward_helper(uint32_t *sp0, uint32_t param, uint32_t arg_0x4);
+void RecvGmScitem_forward_helper(uint32_t param, uint32_t arg_0x4);

@@ -3,10 +3,9 @@
 #include "CYyModelBase_bit_math_small_10025150.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-void CYyModelBase_bit_math_small(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void CYyModelBase_bit_math_small(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,9 +31,9 @@ L_10025162: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, esi), esi + 0xcu, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, esi), esi + 0xcu, eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(self + (68)))
         {
             ecx = t1;

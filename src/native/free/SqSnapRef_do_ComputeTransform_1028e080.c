@@ -4,17 +4,16 @@
 #include "SqBoneTransform_ComputeTransform_1027cd50.h"
 #include "SqDebug_InvokeCallback18_10285810.h"
 #include "SqMatrixConnect_TransformVec3_1027efa0.h"
+#include "SqskSkeleton_Release_1027c9f0.h"
 #include "vec4_copy_1027a720.h"
 
-void SqSnapRef_do_ComputeTransform(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void SqSnapRef_do_ComputeTransform(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
@@ -43,14 +42,14 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1028e095u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-48)); in_esi = xi_ld32(pnx_sp0 + (-44)); *out_edi = xi_ld32(pnx_sp0 + (-48)); *out_esi = xi_ld32(pnx_sp0 + (-44)); goto E_1028e095;
-    case 0x1028e09eu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-48)); in_esi = xi_ld32(pnx_sp0 + (-44)); *out_edi = xi_ld32(pnx_sp0 + (-48)); *out_esi = xi_ld32(pnx_sp0 + (-44)); goto E_1028e09e;
-    case 0x1028e0c7u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1028e0c7;
-    case 0x1028e0f8u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1028e0f8;
-    case 0x1028e118u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1028e118;
-    case 0x1028e13eu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1028e13e;
-    case 0x1028e148u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1028e148;
-    case 0x1028e157u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1028e157;
+    case 0x1028e095u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-48)); in_esi = xi_ld32(pnx_sp0 + (-44)); *out_edi = xi_ld32(pnx_sp0 + (-48)); *out_esi = xi_ld32(pnx_sp0 + (-44)); goto E_1028e095;
+    case 0x1028e09eu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-48)); in_esi = xi_ld32(pnx_sp0 + (-44)); *out_edi = xi_ld32(pnx_sp0 + (-48)); *out_esi = xi_ld32(pnx_sp0 + (-44)); goto E_1028e09e;
+    case 0x1028e0c7u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1028e0c7;
+    case 0x1028e0f8u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1028e0f8;
+    case 0x1028e118u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_1028e118;
+    case 0x1028e13eu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_1028e13e;
+    case 0x1028e148u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1028e148;
+    case 0x1028e157u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_1028e157;
     default: break;
     }
 E_1028e080:
@@ -75,7 +74,7 @@ E_1028e09e:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-48)));
-    (SqBoneTransform_ComputeTransform(arg2, t1, (uint32_t)(uintptr_t)(pnx_sp0 + (-40)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, 0u, 0u, ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    (SqBoneTransform_ComputeTransform(arg2, t1, (uint32_t)(uintptr_t)(pnx_sp0 + (-40)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     if (esi != 0u)
     {
 E_1028e0c7:
@@ -115,8 +114,8 @@ E_1028e118:
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
         (vec4_copy(XI_CAST(uint32_t *, eax + 0x68u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
-        t9 = in_ecx;
-        t10 = in_edx;
+        t9 = (*out_ecx);
+        t10 = (*out_edx);
         ecx = t9;
         edx = t10;
     }
@@ -138,7 +137,7 @@ L_1028e157: ;
 E_1028e157:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1027c9f0u)(arg1);
+    (SqskSkeleton_Release(XI_CAST(uint32_t *, arg1), arg1), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));
     return;

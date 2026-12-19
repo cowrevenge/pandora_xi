@@ -8,10 +8,9 @@
 #include "NT_wraps_ntGameInit_do_ntTimeNowGet_100d9990.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t NT_do_get_instance(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t NT_do_get_instance(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -50,9 +49,9 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)((NT_wraps_ntGameInit_do_ntTimeNowGet((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((NT_wraps_ntGameInit_do_ntTimeNowGet((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (xi_ld32(self + (4)) == 0u)
     {
         eax = xi_ld32(self + (4));
@@ -76,8 +75,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = (CApp_get_instance(&pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         eax = t4;
@@ -91,13 +90,13 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = gcZoneFlgOrSet(0x400u, eax, ecx, edx, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = gcZoneFlgOrSet(0x400u, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     *out_edx = t9;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t10 = gcZoneFlgOrSet(1u, eax, ecx, edx, &pnx_callee_edx);
-    t11 = machine_edx;
+    t10 = gcZoneFlgOrSet(1u, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(0u));
     *out_edx = t11;
     return (t10 & 0xffffff00u) | (uint8_t)ebx;
@@ -107,8 +106,8 @@ L_100d99ef: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     t12 = KmItem_fn_100fc160();
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if ((t12 >> 8u & 2u) == 0u)
     {
         eax = t12;
@@ -124,8 +123,8 @@ L_100d99ef: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t15 = KmItem_fn_100fc160();
-    t16 = in_ecx;
-    t17 = machine_edx;
+    t16 = (*out_ecx);
+    t17 = (*out_edx);
     if ((t15 >> 8u & 4u) == 0u)
     {
         eax = t15;
@@ -141,8 +140,8 @@ L_100d9a03: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t18 = KmItem_fn_100fc160();
-    t19 = in_ecx;
-    t20 = machine_edx;
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     if ((t18 >> 8u & 0x20u) == 0u)
     {
         eax = t18;
@@ -157,8 +156,8 @@ L_100d9a03: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t21 = KmItem_fn_100fc160();
-    t22 = in_ecx;
-    t23 = machine_edx;
+    t22 = (*out_ecx);
+    t23 = (*out_edx);
     if ((t21 >> 8u & 0x40u) != 0u)
     {
         eax = t21;
@@ -175,11 +174,11 @@ L_100d9a17: ;
     *out_edx = t24;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t25 = (App_SetGlobalAndClearCamera_set_global_helper(1u), 0u);
-    t26 = in_ecx;
-    t27 = machine_edx;
+    t26 = (*out_ecx);
+    t27 = (*out_edx);
     *out_edx = t27;
     t28 = (Camera_ClearByte0A(), 0u);
-    t29 = machine_edx;
+    t29 = (*out_edx);
     eax = t28;
     edx = t29;
 L_100d9a2d: ;

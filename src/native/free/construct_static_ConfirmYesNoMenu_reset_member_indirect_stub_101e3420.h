@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void construct_static_ConfirmYesNoMenu_reset_member_indirect_stub(uint32_t in_eax, uint32_t in_edx);
+void construct_static_ConfirmYesNoMenu_reset_member_indirect_stub(uint32_t in_eax, uint32_t *out_edx);
 extern void pnx_tail_101e3360_101e3420(uint32_t a0);

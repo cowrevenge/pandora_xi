@@ -3,11 +3,11 @@
 #include "YkWndShopSellCtrl_OnOK_102102b0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "gcShopSellReq_100f89d0.h"
+#include "gcShopSellSet_100f8a40.h"
 
-void YkWndShopSellCtrl_OnOK(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndShopSellCtrl_OnOK(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,15 +35,15 @@ uint32_t eax;
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
                 t2 = gcShopSellReq(t1, eax, &pnx_callee_eax);
-                t3 = in_ecx;
-                t4 = machine_edx;
+                t3 = (*out_ecx);
+                t4 = (*out_edx);
                 if ((uint8_t)t2 != 0u)
                 {
                     eax = t2;
                     ecx = t3;
                     edx = t4;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                    ((uint32_t (*)(void))(uintptr_t)0x100f8a40u)();
+                    (gcShopSellSet(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 }
             }
         }
@@ -53,8 +53,8 @@ uint32_t eax;
     *out_eax = t5;
     t6 = (XI_GLOBAL(uint32_t, 0x10664508u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t5, 0u, t6, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t5, 0u, t6, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 }

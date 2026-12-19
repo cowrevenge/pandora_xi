@@ -3,9 +3,8 @@
 #include "menu_do_menu_roomlist_wraps_GetCurPos_wrapper_101d6ab0.h"
 #include "menu_do_menu_roomlist_wraps_GetCurPos_101d6ad0.h"
 
-uint32_t menu_do_menu_roomlist_wraps_GetCurPos_wrapper(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_do_menu_roomlist_wraps_GetCurPos_wrapper(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -17,7 +16,7 @@ const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x106631E0u));
     if (ecx == 0u)
     {
         /* Original jumps to ret before loading eax/edx from the stack. */
-        return in_eax;
+        return (*out_eax);
     }
 
     const uint32_t eax = arg_0x8;
@@ -37,7 +36,7 @@ const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x106631E0u));
     *out_eax = eax;
     *out_edx = edx;
 
-    const uint32_t result = (menu_do_menu_roomlist_wraps_GetCurPos(XI_CAST(unsigned char *, ecx), edx, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    const uint32_t result = (menu_do_menu_roomlist_wraps_GetCurPos(XI_CAST(unsigned char *, ecx), edx, eax, ecx, edx, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     *out_eax = result;
     return result;

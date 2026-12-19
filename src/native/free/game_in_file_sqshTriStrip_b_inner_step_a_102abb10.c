@@ -3,7 +3,7 @@
 #include "game_in_file_sqshTriStrip_b_inner_step_a_102abb10.h"
 #include "game_in_file_sqshTriStrip_b_inner_step_a_inner_step_102abc10.h"
 
-void game_in_file_sqshTriStrip_b_inner_step_a(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+void game_in_file_sqshTriStrip_b_inner_step_a(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);

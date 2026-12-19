@@ -3,7 +3,7 @@
 #include "gcCacheReleaseLocalWorkArea_100e1ab0.h"
 #include "gcCacheGetLocalWorkArea_100e19c0.h"
 
-void gcCacheReleaseLocalWorkArea(uint32_t in_ecx, uint32_t in_edx)
+void gcCacheReleaseLocalWorkArea(uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

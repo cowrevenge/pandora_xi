@@ -5,7 +5,7 @@
 #include "game_in_file_sqshSuQuadMesh_a_shared_step_102a9a50.h"
 #include "sqVtxAllocateField_102a99a0.h"
 
-void game_do_Create(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void game_do_Create(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -29,33 +29,33 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (SqVtx_Create(0u, 0u, 0u, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (SqVtx_Create(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t1) + (20), (uint32_t)(arg2));
     *out_eax = arg2;
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = (sqVtxAllocateField(t1, 0u, 3u, 0u, 0u, 0u, 0u), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (sqVtxAllocateField(t1, 0u, 3u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a99a0u)(t1, 1u, 3u, t1, 0u, 3u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     *out_ecx = t8;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
     t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a99a0u)(t1, 2u, 2u, t1, 1u, 3u);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-44)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a9a50u)(t1);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t13 = game_in_file_sqshSuQuadMesh_a_shared_step(0u, t1, in_eax, in_ecx);
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (68), (uint32_t)(t13));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-36)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a99a0u)(t1, t13, 1u, t1, t1, 2u);

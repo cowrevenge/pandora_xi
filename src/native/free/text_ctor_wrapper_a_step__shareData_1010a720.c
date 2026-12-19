@@ -51,7 +51,7 @@ L_1010a754: ;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
         xi_st32(self + (28), (uint32_t)(t4));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        GNString__shareData((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x20u), arg1 + 0x20u, (uint32_t)(uintptr_t)(self + 0x20u), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        GNString__shareData((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x20u), arg1 + 0x20u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     }
     return (uint32_t)(uintptr_t)(self);
     return eax;

@@ -18,7 +18,7 @@ uint32_t ecx;
     if (arg_0x4 != 1u) goto L_1020d32e;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    YkWndSearchList_InitInfo(XI_CAST(unsigned char *, in_edx), ecx, ecx, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx); return;
+    YkWndSearchList_InitInfo(XI_CAST(unsigned char *, in_edx), ecx, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx); return;
 L_1020d32e: ;
     return;
 }

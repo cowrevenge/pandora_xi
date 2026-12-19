@@ -4,7 +4,7 @@
 #include "D3DX_jpeg_free_large_103028ec.h"
 #include "D3DX_jpeg_free_small_103028d6.h"
 
-void D3DX_free_pool(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void D3DX_free_pool(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,7 +31,7 @@ uint32_t eax;
     esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     if ((int32_t)arg2 < 2)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         goto L_102f6754;
     }
@@ -41,7 +41,7 @@ L_102f6740: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), arg1);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     ecx = arg1;
     edx = t1;
 L_102f6754: ;
@@ -96,7 +96,7 @@ L_102f675e: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (48))))(ecx, arg1, edi + 0x28u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         ecx = edi + 0x28u;
         edx = t3;
     }
@@ -109,7 +109,7 @@ L_102f6783: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (48))))(ecx, arg1, edi + 0x28u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         ecx = edi + 0x28u;
         edx = t2;
     }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CUnknown_NonDelegatingAddRef_10265aa0.h"
 
-uint32_t CUnknown_NonDelegatingAddRef(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CUnknown_NonDelegatingAddRef(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -13,7 +13,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329198u)))(arg1 + 8u);   /* kernel32.dll!InterlockedIncrement */
-    t1 = machine_edx;
+    t1 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) > 1u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));

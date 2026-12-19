@@ -3,7 +3,7 @@
 #include "gcLoginGetError_100ef8f0.h"
 #include "ntTcpDLLGetError_101164b0.h"
 
-uint32_t gcLoginGetError(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx)
+uint32_t gcLoginGetError(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[84];
@@ -16,9 +16,9 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100ef907u: ecx = in_ecx; goto E_100ef907;
-    case 0x100ef912u: eax = in_eax; ecx = in_ecx; goto E_100ef912;
-    case 0x100ef919u: eax = in_eax; ecx = in_ecx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_100ef919;
+    case 0x100ef907u: ecx = (*out_ecx); goto E_100ef907;
+    case 0x100ef912u: eax = in_eax; ecx = (*out_ecx); goto E_100ef912;
+    case 0x100ef919u: eax = in_eax; ecx = (*out_ecx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_100ef919;
     default: break;
     }
 E_100ef8f0:

@@ -4,9 +4,8 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void CTkInspect_OnActive(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkInspect_OnActive(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,8 +38,8 @@ uint32_t eax;
                 ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-                (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
-                t1 = machine_edx;
+                (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t1 = (*out_edx);
                 edx = t1;
             }
         }
@@ -58,7 +57,7 @@ uint32_t eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
                 t2 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
-                t3 = machine_edx;
+                t3 = (*out_edx);
                 eax = t2;
                 edx = t3;
             }

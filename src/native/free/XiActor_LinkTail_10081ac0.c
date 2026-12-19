@@ -5,7 +5,7 @@
 #include "XiActor_GetTail_10085220.h"
 #include "XiActor_Link_P7XiActor_10081b30.h"
 
-uint32_t XiActor_LinkTail(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiActor_LinkTail(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t esi = 0u;
@@ -35,7 +35,7 @@ uint32_t r;
         (XiActor_Link_P7XiActor(r, XI_CAST(uint32_t *, esi)), 0u);
 
         /* eax and edx are whatever the callee left in them. */
-        *out_edx = in_edx;
+        *out_edx = (*out_edx);
         return in_eax;
     }
 
@@ -46,11 +46,11 @@ uint32_t r;
        Tail call to FUN_10081ae0.  It is __fastcall with one register argument in ecx.
        edx is not an argument here, so preserve the current edx exactly as the original
        would carry it into the tail call. */
-    (CXiActor_LinkIntoDrawList(XI_CAST(uint32_t *, esi), 0u, esi, in_edx), 0u);
+    (CXiActor_LinkIntoDrawList(XI_CAST(uint32_t *, esi), 0u, esi, (*out_edx)), 0u);
 
     /* The tail callee returns to this function's caller.  Its `ret` is bare, so
        rt_return pops 0 bytes.  eax/edx are whatever the tail callee left. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return in_eax;
     return 0u;
 }

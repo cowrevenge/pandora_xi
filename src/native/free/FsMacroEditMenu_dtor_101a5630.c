@@ -3,7 +3,7 @@
 #include "FsMacroEditMenu_dtor_101a5630.h"
 #include "CTkObject_dtor_10126330.h"
 
-void FsMacroEditMenu_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsMacroEditMenu_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,7 +35,7 @@ uint32_t eax;
         t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))(ecx, 1u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
@@ -50,7 +50,7 @@ L_101a5651: ;
         t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (12))))(ecx, 1u);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
         eax = t6;
         edx = t7;

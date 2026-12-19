@@ -3,7 +3,7 @@
 #include "YmSepRes_set_effect_volume_10036c10.h"
 #include "SqsSeVolumeDirect_10038470.h"
 
-void YmSepRes_set_effect_volume(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmSepRes_set_effect_volume(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -26,7 +26,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = (SqsSeVolumeDirect(arg1, arg3, arg2, eax, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
     *out_edx = t2;
@@ -43,7 +43,7 @@ L_10036c3f: ;
         *out_edx = arg3;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t3 = (SqsSeVolumeDirect(arg1, arg3, 0u, eax, &pnx_callee_eax), 0u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }

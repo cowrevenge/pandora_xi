@@ -4,7 +4,7 @@
 #include "XiDoorActor_apply_door_state_read_members_helper_10178780.h"
 #include "zone_map_find_object_by_id_101747f0.h"
 
-uint32_t VCalibrate2_fn_1017ac40(struct VCalibrate2 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
+uint32_t VCalibrate2_fn_1017ac40(struct VCalibrate2 *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -40,7 +40,7 @@ L_1017ac72: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t2 = XiDoorActor_apply_door_state_read_members_helper(XI_PTRP(unsigned char *, self), eax, (uint32_t)(uintptr_t)(self));
-    t3 = in_edx;
+    t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         eax = t2;

@@ -3,10 +3,9 @@
 #include "gmtime_10320591.h"
 #include "free_getptd_1031a04d_1031a04d.h"
 
-uint32_t gmtime(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t gmtime(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,9 +38,9 @@ uint32_t eax;
     uint32_t t9;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_edx, &pnx_callee_eax, &pnx_callee_edx));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((int32_t)t1 >= 0)
     {
         ecx = t3;

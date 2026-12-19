@@ -2,15 +2,19 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_ActorGroup_101f7db0.h"
 #include "CheckFloorNumber_101811d0.h"
+#include "MapGroupCallBack_101f7ec0.h"
 #include "NetCellFont_SelectNext_100e8c70.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "YkWndMapMain_ClearGroup_101f9010.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 
-void YkWndMapMain_ActorGroup(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndMapMain_ActorGroup(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,7 +60,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
     t1 = (uint32_t)(uintptr_t)((YkWndMapMain_ClearGroup((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1), 0u));
-        t2 = machine_edx;
+        t2 = (*out_edx);
         if ((uint8_t)arg1 != 0u)
         {
             eax = t1;
@@ -64,8 +68,8 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-            t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
-            t4 = machine_edx;
+            t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t4 = (*out_edx);
             if (t3 != 0u)
             {
                 edx = t4;
@@ -84,16 +88,16 @@ uint32_t eax;
                 *out_eax = t11;
                 *out_edx = t7;
                 t12 = (XI_GLOBAL(uint32_t, 0x10631f24u));
-                t13 = CheckFloorNumber(XI_CAST(unsigned char *, t12), t7, t9, t11, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
-                t14 = in_ecx;
-                t15 = machine_edx;
+                t13 = CheckFloorNumber(XI_CAST(unsigned char *, t12), t7, t9, t11, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t14 = (*out_ecx);
+                t15 = (*out_edx);
                 *out_edx = t15;
-                t16 = YkWndPartyLeader1_fn_100e8b80(t14, edx, 5u, &pnx_callee_edx);
-                t17 = in_ecx;
-                t18 = machine_edx;
+                t16 = YkWndPartyLeader1_fn_100e8b80(t14, edx, 5u, (uint32_t *)(uintptr_t)(out_edx));
+                t17 = (*out_ecx);
+                t18 = (*out_edx);
                 *out_edx = t18;
-                t19 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-                t20 = machine_edx;
+                t19 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t20 = (*out_edx);
                 if (t19 == 0u) goto L_101f7eb5;
                 eax = t19;
                 edx = t20;
@@ -122,9 +126,9 @@ L_101f7e54: ;
                         *out_edx = t25;
                         t26 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
                         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                        t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f7ec0u)(t25, esi, t24, t21, t22, t23);
-                        t28 = in_ecx;
-                        t29 = machine_edx;
+                        t27 = (MapGroupCallBack(t25, esi, t24, t21, t22, t23, 0u, 0u, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                        t28 = (*out_ecx);
+                        t29 = (*out_edx);
                         eax = t27;
                         ecx = t28;
                         edx = t29;
@@ -133,8 +137,8 @@ L_101f7e54: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t30 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-                t31 = machine_edx;
+                t30 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t31 = (*out_edx);
                 if (t30 != 0u)
                 {
                     eax = t30;

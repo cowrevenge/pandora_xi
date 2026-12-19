@@ -3,7 +3,7 @@
 #include "SendScenarioItem_10097f10.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t SendScenarioItem(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SendScenarioItem(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,8 +38,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = menu_fulllog_fn_101cc4f0();
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 != 0u)
     {
         ecx = t3;
@@ -53,7 +53,7 @@ L_10097f4e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x64u, 0u, 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (t5 == 0u)
     {
         eax = t5;

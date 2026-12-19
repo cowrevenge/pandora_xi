@@ -2,10 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "texture_find_by_name_10075690.h"
 #include "TexMgr_GetField8_1003aab0.h"
+#include "TextureHolder_BindWarped_10075700.h"
 
-void texture_find_by_name(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void texture_find_by_name(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -58,7 +64,7 @@ L_100756db: ;
         xi_st32(self + (0), (uint32_t)(ebp));
     }
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10075700u)(arg1, arg2, arg3, arg4);
+    (TextureHolder_BindWarped(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, arg4, in_edi, esi, in_fswx, esi, arg2, arg3, arg4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return;
 L_100756d9: ;
     ebp = xi_ld32(XI_PTR(unsigned char *, esi) + (0));

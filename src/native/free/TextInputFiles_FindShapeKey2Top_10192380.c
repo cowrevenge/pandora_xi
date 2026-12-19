@@ -3,7 +3,7 @@
 #include "TextInputFiles_FindShapeKey2Top_10192380.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-void TextInputFiles_FindShapeKey2Top(uint32_t *param_1, uint32_t param_2, uint32_t in_edx, uint32_t *out_eax)
+void TextInputFiles_FindShapeKey2Top(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -18,7 +18,7 @@ void TextInputFiles_FindShapeKey2Top(uint32_t *param_1, uint32_t param_2, uint32
 ;
       *(uint8_t *)((char *)(param_1) + 30u) = (uint8_t)(0);
 ;
-      iVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272079192u, param_2, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      iVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272079192u, param_2, 0u, 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(iVar1);
 ;
       *out_eax = (uint32_t)((uint32_t)(iVar1 != 0) * 2 + -1); return;

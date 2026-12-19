@@ -1,9 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1030a0f7.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "a_pow_1030a0f7.h"
+#include "a_pow_native_1030a0f7.h"
 #include "pnx_simd.h"
 
-uint32_t a_pow(uint32_t in_eax)
+uint32_t a_pow_native(uint32_t in_eax)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];

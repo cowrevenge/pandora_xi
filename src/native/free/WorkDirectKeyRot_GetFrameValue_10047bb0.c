@@ -5,9 +5,8 @@
 #include "ElemCurve_Evaluate_10054500.h"
 #include "free_CIfmod_103138fa_103138fa.h"
 
-uint32_t WorkDirectKeyRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t WorkDirectKeyRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,17 +32,17 @@ double d10;
     ;
     switch (pnx_entry)
     {
-    case 0x10047bb6u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_10047bb6;
-    case 0x10047bc0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10047bc0;
-    case 0x10047bccu: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047bcc;
-    case 0x10047bceu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10047bce;
-    case 0x10047bdau: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047bda;
-    case 0x10047bedu: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047bed;
-    case 0x10047c02u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c02;
-    case 0x10047c08u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c08;
-    case 0x10047c15u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c15;
-    case 0x10047c1eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10047c1e;
-    case 0x10047c24u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c24;
+    case 0x10047bb6u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_10047bb6;
+    case 0x10047bc0u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_10047bc0;
+    case 0x10047bccu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047bcc;
+    case 0x10047bceu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_10047bce;
+    case 0x10047bdau: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047bda;
+    case 0x10047bedu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047bed;
+    case 0x10047c02u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c02;
+    case 0x10047c08u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c08;
+    case 0x10047c15u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c15;
+    case 0x10047c1eu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_10047c1e;
+    case 0x10047c24u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10047c24;
     default: break;
     }
 E_10047bb0:
@@ -58,9 +57,9 @@ E_10047bce:
         *out_edx = t6;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-        t7 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), t6, eax, machine_edx, in_fswx, t6, pnx_st, pnx_top, 0u, &pnx_callee_edx);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t7 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), t6, eax, (*out_edx), in_fswx, t6, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         d10 = xi_fpop(pnx_st, pnx_top);
         eax = t7;
         ecx = t8;
@@ -76,9 +75,9 @@ E_10047bc0:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-        t2 = ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, eax), t1, eax, machine_edx, in_fswx, eax, t1, pnx_st, pnx_top, 0u, &pnx_callee_edx);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, eax), t1, eax, (*out_edx), in_fswx, eax, t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         d5 = xi_fpop(pnx_st, pnx_top);
         eax = t2;
         ecx = t3;
@@ -94,7 +93,7 @@ E_10047bda:
     xi_fpush(pnx_st, pnx_top, d11);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t13 = free_CIfmod_103138fa(eax, &pnx_callee_edx);
+    t13 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
     d14 = xi_fpop(pnx_st, pnx_top);
     eax = t13;
     x0 = d14;

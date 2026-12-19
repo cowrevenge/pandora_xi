@@ -3,7 +3,7 @@
 #include "XiFileBase_ctor_thunk_1019f6b0.h"
 #include "XiFileBase_ctor_101be410.h"
 
-void XiFileBase_ctor_thunk(uint32_t in_eax, uint32_t in_edx)
+void XiFileBase_ctor_thunk(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

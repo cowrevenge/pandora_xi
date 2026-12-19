@@ -3,7 +3,7 @@
 #include "KmItem_fn_101cc3e0_101cc3e0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t KmItem_fn_101cc3e0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+uint32_t KmItem_fn_101cc3e0(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t t1;

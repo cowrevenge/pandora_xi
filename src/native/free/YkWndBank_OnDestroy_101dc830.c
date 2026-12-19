@@ -6,10 +6,9 @@
 #include "YkWndBank_free_list_101dc1d0.h"
 #include "YkWndItem_Close_101f2600.h"
 
-void YkWndBank_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndBank_OnDestroy(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,18 +29,18 @@ uint32_t eax;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
+        (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     t1 = xi_ld32(self + (8));
     *out_edx = t1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (88))) + (0))) + (40))))((uint32_t)(uintptr_t)(xi_ld32(self + (88))), t1);
-    t2 = in_edx;
+    t2 = (*out_edx);
     *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (88))) + (0));
     *out_edx = t2;
     t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (88))) + (0));
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (84))))((uint32_t)(uintptr_t)(xi_ld32(self + (88))));
-    t5 = in_edx;
+    t5 = (*out_edx);
     if (t4 != 0x11u)
     {
         eax = t4;
@@ -55,18 +54,18 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (YkWndBank_close_and_reposition(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t7 = in_edx;
+    t6 = (YkWndBank_close_and_reposition(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t7;
-    YkWndBank_free_list((unsigned char *)(uintptr_t)(uintptr_t)(self), t6, t7, (uint32_t *)(uintptr_t)(out_eax)); return;
+    YkWndBank_free_list((unsigned char *)(uintptr_t)(uintptr_t)(self), t7, (uint32_t *)(uintptr_t)(out_eax)); return;
 L_101dc872: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx);
-    t9 = in_edx;
+    t8 = YkWndItem_Close(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t9;
-    YkWndBank_free_list((unsigned char *)(uintptr_t)(uintptr_t)(self), t8, t9, (uint32_t *)(uintptr_t)(out_eax)); return;
+    YkWndBank_free_list((unsigned char *)(uintptr_t)(uintptr_t)(self), t9, (uint32_t *)(uintptr_t)(out_eax)); return;
 }

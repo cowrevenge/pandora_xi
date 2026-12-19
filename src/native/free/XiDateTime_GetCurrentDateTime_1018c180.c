@@ -4,7 +4,7 @@
 #include "Time_Normalize_1018bc40.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-void XiDateTime_GetCurrentDateTime(unsigned char *self, uint32_t sp0, uint32_t arg_0x4)
+void XiDateTime_GetCurrentDateTime(unsigned char *self, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];

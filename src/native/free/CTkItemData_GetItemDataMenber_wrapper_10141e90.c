@@ -4,7 +4,7 @@
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "CTkItemData_GetItemDataMenber_wrapper_shared_step_10141e70.h"
 
-void CTkItemData_GetItemDataMenber_wrapper(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void CTkItemData_GetItemDataMenber_wrapper(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -17,9 +17,9 @@ void CTkItemData_GetItemDataMenber_wrapper(uint32_t in_eax, uint32_t in_ebp, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    iVar1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if (0 < iVar1) {
-        iVar1 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, 0u), in_ecx, iVar1, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_eax, in_ebp, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        iVar1 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), iVar1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (iVar1 != 0) {
           *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (5432))); return;
         }

@@ -32,13 +32,13 @@ L_1022433a: ;
 L_10224350: ;
     if (ecx == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
         if (eax == 0u)
         {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {

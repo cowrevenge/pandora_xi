@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmSchedulerTask_IncTag(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);
+void YmSchedulerTask_IncTag(unsigned char *self, uint32_t *out_edx);

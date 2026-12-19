@@ -5,7 +5,7 @@
 #include "YkMyroom_YkMyroom_has_no_located_furniture_101d6020.h"
 #include "YkMyroom_fn_100a0080_100a0080.h"
 
-void YkMyroom_YkMyroom_update_moogle_presence(struct YkMyroom *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_YkMyroom_update_moogle_presence(struct YkMyroom *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -28,9 +28,9 @@ uint32_t eax;
     uint32_t t6;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (YkMyroom_YkMyroom_has_no_located_furniture(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (YkMyroom_YkMyroom_has_no_located_furniture(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u) goto L_101d55c5;
     eax = t1;
     ecx = t2;
@@ -38,8 +38,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = (YkMyroom_fn_100a0080(eax, ecx, edx), 0u);
-    t5 = machine_edx;
+    t4 = (YkMyroom_fn_100a0080(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     if ((uint16_t)t4 == 0u) goto L_101d55c5;
     eax = t4;
     edx = t5;

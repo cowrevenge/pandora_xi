@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndBank_YkWndBank_on_key_page_scroll(uint32_t param, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t YkWndBank_YkWndBank_on_key_page_scroll(uint32_t param, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

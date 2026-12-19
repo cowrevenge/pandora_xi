@@ -3,7 +3,7 @@
 #include "NetCellFont_do_md5_init_second_copy_100d7ed0.h"
 #include "md5_init_second_copy_100d7420.h"
 
-void NetCellFont_do_md5_init_second_copy(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void NetCellFont_do_md5_init_second_copy(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[220];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,7 +37,7 @@ uint32_t ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88));
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-128)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100d7450u)((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), arg4 + 4u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88))));
     xi_st32(pnx_sp0 + (-148), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-132)));

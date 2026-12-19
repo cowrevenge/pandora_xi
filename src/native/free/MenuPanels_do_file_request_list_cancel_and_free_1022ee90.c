@@ -8,8 +8,8 @@
 void MenuPanels_do_file_request_list_cancel_and_free(unsigned char *self)
 {
     uint32_t pnx_callee_edx = 0u;
-(file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x78u), 0u, 0u, 0u, &pnx_callee_edx), 0u);
-    (MenuPanels_forward_indirect_f_shared_step((uint32_t)(uintptr_t)(self + 0xcu), 0u, 0u), 0u);
+(file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x78u), 0u, 0u, &pnx_callee_edx), 0u);
+    (MenuPanels_forward_indirect_f_shared_step((uint32_t)(uintptr_t)(self + 0xcu), 0u, &pnx_callee_edx), 0u);
 
     const uint32_t p8 = xi_ld32(self + (8));
     operator_delete(p8, 0u);

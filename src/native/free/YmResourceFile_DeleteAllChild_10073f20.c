@@ -3,7 +3,7 @@
 #include "YmResourceFile_DeleteAllChild_10073f20.h"
 #include "YmResourceFile_YmResourceFile_unlink_child_10073c30.h"
 
-uint32_t YmResourceFile_DeleteAllChild(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YmResourceFile_DeleteAllChild(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,7 +15,7 @@ uint32_t eax;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     (YmResourceFile_YmResourceFile_unlink_child(arg1, arg2, arg3, arg4), 0u);
-    t1 = in_edx;
+    t1 = (*out_edx);
     *out_edx = t1;
     return arg1;
 L_10073f4d: ;

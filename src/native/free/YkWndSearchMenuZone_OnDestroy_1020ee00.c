@@ -4,7 +4,7 @@
 #include "FsConfig_setConfigValue_10193830.h"
 #include "YkWndSearchMenuZone_CloseZone_1020eed0.h"
 
-void YkWndSearchMenuZone_OnDestroy(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndSearchMenuZone_OnDestroy(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,8 +13,8 @@ void YkWndSearchMenuZone_OnDestroy(uint32_t param_1, uint32_t in_eax, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkWndSearchMenuZone_CloseZone(XI_CAST(unsigned char *, param_1), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      (FsConfig_setConfigValue(0x45, (int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (92)) != '\0', in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    (YkWndSearchMenuZone_CloseZone(XI_CAST(unsigned char *, param_1), (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (FsConfig_setConfigValue(0x45, (int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (92)) != '\0', in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

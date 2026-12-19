@@ -4,10 +4,10 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "YmResource_YmResource_add_root_ref_10071f50.h"
 
-uint32_t CYyOs2VtxBuffer_ctor_alt(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx)
+uint32_t CYyOs2VtxBuffer_ctor_alt(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,8 +16,8 @@ uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    CMoTask_Constructor((unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t1 = machine_edx;
+    CMoTask_Constructor((unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_edx, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032a7b0u));
     xi_st32(self + (56), (uint32_t)(0u));
     xi_st32(self + (52), (uint32_t)(arg1));
@@ -32,7 +32,7 @@ uint32_t ecx;
         ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     }
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (YmResource_YmResource_add_root_ref(0u, ecx, edx), 0u);
+    (YmResource_YmResource_add_root_ref(0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(self + (92), (uint32_t)(0u));
     xi_st32(self + (96), (uint32_t)(0u));
     xi_st32(self + (64), (uint32_t)(0u));

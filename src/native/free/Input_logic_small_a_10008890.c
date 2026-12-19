@@ -3,13 +3,13 @@
 #include "Input_logic_small_a_10008890.h"
 #include "FsKeyboard_just_10124070.h"
 
-uint32_t Input_logic_small_a(uint32_t arg, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t Input_logic_small_a(uint32_t arg, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 const uint32_t result = (FsKeyboard_just(0x104e1c40u, arg, &pnx_callee_eax), 0u);
 
-    /* The tail-called function leaves edx; cow_thiscall updates in_edx. */
-    *out_edx = in_edx;
+    /* The tail-called function leaves edx; cow_thiscall updates (*out_edx). */
+    *out_edx = (*out_edx);
 
     return result;
     return 0u;

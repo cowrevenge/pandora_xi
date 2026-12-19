@@ -7,5 +7,5 @@ void CDynamicOutputPin_change_output_format_eh_handler(unsigned char *self, uint
 {
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_eax = 0u;
-free_CxxFrameHandler_10316337((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, arg_0xc, 0x1034bf84u, 0u, 0u, 0u, in_edx, 0u, 0u, 0x1034bf84u, arg_0x10, &pnx_callee_df, &pnx_callee_eax); return; return;
+free_CxxFrameHandler_10316337((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, arg_0xc, 0x1034bf84u, 0u, 0u, 0u, in_edx, 0u, 0u, arg_0x10, &pnx_callee_df, &pnx_callee_eax); return; return;
 }

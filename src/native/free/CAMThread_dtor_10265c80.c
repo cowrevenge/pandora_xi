@@ -3,7 +3,7 @@
 #include "CAMThread_dtor_10265c80.h"
 #include "CAMEvent_dtor_10265bb0.h"
 
-void CAMThread_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CAMThread_dtor(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,8 +31,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329230u))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -48,11 +48,11 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))))(ecx, edi, 0xffffffffu);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         *out_edx = t6;
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))))(t5, edi);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }
@@ -60,12 +60,12 @@ uint32_t eax;
     t9 = (XI_GLOBAL(uint32_t, 0x103292f4u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t9))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u)));
-    t11 = in_ecx;
+    t11 = (*out_ecx);
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
     t12 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t9))(t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u)));
-    t13 = machine_edx;
+    t13 = (*out_edx);
     t14 = (uint32_t)(uintptr_t)((CAMEvent_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u)), 0u));
-    t15 = machine_edx;
+    t15 = (*out_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t15;
     CAMEvent_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u)); return;

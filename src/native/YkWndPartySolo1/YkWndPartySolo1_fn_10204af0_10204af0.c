@@ -4,13 +4,13 @@
 #include "YkWndPartyList_RecvGroupSolicitReq_shared_step_101cc590.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "gcGroupChangeSet2_10203190.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-uint32_t YkWndPartySolo1_fn_10204af0(struct YkWndPartySolo1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndPartySolo1_fn_10204af0(struct YkWndPartySolo1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -51,8 +51,8 @@ uint32_t cf;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = YkWndSearchList_GetCurData(XI_PTRP(unsigned char *, self));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -72,9 +72,9 @@ uint32_t cf;
     ecx = (XI_GLOBAL(uint32_t, 0x106643a8u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10203190u)();
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (gcGroupChangeSet2(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10664400u)) != 0u)
     {
         ecx = t5;
@@ -90,8 +90,8 @@ uint32_t cf;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
         t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x100u, in_esi, in_ebp);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10664400u) = (uint32_t)(t7);
 ;
         ecx = t8;
@@ -138,14 +138,14 @@ L_10204b7a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t11 = (YkWndPartyList_RecvGroupSolicitReq_shared_step(t10, &pnx_callee_eax), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10153180u)((XI_GLOBAL(uint32_t, 0x10664400u)), 0x100u, 0xau, 0x72u, 1u, ebp);
     *out_edx = (XI_GLOBAL(uint32_t, 0x10664400u));
     t13 = (XI_GLOBAL(uint32_t, 0x10664400u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t14 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10204aa0u, edi, t13, 0u, 0u, 1u, 0u, 0u, cf, 0u, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t15 = machine_edx;
+    t14 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10204aa0u, edi, t13, 0u, 0u, 1u, 0u, 0u, cf, 0u, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_edx);
     *out_edx = t15;
     return (t14 & 0xffffff00u) | 1u;
 L_10204b75: ;
@@ -159,20 +159,20 @@ L_10204bcc: ;
     t18 = (XI_GLOBAL(uint32_t, 0x10664400u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10153180u)(t18, 0x100u, 0xau, 0x71u, 1u, edi + 8u);
-    t19 = machine_edx;
+    t19 = (*out_edx);
     *out_edx = t19;
     t20 = (XI_GLOBAL(uint32_t, 0x10664400u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t21 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10204a50u, edi, t20, 0u, 0u, 1u, 0u, 0u, cf, 0u, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t22 = machine_edx;
+    t21 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10204a50u, edi, t20, 0u, 0u, 1u, 0u, 0u, cf, 0u, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t22 = (*out_edx);
     *out_edx = t22;
     return (t21 & 0xffffff00u) | 1u;
 L_10204c1d: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t23 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t24 = machine_edx;
+    t23 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (*out_edx);
     eax = t23;
     edx = t24;
 L_10204c22: ;

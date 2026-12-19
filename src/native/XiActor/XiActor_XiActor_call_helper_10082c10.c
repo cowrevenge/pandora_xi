@@ -4,7 +4,7 @@
 #include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
 
-uint32_t XiActor_XiActor_call_helper(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t XiActor_XiActor_call_helper(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -19,7 +19,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (XiActor_GetHead(eax, 0u, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -33,7 +33,7 @@ L_10082c1e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t3 = (XiActor_GetNext(XI_CAST(uint32_t *, eax), eax, eax, edx, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (t3 != 0u)
     {
         eax = t3;

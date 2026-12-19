@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jpeg_new_colormap_102f6f2c.h"
 
-void D3DX_jpeg_new_colormap(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void D3DX_jpeg_new_colormap(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,7 +21,7 @@ uint32_t eax;
     uint32_t t8;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) == 0xcfu)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         edi = xi_ld32(XI_PTR(unsigned char *, arg1) + (380));
     }
@@ -34,7 +34,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(t1, arg1);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         ecx = arg1;
         edx = t2;
     }
@@ -47,7 +47,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (12))))(ecx, arg1);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, edi) + (8), (uint8_t)(0u));
     eax = t4;
     edx = t5;
@@ -61,7 +61,7 @@ L_102f6f7d: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (0))))(ecx, arg1);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
     goto L_102f6f8b;

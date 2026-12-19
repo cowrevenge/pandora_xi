@@ -9,7 +9,7 @@ uint32_t KmItem_dtor_thunk_1021d200(uint32_t ecx, uint32_t in_eax)
     uint32_t pnx_callee_edx = 0u;
 const uint32_t self = 0x106646A8u;
     /* Tail call: jmp 0x1021c040. The callee is cdecl (bare ret), takes no stack args, and ecx is `this`. */
-    (KmItem_dtor(XI_CAST(unsigned char *, self), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (KmItem_dtor(XI_CAST(unsigned char *, self), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return in_eax;
     return 0u;
 }

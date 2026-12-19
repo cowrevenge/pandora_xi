@@ -3,17 +3,19 @@
 #include "YyMcb_class_names_100293f0.h"
 #include "YmExMcb_CreateMcb_10029450.h"
 
-void YyMcb_class_names(uint32_t param_1, uint32_t in_edx)
+void YyMcb_class_names(uint32_t param_1, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570b4u)), 0x103514c8u, (XI_GLOBAL(uint32_t, 0x104570b4u)), 0u, param_1, in_edx, 0u), 0u);
-      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570bcu)), 0x103514bcu, (XI_GLOBAL(uint32_t, 0x104570b4u)), 0u, param_1, in_edx, 0u), 0u);
-      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570c4u)), 0x103514a4, (XI_GLOBAL(uint32_t, 0x104570b4u)), 0u, param_1, in_edx, 0u), 0u);
-      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570ccu)), 0x103514b0, (XI_GLOBAL(uint32_t, 0x104570b4u)), 0u, param_1, in_edx, 0u), 0u);
-      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570d4u)), 0x10351498u, (XI_GLOBAL(uint32_t, 0x104570b4u)), 0u, param_1, in_edx, 0u), 0u);
+    (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570b4u)), 0x103514c8u, 0u, param_1, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570bcu)), 0x103514bcu, 0u, param_1, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570c4u)), 0x103514a4, 0u, param_1, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570ccu)), 0x103514b0, 0u, param_1, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (YmExMcb_CreateMcb((XI_GLOBAL(uint32_t, 0x104570d4u)), 0x10351498u, 0u, param_1, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

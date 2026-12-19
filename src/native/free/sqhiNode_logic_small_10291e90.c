@@ -3,7 +3,7 @@
 #include "sqhiNode_logic_small_10291e90.h"
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 
-uint32_t sqhiNode_logic_small(uint32_t param, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t sqhiNode_logic_small(uint32_t param, uint32_t edx, uint32_t *out_edx)
 {
 if (param == 0u)
     {
@@ -22,7 +22,7 @@ if (param == 0u)
     const uint32_t eax = (SqMatrixConnect_SetIdentity(arg, eax, 0u, 0u), 0u);
 
     /* Preserve the callee's edx for the judge. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return eax;
     return eax;

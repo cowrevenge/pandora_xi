@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiSkeletonActor2_XiSkeletonActor2_get_look_item_id(struct XiSkeletonActor2 *self, uint32_t param, uint32_t in_edx, uint32_t *out_edx);
+uint32_t XiSkeletonActor2_XiSkeletonActor2_get_look_item_id(struct XiSkeletonActor2 *self, uint32_t param, uint32_t *out_edx);

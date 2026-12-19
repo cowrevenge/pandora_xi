@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t call_GetUserDefaultLCID(uint32_t *eax_val, uint32_t eax, uint32_t in_edx, uint32_t *out_edx);
+uint32_t call_GetUserDefaultLCID(uint32_t *eax_val, uint32_t eax, uint32_t *out_edx);

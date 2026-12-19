@@ -3,7 +3,7 @@
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_b_101cbd30.h"
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_10099210.h"
 
-uint32_t YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_b(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+uint32_t YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_b(uint32_t arg1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

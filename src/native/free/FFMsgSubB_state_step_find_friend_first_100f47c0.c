@@ -3,9 +3,8 @@
 #include "FFMsgSubB_state_step_find_friend_first_100f47c0.h"
 #include "free_aullshr_103152d0_103152d0.h"
 
-uint32_t FFMsgSubB_state_step_find_friend_first(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsgSubB_state_step_find_friend_first(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[276];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 236;
@@ -53,7 +52,7 @@ L_100f47f5: ;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (-208), xi_ld32(pnx_sp0 + (-160)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f6df0u)(t4, t3, t2, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-176)), in_edi, in_esi, xi_ld32(pnx_sp0 + (-176)), xi_ld32(pnx_sp0 + (-172)), xi_ld32(pnx_sp0 + (-168)), xi_ld32(pnx_sp0 + (-164)));
-    t6 = in_edx;
+    t6 = (*out_edx);
     if (t5 == 0u)
     {
         edx = t6;
@@ -69,12 +68,12 @@ L_100f47f5: ;
     *out_ecx = esi + 0xa0u;
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-180)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f3010u)(arg1 + 0x44u, esi + 0xa0u, 0x10u, xi_ld32(pnx_sp0 + (-184)));
-    t7 = in_ecx;
+    t7 = (*out_ecx);
     t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (152));
     t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (156));
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-184)));
-    t10 = free_aullshr_103152d0(XI_CAST(unsigned char *, (t7 & 0xffffff00u) | 0x2du), t8, t9, &pnx_callee_edx);
-    t11 = in_edx;
+    t10 = free_aullshr_103152d0(XI_CAST(unsigned char *, (t7 & 0xffffff00u) | 0x2du), t8, t9, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (64), (uint32_t)(t10 & 0x3fu));
     *out_esi = xi_ld32(pnx_sp0 + (-180));
     *out_edi = xi_ld32(pnx_sp0 + (-184));

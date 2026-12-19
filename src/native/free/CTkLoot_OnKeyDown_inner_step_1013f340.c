@@ -4,13 +4,13 @@
 #include "CTkLoot_CTkLoot_wraps_CloseDrawMenu_1013f130.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 
-void CTkLoot_OnKeyDown_inner_step(unsigned char *self, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+void CTkLoot_OnKeyDown_inner_step(unsigned char *self, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
@@ -22,8 +22,8 @@ uint32_t ecx;
     uint32_t t4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    (CTkLoot_CTkLoot_wraps_CloseDrawMenu((XI_GLOBAL(uint32_t, 0x10578214u)), 0u, 0u), 0u);
-    t1 = machine_edx;
+    (CTkLoot_CTkLoot_wraps_CloseDrawMenu((XI_GLOBAL(uint32_t, 0x10578214u)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
     t2 = arg_0x4;
     t3 = arg_0xc;
     arg_0xc = (uint32_t)(0u);
@@ -38,6 +38,6 @@ uint32_t ecx;
     arg_0x4 = (uint32_t)(0x1036ff54u);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t1;
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), in_cf, (uint32_t)(int16_t)t2, in_ebp, in_ebx, 0x10621838u, edi, t1, esi, in_zf, in_ebx, edi, esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (12))), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), in_cf, (uint32_t)(int16_t)t2, in_ebp, in_ebx, 0x10621838u, edi, t1, esi, in_zf, in_ebx, edi, esi, arg_0x4, arg_0x8, arg_0xc, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

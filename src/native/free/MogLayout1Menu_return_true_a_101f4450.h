@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MogLayout1Menu_return_true_a(uint32_t in_eax, uint32_t *out_eax);
+void MogLayout1Menu_return_true_a(uint32_t *out_eax);

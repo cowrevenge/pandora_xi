@@ -4,12 +4,11 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndList_SetLine_101f6700.h"
 
-void ranking_board_open_list(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx)
+void ranking_board_open_list(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,12 +33,12 @@ L_1020a2dc: ;
     xi_st16(self + (22), (uint16_t)(5u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (YkWndList_SetLine((unsigned char *)(uintptr_t)(uintptr_t)(self), 0xfu), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st16(self + (38), (uint16_t)(0x10u));
     xi_st8(self + (44), (uint8_t)(0u));
     xi_st8(self + (45), (uint8_t)(4u));
     xi_st8(self + (81), (uint8_t)(1u));
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385618u, 1u, 0u, in_ebx, 0x10621838u, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385618u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385618u, 1u, 0u, in_ebx, 0x10621838u, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10385618u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_1020a310: ;
     return;
 L_1020a2c3: ;

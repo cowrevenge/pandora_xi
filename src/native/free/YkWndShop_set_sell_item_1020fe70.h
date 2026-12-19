@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndShop_set_sell_item(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx);
+void YkWndShop_set_sell_item(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_ecx);

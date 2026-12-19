@@ -7,12 +7,10 @@
 #include "GetChatFilterValue_10193b00.h"
 #include "SetChatFilterValue_10193bc0.h"
 
-uint32_t FsConfig_add_change_callback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsConfig_add_change_callback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,8 +28,8 @@ uint32_t eax;
     uint32_t t7;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(FsConfig_getConfigEntry((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_edx));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(FsConfig_getConfigEntry((uint32_t)(uintptr_t)(self), arg1, (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -46,14 +44,14 @@ uint32_t eax;
         {
             ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            (FsConfig_add_chat_filter_callback(XI_CAST(unsigned char *, ecx), arg2, arg3, eax, 0u, arg3, esi, arg3, &pnx_callee_eax), 0u);
+            (FsConfig_add_chat_filter_callback(XI_CAST(unsigned char *, ecx), arg2, arg3, 0u, arg3, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
         else
         {
             ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-            t3 = Allocator_Generic(0x10u, in_eax, edx, &pnx_callee_edx);
-            t4 = machine_edx;
+            t3 = Allocator_Generic(0x10u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+            t4 = (*out_edx);
             if (t3 == 0u)
             {
                 xi_st32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)(0u));
@@ -74,7 +72,7 @@ uint32_t eax;
             t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
             t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            (SetChatFilterValue(0u, XI_CAST(unsigned char *, ecx), t7, t6, in_ebx, ecx, in_edi, t7, esi, t7, esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (SetChatFilterValue(0u, XI_CAST(unsigned char *, ecx), t7, t6, in_ebx, ecx, in_edi, t7, esi, t7, esi, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         }
     }
     return 1u;

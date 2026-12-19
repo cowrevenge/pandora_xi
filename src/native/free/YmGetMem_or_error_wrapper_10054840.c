@@ -3,7 +3,7 @@
 #include "YmGetMem_or_error_wrapper_10054840.h"
 #include "YmGetMem_or_error_100286b0.h"
 
-void YmGetMem_or_error_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void YmGetMem_or_error_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -14,7 +14,7 @@ void YmGetMem_or_error_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    YmGetMem_or_error(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_eax, 1u, in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    YmGetMem_or_error(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_eax, 1u, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       XI_GLOBAL(uint32_t, 0x1047d12cu) = (uint32_t)(1);
 ;
       return;

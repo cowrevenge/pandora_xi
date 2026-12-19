@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtNode_GetLinkedNodeID_101116b0.h"
 
-void FDtNode_GetLinkedNodeID(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_eax)
+void FDtNode_GetLinkedNodeID(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -49,7 +49,7 @@ void FDtNode_GetLinkedNodeID(uint32_t *param_1, uint32_t param_2, uint32_t param
           do {
             uVar2 = xi_ld32(XI_PTR(unsigned char *, (iVar1 - (int)param_3) + (int)puVar3));
             if (xi_ld32(XI_PTR(unsigned char *, puVar3) + (0)) < uVar2) {
-              *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(local_d) & 0xffu)); return;
+              *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(local_d) & 0xffu)); return;
             }
             if (uVar2 < xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))) break;
             iVar4 = iVar4 + 1;
@@ -65,7 +65,7 @@ void FDtNode_GetLinkedNodeID(uint32_t *param_1, uint32_t param_2, uint32_t param
             puVar3 = puVar3 + 4u * (uint32_t)(1);
             if (2 < iVar4) {
     L_10111775:
-              *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, local_4) + (0))) + (24))) & 0xffu)); return;
+              *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, local_4) + (0))) + (24))) & 0xffu)); return;
             }
           }
         }

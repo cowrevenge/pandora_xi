@@ -3,7 +3,7 @@
 #include "construct_static_ConfirmYesNoMenu_reset_member_indirect_stub_101e3420.h"
 #include "ConfirmYesNoMenu_reset_member_indirect_101e3360.h"
 
-void construct_static_ConfirmYesNoMenu_reset_member_indirect_stub(uint32_t in_eax, uint32_t in_edx)
+void construct_static_ConfirmYesNoMenu_reset_member_indirect_stub(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsConfig_do_pol_viewer_api_slot_30c_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax);
+void FsConfig_do_pol_viewer_api_slot_30c_wrapper(uint32_t param_1, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx);

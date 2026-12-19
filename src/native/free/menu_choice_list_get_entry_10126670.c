@@ -3,7 +3,7 @@
 #include "menu_choice_list_get_entry_10126670.h"
 #include "CTkObList_GetNext_10126520.h"
 
-uint32_t menu_choice_list_get_entry(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_edi)
+uint32_t menu_choice_list_get_entry(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];

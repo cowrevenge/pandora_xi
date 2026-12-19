@@ -4,7 +4,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "CMoTask_Release_10074ab0.h"
 
-void YmTask_fn_10074b60(struct YmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmTask_fn_10074b60(struct YmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -37,7 +37,7 @@ L_10074b74: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = CMoTask_Release(XI_CAST(unsigned char *, ecx), eax, &pnx_callee_eax);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t3;
@@ -55,7 +55,7 @@ L_10074b8d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = (CMoTask_Destructor(esi - 0x34u, eax, edx), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (edi != 1u)
     {
         eax = t5;

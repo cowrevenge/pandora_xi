@@ -3,7 +3,7 @@
 #include "MenuPanels_IsEntryAvailable_1022b7d0.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
 
-uint32_t MenuPanels_IsEntryAvailable(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx)
+uint32_t MenuPanels_IsEntryAvailable(uint32_t arg1, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

@@ -3,7 +3,7 @@
 #include "mmx_BoxFilter2D_A8R8G8B8_102de199.h"
 #include "pnx_simd.h"
 
-uint32_t mmx_BoxFilter2D_A8R8G8B8(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t ebp, uint32_t ecx, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t mmx_BoxFilter2D_A8R8G8B8(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t ebp, uint32_t ecx, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -39,7 +39,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-28)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ddf3au)(arg1, arg2, t1, arg4, (uint32_t)(uintptr_t)(arg5), arg6, xi_ld32(pnx_sp0 + (-32)));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return t2;
 L_102de1c1: ;

@@ -3,7 +3,7 @@
 #include "XiString_Assign_cstr_wrapper_b_10258a80.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-void XiString_Assign_cstr_wrapper_b(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+void XiString_Assign_cstr_wrapper_b(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
 uint32_t t1;
 
@@ -13,7 +13,7 @@ uint32_t t1;
     xi_st32(self + (16), (uint32_t)(arg4));
     *out_edx = arg4;
     (XiString_Assign_cstr(arg5, (uint32_t)(uintptr_t)(self + 0x14u), 0u), 0u);
-    t1 = in_edx;
+    t1 = (*out_edx);
     *out_edx = t1;
     return;
 }

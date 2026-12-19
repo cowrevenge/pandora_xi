@@ -4,10 +4,9 @@
 #include "com_registrar_update_typelib_keys_shared_step_a_1000eee0.h"
 #include "com_registrar_update_typelib_keys_shared_step_b_1000e0f0.h"
 
-uint32_t com_registrar_update_typelib_keys_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t com_registrar_update_typelib_keys_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[4188];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 4148;
@@ -78,8 +77,8 @@ uint32_t eax;
     t2 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (-4120), xi_ld32(pnx_sp0 + (-4112)));
     t3 = (com_registrar_update_typelib_keys_shared_step_a(t1, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 == 0u)
     {
         eax = t3;
@@ -98,7 +97,7 @@ L_1000f457: ;
     t6 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, t6);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t7));
     t9 = (t7 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, t7) + (0));
     xi_st32(pnx_sp0 + (-4116), (uint32_t)(t9));
@@ -106,8 +105,8 @@ L_1000f457: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t8;
     t10 = (com_registrar_update_typelib_keys_shared_step_a(t9, &pnx_callee_eax), 0u);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (t10 != 0u)
     {
         eax = t10;
@@ -131,8 +130,8 @@ L_1000f46c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
     t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, edi);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t13));
     if (xi_ld8(XI_PTR(unsigned char *, t13) + (0)) == 0u)
     {
@@ -151,8 +150,8 @@ L_1000f48b: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
     t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, eax);
-    t17 = in_ecx;
-    t18 = machine_edx;
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, t16) + (0)) != 0x27u)
     {
         edx = t18;
@@ -173,8 +172,8 @@ L_1000f49a: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
         t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, eax);
-        t20 = in_ecx;
-        t21 = machine_edx;
+        t20 = (*out_ecx);
+        t21 = (*out_edx);
         xi_st32(self + (0), (uint32_t)(t19));
         eax = t19;
         ecx = t20;
@@ -227,7 +226,7 @@ L_1000f4e7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
     t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, loc_1014);
-    t32 = machine_edx;
+    t32 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t31));
     edx = t32;
 L_1000f4eb: ;
@@ -250,8 +249,8 @@ L_1000f507: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
     t24 = (com_registrar_update_typelib_keys_shared_step_a(eax, &pnx_callee_eax), 0u);
-    t25 = in_ecx;
-    t26 = machine_edx;
+    t25 = (*out_ecx);
+    t26 = (*out_edx);
     if (t24 != 0u)
     {
         edx = t26;
@@ -265,7 +264,7 @@ L_1000f507: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
     t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, edi);
-    t28 = machine_edx;
+    t28 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t27));
     if (edi >= t27)
     {
@@ -311,8 +310,8 @@ L_1000f54a: ;
     xi_st32(pnx_sp0 + (-4116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096));
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
-    t33 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), edx, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), &pnx_callee_eax, &pnx_callee_edx));
-    t34 = machine_edx;
+    t33 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4096)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t34 = (*out_edx);
     if ((int32_t)t33 < 0)
     {
         eax = t33;
@@ -327,7 +326,7 @@ L_1000f54a: ;
     xi_st32(pnx_sp0 + (-4116), (uint32_t)(arg1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4112), xi_ld32(pnx_sp0 + (-4112)));
-    t35 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edx, edx, arg1, &pnx_callee_eax, &pnx_callee_edx));
+    t35 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     if ((int32_t)t35 < 0)
     {
         eax = t35;

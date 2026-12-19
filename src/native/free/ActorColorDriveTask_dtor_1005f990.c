@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTask_dtor_1005f990.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "YmResource_dtor_1003b5c0.h"
 
-uint32_t ActorColorDriveTask_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ActorColorDriveTask_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,8 +43,8 @@ uint32_t eax;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
-        t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+        t3 = (*out_edx);
         if (t2 == 0u)
         {
             eax = t2;
@@ -55,24 +57,24 @@ uint32_t eax;
             if (xi_ld8(self + (132)) == 0u)
             {
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t9 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t9 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
                 t10 = xi_ld32(self + (128));
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
                 t11 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
                 t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (48))))(t9, t10);
-                t13 = machine_edx;
+                t13 = (*out_edx);
                 eax = t12;
                 edx = t13;
             }
             else
             {
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t4 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t4 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
                 t5 = xi_ld32(self + (128));
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
                 t6 = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
                 t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (96))))(t4, t5);
-                t8 = machine_edx;
+                t8 = (*out_edx);
                 eax = t7;
                 edx = t8;
             }
@@ -81,11 +83,11 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x1003b5c0u)();
-    t15 = machine_edx;
+    t14 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t15 = (*out_edx);
     t16 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, t15), 0u));
-    t17 = in_ecx;
-    t18 = machine_edx;
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     if (arg1 & 1u)
     {
         eax = t16;

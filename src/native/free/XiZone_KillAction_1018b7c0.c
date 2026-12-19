@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_KillAction_1018b7c0.h"
 #include "Scheduler_Kill_10056ef0.h"
+#include "SqsSePlay_10072290.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
 uint32_t XiZone_KillAction(unsigned char *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
@@ -38,7 +39,7 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
        The callee is stdcall and pops 3 words.
        Arguments in source order are: edx, 7, eax.
     */
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10072290u)(edx, 7u, eax);
+    SqsSePlay(XI_CAST(unsigned char *, edx), 7u, eax, eax, edx, &pnx_callee_edx);
 
     /*
        The callee may have modified the first stack argument slot,

@@ -4,11 +4,9 @@
 #include "sq_matrix44_copy_1027eb30.h"
 #include "sq_matrix44_copy_wrapper_10292110.h"
 
-void sq_matrix44_copy_wrapper(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sq_matrix44_copy_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +25,8 @@ L_10292115: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (sq_matrix44_copy(esi + 0x24u, esi + 0xb8u, 0u), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (108)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (108));
@@ -42,8 +40,8 @@ L_10292115: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = (sq_matrix44_copy_wrapper(eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t4 = machine_edx;
+        t3 = (sq_matrix44_copy_wrapper(eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }

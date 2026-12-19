@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_AtelDispOff_10085a50.h"
+#include "XiActor_XiActor_SuspendAllGenerater_10085620.h"
+#include "XiActor_XiActor_SuspendAllScheduler_10085820.h"
 
-void XiActor_AtelDispOff(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiActor_AtelDispOff(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,10 +31,10 @@ uint32_t eax;
         t1 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (72))))((uint32_t)(uintptr_t)(self)));
-        t3 = machine_edx;
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10085620u)();
-        t5 = machine_edx;
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x10085820u)();
+        t3 = (*out_edx);
+    t4 = (uint32_t)(uintptr_t)((XiActor_XiActor_SuspendAllGenerater((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, t3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t5 = (*out_edx);
+    t6 = (uint32_t)(uintptr_t)((XiActor_XiActor_SuspendAllScheduler((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, t5, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
         eax = t6;
     }
     t7 = xi_ld8(self + (178));

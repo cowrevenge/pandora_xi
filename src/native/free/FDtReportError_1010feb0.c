@@ -3,7 +3,7 @@
 #include "FDtReportError_1010feb0.h"
 #include "NetCellFont_RecorderRecordCode_1010fbd0.h"
 
-void FDtReportError(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void FDtReportError(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -11,7 +11,7 @@ void FDtReportError(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x104e1708u)) != 0) {
-        (NetCellFont_RecorderRecordCode(XI_CAST(unsigned char *, in_ecx), param_1, param_2, in_eax, &pnx_callee_edx), 0u);
+        (NetCellFont_RecorderRecordCode(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, in_eax, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

@@ -6,10 +6,9 @@
 #include "KO_MapLocation_fn_10009e20_10009e20.h"
 #include "KO_MapLocation_fn_1000a1d0_1000a1d0.h"
 
-uint32_t Model_BeginTranslucentPass(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Model_BeginTranslucentPass(unsigned char *self, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -74,10 +73,10 @@ L_1001d268: ;
         *out_eax = eax;
         *out_edx = t3;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t3, t2, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t5 = in_edx;
-        t6 = (KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t5, t5, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t7 = in_edx;
+        t4 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t3, t2, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_edx);
+        t6 = (KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t5, t5, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         t8 = (KO_MapLocation_fn_1000a1d0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, t7), 0u);
         eax = t8;
     }
@@ -97,9 +96,9 @@ L_1001d268: ;
     *out_eax = t9;
     *out_edx = t10;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, ecx), t10, t9, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t12 = in_edx;
-    t13 = (KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t12, t12, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t11 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, ecx), t10, t9, eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_edx);
+    t13 = (KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t12, t12, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(self + (4), (uint8_t)(1u));
     return (t13 & 0xffffff00u) | 1u;
 L_1001d311: ;
@@ -114,14 +113,14 @@ L_1001d311: ;
     t15 = xi_ld32(self + (16));
     *out_eax = t15;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, ecx), edx, t15, t14, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t16 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, ecx), edx, t15, t14, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return (t16 & 0xffffff00u) | 1u;
 L_1001d336: ;
     t17 = xi_ld32(XI_PTR(unsigned char *, ecx + (uint8_t)eax * 4u + 0x70u));
     t18 = xi_ld32(self + (16));
     *out_eax = t18;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, ecx), edx, t18, t17, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t19 = KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, ecx), edx, t18, t17, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return (t19 & 0xffffff00u) | 1u;
     return eax;
 }

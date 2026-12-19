@@ -3,13 +3,13 @@
 #include "LobbyThread_IsSystemState1_10245c00.h"
 #include "task_wait_10039590.h"
 
-void LobbyThread_IsSystemState1(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void LobbyThread_IsSystemState1(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    task_wait(XI_CAST(unsigned char *, in_ecx), 1u);
+    task_wait(XI_CAST(unsigned char *, (*out_ecx)), 1u);
       return;
 /* COW_LIFTED END */
 }

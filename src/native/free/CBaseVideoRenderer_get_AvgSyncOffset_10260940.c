@@ -3,9 +3,8 @@
 #include "CBaseVideoRenderer_get_AvgSyncOffset_10260940.h"
 #include "free_alldiv_10316840_10316840.h"
 
-uint32_t CBaseVideoRenderer_get_AvgSyncOffset(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CBaseVideoRenderer_get_AvgSyncOffset(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,8 +28,8 @@ L_10260956: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))((uint32_t)(uintptr_t)(self), arg1 - 0x64u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (-200)) != 0u)
     {
         ecx = t1;
@@ -44,7 +43,7 @@ L_10260956: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(ecx, arg1 - 0x64u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return 0u;
 L_10260983: ;
@@ -58,7 +57,7 @@ L_10260983: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(ecx, arg1 - 0x64u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return 0u;
 L_102609a0: ;
@@ -68,13 +67,13 @@ L_102609a0: ;
     *out_ecx = t7;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = free_alldiv_10316840(t7, t6, eax - 1u, t5, &pnx_callee_edx);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = free_alldiv_10316840(t7, t6, eax - 1u, t5, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t8));
     *out_edx = t10;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(t9, arg1 - 0x64u);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     *out_edx = t11;
     return 0u;
     return eax;

@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EquipSetMenuSubA_OnKeyDown_step_Open_10134d90.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "FFwFontSubA_menu_mcresed_10135de0.h"
+#include "YkWndItem_Open_101f23a0.h"
 #include "game_set_global_indirect_100e5e40.h"
 
-uint32_t EquipSetMenuSubA_OnKeyDown_step_Open(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t EquipSetMenuSubA_OnKeyDown_step_Open(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,8 +48,8 @@ L_10134daa: ;
         ecx = (XI_GLOBAL(uint32_t, 0x105781c8u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = Allocator_Generic(0x10u, machine_eax, in_edx, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = Allocator_Generic(0x10u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         if (t1 == 0u)
         {
             edx = t2;
@@ -68,15 +70,15 @@ L_10134daa: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (88))))(ecx, 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101f23a0u)((XI_GLOBAL(uint32_t, 0x105781c8u)));
-    t7 = machine_edx;
+    t6 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), (XI_GLOBAL(uint32_t, 0x105781c8u)), in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (*out_edx);
     *out_edx = t7;
     t8 = (XI_GLOBAL(uint32_t, 0x105781bcu));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10135de0u)(arg1);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = FFwFontSubA_menu_mcresed(XI_CAST(unsigned char *, t8), arg1, 0u, 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     t12 = (game_set_global_indirect(0x10134d70u), 0u);
     return (t12 & 0xffffff00u) | 1u;
     return eax;

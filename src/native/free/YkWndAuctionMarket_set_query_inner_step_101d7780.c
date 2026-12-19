@@ -32,7 +32,7 @@ uint32_t ebx = arg0;
 
        0x101d76a0 is a thiscall with ecx = self and three stack arguments.
     */
-    eax = (uint32_t)(uintptr_t)(YkWndAuctionMarket_set_query_inner_step_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, 0u, (uint32_t)(uintptr_t)(ptr_arg0), (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx, &pnx_callee_edx));
+    eax = (uint32_t)(uintptr_t)(YkWndAuctionMarket_set_query_inner_step_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, 0u, (uint32_t)(uintptr_t)(ptr_arg0), &pnx_callee_ecx, &pnx_callee_edx));
     if (eax == 0u)
         return;
 
@@ -111,7 +111,7 @@ uint32_t ebx = arg0;
              call 0x101d76a0
         */
         edi++;
-    eax = (uint32_t)(uintptr_t)(YkWndAuctionMarket_set_query_inner_step_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edi, (uint32_t)(uintptr_t)(ptr_arg0), (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx, &pnx_callee_edx));
+    eax = (uint32_t)(uintptr_t)(YkWndAuctionMarket_set_query_inner_step_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edi, (uint32_t)(uintptr_t)(ptr_arg0), &pnx_callee_ecx, &pnx_callee_edx));
         if (eax == 0u)
             break;
     }

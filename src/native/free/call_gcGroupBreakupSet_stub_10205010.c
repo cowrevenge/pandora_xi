@@ -3,7 +3,7 @@
 #include "call_gcGroupBreakupSet_stub_10205010.h"
 #include "gcGroupBreakupSet_100e9090.h"
 
-void call_gcGroupBreakupSet_stub(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void call_gcGroupBreakupSet_stub(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -12,7 +12,7 @@ void call_gcGroupBreakupSet_stub(uint32_t param_1, uint32_t in_eax, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    gcGroupBreakupSet(0u, in_eax, param_1, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    gcGroupBreakupSet(0u, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

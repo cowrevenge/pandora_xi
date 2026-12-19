@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10067bf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_eval_logical_expression_inner_step_a_10067bf0.h"
+#include "script_eval_logical_expression_inner_step_a_shared_step_10067990.h"
 
-uint32_t script_eval_logical_expression_inner_step_a(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t sp0, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi)
+uint32_t script_eval_logical_expression_inner_step_a(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi)
 {
     unsigned char pnx_frame[1096];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -145,7 +146,7 @@ uint32_t script_eval_logical_expression_inner_step_a(unsigned char *self, uint32
          thiscall FUN_10067990(this = arg0, char *param = buf_base)
        and it pops its one stack argument itself.
     */
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10067990u)(buf_base);
+    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), buf_base, 0u, 0u, 0u, 0u, 0u);
 
     /*
        10067c52: mov eax, esi

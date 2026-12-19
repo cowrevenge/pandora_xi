@@ -4,7 +4,7 @@
 #include "YkZip_Read_10211440.h"
 #include "YkZip_clamp_length_10211490.h"
 
-void YkZip_Open_PUcii(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkZip_Open_PUcii(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[324];
@@ -73,7 +73,7 @@ L_10211860: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (-256), xi_ld32(pnx_sp0 + (-240)));
     t1 = (uint32_t)(uintptr_t)((YkZip_clamp_length((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), ebp, 0xeu), 0u));
-            t2 = machine_edx;
+            t2 = (*out_edx);
             xi_st32(pnx_sp0 + (-244), (uint32_t)(0x10u));
             xi_st32(pnx_sp0 + (-248), (uint32_t)(ebp + t1));
             xi_st32(pnx_sp0 + (-252), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))));
@@ -105,13 +105,13 @@ L_10211860: ;
             t13 = xi_ld16(pnx_sp0 + (-196));
             t14 = xi_ld16(pnx_sp0 + (-198));
             (YkZip_Read((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-176)), 0x26u, &pnx_callee_eax), 0u);
-            t15 = in_ecx;
+            t15 = (*out_ecx);
             xi_st32(pnx_sp0 + (-244), (uint32_t)(8u));
             xi_st32(pnx_sp0 + (-248), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136))));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136));
             (YkZip_Read(t15, (uint32_t)(uintptr_t)(pnx_sp0 + (-136)), 8u, &pnx_callee_eax), 0u);
-            t16 = in_ecx;
-            t17 = machine_edx;
+            t16 = (*out_ecx);
+            t17 = (*out_edx);
             t18 = xi_ld32(pnx_sp0 + (-212));
             xi_st32(pnx_sp0 + (-244), (uint32_t)(t18));
             xi_st32(pnx_sp0 + (-248), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));

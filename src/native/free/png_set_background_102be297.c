@@ -3,9 +3,9 @@
 #include "png_set_background_102be297.h"
 #include "png_warning_102bca0a.h"
 
-void png_set_background(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double arg_0x14, uint32_t *out_eax, uint32_t *out_edx)
+void png_set_background(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double arg_0x14, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +22,7 @@ double d4;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103169e0u)(arg1 + 0x138u, arg2, 0xau, in_edi, in_esi);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         d4 = arg_0x14;
         xi_stf32(XI_PTR(unsigned char *, arg1) + (308), (float)((float)d4));
         xi_st8(XI_PTR(unsigned char *, arg1) + (304), (uint8_t)((uint8_t)arg3));
@@ -45,8 +45,8 @@ double d4;
         *out_eax = in_eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t1 = (png_warning(0u, arg1, 0x103c7fa4u, eax, in_ecx, edx, in_esi, in_esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t2 = machine_edx;
+        t1 = (png_warning(0u, arg1, 0x103c7fa4u, eax, in_esi, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }

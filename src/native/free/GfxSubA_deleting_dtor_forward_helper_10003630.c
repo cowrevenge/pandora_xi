@@ -5,6 +5,8 @@
 
 void GfxSubA_deleting_dtor_forward_helper(unsigned char *self)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 xi_st32(self + (0), (uint32_t)(0x1032965Cu));
-    (DebugSubA_deleting_dtor_shared_step((uint32_t)(uintptr_t)(self + 4u), 0u, (uint32_t)(uintptr_t)(self + 4u), 0u), 0u);
+    (DebugSubA_deleting_dtor_shared_step((uint32_t)(uintptr_t)(self + 4u), 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 }

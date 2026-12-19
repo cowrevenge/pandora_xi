@@ -5,11 +5,10 @@
 #include "FsKeyboardConfigMenu_select_key_entry_1019dc60.h"
 #include "TextColorConfigMenuCallback_1019d7c0.h"
 
-void FsKeyboardConfigMenu_keyboardStoreToMenu(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsKeyboardConfigMenu_keyboardStoreToMenu(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,14 +35,14 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (FsKeyboardConfigMenu_select_key_entry((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, (uint32_t)(uintptr_t)(self), 0u, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t1 = machine_edx;
+    (FsKeyboardConfigMenu_select_key_entry((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, arg2, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
     t2 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76));
     *out_eax = xi_ld32(self + (8));
     *out_edx = t1;
     t3 = xi_ld32(self + (8));
     t4 = (TextColorConfigMenuCallback(t2), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_1019ddfe: ;
@@ -54,27 +53,27 @@ L_1019ddfe: ;
     }
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (FsKeyboardConfigMenu_select_key_entry((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg1, (uint32_t)(uintptr_t)(self), 0u, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t6 = machine_edx;
+    (FsKeyboardConfigMenu_select_key_entry((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, arg1, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     t7 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76));
     *out_eax = xi_ld32(self + (8));
     *out_edx = t6;
     t8 = xi_ld32(self + (8));
     t9 = (TextColorConfigMenuCallback(t7), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return;
 L_1019de29: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (FsKeyboardConfigMenu_apply_and_close((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, eax, (uint32_t)(uintptr_t)(self), machine_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t11 = machine_edx;
+    (FsKeyboardConfigMenu_apply_and_close((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     t12 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76));
     *out_eax = xi_ld32(self + (8));
     *out_edx = t11;
     t13 = xi_ld32(self + (8));
     t14 = (TextColorConfigMenuCallback(t12), 0u);
-    t15 = machine_edx;
+    t15 = (*out_edx);
     *out_edx = t15;
     return;
 }

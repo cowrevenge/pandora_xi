@@ -11,6 +11,6 @@ uint32_t t1;
 
     t1 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (5300))) + (0));
     t2 = (arg1 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
-    CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t2, t1, arg1 + 0x10u, arg3, 0u, &pnx_callee_edx);
+    CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t2, t1, arg1 + 0x10u, arg3, &pnx_callee_edx);
     return;
 }

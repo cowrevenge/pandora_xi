@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t D3DX_jpeg_has_multiple_scans(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t D3DX_jpeg_has_multiple_scans(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx);

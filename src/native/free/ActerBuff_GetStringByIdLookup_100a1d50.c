@@ -3,7 +3,7 @@
 #include "ActerBuff_GetStringByIdLookup_100a1d50.h"
 #include "MesConv_1008a930.h"
 
-void ActerBuff_GetStringByIdLookup(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void ActerBuff_GetStringByIdLookup(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

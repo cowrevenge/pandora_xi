@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SynthFavoriteToggleMenuSubC_make_list_inner_step_b(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax);
+void SynthFavoriteToggleMenuSubC_make_list_inner_step_b(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

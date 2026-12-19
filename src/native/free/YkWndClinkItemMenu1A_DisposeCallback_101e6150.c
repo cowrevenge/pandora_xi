@@ -3,11 +3,11 @@
 #include "YkWndClinkItemMenu1A_DisposeCallback_101e6150.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
+#include "gcItemDumpSet_100eb6c0.h"
 
-void YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,8 +33,8 @@ uint32_t eax;
         *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = (YkWndClinkItem_fn_101e34d0((XI_GLOBAL(uint32_t, 0x10663520u)), eax, edx, &pnx_callee_eax), 0u);
-        t2 = machine_edx;
+        t1 = (YkWndClinkItem_fn_101e34d0((XI_GLOBAL(uint32_t, 0x10663520u)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         if (t1 == 0u)
         {
             eax = t1;
@@ -48,9 +48,9 @@ uint32_t eax;
             *out_ecx = (uint8_t)arg1;
             *out_edx = t3;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eb6c0u)(t3, (uint8_t)arg1, 1u);
-            t5 = in_ecx;
-            t6 = machine_edx;
+            t4 = gcItemDumpSet(XI_CAST(unsigned char *, t3), (uint8_t)arg1, 1u, 1u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             if ((uint8_t)t4 == 0u)
             {
                 eax = (XI_GLOBAL(uint32_t, 0x10663520u));
@@ -70,8 +70,8 @@ uint32_t eax;
             t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
             *out_eax = t7;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t8 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, 0u, edx, &pnx_callee_edx), 0u);
-            t9 = machine_edx;
+            t8 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t9 = (*out_edx);
             eax = t8;
             edx = t9;
         }

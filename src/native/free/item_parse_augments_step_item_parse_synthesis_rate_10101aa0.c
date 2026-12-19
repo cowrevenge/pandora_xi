@@ -4,7 +4,7 @@
 #include "item_parse_augments_inner_step_d_shared_step_100ff980.h"
 #include "item_parse_synthesis_rate_10101a00.h"
 
-uint32_t item_parse_augments_step_item_parse_synthesis_rate(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t item_parse_augments_step_item_parse_synthesis_rate(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[160];
@@ -39,8 +39,8 @@ L_10101ad3: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-16)));
     t1 = (item_parse_synthesis_rate(XI_CAST(uint32_t *, arg2), &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)t1 <= 0)
     {
         eax = t1;
@@ -60,7 +60,7 @@ L_10101ad3: ;
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
         t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ff920u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0x7ceu, -eax, 1u, xi_ld32(pnx_sp0 + (-16)));
-        t5 = in_ecx;
+        t5 = (*out_ecx);
         eax = t4;
         ecx = t5;
     }
@@ -81,7 +81,7 @@ L_10101ad3: ;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ff920u)(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0x79du, 1u, 1u, arg1);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
         xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(arg1));

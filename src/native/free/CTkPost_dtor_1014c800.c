@@ -4,7 +4,7 @@
 #include "CTkObject_dtor_10126330.h"
 #include "operator_delete_10311bf0.h"
 
-void CTkPost_dtor(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_esi)
+void CTkPost_dtor(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t arg_0x0, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

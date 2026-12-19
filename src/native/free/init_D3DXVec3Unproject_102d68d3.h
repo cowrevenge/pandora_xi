@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void init_D3DXVec3Unproject(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx);
+void init_D3DXVec3Unproject(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);

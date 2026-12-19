@@ -15,5 +15,5 @@ uint32_t t1;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0));
     xi_st8(XI_PTR(unsigned char *, arg5 + t4), (uint8_t)((uint8_t)t3));
     *out_edx = t4;
-    return;
+    ((uint32_t)((int32_t)((uint32_t)(int16_t)t1 * (uint32_t)(int16_t)t2 + 4u) >> 3u) & 0x300u) | t3; return;
 }

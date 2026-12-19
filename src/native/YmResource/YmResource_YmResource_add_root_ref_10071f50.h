@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmResource_YmResource_add_root_ref(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void YmResource_YmResource_add_root_ref(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

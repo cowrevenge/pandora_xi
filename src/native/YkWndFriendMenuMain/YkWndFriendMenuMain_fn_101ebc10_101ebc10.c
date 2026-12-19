@@ -3,7 +3,7 @@
 #include "YkWndFriendMenuMain_fn_101ebc10_101ebc10.h"
 #include "POLSTAT_OpenLevelGet_100f7b20.h"
 
-uint32_t YkWndFriendMenuMain_fn_101ebc10(struct YkWndFriendMenuMain *self, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t saved_esi, uint32_t *out_esi)
+uint32_t YkWndFriendMenuMain_fn_101ebc10(struct YkWndFriendMenuMain *self, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
 /*
@@ -38,7 +38,7 @@ uint32_t YkWndFriendMenuMain_fn_101ebc10(struct YkWndFriendMenuMain *self, uint3
 
     /*
      * edx is whatever the call to FUN_100f7b20 left there.  The helper has
-     * already updated in_edx by executing the callee.
+     * already updated (*out_edx) by executing the callee.
      */
     return eax;
     return eax;

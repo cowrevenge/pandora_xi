@@ -3,7 +3,7 @@
 #include "Vec3_Length_3DNow_10070820.h"
 #include "pnx_simd.h"
 
-void Vec3_Length_3DNow(uint32_t in_ecx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi)
+void Vec3_Length_3DNow(uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -13,7 +13,7 @@ void Vec3_Length_3DNow(uint32_t in_ecx, uint32_t in_esi, double *pnx_st, unsigne
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0));
-    uint32_t ecx = in_ecx, esi = in_esi;
+    uint32_t ecx = (*out_ecx), esi = in_esi;
 
     esp -= 4u; xi_st32(XI_PTR(unsigned char *, esp) + (0), (uint32_t)(ecx));                            /* 10070820 push ecx */
     esp -= 4u; xi_st32(XI_PTR(unsigned char *, esp) + (0), (uint32_t)(esi));                            /* 10070821 push esi */

@@ -3,7 +3,7 @@
 #include "NetCellFont_MeasureTextWidthAll_1011d440.h"
 #include "NetCellFont_MeasureTextWidth_1011d380.h"
 
-void NetCellFont_MeasureTextWidthAll(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void NetCellFont_MeasureTextWidthAll(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void NetCellFont_MeasureTextWidthAll(uint32_t param_1, uint32_t param_2, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, in_ecx), in_ecx, 0u, in_eax, in_edx, in_ecx, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), 0u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

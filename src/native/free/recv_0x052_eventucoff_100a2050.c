@@ -3,7 +3,7 @@
 #include "recv_0x052_eventucoff_100a2050.h"
 #include "EventTargetCancel_100875c0.h"
 
-uint32_t recv_0x052_eventucoff(uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x052_eventucoff(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -51,7 +51,7 @@ L_100a206a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t3 = (EventTargetCancel(eax, edx), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;
 L_100a2093: ;

@@ -3,15 +3,16 @@
 #include "CTkHandOver_OnZoneChange_101399f0.h"
 #include "CTkHandOver_HandOverCancel_10139e10.h"
 
-uint32_t CTkHandOver_OnZoneChange(uint32_t arg, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_eax)
+uint32_t CTkHandOver_OnZoneChange(uint32_t arg, uint32_t *out_eax, uint32_t *out_ecx)
 {
-uint32_t eax = (in_eax & 0xFFFFFF00u) | (arg & 0xFFu);
+    uint32_t pnx_callee_edx = 0u;
+uint32_t eax = ((*out_eax) & 0xFFFFFF00u) | (arg & 0xFFu);
 
     if ((uint8_t)eax != 0u)
     {
         *out_eax = eax;
-        (CTkHandOver_HandOverCancel(XI_CAST(uint32_t *, in_ecx), eax, 0u), 0u);
-        eax = in_eax;
+        (CTkHandOver_HandOverCancel(XI_CAST(uint32_t *, (*out_ecx)), eax, &pnx_callee_edx), 0u);
+        eax = (*out_eax);
     }
     else
     {

@@ -7,8 +7,9 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
-void cmd_dig_send_action(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void cmd_dig_send_action(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -17,15 +18,15 @@ void cmd_dig_send_action(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint
     uint32_t puVar2;
     uint32_t uVar3;
     menu_fulllog_fn_101cc4f0();
-      cVar1 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, in_ecx), 255u);
+      cVar1 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, (*out_ecx)), 255u);
       if (cVar1 == '\0') {
-        cVar1 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, in_ecx), 255u);
+        cVar1 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, (*out_ecx)), 255u);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)(0xffffffff); return;
         }
       }
       puVar2 = (uint32_t)gcZoneCharID(&pnx_callee_edx);
-      uVar3 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0x11, 0, 0, in_ecx, in_edx), 0u);
+      uVar3 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0x11, 0, 0, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(uVar3); return;
 /* COW_LIFTED END */
 }

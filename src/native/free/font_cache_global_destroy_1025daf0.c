@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "font_cache_global_destroy_1025daf0.h"
 
-uint32_t font_cache_global_destroy(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t font_cache_global_destroy(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t *out_edx)
 {
 const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10669470u));
     if (ecx != 0u)
@@ -13,7 +13,7 @@ const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10669470u));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx, 1u);
 
         eax = in_eax;
-        edx = in_edx;
+        edx = (*out_edx);
     }
 
     *out_edx = edx;

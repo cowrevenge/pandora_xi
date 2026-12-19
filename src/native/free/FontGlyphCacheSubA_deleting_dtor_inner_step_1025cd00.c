@@ -3,7 +3,7 @@
 #include "FontGlyphCacheSubA_deleting_dtor_inner_step_1025cd00.h"
 #include "FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step_1025cae0.h"
 
-void FontGlyphCacheSubA_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax)
+void FontGlyphCacheSubA_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,7 +18,7 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x1033cf58u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step(), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (xi_ld32(self + (8)) == 0u)
     {
         eax = t1;

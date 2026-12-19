@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CD3DXBlt_dtor_thunk(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void CD3DXBlt_dtor_thunk(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_102dd5e4_10328173(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3);

@@ -3,9 +3,10 @@
 #include "FDtNodeSlotIter_Prev_10112470.h"
 #include "FDtNodeSlotIter__fixPosition_10112380.h"
 
-uint32_t FDtNodeSlotIter_Prev(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
+uint32_t FDtNodeSlotIter_Prev(unsigned char *self, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,7 +36,7 @@ uint32_t eax;
         xi_st32(self + (16), (uint32_t)(eax));
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)(FDtNodeSlotIter__fixPosition((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, eax, (uint32_t)(uintptr_t)(self), &pnx_callee_eax));
+    t1 = (uint32_t)(uintptr_t)(FDtNodeSlotIter__fixPosition((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, eax, &pnx_callee_eax, &pnx_callee_ecx));
     return t1;
 L_1011249a: ;
     return eax & 0xffffff00u;

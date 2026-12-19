@@ -4,7 +4,7 @@
 #include "FsSkb_FsSkb_pasteShapes_inner_step_101aec30.h"
 #include "FsSkb_FsSkb_paste_shape_item_101af6f0.h"
 
-void FsSkb_pasteShapes(unsigned char *self, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0xc)
+void FsSkb_pasteShapes(unsigned char *self, uint32_t arg2, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -61,7 +61,7 @@ L_101af77a: ;
         t8 = (t6 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (2));
         t9 = (t7 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        (FsSkb_FsSkb_paste_shape_item(t9, t8, t7, t6, loc_14), 0u);
+        (FsSkb_FsSkb_paste_shape_item(t9, t8, t7, t6, loc_14, 0u, ebx, edi, (*out_edx), 0u, 0u), 0u);
         t10 = arg_0x4 + 4u;
         arg_0x4 = (uint32_t)(t10);
         if ((int32_t)(edi + 1u) < (int32_t)arg2)

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_adj_fprem_1031e9ec_1031e9ec.h"
 
-uint32_t free_adj_fprem_1031e9ec(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t free_adj_fprem_1031e9ec(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,14 +27,14 @@ double d1;
 ;
     switch (pnx_entry)
     {
-    case 0x1031ea04u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = xi_ld32(pnx_sp0 + (-4)); goto E_1031ea04;
-    case 0x1031ea09u: eax = in_eax; edx = machine_edx; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea09;
-    case 0x1031ea1eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea1e;
-    case 0x1031ea51u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea51;
-    case 0x1031ea69u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea69;
-    case 0x1031ea89u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_edx = xi_ld32(pnx_sp0 + (-4)); goto E_1031ea89;
-    case 0x1031ea92u: eax = in_eax; edx = machine_edx; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea92;
-    case 0x1031ea97u: eax = in_eax; edx = machine_edx; in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea97;
+    case 0x1031ea04u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = xi_ld32(pnx_sp0 + (-4)); goto E_1031ea04;
+    case 0x1031ea09u: eax = in_eax; edx = (*out_edx); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea09;
+    case 0x1031ea1eu: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea1e;
+    case 0x1031ea51u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea51;
+    case 0x1031ea69u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea69;
+    case 0x1031ea89u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); in_edx = xi_ld32(pnx_sp0 + (-4)); goto E_1031ea89;
+    case 0x1031ea92u: eax = in_eax; edx = (*out_edx); x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea92;
+    case 0x1031ea97u: eax = in_eax; edx = (*out_edx); in_edx = xi_ld32(pnx_sp0 + (-4)); xin0 = xi_st(pnx_st, pnx_top, 0); xin1 = xi_st(pnx_st, pnx_top, 1); goto E_1031ea97;
     default: break;
     }
 E_1031e9ec:

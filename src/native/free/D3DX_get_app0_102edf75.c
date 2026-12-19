@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_get_app0_102edf75.h"
 
-uint32_t D3DX_get_app0(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_get_app0(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -107,7 +107,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-44)));
     t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))((uint32_t)(uintptr_t)(self)));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         eax = t6;
@@ -141,7 +141,7 @@ L_102edfa5: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
     t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))(ecx);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         eax = t11;
@@ -183,7 +183,7 @@ L_102edfe7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
     t17 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))(ecx);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     if ((uint8_t)t17 == 0u)
     {
         eax = t17;
@@ -243,7 +243,7 @@ L_102edffe: ;
     t25 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
     t26 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (4))))(t24);
-    t27 = machine_edx;
+    t27 = (*out_edx);
     eax = t26;
     edx = t27;
     loc_2c = 0xffffffffu;
@@ -279,7 +279,7 @@ L_102ee0a5: ;
     t41 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
     t42 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t41) + (4))))(t40);
-    t43 = machine_edx;
+    t43 = (*out_edx);
     if ((xi_ld8(pnx_sp0 + (-15)) | xi_ld8(pnx_sp0 + (-16))) == 0u)
     {
         edx = t43;
@@ -298,7 +298,7 @@ L_102ee0a5: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
         ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))))(t46);
-        t47 = machine_edx;
+        t47 = (*out_edx);
         edx = t47;
     }
     if (xi_ld32(pnx_sp0 + (-8)) == xi_ld8(pnx_sp0 + (-15)) * xi_ld8(pnx_sp0 + (-16)) * 3u)
@@ -323,7 +323,7 @@ L_102ee186: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))))(ecx);
-    t49 = machine_edx;
+    t49 = (*out_edx);
     ecx = 1u;
     edx = t49;
 L_102ee190: ;
@@ -345,7 +345,7 @@ L_102ee190: ;
         t53 = xi_ld32(XI_PTR(unsigned char *, esi) + (20));
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
         t54 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t53) + (16))))(ecx);
-        t55 = machine_edx;
+        t55 = (*out_edx);
         eax = t54;
         edx = t55;
     }
@@ -373,7 +373,7 @@ L_102ee07c: ;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
     t30 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))))(xi_ld32(XI_PTR(unsigned char *, esi) + (0)));
-    t31 = machine_edx;
+    t31 = (*out_edx);
     eax = t30;
     edx = t31;
     loc_2c = 1u;

@@ -4,9 +4,8 @@
 #include "CTkPersona_UpdateStatusInfo_10147000.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-uint32_t CTkEquip_SetEquip(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t CTkEquip_SetEquip(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +27,7 @@ uint32_t eax;
     t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)));
     t2 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = equip_slot_index_from_id(t1, &pnx_callee_edx);
+    t3 = equip_slot_index_from_id(t1, (uint32_t *)(uintptr_t)(out_edx));
     if (arg1 != 0u)
     {
         eax = (uint32_t)(int16_t)t3;
@@ -67,7 +66,7 @@ L_10132bf5: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101327d0u)(loc_1c, loc_18, loc_14, 0u);
-    t5 = in_edx;
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         eax = t4;
@@ -84,7 +83,7 @@ L_10132bf5: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
             (CTkPersona_UpdateStatusInfo(XI_CAST(uint32_t *, ecx)), 0u);
-            t6 = in_edx;
+            t6 = (*out_edx);
             edx = t6;
         }
         *out_eax = xi_ld32(self + (0));

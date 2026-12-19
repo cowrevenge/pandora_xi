@@ -4,12 +4,10 @@
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "fn_10312031_10312031.h"
 
-void send_attack_command_b(uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void send_attack_command_b(uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,7 +34,7 @@ uint32_t eax;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
         xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-64)));
-        t1 = CKaTarget_GetTargetCharID(XI_CAST(unsigned char *, ecx), &pnx_callee_edx);
+        t1 = CKaTarget_GetTargetCharID(XI_CAST(unsigned char *, ecx), (uint32_t *)(uintptr_t)(out_edx));
         if (t1 == 0u)
         {
             eax = t1;
@@ -62,15 +60,15 @@ uint32_t eax;
             *out_ecx = t4;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
             xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-60)));
-            fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), 0x1036f5e8u, t4, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-            t5 = in_ecx;
-            t6 = machine_edx;
+            fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), 0x1036f5e8u, t4, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             xi_st32(pnx_sp0 + (-84), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
             *out_edx = t6;
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-80)));
             t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), 0u);
-            t8 = machine_edx;
+            t8 = (*out_edx);
             eax = t7;
             edx = t8;
         }

@@ -3,7 +3,7 @@
 #include "CBaseOutputPin_ctor_10262fd0.h"
 #include "CBasePin_ctor_10262470.h"
 
-void CBaseOutputPin_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void CBaseOutputPin_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

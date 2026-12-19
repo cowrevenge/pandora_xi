@@ -3,7 +3,7 @@
 #include "CTkDrawCtrlFrame_LocateCalc_10116c90.h"
 #include "md5_init_second_copy_100d7420.h"
 
-uint32_t CTkDrawCtrlFrame_LocateCalc(uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkDrawCtrlFrame_LocateCalc(uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[208];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,14 +40,14 @@ uint32_t eax;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88));
             xi_st32(pnx_sp0 + (-140), xi_ld32(pnx_sp0 + (-112)));
             (md5_init_second_copy(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88)))), 0u);
-            t1 = in_edx;
+            t1 = (*out_edx);
             xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-120), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
             xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
             xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88))));
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88));
             xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-116)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100d7450u)((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), arg1, xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
-            t2 = in_ecx;
+            t2 = (*out_ecx);
             xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88))));
             xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
             xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-120)));

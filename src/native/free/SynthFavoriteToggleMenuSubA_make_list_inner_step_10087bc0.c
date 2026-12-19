@@ -3,7 +3,7 @@
 #include "SynthFavoriteToggleMenuSubA_make_list_inner_step_10087bc0.h"
 #include "CTkPersonaProf_OnDrawPrimitive_touch_globals_helper_10087b20.h"
 
-uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step(uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t cf;
     uint32_t eax;
@@ -19,7 +19,7 @@ uint32_t cf;
 
     *out_edx = in_edx;
     t1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t2;

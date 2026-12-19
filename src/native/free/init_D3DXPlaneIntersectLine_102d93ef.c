@@ -17,7 +17,7 @@ uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t
     /* 102d93ef: push 1
        102d93f1: call 0x102e7670
        The callee ends in ret 4, so it is stdcall with one stack argument. */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 102d93f6: jmp dword ptr [0x103cc468]
        Tail call through an import slot.  The target is a stdcall Windows API

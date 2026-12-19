@@ -3,7 +3,7 @@
 #include "CMediaType_ctor_1026a150.h"
 #include "CMediaType_InitMediaType_1026a510.h"
 
-void CMediaType_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void CMediaType_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;

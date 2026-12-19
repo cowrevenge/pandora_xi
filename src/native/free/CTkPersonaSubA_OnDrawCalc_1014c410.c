@@ -7,13 +7,12 @@
 #include "gcMyroomDancerGet_100f0fa0.h"
 #include "get_job_master_level_100f0ff0.h"
 
-void CTkPersonaSubA_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkPersonaSubA_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -55,8 +54,8 @@ uint32_t cf;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
     t1 = (gcMyroomDancerGet(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         ecx = t2;
@@ -78,8 +77,8 @@ L_1014c439: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
             t4 = CTkPersonaSubA_OnDrawCalc_inner_step(edi, eax);
-            t5 = in_ecx;
-            t6 = machine_edx;
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             if ((uint8_t)t4 != 1u)
             {
                 ecx = t5;
@@ -99,8 +98,8 @@ L_1014c439: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
                 t8 = get_job_master_level(edi, eax);
-                t9 = in_ecx;
-                t10 = machine_edx;
+                t9 = (*out_ecx);
+                t10 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)((uint8_t)t8));
                 ecx = t9;
                 edx = t10;
@@ -117,8 +116,8 @@ L_1014c439: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
         t11 = CTkPersonaBattle_wraps_player_can_use_item_gate();
-        t12 = in_ecx;
-        t13 = machine_edx;
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         if ((uint8_t)t11 == 0u)
         {
             ecx = t12;
@@ -145,8 +144,8 @@ L_1014c439: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t14 = CTkPersonaBattle_wraps_player_can_use_item_gate();
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if ((uint8_t)t14 == 0u)
     {
         eax = t14;
@@ -192,8 +191,8 @@ L_1014c4e7: ;
     *out_eax = t19;
     *out_edx = t18;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t21 = (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t20), t19, t18, t17, 0u, 0u, 0u, eax, 0u, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), edi, edx, 0u, 0u, ebx, edi, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t22 = machine_edx;
+    t21 = (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t20), t19, t18, t17, 0u, 0u, 0u, eax, 0u, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), edi, edx, 0u, 0u, ebx, edi, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t22 = (*out_edx);
     *out_edx = t22;
     return;
 }

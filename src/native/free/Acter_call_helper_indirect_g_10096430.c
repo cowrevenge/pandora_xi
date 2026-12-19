@@ -3,7 +3,7 @@
 #include "Acter_call_helper_indirect_g_10096430.h"
 #include "Acter_OffsetTableLastIndex_10096250.h"
 
-void Acter_call_helper_indirect_g(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Acter_call_helper_indirect_g(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

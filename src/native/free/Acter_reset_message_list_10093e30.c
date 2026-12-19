@@ -7,6 +7,7 @@
 void Acter_reset_message_list(uint32_t ecx, uint32_t edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 XI_GLOBAL(uint32_t, 0x104807FCu) = (uint32_t)(0u);
 ;
@@ -14,5 +15,5 @@ XI_GLOBAL(uint32_t, 0x104807FCu) = (uint32_t)(0u);
     (XiAtelMess_XiAtelMess_list_singleton(0u, 0u, 0u, &pnx_callee_eax), 0u);
 
 
-    (XiAtelMess_idle(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, 0u, ecx, edx, 0u, 0u, 0u, 0u, edx, &pnx_callee_edx), 0u);
+    (XiAtelMess_idle(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 }

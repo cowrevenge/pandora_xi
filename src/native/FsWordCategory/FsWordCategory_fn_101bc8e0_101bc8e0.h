@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct FsWordCategory *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct FsWordCategory *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx);

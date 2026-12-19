@@ -10,7 +10,7 @@
 #include "XiDateTime_XiDateTime_split_real_time_1018beb0.h"
 #include "XiDateTime_fn_1018be80_1018be80.h"
 
-void XiDateTime_SetCurrentTime(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiDateTime_SetCurrentTime(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -20,7 +20,7 @@ void XiDateTime_SetCurrentTime(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = XiDateTime_GetHour(XI_CAST(unsigned char *, in_ecx));
+    uVar1 = XiDateTime_GetHour(XI_CAST(unsigned char *, (*out_ecx)));
       (Time_FromHours(XI_CAST(unsigned char *, 275106588u), uVar1), 0u);
       uVar1 = XiDateTime_GetMinute(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)))));
       (XiDateTime_SetMinute(XI_CAST(unsigned char *, 275106588u), uVar1), 0u);

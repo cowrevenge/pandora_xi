@@ -3,7 +3,7 @@
 #include "XiActor_ActorFindResource_Q216YmResourceHeader8RES_10082260_10082260.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 
-uint32_t XiActor_ActorFindResource_Q216YmResourceHeader8RES_10082260(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiActor_ActorFindResource_Q216YmResourceHeader8RES_10082260(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,7 +24,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_edx = arg2;
     (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (0)), XI_CAST(uint32_t *, arg1), arg2, arg3), 0u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return arg1;
     return 0u;

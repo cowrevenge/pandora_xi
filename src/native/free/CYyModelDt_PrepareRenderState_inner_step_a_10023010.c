@@ -3,7 +3,7 @@
 #include "CYyModelDt_PrepareRenderState_inner_step_a_10023010.h"
 #include "CYyModelDt_PrepareRenderState_inner_step_shared_step_10022fd0.h"
 
-uint32_t CYyModelDt_PrepareRenderState_inner_step_a(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CYyModelDt_PrepareRenderState_inner_step_a(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -57,7 +57,7 @@ L_10023043: ;
             t1 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
             t2 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi - 0x1cu, t1);
-            t3 = machine_edx;
+            t3 = (*out_edx);
             if ((uint8_t)t2 == 0u)
             {
                 edx = t3;
@@ -73,7 +73,7 @@ L_10023043: ;
                 *out_edx = t4;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 t7 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi + 4u, t6);
-                t8 = machine_edx;
+                t8 = (*out_edx);
                 if ((uint8_t)t7 == 0u)
                 {
                     edx = t8;
@@ -89,7 +89,7 @@ L_10023043: ;
                     *out_edx = t9;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                     t12 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi + 0x24u, t11);
-                    t13 = machine_edx;
+                    t13 = (*out_edx);
                     if ((uint8_t)t12 == 0u)
                     {
                         edx = t13;

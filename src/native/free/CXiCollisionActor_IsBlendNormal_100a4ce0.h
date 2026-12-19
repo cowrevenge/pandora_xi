@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CXiCollisionActor_IsBlendNormal(uint32_t in_eax, uint32_t *out_eax);
+void CXiCollisionActor_IsBlendNormal(uint32_t *out_eax);

@@ -3,11 +3,9 @@
 #include "game_in_file_sqimImageTIFF_102a81f0.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t game_in_file_sqimImageTIFF(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t game_in_file_sqimImageTIFF(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,13 +30,13 @@ uint32_t eax;
     *out_ecx = 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    sq_debug_printf(0x103b379cu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    sq_debug_printf(0x103b379cu, ecx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1568));
     *out_eax = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t4 = sq_debug_printf(0x103be4ccu, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t4 = sq_debug_printf(0x103be4ccu, ecx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return t4 & 0xffffff00u;
 L_102a8241: ;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (1564)) != 1u)

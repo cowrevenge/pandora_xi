@@ -4,7 +4,7 @@
 #include "Event_Wait_101b9550.h"
 #include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
 
-void FsErrorQueue_hasError(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsErrorQueue_hasError(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +12,7 @@ void FsErrorQueue_hasError(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = TextInputFiles_ReleaseSemaphoreAt4(XI_CAST(unsigned char *, in_ecx), 0u);
+    iVar1 = TextInputFiles_ReleaseSemaphoreAt4(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax));
       if (iVar1 < 0) {
         *out_eax = (uint32_t)(-1); return;
       }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndBank_YkWndBank_get_title_string(uint32_t pnx_entry, struct YkWndBank *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t YkWndBank_YkWndBank_get_title_string(uint32_t pnx_entry, struct YkWndBank *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

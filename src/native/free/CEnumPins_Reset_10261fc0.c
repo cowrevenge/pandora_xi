@@ -3,8 +3,9 @@
 #include "CEnumPins_Reset_10261fc0.h"
 #include "CBaseList_RemoveAll_10269b20.h"
 
-uint32_t CEnumPins_Reset(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CEnumPins_Reset(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -20,9 +21,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10261fcdu: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fcd;
-    case 0x10261fd8u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fd8;
-    case 0x10261feau: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fea;
+    case 0x10261fcdu: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fcd;
+    case 0x10261fd8u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fd8;
+    case 0x10261feau: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fea;
     default: break;
     }
 E_10261fc0:
@@ -39,15 +40,15 @@ E_10261fcd:
     t4 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))(t3);
-    t6 = in_edx;
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_10261fd8:
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(eax));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (CBaseList_RemoveAll(XI_CAST(uint32_t *, arg1 + 0x18u), eax, arg1 + 0x18u, edx), 0u);
-    t7 = in_edx;
+    (CBaseList_RemoveAll(XI_CAST(uint32_t *, arg1 + 0x18u), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     edx = t7;
 E_10261fea:
     *out_esi = in_esi;

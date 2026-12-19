@@ -3,7 +3,7 @@
 #include "CTkTradeSubA_OnDrawPrimitive_step_font_print_string_101527a0.h"
 #include "font_print_string_1011be10.h"
 
-void CTkTradeSubA_OnDrawPrimitive_step_font_print_string(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void CTkTradeSubA_OnDrawPrimitive_step_font_print_string(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -49,7 +49,7 @@ unsigned af;
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
         xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-        font_print_string(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b90u))), (uint32_t)(uintptr_t)(self + 0x14u), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), cf, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x104e1b90u)), edi, in_edx, in_esi, of, pf, sf, zf, in_ebx, edi, in_esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        font_print_string(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b90u))), (uint32_t)(uintptr_t)(self + 0x14u), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), cf, in_df, in_ebp, in_ebx, edi, in_esi, of, pf, sf, zf, in_ebx, edi, in_esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     }
     return;
 }

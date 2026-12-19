@@ -1,12 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007bd80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_returnfaith_1007bd80.h"
+#include "SeekIdByString_1007a1c0.h"
+#include "TextCommand_TargetActionToPacket_1007bf30.h"
 #include "XiActor_owner_is_player_1008e240.h"
 #include "YkMyroom_fn_101cbdf0_101cbdf0.h"
+#include "cmd_do_gcGroupLookStart_1007bed0.h"
 
-uint32_t cmd_returnfaith(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmd_returnfaith(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -48,7 +57,7 @@ unsigned af;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-16)));
     t1 = YkMyroom_fn_101cbdf0(1u, in_eax);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u) goto L_1007bd9d;
     edx = t2;
     *out_edx = edx;
@@ -104,8 +113,8 @@ L_1007bdd5: ;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
                         t4 = (XiActor_owner_is_player(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-                        t5 = in_ecx;
-                        t6 = machine_edx;
+                        t5 = (*out_ecx);
+                        t6 = (*out_edx);
                         if ((uint8_t)t4 == 0u)
                         {
                             edx = t6;
@@ -122,8 +131,8 @@ L_1007bdd5: ;
                             *out_ebx = ebx;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007bf30u)(esi + 0x74u, 1u, edi, 1u, 0u);
-                            t7 = machine_edx;
+                            TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, (*out_ecx)), esi + 0x74u, 1u, edi, 1u, 0u, in_df, edi, in_ebp, ebx, edi, (*out_edx), esi, in_fswx, in_ebp, ebx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                            t7 = (*out_edx);
                             edx = t7;
                             edi = edi + 1u;
                         }
@@ -146,9 +155,9 @@ L_1007be44: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007bed0u)(t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), in_edi, in_esi, xi_ld32(pnx_sp0 + (-8)));
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = cmd_do_gcGroupLookStart(XI_CAST(unsigned char *, t8), t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), cf, 0u, eax, 0u, edi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if ((uint8_t)t9 == 0u)
     {
         ecx = t10;
@@ -168,8 +177,8 @@ L_1007be7d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
     t16 = (XiActor_owner_is_player(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
-    t17 = in_ecx;
-    t18 = machine_edx;
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     if ((uint8_t)t16 == 0u)
     {
         edx = t18;
@@ -186,8 +195,8 @@ L_1007be7d: ;
     *out_ebx = in_ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007bf30u)(esi, 1u, 0u, 1u, 0u);
-    t19 = machine_edx;
+    TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, 1u, 0u, 1u, 0u, in_df, eax, in_ebp, ebx, edi, (*out_edx), esi, in_fswx, in_ebp, ebx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t19 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
@@ -202,8 +211,8 @@ L_1007be5f: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x103551e0u));
     t13 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007a1c0u)(t12, 1u, 1u, 0u);
-    t15 = machine_edx;
+    t14 = SeekIdByString(0u, XI_CAST(unsigned char *, (*out_ecx)), t12, 1u, 1u, 0u, af, cf, in_df, t12, in_ebp, ebx, (*out_ecx), edi, (*out_edx), esi, in_fswx, of, pf, sf, zf, edi, (*out_edx), esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t15 = (*out_edx);
     if (t14 == 0u)
     {
         edx = t15;

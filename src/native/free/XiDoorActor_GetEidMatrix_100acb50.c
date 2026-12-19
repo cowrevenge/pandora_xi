@@ -5,7 +5,7 @@
 #include "XiDoorActor_GetModelNum_100ad2e0.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 
-uint32_t XiDoorActor_GetEidMatrix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiDoorActor_GetEidMatrix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
@@ -31,7 +31,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((XiDoorActor_GetModelNum((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((int32_t)arg1 <= (int32_t)t1)
     {
         eax = t1;
@@ -47,24 +47,24 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)(XiDoorActor_GetDoorMatrix((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)(XiDoorActor_GetDoorMatrix((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     *out_ecx = t4;
     *out_edx = t5;
     (YmCameraManager_fn_100274b0(arg2, t3, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t8 = (YmCameraManager_fn_100274b0(arg2 + 0x10u, arg2 + 0x10u, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     *out_edx = t10;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t11 = (YmCameraManager_fn_100274b0(arg2 + 0x20u, t8, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_edx = t12;
     return (t11 & 0xffffff00u) | 1u;
     return eax;

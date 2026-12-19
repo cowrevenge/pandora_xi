@@ -7,9 +7,8 @@
 #include "YmAttachments_YmAttachments_OnDeleteTarget_1003b780.h"
 #include "YmAttachments_fn_1003b640_1003b640.h"
 
-void YmAttachments_YmAttachments_are_both_valid(struct YmAttachments *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmAttachments_YmAttachments_are_both_valid(struct YmAttachments *self, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,8 +23,8 @@ uint32_t eax;
     uint32_t t7;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = YmAttachments_YmAttachments_GetCaster(XI_PTRP(struct YmAttachments *, self), edx, edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = YmAttachments_YmAttachments_GetCaster(XI_PTRP(struct YmAttachments *, self), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -36,14 +35,14 @@ uint32_t eax;
         edx = t2;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        (YmAttachments_YmAttachments_OnDeleteCaster(XI_PTRP(struct YmAttachments *, self), 1u, machine_edx, machine_edx, &pnx_callee_edx), 0u);
-        t3 = machine_edx;
+        (YmAttachments_YmAttachments_OnDeleteCaster(XI_PTRP(struct YmAttachments *, self), 1u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_edx);
         edx = t3;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = YmAttachments_YmAttachments_GetTarget(XI_PTRP(struct YmAttachments *, self), edx, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = YmAttachments_YmAttachments_GetTarget(XI_PTRP(struct YmAttachments *, self), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -55,8 +54,8 @@ uint32_t eax;
         edx = t5;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = (YmAttachments_YmAttachments_OnDeleteTarget(XI_PTRP(struct YmAttachments *, self), 1u, machine_edx, machine_edx, &pnx_callee_edx), 0u);
-        t7 = machine_edx;
+        t6 = (YmAttachments_YmAttachments_OnDeleteTarget(XI_PTRP(struct YmAttachments *, self), 1u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }

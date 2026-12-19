@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXVec2Hermite_102d6280.h"
 
-uint32_t D3DXVec2Hermite(uint32_t in_eax, uint32_t in_edx)
+uint32_t D3DXVec2Hermite(uint32_t in_eax, uint32_t *out_edx)
 {
 const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc454u));
 
@@ -21,7 +21,7 @@ const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc454u));
 
     /*
      * Preserve both compared registers.  rt_call_indirect has already left
-     * in_eax and in_edx as the target left them.
+     * in_eax and (*out_edx) as the target left them.
      */
     return in_eax;
     return 0u;

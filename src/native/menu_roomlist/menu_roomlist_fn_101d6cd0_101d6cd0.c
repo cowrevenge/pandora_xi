@@ -4,11 +4,11 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
-void menu_roomlist_fn_101d6cd0(struct menu_roomlist *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_roomlist_fn_101d6cd0(struct menu_roomlist *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,8 +23,8 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (menu_roomlist_fn_100f97a0(t1, eax, 0u, edx, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (menu_roomlist_fn_100f97a0(t1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;
@@ -37,8 +37,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 5u, 2u, eax, ((uint32_t)(uintptr_t)self->field_0x8), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t5 = machine_edx;
+        t4 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 5u, 2u, eax, ((uint32_t)(uintptr_t)self->field_0x8), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }

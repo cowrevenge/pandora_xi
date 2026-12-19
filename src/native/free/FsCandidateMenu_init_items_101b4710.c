@@ -3,7 +3,7 @@
 #include "FsCandidateMenu_init_items_101b4710.h"
 #include "FsCandidateItem_ctor_101b45e0.h"
 
-uint32_t FsCandidateMenu_init_items(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsCandidateMenu_init_items(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +22,7 @@ L_101b471c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (FsCandidateItem_ctor(XI_CAST(uint32_t *, edx)), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (edi != 1u)
     {
         eax = t1;

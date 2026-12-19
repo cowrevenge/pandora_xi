@@ -1,0 +1,42 @@
+Pass 242 release: REGWORD + ARGWORD across the tree (11,351 units read (*out_reg)), tree GREEN both widths
+
+The user-assigned kit pass. tools/nativeize.py now keeps a machine register the unit itself writes in ONE
+word (*out_eax|ecx|edx) instead of copying an in_<reg> parameter and overwriting a different storage, and a
+frame word the unit writes becomes a real parameter (PNX_REGWORD / PNX_ARGWORD, both default on; the rule
+commit 1688fe526 carries the rules and the 7-arm control, and 55bfc25b2 adds PNX_MCALLEE243, the guard that
+stops a native unit calling a machine-tier callee by name - all 87 undeclared names in the compiler's failure
+list resolved to kind='machine' rows).
+
+Rendered to a fixed point with build/fx242.py (the kit's tools/pnx_fixpoint.py plus the frozen-row and
+stale-pair protections the brief's sandbox did not need): round 1 21,224 rows / 13,716 prototypes moved /
+14,401 callers; round 2 471 moved / 1,251 callers; round 3 10 moved / 15 callers; round 4 0 moved -> FIXED
+POINT. The brief predicted 13,767 / 433 / 6 / 0.
+
+WHAT IT COST, and it is the pass-203 rule doing its job rather than a defeat: a header change is only
+admissible while every installed caller can still render. 122 units now refuse to render at all (recorded in
+notes/BLOCKED.csv as stale-render-refused with the station's own sentence), and the transitive freeze
+build/freeclose242.py closed at 2,816 rows - refusals, the machine tier, the frozen rows, and every callee of
+a row that must stay at HEAD - all restored to HEAD's pair and HEAD's registry record and PROVEN by parsing
+the returned header against the record's parameter count. The free 18,689 rows were then regenerated.
+
+Measured on the tree, not quoted from the brief: 11,351 installed units read (*out_<reg>); 12,274 entries have
+a header that differs from HEAD; 21,505 units on disk.
+
+THE TREE COMPILES: build/fixloop242.py round 1 - x64 ok 21,505 fail 0 unmeasured 0, x86 ok 21,505 fail 0,
+pointer-width 0. (That instrument had to be fixed first: it drove status.full_build, which CAPS its failure
+list at 40 per arch, so the loop was repairing 40 of 392 failing units while printing a confident number.)
+
+GOLD: before the release 2,387 gold of 8,659 rows on the counted 32-bit judge (build/pre242.json). The drain
+was stopped for the release, so the store is still 2,387 / 8,659 at this commit - the release has NOT been
+re-judged yet, and no gold is claimed for it. The queue is built from the shipping fingerprint authority:
+build/pool242.json has 18,249 rows - 12,840 never judged on the counted judge (2,384 of them gold on the x64
+backlog, first, per the goal's order) plus 5,409 rows whose verdict sits under bytes that are no longer the
+bytes they were judged from (366 recorded gold here, which will be re-proved and may move down; that is the
+pass-220 choice, taken deliberately). The drain restarts on this commit.
+
+Instruments this pass had to build, committed so the next one does not re-derive them: build/fx242.py,
+build/refusals242.py + refdanger242 + refcheck242 + refwhy242, build/redscan242, build/fixred242 +
+withhold242 + withholdheld242 + rehold242 + restoreone242, build/recollar242, build/freeclose242 (the
+transitive freeze), build/paircheck242 + regalign242 (a registry record must describe the file on disk),
+build/undeclared242 + arity242 + lastfail242 + why243, build/fixloop242, build/mkpool242,
+build/regword_effect242, build/refuserecords242, build/revert242, build/ledger242.

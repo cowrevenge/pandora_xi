@@ -3,7 +3,7 @@
 #include "CBaseVideoWindow_GetTypeInfoCount_102687c0.h"
 #include "CBaseDispatch_GetTypeInfoCount_10266ba0.h"
 
-uint32_t CBaseVideoWindow_GetTypeInfoCount(uint32_t arg0, uint32_t arg1, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4)
+uint32_t CBaseVideoWindow_GetTypeInfoCount(uint32_t arg0, uint32_t arg1, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +25,7 @@ const uint32_t adjusted = arg0 + 0x10u;
     const uint32_t result = CBaseDispatch_GetTypeInfoCount(0u, adjusted);
 
     /* Preserve the target's edx as the original tail call would. */
-    /* cow_thiscall is expected to leave in_edx as the callee left it. */
+    /* cow_thiscall is expected to leave (*out_edx) as the callee left it. */
     return result;
     return 0u;
 }

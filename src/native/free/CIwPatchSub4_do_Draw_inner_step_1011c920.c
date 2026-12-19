@@ -9,6 +9,7 @@ if ((*(uint8_t *)((char *)(param) + 0u)) != 0x85u)
     {
         return 0u;
     }
+
     b = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param) + 1u))));
     if (b < 0x9fu)
     {

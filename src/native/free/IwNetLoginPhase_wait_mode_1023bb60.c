@@ -4,10 +4,9 @@
 #include "NT_NT_SYS_modeGet_100db140.h"
 #include "NT_NT_SYS_modeSet_100db170.h"
 
-uint32_t IwNetLoginPhase_wait_mode(uint32_t arg4, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t IwNetLoginPhase_wait_mode(uint32_t arg4, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,19 +37,19 @@ double d15;
     uint32_t t9;
     *out_edx = in_edx;
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1023e4d0u)(0u, in_edi, in_esi);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     t2 = arg_0x8;
     t3 = arg_0x4;
     *out_eax = t2;
     t4 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = NT_NT_SYS_modeSet(XI_CAST(struct NT *, t4), t3, t2, t1, t1, &pnx_callee_edx);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = NT_NT_SYS_modeSet(XI_CAST(struct NT *, t4), t3, t2, t1, t1, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_edx = t7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1023e4d0u)(0u, in_edi, in_esi);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     if ((int32_t)t8 < 0)
     {
         eax = t8;
@@ -88,8 +87,8 @@ L_1023bbaf: ;
     t16 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t17 = (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, t16), &pnx_callee_eax), 0u);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     if (t17 == esi) goto L_1023bc03;
     eax = t17;
     ecx = t18;
@@ -99,7 +98,7 @@ L_1023bbaf: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1023e4d0u)(0u, in_edi, in_esi);
-    t21 = machine_edx;
+    t21 = (*out_edx);
     if ((int32_t)t20 >= 0)
     {
         eax = t20;

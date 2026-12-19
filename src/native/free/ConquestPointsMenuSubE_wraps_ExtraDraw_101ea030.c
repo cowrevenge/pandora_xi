@@ -11,8 +11,6 @@ void ConquestPointsMenuSubE_wraps_ExtraDraw(unsigned char *self, uint32_t arg1, 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,7 +32,7 @@ double d1;
         t3 = (uint32_t)(int16_t)arg1 + 1u;
         *out_eax = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t4 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, ecx), t3, t2, cow_f2bits(d1), 0x3f800000u, 0x80808080u, 0u, 0u, 0u, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, cow_f2bits(d1), 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t4 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, ecx), t3, t2, cow_f2bits(d1), 0x3f800000u, 0x80808080u, 0u, 0u, 0u, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, cow_f2bits(d1), 0x3f800000u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         eax = t4;
     }
     return;

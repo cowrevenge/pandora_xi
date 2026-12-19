@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmMmdElem_DisableEffect(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void YmMmdElem_DisableEffect(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_edx);

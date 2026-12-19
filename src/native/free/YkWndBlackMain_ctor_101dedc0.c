@@ -5,9 +5,8 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "Yk_InitBase_101f67c0.h"
 
-uint32_t YkWndBlackMain_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWndBlackMain_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,9 +21,9 @@ uint32_t eax;
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    Yk_InitBase((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    Yk_InitBase((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x10338f68u));
     xi_st32(self + (80), (uint32_t)(0xffffffffu));
     xi_st32(self + (84), (uint32_t)(0u));
@@ -32,8 +31,8 @@ uint32_t eax;
     ecx = t1;
     edx = t2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t3 = Allocator_Generic(0x14u, in_eax, edx, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = Allocator_Generic(0x14u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     if (t3 == 0u) goto L_101dee22;
     eax = t3;
     edx = t4;

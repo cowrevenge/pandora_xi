@@ -5,13 +5,13 @@
 #include "CTkObList_ctor_10126350.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void MacroStorageSelectMenu_do_ClearWords(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void MacroStorageSelectMenu_do_ClearWords(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, in_ecx)), 0u);
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
       xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
@@ -27,7 +27,7 @@ void MacroStorageSelectMenu_do_ClearWords(uint32_t param_1, uint32_t param_2, ui
       xi_st16(XI_PTR(unsigned char *, param_1) + (62), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333908u));
-      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x14)), in_eax, (uint32_t)((int)param_1 + 0x14), in_edx), 0u);
+      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x14)), (*out_eax), (uint32_t)((int)param_1 + 0x14), (*out_edx)), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (72), (uint8_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (74), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (76), (uint16_t)(0));

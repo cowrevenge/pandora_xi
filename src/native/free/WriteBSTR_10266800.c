@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "WriteBSTR_10266800.h"
 
-uint32_t WriteBSTR(uint32_t *out_bstr, uint32_t olechar, uint32_t ecx, uint32_t edx, uint32_t in_edx)
+uint32_t WriteBSTR(uint32_t *out_bstr, uint32_t olechar, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
 const uint32_t target = (XI_GLOBAL(uint32_t, 0x1032930cu));
 
@@ -48,7 +48,7 @@ const uint32_t target = (XI_GLOBAL(uint32_t, 0x1032930cu));
 
     /*
        edx is not written after the call.  cow_stdcall has already left
-       in_edx exactly as the imported callee left it.
+       (*out_edx) exactly as the imported callee left it.
     */
     return eax;
     return eax;

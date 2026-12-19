@@ -3,7 +3,7 @@
 #include "CTkPersona_GetPersonaDataCallback_10147010.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-uint32_t CTkPersona_GetPersonaDataCallback(unsigned char *self, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkPersona_GetPersonaDataCallback(unsigned char *self, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
 {
 (void)self;
 
@@ -13,8 +13,8 @@ uint32_t CTkPersona_GetPersonaDataCallback(unsigned char *self, uint32_t edx, ui
     {
         *out_eax = eax;
         (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x40u), 0u);
-        eax = in_eax;
-        edx = in_edx;
+        eax = (*out_eax);
+        edx = (*out_edx);
     }
 
     eax = (eax & 0xFFFFFF00u) | 1u;

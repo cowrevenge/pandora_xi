@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013c220.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkItemInfo_flip_page_1013c220.h"
+#include "menu_fep_fn_1011ba40_1011ba40.h"
 
-void CTkItemInfo_flip_page(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CTkItemInfo_flip_page(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,9 +20,9 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10662d98u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1011ba40u)();
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t1), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 != 0u) goto L_1013c27f;
     eax = t2;
     ecx = t3;

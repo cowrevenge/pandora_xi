@@ -3,7 +3,7 @@
 #include "XiEvent_CodeWaitTimer_100b07f0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void XiEvent_CodeWaitTimer(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void XiEvent_CodeWaitTimer(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

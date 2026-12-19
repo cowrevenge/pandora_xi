@@ -4,7 +4,7 @@
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "FsAcquaintanceContainer_fn_1018d9f0_1018d9f0.h"
 
-uint32_t FsAcquaintanceContainer_getCurrentTellPersonIndex(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FsAcquaintanceContainer_getCurrentTellPersonIndex(uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -17,7 +17,7 @@ uint32_t eax;
     uint32_t t3;
     *out_edx = in_edx;
     t1 = (FsAcquaintanceContainer_fn_1018d9f0((XI_GLOBAL(uint32_t, 0x1066268cu)), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;

@@ -3,7 +3,7 @@
 #include "YkWndShop_set_sell_item_1020fe70.h"
 #include "YkWndShop_find_free_sell_slot_1020fe30.h"
 
-void YkWndShop_set_sell_item(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx)
+void YkWndShop_set_sell_item(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -11,8 +11,9 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
+
     t1 = (uint32_t)(uintptr_t)((YkWndShop_find_free_sell_slot((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if ((int32_t)t1 >= 0)
     {
         eax = t1;

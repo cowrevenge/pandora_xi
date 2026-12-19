@@ -1,10 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006ba40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPMsgDbg_forward_indirect_call_helper_helper_shared_step_1006ba40.h"
+#include "gcPMsgDbg_forward_indirect_call_helper_helper_1006ba30.h"
 #include "gcPMsgDbg_forward_indirect_call_helper_helper_shared_step_1006ba40.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -32,8 +33,8 @@ L_1006ba5b: ;
     edx = in_edx;
 L_1006ba66: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(XI_CAST(unsigned char *, ecx), 1u, eax, ecx, edi, edx, 0u, edx, &pnx_callee_edi, &pnx_callee_esi);
-    t3 = machine_edx;
+    t2 = gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(XI_CAST(unsigned char *, ecx), 1u, eax, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t2));
     if (ecx == 0u)
     {
@@ -48,11 +49,11 @@ L_1006ba66: ;
         *out_esi = (uint32_t)(uintptr_t)(self);
         *out_edi = edi;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x1006ba30u)();
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = (gcPMsgDbg_forward_indirect_call_helper_helper(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         operator_delete(edi, in_eax);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         edx = t7;
     }
     if (xi_ld32(self + (8)) != 0u)

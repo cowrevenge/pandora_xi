@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SortConfirmMenu_forward_indirect_a_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void SortConfirmMenu_forward_indirect_a_forward_helper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_10226e10_10222950(uint32_t a0);

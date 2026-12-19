@@ -3,7 +3,7 @@
 #include "player_get_display_name_100a3ea0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void player_get_display_name(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void player_get_display_name(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

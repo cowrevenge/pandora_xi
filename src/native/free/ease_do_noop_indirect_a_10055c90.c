@@ -4,9 +4,8 @@
 #include "Lobby_noop_indirect_a_10044860.h"
 #include "fn_103134c6_103134c6.h"
 
-void ease_do_noop_indirect_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+void ease_do_noop_indirect_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[204];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,13 +36,13 @@ double d1;
 ;
     switch (pnx_entry)
     {
-    case 0x10055c9fu: ecx = in_ecx; in_ebx = machine_ebx; in_ebp = machine_ebp; in_esi = machine_esi; in_edi = machine_edi; goto E_10055c9f;
-    case 0x10055cd1u: ecx = in_ecx; in_ebx = machine_ebx; in_ebp = machine_ebp; in_esi = machine_esi; in_edi = machine_edi; goto E_10055cd1;
-    case 0x10055cd4u: ecx = in_ecx; in_ebx = machine_ebx; in_ebp = machine_ebp; in_esi = machine_esi; in_edi = machine_edi; goto E_10055cd4;
-    case 0x10055d2eu: ecx = in_ecx; goto E_10055d2e;
-    case 0x10055d41u: ecx = in_ecx; goto E_10055d41;
-    case 0x10055df4u: ecx = in_ecx; goto E_10055df4;
-    case 0x10055e75u: ecx = in_ecx; goto E_10055e75;
+    case 0x10055c9fu: ecx = (*out_ecx); in_ebx = machine_ebx; in_ebp = machine_ebp; in_esi = machine_esi; in_edi = machine_edi; goto E_10055c9f;
+    case 0x10055cd1u: ecx = (*out_ecx); in_ebx = machine_ebx; in_ebp = machine_ebp; in_esi = machine_esi; in_edi = machine_edi; goto E_10055cd1;
+    case 0x10055cd4u: ecx = (*out_ecx); in_ebx = machine_ebx; in_ebp = machine_ebp; in_esi = machine_esi; in_edi = machine_edi; goto E_10055cd4;
+    case 0x10055d2eu: ecx = (*out_ecx); goto E_10055d2e;
+    case 0x10055d41u: ecx = (*out_ecx); goto E_10055d41;
+    case 0x10055df4u: ecx = (*out_ecx); goto E_10055df4;
+    case 0x10055e75u: ecx = (*out_ecx); goto E_10055e75;
     default: break;
     }
 E_10055c90:
@@ -61,7 +60,7 @@ E_10055c9f:
         XI_GLOBAL(uint32_t, 0x1047bca4u) = (uint32_t)(0u);
 ;
         xi_st32(pnx_sp0 + (-136), xi_ld32(pnx_sp0 + (-84)));
-        fn_103134c6(0x10055e90u, 0u, 0u, 0u, ecx, &pnx_callee_ecx, &pnx_callee_edx);
+        fn_103134c6(0x10055e90u, 0u, 0u, 0u, ecx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
 E_10055cd1: ;
     }
 E_10055cd4:

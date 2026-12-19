@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_abisortw_fn_102249f0(struct menu_abisortw *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+void menu_abisortw_fn_102249f0(struct menu_abisortw *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a3d10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqArrayRemoveAt_wrapper_102a3d10.h"
+#include "sqArrayRemoveAt_102a3d40.h"
 
-void sqArrayRemoveAt_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqArrayRemoveAt_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +23,7 @@ uint32_t eax;
     else
     {
         esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) - 1u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
 L_102a3d21: ;
         if (arg2 != xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)))))
@@ -36,9 +37,9 @@ L_102a3d21: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a3d40u)(arg1, esi);
-            t2 = in_ecx;
-            t3 = machine_edx;
+            t1 = (sqArrayRemoveAt(arg1, esi, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             eax = t1;
             ecx = t2;
             edx = t3;

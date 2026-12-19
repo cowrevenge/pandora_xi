@@ -5,12 +5,12 @@
 #include "YkFurniture_ChangeMode_101ce1e0.h"
 #include "YkFurniture_ResetColor_101ce9e0.h"
 
-void YkMyroom_YkMyroom_change_furniture_mode(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_edx)
+void YkMyroom_YkMyroom_change_furniture_mode(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -45,8 +45,8 @@ L_101d3934: ;
         ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t2 = (YkFurniture_ChangeMode(XI_CAST(unsigned char *, ecx), 0u, eax, ebp, 0u, ecx, edi, machine_edx, esi, machine_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t3 = machine_edx;
+        t2 = (YkFurniture_ChangeMode(XI_CAST(unsigned char *, ecx), 0u, eax, ebp, 0u, edi, (*out_edx), esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
@@ -72,12 +72,12 @@ L_101d3934: ;
         esi = ebp * 0x144u + (uint32_t)(uintptr_t)(self) + (uint8_t)arg1 * 4u + 0x4cu;
         *out_edx = (uint8_t)arg1;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t6 = (YkFurniture_ChangeMode(XI_CAST(unsigned char *, ecx), 4u, eax, ebp, 0u, ecx, edi, machine_edx, esi, machine_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t7 = machine_edx;
+        t6 = (YkFurniture_ChangeMode(XI_CAST(unsigned char *, ecx), 4u, eax, ebp, 0u, edi, (*out_edx), esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t7 = (*out_edx);
         *out_edx = t7;
-        t8 = (YkFurniture_ResetColor(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), 4u, edx, edx, &pnx_callee_edx), 0u);
-        t9 = machine_edx;
-        t10 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), t8, &pnx_callee_eax), 0u);
+        t8 = (YkFurniture_ResetColor(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), 4u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
+        t10 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), &pnx_callee_eax), 0u);
         self->field_0x7e6 = (uint16_t)((uint16_t)t10);
 ;
     }

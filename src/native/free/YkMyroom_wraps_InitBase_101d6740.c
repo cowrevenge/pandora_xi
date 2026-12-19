@@ -3,14 +3,14 @@
 #include "YkMyroom_wraps_InitBase_101d6740.h"
 #include "Yk_InitBase_101f67c0.h"
 
-void YkMyroom_wraps_InitBase(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void YkMyroom_wraps_InitBase(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    Yk_InitBase(XI_CAST(unsigned char *, param_1), 0, 0u, in_edx, in_edx, &pnx_callee_edx);
+    Yk_InitBase(XI_CAST(unsigned char *, param_1), 0, 0u, (*out_edx), (*out_edx), &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103384c8u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));

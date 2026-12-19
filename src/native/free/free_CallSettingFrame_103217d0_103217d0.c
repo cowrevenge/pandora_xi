@@ -3,7 +3,7 @@
 #include "free_CallSettingFrame_103217d0_103217d0.h"
 #include "free_NLG_Notify1_10316675_10316675.h"
 
-uint32_t free_CallSettingFrame_103217d0(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t free_CallSettingFrame_103217d0(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     unsigned char pnx_frame[100];
@@ -25,11 +25,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x103217f3u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-16))); in_ebx = xi_ld32(pnx_sp0 + (-12)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-12)); goto E_103217f3;
-    case 0x103217f7u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_103217f7;
-    case 0x1032180au: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_1032180a;
-    case 0x1032180fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_1032180f;
-    case 0x10321815u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; edi = machine_edi; goto E_10321815;
+    case 0x103217f3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-16))); in_ebx = xi_ld32(pnx_sp0 + (-12)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-12)); goto E_103217f3;
+    case 0x103217f7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_103217f7;
+    case 0x1032180au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_1032180a;
+    case 0x1032180fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_1032180f;
+    case 0x10321815u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_10321815;
     default: break;
     }
 E_103217d0:
@@ -44,8 +44,8 @@ E_103217d0:
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
 
     t1 = free_NLG_Notify1_10316675(XI_CAST(unsigned char *, arg3), arg3, arg3, arg1, 0u, &pnx_callee_ebx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -57,7 +57,7 @@ E_103217f3:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
 
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(eax))(ecx);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_103217f7:
@@ -83,7 +83,7 @@ E_1032180f:
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
 
     t6 = free_NLG_Notify1_10316675(XI_CAST(unsigned char *, ecx), ecx, ecx, eax, 0u, &pnx_callee_ebx);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
 E_10321815:

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "com_registrar_update_typelib_keys_inner_step_c_1000ed20.h"
 
-void com_registrar_update_typelib_keys_inner_step_c(uint32_t sp0, unsigned char *self, uint32_t hKey, uint32_t lpSubKey, uint32_t samDesired, uint32_t ecx, uint32_t *out_ecx)
+void com_registrar_update_typelib_keys_inner_step_c(unsigned char *self, uint32_t hKey, uint32_t lpSubKey, uint32_t samDesired, uint32_t ecx, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);

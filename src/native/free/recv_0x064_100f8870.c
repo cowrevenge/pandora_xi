@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x064_100f8870.h"
 
-uint32_t recv_0x064(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t recv_0x064(uint32_t pnx_entry, uint32_t arg3, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,7 +17,7 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100f888fu: eax = in_eax; ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f888f;
+    case 0x100f888fu: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f888f;
     default: break;
     }
 E_100f8870:
@@ -26,7 +26,7 @@ E_100f8870:
     *out_eax = t2;
     *out_ecx = arg3 + 0xcu;
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10103e70u)(t2, arg3 + 0xcu, t1, in_esi);
-    t4 = in_ecx;
+    t4 = (*out_ecx);
     eax = t3;
     ecx = t4;
 E_100f888f:

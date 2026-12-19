@@ -5,7 +5,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndList_SetLine_101f6700.h"
 
-void YkWndShop_Open(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf)
+void YkWndShop_Open(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -21,7 +21,7 @@ void YkWndShop_Open(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_
         param_2 = (XI_GLOBAL(uint32_t, 0x10664518u));
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(param_2));
-      (YkWndList_SetLine(XI_CAST(unsigned char *, in_ecx), 10u), 0u);
+      (YkWndList_SetLine(XI_CAST(unsigned char *, (*out_ecx)), 10u), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(4));
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0x10385b7cu));
       xi_st16(XI_PTR(unsigned char *, param_1) + (38), (uint16_t)(0x12));
@@ -34,7 +34,7 @@ void YkWndShop_Open(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(uVar2));
       ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (84))) + (0))) + (28))))(param_1, uVar2);
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272128948u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272128948u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272128948u, 1u, 0u, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272128948u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

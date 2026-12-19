@@ -6,10 +6,9 @@
 #include "YmElem_fn_10055570_10055570.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void CMoOtTask_CMoOtTask_ctor(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CMoOtTask_CMoOtTask_ctor(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,10 +41,10 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xbcu, 4u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
@@ -59,24 +58,24 @@ uint32_t eax;
     esi = t1;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     (YmElem_fn_10055570(esi, eax, edx, esi, &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     t6 = (CMoAttachments_Construct(esi + 0x54u, eax, esi + 0x54u, edx, esi, &pnx_callee_eax), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (84), (uint32_t)(0x1032ae94u));
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032ae64u));
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (CMoOtTask_CMoOtTask_ctor_step_SetCaster(esi, arg1, arg2, edx, esi), 0u);
-    t9 = machine_edx;
+    t8 = (CMoOtTask_CMoOtTask_ctor_step_SetCaster(esi, arg1, arg2, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 L_100425d4: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (CMoOtTask_CMoOtTask_ctor_step_SetCaster(0u, arg1, arg2, edx, esi), 0u);
-    t11 = machine_edx;
+    t10 = (CMoOtTask_CMoOtTask_ctor_step_SetCaster(0u, arg1, arg2, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     eax = t10;
     edx = t11;
 L_100425de: ;

@@ -4,7 +4,7 @@
 #include "XiZone_XiZone_GetAmbient_1018b9e0.h"
 #include "XiZone_XiZone_GetFog_1018ba20.h"
 
-void YmElem_fn_10046380(uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmElem_fn_10046380(uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
     (XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0x1047bbe0u, 0x1047bbdcu, 0x1047bbf8u, 0u, 0u), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     edi = 0x1047bc28u;
     eax = 0u;
@@ -63,8 +63,8 @@ uint32_t eax;
 ;
     XI_GLOBAL(uint32_t, 0x1047bc68u) = (uint32_t)(0x42480000u);
 ;
-    (XiZone_XiZone_GetAmbient(XI_CAST(struct XiZone *, t2), 0x1047bbd8u, eax, 0u), 0u);
-    t3 = in_ecx;
+    (XiZone_XiZone_GetAmbient(XI_CAST(struct XiZone *, t2), 0x1047bbd8u, eax, 0u, 0u, 0u), 0u);
+    t3 = (*out_ecx);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x1047bbd8u))));
     if ((XI_GLOBAL(uint8_t, 0x1047bbdau)) < 0x80u)
     {

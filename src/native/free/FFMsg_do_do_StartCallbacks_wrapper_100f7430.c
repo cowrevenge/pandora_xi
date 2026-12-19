@@ -3,7 +3,7 @@
 #include "FFMsg_do_do_StartCallbacks_wrapper_100f7430.h"
 #include "FFMsg_do_do_StartCallbacks_100f2500.h"
 
-uint32_t FFMsg_do_do_StartCallbacks_wrapper(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FFMsg_do_do_StartCallbacks_wrapper(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,7 +29,7 @@ L_100f7440: ;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (0)));
     t1 = FFMsg_do_do_StartCallbacks(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), arg3, arg4, 0xau, arg5, arg6);
-    t2 = in_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

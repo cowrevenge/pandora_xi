@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneSysInit_step_gcZoneRecvCallBack2_100e5f70.h"
 
-void gcZoneSysInit_step_gcZoneRecvCallBack2(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcZoneSysInit_step_gcZoneRecvCallBack2(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,10 +14,10 @@ void gcZoneSysInit_step_gcZoneRecvCallBack2(uint32_t in_eax, uint32_t in_ecx, ui
         if (cVar1 == '\x01') {
           cVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc3b0u)(173u, 269377872u);
           if (cVar1 == '\x01') {
-            *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+            *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
           }
         }
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
 /* COW_LIFTED END */
 }

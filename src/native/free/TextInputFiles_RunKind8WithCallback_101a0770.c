@@ -3,9 +3,8 @@
 #include "TextInputFiles_RunKind8WithCallback_101a0770.h"
 #include "XiFileBase_exists_101be690.h"
 
-uint32_t TextInputFiles_RunKind8WithCallback(uint32_t pnx_entry, uint32_t arg72, uint32_t arg73, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TextInputFiles_RunKind8WithCallback(uint32_t pnx_entry, uint32_t arg72, uint32_t arg73, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -24,14 +23,14 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101a077au: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a077a;
-    case 0x101a0785u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a0785;
-    case 0x101a0794u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101a0794;
-    case 0x101a079au: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101a079a;
-    case 0x101a07adu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101a07ad;
-    case 0x101a07b0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101a07b0;
-    case 0x101a07b5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101a07b5;
-    case 0x101a07c7u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101a07c7;
+    case 0x101a077au: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a077a;
+    case 0x101a0785u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a0785;
+    case 0x101a0794u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101a0794;
+    case 0x101a079au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101a079a;
+    case 0x101a07adu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101a07ad;
+    case 0x101a07b0u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101a07b0;
+    case 0x101a07b5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101a07b5;
+    case 0x101a07c7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101a07c7;
     default: break;
     }
 E_101a0770:
@@ -57,9 +56,9 @@ E_101a0785:
     *out_ecx = 0x1066278cu;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (XiFileBase_exists((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (XiFileBase_exists((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -77,7 +76,7 @@ E_101a079a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
     t4 = ((uint32_t (*)(void))(uintptr_t)(arg72))();
-    t5 = machine_edx;
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_101a07ad:
@@ -95,7 +94,7 @@ E_101a07b5:
     *out_edx = arg73;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(void))(uintptr_t)(arg72))();
-    t6 = machine_edx;
+    t6 = (*out_edx);
     edx = t6;
 E_101a07c7:
     *out_esi = xi_ld32(pnx_sp0 + (-4));

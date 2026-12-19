@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f1ac0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "POL_ActiveHandleNameIdStrGet_100f1ac0.h"
+#include "sqPlayOnlineGetFriendId2Ascii_10310981.h"
 
-uint32_t POL_ActiveHandleNameIdStrGet(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t POL_ActiveHandleNameIdStrGet(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,13 +28,13 @@ unsigned cf;
 ;
     switch (pnx_entry)
     {
-    case 0x100f1aceu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; in_esi = xi_ld32(pnx_sp0 + (-44)); *out_esi = xi_ld32(pnx_sp0 + (-44)); goto E_100f1ace;
-    case 0x100f1ad4u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1ad4;
-    case 0x100f1addu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1add;
-    case 0x100f1aecu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1aec;
-    case 0x100f1af4u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; pf = in_pf; zf = in_zf; sf = in_sf; goto E_100f1af4;
-    case 0x100f1b10u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1b10;
-    case 0x100f1b13u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1b13;
+    case 0x100f1aceu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; in_esi = xi_ld32(pnx_sp0 + (-44)); *out_esi = xi_ld32(pnx_sp0 + (-44)); goto E_100f1ace;
+    case 0x100f1ad4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1ad4;
+    case 0x100f1addu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1add;
+    case 0x100f1aecu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1aec;
+    case 0x100f1af4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; pf = in_pf; zf = in_zf; sf = in_sf; goto E_100f1af4;
+    case 0x100f1b10u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1b10;
+    case 0x100f1b13u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100f1b13;
     default: break;
     }
 E_100f1ac0:
@@ -44,8 +45,8 @@ E_100f1ac0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
     t1 = ((uint32_t (*)(void))(uintptr_t)0x100f1920u)();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;

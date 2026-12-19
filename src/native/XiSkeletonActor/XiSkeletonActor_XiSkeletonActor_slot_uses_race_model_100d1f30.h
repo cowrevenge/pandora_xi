@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiSkeletonActor_XiSkeletonActor_slot_uses_race_model(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx);
+void XiSkeletonActor_XiSkeletonActor_slot_uses_race_model(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx);

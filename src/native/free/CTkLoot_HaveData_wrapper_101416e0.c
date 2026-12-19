@@ -4,9 +4,10 @@
 #include "CTkLoot_HaveData_1013eff0.h"
 #include "CTkLoot_OpenLoot_1013f060.h"
 
-void CTkLoot_HaveData_wrapper(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CTkLoot_HaveData_wrapper(uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -15,8 +16,8 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     *out_edx = in_edx;
-    t1 = (CTkLoot_HaveData(eax, 0u, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (CTkLoot_HaveData(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -27,7 +28,7 @@ uint32_t eax;
     edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    CTkLoot_OpenLoot((XI_GLOBAL(uint32_t, 0x10578214u)), edx); return;
+    CTkLoot_OpenLoot((XI_GLOBAL(uint32_t, 0x10578214u)), 0u, (XI_GLOBAL(uint32_t, 0x10578214u)), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_101416fa: ;
     *out_edx = edx;
     return;

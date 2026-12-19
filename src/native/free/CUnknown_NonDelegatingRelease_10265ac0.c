@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CUnknown_NonDelegatingRelease_10265ac0.h"
 
-uint32_t CUnknown_NonDelegatingRelease(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CUnknown_NonDelegatingRelease(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,7 +18,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329194u)))(arg1 + 8u);   /* kernel32.dll!InterlockedDecrement */
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         edx = t2;
@@ -30,7 +30,7 @@ uint32_t eax;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (12))))(arg1, 1u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return 0u;
 L_10265ae9: ;

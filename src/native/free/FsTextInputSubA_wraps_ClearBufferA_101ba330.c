@@ -4,7 +4,7 @@
 #include "TextInputFiles_ClearBufferA_101ba2d0.h"
 #include "TextInputFiles_ClearBufferB_101ba300.h"
 
-void FsTextInputSubA_wraps_ClearBufferA(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void FsTextInputSubA_wraps_ClearBufferA(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,10 +15,10 @@ uint32_t t1;
     xi_st32(self + (4), (uint32_t)(1u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((TextInputFiles_ClearBufferA((uint32_t)(uintptr_t)(self), 0u, 0u), 0u));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((TextInputFiles_ClearBufferA((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t2;
-    TextInputFiles_ClearBufferB((uint32_t)(uintptr_t)(self), t1, t2); return;
+    TextInputFiles_ClearBufferB((uint32_t)(uintptr_t)(self), t1, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

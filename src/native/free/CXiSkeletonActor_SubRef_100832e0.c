@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_SubRef_100832e0.h"
 
-uint32_t CXiSkeletonActor_SubRef(unsigned char *self, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CXiSkeletonActor_SubRef(unsigned char *self, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t addr = 0u;
 addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u));
@@ -14,7 +14,7 @@ addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) +
         xi_st32(XI_PTR(unsigned char *, addr) + (0), (uint32_t)(v));
     }
 
-    *out_edx = in_edx;   /* original never writes edx */
+    *out_edx = (*out_edx);   /* original never writes edx */
     return v;
     return 0u;
 }

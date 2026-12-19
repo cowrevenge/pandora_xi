@@ -4,9 +4,9 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-uint32_t CMediaControl_NonDelegatingQueryInterface(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CMediaControl_NonDelegatingQueryInterface(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 unsigned af;
@@ -40,13 +40,13 @@ unsigned af;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t2 = GetInterface(arg1 - 4u, arg3);
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return t2;
 L_10266d7f: ;
     arg_0x8 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = 0u;
-    return (CUnknown_NonDelegatingQueryInterface(arg_0x4, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), arg_0xc, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
+    return (CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
     return eax;
 }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AbilitySortMenuSubC_OnKeyDown_inner_step_10134990.h"
 
-void AbilitySortMenuSubC_OnKeyDown_inner_step(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t arg_0x4, uint32_t *out_edx)
+void AbilitySortMenuSubC_OnKeyDown_inner_step(uint32_t pnx_entry, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,28 +22,28 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1013499du: eax = in_eax; ecx = in_ecx; goto E_1013499d;
-    case 0x101349a8u: eax = in_eax; ecx = in_ecx; goto E_101349a8;
-    case 0x101349b7u: eax = in_eax; ecx = in_ecx; goto E_101349b7;
-    case 0x101349beu: eax = in_eax; ecx = in_ecx; goto E_101349be;
-    case 0x101349d5u: eax = in_eax; ecx = in_ecx; goto E_101349d5;
-    case 0x101349e2u: eax = in_eax; ecx = in_ecx; goto E_101349e2;
-    case 0x101349f9u: eax = in_eax; ecx = in_ecx; goto E_101349f9;
-    case 0x10134a06u: eax = in_eax; ecx = in_ecx; goto E_10134a06;
-    case 0x10134a1du: eax = in_eax; ecx = in_ecx; goto E_10134a1d;
-    case 0x10134a2au: eax = in_eax; ecx = in_ecx; goto E_10134a2a;
-    case 0x10134a41u: eax = in_eax; ecx = in_ecx; goto E_10134a41;
-    case 0x10134a4eu: eax = in_eax; ecx = in_ecx; goto E_10134a4e;
-    case 0x10134a65u: eax = in_eax; ecx = in_ecx; goto E_10134a65;
-    case 0x10134a72u: eax = in_eax; ecx = in_ecx; goto E_10134a72;
-    case 0x10134a85u: eax = in_eax; ecx = in_ecx; goto E_10134a85;
-    case 0x10134a92u: eax = in_eax; ecx = in_ecx; goto E_10134a92;
-    case 0x10134aa5u: eax = in_eax; ecx = in_ecx; goto E_10134aa5;
-    case 0x10134ab2u: eax = in_eax; ecx = in_ecx; goto E_10134ab2;
-    case 0x10134ac5u: eax = in_eax; ecx = in_ecx; goto E_10134ac5;
-    case 0x10134ad2u: eax = in_eax; ecx = in_ecx; goto E_10134ad2;
-    case 0x10134ae5u: eax = in_eax; ecx = in_ecx; goto E_10134ae5;
-    case 0x10134af2u: eax = in_eax; ecx = in_ecx; goto E_10134af2;
+    case 0x1013499du: eax = in_eax; ecx = (*out_ecx); goto E_1013499d;
+    case 0x101349a8u: eax = in_eax; ecx = (*out_ecx); goto E_101349a8;
+    case 0x101349b7u: eax = in_eax; ecx = (*out_ecx); goto E_101349b7;
+    case 0x101349beu: eax = in_eax; ecx = (*out_ecx); goto E_101349be;
+    case 0x101349d5u: eax = in_eax; ecx = (*out_ecx); goto E_101349d5;
+    case 0x101349e2u: eax = in_eax; ecx = (*out_ecx); goto E_101349e2;
+    case 0x101349f9u: eax = in_eax; ecx = (*out_ecx); goto E_101349f9;
+    case 0x10134a06u: eax = in_eax; ecx = (*out_ecx); goto E_10134a06;
+    case 0x10134a1du: eax = in_eax; ecx = (*out_ecx); goto E_10134a1d;
+    case 0x10134a2au: eax = in_eax; ecx = (*out_ecx); goto E_10134a2a;
+    case 0x10134a41u: eax = in_eax; ecx = (*out_ecx); goto E_10134a41;
+    case 0x10134a4eu: eax = in_eax; ecx = (*out_ecx); goto E_10134a4e;
+    case 0x10134a65u: eax = in_eax; ecx = (*out_ecx); goto E_10134a65;
+    case 0x10134a72u: eax = in_eax; ecx = (*out_ecx); goto E_10134a72;
+    case 0x10134a85u: eax = in_eax; ecx = (*out_ecx); goto E_10134a85;
+    case 0x10134a92u: eax = in_eax; ecx = (*out_ecx); goto E_10134a92;
+    case 0x10134aa5u: eax = in_eax; ecx = (*out_ecx); goto E_10134aa5;
+    case 0x10134ab2u: eax = in_eax; ecx = (*out_ecx); goto E_10134ab2;
+    case 0x10134ac5u: eax = in_eax; ecx = (*out_ecx); goto E_10134ac5;
+    case 0x10134ad2u: eax = in_eax; ecx = (*out_ecx); goto E_10134ad2;
+    case 0x10134ae5u: eax = in_eax; ecx = (*out_ecx); goto E_10134ae5;
+    case 0x10134af2u: eax = in_eax; ecx = (*out_ecx); goto E_10134af2;
     default: break;
     }
 E_10134990:

@@ -5,11 +5,10 @@
 #include "furniture_kind_table_get_101cce80.h"
 #include "grid_draw_outline_10177b40.h"
 
-void YkJpgBit_Flush_step_furniture_kind_table_get(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkJpgBit_Flush_step_furniture_kind_table_get(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[188];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 148;
@@ -47,7 +46,7 @@ double d13;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-92)));
     t1 = (furniture_kind_table_get(arg1, &pnx_callee_eax), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-100), (uint32_t)(t2));
     *out_eax = arg2 << 4u;
     *out_ecx = t2 * 4u + xi_ld8(XI_PTR(unsigned char *, arg2 + t1));
@@ -56,8 +55,8 @@ double d13;
     t4 = xi_ld32(XI_PTR(unsigned char *, 0x1037e248u + t2 * 0x10u + xi_ld8(XI_PTR(unsigned char *, arg2 + t1)) * 4u));
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-96)));
     t5 = (YkFurniture_SetPosInt_shared_step(t2, &pnx_callee_eax), 0u);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-104), (uint32_t)(t7));
     d8 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, arg2 * 0x10u + t5));
     xi_stf32(pnx_sp0 + (-80), (float)((float)d8));
@@ -66,8 +65,8 @@ double d13;
     d9 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2 * 0x10u + t5));
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-100)));
     t10 = (YkFurniture_SetPosInt_shared_step(t7, &pnx_callee_eax), 0u);
-    t11 = in_ecx;
-    t12 = in_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t12));
     d13 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, arg2 * 0x10u + t10 + 4u));
     xi_stf32(pnx_sp0 + (-76), (float)((float)d13));
@@ -122,8 +121,8 @@ L_101cf5d0: ;
     *out_ebx = ebx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-92)));
-    (grid_draw_outline((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), arg3, arg3 >> 8u, arg3 >> 0x10u, arg3 >> 0x18u, 0u, ebx, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
-    t20 = in_edx;
+    (grid_draw_outline((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), arg3, arg3 >> 8u, arg3 >> 0x10u, arg3 >> 0x18u, 0u, ebx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t20;
     return;

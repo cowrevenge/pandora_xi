@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204e00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndParty_LeaderCallBack_10204e00.h"
+#include "gcGroupChangeSet2_10203190.h"
 #include "operator_delete_10311bf0.h"
+#include "send_0x077_group_change2_100e9420.h"
 
-void YkWndParty_LeaderCallBack(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndParty_LeaderCallBack(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,9 +39,9 @@ uint32_t eax;
             *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t1 = ((uint32_t (*)(void))(uintptr_t)0x10203190u)();
-            t2 = in_ecx;
-            t3 = machine_edx;
+            t1 = (gcGroupChangeSet2(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             if (t1 == 0u)
             {
                 ecx = t2;
@@ -52,9 +55,9 @@ uint32_t eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e9420u)(0u, eax + 2u, 7u);
-                t4 = in_ecx;
-                t5 = machine_edx;
+                send_0x077_group_change2(XI_CAST(unsigned char *, 0u), eax + 2u, 7u, 7u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t4 = (*out_ecx);
+                t5 = (*out_edx);
                 ecx = t4;
                 edx = t5;
             }
@@ -71,7 +74,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t6 = operator_delete(eax, eax);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10664400u) = (uint32_t)(0u);
 ;
         eax = t6;

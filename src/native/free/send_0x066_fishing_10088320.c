@@ -3,7 +3,7 @@
 #include "send_0x066_fishing_10088320.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t send_0x066_fishing(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t send_0x066_fishing(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,8 +23,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x66u, 0u, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -37,7 +37,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t4 = menu_fulllog_fn_101cc4f0();
-    t5 = machine_edx;
+    t5 = (*out_edx);
     t6 = xi_ld32(XI_PTR(unsigned char *, t4) + (120));
     xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t6));
     xi_st16(XI_PTR(unsigned char *, esi) + (12), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t4) + (116))));

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmTask_fn_10074b60(struct YmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+void YmTask_fn_10074b60(struct YmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

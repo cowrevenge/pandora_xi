@@ -7,11 +7,9 @@
 #include "gcZoneActIndex_100fc2e0.h"
 #include "pgcBazaarYouList_100e0300.h"
 
-void menu_itemctrl_fn_101de1a0(struct menu_itemctrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void menu_itemctrl_fn_101de1a0(struct menu_itemctrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -66,7 +64,7 @@ double d12;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
                     t2 = pgcBazaarYouList(t1);
-                    t3 = machine_edx;
+                    t3 = (*out_edx);
                     if (t2 != 0u)
                     {
                         eax = t2;
@@ -74,9 +72,9 @@ double d12;
                         t6 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
                         *out_edx = eax + 0x10u;
                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                        (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), t6, eax + 0x10u, 0u, 0u, eax, ecx, &pnx_callee_eax), 0u);
-                        t7 = in_ecx;
-                        t8 = machine_edx;
+                        (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), t6, eax + 0x10u, 0u, 0u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+                        t7 = (*out_ecx);
+                        t8 = (*out_edx);
                         ecx = t7;
                         edx = t8;
                     }
@@ -87,9 +85,9 @@ double d12;
                         edx = t3;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                        (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-                        t4 = in_ecx;
-                        t5 = machine_edx;
+                        (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t4 = (*out_ecx);
+                        t5 = (*out_edx);
                         ecx = t4;
                         edx = t5;
                     }
@@ -100,7 +98,7 @@ double d12;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
     t9 = (gcZoneActIndex(&pnx_callee_eax), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     if ((uint16_t)t9 == 0u)
     {
         eax = t9;
@@ -133,8 +131,8 @@ L_101de273: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t15 = (YkWndShop_Close((XI_GLOBAL(uint32_t, 0x10664508u)), eax, edx), 0u);
-    t16 = machine_edx;
+    t15 = (YkWndShop_Close((XI_GLOBAL(uint32_t, 0x10664508u)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (*out_edx);
     eax = t15;
     edx = t16;
 L_101de27e: ;

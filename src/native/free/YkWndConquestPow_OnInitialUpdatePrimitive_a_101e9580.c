@@ -3,7 +3,7 @@
 #include "YkWndConquestPow_OnInitialUpdatePrimitive_a_101e9580.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndConquestPow_OnInitialUpdatePrimitive_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndConquestPow_OnInitialUpdatePrimitive_a(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -23,8 +23,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         ecx = t2;
@@ -41,7 +41,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t5 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (t5 == 0u)
     {
         eax = t5;

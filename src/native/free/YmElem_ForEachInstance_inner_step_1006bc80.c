@@ -3,7 +3,7 @@
 #include "YmElem_ForEachInstance_inner_step_1006bc80.h"
 #include "YmElem_ForEachInstance_shared_step_1006bc10.h"
 
-uint32_t YmElem_ForEachInstance_inner_step(unsigned char *self, uint32_t in_ecx)
+uint32_t YmElem_ForEachInstance_inner_step(unsigned char *self, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,21 +27,21 @@ uint32_t eax;
     uint32_t t9;
     if ((int32_t)xi_ld32(self + (2496)) < 624)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
         eax = xi_ld32(self + (2496));
         if (eax != 0x271u)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {
             t1 = xi_ld32(self + (2500));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             (YmElem_ForEachInstance_shared_step((uint32_t)(uintptr_t)(self), t1), 0u);
-            t2 = in_ecx;
+            t2 = (*out_ecx);
             ecx = t2;
         }
         eax = 0u;

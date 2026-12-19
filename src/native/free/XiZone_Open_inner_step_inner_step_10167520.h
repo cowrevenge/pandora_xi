@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiZone_Open_inner_step_inner_step(uint32_t param_1, uint32_t param_2, uint32_t in_edx);
+void XiZone_Open_inner_step_inner_step(uint32_t param_1, uint32_t param_2, uint32_t *out_edx);

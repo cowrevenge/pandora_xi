@@ -3,8 +3,10 @@
 #include "EffectOffscreen_FreeSplineSet_100550f0.h"
 #include "YmSpline_dtor_100634a0.h"
 
-void EffectOffscreen_FreeSplineSet(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void EffectOffscreen_FreeSplineSet(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -13,9 +15,9 @@ void EffectOffscreen_FreeSplineSet(uint32_t *param_1, uint32_t in_eax, uint32_t 
       *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0);
 ;
       if (iVar1 != 0) {
-        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 84u)), in_eax, (in_esi + 84u), in_edx), 0u);
-        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 44u)), in_eax, (in_esi + 44u), in_edx), 0u);
-        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 4u)), in_eax, (in_esi + 4u), in_edx), 0u);
+        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 84u)), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 44u)), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (YmSpline_dtor(XI_CAST(uint32_t *, (in_esi + 4u)), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
 ;

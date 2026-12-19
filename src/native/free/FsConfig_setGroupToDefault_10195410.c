@@ -5,24 +5,25 @@
 #include "FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue_10196090.h"
 #include "FsConfig_reset_keyboard_group_10196210.h"
 
-void FsConfig_setGroupToDefault(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsConfig_setGroupToDefault(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 == 1) {
-        (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(XI_CAST(uint32_t *, in_ecx), param_1, in_ecx, 0u, in_edx, 0u), 0u);
+        (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(XI_CAST(uint32_t *, (*out_ecx)), param_1, (*out_ecx), 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         *out_eax = (uint32_t)(1); return;
       }
       if (param_1 == 2) {
-        (FsConfig_reset_keyboard_group(XI_CAST(uint32_t *, in_ecx), param_1, in_ecx, 0u, in_edx, 0u), 0u);
+        (FsConfig_reset_keyboard_group(XI_CAST(uint32_t *, (*out_ecx)), param_1, (*out_ecx), 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         *out_eax = (uint32_t)(1); return;
       }
       if (param_1 == 3) {
-        (FsConfig_FsConfig_apply_chat_filter_values(XI_CAST(struct FsConfig *, in_ecx), 1u, param_1, 0u, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (FsConfig_FsConfig_apply_chat_filter_values(XI_CAST(struct FsConfig *, (*out_ecx)), 1u, param_1, 0u, 0u, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
         *out_eax = (uint32_t)(1); return;
       }
       *out_eax = (uint32_t)(0xffffffff); return;

@@ -3,7 +3,7 @@
 #include "menu_raid2_fn_10203630_10203630.h"
 #include "menu_raid2_fn_101cc550_101cc550.h"
 
-uint32_t menu_raid2_fn_10203630(struct menu_raid2 *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t menu_raid2_fn_10203630(struct menu_raid2 *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +27,8 @@ L_10203643: ;
     if (eax != 0xffffffffu) goto L_1020365c;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (menu_raid2_fn_101cc550(eax, in_ecx, machine_edx), 0u);
-    t2 = machine_edx;
+    t1 = (menu_raid2_fn_101cc550(eax, (*out_ecx), (*out_edx)), 0u);
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;

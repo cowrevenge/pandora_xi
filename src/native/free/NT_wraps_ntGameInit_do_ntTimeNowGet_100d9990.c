@@ -3,7 +3,7 @@
 #include "NT_wraps_ntGameInit_do_ntTimeNowGet_100d9990.h"
 #include "ntGameInit_do_ntTimeNowGet_10103440.h"
 
-void NT_wraps_ntGameInit_do_ntTimeNowGet(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void NT_wraps_ntGameInit_do_ntTimeNowGet(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,9 +13,9 @@ void NT_wraps_ntGameInit_do_ntTimeNowGet(uint32_t *param_1, uint32_t in_eax, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if ((*(uint8_t *)((char *)(param_1) + 0u)) == '\0') {
-        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      cVar1 = ntGameInit_do_ntTimeNowGet(XI_CAST(unsigned char *, in_ecx), in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(cVar1 == '\x01') & 0xffu)); return;
+      cVar1 = ntGameInit_do_ntTimeNowGet(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(cVar1 == '\x01') & 0xffu)); return;
 /* COW_LIFTED END */
 }

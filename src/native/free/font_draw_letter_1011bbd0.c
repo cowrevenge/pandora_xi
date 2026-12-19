@@ -4,11 +4,10 @@
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 #include "color_modulate_argb_101200b0.h"
 
-void font_draw_letter(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void font_draw_letter(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -97,9 +96,9 @@ L_1011bca8: ;
     *out_ecx = ecx;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-32)));
-    t14 = color_modulate_argb(t13, arg3, &pnx_callee_edx);
-    t15 = in_ecx;
-    t16 = in_edx;
+    t14 = color_modulate_argb(t13, arg3, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(t14));
     if ((int32_t)(edi + 1u) < 4)
     {
@@ -117,13 +116,13 @@ L_1011bca8: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
     t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t17) + (0))) + (304))))(xi_ld32(XI_PTR(unsigned char *, t17) + (0)), t17, 0x144u);
-    t19 = in_edx;
+    t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x1cu));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(5u));
     *out_ebx = ebx;
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)(self), 0x1cu, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)(self), 0x1cu, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     eax = 0u;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u);
     ebx = xi_ld32(pnx_sp0 + (-20));

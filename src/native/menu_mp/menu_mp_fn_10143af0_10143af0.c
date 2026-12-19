@@ -6,10 +6,9 @@
 #include "FFwNumLabel_DrawNumber_10131440.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-void menu_mp_fn_10143af0(struct menu_mp *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_mp_fn_10143af0(struct menu_mp *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -62,8 +61,8 @@ L_10143b18: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-20)));
     t2 = menu_mp_fn_10141c20(t1, eax, &pnx_callee_eax);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint16_t)t2 == 0u)
     {
         ecx = t3;
@@ -82,8 +81,8 @@ L_10143b18: ;
         *out_edi = edi;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), t5, 1u, 1u, 0u, edi, edx, edx, &pnx_callee_edx), 0u);
-        t6 = machine_edx;
+        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), t5, 1u, 1u, 0u, edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(0x80808080u));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -95,9 +94,9 @@ L_10143b18: ;
         xi_st32(pnx_sp0 + (-48), (uint32_t)(edi + 0x7400u));
         *out_edx = t6;
         t9 = (XI_GLOBAL(uint32_t, 0x10621808u));
-        (CTkItemData_IsLoaded(edi + 0x7400u, t8, t7, 0x3f800000u, 0u, 0x80808080u, 0u, eax, t9, edx), 0u);
-        t10 = in_ecx;
-        t11 = machine_edx;
+        (CTkItemData_IsLoaded(t9, edi + 0x7400u, t8, t7, 0x3f800000u, 0u, 0x80808080u, eax, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         ecx = t10;
         edx = t11;
         edi = edi + 0x7400u;
@@ -120,8 +119,8 @@ L_10143b18: ;
     *out_edi = edi;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0xdu, 1u, 1u, 0u, edi, edx, edx, &pnx_callee_edx), 0u);
-    t14 = machine_edx;
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0xdu, 1u, 1u, 0u, edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -133,11 +132,11 @@ L_10143b18: ;
     *out_eax = t15;
     *out_edx = t14;
     t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10141e70u)(t16, t15, 0x3f800000u, 0u, 0x80808080u, 0u);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t17));
     *out_edx = t18;
-    t19 = (CTkItemData_IsLoaded(t17, xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), 0x3f800000u, 0u, 0x80808080u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edx), 0u);
-    t20 = machine_edx;
+    t19 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t17, xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), 0x3f800000u, 0u, 0x80808080u, eax, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (*out_edx);
     eax = t19;
     edx = t20;
     esi = (uint32_t)(uintptr_t)(self) + 0x28u;
@@ -150,7 +149,7 @@ L_10143bc5: ;
     *out_edx = t21;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t22 = (FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, esi), t21, 0x80808080u, 0u, 0u, edi, esi, t21), 0u);
-    t23 = machine_edx;
+    t23 = (*out_edx);
     if (edi != 1u)
     {
         eax = t22;

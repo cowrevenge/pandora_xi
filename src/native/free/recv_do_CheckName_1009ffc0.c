@@ -4,9 +4,8 @@
 #include "XiAtelBuff_CheckName_1008b270.h"
 #include "XiEvent_StepTimedMessage_shared_step_10087df0.h"
 
-void recv_do_CheckName(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void recv_do_CheckName(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,8 +35,8 @@ L_1009ffd0: ;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                t1 = XiAtelBuff_CheckName(XI_CAST(unsigned char *, ecx), arg1, 0u, eax, edx, edx, &pnx_callee_edx);
-                t2 = machine_edx;
+                t1 = XiAtelBuff_CheckName(XI_CAST(unsigned char *, ecx), arg1, 0u, eax, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+                t2 = (*out_edx);
                 if (t1 == 0u)
                 {
                     eax = t1;
@@ -50,7 +49,7 @@ L_1009ffd0: ;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                     t3 = (XiEvent_StepTimedMessage_shared_step(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg2, eax), 0u);
-                    t4 = machine_edx;
+                    t4 = (*out_edx);
                     eax = t3;
                     edx = t4;
                 }

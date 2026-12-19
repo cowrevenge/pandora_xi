@@ -4,7 +4,7 @@
 #include "LobbyThread_NextSequence_10245f50.h"
 #include "SqsIopCommandEntry_1024c080.h"
 
-void se_do_NextSequence_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void se_do_NextSequence_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,8 +15,8 @@ void se_do_NextSequence_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (LobbyThread_NextSequence(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
-      SqsIopCommandEntry(0u, 0u, 2, param_1, uVar1, param_2 & 0x7f, param_3 & 0x7f, 0, 0, 0, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    uVar1 = (LobbyThread_NextSequence(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
+      SqsIopCommandEntry(0u, 0u, 2, param_1, uVar1, param_2 & 0x7f, param_3 & 0x7f, 0, 0, 0, (*out_eax), in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

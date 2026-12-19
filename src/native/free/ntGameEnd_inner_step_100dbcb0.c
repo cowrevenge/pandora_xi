@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntGameEnd_inner_step_100dbcb0.h"
 
-uint32_t ntGameEnd_inner_step(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ntGameEnd_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -46,7 +46,7 @@ L_100dbce3: ;
         t3 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (XI_GLOBAL(uint32_t, 0x10492db4u))));
         *out_edx = t3;
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebx))((XI_GLOBAL(uint32_t, 0x10492db4u)), t3);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         if ((int32_t)(esi + 1u) < (int32_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492db4u))) + (12000)))
         {
             eax = (XI_GLOBAL(uint32_t, 0x10492db4u));

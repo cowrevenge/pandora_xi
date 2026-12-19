@@ -13,5 +13,5 @@ uint32_t t1;
 
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)(t1 - 4u);
-    CRendererInputPin_inner_query_interface((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4)))); return;
+    CRendererInputPin_inner_query_interface((uint32_t)(uintptr_t)(self), arg_0x4); return;
 }

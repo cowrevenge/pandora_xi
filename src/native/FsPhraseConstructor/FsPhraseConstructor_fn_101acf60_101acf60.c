@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPhraseConstructor_fn_101acf60_101acf60.h"
 
-void FsPhraseConstructor_fn_101acf60(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax)
+void FsPhraseConstructor_fn_101acf60(uint32_t *param_1, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -12,6 +12,6 @@ void FsPhraseConstructor_fn_101acf60(uint32_t *param_1, uint32_t in_eax, uint32_
       if (6 < bVar1) {
         bVar1 = (-(bVar1 < 0x13) & 0xf4U) + 0x13;
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(bVar1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(bVar1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

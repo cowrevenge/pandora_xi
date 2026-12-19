@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelBuff_XiAtelBuff_read_members_for_ObjectNew(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void XiAtelBuff_XiAtelBuff_read_members_for_ObjectNew(uint32_t *param_1, uint32_t *out_eax);

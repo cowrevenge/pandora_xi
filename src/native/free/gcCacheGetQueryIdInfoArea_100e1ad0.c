@@ -3,7 +3,7 @@
 #include "gcCacheGetQueryIdInfoArea_100e1ad0.h"
 #include "gcCacheGetLocalWorkArea_100e19c0.h"
 
-void gcCacheGetQueryIdInfoArea(uint32_t in_ecx, uint32_t in_edx)
+void gcCacheGetQueryIdInfoArea(uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

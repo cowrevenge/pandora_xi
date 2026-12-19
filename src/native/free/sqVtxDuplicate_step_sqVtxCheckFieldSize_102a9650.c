@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqVtxDuplicate_step_sqVtxCheckFieldSize_102a9650.h"
 
-void sqVtxDuplicate_step_sqVtxCheckFieldSize(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+void sqVtxDuplicate_step_sqVtxCheckFieldSize(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -46,7 +46,7 @@ L_102a9685: ;
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
                 ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a9a10u)(edi, esi, in_edi, in_esi, in_ebp, in_ebx);
-                t4 = in_ecx;
+                t4 = (*out_ecx);
                 ecx = t4;
             }
             t5 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (0));
@@ -54,7 +54,7 @@ L_102a9685: ;
             t6 = arg_0x8;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a9910u)(edi, esi, t5, ebx);
-            t7 = in_edx;
+            t7 = (*out_edx);
             edx = t7;
         }
         else
@@ -62,7 +62,7 @@ L_102a9685: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a9a10u)(edi, esi, in_edi, in_esi, in_ebp, in_ebx);
-            t3 = in_edx;
+            t3 = (*out_edx);
             edx = t3;
         }
         t8 = arg_0x8 + 4u;

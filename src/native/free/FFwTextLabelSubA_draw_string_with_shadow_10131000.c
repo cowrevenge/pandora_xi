@@ -5,6 +5,8 @@
 
 void FFwTextLabelSubA_draw_string_with_shadow(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 ;
     switch (pnx_entry)
     {
@@ -12,7 +14,7 @@ void FFwTextLabelSubA_draw_string_with_shadow(uint32_t pnx_entry, uint32_t arg1,
     default: break;
     }
 E_10131000:
-    (mojishadow((uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, arg3, 0u, 0x80808080u, 0u, 0u), 0u);
+    (mojishadow((uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, arg3, 0u, 0x80808080u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_1013101d:
     return;
 }

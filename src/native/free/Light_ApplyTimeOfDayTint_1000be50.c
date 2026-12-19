@@ -3,7 +3,7 @@
 #include "Light_ApplyTimeOfDayTint_1000be50.h"
 #include "GammaRamp_GetChannelSamples_10017100.h"
 
-uint32_t Light_ApplyTimeOfDayTint(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+uint32_t Light_ApplyTimeOfDayTint(uint32_t pnx_entry, unsigned char *self, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,18 +24,18 @@ double d2;
 ;
     switch (pnx_entry)
     {
-    case 0x1000be60u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1000be60;
-    case 0x1000be7au: eax = in_eax; ecx = in_ecx; goto E_1000be7a;
-    case 0x1000be92u: eax = in_eax; ecx = in_ecx; goto E_1000be92;
-    case 0x1000bea6u: eax = in_eax; ecx = in_ecx; goto E_1000bea6;
-    case 0x1000beb6u: eax = in_eax; ecx = in_ecx; goto E_1000beb6;
-    case 0x1000bef4u: eax = in_eax; ecx = in_ecx; loc_10_f = xi_ldf32(pnx_sp0 + (-16)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1000bef4;
-    case 0x1000bef7u: eax = in_eax; ecx = in_ecx; loc_10_f = xi_ldf32(pnx_sp0 + (-16)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1000bef7;
-    case 0x1000bf06u: eax = in_eax; ecx = in_ecx; loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf06;
-    case 0x1000bf09u: eax = in_eax; ecx = in_ecx; loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf09;
-    case 0x1000bf1cu: eax = in_eax; ecx = in_ecx; loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf1c;
-    case 0x1000bf1fu: eax = in_eax; ecx = in_ecx; loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf1f;
-    case 0x1000bf27u: eax = in_eax; ecx = in_ecx; goto E_1000bf27;
+    case 0x1000be60u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1000be60;
+    case 0x1000be7au: eax = (*out_eax); ecx = (*out_ecx); goto E_1000be7a;
+    case 0x1000be92u: eax = (*out_eax); ecx = (*out_ecx); goto E_1000be92;
+    case 0x1000bea6u: eax = (*out_eax); ecx = (*out_ecx); goto E_1000bea6;
+    case 0x1000beb6u: eax = (*out_eax); ecx = (*out_ecx); goto E_1000beb6;
+    case 0x1000bef4u: eax = (*out_eax); ecx = (*out_ecx); loc_10_f = xi_ldf32(pnx_sp0 + (-16)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1000bef4;
+    case 0x1000bef7u: eax = (*out_eax); ecx = (*out_ecx); loc_10_f = xi_ldf32(pnx_sp0 + (-16)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1000bef7;
+    case 0x1000bf06u: eax = (*out_eax); ecx = (*out_ecx); loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf06;
+    case 0x1000bf09u: eax = (*out_eax); ecx = (*out_ecx); loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf09;
+    case 0x1000bf1cu: eax = (*out_eax); ecx = (*out_ecx); loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf1c;
+    case 0x1000bf1fu: eax = (*out_eax); ecx = (*out_ecx); loc_10_f = xi_ldf32(pnx_sp0 + (-16)); goto E_1000bf1f;
+    case 0x1000bf27u: eax = (*out_eax); ecx = (*out_ecx); goto E_1000bf27;
     default: break;
     }
 E_1000be50:

@@ -4,11 +4,9 @@
 #include "CTkEquip_IsEquipment_10131f10.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
-uint32_t YkWndItemCtrlMove_DispFilter(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndItemCtrlMove_DispFilter(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -29,19 +27,19 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101f08bdu: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101f08bd;
-    case 0x101f08c7u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101f08c7;
-    case 0x101f08d1u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101f08d1;
-    case 0x101f08e6u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f08e6;
-    case 0x101f08f0u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f08f0;
-    case 0x101f090au: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f090a;
-    case 0x101f0915u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f0915;
-    case 0x101f0928u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f0928;
-    case 0x101f0932u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f0932;
-    case 0x101f094cu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f094c;
-    case 0x101f0957u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f0957;
-    case 0x101f096fu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f096f;
-    case 0x101f0974u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_101f0974;
+    case 0x101f08bdu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101f08bd;
+    case 0x101f08c7u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101f08c7;
+    case 0x101f08d1u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101f08d1;
+    case 0x101f08e6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f08e6;
+    case 0x101f08f0u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f08f0;
+    case 0x101f090au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f090a;
+    case 0x101f0915u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f0915;
+    case 0x101f0928u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f0928;
+    case 0x101f0932u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f0932;
+    case 0x101f094cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f094c;
+    case 0x101f0957u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f0957;
+    case 0x101f096fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f096f;
+    case 0x101f0974u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101f0974;
     default: break;
     }
 E_101f08b0:
@@ -50,7 +48,7 @@ E_101f08b0:
     if (xi_ld8(self + (4)) == 0u)
     {
         eax = (in_eax & 0xffffff00u) | xi_ld8(self + (4));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_101f08d1;
     }
     eax = (in_eax & 0xffffff00u) | xi_ld8(self + (4));
@@ -72,9 +70,9 @@ E_101f08d1:
     *out_eax = eax;
     t2 = (XI_GLOBAL(uint32_t, 0x105781a8u));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
-    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, t2, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, in_edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         ecx = t4;
@@ -94,9 +92,9 @@ E_101f08f0:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 1u, eax, &pnx_callee_edx);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         edx = t8;
@@ -127,8 +125,8 @@ E_101f0932:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 2u, eax, &pnx_callee_edx);
-    t10 = machine_edx;
+    t9 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     if ((uint8_t)t9 == 0u)
     {
         edx = t10;

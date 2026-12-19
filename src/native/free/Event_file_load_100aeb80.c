@@ -4,7 +4,7 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "TextInputFiles_FileMngQueueFileNumKind2_101c4820.h"
 
-void Event_file_load(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void Event_file_load(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,8 +48,8 @@ uint32_t eax;
     t1 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t1), eax, 0u), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((int32_t)t2 >= 0)
     {
         eax = t2;

@@ -1,11 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6670.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mcrselop_fn_101a6670_101a6670.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "TextInputFiles_GetEntryPtr_101a29f0.h"
 #include "XiTextInputContext_ctor_101c5be0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
-void menu_mcrselop_fn_101a6670(struct menu_mcrselop *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edi, uint32_t *out_edx)
+void menu_mcrselop_fn_101a6670(struct menu_mcrselop *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[124];
@@ -61,8 +62,8 @@ uint32_t eax;
                 t3 = (self->field_0x14);
                 xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-24)));
                 t4 = (TextInputFiles_GetEntryPtr(t3, t1, &pnx_callee_eax), 0u);
-                t5 = in_ecx;
-                t6 = machine_edx;
+                t5 = (*out_ecx);
+                t6 = (*out_edx);
                 if (t4 == 0u)
                 {
                     ecx = t5;
@@ -77,7 +78,7 @@ uint32_t eax;
                     t7 = (self->field_0x14);
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
                     t8 = (TextInputFiles_GetEntryPtr(t7, edi, &pnx_callee_eax), 0u);
-                    t9 = in_ecx;
+                    t9 = (*out_ecx);
                     eax = t8;
                     ecx = t9;
                     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
@@ -106,7 +107,7 @@ L_101a66c4: ;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
                     t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x6b4u, xi_ld32(pnx_sp0 + (-20)), loc_10);
-                    t12 = machine_edx;
+                    t12 = (*out_edx);
                     if (t11 == 0u)
                     {
                         edx = t12;
@@ -126,7 +127,7 @@ L_101a66c4: ;
                         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
                         t13 = XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 4u, 0xfu, (uint32_t)(uintptr_t)(self), 0x101a6660u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0x14au, 0xfu, 0x114u, 0u, eax, &pnx_callee_eax);
-                        t14 = machine_edx;
+                        t14 = (*out_edx);
                         eax = t13;
                         edx = t14;
                     }
@@ -134,11 +135,11 @@ L_101a66c4: ;
 ;
                 }
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
-                t15 = machine_edx;
+                (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t15 = (*out_edx);
                 t16 = (self->field_0x20);
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(t16));
-                (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t16, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
+                (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t16, edi, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 xi_st8(XI_PTR(unsigned char *, (self->field_0x8)) + (97), (uint8_t)(0u));
                 xi_st8(XI_PTR(unsigned char *, (self->field_0x8)) + (98), (uint8_t)(0u));
             }

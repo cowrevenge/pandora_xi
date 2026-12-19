@@ -10,5 +10,5 @@ uint32_t t1;
     xi_st8(XI_PTR(unsigned char *, arg3 + (arg2 >> 3u) + 1u), (uint8_t)((uint8_t)(uint32_t)((int32_t)arg1 >> (((arg2 & 7u) + 8u & 0x1fu) < 0x20u ? (arg2 & 7u) + 8u & 0x1fu : 0x1fu))));
     xi_st8(XI_PTR(unsigned char *, arg3 + (arg2 >> 3u)), (uint8_t)((uint8_t)(t1 | (uint32_t)((int32_t)(uint32_t)((int32_t)arg1 >> (((arg2 & 7u) + 8u & 0x1fu) < 0x20u ? (arg2 & 7u) + 8u & 0x1fu : 0x1fu)) >> 8u))));
     *out_edx = arg3 + (arg2 >> 3u);
-    return;
+    (uint32_t)((int32_t)(uint32_t)((int32_t)arg1 >> (((arg2 & 7u) + 8u & 0x1fu) < 0x20u ? (arg2 & 7u) + 8u & 0x1fu : 0x1fu)) >> 8u); return;
 }

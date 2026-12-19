@@ -4,7 +4,7 @@
 #include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 #include "gcInitBlack_shared_step_100e05c0.h"
 
-void gcInitBlack_do_gcInitBlack_shared_step(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcInitBlack_do_gcInitBlack_shared_step(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -32,8 +32,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = (gcInitBlack_shared_step(), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         eax = t1;
         ecx = t2;
         edx = t3;
@@ -50,9 +50,9 @@ L_100e0644: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, edi), eax, ecx, edx, &pnx_callee_eax), 0u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, edi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         if ((int32_t)(esi + 1u) < (int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (245)))
         {
             ecx = t4;

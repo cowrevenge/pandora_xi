@@ -3,7 +3,7 @@
 #include "CEnv_ctor_1000d380.h"
 #include "CEnv_CEnv_wraps_cpu_detect_vendor_1000d3e0.h"
 
-void CEnv_ctor(uint32_t param_1, uint32_t in_edx, uint32_t *out_eax)
+void CEnv_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;

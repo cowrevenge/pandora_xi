@@ -3,8 +3,9 @@
 #include "YkWndClinkItem_YkWndClinkItem_DrawStr_101e4140.h"
 #include "mojishadow_10129f00.h"
 
-void YkWndClinkItem_YkWndClinkItem_DrawStr(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndClinkItem_YkWndClinkItem_DrawStr(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -13,15 +14,15 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101e4160u: eax = in_eax; edx = in_edx; goto E_101e4160;
+    case 0x101e4160u: eax = (*out_eax); edx = (*out_edx); goto E_101e4160;
     default: break;
     }
 E_101e4140:
     t1 = (uint32_t)(int16_t)arg2 + 2u;
     *out_eax = (uint32_t)(int16_t)arg1;
     *out_edx = t1;
-    t2 = (mojishadow((uint32_t)(int16_t)arg1, t1, arg3, 0u, arg4, 0u, edx), 0u);
-    t3 = in_edx;
+    t2 = (mojishadow((uint32_t)(int16_t)arg1, t1, arg3, 0u, arg4, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_101e4160:

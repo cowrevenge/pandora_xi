@@ -26,7 +26,7 @@ uint32_t cf;
         goto L_1018d734;
     }
     ebx = xi_ld32(self + (4));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebp = 0u;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);

@@ -4,11 +4,17 @@
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "FsTinyString_drawStringSegment_101b9760.h"
 #include "TextInputFiles_GetEntryPtr_101a29f0.h"
+#include "XiTextInputContext_getDisplayStringLen_101c6060.h"
+#include "XiTextInputContext_getDisplayString_101c6020.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 
-void MacroBookOptionsMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void MacroBookOptionsMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -69,8 +75,8 @@ L_101a67ec: ;
     *out_edx = xi_ld8(self + (108)) * 5u;
     t3 = xi_ld8(self + (108));
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-28)));
-    t4 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi + 1u, 1u, 1u, ebx, edi, edx, edx, &pnx_callee_edx), 0u);
-    t5 = in_edx;
+    t4 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi + 1u, 1u, 1u, ebx, edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     if (edi + t3 * 0x14u != xi_ld32(pnx_sp0 + (-12)))
     {
         eax = t4;
@@ -93,8 +99,8 @@ L_101a67ec: ;
         *out_eax = eax;
         *out_edx = t7;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(t7, t6, 0x80808080u, 0u, 0u);
-        t9 = in_edx;
+        t8 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(self + (36))), t7, t6, 0x80808080u, 0u, 0u, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (36))), edi, edx, in_esi, in_fswx, ebp, ebx, edi, edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t9 = (*out_edx);
         eax = t8;
         edx = t9;
     }
@@ -109,18 +115,18 @@ L_101a67ec: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t11));
     *out_edx = t11;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c6060u)(t11, t10, 0x4bu, 1u);
-    t13 = in_edx;
+    t12 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, ecx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_esi);
+    t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t12));
     *out_edx = t13;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-44)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6020u)(t12);
-    t15 = in_edx;
+    t14 = XiTextInputContext_getDisplayString((uint32_t)(uintptr_t)(xi_ld32(self + (32))), XI_CAST(unsigned char *, t12), 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
+    t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t14));
     *out_edx = t15;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-28)));
     t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c60e0u)(t14, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), 0x4bu, 1u);
-    t17 = in_edx;
+    t17 = (*out_edx);
     eax = t16;
     edx = t17;
 L_101a68a2: ;
@@ -141,7 +147,7 @@ L_101a686a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     t18 = (TextInputFiles_GetEntryPtr((uint32_t)(uintptr_t)(xi_ld32(self + (20))), ebx, &pnx_callee_eax), 0u);
-    t19 = in_edx;
+    t19 = (*out_edx);
     if (t18 == 0u)
     {
         eax = t18;
@@ -158,7 +164,7 @@ L_101a686a: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
         t20 = (TextInputFiles_GetEntryPtr((uint32_t)(uintptr_t)(xi_ld32(self + (20))), ebx, &pnx_callee_eax), 0u);
-        t21 = in_edx;
+        t21 = (*out_edx);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t20));
         t22 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6)) + 2u;
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t22));
@@ -167,8 +173,8 @@ L_101a686a: ;
         *out_eax = t22;
         *out_edx = t21;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
-        t24 = FsTinyString_drawStringSegment(XI_CAST(unsigned char *, xi_ld32(self + (24))), t23, t22, t20, 0x80808080u, 0x4bu);
-        t25 = in_edx;
+        t24 = FsTinyString_drawStringSegment(XI_CAST(unsigned char *, xi_ld32(self + (24))), t23, t22, t20, 0x80808080u, 0x4bu, ebx, edx, 0u);
+        t25 = (*out_edx);
         eax = t24;
         edx = t25;
     }

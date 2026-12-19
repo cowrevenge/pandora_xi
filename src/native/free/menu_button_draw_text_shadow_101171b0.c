@@ -6,6 +6,7 @@
 
 uint32_t menu_button_draw_text_shadow(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +29,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
     t2 = arg1 + (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t2));
-    (mojishadow(t2, t1, arg3, 0u, arg4, 0u, 0u), 0u);
+    (mojishadow(t2, t1, arg3, 0u, arg4, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return 0u;
     return 0u;
 }

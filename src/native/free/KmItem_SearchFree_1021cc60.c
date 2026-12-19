@@ -3,7 +3,7 @@
 #include "KmItem_SearchFree_1021cc60.h"
 #include "gcItemMaxSpaceGet_100eb940.h"
 
-void KmItem_SearchFree(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void KmItem_SearchFree(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +14,7 @@ void KmItem_SearchFree(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint
     uint32_t psVar3;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
     psVar3 = (uint32_t)(uintptr_t)((uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x9894 + (*(uint32_t *)((char *)(param_1) + 0u)) * 0xdec));
-    bVar1 = (uint32_t)(uintptr_t)(gcItemMaxSpaceGet(XI_CAST(uint32_t *, in_ecx), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), &pnx_callee_ecx));
+    bVar1 = (uint32_t)(uintptr_t)(gcItemMaxSpaceGet((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), &pnx_callee_ecx));
         bVar2 = 1;
         if (1 < bVar1) {
           do {

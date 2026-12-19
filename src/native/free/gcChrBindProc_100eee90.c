@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcChrBindProc_100eee90.h"
 #include "sqPlayOnlineStoreCharacterListCheck_10310002.h"
+#include "sqPlayOnlineStoreCharacterList_1030fff7.h"
 #include "sqPlayOnlineStoreHandleNameListCheck_10310018.h"
+#include "sqPlayOnlineStoreHandleNameList_1031000d.h"
 
-uint32_t gcChrBindProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t in_sf, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t gcChrBindProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t in_sf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,20 +25,20 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100eeea0u: eax = in_eax; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeea0;
-    case 0x100eeea7u: eax = in_eax; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeea7;
-    case 0x100eeeccu: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeecc;
-    case 0x100eeed7u: eax = in_eax; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeed7;
-    case 0x100eeef0u: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeef0;
-    case 0x100eeef2u: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeef2;
-    case 0x100eef03u: eax = in_eax; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef03;
-    case 0x100eef24u: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef24;
-    case 0x100eef2fu: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef2f;
-    case 0x100eef47u: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef47;
-    case 0x100eef49u: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef49;
-    case 0x100eef5au: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef5a;
-    case 0x100eef5cu: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef5c;
-    case 0x100eef60u: eax = in_eax; ecx = in_ecx; sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef60;
+    case 0x100eeea0u: eax = (*out_eax); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeea0;
+    case 0x100eeea7u: eax = (*out_eax); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeea7;
+    case 0x100eeeccu: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeecc;
+    case 0x100eeed7u: eax = (*out_eax); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeed7;
+    case 0x100eeef0u: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeef0;
+    case 0x100eeef2u: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eeef2;
+    case 0x100eef03u: eax = (*out_eax); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef03;
+    case 0x100eef24u: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef24;
+    case 0x100eef2fu: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef2f;
+    case 0x100eef47u: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef47;
+    case 0x100eef49u: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef49;
+    case 0x100eef5au: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef5a;
+    case 0x100eef5cu: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef5c;
+    case 0x100eef60u: eax = (*out_eax); ecx = (*out_ecx); sf = in_sf; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100eef60;
     default: break;
     }
 E_100eee90:

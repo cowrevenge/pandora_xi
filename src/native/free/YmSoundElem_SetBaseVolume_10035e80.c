@@ -5,7 +5,7 @@
 #include "YmSoundElem__SetSystemVolume_100360a0.h"
 #include "YmSoundElem_fn_100360f0_100360f0.h"
 
-void YmSoundElem_SetBaseVolume(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSoundElem_SetBaseVolume(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -29,23 +29,23 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035fb0u)(0x3f800000u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     *out_ecx = t3;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t5 = (YmSoundElem__SetEffectVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t8 = (YmSoundElem__SetSystemVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     arg_0x4 = (uint32_t)(0x3f800000u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t10;
-    YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, t10), t9, t9, t10, 0u, t10, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, t10), t9, t9, t10, 0u, t10, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

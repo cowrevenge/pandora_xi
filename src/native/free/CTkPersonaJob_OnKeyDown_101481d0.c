@@ -10,18 +10,16 @@
 #include "JkJobChangeRoot_SetJob_1024c910.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkPersonaJob_OnKeyDown(unsigned char *self, uint32_t in_af, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+void CTkPersonaJob_OnKeyDown(unsigned char *self, uint32_t in_af, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t cf;
@@ -70,8 +68,8 @@ uint32_t cf;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (uint32_t)(uintptr_t)((CTkPersonaJob_OnKeyDown_inner_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)xi_ld32(self + (28)) <= 0)
     {
         ecx = t2;
@@ -96,13 +94,13 @@ uint32_t cf;
     *out_ebx = t5;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t5), t4, 0u, in_df, eax, in_ebp, ebx, t5, edi, machine_edx, in_esi, in_fswx, of, pf, sf, zf, eax, edi, machine_edx, in_esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t7 = machine_edx;
+    t6 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t5), t4, 0u, in_df, eax, in_ebp, ebx, t5, edi, (*out_edx), in_esi, in_fswx, of, pf, sf, zf, eax, edi, (*out_edx), in_esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (*out_edx);
     *out_edi = edi;
     *out_edx = t7;
-    (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, t5), in_af, cf, in_df, eax, in_ebp, ebx, t5, edi, edx, in_esi, of, pf, sf, zf, in_ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, t5), in_af, cf, in_df, eax, in_ebp, ebx, t5, edi, edx, in_esi, of, pf, sf, zf, in_ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     ecx = t8;
     edx = t9;
 L_10148235: ;
@@ -127,8 +125,8 @@ L_10148235: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        t10 = (DancerJobChangeExit(0u, eax, 0u, ecx, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t11 = machine_edx;
+        t10 = (DancerJobChangeExit(0u, 0u, edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t11 = (*out_edx);
         eax = t10;
         edx = t11;
     }
@@ -164,10 +162,10 @@ L_1014824d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     (JkJobChangeRoot_SetJob(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669140u))), edi), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_edx = t12;
-    t13 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103715f8u, 1u, 0u, ebx, 0x10621838u, edi, edx, in_esi, zf, ebx, edi, in_esi, 0x103715f8u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t14 = machine_edx;
+    t13 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103715f8u, 1u, 0u, ebx, 0x10621838u, edi, edx, in_esi, zf, ebx, edi, in_esi, 0x103715f8u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t14 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     *out_edx = t14;
@@ -176,8 +174,8 @@ L_10148294: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t15 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t16 = machine_edx;
+    t15 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     *out_edx = t16;
@@ -202,5 +200,5 @@ L_1014829e: ;
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     *out_edx = t17;
-    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t17, (uint32_t *)(uintptr_t)(out_edx)); return;
+    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), arg_0x4, arg_0x8, t17, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

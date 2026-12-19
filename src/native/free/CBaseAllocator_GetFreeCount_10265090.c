@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseAllocator_GetFreeCount_10265090.h"
 
-uint32_t CBaseAllocator_GetFreeCount(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseAllocator_GetFreeCount(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,7 +38,7 @@ E_102650a4:
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
     *out_edx = arg2;
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(edi);   /* kernel32.dll!LeaveCriticalSection */
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t3;

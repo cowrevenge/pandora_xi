@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_copy_block_routine_a_100ec140.h"
 
-uint32_t send_copy_block_routine_a(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t send_copy_block_routine_a(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,9 +18,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100ec149u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100ec149;
-    case 0x100ec171u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100ec171;
-    case 0x100ec184u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_100ec184;
+    case 0x100ec149u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100ec149;
+    case 0x100ec171u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100ec171;
+    case 0x100ec184u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_100ec184;
     default: break;
     }
 E_100ec140:
@@ -52,7 +52,7 @@ E_100ec171:
             *out_edx = ecx + 0x3bfd8u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t1, t1, ecx + 0x3bfd8u);
-            t3 = machine_edx;
+            t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }

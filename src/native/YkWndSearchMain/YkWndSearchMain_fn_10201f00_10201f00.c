@@ -3,7 +3,7 @@
 #include "YkWndSearchMain_fn_10201f00_10201f00.h"
 #include "YkWndSearchMain_fn_10201eb0_10201eb0.h"
 
-uint32_t YkWndSearchMain_fn_10201f00(struct YkWndSearchMain *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkWndSearchMain_fn_10201f00(struct YkWndSearchMain *self, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,8 +31,8 @@ L_10201f0b: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = YkWndSearchMain_fn_10201eb0(edx);
-        t2 = in_ecx;
-        t3 = in_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             eax = t1;

@@ -1,9 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1017c8b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_VisibleCheck_Block_1017c8b0.h"
+#include "KO_MapLocation_VisibleCheck_Block_1017c8b0.h"
+#include "KO_do_D3DXMatrixMultiply_1017de20.h"
+#include "VisibleCheck_10181bb0.h"
+#include "XiZone_DrawElement_1017c9c0.h"
 
-void KO_MapLocation_VisibleCheck_Block(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_ebx, uint32_t *out_edx)
+void KO_MapLocation_VisibleCheck_Block(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x8, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,8 +51,8 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10181bb0u)(loc_18, loc_14);
-    t3 = machine_edx;
+    t2 = VisibleCheck(loc_18, loc_14, ebx, edi, 0u, 0u, loc_18, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
     if (t2 != 0u) goto L_1017c9b6;
     edx = t3;
     if (xi_ld32(XI_PTR(unsigned char *, ebx) + (96)) == 0u) goto L_1017c994;
@@ -61,14 +72,14 @@ L_1017c902: ;
             {
                 loc_18 = eax;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1017c9c0u)(arg1, loc_18, arg3);
+                (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_df, in_ebp, ebx, edi, edx, in_esi, in_fswx, in_ebp, ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             }
             else
             {
                 loc_18 = eax;
                 *out_ebx = ebx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1017de20u)(arg1, loc_18, arg3);
+                (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_esi, in_fswx, edi, in_esi, arg1, loc_18, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             }
         }
         else
@@ -105,8 +116,8 @@ L_1017c99c: ;
         eax = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1017c8b0u)(arg1, eax, arg3);
-        t9 = machine_edx;
+        (KO_MapLocation_VisibleCheck_Block((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, eax, arg3, eax, 0u, ebx, (*out_edx), 0u, 0u, eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
         edx = t9;
     }
     if (ebx != 1u)

@@ -3,7 +3,7 @@
 #include "gcGroupSetComlinkMessageCallBack_100eaab0.h"
 #include "gcGroupGetComlinkMessage_100eac70.h"
 
-void gcGroupSetComlinkMessageCallBack(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_ecx, uint32_t in_edx)
+void gcGroupSetComlinkMessageCallBack(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,7 +13,7 @@ void gcGroupSetComlinkMessageCallBack(uint32_t param_1, uint32_t param_2, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x9834 + (param_1 & 0xff) * 4), (uint32_t)(param_4));
-      gcGroupGetComlinkMessage(XI_CAST(unsigned char *, in_ecx), param_1, param_2, param_3, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      gcGroupGetComlinkMessage(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

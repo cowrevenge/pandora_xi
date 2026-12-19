@@ -3,7 +3,7 @@
 #include "MenuPanels_ComputeEntryMode_1022d510.h"
 #include "YkCommon_ActorPairTest1FF_101cc220.h"
 
-void MenuPanels_ComputeEntryMode(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void MenuPanels_ComputeEntryMode(uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -67,8 +67,8 @@ L_1022d573: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10086fd0u)(eax);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint16_t)t4 == 0u)
     {
         esi = 0u;
@@ -86,7 +86,7 @@ L_1022d573: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t7 = YkCommon_ActorPairTest1FF(eax, eax);
-    t8 = in_edx;
+    t8 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {
         edx = t8;

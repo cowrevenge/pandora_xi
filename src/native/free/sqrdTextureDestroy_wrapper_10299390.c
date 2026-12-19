@@ -5,6 +5,8 @@
 
 void sqrdTextureDestroy_wrapper(uint32_t in_edx, uint32_t arg_0x4)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,7 +18,7 @@ uint32_t eax;
     if ((xi_ld8(XI_PTR(unsigned char *, eax) + (32)) & 4u) == 0u) goto L_102993ad;
     arg_0x4 = (uint32_t)(ecx);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    sqrdTextureDestroy(XI_CAST(uint32_t *, ecx), eax, ecx, in_edx); return;
+    sqrdTextureDestroy(XI_CAST(uint32_t *, ecx), eax, &pnx_callee_ecx, &pnx_callee_edx); return;
     return;
 L_102993ad: ;
     return;

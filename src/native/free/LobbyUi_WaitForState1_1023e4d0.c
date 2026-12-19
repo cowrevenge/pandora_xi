@@ -3,7 +3,7 @@
 #include "LobbyUi_WaitForState1_1023e4d0.h"
 #include "LobbyThread_IsSystemState1_10245c00.h"
 
-uint32_t LobbyUi_WaitForState1(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t LobbyUi_WaitForState1(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,9 +19,9 @@ uint32_t eax;
     uint32_t t6;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (LobbyThread_IsSystemState1(in_eax, in_ecx, in_edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (LobbyThread_IsSystemState1((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (arg1 != 0u)
     {
         eax = t1;
@@ -39,9 +39,9 @@ L_1023e4eb: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (LobbyThread_IsSystemState1(in_eax, in_ecx, edx), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (LobbyThread_IsSystemState1((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint8_t)t4 != 1u)
     {
         eax = t4;

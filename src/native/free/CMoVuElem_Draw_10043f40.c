@@ -3,10 +3,12 @@
 #include "CMoVuElem_Draw_10043f40.h"
 #include "DynVBCtor_ReturnZero_10043de0.h"
 #include "Gfx_CalcFVFStride_1006a560.h"
+#include "KO_MapLocation_fn_1000cb20_1000cb20.h"
 
-void CMoVuElem_Draw(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_edx)
+void CMoVuElem_Draw(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,14 +58,14 @@ uint32_t ebx;
             t4 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (304))))(t3, t2, arg4);
-            t5 = in_ecx;
-            t6 = in_edx;
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             *out_edx = t6;
             t7 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
             t8 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0));
             t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
             t10 = (Gfx_CalcFVFStride(arg4, &pnx_callee_eax), 0u);
-            t11 = in_edx;
+            t11 = (*out_edx);
             t12 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (332))))(t12, t9, 0u, t12, t10);
             ebx = t8;
@@ -71,7 +73,7 @@ uint32_t ebx;
         t18 = arg1 + xi_ld32(XI_PTR(unsigned char *, esi) + (12));
         *out_ebx = ebx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cb20u)(arg3, t18, arg2);
+        KO_MapLocation_fn_1000cb20(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), arg3, t18, arg2, 0u, ebx, 0u, 0u, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     }
     *out_ebx = in_ebx;
     return;

@@ -3,16 +3,17 @@
 #include "gcCacheSubmitQueryByAuctionItem_100e2c00.h"
 #include "gcCacheSubmitQueryByAuctionItem2_100e2b60.h"
 
-void gcCacheSubmitQueryByAuctionItem(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_ecx, uint32_t in_edx)
+void gcCacheSubmitQueryByAuctionItem(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    gcCacheSubmitQueryByAuctionItem2(param_1, param_2, param_3, param_4, param_5, 0x14, 0u, param_5, 0u, 0u, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    gcCacheSubmitQueryByAuctionItem2(param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

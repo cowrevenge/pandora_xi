@@ -4,7 +4,7 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqVtxAllocateField(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx)
+void sqVtxAllocateField(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,12 +15,12 @@ void sqVtxAllocateField(uint32_t param_1, uint32_t param_2, uint32_t param_3, ui
     uint32_t uVar1;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x18 + param_2 * 4)) == 0) {
         xi_st32(XI_PTR(unsigned char *, param_1 + 0x18 + param_2 * 4), (uint32_t)(param_3));
-        uVar1 = (SqMem_AllocZeroed((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) * param_3, 4, 0x103be750u, 0x15f, in_eax, in_ecx, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
+        uVar1 = (SqMem_AllocZeroed((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) * param_3, 4, 0x103be750u, 0x15f, in_eax, (*out_ecx), 0u, (*out_edx), 0u, &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1 + 0x54 + param_2 * 4), (uint32_t)(uVar1));
         return;
       }
-      sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(272361704u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(272316316u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(272361704u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

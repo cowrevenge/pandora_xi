@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseList_Prev_10269a70.h"
 
-void CBaseList_Prev(uint32_t pnx_entry, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4)
+void CBaseList_Prev(uint32_t pnx_entry, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,7 +12,7 @@ uint32_t t1;
     ;
     switch (pnx_entry)
     {
-    case 0x10267b10u: in_edx = machine_edx; goto E_10267b10;
+    case 0x10267b10u: in_edx = (*out_edx); goto E_10267b10;
     default: break;
     }
 E_10269a70:

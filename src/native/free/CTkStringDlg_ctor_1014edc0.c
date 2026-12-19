@@ -4,7 +4,7 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-void CTkStringDlg_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkStringDlg_ctor(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -17,7 +17,7 @@ void CTkStringDlg_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint
     uint32_t puVar1;
     uint32_t uVar2;
     int iVar3;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, in_ecx)), 0u);
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
       xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
@@ -51,7 +51,7 @@ void CTkStringDlg_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10334e58u));
       xi_st8(XI_PTR(unsigned char *, param_1) + (20), (uint8_t)(1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      uVar2 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039880u, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar2 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039880u, (*out_eax), 0u, 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(uVar2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));

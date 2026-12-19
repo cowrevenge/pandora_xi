@@ -4,7 +4,7 @@
 #include "SqMatrix4_ScaleAxes_102806d0.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
-void StAvatarScene_do_sqxfXformTD_Update(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatarScene_do_sqxfXformTD_Update(uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -27,11 +27,11 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t4 = (sqxfXformTD_Update(t2, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_ecx = t2 + 0x1cu;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     (SqMatrix4_ScaleAxes(t2 + 0x1cu, 0x3e800000u, 0x3e800000u, 0x3e800000u), 0u);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     t7 = xi_ld32(XI_PTR(unsigned char *, t2) + (120));
     xi_st32(XI_PTR(unsigned char *, 0x1099bd2cu + t1 * 0x7cu), (uint32_t)(t7));
     t8 = 0x1099bcb4u + t1 * 0x7cu;

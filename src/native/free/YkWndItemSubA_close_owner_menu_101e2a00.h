@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndItemSubA_close_owner_menu(uint32_t in_edx);
+void YkWndItemSubA_close_owner_menu(uint32_t *out_edx);

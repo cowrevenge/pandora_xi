@@ -6,11 +6,9 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdModel_GetItemName_wrapper_b_10279b80.h"
 
-uint32_t sqmdIOFindShapeForSkin(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmdIOFindShapeForSkin(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,8 +32,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = (SqmdModel_GetItemKind2(arg1, arg2, eax, ecx, edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (88)) <= 0)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (88));
@@ -53,7 +51,7 @@ L_1028ce61: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t4 = (SqmdModel_GetItemKind3(arg1, edi, eax, ecx, edx), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) != 0xa000bu)
     {
         eax = t4;
@@ -80,17 +78,17 @@ L_1028ce8d: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t6 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t9 = (sqmdModel_GetItemName_wrapper_b(arg1, arg2, eax, ecx, edx, 0u), 0u);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = (sqmdModel_GetItemName_wrapper_b(arg1, arg2, eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    sq_debug_printf(0x103ba25cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sq_debug_printf(0x103ba25cu, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return 0u;
 L_1028cebd: ;
     return edi;

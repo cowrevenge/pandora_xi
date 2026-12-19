@@ -1,13 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028f010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_in_file_sqsnScene_1028f010.h"
+#include "SqObject_Release_10285760.h"
 #include "sqMemFree_10276110.h"
 
-void SqsnScene_in_file_sqsnScene(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void SqsnScene_in_file_sqsnScene(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -68,9 +67,9 @@ L_1028f04f: ;
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)(eax);
-                        t1 = in_ecx;
-                        t2 = machine_edx;
+                        (SqObject_Release(eax, edx, edx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t1 = (*out_ecx);
+                        t2 = (*out_edx);
                         ecx = t1;
                         edx = t2;
                     }
@@ -78,7 +77,7 @@ L_1028f04f: ;
                     {
                         eax = xi_ld32(XI_PTR(unsigned char *, edi + xi_ld32(XI_PTR(unsigned char *, esi) + (40)) + 0x14u));
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        sqMemFree(eax, 0x103ba694u, 0x20eu, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+                        sqMemFree(eax, 0x103ba694u, 0x20eu, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                         t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (40));
                         xi_st32(XI_PTR(unsigned char *, edi + t3 + 0x14u), (uint32_t)(0u));
                         ecx = t3;
@@ -94,14 +93,14 @@ L_1028f04f: ;
                 *out_ecx = ecx;
                 *out_edx = t4;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-                sqMemFree(t4, 0x103ba694u, 0x212u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-                t5 = in_ecx;
-                t6 = machine_edx;
+                sqMemFree(t4, 0x103ba694u, 0x212u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t5 = (*out_ecx);
+                t6 = (*out_edx);
                 t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
                 *out_edx = t6;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-                t8 = sqMemFree(t7, 0x103ba694u, 0x213u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-                t9 = machine_edx;
+                t8 = sqMemFree(t7, 0x103ba694u, 0x213u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t9 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, esi) + (40), (uint32_t)(0u));
                 xi_st32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)(0u));
                 xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(0u));

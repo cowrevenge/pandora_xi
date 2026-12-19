@@ -3,7 +3,7 @@
 #include "POL_PossibleCheck_100f1410.h"
 #include "PolComBusyCheck_100f13b0.h"
 
-uint32_t POL_PossibleCheck(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t POL_PossibleCheck(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -65,8 +65,8 @@ L_100f1464: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t7 = (PolComBusyCheck(4u, &pnx_callee_eax), 0u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
         eax = t7;

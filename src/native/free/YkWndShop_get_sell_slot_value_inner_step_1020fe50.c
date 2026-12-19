@@ -2,13 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShop_get_sell_slot_value_inner_step_1020fe50.h"
 
-uint32_t YkWndShop_get_sell_slot_value_inner_step(unsigned char *self, uint32_t needle, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkWndShop_get_sell_slot_value_inner_step(unsigned char *self, uint32_t needle, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t addr = 0u;
 const uint16_t want = (uint16_t)needle;
 
     /* mov dx, word ptr [esp + 4]: low 16 bits of edx are replaced, high 16 bits preserved. */
-    *out_edx = (in_edx & 0xFFFF0000u) | (uint32_t)want;
+    *out_edx = ((*out_edx) & 0xFFFF0000u) | (uint32_t)want;
 
     uint32_t eax = 0u;
 

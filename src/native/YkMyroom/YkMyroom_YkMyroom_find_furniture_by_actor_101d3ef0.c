@@ -3,7 +3,7 @@
 #include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
 
-uint32_t YkMyroom_YkMyroom_find_furniture_by_actor(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkMyroom_YkMyroom_find_furniture_by_actor(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -32,7 +32,7 @@ L_101d3f0a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
     t1 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (arg1 == t1) goto L_101d3f3a;
     eax = t1;
     edx = t2;

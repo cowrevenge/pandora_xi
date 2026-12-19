@@ -109,7 +109,7 @@ L_10131503: ;
     t9 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (uint8_t)esi - 0x20u;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t9));
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-    (FFwTextLabel_DrawString((unsigned char *)(uintptr_t)(uintptr_t)(self), t9, arg2, 0u, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (FFwTextLabel_DrawString((unsigned char *)(uintptr_t)(uintptr_t)(self), t9, arg2, 0u, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_101314e4: ;
     if ((uint8_t)ebx != 0u)

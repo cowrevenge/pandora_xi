@@ -3,7 +3,7 @@
 #include "CTkItemDataMenber_GetKansi_10159f20.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-void CTkItemDataMenber_GetKansi(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_zf, uint32_t machine_ebx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void CTkItemDataMenber_GetKansi(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_ebx, uint32_t in_zf, uint32_t machine_ebx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,18 +25,18 @@ uint32_t cf;
     ;
     switch (pnx_entry)
     {
-    case 0x10159f28u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f28;
-    case 0x10159f3au: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f3a;
-    case 0x10159f3fu: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f3f;
-    case 0x10159f44u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f44;
-    case 0x10159f4bu: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f4b;
-    case 0x10159f4eu: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f4e;
-    case 0x10159f50u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f50;
-    case 0x10159f57u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f57;
-    case 0x10159f67u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f67;
-    case 0x10159f77u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f77;
-    case 0x10159f86u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f86;
-    case 0x10159f95u: eax = in_eax; edx = in_edx; in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f95;
+    case 0x10159f28u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f28;
+    case 0x10159f3au: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f3a;
+    case 0x10159f3fu: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f3f;
+    case 0x10159f44u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f44;
+    case 0x10159f4bu: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f4b;
+    case 0x10159f4eu: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f4e;
+    case 0x10159f50u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f50;
+    case 0x10159f57u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f57;
+    case 0x10159f67u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f67;
+    case 0x10159f77u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f77;
+    case 0x10159f86u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f86;
+    case 0x10159f95u: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; cf = in_cf; zf = in_zf; goto E_10159f95;
     default: break;
     }
 E_10159f20:
@@ -89,7 +89,7 @@ E_10159f57:
     t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t9 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (4))))(arg2);
-    t10 = in_edx;
+    t10 = (*out_edx);
     (XiString_Assign_cstr(t9, arg1, edx), 0u);
     *out_ebx = in_ebx;
     return;
@@ -100,7 +100,7 @@ E_10159f67:
     t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t6 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (24))))(arg2);
-    t7 = in_edx;
+    t7 = (*out_edx);
     (XiString_Assign_cstr(t6, arg1, edx), 0u);
     *out_ebx = in_ebx;
     return;
@@ -117,7 +117,7 @@ E_10159f86:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (28))))(arg2);
-    t4 = in_edx;
+    t4 = (*out_edx);
     (XiString_Assign_cstr(t3, arg1, edx), 0u);
 L_10159f95: ;
 E_10159f95:

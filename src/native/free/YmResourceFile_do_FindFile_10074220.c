@@ -3,9 +3,8 @@
 #include "YmResourceFile_do_FindFile_10074220.h"
 #include "YmResourceFile_FindFile_10072270.h"
 
-void YmResourceFile_do_FindFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YmResourceFile_do_FindFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -17,18 +16,18 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10074229u: eax = in_eax; edx = in_edx; in_esi = machine_esi; goto E_10074229;
-    case 0x1007422du: eax = in_eax; edx = in_edx; in_esi = machine_esi; goto E_1007422d;
-    case 0x1007422fu: eax = in_eax; edx = in_edx; in_esi = machine_esi; goto E_1007422f;
-    case 0x10074234u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074234;
-    case 0x10074238u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074238;
-    case 0x10074243u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074243;
-    case 0x10074248u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074248;
-    case 0x1007424fu: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007424f;
-    case 0x10074253u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074253;
-    case 0x10074255u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074255;
-    case 0x10074259u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074259;
-    case 0x10074267u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074267;
+    case 0x10074229u: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_10074229;
+    case 0x1007422du: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_1007422d;
+    case 0x1007422fu: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_1007422f;
+    case 0x10074234u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074234;
+    case 0x10074238u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074238;
+    case 0x10074243u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074243;
+    case 0x10074248u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074248;
+    case 0x1007424fu: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007424f;
+    case 0x10074253u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074253;
+    case 0x10074255u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074255;
+    case 0x10074259u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074259;
+    case 0x10074267u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074267;
     default: break;
     }
 E_10074220:
@@ -52,8 +51,8 @@ E_10074238:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YmResourceFile_FindFile(edx, &pnx_callee_eax), 0u);
-    t2 = in_edx;
+    t1 = (YmResourceFile_FindFile(edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (*out_edx);
     if (t1 != t2)
     {
         eax = t1;

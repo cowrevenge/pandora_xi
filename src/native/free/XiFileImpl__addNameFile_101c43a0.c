@@ -2,12 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl__addNameFile_101c43a0.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
+#include "TextInputFiles_FormatPathByKind_101c3e90.h"
 #include "XiFileImpl__getFileSize_101c3a00.h"
 
-uint32_t XiFileImpl__addNameFile(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t XiFileImpl__addNameFile(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[392];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -58,7 +59,7 @@ L_101c4413: ;
     xi_st32(pnx_sp0 + (-312), (uint32_t)(arg1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-324), xi_ld32(pnx_sp0 + (-308)));
-    t1 = (uint32_t)(uintptr_t)((XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, edi, 0u), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u), 0u));
     if ((int32_t)t1 >= 0)
     {
         edi = t1;
@@ -77,8 +78,8 @@ L_101c4438: ;
     t3 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0xcu);
     xi_st32(pnx_sp0 + (-320), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (308), xi_ld32(pnx_sp0 + (-304)));
-    (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, xi_ld32(self + (128))), t3, t2, in_df, in_eax, (uint32_t)(uintptr_t)(xi_ld32(self + (128))), edi, t3, in_esi, edi, t3, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t4 = in_edx;
+    (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, xi_ld32(self + (128))), t3, t2, in_df, (*out_eax), (uint32_t)(uintptr_t)(xi_ld32(self + (128))), edi, t3, in_esi, edi, t3, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (*out_edx);
     if (xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0xcu)) != 0u)
     {
         eax = xi_ld32(self + (128));
@@ -98,14 +99,14 @@ L_101c4472: ;
     xi_st32(pnx_sp0 + (-320), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284))));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-308)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c3e90u)((uint32_t)(uintptr_t)(pnx_sp0 + (-284)), 0x100u, arg1);
+    TextInputFiles_FormatPathByKind(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-284)), 0x100u, arg1, in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, edx, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0xcu));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
     t6 = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0x48u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t6));
     t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292)));
-    t8 = in_edx;
+    t8 = (*out_edx);
     if (t7 == xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0x48u)))
     {
         ecx = xi_ld32(self + (128));

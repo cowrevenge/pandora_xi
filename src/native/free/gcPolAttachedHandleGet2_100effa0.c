@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPolAttachedHandleGet2_100effa0.h"
 
-uint32_t gcPolAttachedHandleGet2(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t gcPolAttachedHandleGet2(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,10 +24,10 @@ unsigned cf;
 ;
     switch (pnx_entry)
     {
-    case 0x100effc8u: eax = in_eax; ecx = in_ecx; edx = in_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100effc8;
-    case 0x100effcfu: eax = in_eax; ecx = in_ecx; edx = in_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100effcf;
-    case 0x100effe1u: eax = in_eax; ecx = in_ecx; zf = in_zf; sf = in_sf; goto E_100effe1;
-    case 0x100efff3u: eax = in_eax; ecx = in_ecx; edx = in_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100efff3;
+    case 0x100effc8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100effc8;
+    case 0x100effcfu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100effcf;
+    case 0x100effe1u: eax = (*out_eax); ecx = (*out_ecx); zf = in_zf; sf = in_sf; goto E_100effe1;
+    case 0x100efff3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100efff3;
     default: break;
     }
 E_100effa0:
@@ -39,7 +39,7 @@ E_100effa0:
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (-116), xi_ld32(pnx_sp0 + (-104)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1030ffe1u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)));
-    t3 = in_edx;
+    t3 = (*out_edx);
     if ((int32_t)t2 < 0)
     {
         eax = t2;

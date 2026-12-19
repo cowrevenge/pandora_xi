@@ -5,7 +5,7 @@
 #include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "item_index_is_none_1013e730.h"
 
-void CTkItemInfo_CTkItemInfo_show_for_item(struct CTkItemInfo *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkItemInfo_CTkItemInfo_show_for_item(struct CTkItemInfo *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -34,9 +34,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (item_index_is_none(arg1, in_eax, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (item_index_is_none(arg1, &pnx_callee_eax), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -67,7 +67,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = (CTkItemInfo_show_for_item_shared_step(arg1, &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
     zf = (self->field_0x340) == t4;
@@ -77,8 +77,8 @@ L_1013e352: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     (CTkItemInfo_fn_1013bf40((uint32_t)(uintptr_t)(self)), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     t8 = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     self->field_0x24 = (uint16_t)((uint16_t)t8);
 ;

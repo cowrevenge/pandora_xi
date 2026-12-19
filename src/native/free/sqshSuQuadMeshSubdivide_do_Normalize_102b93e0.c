@@ -5,11 +5,9 @@
 #include "sqgxVertexShaderSelect_compute_indirect_10284ef0.h"
 #include "sqshSuQuadMeshSubdivide_do_Normalize_inner_step_102b9460.h"
 
-void sqshSuQuadMeshSubdivide_do_Normalize(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqshSuQuadMeshSubdivide_do_Normalize(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,7 +28,7 @@ double d10;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if ((t1 & 0x20000u) != 0u)
     {
         ecx = t2;
@@ -45,14 +43,14 @@ double d10;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
         t5 = (sqshSuQuadMeshSubdivide_do_Normalize_inner_step(arg1, arg2, arg3, arg4, t3, 1u, pnx_st, pnx_top, 0u), 0u);
-        t6 = in_ecx;
-        t7 = in_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         *out_ecx = t6;
         *out_edx = t7;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-40)));
-        (SqVec_Normalize(t3, ecx, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t8 = in_ecx;
-        t9 = in_edx;
+        (SqVec_Normalize(t3, ecx, edx, edx, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         d10 = xi_fpop(pnx_st, pnx_top);
         ecx = t8;
         edx = t9;

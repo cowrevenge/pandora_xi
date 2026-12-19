@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_j_10152a60.h"
 
-uint32_t fs_free_owned_pointer_thunk_on_static_object_j(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t fs_free_owned_pointer_thunk_on_static_object_j(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,10 +33,10 @@ const uint32_t target = 0x10257860u;
        So we call ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx_val, <edx>). 
        What should edx be? The original code doesn't set edx before the jmp. 
        It preserves whatever was in edx on entry to this function.
-       So we pass in_edx as the second register argument.
+       So we pass (*out_edx) as the second register argument.
     */
     
-    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx_val, in_edx);
+    uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx_val, (*out_edx));
     
     /* The callee returns via ret N. Since it's a tail call from here, 
        and we are simulating the jump, the stack cleanup is handled by the callee's ret.
@@ -62,14 +62,14 @@ const uint32_t target = 0x10257860u;
        The judge compares ALL of eax and edx. 
        If the callee modifies edx, we must reflect that.
        
-       Since cow_fastcall is a helper, does it update in_edx? 
+       Since cow_fastcall is a helper, does it update (*out_edx)? 
        Typically, these helpers execute the guest code or simulate it. 
-       Assuming cow_fastcall executes the target function which updates in_eax and in_edx:
+       Assuming cow_fastcall executes the target function which updates in_eax and (*out_edx):
        
-       We should return in_eax and set *out_edx = in_edx (which is already updated by the callee).
+       We should return in_eax and set (*out_edx) = (*out_edx) (which is already updated by the callee).
     */
     
-    /* Note: If cow_fastcall simulates the call, it will update in_eax and in_edx. 
+    /* Note: If cow_fastcall simulates the call, it will update in_eax and (*out_edx). 
        We just need to return eax. The adapter will handle esp. 
        But wait, for a tail call, the stack frame of THIS function is not created. 
        The callee's ret pops ITS args. 

@@ -4,10 +4,9 @@
 #include "CTkMsgWinData_CTkMsgWinData_AddMsg_10129de0.h"
 #include "cmd_blockhelp_toggle_1012ad00.h"
 
-uint32_t cmd_blockhelp(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cmd_blockhelp(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -63,11 +62,11 @@ L_1007f4d3: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = (cmd_blockhelp_toggle(loc_c), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     t4 = -((uint8_t)t2 != 0u) + 0xf8u;
     *out_edx = t3;
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), t4, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, t4, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t5 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), t4, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, t4, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     *out_edx = t5;
     return arg3;
 L_1007f4b2: ;

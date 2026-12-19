@@ -3,7 +3,7 @@
 #include "YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step_10141e00.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-void YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,8 +24,8 @@ L_10141e03: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = menu_mp_fn_10141c20(esi, eax, &pnx_callee_eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint16_t)t1 != 0u)
     {
         eax = t1;

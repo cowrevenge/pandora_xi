@@ -12,7 +12,7 @@ uint32_t eax;
     if ((int32_t)arg3 > 0)
     {
         eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = arg1;
         esi = arg2;
 L_100fc8f4: ;

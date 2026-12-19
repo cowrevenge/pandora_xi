@@ -2,10 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_link9_OnKeyDown_101e6ae0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "menu_link_confirm_selected_101e6620.h"
+#include "send_tell_to_selected_name_101e6700.h"
 
-void menu_link9_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_link9_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,27 +47,27 @@ uint32_t eax;
     *out_eax = (uint32_t)(int16_t)arg2 - 2u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101e6620u)();
-    t2 = machine_edx;
+    t1 = (menu_link_confirm_selected(eax, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3f8u, edx, 0u, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3f8u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
     return;
 L_101e6b10: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x101e6700u)();
-    t6 = machine_edx;
+    t5 = (send_tell_to_selected_name(0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 L_101e6b15: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3f8u, edx, 0u, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3f8u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_101e6b24: ;

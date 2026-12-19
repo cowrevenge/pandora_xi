@@ -3,9 +3,8 @@
 #include "sqmoMixerMotion_do_Create_wrapper_a_1027d4a0.h"
 #include "SqmoPlaybackChannel_Create_wrapper_10292ba0.h"
 
-uint32_t sqmoMixerMotion_do_Create_wrapper_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqmoMixerMotion_do_Create_wrapper_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -23,9 +22,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1027d4c7u: eax = in_eax; ecx = in_ecx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1027d4c7;
-    case 0x1027d4d0u: eax = in_eax; ecx = in_ecx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1027d4d0;
-    case 0x1027d4e4u: eax = in_eax; ecx = in_ecx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1027d4e4;
+    case 0x1027d4c7u: eax = (*out_eax); ecx = (*out_ecx); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1027d4c7;
+    case 0x1027d4d0u: eax = (*out_eax); ecx = (*out_ecx); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1027d4d0;
+    case 0x1027d4e4u: eax = (*out_eax); ecx = (*out_ecx); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1027d4e4;
     default: break;
     }
 E_1027d4a0:
@@ -36,8 +35,8 @@ E_1027d4a0:
     *out_eax = t4;
     *out_ecx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = (SqmoPlaybackChannel_Create_wrapper(t4, t3, t2, t1, eax, ecx, 0u, &pnx_callee_eax), 0u);
-    t6 = in_ecx;
+    t5 = (SqmoPlaybackChannel_Create_wrapper(t4, t3, t2, t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_ecx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
@@ -72,7 +71,7 @@ E_1027d4e4:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10293060u)(edi, arg2, in_edi);
-    t8 = in_edx;
+    t8 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;

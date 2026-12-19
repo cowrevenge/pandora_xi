@@ -3,7 +3,7 @@
 #include "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step_wrapper_10122430.h"
 #include "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step_101220a0.h"
 
-uint32_t getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step_wrapper(uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step_wrapper(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
@@ -12,7 +12,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step(4u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

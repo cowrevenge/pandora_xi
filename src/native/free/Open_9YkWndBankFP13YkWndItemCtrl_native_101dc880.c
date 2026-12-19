@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndList_SetLine_101f6700.h"
 
-void Open_9YkWndBankFP13YkWndItemCtrl_native(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf)
+void Open_9YkWndBankFP13YkWndItemCtrl_native(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -80,7 +80,7 @@ void Open_9YkWndBankFP13YkWndItemCtrl_native(uint32_t param_1, uint32_t param_2,
       case 0x11:
         xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)((XI_GLOBAL(uint32_t, 0x10666e70u))));
       }
-      (YkWndList_SetLine(XI_CAST(unsigned char *, in_ecx), 10u), 0u);
+      (YkWndList_SetLine(XI_CAST(unsigned char *, (*out_ecx)), 10u), 0u);
       iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
       if ((((xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) & 0x80) == 0) || ((iVar1 != 2 && (iVar1 != 3)))) &&
          (iVar1 == 0)) {
@@ -92,7 +92,7 @@ void Open_9YkWndBankFP13YkWndItemCtrl_native(uint32_t param_1, uint32_t param_2,
       xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(3));
       xi_st16(XI_PTR(unsigned char *, param_1) + (38), (uint16_t)(0x12));
       xi_st8(XI_PTR(unsigned char *, param_1) + (71), (uint8_t)(0));
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272101420u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272101420u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272101420u, 1u, 0u, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272101420u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

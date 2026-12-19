@@ -6,10 +6,10 @@
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndMessageList_YkWndMessageList_free_lists_10200780.h"
 
-void YkWndMessageList_YkWndMessageList_Close(struct YkWndMessageList *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndMessageList_YkWndMessageList_Close(struct YkWndMessageList *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -48,8 +48,8 @@ L_10200cac: ;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fecu, edx, 0u, &pnx_callee_edx), 0u);
-        t2 = machine_edx;
+        t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fecu, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -57,22 +57,22 @@ L_10200cbb: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038522cu, edx, 0u, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038522cu, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851e8u, edx, 0u, &pnx_callee_edx), 0u);
-    t6 = machine_edx;
+    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851e8u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851fcu, edx, 0u, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851fcu, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     self->field_0x34 = (uint32_t)(0u);
 ;
     self->field_0x49 = (uint8_t)(1u);
 ;
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = t8;
-    t9 = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t10 = machine_edx;
+    t9 = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (*out_edx);
     self->field_0x3c = (uint32_t)(0u);
 ;
     self->field_0x44 = (uint8_t)(0x20u);
@@ -80,8 +80,8 @@ L_10200cbb: ;
     self->field_0x45 = (uint8_t)(0x18u);
 ;
     *out_edx = t10;
-    (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
-    t11 = machine_edx;
+    (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x105781f8u));

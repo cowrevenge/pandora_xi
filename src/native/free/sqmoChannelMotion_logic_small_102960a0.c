@@ -15,5 +15,5 @@ uint32_t t1;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (40));
     t2 = arg_0x4;
     arg_0x4 = (uint32_t)(t1);
-    SqgxVertexShaderRelease_forward_indirect(XI_CAST(unsigned char *, in_edx), t1, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4)))); return;
+    SqgxVertexShaderRelease_forward_indirect(XI_CAST(unsigned char *, in_edx), t1, arg_0x4); return;
 }

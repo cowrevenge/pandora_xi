@@ -3,7 +3,7 @@
 #include "FDtSubSlot_read_members_wrapper_10110140.h"
 #include "FDtSubSlot_FDtSubSlot_read_members_10112590.h"
 
-void FDtSubSlot_read_members_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax)
+void FDtSubSlot_read_members_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_edi, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_IsNotHashOrDot_102575d0.h"
 
-uint32_t DmsgText_IsNotHashOrDot(uint32_t param, uint32_t in_edx, uint32_t *out_edx)
+uint32_t DmsgText_IsNotHashOrDot(uint32_t param, uint32_t *out_edx)
 {
 uint32_t eax;
 
@@ -16,7 +16,7 @@ uint32_t eax;
         eax = (param & 0xFFFFFF00u) | ((c == 0x23u || c == 0x2eu) ? 0u : 1u);
     }
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return eax;
     return eax;
 }

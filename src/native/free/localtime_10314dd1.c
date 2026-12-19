@@ -4,10 +4,9 @@
 #include "free_isindst_10320284_10320284.h"
 #include "gmtime_10320591.h"
 
-uint32_t localtime(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t localtime(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -58,8 +57,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(void))(uintptr_t)0x1031ffb9u)();
-        t1 = in_ecx;
-        t2 = machine_edx;
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (0)) <= 259200)
         {
             ecx = t1;
@@ -74,8 +73,8 @@ uint32_t eax;
         arg_0x4 = (uint32_t)(t3);
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = gmtime(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), ecx, 0u, edx, esi, edx, &pnx_callee_edx);
-        t5 = machine_edx;
+        t4 = gmtime(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x103d2d54u)) == 0u)
         {
             edx = t5;
@@ -89,7 +88,7 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
             t6 = (free_isindst_10320284(esi, eax, 0u, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             if (t6 == 0u)
             {
                 edx = t7;
@@ -101,8 +100,8 @@ uint32_t eax;
                 xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint32_t)(arg_0x4 - (XI_GLOBAL(uint32_t, 0x103d2d58u))));
                 xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t8 = gmtime(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), ecx, 0u, edx, esi, edx, &pnx_callee_edx);
-                t9 = machine_edx;
+                t8 = gmtime(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t9 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, t8) + (32), (uint32_t)(1u));
                 edx = t9;
                 esi = t8;
@@ -121,9 +120,9 @@ L_10314ef4: ;
 L_10314e4a: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = gmtime(XI_CAST(unsigned char *, ecx), esi, ecx, 0u, edx, esi, edx, &pnx_callee_edx);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t10 = gmtime(XI_CAST(unsigned char *, ecx), esi, 0u, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t13 = (free_isindst_10320284(t10, eax, 0u, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);

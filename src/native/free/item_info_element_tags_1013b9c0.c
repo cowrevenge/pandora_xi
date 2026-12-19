@@ -4,11 +4,10 @@
 #include "fn_10315210_10315210.h"
 #include "free_strnicmp_10325d40_10325d40.h"
 
-void item_info_element_tags(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void item_info_element_tags(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -64,9 +63,9 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)(fn_10315210((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0x7bu, in_esi, eax, 0u, (uint32_t)(uintptr_t)(self), edx, esi, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(fn_10315210((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0x7bu, in_esi, eax, 0u, (uint32_t)(uintptr_t)(self), edx, esi, 0u, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -78,72 +77,72 @@ uint32_t eax;
 L_1013b9da: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = free_strnicmp_10325d40(esi, 0x1036fe58u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = free_strnicmp_10325d40(esi, 0x1036fe58u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         ecx = t5;
         edx = t6;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = free_strnicmp_10325d40(esi, 0x1036fe50u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-        t10 = in_ecx;
-        t11 = machine_edx;
+        t9 = free_strnicmp_10325d40(esi, 0x1036fe50u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         if (t9 != 0u)
         {
             ecx = t10;
             edx = t11;
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t14 = free_strnicmp_10325d40(esi, 0x1036fe48u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-            t15 = in_ecx;
-            t16 = machine_edx;
+            t14 = free_strnicmp_10325d40(esi, 0x1036fe48u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+            t15 = (*out_ecx);
+            t16 = (*out_edx);
             if (t14 != 0u)
             {
                 ecx = t15;
                 edx = t16;
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t19 = free_strnicmp_10325d40(esi, 0x1036fe40u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-                t20 = in_ecx;
-                t21 = machine_edx;
+                t19 = free_strnicmp_10325d40(esi, 0x1036fe40u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+                t20 = (*out_ecx);
+                t21 = (*out_edx);
                 if (t19 != 0u)
                 {
                     ecx = t20;
                     edx = t21;
                     *out_ecx = ecx;
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                    t24 = free_strnicmp_10325d40(esi, 0x1036fe38u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-                    t25 = in_ecx;
-                    t26 = machine_edx;
+                    t24 = free_strnicmp_10325d40(esi, 0x1036fe38u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+                    t25 = (*out_ecx);
+                    t26 = (*out_edx);
                     if (t24 != 0u)
                     {
                         ecx = t25;
                         edx = t26;
                         *out_ecx = ecx;
                         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                        t29 = free_strnicmp_10325d40(esi, 0x1036fe30u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-                        t30 = in_ecx;
-                        t31 = machine_edx;
+                        t29 = free_strnicmp_10325d40(esi, 0x1036fe30u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+                        t30 = (*out_ecx);
+                        t31 = (*out_edx);
                         if (t29 != 0u)
                         {
                             ecx = t30;
                             edx = t31;
                             *out_ecx = ecx;
                             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                            t34 = free_strnicmp_10325d40(esi, 0x1036fe28u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-                            t35 = in_ecx;
-                            t36 = machine_edx;
+                            t34 = free_strnicmp_10325d40(esi, 0x1036fe28u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+                            t35 = (*out_ecx);
+                            t36 = (*out_edx);
                             if (t34 != 0u)
                             {
                                 ecx = t35;
                                 edx = t36;
                                 *out_ecx = ecx;
                                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                                t39 = free_strnicmp_10325d40(esi, 0x1036fe20u, 5u, in_eax, 0u, 0u, in_ecx, edx, esi, edx, &pnx_callee_edx);
-                                t40 = in_ecx;
-                                t41 = machine_edx;
+                                t39 = free_strnicmp_10325d40(esi, 0x1036fe20u, 5u, in_eax, 0u, 0u, (*out_ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+                                t40 = (*out_ecx);
+                                t41 = (*out_edx);
                                 if (t39 != 0u)
                                 {
                                     ecx = t40;
@@ -391,9 +390,9 @@ L_1013ba0a: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t44 = fn_10315210(ecx, XI_CAST(unsigned char *, esi), 0x7bu, in_esi, eax, 0u, ecx, edx, esi, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t45 = in_ecx;
-    t46 = machine_edx;
+    t44 = fn_10315210(ecx, XI_CAST(unsigned char *, esi), 0x7bu, in_esi, eax, 0u, ecx, edx, esi, 0u, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t45 = (*out_ecx);
+    t46 = (*out_edx);
     if (t44 != 0u)
     {
         ecx = t45;

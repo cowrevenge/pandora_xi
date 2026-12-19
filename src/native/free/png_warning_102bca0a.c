@@ -3,11 +3,10 @@
 #include "png_warning_102bca0a.h"
 #include "png_default_warning_102bcb9d.h"
 
-void png_warning(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_edx, uint32_t *out_esi)
+void png_warning(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -29,9 +28,9 @@ uint32_t eax;
     case 0x102bca26u: eax = in_eax; in_esi = machine_esi; goto E_102bca26;
     case 0x102bca2cu: eax = in_eax; in_esi = machine_esi; goto E_102bca2c;
     case 0x102bca38u: eax = in_eax; esi = machine_esi; loc_8 = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102bca38;
-    case 0x102bca3au: eax = in_eax; edx = in_edx; esi = machine_esi; loc_8 = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102bca3a;
+    case 0x102bca3au: eax = in_eax; edx = (*out_edx); esi = machine_esi; loc_8 = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102bca3a;
     case 0x102bca3cu: eax = in_eax; esi = machine_esi; loc_8 = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102bca3c;
-    case 0x102bca41u: eax = in_eax; edx = in_edx; esi = machine_esi; loc_8 = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102bca41;
+    case 0x102bca41u: eax = in_eax; edx = (*out_edx); esi = machine_esi; loc_8 = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102bca41;
     default: break;
     }
 E_102bca0a:
@@ -74,8 +73,8 @@ E_102bca2c:
 E_102bca3c:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-        (png_default_warning(XI_CAST(unsigned char *, in_ecx), arg1, in_eax, 0u, in_ecx, 0u, arg1, esi, arg1, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx), 0u);
-        t5 = in_edx;
+        (png_default_warning(XI_CAST(unsigned char *, (*out_ecx)), arg1, in_eax, 0u, 0u, arg1, esi, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (*out_edx);
         edx = t5;
     }
     else
@@ -88,7 +87,7 @@ E_102bca38:
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
 
         ((uint32_t (*)(uint32_t))(uintptr_t)(esi))(arg2);
-        t4 = in_edx;
+        t4 = (*out_edx);
         edx = t4;
 E_102bca3a: ;
     }

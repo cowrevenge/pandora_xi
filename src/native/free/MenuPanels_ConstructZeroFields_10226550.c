@@ -3,14 +3,16 @@
 #include "MenuPanels_ConstructZeroFields_10226550.h"
 #include "KaListBox_ctor_102217c0.h"
 
-void MenuPanels_ConstructZeroFields(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void MenuPanels_ConstructZeroFields(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KaListBox_ctor(param_1, in_eax, param_1, in_edx, 0u, &pnx_callee_eax), 0u);
+    (KaListBox_ctor(param_1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033c180u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));

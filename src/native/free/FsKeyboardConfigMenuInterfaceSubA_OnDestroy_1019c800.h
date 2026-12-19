@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t FsKeyboardConfigMenuInterfaceSubA_OnDestroy(unsigned char *self, uint32_t field8, uint32_t stack_byte, uint32_t in_edx, uint32_t *out_edx);
+uint32_t FsKeyboardConfigMenuInterfaceSubA_OnDestroy(unsigned char *self, uint32_t field8, uint32_t stack_byte, uint32_t *out_edx);

@@ -3,7 +3,7 @@
 #include "YkWndGuildMain_OnDrawCalc_101ed6d0.h"
 #include "gcZoneActIndex_100fc2e0.h"
 
-void YkWndGuildMain_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndGuildMain_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -22,7 +22,7 @@ double d3;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
     t1 = (gcZoneActIndex(&pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint16_t)t1 == 0u)
     {
         eax = t1;
@@ -46,7 +46,7 @@ double d3;
             t6 = xi_ld32(self + (0));
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (24))))((uint32_t)(uintptr_t)(self), 6u, 0u));
-            t8 = machine_edx;
+            t8 = (*out_edx);
             eax = t7;
             edx = t8;
         }

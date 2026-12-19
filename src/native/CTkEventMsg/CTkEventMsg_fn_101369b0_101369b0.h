@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkEventMsg_fn_101369b0(uint32_t in_eax, uint32_t in_edx);
+void CTkEventMsg_fn_101369b0(uint32_t in_eax, uint32_t *out_edx);

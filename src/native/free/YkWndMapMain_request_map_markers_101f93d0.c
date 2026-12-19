@@ -3,7 +3,7 @@
 #include "YkWndMapMain_request_map_markers_101f93d0.h"
 #include "send_0x114_map_markers_wrapper_10099680.h"
 
-void YkWndMapMain_request_map_markers(uint32_t *param_1, uint32_t in_edx)
+void YkWndMapMain_request_map_markers(uint32_t *param_1, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

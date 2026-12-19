@@ -3,7 +3,7 @@
 #include "YmCamera_fn_10071980_10071980.h"
 #include "fn_103134c6_103134c6.h"
 
-void YmCamera_fn_10071980(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void YmCamera_fn_10071980(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +14,7 @@ void YmCamera_fn_10071980(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uin
     if (((XI_GLOBAL(uint32_t, 0x109f81a4u)) & 1) == 0) {
         XI_GLOBAL(uint32_t, 0x109f81a4u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x109f81a4u)) | 1);
 ;
-        fn_103134c6(268900784u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+        fn_103134c6(268900784u, (*out_eax), (*out_edx), (*out_eax), (*out_ecx), &pnx_callee_ecx, &pnx_callee_edx);
       }
       *out_eax = (uint32_t)(0x109f81c0u); return;
 /* COW_LIFTED END */

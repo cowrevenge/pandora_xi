@@ -14,7 +14,7 @@
 #include "gcFriendSearch_inner_step_d_100e7140.h"
 #include "gcFriendValidCheck_100e75f0.h"
 
-uint32_t gcFriendSearch(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcFriendSearch(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -83,8 +83,8 @@ L_100e739f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
     t2 = gcFriendValidCheck(t1);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
         ecx = t3;
@@ -98,8 +98,8 @@ L_100e739f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t5 = (gcFriendRealCheck(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
         ecx = t6;
@@ -112,8 +112,8 @@ L_100e739f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t8 = (gcFriendActiveCheck(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((uint8_t)t8 == 0u)
     {
         ecx = t9;
@@ -126,8 +126,8 @@ L_100e739f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t11 = (gcFriendActiveCharContentsCheckFfxi(edi, &pnx_callee_eax), 0u);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         ecx = t12;
@@ -140,9 +140,9 @@ L_100e739f: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t14 = (gcFriendFfxiCharValidCheck(edi, eax, &pnx_callee_eax), 0u);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t14 = (gcFriendFfxiCharValidCheck(edi, &pnx_callee_eax), 0u);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if ((uint8_t)t14 == 0u)
     {
         ecx = t15;
@@ -162,8 +162,8 @@ L_100e739f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t17 = gcFriendFfxiCharPublicCheck(edi);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     if ((uint8_t)t17 == 0u)
     {
         ecx = t18;
@@ -185,8 +185,8 @@ L_100e739f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t20 = (gcFriendSearch_inner_step_b(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
-    t21 = in_ecx;
-    t22 = machine_edx;
+    t21 = (*out_ecx);
+    t22 = (*out_edx);
     if (t20 != 0u)
     {
         ecx = t21;
@@ -202,8 +202,8 @@ L_100e7449: ;
     *out_edx = esi + 0x1c8u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t23 = (gcFriendSearch_inner_step_a(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
-    t24 = in_ecx;
-    t25 = machine_edx;
+    t24 = (*out_ecx);
+    t25 = (*out_edx);
     if (t23 != 0u)
     {
         ecx = t24;
@@ -219,8 +219,8 @@ L_100e7466: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t26 = (gcFriendSearch_inner_step(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), XI_CAST(uint32_t *, esi + 0x2c8u), &pnx_callee_eax), 0u);
-    t27 = in_ecx;
-    t28 = machine_edx;
+    t27 = (*out_ecx);
+    t28 = (*out_edx);
     if (t26 != 0u)
     {
         ecx = t27;
@@ -242,8 +242,8 @@ L_100e7490: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t29 = (gcFriendSearch_inner_step_c(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
-    t30 = in_ecx;
-    t31 = machine_edx;
+    t30 = (*out_ecx);
+    t31 = (*out_edx);
     if (t29 != 0u)
     {
         ecx = t30;
@@ -259,8 +259,8 @@ L_100e74b3: ;
     *out_edx = esi + 0x1c8u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t32 = (gcFriendSearch_inner_step_d(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
-    t33 = in_ecx;
-    t34 = machine_edx;
+    t33 = (*out_ecx);
+    t34 = (*out_edx);
     if (t32 != 0u)
     {
         ecx = t33;
@@ -276,9 +276,9 @@ L_100e74cc: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    t35 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, ecx), 0u);
-    t36 = in_ecx;
-    t37 = machine_edx;
+    t35 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t36 = (*out_ecx);
+    t37 = (*out_edx);
     if (t35 != 0u)
     {
         ecx = t36;
@@ -312,9 +312,9 @@ L_100e74fc: ;
     *out_eax = eax + 0x1c8u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t38 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, ecx), 0u);
-    t39 = in_ecx;
-    t40 = machine_edx;
+    t38 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t39 = (*out_ecx);
+    t40 = (*out_edx);
     if (t38 != 0u)
     {
         ecx = t39;

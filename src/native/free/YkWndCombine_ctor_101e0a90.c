@@ -8,9 +8,8 @@
 #include "menu_tskill2_fn_101e0700_101e0700.h"
 #include "menu_tskill2_fn_101e15f0_101e15f0.h"
 
-uint32_t YkWndCombine_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndCombine_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -69,9 +68,9 @@ L_101e0ac8: ;
     if ((XI_GLOBAL(uint32_t, 0x106634b0u)) == 0u)
     {
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t1 = Allocator_Generic(0x80u, in_eax, edx, &pnx_callee_edx);
-        t2 = in_ecx;
-        t3 = in_edx;
+        t1 = Allocator_Generic(0x80u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (t1 == 0u)
         {
             eax = t1;
@@ -89,8 +88,8 @@ L_101e0ac8: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
             t4 = (NetCellFont_ClearWords(XI_CAST(uint32_t *, edi + 4u)), 0u);
-            t5 = in_ecx;
-            t6 = in_edx;
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             xi_st16(XI_PTR(unsigned char *, edi) + (14), (uint16_t)(0xffffu));
             xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(0u));
             xi_st8(XI_PTR(unsigned char *, edi) + (12), (uint8_t)(1u));
@@ -105,9 +104,9 @@ L_101e0ac8: ;
     if ((XI_GLOBAL(uint32_t, 0x106634b4u)) == 0u)
     {
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t7 = Allocator_Generic(0x50u, in_eax, edx, &pnx_callee_edx);
-        t8 = in_ecx;
-        t9 = in_edx;
+        t7 = Allocator_Generic(0x50u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         if (t7 == 0u)
         {
             eax = t7;
@@ -125,8 +124,8 @@ L_101e0ac8: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
             t10 = (NetCellFont_ClearWords(XI_CAST(uint32_t *, edi + 4u)), 0u);
-            t11 = in_ecx;
-            t12 = in_edx;
+            t11 = (*out_ecx);
+            t12 = (*out_edx);
             xi_st16(XI_PTR(unsigned char *, edi) + (14), (uint16_t)(0xffffu));
             xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(0u));
             xi_st8(XI_PTR(unsigned char *, edi) + (12), (uint8_t)(1u));
@@ -141,8 +140,8 @@ L_101e0ac8: ;
     if ((XI_GLOBAL(uint32_t, 0x106634d0u)) == 0u)
     {
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t13 = Allocator_Generic(8u, in_eax, edx, &pnx_callee_edx);
-        t14 = in_edx;
+        t13 = Allocator_Generic(8u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t14 = (*out_edx);
         if (t13 == 0u)
         {
             eax = t13;
@@ -163,11 +162,11 @@ L_101e0ac8: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t15 = (uint32_t)(uintptr_t)((menu_tskill2_fn_101e06c0((uint32_t)(uintptr_t)(self)), 0u));
-    t16 = in_edx;
+    t16 = (*out_edx);
     *out_edx = t16;
     t17 = (uint32_t)(uintptr_t)((menu_tskill2_fn_101e0700((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
-    t18 = in_ecx;
-    t19 = in_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x106634b8u)) != 0u)
     {
         eax = t17;
@@ -177,8 +176,8 @@ L_101e0ac8: ;
     ecx = t18;
     edx = t19;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t20 = Allocator_Generic(0x16cu, in_eax, edx, &pnx_callee_edx);
-    t21 = in_edx;
+    t20 = Allocator_Generic(0x16cu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t21 = (*out_edx);
     if (t20 == 0u)
     {
         eax = t20;
@@ -191,7 +190,7 @@ L_101e0ac8: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t22 = (Yk_ClearEntries(eax), 0u);
-    t23 = in_edx;
+    t23 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x106634b8u) = (uint32_t)(t22);
 ;
     (menu_tskill2_fn_101e15f0((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);

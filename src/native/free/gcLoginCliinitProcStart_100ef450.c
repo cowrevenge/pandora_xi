@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCliinitProcStart_100ef450.h"
 #include "gcLoginCliinitProcStart_shared_step_10103970.h"
+#include "gcLoginCliinitProc_begin_zone_100f9a30.h"
 
-uint32_t gcLoginCliinitProcStart(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t gcLoginCliinitProcStart(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,15 +29,15 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100ef4a0u: eax = in_eax; edx = in_edx; goto E_100ef4a0;
-    case 0x100ef4a4u: eax = in_eax; edx = in_edx; goto E_100ef4a4;
+    case 0x100ef4a0u: eax = (*out_eax); edx = (*out_edx); goto E_100ef4a0;
+    case 0x100ef4a4u: eax = (*out_eax); edx = (*out_edx); goto E_100ef4a4;
     default: break;
     }
 E_100ef450:
     t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af4u))) + (12));
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (280));
     *out_eax = t2;
-    t3 = gcLoginCliinitProcStart_shared_step(in_eax);
+    t3 = gcLoginCliinitProcStart_shared_step((*out_eax));
     t4 = (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb8u;
     t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (180));
     t6 = (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x64u;
@@ -44,8 +47,8 @@ E_100ef450:
     t10 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104df770u)) + (0));
     *out_eax = t10;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f9a30u)(t10, t9, t8, t7, t6, t5, t4, t3);
-    t12 = in_edx;
+    t11 = gcLoginCliinitProc_begin_zone(0u, XI_CAST(unsigned char *, t9), t8, t10, t9, t8, t7, t6, t5, t4, t3, in_df, in_ebp, in_ebx, in_edi, t9, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = (*out_edx);
     if ((uint8_t)t11 == 1u)
     {
         edx = t12;

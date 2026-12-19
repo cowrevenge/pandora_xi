@@ -3,7 +3,7 @@
 #include "CD3DXRenderToEnvMap_Release_102ea096.h"
 #include "CD3DXRenderToEnvMap_scalar_deleting_dtor_102da79f.h"
 
-uint32_t CD3DXRenderToEnvMap_Release(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CD3DXRenderToEnvMap_Release(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ uint32_t eax;
         esi = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         CD3DXRenderToEnvMap_scalar_deleting_dtor(XI_CAST(unsigned char *, arg1), eax, arg1, esi, eax);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         edx = t3;
     }
     *out_edx = edx;

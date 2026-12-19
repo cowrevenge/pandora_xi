@@ -5,11 +5,10 @@
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void CIwYesNoMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CIwYesNoMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,10 +40,10 @@ uint32_t eax;
     *out_edx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = (CTkMenuCtrlData_CenteringWindow(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0u, 0u), 0u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 3u, eax, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t6 = in_edx;
+    t5 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 3u, eax, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t6 = (*out_edx);
     t7 = xi_ld8(self + (42464));
     xi_st8(self + (42465), (uint8_t)(0u));
     if ((uint8_t)t7 != 1u)
@@ -59,8 +58,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t8 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, edx, edx, &pnx_callee_edx), 0u);
-        t9 = in_edx;
+        t8 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
         xi_st8(self + (42465), (uint8_t)(1u));
         eax = t8;
         edx = t9;
@@ -70,14 +69,14 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t10 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, 0u, edx, edx, &pnx_callee_edx), 0u);
-        t11 = in_edx;
+        t10 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (*out_edx);
         *out_edx = t11;
-        t12 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 2u, 0u, edx, edx, &pnx_callee_edx), 0u);
-        t13 = in_edx;
+        t12 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 2u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (*out_edx);
         *out_edx = t13;
-        t14 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, edx, edx, &pnx_callee_edx), 0u);
-        t15 = in_edx;
+        t14 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t15 = (*out_edx);
         eax = t14;
         edx = t15;
     }

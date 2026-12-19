@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkMyroom_locate_furniture_by_slot_inner_step(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_eax);
+void YkMyroom_locate_furniture_by_slot_inner_step(uint32_t param_1, uint32_t param_2, uint32_t *out_eax);

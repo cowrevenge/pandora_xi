@@ -4,9 +4,8 @@
 #include "Env_GetAmbientColorPtr_10186fa0.h"
 #include "GammaRamp_GetChannelSamples_10017100.h"
 
-void KO_MapLocation_setup_ambient_float(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+void KO_MapLocation_setup_ambient_float(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -30,22 +29,22 @@ double d10;
 ;
     switch (pnx_entry)
     {
-    case 0x10188fabu: eax = in_eax; goto E_10188fab;
-    case 0x10188fc5u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_10188fc5;
-    case 0x10188fccu: eax = in_eax; goto E_10188fcc;
-    case 0x10188ff1u: self = XI_CAST(unsigned char *, in_ecx); goto E_10188ff1;
-    case 0x10188ff6u: eax = in_eax; goto E_10188ff6;
-    case 0x10189017u: eax = in_eax; loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10189017;
-    case 0x1018902cu: eax = in_eax; loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1018902c;
-    case 0x10189041u: eax = in_eax; loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10189041;
-    case 0x10189052u: eax = in_eax; loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10189052;
-    case 0x10189073u: eax = in_eax; goto E_10189073;
-    case 0x101890a6u: eax = in_eax; loc_1c_f = xi_ldf32(pnx_sp0 + (-28)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890a6;
-    case 0x101890aeu: eax = in_eax; loc_1c_f = xi_ldf32(pnx_sp0 + (-28)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890ae;
-    case 0x101890c1u: eax = in_eax; loc_1c_f = xi_ldf32(pnx_sp0 + (-28)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890c1;
-    case 0x101890c9u: eax = in_eax; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890c9;
-    case 0x101890d8u: eax = in_eax; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890d8;
-    case 0x101890e0u: eax = in_eax; loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890e0;
+    case 0x10188fabu: eax = (*out_eax); goto E_10188fab;
+    case 0x10188fc5u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_10188fc5;
+    case 0x10188fccu: eax = (*out_eax); goto E_10188fcc;
+    case 0x10188ff1u: self = XI_CAST(unsigned char *, (*out_ecx)); goto E_10188ff1;
+    case 0x10188ff6u: eax = (*out_eax); goto E_10188ff6;
+    case 0x10189017u: eax = (*out_eax); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10189017;
+    case 0x1018902cu: eax = (*out_eax); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_1018902c;
+    case 0x10189041u: eax = (*out_eax); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10189041;
+    case 0x10189052u: eax = (*out_eax); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10189052;
+    case 0x10189073u: eax = (*out_eax); goto E_10189073;
+    case 0x101890a6u: eax = (*out_eax); loc_1c_f = xi_ldf32(pnx_sp0 + (-28)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890a6;
+    case 0x101890aeu: eax = (*out_eax); loc_1c_f = xi_ldf32(pnx_sp0 + (-28)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890ae;
+    case 0x101890c1u: eax = (*out_eax); loc_1c_f = xi_ldf32(pnx_sp0 + (-28)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890c1;
+    case 0x101890c9u: eax = (*out_eax); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890c9;
+    case 0x101890d8u: eax = (*out_eax); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890d8;
+    case 0x101890e0u: eax = (*out_eax); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18_f = xi_ldf32(pnx_sp0 + (-24)); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_101890e0;
     default: break;
     }
 E_10188fa0:
@@ -69,7 +68,7 @@ L_10188ff1: ;
 E_10188ff1:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u);
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-32)));
-    t1 = (uint32_t)(uintptr_t)((Env_GetAmbientColorPtr((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((Env_GetAmbientColorPtr((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
     eax = t1;
 E_10188ff6:
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));

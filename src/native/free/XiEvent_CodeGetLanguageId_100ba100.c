@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ba100.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeGetLanguageId_100ba100.h"
+#include "XiEvent_setwork_100af310.h"
 
 void XiEvent_CodeGetLanguageId(unsigned char *self, uint32_t in_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,22 +33,22 @@ L_100ba122: ;
     eax = eax - 1u;
     if (eax == 1u) goto L_100ba143;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1u, 1u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 L_100ba143: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1u, 4u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 L_100ba15c: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1u, 3u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 L_100ba175: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1u, 2u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 }

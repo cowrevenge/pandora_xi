@@ -3,7 +3,7 @@
 #include "sqmoFrameChannel_GetFramePtr_102943d0.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqmoFrameChannel_GetFramePtr(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void sqmoFrameChannel_GetFramePtr(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,8 +13,8 @@ void sqmoFrameChannel_GetFramePtr(uint32_t *param_1, uint32_t param_2, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((param_2 < 0) || (((int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 36u))) <= (int32_t)(param_2)))) {
-        sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
-        sq_debug_printf(0x103bb414u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272316316u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103bb414u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(0); return;
       }
       *out_eax = (uint32_t)(uintptr_t)((uint32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 44u)) + (int32_t)(*(uint32_t *)((char *)(param_1) + 28u)) * param_2 * 4)); return;

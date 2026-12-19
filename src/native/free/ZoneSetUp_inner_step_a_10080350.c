@@ -3,14 +3,14 @@
 #include "ZoneSetUp_inner_step_a_10080350.h"
 #include "ZoneSetUp_inner_step_a_inner_step_100e8b40.h"
 
-void ZoneSetUp_inner_step_a(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void ZoneSetUp_inner_step_a(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ZoneSetUp_inner_step_a_inner_step(268960624u, 268960656u, 268961136u, 0u, &pnx_callee_eax), 0u);
+    (ZoneSetUp_inner_step_a_inner_step(268960624u, 268960656u, 268961136u, in_eax, &pnx_callee_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

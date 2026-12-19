@@ -4,7 +4,7 @@
 #include "FsMenuDrawInit_step_gcConfFlagGet_101ab030.h"
 #include "FsMenuDrawInit_step_gcConfFlagGet_a_101aafe0.h"
 
-void FsMenuDrawInit(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsMenuDrawInit(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,10 +14,10 @@ void FsMenuDrawInit(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_
 
     if (param_1 == 0x14) {
         if (param_2 == 0) {
-          (FsMenuDrawInit_step_gcConfFlagGet(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (FsMenuDrawInit_step_gcConfFlagGet(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
           *out_eax = (uint32_t)(1); return;
         }
-        (FsMenuDrawInit_step_gcConfFlagGet_a(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (FsMenuDrawInit_step_gcConfFlagGet_a(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

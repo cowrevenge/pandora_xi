@@ -4,7 +4,7 @@
 #include "Font_QueueText_100384b0.h"
 #include "free_snprintf_10313507_10313507.h"
 
-uint32_t KzSk2_debug_print_header(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KzSk2_debug_print_header(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[1152];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ double d3;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (-1084), xi_ld32(pnx_sp0 + (-1024)));
     free_snprintf_10313507((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0x400u, 0x1035108cu, t1, in_edi, in_esi);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-1052), (uint32_t)(0u));
     d3 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) + (double)(XI_GLOBAL(float, 0x1032a1acu)));
     arg_0x8 = xi_as_u32((float)((float)d3));
@@ -49,8 +49,8 @@ double d3;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1048), xi_ld32(pnx_sp0 + (-1056)));
     free_snprintf_10313507((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0x400u, 0x103516c0u, t5, (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), arg1);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-1036), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(t6));
     d8 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 + (double)(XI_GLOBAL(float, 0x1032a1acu)));
@@ -60,7 +60,7 @@ double d3;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (1056), xi_ld32(pnx_sp0 + (-1032)));
     t9 = (Font_QueueText((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), arg1, cow_f2bits(d8), 0u, 0u), 0u);
-    t10 = in_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return t9;
     return 0u;

@@ -8,10 +8,8 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "menu_miss00_fn_1022b260_1022b260.h"
 
-void KaMenuMagicInit(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KaMenuMagicInit(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -49,9 +47,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = Allocator_Generic(0x14u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = Allocator_Generic(0x14u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -69,8 +67,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t4 = (NetCellFont_ClearWords(XI_CAST(uint32_t *, esi + 4u)), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (14), (uint16_t)(0xffffu));
         xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
         xi_st8(XI_PTR(unsigned char *, esi) + (12), (uint8_t)(1u));
@@ -83,9 +81,9 @@ uint32_t eax;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t7 = Allocator_Generic(0x14u, in_eax, edx, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = Allocator_Generic(0x14u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 == 0u)
     {
         eax = t7;
@@ -103,8 +101,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t10 = (NetCellFont_ClearWords(XI_CAST(uint32_t *, esi + 4u)), 0u);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (14), (uint16_t)(0xffffu));
         xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
         xi_st8(XI_PTR(unsigned char *, esi) + (12), (uint8_t)(1u));
@@ -117,9 +115,9 @@ uint32_t eax;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t13 = Allocator_Generic(0xc4u, in_eax, edx, &pnx_callee_edx);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t13 = Allocator_Generic(0xc4u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     if (t13 == 0u)
     {
         eax = t13;
@@ -135,9 +133,9 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t16 = (KaMenuMagicSel_ctor(eax, eax, edx, &pnx_callee_eax), 0u);
-        t17 = in_ecx;
-        t18 = machine_edx;
+        t16 = (KaMenuMagicSel_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667a70u) = (uint32_t)(t16);
 ;
         eax = t16;
@@ -146,9 +144,9 @@ uint32_t eax;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t19 = Allocator_Generic(0x884u, in_eax, edx, &pnx_callee_edx);
-    t20 = in_ecx;
-    t21 = machine_edx;
+    t19 = Allocator_Generic(0x884u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t20 = (*out_ecx);
+    t21 = (*out_edx);
     if (t19 == 0u)
     {
         eax = t19;
@@ -164,9 +162,9 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t22 = KaMagicData_ctor(XI_CAST(unsigned char *, eax), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t23 = in_ecx;
-        t24 = machine_edx;
+        t22 = KaMagicData_ctor(XI_CAST(unsigned char *, eax), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t23 = (*out_ecx);
+        t24 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667a7cu) = (uint32_t)(t22);
 ;
         eax = t22;
@@ -175,9 +173,9 @@ uint32_t eax;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t25 = Allocator_Generic(0x38u, in_eax, edx, &pnx_callee_edx);
-    t26 = in_ecx;
-    t27 = machine_edx;
+    t25 = Allocator_Generic(0x38u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t26 = (*out_ecx);
+    t27 = (*out_edx);
     if (t25 == 0u)
     {
         eax = t25;
@@ -190,9 +188,9 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t28 = KaMagicIndex_ctor(XI_CAST(unsigned char *, eax), eax, eax, edx, edx, &pnx_callee_edx);
-    t29 = in_ecx;
-    t30 = machine_edx;
+    t28 = KaMagicIndex_ctor(XI_CAST(unsigned char *, eax), eax, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t29 = (*out_ecx);
+    t30 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10667a80u) = (uint32_t)(t28);
 ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));

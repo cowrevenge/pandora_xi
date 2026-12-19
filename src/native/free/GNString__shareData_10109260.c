@@ -3,7 +3,7 @@
 #include "GNString__shareData_10109260.h"
 #include "GNString_set__rec_const_10109100.h"
 
-uint32_t GNString__shareData(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t GNString__shareData(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,12 +42,12 @@ uint32_t eax;
                     *out_edx = in_edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
                     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(t1);
-                    t3 = in_ecx;
-                    t4 = machine_edx;
+                    t3 = (*out_ecx);
+                    t4 = (*out_edx);
                     *out_edx = t4;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
                     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(edi);
-                    t6 = machine_edx;
+                    t6 = (*out_edx);
                     eax = t5;
                     edx = t6;
                 }

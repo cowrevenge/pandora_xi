@@ -1,18 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102015d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndNetStat_fn_102015d0_102015d0.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "YkNetData_Draw_10201340.h"
 #include "YkWndNetStat_OnDrawPrimitive_10201180.h"
 
-void YkWndNetStat_fn_102015d0(struct YkWndNetStat *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndNetStat_fn_102015d0(struct YkWndNetStat *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -39,8 +41,8 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
-    t2 = machine_edx;
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((self->field_0x14) == 0u)
     {
         edx = t2;
@@ -61,8 +63,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = (YkNetData_Draw(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u), t4, t3, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), in_edi, edx, in_esi, in_ebp, in_ebx, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t6 = machine_edx;
+    t5 = (YkNetData_Draw(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u), t4, t3, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_1020161c: ;
@@ -73,8 +75,8 @@ L_1020161c: ;
     *out_eax = t7;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t9 = (YkWndNetStat_OnDrawPrimitive(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu), t8, t7, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu), 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t10 = machine_edx;
+    t9 = (YkWndNetStat_OnDrawPrimitive(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu), t8, t7, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
 L_1020162e: ;

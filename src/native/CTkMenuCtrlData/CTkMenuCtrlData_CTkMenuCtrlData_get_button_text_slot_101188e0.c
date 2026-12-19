@@ -3,7 +3,7 @@
 #include "CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot_101188e0.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.h"
 
-void CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +12,7 @@ void CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot(uint32_t param_1, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, in_ecx), in_eax, param_1, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    iVar1 = CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(XI_CAST(struct CTkMenuCtrlData *, (*out_ecx)), (*out_eax), param_1, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }

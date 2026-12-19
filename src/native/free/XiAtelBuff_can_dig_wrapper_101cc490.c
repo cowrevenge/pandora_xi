@@ -3,7 +3,7 @@
 #include "XiAtelBuff_can_dig_wrapper_101cc490.h"
 #include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
 
-uint32_t XiAtelBuff_can_dig_wrapper(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t XiAtelBuff_can_dig_wrapper(uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -28,7 +28,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = (XiAtelBuff_XiAtelBuff_can_dig(ecx, eax, ecx, 0u, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return (t1 & 0xffffff00u) | (uint8_t)t1 == 1u;
 L_101cc4b4: ;

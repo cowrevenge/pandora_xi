@@ -5,10 +5,9 @@
 #include "YkWndMapMain_set_actor_marker_101f8fb0.h"
 #include "gcTrackingPosGet_100f94d0.h"
 
-void YkWndMapMain_SetPlayer(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndMapMain_SetPlayer(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,8 +45,8 @@ uint32_t eax;
         ebx = (in_ebx & 0xffffff00u) | arg_0x4;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         xi_st16(self + (1652), (uint16_t)(0x9fu));
         xi_st8(self + (1654), (uint8_t)(2u));
         if (t1 == 0u)
@@ -63,7 +62,7 @@ uint32_t eax;
             t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
             t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (448))))(eax);
-            t5 = machine_edx;
+            t5 = (*out_edx);
             t6 = xi_ld32(XI_PTR(unsigned char *, t4) + (4));
             xi_st32(self + (1672), (uint32_t)(t6));
             eax = t6;
@@ -71,7 +70,7 @@ uint32_t eax;
         }
         t7 = xi_ld32(self + (252));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        (YkWndMapMain_set_actor_marker(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (YkWndMapMain_set_actor_marker(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (uint32_t)(int16_t)xi_ld16(self + (1658)) - (uint32_t)(int16_t)xi_ld16(self + (28));
         t9 = xi_ld16(self + (30));
         t10 = xi_ld16(self + (1658));

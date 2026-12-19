@@ -4,7 +4,7 @@
 #include "DmsgText_FindFirstTypeByte_102581f0.h"
 #include "XiString_c_str_1018d470.h"
 
-void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,8 +13,8 @@ void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uint32_t in_ecx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (XiString_c_str(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
-      DmsgText_FindFirstTypeByte(uVar1, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    uVar1 = (XiString_c_str(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
+      DmsgText_FindFirstTypeByte(uVar1, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -3,13 +3,13 @@
 #include "sound_command_set_bgm_volume_1024b8d0.h"
 #include "sound_command_set_bgm_volume_inner_step_1024b460.h"
 
-void sound_command_set_bgm_volume(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sound_command_set_bgm_volume(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (sound_command_set_bgm_volume_inner_step(in_eax, in_edx, in_ecx), 0u);
+    (sound_command_set_bgm_volume_inner_step(in_eax, (*out_edx), (*out_ecx)), 0u);
       return;
 /* COW_LIFTED END */
 }

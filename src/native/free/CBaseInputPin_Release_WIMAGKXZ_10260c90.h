@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBaseInputPin_Release_WIMAGKXZ(uint32_t eax, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf);
+void CBaseInputPin_Release_WIMAGKXZ(uint32_t eax, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf);

@@ -4,10 +4,9 @@
 #include "List_GetTail_1002c7c0.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-uint32_t XiSkeletonActor_XiSkeletonActor_release_last_resource_ref(struct XiSkeletonActor *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t XiSkeletonActor_XiSkeletonActor_release_last_resource_ref(struct XiSkeletonActor *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -27,7 +26,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-8)));
     t1 = (List_GetTail((uint32_t)(uintptr_t)((self->mod_resf)), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -50,8 +49,8 @@ L_100d13c7: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), edx, edx, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
         eax = t5;

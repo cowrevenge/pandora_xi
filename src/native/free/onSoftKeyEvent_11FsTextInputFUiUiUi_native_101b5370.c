@@ -3,7 +3,7 @@
 #include "onSoftKeyEvent_11FsTextInputFUiUiUi_native_101b5370.h"
 #include "TextInputFiles_Nop_101908d0.h"
 
-void onSoftKeyEvent_11FsTextInputFUiUiUi_native(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void onSoftKeyEvent_11FsTextInputFUiUiUi_native(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ L_101b538a: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (TextInputFiles_Nop(), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 L_101b5395: ;

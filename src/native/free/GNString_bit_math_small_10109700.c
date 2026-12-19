@@ -7,6 +7,7 @@ uint32_t GNString_bit_math_small(unsigned char *self, uint32_t in_cf, uint32_t i
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -22,11 +23,11 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     arg_0x4 = (uint32_t)(t1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(GNString_do_tolower_b(0u, XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), in_cf, t1, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    return (uint32_t)(uintptr_t)(GNString_do_tolower_b(0u, XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), in_cf, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
 L_1010971b: ;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(GNString_do_tolower_b(0u, XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), in_cf, 0u, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    return (uint32_t)(uintptr_t)(GNString_do_tolower_b(0u, XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), in_cf, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
 L_10109726: ;
     return 0u;
     return eax;

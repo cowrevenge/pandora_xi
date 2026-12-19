@@ -5,6 +5,8 @@
 
 uint32_t sqParserProcessFile_step_sqScript_TokenEquals(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +28,7 @@ L_102b059f: ;
     *out_ebx = (in_ebx & 0xffffff00u) | (uint8_t)arg4;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, t1), arg2, t1, 0u, t1, edx, edx, arg2);
+    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, t1), arg2, t1, 0u, edx, arg2, &pnx_callee_ecx, &pnx_callee_edx);
     if (t3 != 0u) goto L_102b05c0;
     eax = t3;
     if ((uint8_t)arg4 == 0u) goto L_102b05d4;

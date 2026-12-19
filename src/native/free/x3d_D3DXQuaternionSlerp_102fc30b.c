@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102fc30b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "x3d_D3DXQuaternionSlerp_102fc30b.h"
+#include "a_atan2_10309f00.h"
+#include "a_sin_1030a700.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXQuaternionSlerp(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void x3d_D3DXQuaternionSlerp(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
@@ -25,8 +29,8 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x102fc37au: eax = machine_eax; in_ebx = machine_ebx; in_esi = machine_esi; goto E_102fc37a;
-    case 0x102fc3f6u: eax = machine_eax; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc3f6;
+    case 0x102fc37au: eax = (*out_eax); in_ebx = machine_ebx; in_esi = machine_esi; goto E_102fc37a;
+    case 0x102fc3f6u: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_102fc3f6;
     default: break;
     }
 E_102fc30b:
@@ -74,17 +78,17 @@ E_102fc37a:
         *out_ecx = arg2;
         *out_edx = arg3;
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-24)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x10309f00u)();
-        t2 = in_ecx;
-        t3 = in_edx;
+        t1 = a_atan2(eax);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         { /* movd mm1, dword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (16)); pnx_mm[1] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
         { /* movd dword ptr [esp + 8], mm0 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-16)); xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)((uint32_t)((uint32_t)pnx_mm[0]))); }
         { /* pfmul mm0, mm1 */ pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_mm[1]); }
         *out_ecx = t2;
         *out_edx = t3;
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
-        t5 = in_ecx;
-        t6 = in_edx;
+        t4 = (a_sin(XI_CAST(unsigned char *, in_ecx), eax, 0u, &pnx_callee_ebx, &pnx_callee_esi), 0u);
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         t7 = machine_ebx;
         t8 = machine_esi;
         { /* movd dword ptr [esp + 0x28], mm0 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (16)); xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)((uint32_t)((uint32_t)pnx_mm[0]))); }
@@ -93,7 +97,7 @@ E_102fc37a:
         { /* pfmul mm0, mm1 */ pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_mm[1]); }
         *out_ebx = t7;
         *out_esi = t8;
-        ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
+        (a_sin(XI_CAST(unsigned char *, in_ecx), eax, 0u, &pnx_callee_ebx, &pnx_callee_esi), 0u);
         { /* movd mm4, dword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (16)); pnx_mm[4] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
         { /* movd mm1, dword ptr [esp + 4] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-20)); pnx_mm[1] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
         { /* movd mm7, dword ptr [esp + 0xc] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-12)); pnx_mm[7] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }

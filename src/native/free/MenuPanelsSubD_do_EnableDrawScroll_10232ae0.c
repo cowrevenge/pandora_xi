@@ -4,11 +4,11 @@
 #include "KaListBox_EnableDrawButton_10221cb0.h"
 #include "KaListBox_EnableDrawScroll_10221c60.h"
 #include "MenuPanelsSubD_test_global_indirect_10232760.h"
+#include "recv_do_gcZoneSendQueSearch_10098fe0.h"
 
-void MenuPanelsSubD_do_EnableDrawScroll(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void MenuPanelsSubD_do_EnableDrawScroll(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,9 +36,9 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = (MenuPanelsSubD_test_global_indirect((in_eax & 0xffffff00u) | (uint8_t)arg2, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (MenuPanelsSubD_test_global_indirect(&pnx_callee_eax), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             eax = t1;
@@ -51,8 +51,8 @@ uint32_t eax;
             *out_eax = arg1;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10098fe0u)(2u, arg1);
-            t5 = machine_edx;
+            t4 = recv_do_gcZoneSendQueSearch(XI_CAST(unsigned char *, 2u), arg1, arg1, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t5 = (*out_edx);
             t6 = (XI_GLOBAL(uint32_t, 0x10668ed0u));
             XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0u);
 ;
@@ -71,10 +71,10 @@ uint32_t eax;
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                    t7 = (KaListBox_EnableDrawScroll(XI_CAST(uint32_t *, ecx), eax, ecx, edx), 0u);
-                    t8 = machine_edx;
-                    t9 = KaListBox_EnableDrawButton(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668ed0u))), t8, 0u, t8, 0u, &pnx_callee_edx, &pnx_callee_esi);
-                    t10 = machine_edx;
+                    t7 = (KaListBox_EnableDrawScroll(XI_CAST(uint32_t *, ecx), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t8 = (*out_edx);
+                    t9 = KaListBox_EnableDrawButton(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668ed0u))), t8, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                    t10 = (*out_edx);
                     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668ed0u))) + (100), (uint32_t)(0u));
                     eax = t9;
                     edx = t10;

@@ -4,15 +4,16 @@
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_1027ca10.h"
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step_10285830.h"
 
-void Chn_do_sqmoMotionDispatchByType_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ecx, uint32_t in_edx)
+void Chn_do_sqmoMotionDispatchByType_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(0u, 0u, in_edx, in_ecx, in_ecx, &pnx_callee_edx);
-      (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, param_1), uVar1, param_3, in_ecx, in_edx, 0u), 0u);
+    uVar1 = Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(0u, 0u, (*out_edx), (*out_ecx), &pnx_callee_ecx, &pnx_callee_edx);
+      (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, param_1), uVar1, param_3, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

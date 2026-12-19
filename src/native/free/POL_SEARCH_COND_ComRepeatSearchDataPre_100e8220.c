@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e8220.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "POL_SEARCH_COND_ComRepeatSearchDataPre_100e8220.h"
+#include "pol_viewer_api_slot_4a0_103104a6.h"
+#include "pol_viewer_api_slot_4a4_103104b1.h"
+#include "pol_viewer_api_slot_4ac_103104c7.h"
 
-uint32_t POL_SEARCH_COND_ComRepeatSearchDataPre(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t POL_SEARCH_COND_ComRepeatSearchDataPre(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,12 +34,12 @@ unsigned cf;
 ;
     switch (pnx_entry)
     {
-    case 0x100e8239u: eax = in_eax; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e8239;
-    case 0x100e8245u: eax = in_eax; ecx = in_ecx; edx = in_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e8245;
-    case 0x100e82aau: eax = in_eax; ecx = in_ecx; edx = in_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82aa;
-    case 0x100e82beu: eax = in_eax; ecx = in_ecx; edx = in_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82be;
-    case 0x100e82d2u: eax = in_eax; ecx = in_ecx; edx = in_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82d2;
-    case 0x100e82deu: eax = in_eax; ecx = in_ecx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82de;
+    case 0x100e8239u: eax = (*out_eax); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e8239;
+    case 0x100e8245u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e8245;
+    case 0x100e82aau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82aa;
+    case 0x100e82beu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82be;
+    case 0x100e82d2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82d2;
+    case 0x100e82deu: eax = (*out_eax); ecx = (*out_ecx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_100e82de;
     default: break;
     }
 E_100e8220:
@@ -71,8 +74,8 @@ E_100e8245:
     *out_edx = t5;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-28)));
     ((uint32_t (*)(void))(uintptr_t)0x103104a6u)();
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     ecx = t6;
     edx = t7;
 E_100e82aa:
@@ -84,7 +87,7 @@ E_100e82aa:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
     t9 = ((uint32_t (*)(void))(uintptr_t)0x103104b1u)();
-    t10 = in_edx;
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
 E_100e82be:
@@ -94,7 +97,7 @@ E_100e82be:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-48)));
     ((uint32_t (*)(void))(uintptr_t)0x103104c7u)();
-    t12 = in_edx;
+    t12 = (*out_edx);
     edx = t12;
 E_100e82d2:
     *out_edx = edx;

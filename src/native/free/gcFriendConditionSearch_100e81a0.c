@@ -4,7 +4,7 @@
 #include "NetCellFont_InitEntry_100f1340.h"
 #include "POL_ComIdlePreCreateFunc_100f12c0.h"
 
-uint32_t gcFriendConditionSearch(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcFriendConditionSearch(uint32_t arg1, uint32_t arg2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -36,9 +36,9 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (POL_ComIdlePreCreateFunc(0xbu, 0x100e8220u, 0x100e82f0u, 0x100e8320u, eax, ecx, edx, 0u, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = in_edx;
+    t2 = (POL_ComIdlePreCreateFunc(0xbu, 0x100e8220u, 0x100e82f0u, 0x100e8320u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     t5 = (NetCellFont_InitEntry(t2, 0u, 0u, 0x100e8330u, &pnx_callee_eax), 0u);
     return t5;

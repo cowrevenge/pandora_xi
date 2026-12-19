@@ -4,7 +4,7 @@
 #include "FDtDataSet_FDtDataSet_reset_member_for_FDtHistPathIter_dtor_1010f560.h"
 #include "FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor_inner_step_1010f570.h"
 
-uint32_t FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_ebx, uint32_t arg_0xc, uint32_t *out_ebx)
+uint32_t FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t machine_ebx, uint32_t arg_0xc, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,12 +24,12 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10113a0du: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a0d;
-    case 0x10113a14u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a14;
-    case 0x10113a1bu: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a1b;
-    case 0x10113a22u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a22;
-    case 0x10113a3au: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a3a;
-    case 0x10113a42u: eax = in_eax; ecx = in_ecx; edx = in_edx; ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a42;
+    case 0x10113a0du: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a0d;
+    case 0x10113a14u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a14;
+    case 0x10113a1bu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a1b;
+    case 0x10113a22u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a22;
+    case 0x10113a3au: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a3a;
+    case 0x10113a42u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; in_ebx = xi_ld32(pnx_sp0 + (-24)); *out_ebx = xi_ld32(pnx_sp0 + (-24)); goto E_10113a42;
     default: break;
     }
 E_101139c0:

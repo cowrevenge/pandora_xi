@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bccd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_XiEvent_exec_prog_if_running_100bccd0.h"
+#include "XiEvent_ExecProg_100bc280.h"
 
-void XiEvent_XiEvent_exec_prog_if_running(struct XiEvent *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiEvent_XiEvent_exec_prog_if_running(struct XiEvent *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +28,8 @@ L_100bccda: ;
         *out_eax = eax;
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100bc280u)(t1);
-        t3 = machine_edx;
+        t2 = (XiEvent_ExecProg(XI_PTRP(unsigned char *, self), t1, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }

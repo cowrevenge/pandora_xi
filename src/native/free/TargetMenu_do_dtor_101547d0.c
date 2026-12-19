@@ -4,7 +4,7 @@
 #include "XiString_dtor_1018d250.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t TargetMenu_do_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t TargetMenu_do_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,9 +39,9 @@ L_101547f1: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t1 = (XiString_dtor(esi - 0xcu, eax, edx), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (XiString_dtor(esi - 0xcu, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (edi != 1u)
         {
             eax = t1;
@@ -57,8 +57,8 @@ L_101547f1: ;
     if (arg1 & 1u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        operator_delete((uint32_t)(uintptr_t)(self - 4u), machine_eax);
-        t4 = machine_edx;
+        operator_delete((uint32_t)(uintptr_t)(self - 4u), (*out_eax));
+        t4 = (*out_edx);
         edx = t4;
     }
     *out_edx = edx;
@@ -67,9 +67,9 @@ L_10154815: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t5 = (uint32_t)(uintptr_t)((XiString_dtor((uint32_t)(uintptr_t)(self), eax, edx), 0u));
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)((XiString_dtor((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t7;
@@ -80,8 +80,8 @@ L_10154815: ;
         ecx = t6;
         edx = t7;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        operator_delete((uint32_t)(uintptr_t)(self), machine_eax);
-        t8 = machine_edx;
+        operator_delete((uint32_t)(uintptr_t)(self), (*out_eax));
+        t8 = (*out_edx);
         edx = t8;
     }
     *out_edx = edx;

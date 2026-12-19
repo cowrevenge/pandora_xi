@@ -4,7 +4,7 @@
 #include "FsHistory_dtor_reset_member_helper_101a1460.h"
 #include "operator_delete_10311bf0.h"
 
-void FsHistory_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void FsHistory_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -12,7 +12,7 @@ void FsHistory_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_
 
     (FsHistory_dtor_reset_member_helper(XI_CAST(uint32_t *, param_1)), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, in_eax);
+        operator_delete(in_esi, (*out_eax));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

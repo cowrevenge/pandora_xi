@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CXiOpening_CXiOpening_CXiOpening_Destructor(uint32_t pnx_entry, struct CXiOpening *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi);
+void CXiOpening_CXiOpening_CXiOpening_Destructor(uint32_t pnx_entry, struct CXiOpening *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi);

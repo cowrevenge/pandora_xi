@@ -29,7 +29,7 @@ unsigned af;
     default: break;
     }
 E_1026a230:
-    esi = (uint32_t)(uintptr_t)(self);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edi = arg1;
     ecx = 4u;
     cf = 0u;

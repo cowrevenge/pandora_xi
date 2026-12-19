@@ -3,7 +3,7 @@
 #include "forward_to_credits_store_members_indirect_stub_1019dfe0.h"
 #include "credits_store_members_indirect_1019e030.h"
 
-void forward_to_credits_store_members_indirect_stub(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void forward_to_credits_store_members_indirect_stub(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,7 +12,7 @@ void forward_to_credits_store_members_indirect_stub(uint32_t *param_1, uint32_t 
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10337184u);
 ;
-    pnx_tail_1019e030_1019dfe0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)), (uint32_t)(uintptr_t)(&pnx_callee_eax));
+    pnx_tail_1019e030_1019dfe0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (*out_ecx))), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

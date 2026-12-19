@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031c334.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_sbh_heapmin_1031c334_1031c334.h"
+#include "fn_10314a10_10314a10.h"
 
-uint32_t free_sbh_heapmin_1031c334(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_sbh_heapmin_1031c334(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,16 +44,16 @@ uint32_t cf;
     ;
     switch (pnx_entry)
     {
-    case 0x1031c341u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c341;
-    case 0x1031c35eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c35e;
-    case 0x1031c3a2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3a2;
-    case 0x1031c3abu: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3ab;
-    case 0x1031c3b1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3b1;
-    case 0x1031c3bau: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3ba;
-    case 0x1031c3cbu: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3cb;
-    case 0x1031c3f4u: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3f4;
-    case 0x1031c3fdu: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3fd;
-    case 0x1031c404u: eax = in_eax; ecx = in_ecx; edx = machine_edx; cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c404;
+    case 0x1031c341u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c341;
+    case 0x1031c35eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c35e;
+    case 0x1031c3a2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3a2;
+    case 0x1031c3abu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3ab;
+    case 0x1031c3b1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3b1;
+    case 0x1031c3bau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3ba;
+    case 0x1031c3cbu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3cb;
+    case 0x1031c3f4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3f4;
+    case 0x1031c3fdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c3fd;
+    case 0x1031c404u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); cf = in_cf; pf = in_pf; zf = in_zf; sf = in_sf; of = in_of; goto E_1031c404;
     default: break;
     }
 E_1031c334:
@@ -120,8 +125,8 @@ E_1031c3cb:
                 t17 = (XI_GLOBAL(uint32_t, 0x109f83fcu));
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-                t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)(t16, t15, t14);
-                t19 = machine_edx;
+                t18 = fn_10314a10(0u, t16, t15, t14, in_df, eax, ecx, in_edi, edx, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t19 = (*out_edx);
                 eax = t18;
                 edx = t19;
 E_1031c3f4:

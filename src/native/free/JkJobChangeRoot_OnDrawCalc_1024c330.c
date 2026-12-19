@@ -7,11 +7,9 @@
 #include "StDancer_SetJobLock_102518b0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void JkJobChangeRoot_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void JkJobChangeRoot_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -50,13 +48,13 @@ double d19;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
     t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     xi_fpush(pnx_st, pnx_top, d4);
-    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     t7 = xi_ld32(self + (20)) - t5;
     t8 = xi_ld32(self + (20));
     xi_st32(self + (20), (uint32_t)(t7));
@@ -97,8 +95,8 @@ double d19;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3fu));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-        t11 = CTkInputCtrl_fn_10123a70(0x3fu, 0x30u, 1u, ecx, machine_edx, machine_edx, 0x30u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t12 = machine_edx;
+        t11 = CTkInputCtrl_fn_10123a70(0x3fu, 0x30u, 1u, ecx, (*out_edx), (*out_edx), 0x30u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t12 = (*out_edx);
         if ((uint8_t)t11 != 0u)
         {
             edx = t12;
@@ -130,9 +128,9 @@ double d19;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
         t15 = (XI_GLOBAL(uint32_t, 0x106693fcu));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t16 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, t15), 0u, t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), t14, t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), pnx_st, pnx_top, 0u, &pnx_callee_eax);
-        t17 = in_ecx;
-        t18 = machine_edx;
+        t16 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, t15), 0u, t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         if (t16 != 0u)
         {
             eax = t16;
@@ -149,15 +147,15 @@ double d19;
             d19 = (double)xi_ldf32(pnx_sp0 + (-8));
             xi_fpush(pnx_st, pnx_top, d19);
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t20 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-            t21 = in_ecx;
-            t22 = machine_edx;
+            t20 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+            t21 = (*out_ecx);
+            t22 = (*out_edx);
             d23 = (double)xi_ldf32(pnx_sp0 + (-4));
             xi_st32(self + (44), (uint32_t)(t20));
             *out_edx = t22;
             xi_fpush(pnx_st, pnx_top, d23);
-            t24 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-            t25 = machine_edx;
+            t24 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+            t25 = (*out_edx);
             xi_st32(self + (48), (uint32_t)(t24));
             eax = t24;
             edx = t25;

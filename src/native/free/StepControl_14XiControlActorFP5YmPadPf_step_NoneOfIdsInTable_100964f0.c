@@ -9,7 +9,7 @@
 #include "XiAtelBuff_fn_100956c0_100956c0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable(uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -43,7 +43,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = menu_fulllog_fn_101cc4f0();
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
     {
         eax = t1;
@@ -56,8 +56,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t3 = StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable_inner_step(XI_CAST(unsigned char *, esi), eax);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;
@@ -90,9 +90,9 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (Acter_NoneOfIdsInTable(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = (Acter_NoneOfIdsInTable(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         eax = t6;
@@ -109,8 +109,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t9 = Acter_NoneOfIdsInTable_shared_step(0xeu);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if ((uint8_t)t9 != 0u)
     {
         eax = t9;
@@ -121,7 +121,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t12 = Acter_NoneOfIdsInTable_shared_step(0x279u);
-    t13 = machine_edx;
+    t13 = (*out_edx);
     if ((uint8_t)t12 != 0u)
     {
         eax = t12;
@@ -131,7 +131,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t14 = (XiAtelBuff_fn_100956c0(esi, 0xffu, esi, edx, &pnx_callee_eax), 0u);
-    t15 = machine_edx;
+    t15 = (*out_edx);
     if ((uint8_t)t14 != 0u)
     {
         eax = t14;
@@ -144,7 +144,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t17 = (XiAtelBuff_fn_100956c0(esi, t16, esi, edx, &pnx_callee_eax), 0u);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     if ((uint8_t)t17 != 0u)
     {
         eax = t17;
@@ -158,8 +158,8 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x10578198u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_CAST(uint32_t *, ecx), eax, &pnx_callee_eax), 0u);
-    t20 = machine_edx;
+    t19 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t20 = (*out_edx);
     if ((uint8_t)t19 != 0u)
     {
         eax = t19;

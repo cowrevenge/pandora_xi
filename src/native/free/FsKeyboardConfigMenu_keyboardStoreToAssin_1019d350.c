@@ -4,7 +4,7 @@
 #include "Config_do_mouse_wheel_mode_is_camera_1019d320.h"
 #include "FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step_10123650.h"
 
-void FsKeyboardConfigMenu_keyboardStoreToAssin(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsKeyboardConfigMenu_keyboardStoreToAssin(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -47,8 +47,8 @@ L_1019d36e: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
         t2 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step((uint32_t)(uint8_t)(eax), (uint32_t)(uint8_t)(t1)), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         if ((int32_t)(esi + 1u) < 4)
         {
             eax = t2;
@@ -73,6 +73,6 @@ L_1019d387: ;
     }
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    Config_do_mouse_wheel_mode_is_camera((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx); return;
+    Config_do_mouse_wheel_mode_is_camera((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

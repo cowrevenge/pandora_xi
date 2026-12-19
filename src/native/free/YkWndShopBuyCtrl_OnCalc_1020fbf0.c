@@ -5,11 +5,8 @@
 #include "CTkItemInfo_OpenInfo_1013e410.h"
 #include "gcShopItemList_100f8a80.h"
 
-void YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -31,16 +28,16 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1020fbfau: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020fbfa;
-    case 0x1020fc01u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020fc01;
-    case 0x1020fc13u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020fc13;
-    case 0x1020fc2eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1020fc2e;
-    case 0x1020fc35u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1020fc35;
-    case 0x1020fc49u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1020fc49;
-    case 0x1020fc51u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1020fc51;
-    case 0x1020fc55u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1020fc55;
-    case 0x1020fc59u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1020fc59;
-    case 0x1020fc70u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1020fc70;
+    case 0x1020fbfau: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020fbfa;
+    case 0x1020fc01u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020fc01;
+    case 0x1020fc13u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1020fc13;
+    case 0x1020fc2eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1020fc2e;
+    case 0x1020fc35u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1020fc35;
+    case 0x1020fc49u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1020fc49;
+    case 0x1020fc51u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1020fc51;
+    case 0x1020fc55u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1020fc55;
+    case 0x1020fc59u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1020fc59;
+    case 0x1020fc70u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1020fc70;
     default: break;
     }
 E_1020fbf0:
@@ -78,7 +75,7 @@ E_1020fc13:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-4)));
     t2 = gcShopItemList((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), t1, eax);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_1020fc2e:
@@ -103,8 +100,8 @@ E_1020fc49:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), eax, 0u, eax, ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t5 = machine_edx;
+    t4 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), eax, 0u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_1020fc51:
@@ -131,8 +128,8 @@ E_1020fc59:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
         *out_edx = t6;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t8 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t7, t6, 0u, 0u, 0u, 0u, 0u, 0u, machine_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t9 = machine_edx;
+        t8 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t7, t6, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), esi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
         eax = t8;
         edx = t9;
         loc_4 = xi_ld32(pnx_sp0 + (-4));

@@ -3,9 +3,8 @@
 #include "FDtRecvGmNotice_101132b0.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t FDtRecvGmNotice(uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FDtRecvGmNotice(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -70,9 +69,9 @@ unsigned af;
         *out_ecx = arg3 + 0xcu;
         *out_edx = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        fn_10312090(t2, arg3 + 0xcu, t1, (uint16_t)edx, machine_edx, &pnx_callee_edx);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        fn_10312090(t2, arg3 + 0xcu, t1, (uint16_t)edx, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         t5 = (XI_GLOBAL(uint16_t, 0x104e1716u));
         edi = 0x104e1742u + (XI_GLOBAL(uint16_t, 0x104e1716u));
         eax = 0u;

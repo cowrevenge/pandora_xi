@@ -3,8 +3,9 @@
 #include "Config_LoadAltTable_1019d1c0.h"
 #include "Config_do_mouse_wheel_mode_is_camera_1019d320.h"
 #include "FsConfig_setConfigValue_10193830.h"
+#include "FsKeyboardConfigMenu_keyboardStoreToAssin_1019d350.h"
 
-void Config_LoadAltTable(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void Config_LoadAltTable(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -86,8 +87,8 @@ L_1019d28a: ;
     t1 = xi_ld8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) - 0x21u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (FsConfig_setConfigValue(edi, t1, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (FsConfig_setConfigValue(edi, t1, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t3 = (*out_edx);
     if ((int32_t)(edi + 1u) <= 105)
     {
         eax = t2;
@@ -99,10 +100,10 @@ L_1019d28a: ;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019d350u)(in_edi);
-    t5 = machine_edx;
+    t4 = (uint32_t)(uintptr_t)((FsKeyboardConfigMenu_keyboardStoreToAssin((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t5;
-    Config_do_mouse_wheel_mode_is_camera((uint32_t)(uintptr_t)(self), t4, (uint32_t)(uintptr_t)(self), t5); return;
+    Config_do_mouse_wheel_mode_is_camera((uint32_t)(uintptr_t)(self), t4, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

@@ -7,6 +7,7 @@ void YkWndCombine_do_game_get_member_indirect_b_shared_step_b(unsigned char *sel
     uint32_t dst = 0u;
 uint32_t v = xi_ld32(XI_PTR(unsigned char *, src) + (0));
     xi_st32(self + (0), (uint32_t)(v));
+
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
     uint32_t s = src + 4u;
     for (uint32_t i = 0u; i < 7u; ++i)

@@ -4,9 +4,8 @@
 #include "CMoOtTask_OnMove_shared_step_100555b0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 
-uint32_t CMoOtTask_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoOtTask_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[144];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 104;
@@ -42,11 +41,11 @@ double d10;
 ;
     switch (pnx_entry)
     {
-    case 0x1004204bu: eax = in_eax; ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); x0 = xi_st(pnx_st, pnx_top, 0); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_1004204b;
-    case 0x10042059u: eax = in_eax; ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); x0 = xi_st(pnx_st, pnx_top, 0); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_10042059;
-    case 0x1004206cu: eax = in_eax; ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; goto E_1004206c;
-    case 0x10042187u: eax = in_eax; ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); x0 = xi_st(pnx_st, pnx_top, 0); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_10042187;
-    case 0x10042189u: eax = in_eax; ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_10042189;
+    case 0x1004204bu: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); x0 = xi_st(pnx_st, pnx_top, 0); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_1004204b;
+    case 0x10042059u: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); x0 = xi_st(pnx_st, pnx_top, 0); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_10042059;
+    case 0x1004206cu: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; goto E_1004206c;
+    case 0x10042187u: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); x0 = xi_st(pnx_st, pnx_top, 0); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_10042187;
+    case 0x10042189u: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-32)); *out_esi = xi_ld32(pnx_sp0 + (-32)); goto E_10042189;
     default: break;
     }
 E_10042020:
@@ -115,12 +114,12 @@ E_1004206c:
     t16 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-36)));
     t17 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t16) + (128))))((XI_GLOBAL(uint32_t, 0x1047cf7cu)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 1u, t15, t12, cow_f2bits(d14), cow_f2bits(d13), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    t18 = in_edx;
+    t18 = (*out_edx);
     t19 = xi_ld32(self + (168));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t19));
     *out_edx = t18;
-    (CMoOtTask_OnMove_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self), t19, 0u, t19, &pnx_callee_eax), 0u);
-    t20 = in_edx;
+    (CMoOtTask_OnMove_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self), t19, t19, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (*out_edx);
     t21 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) - 1u;
     t22 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     xi_st32(XI_PTR(unsigned char *, t22) + (2704), (uint32_t)(t21));
@@ -139,7 +138,7 @@ E_10042189:
     t23 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
     t24 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (24))))((uint32_t)(uintptr_t)(self), 1u));
-    t25 = in_edx;
+    t25 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t25;

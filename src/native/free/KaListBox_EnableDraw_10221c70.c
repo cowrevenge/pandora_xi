@@ -19,5 +19,5 @@ uint32_t p = xi_ld32(self + (8));
     *out_eax = p;
     *out_edx = edx_tail;
 
-    KaListBox_EnableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)(self), edx_tail, 0u, edx_tail, 0u, &pnx_callee_edx, &pnx_callee_esi);
+    KaListBox_EnableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)(self), edx_tail, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi);
 }

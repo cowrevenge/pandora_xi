@@ -20,7 +20,7 @@ uint32_t eax;
     xi_st16(XI_PTRP(unsigned char *, self) + (4), (uint16_t)((uint16_t)((uint16_t)arg1 + xi_ld16(XI_PTR(unsigned char *, eax) + (4)))));
     t2 = xi_ld16(XI_PTR(unsigned char *, eax) + (6));
     xi_st16(self + (6), (uint16_t)((uint16_t)((uint16_t)arg2 + t2)));
-    return;
+    (eax & 0xffff0000u) | (uint16_t)((uint16_t)arg2 + t2); return;
 L_10131e25: ;
     xi_st16(self + (6), (uint16_t)((uint16_t)arg2));
     xi_st16(self + (4), (uint16_t)((uint16_t)arg1));

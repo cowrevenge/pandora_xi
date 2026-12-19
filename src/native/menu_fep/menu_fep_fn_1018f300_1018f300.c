@@ -3,10 +3,8 @@
 #include "menu_fep_fn_1018f300_1018f300.h"
 #include "FsCandidateMenu__getTextWidth_1018f8c0.h"
 
-void menu_fep_fn_1018f300(uint32_t pnx_entry, struct menu_fep *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_fep_fn_1018f300(uint32_t pnx_entry, struct menu_fep *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[468];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 428;
@@ -24,12 +22,12 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1018f31du: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f31d;
-    case 0x1018f325u: eax = machine_eax; ecx = in_ecx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f325;
-    case 0x1018f329u: eax = machine_eax; ecx = in_ecx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f329;
-    case 0x1018f335u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f335;
-    case 0x1018f363u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1018f363;
-    case 0x1018f387u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1018f387;
+    case 0x1018f31du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f31d;
+    case 0x1018f325u: eax = (*out_eax); ecx = (*out_ecx); esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f325;
+    case 0x1018f329u: eax = (*out_eax); ecx = (*out_ecx); esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f329;
+    case 0x1018f335u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-380)); in_esi = xi_ld32(pnx_sp0 + (-376)); in_ebp = xi_ld32(pnx_sp0 + (-372)); in_ebx = xi_ld32(pnx_sp0 + (-368)); self = XI_CAST(struct menu_fep *, xi_ld32(pnx_sp0 + (-364))); *out_ebp = xi_ld32(pnx_sp0 + (-372)); *out_ebx = xi_ld32(pnx_sp0 + (-368)); *out_edi = xi_ld32(pnx_sp0 + (-380)); *out_esi = xi_ld32(pnx_sp0 + (-376)); goto E_1018f335;
+    case 0x1018f363u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1018f363;
+    case 0x1018f387u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1018f387;
     default: break;
     }
 E_1018f300:
@@ -81,7 +79,7 @@ E_1018f335:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-400), xi_ld32(pnx_sp0 + (-360)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101907e0u)(arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-360)), 0x80808080u, in_edi, in_esi, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg3 + esi)) == 6u)
     {
         eax = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3 + esi));
@@ -91,8 +89,8 @@ E_1018f363:
         *out_ecx = xi_ld32(pnx_sp0 + (-364));
         t3 = xi_ld32(pnx_sp0 + (-364));
         xi_st32(pnx_sp0 + (360), xi_ld32(pnx_sp0 + (-380)));
-        t4 = FsCandidateMenu__getTextWidth(XI_CAST(unsigned char *, in_ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-360)), eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);
-        t5 = in_ecx;
+        t4 = FsCandidateMenu__getTextWidth(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-360)), eax, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_ecx);
         xi_st32(pnx_sp0 + (-384), (uint32_t)(0x80404040u));
         t6 = arg3 + esi + 1u;
         xi_st32(pnx_sp0 + (-388), (uint32_t)(t6));

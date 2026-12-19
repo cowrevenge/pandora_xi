@@ -6,10 +6,9 @@
 #include "gcZoneCharID_100fc510.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
-uint32_t cmd_scout(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_scout(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,9 +26,9 @@ uint32_t eax;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = gcConfGmLevelGet(1u, 1u, in_eax, in_ecx, machine_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = gcConfGmLevelGet(1u, 1u, in_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         ecx = t2;
@@ -40,8 +39,8 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa7u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xa7u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t4 = machine_edx;
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa7u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xa7u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     *out_edx = t4;
     return arg3;
 L_1007ef15: ;
@@ -50,8 +49,8 @@ L_1007ef15: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = gcZoneCharID(&pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = gcZoneCharID((uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     if (t5 != 0u)
     {
         eax = t5;
@@ -65,8 +64,8 @@ L_1007ef2f: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (send_0x01A_action_wrapper(t8, t7, 0x17u, 0u, 0u, ecx, edx), 0u);
-    t9 = machine_edx;
+    (send_0x01A_action_wrapper(t8, t7, 0x17u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     edx = t9;
 L_1007ef44: ;
     *out_edx = edx;

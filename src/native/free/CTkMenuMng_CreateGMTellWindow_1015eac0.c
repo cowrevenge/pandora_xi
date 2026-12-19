@@ -5,12 +5,12 @@
 #include "CTkMenuMng_reset_gmtell_choices_1014e620.h"
 #include "query_window_list_init_1014dd30.h"
 
-uint32_t CTkMenuMng_CreateGMTellWindow(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkMenuMng_CreateGMTellWindow(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +39,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x54cu, in_edi, in_esi);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u) goto L_1015eb1f;
     eax = t1;
     edx = t2;
@@ -47,8 +47,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (query_window_list_init(esi, eax, esi, edx, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t3 = (query_window_list_init(esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x103352c8u));
     XI_GLOBAL(uint32_t, 0x10578460u) = (uint32_t)(esi);
 ;
@@ -59,11 +59,11 @@ L_1015eaf6: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = (CTkMenuMng_reset_gmtell_choices(XI_CAST(uint32_t *, ecx), eax, ecx, edx), 0u);
-    t6 = machine_edx;
+    t5 = (CTkMenuMng_reset_gmtell_choices(XI_CAST(uint32_t *, ecx), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (uint32_t)(uintptr_t)(CTkMenuMng_CreateDrawMenu(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x103762c4u, 1u, 0u, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x103762c4u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    t8 = machine_edx;
+    t7 = (uint32_t)(uintptr_t)(CTkMenuMng_CreateDrawMenu(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x103762c4u, 1u, 0u, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x103762c4u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t8 = (*out_edx);
     if (t7 != 0u) goto L_1015eb2e;
     edx = t8;
     if ((XI_GLOBAL(uint32_t, 0x10578460u)) != 0u)

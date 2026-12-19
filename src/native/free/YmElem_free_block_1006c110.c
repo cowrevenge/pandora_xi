@@ -11,6 +11,6 @@ void YmElem_free_block(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4)
 uint32_t t1;
     t1 = arg_0x4 - 0xcu;
     arg_0x4 = (uint32_t)(t1);
-    YmFreeMem_prefixed(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4)))); return;
+    YmFreeMem_prefixed(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), arg_0x4); return;
     return;
 }

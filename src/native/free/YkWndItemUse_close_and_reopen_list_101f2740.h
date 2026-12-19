@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndItemUse_close_and_reopen_list(uint32_t in_edx);
+void YkWndItemUse_close_and_reopen_list(uint32_t *out_edx);

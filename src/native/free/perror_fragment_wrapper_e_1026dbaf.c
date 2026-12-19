@@ -4,7 +4,7 @@
 #include "ntTcpClient_shared_step_d_1026d199.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_e(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void perror_fragment_wrapper_e(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,8 +19,8 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-4)));
     t1 = ntTcpClient_shared_step_d(arg1 + 0xc044u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_cf = 0u;
     *out_pf = PARITY(0u);
     *out_af = 0u;

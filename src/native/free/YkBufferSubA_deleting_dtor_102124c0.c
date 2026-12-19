@@ -4,7 +4,7 @@
 #include "YkBuffer_dtor_10211e80.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t YkBufferSubA_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkBufferSubA_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,7 +35,7 @@ uint32_t eax;
         t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))(ecx, 1u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         xi_st32(self + (36), (uint32_t)(0u));
         eax = t3;
         edx = t4;
@@ -44,9 +44,9 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (uint32_t)(uintptr_t)((YkBuffer_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, edx), 0u));
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)((YkBuffer_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t7;
@@ -59,7 +59,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         operator_delete((uint32_t)(uintptr_t)(self), eax);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         edx = t8;
     }
     *out_edx = edx;

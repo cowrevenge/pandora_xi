@@ -5,9 +5,8 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXStringBuffer_AddString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CD3DXStringBuffer_AddString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -71,8 +70,8 @@ L_102f5666: ;
     d2 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x1032a404u)));
     xi_fpush(pnx_st, pnx_top, d2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     if (edi + esi > t3)
     {
         ecx = edi + esi;
@@ -89,7 +88,7 @@ L_102f5666: ;
     t5 = (loc_8 + 3u) >> 2u << 2u;
     *out_eax = t5;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
-    t6 = Allocator_Generic(t5, in_eax, edx, &pnx_callee_edx);
+    t6 = Allocator_Generic(t5, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
     if (t6 != 0u)
     {
         edx = t6;

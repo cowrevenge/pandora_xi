@@ -3,7 +3,7 @@
 #include "Shader_do__snprintf_shared_step_a_wrapper_100175e0.h"
 #include "Shader_do__snprintf_shared_step_a_10019000.h"
 
-uint32_t Shader_do__snprintf_shared_step_a_wrapper(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t Shader_do__snprintf_shared_step_a_wrapper(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -41,7 +41,7 @@ L_100175fd: ;
             t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t3 = (uint32_t)(uintptr_t)(Shader_do__snprintf_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), t2, t1, &pnx_callee_eax));
-            t4 = machine_edx;
+            t4 = (*out_edx);
             if ((uint8_t)t3 != 0u)
             {
                 edx = t4;

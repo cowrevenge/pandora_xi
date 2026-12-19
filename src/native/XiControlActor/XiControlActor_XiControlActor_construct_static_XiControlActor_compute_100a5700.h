@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiControlActor_XiControlActor_construct_static_XiControlActor_compute(uint32_t in_eax, uint32_t in_edx);
+void XiControlActor_XiControlActor_construct_static_XiControlActor_compute(uint32_t in_eax, uint32_t *out_edx);
 extern void pnx_tail_100a5730_100a5700(uint32_t a0);

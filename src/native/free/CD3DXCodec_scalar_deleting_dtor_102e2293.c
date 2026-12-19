@@ -6,6 +6,7 @@
 
 uint32_t CD3DXCodec_scalar_deleting_dtor(unsigned char *self, uint32_t flag_byte, uint32_t eax, uint32_t ecx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,7 +18,7 @@ uint32_t CD3DXCodec_scalar_deleting_dtor(unsigned char *self, uint32_t flag_byte
     xi_st32(pnx_sp0 + (0), (uint32_t)(esi));
 
     /* call 0x102e1799 */
-    (CD3DXCodec_dtor(esi, 0u, 0u), 0u);
+    (CD3DXCodec_dtor(esi, 0u, &pnx_callee_edx), 0u);
 
     /* test byte ptr [esp + 8], 1  (esp is (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) here, so this is [(uint32_t)(uintptr_t)(pnx_sp0 + (4))]) */
     if ((flag_byte & 1u) != 0u)

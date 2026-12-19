@@ -4,7 +4,7 @@
 #include "sqgxTextureClut_10281d80.h"
 #include "sqgxTextureSet_10281c40.h"
 
-void Texture_BindFromObject(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Texture_BindFromObject(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,12 +24,12 @@ uint32_t esi;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (sqgxTextureSet(t1), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
     arg_0x4 = (uint32_t)(t4);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t3;
-    sqgxTextureClut(t4, t2, t4, t3); return;
+    sqgxTextureClut(t4, t2, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10298c92: ;
     *out_eax = in_eax;
@@ -37,11 +37,11 @@ L_10298c92: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t5 = (sqgxTextureSet(0xffffffffu), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     arg_0x4 = (uint32_t)(0xffffffffu);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t7;
-    sqgxTextureClut(t6, t5, t6, t7); return;
+    sqgxTextureClut(t6, t5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

@@ -4,7 +4,7 @@
 #include "gcPolMessageRestart_100f7760.h"
 #include "gcUserMessageReady_100e57c0.h"
 
-void YkWndNetStat_YkWndNetStat_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndNetStat_YkWndNetStat_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -14,8 +14,8 @@ void YkWndNetStat_YkWndNetStat_OnInitialUpdatePrimitive(uint32_t param_1, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      gcPolMessageRestart(in_eax, 0u, 0u, 0u, in_edx, 0u);
-    pnx_tail_100e57c0_10201640((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+      gcPolMessageRestart(in_eax, 0u, 0u, 0u, (*out_edx), 0u);
+    pnx_tail_100e57c0_10201640((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

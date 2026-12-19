@@ -3,7 +3,7 @@
 #include "YkWndItemUse_menu_casttime_101f3550.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void YkWndItemUse_menu_casttime(uint32_t in_edx)
+void YkWndItemUse_menu_casttime(uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -11,7 +11,7 @@ void YkWndItemUse_menu_casttime(uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x1057817cu)) != 0) {
-        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 271962792u, in_edx, 0u, &pnx_callee_edx), 0u);
+        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 271962792u, (*out_edx), 0u, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

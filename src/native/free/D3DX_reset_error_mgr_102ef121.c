@@ -8,9 +8,11 @@ uint32_t p;
     uint32_t q;
     uint32_t a;
     uint32_t b;
+
     p = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)));
     a = xi_ld32(XI_PTR(unsigned char *, p) + (108));
     xi_st32(XI_PTR(unsigned char *, p) + (108), (uint32_t)(a & 0u));
+
     q = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)));
     b = xi_ld32(XI_PTR(unsigned char *, q) + (20));
     xi_st32(XI_PTR(unsigned char *, q) + (20), (uint32_t)(b & 0u));

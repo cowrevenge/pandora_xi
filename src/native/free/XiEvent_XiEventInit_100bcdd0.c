@@ -5,7 +5,7 @@
 #include "XiAtelBuff_fn_10095790_10095790.h"
 #include "XiEvent_XiEvent_exec_prog_if_running_100bccd0.h"
 
-void XiEvent_XiEventInit(unsigned char *self, uint32_t in_ecx, uint32_t *out_eax)
+void XiEvent_XiEventInit(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -140,7 +140,7 @@ L_100bcfe2: ;
     xi_st16(XI_PTRP(unsigned char *, self) + (598), (uint16_t)(xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t23 * 0x20u + 0x26u))));
     *out_eax = t23 << 5u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t25 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_exec_prog_if_running((struct XiEvent *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, t22, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t25 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_exec_prog_if_running((struct XiEvent *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, &pnx_callee_eax, &pnx_callee_edx), 0u));
     xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x26u), (uint16_t)(xi_ld16(self + (598))));
     if ((int16_t)xi_ld16(self + (12)) <= 0)
     {
@@ -178,7 +178,7 @@ L_100bcf2f: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t16 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), 0xffu);
-    t17 = in_ecx;
+    t17 = (*out_ecx);
     if ((uint8_t)t16 != 0u)
     {
         ecx = t17;

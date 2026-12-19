@@ -6,15 +6,14 @@
 #include "CYyTexMng_FindByName_1003ac80.h"
 #include "ShapeMng_FindShape_10120450.h"
 #include "Util_Copy16Bytes_10039810.h"
+#include "free_strlwr_10315ae8_10315ae8.h"
 
-void damage_number_layout_read(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void damage_number_layout_read(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -50,12 +49,12 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x1036cf30u));
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-44)));
-    Util_Copy16Bytes(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0x1036cf30u, &pnx_callee_ecx, &pnx_callee_edx);
-    t1 = machine_edx;
+    Util_Copy16Bytes(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0x1036cf30u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x1036cf44u));
     *out_edx = t1;
-    t2 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036cf44u, eax, ebp, ebx, 0x104e1bf8u, edi, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = machine_edx;
+    t2 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036cf44u, eax, ebp, ebx, 0x104e1bf8u, edi, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
     if (t2 != 0u)
     {
@@ -74,39 +73,39 @@ L_101208cd: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
             t4 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, eax + 4u), &pnx_callee_eax), 0u);
-            t5 = machine_edx;
+            t5 = (*out_edx);
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t4));
             xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
             *out_ecx = eax + 4u;
-            t6 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), t5, &pnx_callee_edx);
-            t7 = in_ecx;
-            t8 = machine_edx;
+            t6 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), t5, (uint32_t *)(uintptr_t)(out_edx));
+            t7 = (*out_ecx);
+            t8 = (*out_edx);
             if (t6 == 0u) goto L_10120938;
             eax = t6;
             ecx = t7;
             edx = t8;
             xi_st32(pnx_sp0 + (-48), (uint32_t)(eax + 0x32u));
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10315ae8u)(eax + 0x32u);
-            t9 = in_ecx;
+            free_strlwr_10315ae8(0u, XI_CAST(unsigned char *, ecx), eax + 0x32u, ebp, ebx, ecx, edi, edx, esi, in_eax, ebp, ebx, edi, edx, esi, eax + 0x32u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t9 = (*out_ecx);
             xi_st32(pnx_sp0 + (-52), (uint32_t)(0x10u));
             xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
             xi_st32(pnx_sp0 + (-60), (uint32_t)(eax + 0x32u));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-40)));
             t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(eax + 0x32u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0x10u, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)));
-            t11 = machine_edx;
+            t11 = (*out_edx);
             if (t10 == 0u) goto L_10120934;
             edx = t11;
             esi = eax + 0x32u;
             eax = t10;
             xi_st32(pnx_sp0 + (-48), (uint32_t)(esi));
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-            Util_Copy16Bytes(XI_CAST(unsigned char *, edx), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), esi, &pnx_callee_ecx, &pnx_callee_edx);
-            t12 = machine_edx;
+            Util_Copy16Bytes(XI_CAST(unsigned char *, edx), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t12 = (*out_edx);
             xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
             *out_ebx = ebx;
-            t13 = CYyTexMng_FindByName(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebx, &pnx_callee_edx);
+            t13 = CYyTexMng_FindByName(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebx, (uint32_t *)(uintptr_t)(out_edx));
             t14 = xi_ld32(pnx_sp0 + (-28));
             xi_st32(XI_PTR(unsigned char *, edi) + (-8), (uint32_t)(t13));
             xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t14));

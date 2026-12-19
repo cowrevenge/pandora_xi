@@ -4,12 +4,10 @@
 #include "pnx_simd.h"
 #include "x3d_D3DXQuaternionSlerp_102fc30b.h"
 
-void x3d_D3DXQuaternionSquad(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void x3d_D3DXQuaternionSquad(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -41,9 +39,9 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x102fc4f6u: eax = in_eax; edx = in_edx; ebx = in_ebx; esi = in_esi; goto E_102fc4f6;
-    case 0x102fc51du: eax = in_eax; edx = in_edx; ebx = in_ebx; esi = in_esi; goto E_102fc51d;
-    case 0x102fc559u: eax = in_eax; edx = in_edx; ebx = in_ebx; esi = in_esi; goto E_102fc559;
+    case 0x102fc4f6u: eax = (*out_eax); edx = (*out_edx); ebx = in_ebx; esi = in_esi; goto E_102fc4f6;
+    case 0x102fc51du: eax = (*out_eax); edx = (*out_edx); ebx = in_ebx; esi = in_esi; goto E_102fc51d;
+    case 0x102fc559u: eax = (*out_eax); edx = (*out_edx); ebx = in_ebx; esi = in_esi; goto E_102fc559;
     default: break;
     }
 E_102fc4cf:
@@ -56,7 +54,7 @@ E_102fc4cf:
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-32)));
 
-    (x3d_D3DXQuaternionSlerp((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), t3, t2, t1, 0u, edx, eax, ebx, 0u, edx, esi, eax, ebx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (x3d_D3DXQuaternionSlerp((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), t3, t2, t1, 0u, edx, eax, ebx, 0u, esi, ebx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = in_ebx;
     t5 = in_esi;
     ebx = t4;
@@ -73,7 +71,7 @@ E_102fc4f6:
     *out_esi = esi;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
 
-    (x3d_D3DXQuaternionSlerp((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t8, t7, t6, 0u, edx, eax, ebx, 0u, edx, esi, eax, ebx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (x3d_D3DXQuaternionSlerp((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t8, t7, t6, 0u, edx, eax, ebx, 0u, esi, ebx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t9 = in_ebx;
     t10 = in_esi;
     ebx = t9;
@@ -95,8 +93,8 @@ E_102fc51d:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
 
-    t12 = (x3d_D3DXQuaternionSlerp(t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-36)), 0u, edx, eax, ebx, 0u, edx, esi, eax, ebx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t13 = in_edx;
+    t12 = (x3d_D3DXQuaternionSlerp(t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-36)), 0u, edx, eax, ebx, 0u, esi, ebx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t13 = (*out_edx);
     t14 = in_ebx;
     t15 = in_esi;
     eax = t12;

@@ -5,7 +5,7 @@
 #include "KaMenuBuff_KaMenuBuff_clear_member_for_LBoxOnDestroyPrimitive_10227910.h"
 #include "KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper_102270e0.h"
 
-void KaMenuBuff_LBoxOnDestroyPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KaMenuBuff_LBoxOnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -29,7 +29,7 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (4))))((XI_GLOBAL(uint32_t, 0x106671bcu)));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x68u);
@@ -39,8 +39,8 @@ L_10227a38: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t4 = (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -53,8 +53,8 @@ L_10227a38: ;
         edx = t6;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t7 = (KaListBox_dtor(ecx, eax, ecx, edx), 0u);
-        t8 = machine_edx;
+        t7 = (KaListBox_dtor(ecx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }

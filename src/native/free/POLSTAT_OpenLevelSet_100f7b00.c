@@ -3,7 +3,7 @@
 #include "POLSTAT_OpenLevelSet_100f7b00.h"
 #include "NetCellFont_InitEntry_100f1340.h"
 
-void POLSTAT_OpenLevelSet(uint32_t in_ecx, uint32_t in_edx)
+void POLSTAT_OpenLevelSet(uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkLoot_HaveData_wrapper(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void CTkLoot_HaveData_wrapper(uint32_t in_edx, uint32_t *out_edx);

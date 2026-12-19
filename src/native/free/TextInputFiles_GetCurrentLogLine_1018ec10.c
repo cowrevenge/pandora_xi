@@ -4,9 +4,8 @@
 #include "FsBufferedLog_ctor_1018e620.h"
 #include "FsBufferedLog_pager_get_line_1018e7d0.h"
 
-uint32_t TextInputFiles_GetCurrentLogLine(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
+uint32_t TextInputFiles_GetCurrentLogLine(unsigned char *self, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,15 +39,15 @@ L_1018ec23: ;
     loc_c = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = FsBufferedLog_pager_get_line(XI_CAST(unsigned char *, ecx), eax, loc_c, edx, &pnx_callee_edx);
-    t4 = in_edx;
+    t3 = FsBufferedLog_pager_get_line(XI_CAST(unsigned char *, ecx), eax, loc_c, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     *out_edx = t4;
     return t3;
 L_1018ec43: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = FsBufferedLog_ctor(XI_CAST(unsigned char *, xi_ld32(self + (4))), loc_c, edx, &pnx_callee_edx);
-    t6 = in_edx;
+    t5 = FsBufferedLog_ctor(XI_CAST(unsigned char *, xi_ld32(self + (4))), loc_c, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
     return t5;
     return eax;

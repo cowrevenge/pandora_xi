@@ -3,8 +3,9 @@
 #include "gcFriendServUpdatePolling_100e7a50.h"
 #include "NetCellFont_InitEntry_100f1340.h"
 #include "POL_ComIdleCreateType_100f1510.h"
+#include "POL_PossibleCheck_100f1410.h"
 
-uint32_t gcFriendServUpdatePolling(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcFriendServUpdatePolling(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -53,8 +54,8 @@ uint32_t eax;
 L_100e7a8d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1410u)(2u);
-    t2 = in_edx;
+    t1 = POL_PossibleCheck(XI_CAST(unsigned char *, 2u), 2u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t2;
@@ -74,9 +75,9 @@ L_100e7ab8: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t5 = (POL_ComIdleCreateType(2u, eax, ecx, edx), 0u);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t5 = (POL_ComIdleCreateType(2u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
     t8 = (NetCellFont_InitEntry(t5, 0u, 0u, 0x100e7b00u, &pnx_callee_eax), 0u);
     if ((int32_t)t8 >= 0)

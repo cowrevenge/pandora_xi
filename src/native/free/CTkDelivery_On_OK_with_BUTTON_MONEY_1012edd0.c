@@ -6,11 +6,10 @@
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkDelivery_On_OK_with_BUTTON_MONEY(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_edx)
+void CTkDelivery_On_OK_with_BUTTON_MONEY(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -63,13 +62,13 @@ L_1012ee3d: ;
 L_1012ee12: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), eax + 1u, 0u, in_df, eax + 1u, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax + 1u, in_edi, machine_edx, in_esi, eax + 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t2 = machine_edx;
+    t1 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), eax + 1u, 0u, in_df, eax + 1u, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax + 1u, in_edi, (*out_edx), in_esi, eax + 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x1057824cu));
-    t4 = (CTkMoneyCtrl_Open(t3, 0u, 0u, 0x1012ed80u, 0u, edx), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (CTkMoneyCtrl_Open(t3, 0u, 0u, 0x1012ed80u, 0u, 0u, t3, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st16(self + (436), (uint16_t)(0xau));
     eax = t4;
     ecx = t5;

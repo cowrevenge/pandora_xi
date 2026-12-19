@@ -3,7 +3,7 @@
 #include "send_0x0FA_myroom_layout_100f0c80.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
-void send_0x0FA_myroom_layout(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void send_0x0FA_myroom_layout(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -12,7 +12,7 @@ void send_0x0FA_myroom_layout(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 0xfa, 0, 0, 0u, 0u, in_edx, in_edx, 0xfa, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xfa, 0, 0, 0u, 0u, (*out_edx), (*out_edx), 0xfa, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }
@@ -24,6 +24,6 @@ void send_0x0FA_myroom_layout(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx,
       xi_st8(XI_PTR(unsigned char *, iVar1) + (11), (uint8_t)(0));
       xi_st8(XI_PTR(unsigned char *, iVar1) + (12), (uint8_t)(0));
       ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar1, 0x10, 0);
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

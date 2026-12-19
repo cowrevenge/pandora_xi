@@ -2,9 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested_101c7cb0.h"
 #include "YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested_inner_step_101c7a90.h"
+#include "YmIcon_do_sqPlayOnlineGetIconFileNameEx_101c7b80.h"
 
-void YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -22,7 +28,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-24)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c7b80u)(arg1);
+    t1 = (uint32_t)(uintptr_t)(YmIcon_do_sqPlayOnlineGetIconFileNameEx(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     if (t1 == 0u)
     {
         eax = t1;
@@ -36,7 +42,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         (YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested_inner_step(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u), 0u);
-        t2 = in_edx;
+        t2 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(0x80808080u));
         t3 = xi_ld32(pnx_sp0 + (-4));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));

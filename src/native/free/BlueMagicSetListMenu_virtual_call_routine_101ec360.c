@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "BlueMagicSetListMenu_virtual_call_routine_101ec360.h"
 
-void BlueMagicSetListMenu_virtual_call_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void BlueMagicSetListMenu_virtual_call_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,7 +36,7 @@ L_101ec37b: ;
         *out_edx = (uint32_t)(int16_t)arg1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)((uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         xi_st32(self + (32), (uint32_t)(t1));
         edx = t2;
     }
@@ -57,7 +57,7 @@ L_101ec37b: ;
         t4 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (40))))((uint32_t)(uintptr_t)(self), 0u));
-        t6 = machine_edx;
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }

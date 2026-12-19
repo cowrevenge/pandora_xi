@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CMsgThread_dtor_eh_unwind_1(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void CMsgThread_dtor_eh_unwind_1(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_1025e8b0_10327e1b(uint32_t a0);

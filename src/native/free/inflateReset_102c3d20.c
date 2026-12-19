@@ -23,7 +23,7 @@ uint32_t ecx;
     xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t1));
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (20));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (inflate_blocks_reset(XI_CAST(unsigned char *, ecx), t2, arg1, 0u, in_eax, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (inflate_blocks_reset(XI_CAST(unsigned char *, ecx), t2, arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return 0u;
 L_102c3d5b: ;
     return 0xfffffffeu;

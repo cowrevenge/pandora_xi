@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_get_app14_102ee1b1.h"
 
-uint32_t D3DX_get_app14(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_get_app14(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -89,7 +89,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-40)));
     t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))((uint32_t)(uintptr_t)(self)));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         eax = t6;
@@ -123,7 +123,7 @@ L_102ee1e1: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
     t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))(ecx);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         eax = t11;
@@ -165,7 +165,7 @@ L_102ee223: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
     t17 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))(ecx);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     if ((uint8_t)t17 == 0u)
     {
         eax = t17;
@@ -226,7 +226,7 @@ L_102ee23e: ;
     *out_edx = t26;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))))(t28);
-    t29 = machine_edx;
+    t29 = (*out_edx);
     t30 = xi_ld8(pnx_sp0 + (-13));
     xi_st8(XI_PTR(unsigned char *, esi) + (262), (uint8_t)(1u));
     xi_st8(XI_PTR(unsigned char *, esi) + (263), (uint8_t)((uint8_t)t30));
@@ -250,7 +250,7 @@ L_102ee308: ;
         t36 = xi_ld32(XI_PTR(unsigned char *, esi) + (20));
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
         t37 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t36) + (16))))(1u);
-        t38 = machine_edx;
+        t38 = (*out_edx);
         eax = t37;
         edx = t38;
     }
@@ -276,7 +276,7 @@ L_102ee300: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))))(ecx);
-    t32 = machine_edx;
+    t32 = (*out_edx);
     edx = t32;
     goto L_102ee308;
 L_102ee2ef: ;

@@ -3,7 +3,7 @@
 #include "exception_dtor_10327511.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t exception_dtor(unsigned char *self, uint32_t ecx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t exception_dtor(unsigned char *self, uint32_t ecx, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 const uint32_t cond = xi_ld32(self + (8));
 
@@ -19,7 +19,7 @@ const uint32_t cond = xi_ld32(self + (8));
         *out_ecx = arg;
     }
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return in_eax;
     return 0u;
 }

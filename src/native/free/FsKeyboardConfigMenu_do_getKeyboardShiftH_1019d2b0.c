@@ -4,7 +4,7 @@
 #include "FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step_10123650.h"
 #include "getKeyboardShiftH_10123640.h"
 
-void FsKeyboardConfigMenu_do_getKeyboardShiftH(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsKeyboardConfigMenu_do_getKeyboardShiftH(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,8 +33,8 @@ L_1019d2c3: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = getKeyboardShiftH((uint32_t)(uint8_t)(eax));
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)((uint8_t)t1));
         if (xi_ld8(XI_PTR(unsigned char *, edi) + (4)) != 0xffu)
         {
@@ -66,8 +66,8 @@ L_1019d2eb: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
             t4 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step((uint32_t)(uint8_t)(eax), (uint32_t)(uint8_t)(0u)), 0u);
-            t5 = in_ecx;
-            t6 = machine_edx;
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             if ((int32_t)(esi + 1u) < 4)
             {
                 eax = t4;

@@ -7,11 +7,9 @@
 #include "XiString_c_str_1018d470.h"
 #include "XiString_dtor_1018d250.h"
 
-void IwMenu_DrawMessageText(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void IwMenu_DrawMessageText(uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -35,8 +33,8 @@ uint32_t eax;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     xi_st16(pnx_sp0 + (-14), (uint16_t)((uint16_t)((t1 >> 0x10u) + 0xffe4u)));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    (KaBuffData_ctor(t2, t1, &pnx_callee_eax), 0u);
-    t3 = in_edx;
+    (KaBuffData_ctor(t2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
     {
         eax = arg1;
@@ -53,8 +51,8 @@ L_1023c06f: ;
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-28), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-        (TextInputFiles_Append(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), 0u, edx), 0u);
-        t4 = in_edx;
+        (TextInputFiles_Append(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0u)
         {
             edx = t4;
@@ -66,8 +64,8 @@ L_1023c06f: ;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(0x10350e4cu));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            (TextInputFiles_Append(0x10350e4cu, 0u, edx), 0u);
-            t5 = in_edx;
+            (TextInputFiles_Append(0x10350e4cu, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (*out_edx);
             edx = t5;
         }
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
@@ -84,14 +82,14 @@ L_1023c06f: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t6 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), &pnx_callee_eax), 0u);
-    t7 = in_ecx;
-    t8 = in_edx;
+    t6 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
     *out_edx = t8;
-    t9 = (CIwHnListNew_OnDrawPrimitive_shared_step(t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u, 0u, 0u, edx, esi, edx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t10 = in_edx;
-    (XiString_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, t10), 0u);
+    t9 = (CIwHnListNew_OnDrawPrimitive_shared_step(t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u, 0u, 0u, edx, esi, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (*out_edx);
+    (XiString_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = esi;
     return;
 }

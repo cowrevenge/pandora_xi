@@ -7,6 +7,7 @@
 
 void KaMenuYN_fn_1022ad20(struct KaMenuYN *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,17 +23,17 @@ uint32_t eax;
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)(t1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    send_0x10F_currencies_1_wrapper_wrapper((uint32_t)(uintptr_t)(self), t1, in_edx); return;
+    send_0x10F_currencies_1_wrapper_wrapper((uint32_t)(uintptr_t)(self), t1, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_1022ad37: ;
     if ((uint8_t)eax != 2u) goto L_1022ad48;
     t2 = arg_0x4;
     arg_0x4 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t2;
-    send_0x115_currencies_2_wrapper_wrapper((uint32_t)(uintptr_t)(self), eax, t2); return;
+    send_0x115_currencies_2_wrapper_wrapper((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_1022ad48: ;
     t3 = arg_0x4;
     arg_0x4 = (uint32_t)(t3);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    KaMenuEvitem_LBoxOnDrawCalc(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, in_edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t *)(uintptr_t)(out_edx)); return;
+    KaMenuEvitem_LBoxOnDrawCalc(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), arg_0x4, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

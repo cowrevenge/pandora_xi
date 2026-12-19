@@ -7,11 +7,10 @@
 #include "YmSePlayBeep_10037c50.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void menu_link_confirm_selected(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void menu_link_confirm_selected(uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -35,8 +34,8 @@ uint32_t eax;
     t1 = (XI_GLOBAL(uint32_t, 0x10663524u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = YkWndSearchList_GetCurData(XI_CAST(unsigned char *, t1));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -50,9 +49,9 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x1066355cu)) == 0u)
     {
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t5 = Allocator_Generic(0x400u, in_eax, edx, &pnx_callee_edx);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t5 = Allocator_Generic(0x400u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1066355cu) = (uint32_t)(t5);
 ;
         ecx = t6;
@@ -62,11 +61,11 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t9 = (YkWndPartyList_RecvGroupSolicitReq_shared_step(t8, &pnx_callee_eax), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10153180u)((XI_GLOBAL(uint32_t, 0x1066355cu)), 0x400u, 0xau, 0x36u, 1u, esi + 8u);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101e66a0u, 0u, (XI_GLOBAL(uint32_t, 0x1066355cu)), 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+    menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101e66a0u, 0u, (XI_GLOBAL(uint32_t, 0x1066355cu)), 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_101e669a: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));

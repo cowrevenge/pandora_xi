@@ -3,11 +3,8 @@
 #include "sqgxShaderRegisterCallback_102848c0.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqgxShaderRegisterCallback(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqgxShaderRegisterCallback(uint32_t pnx_entry, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,13 +18,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102848ccu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102848cc;
-    case 0x102848d7u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102848d7;
-    case 0x102848dcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102848dc;
-    case 0x102848e0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102848e0;
-    case 0x102848e5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102848e5;
-    case 0x10284906u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10284906;
-    case 0x1028490du: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1028490d;
+    case 0x102848ccu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102848cc;
+    case 0x102848d7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102848d7;
+    case 0x102848dcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102848dc;
+    case 0x102848e0u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102848e0;
+    case 0x102848e5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102848e5;
+    case 0x10284906u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10284906;
+    case 0x1028490du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1028490d;
     default: break;
     }
 E_102848c0:
@@ -65,9 +62,9 @@ E_102848e5:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = sq_debug_printf(0x103b379cu, ecx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     arg_0x4 = (uint32_t)(0x103b7910u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t3;

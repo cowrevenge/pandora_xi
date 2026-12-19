@@ -4,12 +4,17 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoFrameChannel_Create_wrapper_10294540.h"
 #include "sqMemFree_10276110.h"
+#include "sqmoKeyChannel_Sample_10292dd0.h"
 
-uint32_t SqBoneTransform_in_file_sqmoUtil(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqBoneTransform_in_file_sqmoUtil(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,8 +44,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = (SqMem_AllocZeroed(t1, 4u, 0x103b4584u, 0x1d2u, eax, ecx, edi, edx, 0u, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) <= 0)
     {
         ebx = t2;
@@ -55,7 +60,7 @@ uint32_t eax;
 L_1027d58f: ;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10292dd0u)(arg1, edi);
+        t5 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, ecx), arg1, edi, eax, in_ebp, ebx, edi, edx, in_esi, in_ebp, ebx, edi, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) <= 0)
         {
             ecx = 0u;
@@ -91,9 +96,9 @@ L_1027d5b5: ;
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (SqmoFrameChannel_Create_wrapper(t9, t8, t7, ebx, eax, ecx, edx, &pnx_callee_eax), 0u);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t10 = (SqmoFrameChannel_Create_wrapper(t9, t8, t7, ebx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (76)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (76));
@@ -128,8 +133,8 @@ L_1027d5e5: ;
 L_1027d5f9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    sqMemFree(ebx, 0x103b4584u, 0x1ecu, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t15 = machine_edx;
+    sqMemFree(ebx, 0x103b4584u, 0x1ecu, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_edx);
     *out_edx = t15;
     return edi;
     return eax;

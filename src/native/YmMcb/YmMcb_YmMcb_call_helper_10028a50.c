@@ -3,16 +3,15 @@
 #include "YmMcb_YmMcb_call_helper_10028a50.h"
 #include "Allocator_Generic_10311bfb.h"
 
-void YmMcb_YmMcb_call_helper(struct YmMcb *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmMcb_YmMcb_call_helper(struct YmMcb *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = Allocator_Generic(0xcu, in_eax, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = Allocator_Generic(0xcu, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;

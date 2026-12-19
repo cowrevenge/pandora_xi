@@ -3,7 +3,7 @@
 #include "KaMenuMagicSortSubB_do_get_entry_101dfd60.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
 
-uint32_t KaMenuMagicSortSubB_do_get_entry(uint32_t pnx_entry, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KaMenuMagicSortSubB_do_get_entry(uint32_t pnx_entry, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[244];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,12 +26,12 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101dfd73u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_101dfd73;
-    case 0x101dfd7eu: ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_101dfd7e;
-    case 0x101dfda3u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101dfda3;
-    case 0x101dfdacu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101dfdac;
-    case 0x101dfdaeu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101dfdae;
-    case 0x101dfdfcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101dfdfc;
+    case 0x101dfd73u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_101dfd73;
+    case 0x101dfd7eu: ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_101dfd7e;
+    case 0x101dfda3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101dfda3;
+    case 0x101dfdacu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101dfdac;
+    case 0x101dfdaeu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101dfdae;
+    case 0x101dfdfcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101dfdfc;
     default: break;
     }
 E_101dfd60:
@@ -57,8 +57,8 @@ E_101dfd7e:
             t1 = (XI_GLOBAL(uint32_t, 0x106631e8u));
             t2 = (XI_GLOBAL(uint32_t, 0x10667a74u));
             xi_st32(pnx_sp0 + (-176), xi_ld32(pnx_sp0 + (-132)));
-            t3 = (CTkMenuResource_get_entry(t1, arg5 - 0x200u, eax, t1, t2), 0u);
-            t4 = in_ecx;
+            t3 = (CTkMenuResource_get_entry(t1, arg5 - 0x200u, eax, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t4 = (*out_ecx);
             if (t3 == 0u)
             {
                 ecx = t4;
@@ -87,7 +87,7 @@ E_101dfdae:
             *out_edx = t6;
             xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-144)));
             t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x55u);
-            t9 = machine_edx;
+            t9 = (*out_edx);
             xi_st32(pnx_sp0 + (-148), (uint32_t)(t8));
             xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
             xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-132)));
@@ -100,7 +100,7 @@ E_101dfdae:
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
             xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-128)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(arg2 + 0xcu, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), 0u, 0x80808080u, (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), xi_ld32(pnx_sp0 + (-148)), xi_ld32(pnx_sp0 + (-144)), xi_ld32(pnx_sp0 + (-140)), xi_ld32(pnx_sp0 + (-136)), xi_ld32(pnx_sp0 + (-132)));
-            t10 = machine_edx;
+            t10 = (*out_edx);
             edx = t10;
             esi = xi_ld32(pnx_sp0 + (-132));
         }

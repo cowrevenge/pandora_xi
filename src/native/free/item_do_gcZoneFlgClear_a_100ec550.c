@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec550.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_do_gcZoneFlgClear_a_100ec550.h"
+#include "gcZoneFlgClear_100fc2b0.h"
 #include "item_do_gcZoneFlg_100ec5d0.h"
 
-uint32_t item_do_gcZoneFlgClear_a(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t item_do_gcZoneFlgClear_a(uint32_t arg3, uint32_t in_df, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,13 +47,13 @@ uint32_t eax;
     *out_eax = (t2 & 0xffffff00u) | t4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc2b0u)(0x800u);
-    t6 = in_edx;
+    t5 = gcZoneFlgClear(0x800u, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     t7 = xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t8 = (item_do_gcZoneFlg(t7, eax, ecx, edx), 0u);
-    t9 = in_edx;
+    t8 = (item_do_gcZoneFlg(t7, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     *out_edx = t9;
     return (t8 & 0xffffff00u) | 1u;
     return eax;

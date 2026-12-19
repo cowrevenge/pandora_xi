@@ -3,7 +3,7 @@
 #include "soldier_copy_block_routine_101d7080.h"
 #include "YkSoldier_bit_math_small_101d6e00.h"
 
-uint32_t soldier_copy_block_routine(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t *out_edx)
+uint32_t soldier_copy_block_routine(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -20,7 +20,7 @@ uint32_t ecx;
     *out_edx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((YkSoldier_bit_math_small((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         edx = t2;

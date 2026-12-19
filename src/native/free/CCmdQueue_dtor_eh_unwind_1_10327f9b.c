@@ -3,15 +3,16 @@
 #include "CCmdQueue_dtor_eh_unwind_1_10327f9b.h"
 #include "CGenericList_dtor_10269ac0.h"
 
-uint32_t CCmdQueue_dtor_eh_unwind_1(uint32_t *ebp, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CCmdQueue_dtor_eh_unwind_1(uint32_t *ebp, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t ecx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 16u))));
     ecx = (uint32_t)(ecx + 0x20u);
 
-    uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), 0u, ecx, in_edx, 0u, 0u, in_edx), 0u);
+    uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), 0u, (*out_edx), 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return result;
     return 0u;
 }

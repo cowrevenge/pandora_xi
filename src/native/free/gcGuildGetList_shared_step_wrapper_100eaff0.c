@@ -3,7 +3,7 @@
 #include "gcGuildGetList_shared_step_wrapper_100eaff0.h"
 #include "gcGuildGetList_shared_step_100eaeb0.h"
 
-void gcGuildGetList_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcGuildGetList_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,7 +12,7 @@ void gcGuildGetList_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint
     int iVar1;
     int iVar2;
     uint32_t psVar3;
-    iVar1 = gcGuildGetList_shared_step(in_eax, &pnx_callee_edx);
+    iVar1 = gcGuildGetList_shared_step((*out_eax), &pnx_callee_edx);
       if (iVar1 != 0) {
         iVar2 = 0;
         if (xi_ld8(XI_PTR(unsigned char *, iVar1) + (1)) != 0) {

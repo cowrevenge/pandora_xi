@@ -5,12 +5,11 @@
 #include "YkWndList_SetLine_101f6700.h"
 #include "get_font_by_index_101c8c30.h"
 
-void BlueMagicSetListMenu_open_list(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void BlueMagicSetListMenu_open_list(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -47,7 +46,7 @@ uint32_t eax;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (88))) + (0));
         t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (88))) + (0));
         t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))((uint32_t)(uintptr_t)(xi_ld32(self + (88))));
-        t4 = machine_edx;
+        t4 = (*out_edx);
         *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (88))) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (88))) + (0));
         t6 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (16))))((uint32_t)(uintptr_t)(xi_ld32(self + (88))));
@@ -58,15 +57,15 @@ uint32_t eax;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         t8 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         t9 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (4))))(t7);
-        t10 = machine_edx;
+        t10 = (*out_edx);
         t11 = xi_ld32(self + (88));
         xi_st32(self + (64), (uint32_t)(t9));
         *out_eax = xi_ld32(XI_PTR(unsigned char *, t11) + (0));
         *out_edx = t10;
         t12 = xi_ld32(XI_PTR(unsigned char *, t11) + (0));
         t13 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (8))))(t11);
-        t14 = in_ecx;
-        t15 = machine_edx;
+        t14 = (*out_ecx);
+        t15 = (*out_edx);
         if ((uint8_t)t13 == 0u)
         {
             edx = t15;
@@ -88,7 +87,7 @@ uint32_t eax;
         xi_st8(self + (45), (uint8_t)(3u));
         xi_st8(self + (71), (uint8_t)(1u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t18 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10382040u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10382040u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        t18 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10382040u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10382040u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         if (xi_ld32(self + (8)) != 0u)
         {
             eax = t18;

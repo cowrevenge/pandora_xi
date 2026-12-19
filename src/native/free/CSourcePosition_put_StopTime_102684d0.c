@@ -3,9 +3,8 @@
 #include "CSourcePosition_put_StopTime_102684d0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t CSourcePosition_put_StopTime(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CSourcePosition_put_StopTime(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, double arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,13 +28,13 @@ double d5;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(t1);   /* kernel32.dll!EnterCriticalSection */
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     *out_edx = t4;
     d5 = xi_fr(pnx_fcw, arg_0x8 * (XI_GLOBAL(double, 0x10340ad0u)));
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t7 = machine_edx;
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(t6));
     xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(t7));
     t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
@@ -43,7 +42,7 @@ double d5;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (76))))(arg1);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t12;
     return t11;

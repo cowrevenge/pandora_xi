@@ -3,7 +3,7 @@
 #include "FsWindowConfigMenuSubB_OnInitialUpdatePrimitive_10199780.h"
 #include "menu_conf3win_fn_101addc0_101addc0.h"
 
-void FsWindowConfigMenuSubB_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void FsWindowConfigMenuSubB_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void FsWindowConfigMenuSubB_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = menu_conf3win_fn_101addc0(0x646e6977, 0x19b, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+    uVar1 = menu_conf3win_fn_101addc0(0x646e6977, 0x19b, param_1, (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(uVar1));
       return;
 /* COW_LIFTED END */

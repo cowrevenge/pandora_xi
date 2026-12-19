@@ -4,9 +4,10 @@
 #include "CBaseRenderer_GetRealState_1025e710.h"
 #include "CBaseRenderer_SetRepaintStatus_1025f6d0.h"
 
-void CBaseRenderer_CompleteConnect(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void CBaseRenderer_CompleteConnect(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -17,12 +18,12 @@ void CBaseRenderer_CompleteConnect(uint32_t param_1, uint32_t in_eax, uint32_t i
       if (iVar1 == 2) {
         iVar1 = ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (124))))();
         if (-1 < iVar1) {
-          (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, in_esi), 0u, 0u, in_edx, in_edx, &pnx_callee_edx), 0u);
+          (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, in_esi), 0u, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
           *out_eax = (uint32_t)(0); return;
         }
       }
       else {
-        (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, in_ecx), 1u, 0u, in_edx, in_edx, &pnx_callee_edx), 0u);
+        (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, (*out_ecx)), 1u, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
         iVar1 = 0;
       }
       *out_eax = (uint32_t)(iVar1); return;

@@ -6,13 +6,11 @@
 #include "gcZoneCharID_100fc510.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
-uint32_t TextCommand_PacketForIdPairKind1A(unsigned char *self, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextCommand_PacketForIdPairKind1A(unsigned char *self, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,9 +34,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = gcZoneCharID(&pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = gcZoneCharID((uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t3;
@@ -50,8 +48,8 @@ uint32_t eax;
     esi = t1;
     if ((int32_t)(XI_GLOBAL(uint32_t, 0x1047d490u)) < 2) goto L_1007bbf9;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x7fu, 0u, eax, 0u, in_ecx, edx, edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 0x7fu, 0u, eax, 0u, edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {
         edx = t5;
@@ -64,9 +62,9 @@ L_1007bbbb: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
     t7 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = MenuPanels_FindEntryByCallback64(0u, XI_CAST(unsigned char *, t6), t6, t7, in_ebx, t6, in_edi, edx, esi, t7, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = MenuPanels_FindEntryByCallback64(0u, XI_CAST(unsigned char *, t6), t6, t7, in_ebx, in_edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((int32_t)t8 < 0)
     {
         edx = t10;
@@ -82,8 +80,8 @@ L_1007bbbb: ;
         t11 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         *out_edx = t11;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t11, 0x1au, eax, 0u, ecx, edx), 0u);
-        t12 = machine_edx;
+        (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t11, 0x1au, eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (*out_edx);
         edx = t12;
     }
     *out_edx = edx;

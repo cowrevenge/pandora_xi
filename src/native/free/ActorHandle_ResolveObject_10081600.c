@@ -5,7 +5,7 @@
 #include "ActorHandle_Destructor_100814e0.h"
 #include "ActorHandle_SetFields_10081530.h"
 
-uint32_t ActorHandle_ResolveObject(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ActorHandle_ResolveObject(unsigned char *self, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -52,7 +52,7 @@ L_10081667: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
     t3 = (ActorHandle_Constructor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     (ActorHandle_Destructor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
 L_10081682: ;
     return 0u;

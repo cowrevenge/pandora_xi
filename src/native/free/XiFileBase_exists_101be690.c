@@ -4,7 +4,7 @@
 #include "free_close_10315ddf_10315ddf.h"
 #include "free_open_10315ebf_10315ebf.h"
 
-void XiFileBase_exists(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void XiFileBase_exists(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,11 +12,11 @@ void XiFileBase_exists(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (free_open_10315ebf(in_ecx, in_eax, 0u, param_1, in_ecx, in_edx), 0u);
+    iVar1 = (free_open_10315ebf((*out_ecx), (*out_eax), 0u, param_1, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if (iVar1 < 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      free_close_10315ddf(XI_CAST(unsigned char *, in_ecx), iVar1, param_1, 0u, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+      free_close_10315ddf(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_1, 0u, 0u, (*out_edx), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

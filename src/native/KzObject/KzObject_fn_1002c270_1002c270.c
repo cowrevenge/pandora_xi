@@ -4,11 +4,12 @@
 #include "KzObject_KzObject_sum_part_vertex_counts_1002a700.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-void KzObject_fn_1002c270(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void KzObject_fn_1002c270(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -20,7 +21,7 @@ void KzObject_fn_1002c270(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, ui
     piVar1 = (uint32_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(param_1, &pnx_callee_eax), 0u);
       this = (uint32_t)xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));
       while (this != (uint32_t)0x0) {
-        (KzObject_KzObject_sum_part_vertex_counts(0u, XI_CAST(struct KzObject *, 0u), this, param_1, 0, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (KzObject_KzObject_sum_part_vertex_counts(0u, XI_CAST(struct KzObject *, 0u), this, param_1, 0, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         piVar1 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) + 4);
         this = (uint32_t)xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));
       }

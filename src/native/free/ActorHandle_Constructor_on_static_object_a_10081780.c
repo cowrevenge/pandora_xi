@@ -3,7 +3,7 @@
 #include "ActorHandle_Constructor_on_static_object_a_10081780.h"
 #include "ActorHandle_Constructor_100814a0.h"
 
-void ActorHandle_Constructor_on_static_object_a(uint32_t in_eax, uint32_t in_edx)
+void ActorHandle_Constructor_on_static_object_a(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

@@ -4,7 +4,7 @@
 #include "Acter_TestFlagTable_10097e50.h"
 #include "KaMenuEvitem_fn_10087650_10087650.h"
 
-void YkMyroom_Clone_step_marker_display_enabled(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkMyroom_Clone_step_marker_display_enabled(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

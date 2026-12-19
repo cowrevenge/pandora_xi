@@ -1,9 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263f40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMediaSample_SetProperties_10263f40.h"
+#include "CreateMediaType_1026a660.h"
+#include "DeleteMediaType_1026a640.h"
 
-uint32_t CMediaSample_SetProperties(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CMediaSample_SetProperties(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -84,14 +97,14 @@ L_10264001: ;
 L_1026400d: ;
     if (ebp < 0x28u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_4 = 0u;
         goto L_10264045;
     }
     if ((xi_ld8(XI_PTR(unsigned char *, arg3) + (8)) & 8u) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_4 = 0u;
         goto L_10264045;
@@ -104,9 +117,9 @@ L_1026400d: ;
     return 0x80004003u;
 L_1026402b: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1026a660u)(eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(CreateMediaType(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_edx, in_esi, in_pf, in_sf, in_zf, in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         ecx = t2;
@@ -172,8 +185,8 @@ L_10264045: ;
             {
                 eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x1026a640u)(eax);
-                t13 = machine_edx;
+                (DeleteMediaType(eax, ebp, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+                t13 = (*out_edx);
                 edx = t13;
             }
             xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(loc_4));

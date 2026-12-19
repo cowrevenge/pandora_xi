@@ -4,10 +4,9 @@
 #include "Pool_InitSlots_1006ce40.h"
 #include "fn_103134c6_103134c6.h"
 
-void CMoProcessor_InitRotationMatrices(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CMoProcessor_InitRotationMatrices(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,8 +61,8 @@ uint32_t eax;
 ;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(ecx | 1u);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = fn_103134c6(0x1006cf90u, eax, edx, eax, ecx, &pnx_callee_ecx, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = fn_103134c6(0x1006cf90u, eax, edx, eax, ecx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }

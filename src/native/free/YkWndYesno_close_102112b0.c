@@ -6,9 +6,9 @@
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 #include "menu_holdtime_fn_10211340_10211340.h"
 
-void YkWndYesno_close(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
+void YkWndYesno_close(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,8 +40,8 @@ L_102112d9: ;
 L_102112df: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x10578188u))), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi);
-    t4 = machine_edx;
+    t3 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x10578188u))), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_edx);
     if ((uint8_t)t3 != 0u)
     {
         eax = t3;
@@ -54,13 +54,13 @@ L_102112df: ;
     arg_0x4 = (uint32_t)(0x10211330u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    HoldTimerMenu_open(XI_CAST(uint32_t *, t5), edx, edx); return;
+    HoldTimerMenu_open(XI_CAST(uint32_t *, t5), edx, 0u, t5, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10211302: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x10578188u))), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi);
-    t2 = machine_edx;
+    t1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x10578188u))), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u) goto L_1021132b;
     eax = t1;
     edx = t2;
@@ -71,7 +71,7 @@ L_10211302: ;
     return;
 L_10211324: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (menu_holdtime_fn_10211340(eax, ecx, edx), 0u);
+    (menu_holdtime_fn_10211340(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_1021132b: ;
     return;
 }

@@ -4,7 +4,7 @@
 #include "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_100fea90.h"
 #include "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c_inner_step_100feaf0.h"
 
-void CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,11 +12,11 @@ void CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c(uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint32_t uVar2;
-    cVar1 = CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step(in_ecx, in_eax, 0u);
+    cVar1 = CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step((*out_ecx), (*out_eax), param_2);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar2 = (CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c_inner_step(in_ecx, param_3, &pnx_callee_eax), 0u);
+      uVar2 = (CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c_inner_step((*out_ecx), param_3, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(uVar2); return;
 /* COW_LIFTED END */
 }

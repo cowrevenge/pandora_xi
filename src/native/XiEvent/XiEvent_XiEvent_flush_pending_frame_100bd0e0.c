@@ -3,7 +3,7 @@
 #include "XiEvent_XiEvent_flush_pending_frame_100bd0e0.h"
 #include "XiEvent_XiEvent_reset_frame_stack_100b38a0.h"
 
-void XiEvent_XiEvent_flush_pending_frame(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void XiEvent_XiEvent_flush_pending_frame(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

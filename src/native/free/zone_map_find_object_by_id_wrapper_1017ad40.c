@@ -3,7 +3,7 @@
 #include "zone_map_find_object_by_id_wrapper_1017ad40.h"
 #include "zone_map_find_object_by_id_101747f0.h"
 
-uint32_t zone_map_find_object_by_id_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t zone_map_find_object_by_id_wrapper(uint32_t arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -13,7 +13,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = (zone_map_find_object_by_id(arg1, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;

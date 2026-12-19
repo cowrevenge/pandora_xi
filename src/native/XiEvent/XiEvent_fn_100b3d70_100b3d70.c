@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
-    t1 = SearchUniqueID(arg1, edx, edx, &pnx_callee_edx);
+    t1 = SearchUniqueID(arg1, edx, &pnx_callee_edx);
     if (t1 == 0u)
     {
         eax = t1;

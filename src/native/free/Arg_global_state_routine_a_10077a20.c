@@ -5,12 +5,11 @@
 #include "FsMacroContainer_stopMacro_101a1cb0.h"
 #include "fn_10312031_10312031.h"
 
-void Arg_global_state_routine_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Arg_global_state_routine_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[640];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -59,15 +58,15 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-572), xi_ld32(pnx_sp0 + (-548)));
-    t2 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544))), loc_234, 0x103551e8u, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = machine_edx;
+    t2 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544))), loc_234, 0x103551e8u, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
     t4 = (t2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d494u));
     xi_st32(pnx_sp0 + (-556), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-560), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544))));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (548), xi_ld32(pnx_sp0 + (-552)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544)), t4);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
     {
         eax = t5;
@@ -82,8 +81,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (552), xi_ld32(pnx_sp0 + (-552)));
-    t7 = (CTkInputCtrl_fn_10159830(XI_CAST(struct CTkInputCtrl *, ecx), arg2, arg1, ecx, edx), 0u);
-    t8 = machine_edx;
+    t7 = (CTkInputCtrl_fn_10159830(XI_CAST(struct CTkInputCtrl *, ecx), arg2, arg1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-548));
     *out_edi = xi_ld32(pnx_sp0 + (-552));
     *out_edx = t8;
@@ -101,7 +100,7 @@ L_10077aa5: ;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (552), xi_ld32(pnx_sp0 + (-552)));
         t9 = (FsMacroContainer_stopMacro(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10662794u)))), 0u);
-        t10 = machine_edx;
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }

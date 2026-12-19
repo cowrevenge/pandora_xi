@@ -3,7 +3,7 @@
 #include "XiFileImpl_wraps_Swap16_102447a0.h"
 #include "ByteSwap_Swap16_1000d100.h"
 
-void XiFileImpl_wraps_Swap16(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiFileImpl_wraps_Swap16(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -35,8 +35,8 @@ L_102447b7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t2 = (ByteSwap_Swap16(t1, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)((uint16_t)t2));
     if (edi != 1u)
     {

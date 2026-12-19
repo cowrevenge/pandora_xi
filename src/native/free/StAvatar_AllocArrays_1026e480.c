@@ -5,14 +5,12 @@
 #include "StAvatar_InitModel_1026e550.h"
 #include "sqMemPoolAlloc_10275da0.h"
 
-void StAvatar_AllocArrays(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatar_AllocArrays(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,8 +36,8 @@ uint32_t ebx;
 ;
     *out_ecx = arg1 * 0xacu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = sqMemPoolAlloc(0u, 1u, arg1 * 0xacu, 0x103b17b4u, 0x487u, in_df, in_eax, in_ebp, ebx, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t2 = in_ecx;
+    t1 = sqMemPoolAlloc(0u, 1u, arg1 * 0xacu, 0x103b17b4u, 0x487u, in_df, in_eax, in_ebp, ebx, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = (*out_ecx);
     XI_GLOBAL(uint32_t, 0x1099aed0u) = (uint32_t)(t1);
 ;
     XI_GLOBAL(uint32_t, 0x1099aed4u) = (uint32_t)(arg2);
@@ -52,9 +50,9 @@ uint32_t ebx;
         *out_ecx = ecx;
         *out_edx = arg2 * 0xc0u;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t3 = sqMemPoolAlloc(0u, 1u, arg2 * 0xc0u, 0x103b17a8u, 0x494u, in_df, in_eax, in_ebp, ebx, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t4 = in_ecx;
-        t5 = in_edx;
+        t3 = sqMemPoolAlloc(0u, 1u, arg2 * 0xc0u, 0x103b17a8u, 0x494u, in_df, in_eax, in_ebp, ebx, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1099aedcu) = (uint32_t)(t3);
 ;
         if ((int32_t)arg2 <= 0)
@@ -72,8 +70,8 @@ L_1026e509: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
             (SqChannelDefaults_InitDefaults(XI_CAST(uint32_t *, t6)), 0u);
-            t7 = in_ecx;
-            t8 = in_edx;
+            t7 = (*out_ecx);
+            t8 = (*out_edx);
             if (esi != 1u)
             {
                 edx = t8;
@@ -98,8 +96,8 @@ L_1026e52a: ;
         t9 = esi + (XI_GLOBAL(uint32_t, 0x1099aed0u));
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        (StAvatar_InitModel(XI_CAST(uint32_t *, t9), in_ecx, in_edx, esi, &pnx_callee_eax), 0u);
-        t10 = in_ecx;
+        (StAvatar_InitModel(XI_CAST(uint32_t *, t9), esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_ecx);
         if (edi != 1u)
         {
             ecx = t10;

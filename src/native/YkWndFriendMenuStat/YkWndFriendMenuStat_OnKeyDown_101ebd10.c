@@ -5,10 +5,9 @@
 #include "YmSePlayBeep_10037c50.h"
 #include "gcConfSet2_100e46a0.h"
 
-void YkWndFriendMenuStat_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndFriendMenuStat_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -51,8 +50,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = POLSTAT_OnlineStatSet(t1, eax, ecx, edx);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, 0x10381fc7u + (uint32_t)(int16_t)eax)) != 1u)
     {
         eax = (t2 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x10381fc7u + (uint32_t)(int16_t)eax));
@@ -67,7 +66,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     t5 = gcConfSet2(1u, 1u, &pnx_callee_eax);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_101ebd5a: ;
@@ -75,15 +74,15 @@ L_101ebd5a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t7 = gcConfSet2(1u, 0u, &pnx_callee_eax);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 L_101ebd69: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = (uint32_t)(uintptr_t)((YmSePlayBeep((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
-    t10 = machine_edx;
+    t9 = (uint32_t)(uintptr_t)((YmSePlayBeep((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
 L_101ebd6e: ;

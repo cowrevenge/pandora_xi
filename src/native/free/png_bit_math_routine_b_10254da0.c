@@ -5,11 +5,8 @@
 #include "png_bit_math_routine_a_102545b0.h"
 #include "png_bit_math_small_c_10254bb0.h"
 
-void png_bit_math_routine_b(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void png_bit_math_routine_b(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,9 +24,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)((png_bit_math_small_c((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u), eax, in_edx), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((png_bit_math_small_c((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (xi_ld32(self + (4)) == xi_ld32(self + (8)))
     {
         ecx = t2;
@@ -43,9 +40,9 @@ uint32_t eax;
 L_10254db7: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (png_bit_math_routine_a(XI_CAST(unsigned char *, esi), esi, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (png_bit_math_routine_a(XI_CAST(unsigned char *, esi), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (esi + 0x30u != ebx)
     {
         eax = t4;
@@ -58,8 +55,8 @@ L_10254db7: ;
 L_10254dc5: ;
     t7 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    operator_delete(t7, in_eax);
-    t8 = machine_edx;
+    operator_delete(t7, (*out_eax));
+    t8 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(0u));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st32(self + (12), (uint32_t)(0u));

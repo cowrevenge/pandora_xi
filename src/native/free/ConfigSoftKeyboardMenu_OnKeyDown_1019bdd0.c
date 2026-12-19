@@ -5,10 +5,8 @@
 #include "ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper_1019bfa0.h"
 #include "FsConfig_setConfigValue_10193830.h"
 
-void ConfigSoftKeyboardMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void ConfigSoftKeyboardMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -38,15 +36,15 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1019bde2u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019bde2;
-    case 0x1019bdf1u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019bdf1;
-    case 0x1019bdf8u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019bdf8;
-    case 0x1019be0bu: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be0b;
-    case 0x1019be1eu: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be1e;
-    case 0x1019be31u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be31;
-    case 0x1019be4bu: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be4b;
-    case 0x1019be65u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be65;
-    case 0x1019be94u: eax = machine_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be94;
+    case 0x1019bde2u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019bde2;
+    case 0x1019bdf1u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019bdf1;
+    case 0x1019bdf8u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019bdf8;
+    case 0x1019be0bu: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be0b;
+    case 0x1019be1eu: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be1e;
+    case 0x1019be31u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be31;
+    case 0x1019be4bu: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be4b;
+    case 0x1019be65u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be65;
+    case 0x1019be94u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1019be94;
     default: break;
     }
 E_1019bdd0:
@@ -75,8 +73,8 @@ L_1019bdf8: ;
 E_1019bdf8:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t18 = (FsConfig_setConfigValue(0xc9u, 0u, (uint32_t)(int16_t)arg2 - 1u, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t19 = machine_edx;
+    t18 = (FsConfig_setConfigValue(0xc9u, 0u, (uint32_t)(int16_t)arg2 - 1u, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t19 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t19;
     return;
@@ -84,8 +82,8 @@ L_1019be0b: ;
 E_1019be0b:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = (FsConfig_setConfigValue(0xc9u, 1u, (uint32_t)(int16_t)arg2 - 1u, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t17 = machine_edx;
+    t16 = (FsConfig_setConfigValue(0xc9u, 1u, (uint32_t)(int16_t)arg2 - 1u, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t17 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t17;
     return;
@@ -93,8 +91,8 @@ L_1019be1e: ;
 E_1019be1e:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = (FsConfig_setConfigValue(0xc9u, 2u, (uint32_t)(int16_t)arg2 - 1u, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t15 = machine_edx;
+    t14 = (FsConfig_setConfigValue(0xc9u, 2u, (uint32_t)(int16_t)arg2 - 1u, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t15;
     return;
@@ -102,11 +100,11 @@ L_1019be31: ;
 E_1019be31:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = (FsConfig_setConfigValue(0xceu, 1u, (uint32_t)(int16_t)arg2 - 1u, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    t10 = (FsConfig_setConfigValue(0xceu, 1u, (uint32_t)(int16_t)arg2 - 1u, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (*out_edx);
     *out_edx = t11;
     t12 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper((uint32_t)(uintptr_t)(self), eax, edx), 0u));
-    t13 = machine_edx;
+    t13 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t13;
     return;
@@ -114,11 +112,11 @@ L_1019be4b: ;
 E_1019be4b:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (FsConfig_setConfigValue(0xceu, 2u, (uint32_t)(int16_t)arg2 - 1u, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t7 = machine_edx;
+    t6 = (FsConfig_setConfigValue(0xceu, 2u, (uint32_t)(int16_t)arg2 - 1u, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (*out_edx);
     *out_edx = t7;
     t8 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper((uint32_t)(uintptr_t)(self), eax, edx), 0u));
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t9;
     return;
@@ -126,11 +124,11 @@ L_1019be65: ;
 E_1019be65:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (FsConfig_setConfigValue(0xceu, 0u, (uint32_t)(int16_t)arg2 - 1u, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (FsConfig_setConfigValue(0xceu, 0u, (uint32_t)(int16_t)arg2 - 1u, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (*out_edx);
     *out_edx = t3;
     t4 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper((uint32_t)(uintptr_t)(self), eax, edx), 0u));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t5;
     return;
@@ -147,8 +145,8 @@ E_1019be85:
         *out_eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t20 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a6ccu, edx, 0u, &pnx_callee_edx), 0u);
-        t21 = machine_edx;
+        t20 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a6ccu, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t21 = (*out_edx);
         eax = t20;
         edx = t21;
     }

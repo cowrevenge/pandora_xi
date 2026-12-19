@@ -4,11 +4,9 @@
 #include "CTkEquip_IsEquipment_10131f10.h"
 #include "menu_tskill2_fn_101e0df0_101e0df0.h"
 
-uint32_t YkWndCombineCtrl_DispFilter(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndCombineCtrl_DispFilter(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,9 +32,9 @@ L_101e05a5: ;
     t1 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     t2 = (XI_GLOBAL(uint32_t, 0x105781a8u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, t2, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, in_edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;
@@ -58,7 +56,7 @@ L_101e05c4: ;
 L_101e05d8: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t6 = menu_tskill2_fn_101e0df0(XI_CAST(struct menu_tskill2 *, (XI_GLOBAL(uint32_t, 0x106634acu))), (uint32_t)(uint8_t)(eax));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     *out_edx = t7;
     return (-((uint8_t)t6 != 0u) & 0xffffbfa0u) - 0x7f7f7f80u;
     return eax;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkStringDlg_CTkStringDlg_end_text_input(struct CTkStringDlg *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx);
+void CTkStringDlg_CTkStringDlg_end_text_input(struct CTkStringDlg *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx);

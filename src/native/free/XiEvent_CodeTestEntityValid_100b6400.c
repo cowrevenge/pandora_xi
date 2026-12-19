@@ -5,10 +5,9 @@
 #include "XiEvent_eventgetcode_100afa90.h"
 #include "XiEvent_getwork_100af4b0.h"
 
-void XiEvent_CodeTestEntityValid(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiEvent_CodeTestEntityValid(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,12 +20,12 @@ uint32_t edx;
     uint32_t t6;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (uint32_t)(uintptr_t)(self), edx), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_edx = t3;
-    t4 = SearchUniqueID(t1, edx, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = SearchUniqueID(t1, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         edx = t5;

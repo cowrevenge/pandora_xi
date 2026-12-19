@@ -3,7 +3,7 @@
 #include "YkFurniture_OnMove_inner_step_101cd060.h"
 #include "config_get_value_10193850.h"
 
-uint32_t YkFurniture_OnMove_inner_step(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t YkFurniture_OnMove_inner_step(uint32_t arg1, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -13,7 +13,7 @@ double d2;
     double d3;
     uint32_t t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (config_get_value(0xc1u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t1 = (config_get_value(0xc1u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
     if (t1 == 1u) goto L_101cd097;
     d2 = (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (80))) + (76));
     d3 = (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (80))) + (88));

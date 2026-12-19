@@ -3,7 +3,7 @@
 #include "sse2_D3DXMatrixRotationX_102fb310.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXMatrixRotationX(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x0, uint32_t *out_edx)
+void sse2_D3DXMatrixRotationX(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -24,7 +24,7 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-64)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10309be0u)(xi_ld32(pnx_sp0 + (-80)), xi_ld32(pnx_sp0 + (-76)), xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)));
-    t1 = machine_edx;
+    t1 = (*out_edx);
     { /* movaps xmm1, xmmword ptr [0x109fa1d0] */ uint32_t A = 0x109fa1d0u; pnx_xmm[1] = pnx_ld128(A); }
     { /* movaps xmm2, xmmword ptr [0x109fa1b0] */ uint32_t A = 0x109fa1b0u; pnx_xmm[2] = pnx_ld128(A); }
     { /* movaps xmm3, xmm0 */ pnx_xmm[3] = pnx_xmm[0]; }

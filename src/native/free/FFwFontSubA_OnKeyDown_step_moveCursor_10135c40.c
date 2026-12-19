@@ -5,7 +5,7 @@
 #include "CTkEquip_do_moveCursor_10131840.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-void FFwFontSubA_OnKeyDown_step_moveCursor(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx)
+void FFwFontSubA_OnKeyDown_step_moveCursor(unsigned char *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -39,14 +39,14 @@ uint32_t eax;
         goto L_10135c5f;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, eax, ecx, in_edx, zf, &pnx_callee_eax), 0u);
+    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, zf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     return;
 L_10135c5f: ;
     if (eax != 1u) goto L_10135d5d;
     if (xi_ld16(self + (32)) != 0u) goto L_10135c84;
     eax = (eax & 0xffff0000u) | xi_ld16(self + (32));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, eax, ecx, in_edx, zf, &pnx_callee_eax), 0u);
+    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, zf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     return;
 L_10135c84: ;
     if ((int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (88)) < 0)
@@ -81,7 +81,7 @@ L_10135cbf: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t4 = equip_slot_index_from_id(t3, &pnx_callee_edx);
-    t5 = in_ecx;
+    t5 = (*out_ecx);
     if ((int16_t)t4 < 0) goto L_10135cef;
     eax = t4;
     ecx = t5;
@@ -110,7 +110,7 @@ L_10135d0a: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t9 = equip_slot_index_from_id(t8, &pnx_callee_edx);
-    t10 = in_ecx;
+    t10 = (*out_ecx);
     if ((int16_t)t9 < 0)
     {
         ecx = t10;
@@ -135,7 +135,7 @@ L_10135d46: ;
     t12 = xi_mods(edi, esi);
     t13 = (t11 & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, 0x1036f744u + t12));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), t13, 1u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), t13, 1u, 0u, 0u, 0u, 0u, ebx, edi, 0u, esi, 0u, 0u, pf, sf, zf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 L_10135d5d: ;
     return;
 }

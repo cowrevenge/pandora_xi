@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_amsg_exit_1031680c_1031680c.h"
 #include "free_FF_MSGBANNER_10321d23_10321d23.h"
+#include "free_NMSG_WRITE_10321d5c_10321d5c.h"
 
-uint32_t free_amsg_exit_1031680c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_amsg_exit_1031680c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -23,11 +25,11 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10316816u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_10316816;
-    case 0x1031681au: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1031681a;
-    case 0x10316823u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_10316823;
-    case 0x10316828u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10316828;
-    case 0x10316831u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10316831;
+    case 0x10316816u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_10316816;
+    case 0x1031681au: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1031681a;
+    case 0x10316823u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_10316823;
+    case 0x10316828u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10316828;
+    case 0x10316831u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10316831;
     default: break;
     }
 E_1031680c:
@@ -59,9 +61,9 @@ E_10316823:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t2 = (free_FF_MSGBANNER_10321d23(ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = (free_FF_MSGBANNER_10321d23(0u, 0u, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     eax = t2;
     ecx = t3;
     edx = t4;
@@ -72,9 +74,9 @@ E_10316828:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10321d5cu)(arg1);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = (free_NMSG_WRITE_10321d5c(0u, arg1, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     eax = t5;
     ecx = t6;
     edx = t7;

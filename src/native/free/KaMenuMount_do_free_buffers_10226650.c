@@ -8,9 +8,10 @@
 #include "KaMenuMount_do_free_buffers_inner_step_10226600.h"
 #include "MenuPanels_TestBit_wrapper_102264e0.h"
 
-void KaMenuMount_do_free_buffers(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void KaMenuMount_do_free_buffers(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -21,8 +22,8 @@ void KaMenuMount_do_free_buffers(uint32_t param_1, uint32_t param_2, uint32_t in
     int iVar4;
     int iVar5;
     iVar5 = 0;
-      (KaListBox_free_buffers(XI_CAST(unsigned char *, param_1), in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (KaMenuMagicSel_fn_10221900(270690016u, 64u, in_esi, 12u, in_edi, in_edx), 0u);
+      (KaListBox_free_buffers(XI_CAST(unsigned char *, param_1), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (KaMenuMagicSel_fn_10221900(270690016u, 64u, in_esi, 12u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       iVar4 = 0;
       do {
         uVar3 = (KaMenuMount_do_free_buffers_inner_step(iVar4, &pnx_callee_eax), 0u);
@@ -35,12 +36,12 @@ void KaMenuMount_do_free_buffers(uint32_t param_1, uint32_t param_2, uint32_t in
         }
         iVar4 = iVar4 + 1;
       } while (iVar4 < 0x40);
-      (KaListBox_SetListCnt(XI_CAST(unsigned char *, param_1), iVar5, 0, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (KaListBox_SetListCnt(XI_CAST(unsigned char *, param_1), iVar5, 0, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(1));
       if (iVar5 <= param_2) {
         param_2 = iVar5 + -1;
       }
-      (KaListBox_SetCursor(XI_CAST(unsigned char *, param_1), param_2, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (KaListBox_SetCursor(XI_CAST(unsigned char *, param_1), param_2, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

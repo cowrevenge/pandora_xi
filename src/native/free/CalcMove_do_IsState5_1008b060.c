@@ -1,8 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008b060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CalcMove_do_IsState5_1008b060.h"
+#include "CalcMove_fn_10095680_10095680.h"
+#include "CalcMove_fn_100956a0_100956a0.h"
 
-void CalcMove_do_IsState5(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CalcMove_do_IsState5(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,8 +31,8 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095680u)(0xffu);
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(CalcMove_fn_10095680((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffu));
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -40,8 +42,8 @@ uint32_t eax;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(0xffu);
-    t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)(CalcMove_fn_100956a0((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffu));
+    t4 = (*out_edx);
     if ((uint8_t)t3 != 0u)
     {
         eax = t3;
@@ -68,7 +70,7 @@ uint32_t eax;
     t6 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (664))))(t5, 0x306c7440u, t5, 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 L_1008b0d3: ;
@@ -85,7 +87,7 @@ L_1008b0d3: ;
         t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (664))))(t9, 0x30727440u, t9, 0u);
-        t12 = machine_edx;
+        t12 = (*out_edx);
         eax = t11;
         edx = t12;
     }

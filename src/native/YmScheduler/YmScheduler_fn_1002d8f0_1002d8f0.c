@@ -4,9 +4,8 @@
 #include "CYyOs2VtxBuffer_ctor_alt_1002d680.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void YmScheduler_fn_1002d8f0(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmScheduler_fn_1002d8f0(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -34,10 +33,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1002d937u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(struct YmScheduler *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d937;
-    case 0x1002d95cu: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(struct YmScheduler *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d95c;
-    case 0x1002d96bu: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(struct YmScheduler *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d96b;
-    case 0x1002d972u: eax = in_eax; ecx = in_ecx; edx = in_edx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d972;
+    case 0x1002d937u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmScheduler *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d937;
+    case 0x1002d95cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmScheduler *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d95c;
+    case 0x1002d96bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmScheduler *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d96b;
+    case 0x1002d972u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1002d972;
     default: break;
     }
 E_1002d8f0:
@@ -75,10 +74,10 @@ E_1002d937:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x9eu, 4u);
-        t14 = in_edx;
+        t14 = (*out_edx);
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t13), t14, &pnx_callee_edx), 0u);
-        t15 = in_edx;
+        (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t13), t14, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t15 = (*out_edx);
         XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
         if (t13 != 0u)
@@ -88,7 +87,7 @@ E_1002d937:
 E_1002d95c:
             t16 = ((uint32_t)(uintptr_t)self->field_0x14);
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t17 = CYyOs2VtxBuffer_ctor_alt(XI_CAST(unsigned char *, edi), t16, t16, edx, edx);
+            t17 = CYyOs2VtxBuffer_ctor_alt(XI_CAST(unsigned char *, edi), t16, t16, edx, (uint32_t *)(uintptr_t)(out_edx));
             if (t17 != 0u)
             {
                 eax = t17;

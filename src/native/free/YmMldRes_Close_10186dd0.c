@@ -1,12 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10186dd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmMldRes_Close_10186dd0.h"
+#include "XiArea_dtor_10187470.h"
 #include "XiZone_FindSubArea_101889c0.h"
 #include "operator_delete_10311bf0.h"
 
-void YmMldRes_Close(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void YmMldRes_Close(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,9 +48,9 @@ L_10186de5: ;
             *out_edx = edx;
             t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t3 = (XiZone_FindSubArea(t1, eax, ecx, edx, &pnx_callee_eax), 0u);
-            t4 = in_ecx;
-            t5 = machine_edx;
+            t3 = (XiZone_FindSubArea(t1, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t4 = (*out_ecx);
+            t5 = (*out_edx);
             if (t3 == (XI_GLOBAL(uint32_t, 0x1065cb04u)))
             {
                 ecx = t4;
@@ -66,14 +67,14 @@ L_10186de5: ;
                     *out_edi = edi;
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                    t6 = ((uint32_t (*)(void))(uintptr_t)0x10187470u)();
-                    t7 = in_ecx;
-                    t8 = machine_edx;
+                    t6 = (XiArea_dtor(XI_CAST(unsigned char *, edi), edx, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    t7 = (*out_ecx);
+                    t8 = (*out_edx);
                     *out_ecx = t7;
                     *out_edx = t8;
                     ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(edi);
-                    t9 = in_ecx;
-                    t10 = machine_edx;
+                    t9 = (*out_ecx);
+                    t10 = (*out_edx);
                     ecx = t9;
                     edx = t10;
                 }
@@ -93,7 +94,7 @@ L_10186de5: ;
             eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-            t11 = operator_delete(eax, machine_eax);
+            t11 = operator_delete(eax, (*out_eax));
             xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(0u));
             xi_st32(XI_PTR(unsigned char *, arg1) + (104), (uint32_t)(0u));
             xi_st32(XI_PTR(unsigned char *, arg1) + (112), (uint32_t)(0u));

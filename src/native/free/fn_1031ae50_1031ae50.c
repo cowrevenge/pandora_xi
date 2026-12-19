@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_1031ae50_1031ae50.h"
 
-uint32_t fn_1031ae50(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t fn_1031ae50(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,10 +15,10 @@ uint32_t eax;
     double xin0 = xi_st(pnx_st, pnx_top, 0);
     switch (pnx_entry)
     {
-    case 0x1031ae64u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_ebp = machine_ebp; goto E_1031ae64;
-    case 0x1031ae70u: eax = in_eax; in_edx = machine_edx; in_ebp = machine_ebp; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031ae70;
-    case 0x1031ae72u: eax = in_eax; in_edx = machine_edx; in_ebp = machine_ebp; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031ae72;
-    case 0x1031ae73u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_ebp = machine_ebp; goto E_1031ae73;
+    case 0x1031ae64u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = machine_ebp; goto E_1031ae64;
+    case 0x1031ae70u: eax = in_eax; in_edx = (*out_edx); in_ebp = machine_ebp; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031ae70;
+    case 0x1031ae72u: eax = in_eax; in_edx = (*out_edx); in_ebp = machine_ebp; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031ae72;
+    case 0x1031ae73u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = machine_ebp; goto E_1031ae73;
     default: break;
     }
 E_1031ae50:

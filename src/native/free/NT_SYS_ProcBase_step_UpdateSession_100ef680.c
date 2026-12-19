@@ -3,7 +3,7 @@
 #include "NT_SYS_ProcBase_step_UpdateSession_100ef680.h"
 #include "NetCellFont_UpdateSession_100f9d50.h"
 
-uint32_t NT_SYS_ProcBase_step_UpdateSession(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t NT_SYS_ProcBase_step_UpdateSession(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,13 +33,13 @@ L_100ef6b3: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(arg1, arg1);
-    t2 = in_ecx;
-    t3 = machine_edx;
-    (NetCellFont_UpdateSession(in_eax, 0u, 0u, in_ecx, 0u, t3, 0u), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    (NetCellFont_UpdateSession((*out_eax), 0u, 0u, (*out_ecx), 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return t1;
 L_100ef6d6: ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (NetCellFont_UpdateSession(in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u), 0u);
+    (NetCellFont_UpdateSession((*out_eax), 0u, 0u, (*out_ecx), 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return arg1;
     return eax;
 }

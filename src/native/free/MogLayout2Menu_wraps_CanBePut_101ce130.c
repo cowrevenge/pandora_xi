@@ -4,9 +4,8 @@
 #include "MogLayout2Menu_wraps_CanBePut_101ce130.h"
 #include "YkFurniture_CanBePut_101cebf0.h"
 
-uint32_t MogLayout2Menu_wraps_CanBePut(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t MogLayout2Menu_wraps_CanBePut(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,7 +23,7 @@ uint32_t ebp;
     t1 = xi_ld16(self + (12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = (uint32_t)(uintptr_t)(YkFurniture_CanBePut((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
         ebp = t1;
@@ -43,8 +42,8 @@ L_101ce151: ;
                 ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                t4 = MogLayout2Menu_wraps_CanBePut(XI_CAST(unsigned char *, ecx), edx, edx, &pnx_callee_edx);
-                t5 = machine_edx;
+                t4 = MogLayout2Menu_wraps_CanBePut(XI_CAST(unsigned char *, ecx), edx, (uint32_t *)(uintptr_t)(out_edx));
+                t5 = (*out_edx);
                 edx = t5;
                 ebp = ebp + t4;
             }

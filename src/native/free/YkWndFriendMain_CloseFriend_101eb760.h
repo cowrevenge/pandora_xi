@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndFriendMain_CloseFriend(uint32_t in_eax, uint32_t in_edx);
+void YkWndFriendMain_CloseFriend(uint32_t in_eax, uint32_t *out_edx);

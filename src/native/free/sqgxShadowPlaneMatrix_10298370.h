@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqgxShadowPlaneMatrix(uint32_t arg1, uint32_t in_ecx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx);
+void sqgxShadowPlaneMatrix(uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx);

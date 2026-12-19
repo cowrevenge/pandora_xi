@@ -1,13 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019de50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyboardConfigMenu_do_set_master_volume_and_reset_1019de50.h"
+#include "Gfx_ApplyAspectScale_10002e80.h"
+#include "YmMusicServer_SetBaseVolume_100372a0.h"
 #include "YmSoundElem_SetBaseVolume_10035e80.h"
+#include "music_volume_config_apply_100372e0.h"
 
-void FsKeyboardConfigMenu_do_set_master_volume_and_reset(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsKeyboardConfigMenu_do_set_master_volume_and_reset(unsigned char *self, uint32_t arg1, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -53,30 +54,30 @@ L_1019de69: ;
     *out_edx = ((int32_t)t7 <= 0) - 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035ec0u)(0x3f800000u);
-    t10 = in_ecx;
-    t11 = in_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     *out_ecx = t10;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100372e0u)(0x3f800000u);
-    t13 = in_ecx;
-    t14 = in_edx;
+    t12 = (music_volume_config_apply(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     t15 = arg_0x8;
     *out_ecx = t13;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t16 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, t15), 0u, 0u, 0u, t15, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t17 = in_ecx;
-    t18 = in_edx;
+    t16 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, t15), 0u, t15, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100372a0u)(t15);
+    (YmMusicServer_SetBaseVolume(t15, 0u, t15, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 L_1019deb8: ;
     t4 = arg_0x8 & ((int32_t)arg_0x8 <= 0) - 1u;
     t5 = arg_0x8;
     xi_st32(self + (48), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10002e80u)(t4);
+    Gfx_ApplyAspectScale(XI_CAST(unsigned char *, t4), t4, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_1019ded5: ;
     t3 = ((int32_t)arg_0x8 <= 0) - 1u & arg_0x8;

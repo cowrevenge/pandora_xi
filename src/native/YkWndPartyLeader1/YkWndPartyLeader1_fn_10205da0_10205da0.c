@@ -9,12 +9,10 @@
 #include "call_gcGroupLeaveSet_stub_10204f90.h"
 #include "party_menu_open_name_search_10204ed0.h"
 
-void YkWndPartyLeader1_fn_10205da0(struct YkWndPartyLeader1 *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndPartyLeader1_fn_10205da0(struct YkWndPartyLeader1 *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -52,41 +50,41 @@ uint32_t eax;
 L_10205db2: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    YkWndPartyLeader1_fn_10204d50(XI_PTRP(struct YkWndPartyLeader1 *, self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndPartyLeader1_fn_10204d50(XI_PTRP(struct YkWndPartyLeader1 *, self), in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10205dbb: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (YkWndPartyMember_OnOK(0u, eax, in_ecx, machine_edx, eax, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (YkWndPartyMember_OnOK(0u, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 L_10205dc3: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = (call_gcGroupLeaveSet_stub(0u, eax, edx), 0u);
-    t6 = machine_edx;
+    t5 = (call_gcGroupLeaveSet_stub(0u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_10205dcb: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    YkWndPartyLeader1_OnOK_step_CloseDrawMenu((uint32_t)(uintptr_t)(self), eax, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    YkWndPartyLeader1_OnOK_step_CloseDrawMenu((uint32_t)(uintptr_t)(self), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 L_10205dd4: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    YkWndPartyLeader1_OnOK_step_SetModeFwd((uint32_t)(uintptr_t)(self), in_edx, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndPartyLeader1_OnOK_step_SetModeFwd((uint32_t)(uintptr_t)(self), in_edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10205ddd: ;
     t4 = (eax & 0xffffff00u) | (self->field_0x2c) == 0u;
     arg_0x4 = (uint32_t)(t4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    YkWndParty_OpenConfirmYesno(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), t4, 0u, in_edx, in_edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndParty_OpenConfirmYesno(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), t4, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10205dee: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = party_menu_open_name_search(eax, 0u, 0u, 0u, 0u, edx, 0u);
-    t3 = machine_edx;
+    t2 = party_menu_open_name_search(eax, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 L_10205df3: ;

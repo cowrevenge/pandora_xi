@@ -3,7 +3,7 @@
 #include "TexMgr_GetField8_wrapper_b_1003ac40.h"
 #include "TexMgr_GetField8_1003aab0.h"
 
-uint32_t TexMgr_GetField8_wrapper_b(unsigned char *self, uint32_t in_ecx)
+uint32_t TexMgr_GetField8_wrapper_b(unsigned char *self, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -19,7 +19,7 @@ uint32_t eax;
     xi_st32(self + (12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
         eax = t1;

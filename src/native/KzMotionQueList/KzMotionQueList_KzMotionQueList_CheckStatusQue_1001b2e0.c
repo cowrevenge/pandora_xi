@@ -4,10 +4,10 @@
 #include "KzMotionQueList_KzMotionQueList_GetPrev_1001b0f0.h"
 #include "KzQue_CheckStatus_1001b5d0.h"
 
-void KzMotionQueList_KzMotionQueList_CheckStatusQue(struct KzMotionQueList *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+void KzMotionQueList_KzMotionQueList_CheckStatusQue(struct KzMotionQueList *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -49,8 +49,8 @@ L_1001b2f1: ;
         *out_edx = edx;
         t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
-        t2 = KzQue_CheckStatus(XI_CAST(unsigned char *, esi), eax, esi, machine_edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
-        t3 = machine_edx;
+        t2 = KzQue_CheckStatus(XI_CAST(unsigned char *, esi), eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t3 = (*out_edx);
         if (t2 != 0u)
         {
             edi = t1;
@@ -60,7 +60,7 @@ L_1001b2f1: ;
             t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
             t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (36))))(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
-            t11 = machine_edx;
+            t11 = (*out_edx);
             eax = t10;
             edx = t11;
         }
@@ -79,7 +79,7 @@ L_1001b2f1: ;
                 t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (508))))(arg1, 1u);
-                t6 = machine_edx;
+                t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
             }
@@ -101,8 +101,8 @@ L_1001b31c: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = (KzMotionQueList_KzMotionQueList_GetPrev(0u, XI_PTRP(struct KzMotionQueList *, self), esi, eax, (uint32_t)(uintptr_t)(self), edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t8 = machine_edx;
+    t7 = (KzMotionQueList_KzMotionQueList_GetPrev(0u, XI_PTRP(struct KzMotionQueList *, self), esi, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
     goto L_1001b332;

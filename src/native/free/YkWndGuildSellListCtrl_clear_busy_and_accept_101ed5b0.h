@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndGuildSellListCtrl_clear_busy_and_accept(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void YkWndGuildSellListCtrl_clear_busy_and_accept(uint32_t *param_1, uint32_t *out_eax);

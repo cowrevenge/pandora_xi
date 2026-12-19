@@ -2,13 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResource_global_state_virtual_call_small_100746c0.h"
 
-void YmResource_global_state_virtual_call_small(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YmResource_global_state_virtual_call_small(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_edx) + (192))))(in_eax);
+    ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_edx)) + (192))))(in_eax);
       return;
 /* COW_LIFTED END */
 }

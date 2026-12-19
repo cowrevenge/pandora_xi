@@ -5,7 +5,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "LobbyUi_WaitForState1_1023e4d0.h"
 
-void DoLicenseWindow(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void DoLicenseWindow(uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -17,9 +17,9 @@ void DoLicenseWindow(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272139168u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272139168u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), (XI_GLOBAL(uint32_t, 0x10669000u)) + 0x1c, in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139168u, in_edx, 0u, &pnx_callee_edx), 0u);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272139168u, 1u, 0u, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272139168u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x10669000u)) + 0x1c, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139168u, (*out_edx), 0u, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669000u))) + (24))); return;
 /* COW_LIFTED END */
 }

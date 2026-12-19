@@ -3,11 +3,10 @@
 #include "Gfx_DrawWireBox_10182f10.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-uint32_t Gfx_DrawWireBox(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Gfx_DrawWireBox(uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 double d10;
     double d11;
     double d12;
@@ -338,20 +337,20 @@ double d10;
     *out_eax = t49;
     *out_edx = t45;
     t50 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t49) + (0))) + (304))))(xi_ld32(XI_PTR(unsigned char *, t49) + (0)), t49, 0x142u);
-    t51 = in_edx;
+    t51 = (*out_edx);
     *out_edx = t51;
-    t52 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 3u, 4u, 0x10631d50u, 0x18u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t53 = in_edx;
+    t52 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 3u, 4u, 0x10631d50u, 0x18u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t53 = (*out_edx);
     *out_edx = t53;
-    t54 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 3u, 4u, 0x10631e10u, 0x18u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t55 = in_edx;
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 4u, 0x10631c90u, 0x18u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+    t54 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 3u, 4u, 0x10631e10u, 0x18u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t55 = (*out_edx);
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 4u, 0x10631c90u, 0x18u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t56 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
     *out_eax = t56;
     *out_edx = (XI_GLOBAL(uint32_t, 0x1045666cu));
     t57 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     t58 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t56) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, t56) + (0)), t56, 0x89u, 1u);
-    t59 = in_edx;
+    t59 = (*out_edx);
     *out_edx = t59;
     return t58;
     return 0u;

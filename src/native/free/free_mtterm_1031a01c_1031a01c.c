@@ -3,10 +3,9 @@
 #include "free_mtterm_1031a01c_1031a01c.h"
 #include "free_mtdeletelocks_1031cfaa_1031cfaa.h"
 
-void free_mtterm_1031a01c(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx)
+void free_mtterm_1031a01c(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -15,9 +14,9 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    (free_mtdeletelocks_1031cfaa((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (free_mtdeletelocks_1031cfaa((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x103d0900u)) != 0xffffffffu)
     {
         eax = (XI_GLOBAL(uint32_t, 0x103d0900u));

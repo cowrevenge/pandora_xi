@@ -3,7 +3,7 @@
 #include "menu_abisortw_fn_10226590_10226590.h"
 #include "KaMenuMagicSel_dtor_102218c0.h"
 
-void menu_abisortw_fn_10226590(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_abisortw_fn_10226590(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -13,7 +13,7 @@ void menu_abisortw_fn_10226590(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033c180u);
 ;
-    pnx_tail_102218c0_10226590((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
+    pnx_tail_102218c0_10226590((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

@@ -4,10 +4,11 @@
 #include "CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_ToggleTo_10162fb0.h"
 #include "CTkDrawMessageWindow_fn_10162f30_10162f30.h"
 
-void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag(uint32_t param_1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag(uint32_t param_1, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -15,13 +16,13 @@ void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag(uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_ToggleTo(0u, 0u, (XI_GLOBAL(uint32_t, 0x10621940u)), in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, (XI_GLOBAL(uint32_t, 0x10621940u)), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    iVar1 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_ToggleTo(0u, 0u, (XI_GLOBAL(uint32_t, 0x10621940u)), (*out_edx), in_esi, in_esi, (XI_GLOBAL(uint32_t, 0x10621940u)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       if (iVar1 == 0) {
-        (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_ToggleTo(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, (XI_GLOBAL(uint32_t, 0x1062193cu)), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_ToggleTo(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), (*out_edx), in_esi, in_esi, (XI_GLOBAL(uint32_t, 0x1062193cu)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         return;
       }
-      (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 0, in_ebx, in_ecx, in_edx, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebx), 0u);
-      (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 1, in_ebx, in_ecx, in_edx, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebx), 0u);
+      (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 0, (*out_edx), in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 1, (*out_edx), in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

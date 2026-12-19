@@ -5,7 +5,7 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqshTriMeshCalcVertexNormals_inner_step_102aa0c0.h"
 
-void sqshTriMeshCalcVertexNormals(uint32_t param_1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx)
+void sqshTriMeshCalcVertexNormals(uint32_t param_1, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -21,8 +21,8 @@ void sqshTriMeshCalcVertexNormals(uint32_t param_1, uint32_t in_ecx, uint32_t in
     uint32_t puVar4;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (52));
       if ((iVar1 == 0) || ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (20)) == 0)) {
-        sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        sq_debug_printf(272362148u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272316316u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272362148u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       else {
         iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (76));

@@ -6,6 +6,7 @@
 uint32_t task_wait(unsigned char *self, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -23,6 +24,6 @@ const uint32_t eax = xi_ld32(self + (8));
     const uint32_t ecx = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + eax * 4u + 8u));
 
     /* Tail jmp to FUN_10039700, which ends in ret 4. */
-    return task_wait_inner_step(ecx, XI_CAST(unsigned char *, arg_0x4), eax, ecx, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    return task_wait_inner_step(ecx, XI_CAST(unsigned char *, arg_0x4), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return eax;
 }

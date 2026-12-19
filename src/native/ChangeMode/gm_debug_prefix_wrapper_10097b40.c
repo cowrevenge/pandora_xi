@@ -3,7 +3,7 @@
 #include "gm_debug_prefix_wrapper_10097b40.h"
 #include "gm_debug_prefix_10097b50.h"
 
-void gm_debug_prefix_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gm_debug_prefix_wrapper(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -5,7 +5,7 @@
 #include "YkFurniture_GetZSize_101ceb40.h"
 #include "YkFurniture_YkFurniture_compute_101cce60.h"
 
-void YkFurniture_YkFurniture_Move_step_compute(struct YkFurniture *self, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkFurniture_YkFurniture_Move_step_compute(struct YkFurniture *self, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -29,7 +29,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t2 = (YkFurniture_YkFurniture_compute(t1, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) >= (int32_t)xi_ld8(XI_PTR(unsigned char *, t2) + (0)))
     {
         edx = t3;
@@ -50,7 +50,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t4 = (YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if ((int32_t)(t4 + xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) < (int32_t)xi_ld8(XI_PTR(unsigned char *, esi) + (1)))
     {
         edx = t5;
@@ -67,7 +67,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t8 = (YkFurniture_GetZSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     if ((int32_t)(t8 + xi_ld32(XI_PTR(unsigned char *, arg3) + (0))) >= (int32_t)xi_ld8(XI_PTR(unsigned char *, esi) + (3)))
     {
         edx = t9;

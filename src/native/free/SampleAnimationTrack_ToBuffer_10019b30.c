@@ -6,10 +6,9 @@
 #include "Quat_SetIdentityChained_10032a40.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t SampleAnimationTrack_ToBuffer(unsigned char *self, uint32_t arg5, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SampleAnimationTrack_ToBuffer(unsigned char *self, uint32_t arg5, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[176];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 136;
@@ -83,14 +82,14 @@ double d1;
     *out_edx = in_edx;
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (-108), xi_ld32(pnx_sp0 + (-92)));
-    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t3 = machine_edx;
+    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t2));
     d4 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x10) - (double)(int64_t)cow_i64(t2, 0u));
     arg_0x10 = xi_as_u32((float)((float)d4));
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, edx, &pnx_callee_eax), 0u);
+    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = arg_0x8 * 0x15u;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(t5));
     t6 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + t5 * 4u + 0x3eu);
@@ -235,7 +234,7 @@ L_10019cea: ;
     if ((int32_t)ebp < 5)
     {
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-        (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), eax, edx, &pnx_callee_eax), 0u);
+        (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = arg5 + edi * 0x34u;
         t8 = xi_ld32(pnx_sp0 + (-32));
         xi_st32(XI_PTR(unsigned char *, t7) + (0), (uint32_t)(t8));
@@ -254,7 +253,7 @@ L_10019cea: ;
         *out_eax = t7;
         *out_edx = t7;
         t12 = (KzFQuat_fn_10032a70(), 0u);
-        t13 = machine_edx;
+        t13 = (*out_edx);
         eax = t12;
         edx = t13;
     }

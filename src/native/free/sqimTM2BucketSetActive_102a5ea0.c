@@ -3,12 +3,11 @@
 #include "sqimTM2BucketSetActive_102a5ea0.h"
 #include "sqMemFree_10276110.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqimTM2BucketNew_in_file_sqimImageTM2_102a5f00.h"
 
-void sqimTM2BucketSetActive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+void sqimTM2BucketSetActive(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,7 +30,7 @@ L_102a5eb2: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(void))(uintptr_t)0x102a5f00u)();
-    t2 = machine_edx;
+    t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109a2864u) = (uint32_t)(t1);
 ;
     *out_edx = t2;
@@ -72,9 +71,9 @@ L_102a5f5c: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        sqMemFree(eax, 0x103bde10u, 0x57u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        sqMemFree(eax, 0x103bde10u, 0x57u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         if (t3 != 0u)
         {
             eax = t3;

@@ -3,7 +3,7 @@
 #include "XiExit_10015f50.h"
 #include "XiFileManager_fileSystemUninit_101c4680.h"
 
-void XiExit(uint32_t in_edx, uint32_t machine_edx)
+void XiExit(uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,7 +16,7 @@ uint32_t ecx;
         ecx = (XI_GLOBAL(uint32_t, 0x10662dccu));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         XiFileManager_fileSystemUninit(XI_CAST(unsigned char *, ecx));
-        t1 = machine_edx;
+        t1 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x10662dccu)) != 0u)
         {
             ecx = (XI_GLOBAL(uint32_t, 0x10662dccu));

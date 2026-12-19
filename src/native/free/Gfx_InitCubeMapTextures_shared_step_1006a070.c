@@ -3,7 +3,7 @@
 #include "Gfx_InitCubeMapTextures_shared_step_1006a070.h"
 #include "KO_MapLocation_fn_1000a070_1000a070.h"
 
-uint32_t Gfx_InitCubeMapTextures_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Gfx_InitCubeMapTextures_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,16 +24,16 @@ uint32_t t1;
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (244))))(t2, t1, 0u, 0u);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     t4 = xi_ld32(self + (3772));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
     t5 = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (244))))(t3, t4, 1u, 0u);
-    t6 = in_edx;
+    t6 = (*out_edx);
     t7 = xi_ld32(self + (3772));
     t8 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (244))))(t8, t7, 2u, 0u);
-    t9 = in_ecx;
+    t9 = (*out_ecx);
     t10 = xi_ld32(self + (3772));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t10) + (0))) + (244))))(t9, t10, 3u, 0u);
     *out_eax = arg3;

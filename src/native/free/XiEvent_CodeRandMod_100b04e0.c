@@ -5,9 +5,8 @@
 #include "XiEvent_setwork_100af310.h"
 #include "rand_103149e0.h"
 
-void XiEvent_CodeRandMod(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiEvent_CodeRandMod(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -23,9 +22,9 @@ uint32_t eax;
     uint32_t t6;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 + 1u == 0u)
     {
         eax = t1;
@@ -38,7 +37,7 @@ uint32_t eax;
         edx = t3;
         esi = t1 + 1u;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = rand(XI_CAST(unsigned char *, ecx), edx, edx, &pnx_callee_edx);
+        t4 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
         t5 = xi_divs(t4, esi);
         t6 = xi_mods(t4, esi);
         eax = t5;
@@ -46,7 +45,7 @@ uint32_t eax;
         esi = t6;
     }
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (XiEvent_setwork(1u, esi, eax, (uint32_t)(uintptr_t)(self), edx, esi), 0u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 5u)));
     return;
 }

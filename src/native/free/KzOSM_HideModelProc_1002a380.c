@@ -3,7 +3,7 @@
 #include "KzOSM_HideModelProc_1002a380.h"
 #include "KzCloth_UpdateVertex_10027ae0.h"
 
-void KzOSM_HideModelProc(uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void KzOSM_HideModelProc(uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,7 +18,7 @@ uint32_t ecx;
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (984))))(arg_0x4);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, t2) + (6)) < 0) goto L_1002a3ab;
     ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, t2) + (6));
     edx = t3;

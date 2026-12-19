@@ -3,7 +3,7 @@
 #include "CTkPersonaMainSubB_wraps_GetCurPos_10149040.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void CTkPersonaMainSubB_wraps_GetCurPos(uint32_t *param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx)
+void CTkPersonaMainSubB_wraps_GetCurPos(uint32_t *param_1, uint32_t param_2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -19,7 +19,7 @@ void CTkPersonaMainSubB_wraps_GetCurPos(uint32_t *param_1, uint32_t param_2, uin
       }
       *(uint8_t *)((char *)(param_1) + 83u) = (uint8_t)(uVar1);
 ;
-      cVar2 = YkWndList_GetCurPos(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_ecx);
+      cVar2 = YkWndList_GetCurPos(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, (*out_edx), &pnx_callee_ecx);
       *(uint8_t *)((char *)(param_1) + 84u) = (uint8_t)(cVar2 + '\x01');
 ;
       return;

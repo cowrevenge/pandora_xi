@@ -4,10 +4,9 @@
 #include "CXiSkeletonActor_ReleaseListEntriesMatching_100d44b0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 
-void FinishTechnic(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FinishTechnic(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +35,7 @@ L_100a8dc2: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(edi);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -46,8 +45,8 @@ L_100a8dc2: ;
     edx = t3;
     esi = t2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x1032b7f8u, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x1032b7f8u, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         eax = t4;
@@ -68,8 +67,8 @@ L_100a8df6: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (CXiSkeletonActor_ReleaseListEntriesMatching(XI_CAST(unsigned char *, arg2), 6u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t7 = machine_edx;
+    t6 = (CXiSkeletonActor_ReleaseListEntriesMatching(XI_CAST(unsigned char *, arg2), 6u, eax, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
 L_100a8e01: ;

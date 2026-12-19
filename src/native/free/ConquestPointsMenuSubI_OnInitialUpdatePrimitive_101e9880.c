@@ -1,17 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e9880.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConquestPointsMenuSubI_OnInitialUpdatePrimitive_101e9880.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
+#include "ConquestPointsMenuSubB_do_menu_get_scaled_screen_position_101e8d20.h"
 #include "get_font_by_index_101c8c30.h"
 
-void ConquestPointsMenuSubI_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void ConquestPointsMenuSubI_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -74,9 +77,9 @@ L_101e98b3: ;
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
-    t5 = in_ecx;
-    t6 = in_edx;
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t4), (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st16(self + (20), (uint16_t)(xi_ld16(pnx_sp0 + (-10))));
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
     {
@@ -103,13 +106,13 @@ L_101e9915: ;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t10));
     *out_eax = t10;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t11 = (CTkMenuCtrlData_ResizeWindow(t9, XI_CAST(unsigned char *, t10), t8, 0x88u, t7, 1u, 0u, 0u, eax, 0u, 0u, t9, 0u, edx, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t11 = (CTkMenuCtrlData_ResizeWindow(t9, XI_CAST(unsigned char *, t10), t8, 0x88u, t7, 1u, 0u, 0u, eax, 0u, 0u, t9, 0u, edx, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     t12 = 0x1f0u - (uint32_t)(int16_t)xi_ld16(self + (22));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t12));
     *out_edx = t12;
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101e8d20u)(t12, 1u);
-    t14 = in_edx;
+    t13 = (uint32_t)(uintptr_t)((ConquestPointsMenuSubB_do_menu_get_scaled_screen_position(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t12, 1u, in_ebp, in_ebx, in_edi, in_esi, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t14 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = t14;
@@ -128,16 +131,16 @@ L_101e9966: ;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t17));
     *out_edx = t17;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t17), t15, 0x78u, t16 - t15, 1u, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t18 = in_edx;
+    (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t17), t15, 0x78u, t16 - t15, 1u, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, edx, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     t19 = 0x1f0u - (uint32_t)(int16_t)xi_ld16(self + (22));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t19));
     *out_eax = (uint32_t)(int16_t)xi_ld16(self + (22));
     *out_edx = t18;
     t20 = xi_ld16(self + (22));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101e8d20u)(t19, 1u);
-    t22 = in_edx;
+    t21 = (uint32_t)(uintptr_t)((ConquestPointsMenuSubB_do_menu_get_scaled_screen_position(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t19, 1u, in_ebp, in_ebx, in_edi, in_esi, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t22 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = t22;

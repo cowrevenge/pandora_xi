@@ -2,15 +2,19 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqopTrack_Free_10289bc0.h"
 #include "SqopTrack_Reset_10289b60.h"
+#include "sqMemFree_10276110.h"
 
-void SqopTrack_Free(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void SqopTrack_Free(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0) {
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10276110u)(in_eax, 272340504u, 105u);
+        sqMemFree(in_eax, 272340504u, 105u, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       (SqopTrack_Reset(XI_CAST(uint32_t *, param_1)), 0u);
       return;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "int_to_wide_string_10266240.h"
 
-void int_to_wide_string(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void int_to_wide_string(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,8 +17,8 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10266258u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10266258;
-    case 0x10266273u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10266273;
+    case 0x10266258u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10266258;
+    case 0x10266273u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10266273;
     default: break;
     }
 E_10266240:
@@ -28,7 +28,7 @@ E_10266240:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-32)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329338u))))((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0x10352ff0u, arg1);   /* user32.dll!wsprintfA */
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     ecx = t1;
 E_10266258:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x20u));
@@ -41,7 +41,7 @@ E_10266258:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329144u)))(0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), 0xffffffffu, arg2, 0x20u);   /* kernel32.dll!MultiByteToWideChar */
-    t3 = in_edx;
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_10266273:

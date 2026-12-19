@@ -3,9 +3,8 @@
 #include "XiActor_IsReadComplete_10082220.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-uint32_t XiActor_IsReadComplete(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiActor_IsReadComplete(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -28,7 +27,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (480))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
@@ -44,10 +43,10 @@ uint32_t eax;
     t4 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (480))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-    t6 = machine_edx;
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = YmResource_fn_10071060(XI_CAST(struct YmResource *, t5), edx, edx, &pnx_callee_edx);
-    t8 = machine_edx;
+    t7 = YmResource_fn_10071060(XI_CAST(struct YmResource *, t5), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     *out_edx = t8;
     return t7;
 L_10082257: ;

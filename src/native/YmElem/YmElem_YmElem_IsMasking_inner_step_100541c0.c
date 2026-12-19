@@ -3,7 +3,7 @@
 #include "YmElem_YmElem_IsMasking_inner_step_100541c0.h"
 #include "CMoTask_Destructor_100747c0.h"
 
-void YmElem_YmElem_IsMasking_inner_step(uint32_t pnx_entry, struct YmElem *self, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_edx)
+void YmElem_YmElem_IsMasking_inner_step(uint32_t pnx_entry, struct YmElem *self, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -13,8 +13,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100541d2u: eax = in_eax; self = XI_CAST(struct YmElem *, in_ecx); goto E_100541d2;
-    case 0x100541dfu: eax = in_eax; self = XI_CAST(struct YmElem *, in_ecx); goto E_100541df;
+    case 0x100541d2u: eax = in_eax; self = XI_CAST(struct YmElem *, (*out_ecx)); goto E_100541d2;
+    case 0x100541dfu: eax = in_eax; self = XI_CAST(struct YmElem *, (*out_ecx)); goto E_100541df;
     default: break;
     }
 E_100541c0:

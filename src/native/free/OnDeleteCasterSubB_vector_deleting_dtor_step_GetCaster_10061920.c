@@ -2,12 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster_10061920.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "XiSkeletonActor_ShowWeapon_100d5f10.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,20 +35,20 @@ uint32_t eax;
         t2 = xi_ld32(self + (124));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
-        t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+        t4 = (*out_edx);
         *out_edx = t4;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100d5f10u)(t2, 0u);
-        t6 = machine_edx;
+        t5 = (XiSkeletonActor_ShowWeapon(XI_CAST(unsigned char *, t3), t2, 0u, eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx), 0u));
-    t8 = machine_edx;
+    t7 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t8;
     CMoTask_Destructor((uint32_t)(uintptr_t)(self), t7, t8); return;

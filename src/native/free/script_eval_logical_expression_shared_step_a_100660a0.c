@@ -25,7 +25,7 @@ uint32_t cf;
         edi = 0u;
         goto L_100660f7;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = in_ebx;
     ebp = 0x10353c24u;
     edi = 0u;

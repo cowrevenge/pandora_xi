@@ -10,6 +10,7 @@ uint32_t v = xi_ld32(self + (0));
     {
         return 0u;
     }
+
     return (uint32_t)(uintptr_t)(((v >> 6) & 0x7Cu) + (uint32_t)(uintptr_t)(self));
     return 0u;
 }

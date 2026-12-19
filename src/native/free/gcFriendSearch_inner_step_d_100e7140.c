@@ -10,6 +10,7 @@ void gcFriendSearch_inner_step_d(uint32_t *param_1, uint32_t *param_2, uint32_t 
     uint8_t bVar1;
     int iVar2;
     _Bool bVar3;
+      
     bVar1 = (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param_2) + 205u)));
     iVar2 = (uint32_t)(uintptr_t)((uint32_t)(*(uint8_t *)((char *)(param_1) + 205u)) - (uint32_t)bVar1);
       if (iVar2 != 0) {

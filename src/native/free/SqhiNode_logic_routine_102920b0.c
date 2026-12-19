@@ -5,11 +5,9 @@
 #include "SqMat44_float_math_routine_102805c0.h"
 #include "SqhiNode_logic_routine_102920b0.h"
 
-void SqhiNode_logic_routine(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqhiNode_logic_routine(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
@@ -41,8 +39,8 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-84)));
     (Mat4x4_float_math_routine(arg1 + 0x24u, arg1 + 0xb8u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t1 = in_ecx;
-    t2 = in_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (108)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
@@ -60,9 +58,9 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-72)));
-        t3 = (SqhiNode_logic_routine(eax, arg2, ecx, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t4 = in_ecx;
-        t5 = in_edx;
+        t3 = (SqhiNode_logic_routine(eax, arg2, 0u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         eax = t3;
         ecx = t4;
         edx = t5;
@@ -75,8 +73,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-        t6 = (SqhiNode_logic_routine(esi, arg2, ecx, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t7 = in_edx;
+        t6 = (SqhiNode_logic_routine(esi, arg2, 0u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsMacroController_setMacroPalettes(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void FsMacroController_setMacroPalettes(uint32_t *param_1, uint32_t *out_eax);

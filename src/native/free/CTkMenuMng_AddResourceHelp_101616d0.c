@@ -5,11 +5,10 @@
 #include "file_buffer_free_101c8230.h"
 #include "operator_delete_10311bf0.h"
 
-void CTkMenuMng_AddResourceHelp(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkMenuMng_AddResourceHelp(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,7 +35,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = operator_delete(eax, eax);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         xi_st32(self + (28), (uint32_t)(0u));
         eax = t1;
         edx = t2;
@@ -45,7 +44,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t3 = (uint32_t)(uintptr_t)((CTkMenuResource_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u));
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (xi_ld32(self + (24)) != 0u)
     {
         eax = t3;
@@ -54,9 +53,9 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t5 = (file_buffer_free(XI_CAST(unsigned char *, edi), eax, edi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t5 = (file_buffer_free(XI_CAST(unsigned char *, edi), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         operator_delete(edi, eax);
         xi_st32(self + (24), (uint32_t)(0u));
     }

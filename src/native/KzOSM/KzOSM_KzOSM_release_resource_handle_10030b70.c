@@ -3,7 +3,7 @@
 #include "KzOSM_KzOSM_release_resource_handle_10030b70.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-uint32_t KzOSM_KzOSM_release_resource_handle(struct KzOSM *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t KzOSM_KzOSM_release_resource_handle(struct KzOSM *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,7 +24,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;

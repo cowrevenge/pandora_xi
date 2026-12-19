@@ -6,7 +6,7 @@
 #include "Skel_GetRecordAt_100351f0.h"
 #include "vec3_add_inplace_10026f20.h"
 
-void KzModelHd_SendTexture(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KzModelHd_SendTexture(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[144];
@@ -24,11 +24,11 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-76), xi_ld32(pnx_sp0 + (-68)));
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_eax), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg1));
     *out_edx = t1;
     t2 = (uint32_t)(uintptr_t)((Skel_GetRecordAt(arg1, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), edx, &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -44,7 +44,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-64)));
         t4 = (vec3_add_inplace(XI_CAST(uint32_t *, arg2), XI_CAST(uint32_t *, eax + 0xeu)), 0u);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }

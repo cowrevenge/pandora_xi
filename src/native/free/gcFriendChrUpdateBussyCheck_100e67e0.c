@@ -3,7 +3,7 @@
 #include "gcFriendChrUpdateBussyCheck_100e67e0.h"
 #include "gcCacheIsBusy_100e1b50.h"
 
-uint32_t gcFriendChrUpdateBussyCheck(unsigned char *self, uint32_t in_ecx, uint32_t *out_ecx)
+uint32_t gcFriendChrUpdateBussyCheck(unsigned char *self, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -16,7 +16,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (gcCacheIsBusy(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if ((uint16_t)t1 != 0u)
     {
         eax = t1;

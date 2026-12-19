@@ -8,6 +8,7 @@ uint32_t Skel_GetTableAfterBones(unsigned char *self)
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
     uint32_t t1;
+
     t1 = (uint32_t)(uintptr_t)((KzObject_GetOsmResId((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax), 0u));
     if (t1 != 0u)
     {

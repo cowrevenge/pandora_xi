@@ -3,7 +3,7 @@
 #include "XiActor_XiActor_get_indexed_sub_entity_10084aa0.h"
 #include "Entity_GetIndexedPtr_10097a40.h"
 
-void XiActor_XiActor_get_indexed_sub_entity(uint32_t *param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void XiActor_XiActor_get_indexed_sub_entity(uint32_t *param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

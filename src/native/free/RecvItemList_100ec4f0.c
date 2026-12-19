@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec4f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvItemList_100ec4f0.h"
+#include "gcZoneFlgClear_100fc2b0.h"
 
-uint32_t RecvItemList(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t RecvItemList(uint32_t arg3, uint32_t in_df, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,8 +45,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc2b0u)(0x800u);
-    t8 = in_edx;
+    t7 = gcZoneFlgClear(0x800u, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;
     return eax;

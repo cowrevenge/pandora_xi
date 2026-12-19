@@ -5,6 +5,7 @@
 
 void KaMenuYN_fn_102296e0(struct KaMenuYN *self, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,7 +31,7 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, eax) + (52), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (52)) | 1u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    KaMenuEvitem_fn_1022a2a0(XI_PTRP(uint32_t *, self), eax, (uint32_t)(uintptr_t)(self), edx); return;
+    KaMenuEvitem_fn_1022a2a0(XI_PTRP(uint32_t *, self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10229706: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (48), (uint8_t)(edx & 0xfbu));
     if ((self->field_0x8) == 0u)
@@ -47,5 +48,5 @@ L_10229706: ;
 L_10229717: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    KaMenuEvitem_fn_1022a2a0(XI_PTRP(uint32_t *, self), eax, (uint32_t)(uintptr_t)(self), edx); return;
+    KaMenuEvitem_fn_1022a2a0(XI_PTRP(uint32_t *, self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

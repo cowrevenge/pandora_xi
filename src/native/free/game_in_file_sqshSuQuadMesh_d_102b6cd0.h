@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_in_file_sqshSuQuadMesh_d(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax);
+void game_in_file_sqshSuQuadMesh_d(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t edx, uint32_t in_eax, uint32_t in_ecx, uint32_t arg_0xc, uint32_t *out_eax);
+uint32_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx);

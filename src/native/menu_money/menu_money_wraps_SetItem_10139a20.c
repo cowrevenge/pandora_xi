@@ -3,12 +3,12 @@
 #include "menu_money_wraps_SetItem_10139a20.h"
 #include "CTkHandOver_SetItem_10139e30.h"
 
-uint32_t menu_money_wraps_SetItem(uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t menu_money_wraps_SetItem(uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx)
 {
 if ((int32_t)arg < 0)
     {
         /* Original leaves edx untouched on this path. */
-        *out_edx = in_edx;
+        *out_edx = (*out_edx);
         return arg;
     }
 

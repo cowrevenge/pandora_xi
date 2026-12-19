@@ -3,7 +3,7 @@
 #include "get_do_module_do_qsort_shared_step_100fdf20.h"
 #include "module_do_qsort_shared_step_100fde50.h"
 
-uint32_t get_do_module_do_qsort_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t get_do_module_do_qsort_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,7 +31,7 @@ uint32_t eax;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = module_do_qsort_shared_step(arg1, in_eax);
-    t2 = in_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;

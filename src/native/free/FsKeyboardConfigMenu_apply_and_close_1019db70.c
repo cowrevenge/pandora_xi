@@ -6,11 +6,9 @@
 #include "YmMusicServer_Read_wrapper_10245570.h"
 #include "gamepad_config_window_resume_wrapper_101bcb60.h"
 
-void FsKeyboardConfigMenu_apply_and_close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void FsKeyboardConfigMenu_apply_and_close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -59,33 +57,33 @@ L_1019dbc6: ;
     goto L_1019dbaa;
 L_1019dbd2: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (FsConfig_setConfigValue(0xacu, 0u, (uint32_t)(int16_t)arg2, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    (FsConfig_setConfigValue(0xacu, 0u, (uint32_t)(int16_t)arg2, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
     return;
 L_1019dbe5: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (FsConfig_setConfigValue(0xacu, 1u, (uint32_t)(int16_t)arg2, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    (FsConfig_setConfigValue(0xacu, 1u, (uint32_t)(int16_t)arg2, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
     return;
 L_1019dbf8: ;
     t2 = (uint32_t)(int16_t)arg2 - 5u;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (FsConfig_setConfigValue(0xafu, t2, (uint32_t)(int16_t)arg2, in_ecx, in_edx, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t3 = (FsConfig_setConfigValue(0xafu, t2, (uint32_t)(int16_t)arg2, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    (YmMusicServer_Read_wrapper(t2, 0u, edx), 0u);
+    (YmMusicServer_Read_wrapper(t2, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 L_1019dc13: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    gamepad_config_window_resume_wrapper(edx);
+    gamepad_config_window_resume_wrapper(0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_1019dc1c: ;
     if ((uint16_t)arg1 == 6u)
     {
         xi_st32(self + (32), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        (SetMusicTrackVolume_B((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SetMusicTrackVolume_B((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 L_1019dc2e: ;
     return;

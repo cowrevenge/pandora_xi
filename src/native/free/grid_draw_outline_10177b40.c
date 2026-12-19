@@ -3,11 +3,10 @@
 #include "grid_draw_outline_10177b40.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void grid_draw_outline(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void grid_draw_outline(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[212];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 172;
@@ -90,8 +89,8 @@ double d12;
     *out_ebx = (in_ebx & 0xffffff00u) | (uint8_t)arg6;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-120));
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 3u, 4u, (uint32_t)(uintptr_t)(pnx_sp0 + (-120)), 0x18u, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t17 = in_edx;
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 3u, 4u, (uint32_t)(uintptr_t)(pnx_sp0 + (-120)), 0x18u, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t17 = (*out_edx);
     if ((uint8_t)arg6 != 0u)
     {
         edx = t17;
@@ -106,7 +105,7 @@ double d12;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-120)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t18) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, t18) + (0)), t18, 7u, 1u);
-        t19 = in_edx;
+        t19 = (*out_edx);
         edx = t19;
     }
     *out_ebx = in_ebx;

@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ecf60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndGuildSellListCtrl_OnOK_101ecf60.h"
+#include "YkWndShop_Open_102107d0.h"
+#include "item_look_count_entries_101cba50.h"
 
-uint32_t YkWndGuildSellListCtrl_OnOK(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndGuildSellListCtrl_OnOK(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -48,8 +52,8 @@ uint32_t eax;
     *out_eax = (XI_GLOBAL(uint32_t, 0x106636b8u));
     t2 = (XI_GLOBAL(uint32_t, 0x106636b8u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102107d0u)(t2);
-    t4 = in_edx;
+    t3 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t2, 0u, (XI_GLOBAL(uint32_t, 0x10664508u)), 0u, esi, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;
@@ -58,8 +62,8 @@ L_101ecfcd: ;
     *out_esi = esi;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cba50u)(0u, t5);
-    t7 = in_edx;
+    t6 = item_look_count_entries(XI_CAST(unsigned char *, 0u), t5, t5, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         eax = t6;
@@ -83,8 +87,8 @@ L_101ecfcd: ;
     *out_eax = (eax & 0xffff0000u) | t8;
     t9 = (XI_GLOBAL(uint32_t, 0x106636b8u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102107d0u)(t9);
-    t11 = in_edx;
+    t10 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t9, 0u, (XI_GLOBAL(uint32_t, 0x10664508u)), 0u, esi, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t11;

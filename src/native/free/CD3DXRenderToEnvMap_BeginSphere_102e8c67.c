@@ -3,9 +3,8 @@
 #include "CD3DXRenderToEnvMap_BeginSphere_102e8c67.h"
 #include "CD3DXRenderToEnvMap_Begin_102e8984.h"
 
-uint32_t CD3DXRenderToEnvMap_BeginSphere(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CD3DXRenderToEnvMap_BeginSphere(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -32,7 +31,7 @@ uint32_t eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-44)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (56))))((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), arg2, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-36)));
-            t1 = machine_edx;
+            t1 = (*out_edx);
             if (xi_ld32(pnx_sp0 + (-36)) != xi_ld32(XI_PTR(unsigned char *, arg1) + (16)))
             {
                 edx = t1;
@@ -45,9 +44,9 @@ uint32_t eax;
             t2 = xi_ld32(pnx_sp0 + (-28)) & 1u;
             xi_st32(XI_PTR(unsigned char *, arg1) + (72), (uint32_t)(t2));
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            t3 = CD3DXRenderToEnvMap_Begin(XI_CAST(unsigned char *, arg1), edx, edx, &pnx_callee_edx);
-            t4 = in_ecx;
-            t5 = machine_edx;
+            t3 = CD3DXRenderToEnvMap_Begin(XI_CAST(unsigned char *, arg1), edx, (uint32_t *)(uintptr_t)(out_edx));
+            t4 = (*out_ecx);
+            t5 = (*out_edx);
             if ((int32_t)t3 < 0)
             {
                 eax = t3;
@@ -62,7 +61,7 @@ uint32_t eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
                 ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (4))))(ecx, arg2);
-                t6 = machine_edx;
+                t6 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(0u));
                 xi_st32(XI_PTR(unsigned char *, arg1) + (1120), (uint32_t)(2u));
                 eax = 0u;

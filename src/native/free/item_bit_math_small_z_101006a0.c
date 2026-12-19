@@ -5,7 +5,7 @@
 
 void item_bit_math_small_z(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
-    unsigned char pnx_frame[80];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
@@ -14,5 +14,5 @@ uint32_t t1;
     arg_0x8 = (uint32_t)(0x30u);
     t2 = (uint16_t)t1 * 0xau;
     arg_0xc = (uint32_t)(t2);
-    item_bit_math_routine_a(arg_0x4, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (12)))); return;
+    item_bit_math_routine_a(arg_0x4, arg_0x8, arg_0xc); return;
 }

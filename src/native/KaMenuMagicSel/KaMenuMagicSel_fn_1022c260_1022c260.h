@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaMenuMagicSel_fn_1022c260(struct KaMenuMagicSel *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+void KaMenuMagicSel_fn_1022c260(struct KaMenuMagicSel *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

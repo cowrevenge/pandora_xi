@@ -3,7 +3,7 @@
 #include "game_global_state_routine_10001000.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t game_global_state_routine(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t game_global_state_routine(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,8 +44,8 @@ L_10001026: ;
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, t1);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         if (edi != 1u)
         {
             eax = t2;
@@ -61,8 +61,8 @@ L_10001026: ;
     if (arg1 & 1u)
     {
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        operator_delete((uint32_t)(uintptr_t)(self - 4u), in_eax);
-        t5 = machine_edx;
+        operator_delete((uint32_t)(uintptr_t)(self - 4u), (*out_eax));
+        t5 = (*out_edx);
         edx = t5;
     }
     *out_edx = edx;
@@ -73,8 +73,8 @@ L_1000104b: ;
     t6 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
     t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329310u))))((uint32_t)(uintptr_t)(self), t6));
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t9;
@@ -85,8 +85,8 @@ L_1000104b: ;
         ecx = t8;
         edx = t9;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        operator_delete((uint32_t)(uintptr_t)(self), in_eax);
-        t10 = machine_edx;
+        operator_delete((uint32_t)(uintptr_t)(self), (*out_eax));
+        t10 = (*out_edx);
         edx = t10;
     }
     *out_edx = edx;

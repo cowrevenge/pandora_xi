@@ -93,6 +93,6 @@ double d1;
     xi_st32(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x5ecu), (uint32_t)(t12));
     xi_st32(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x5f0u), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (XiDoorActor_MakeDoorMatrix((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (XiDoorActor_MakeDoorMatrix((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 }

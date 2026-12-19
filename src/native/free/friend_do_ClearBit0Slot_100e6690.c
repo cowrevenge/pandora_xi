@@ -5,7 +5,7 @@
 #include "friend_do_ClearBit0Slot_inner_step_a_100e6350.h"
 #include "gcFriendChrUpdateTimingNextSet_100e67c0.h"
 
-void friend_do_ClearBit0Slot(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void friend_do_ClearBit0Slot(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,8 +48,8 @@ L_100e66ac: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         NetCellFont_ClearBit0Slot((uint32_t)(uint16_t)(t1));
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         eax = (XI_GLOBAL(uint32_t, 0x104df770u));
         ecx = t2;
         edx = t3;
@@ -102,12 +102,12 @@ L_100e671e: ;
     t6 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6760u)(t5, t4, in_edi, in_esi);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     t9 = (t8 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax * 2u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x148u));
     *out_edx = t9;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
     t10 = friend_do_ClearBit0Slot_inner_step_a(t9);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     eax = t10;
     edx = t11;
 L_100e675b: ;

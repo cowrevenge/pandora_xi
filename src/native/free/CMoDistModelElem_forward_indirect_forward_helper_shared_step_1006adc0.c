@@ -3,7 +3,7 @@
 #include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_1006adc0.h"
 #include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_inner_step_1006ae10.h"
 
-void CMoDistModelElem_forward_indirect_forward_helper_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void CMoDistModelElem_forward_indirect_forward_helper_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,8 +16,8 @@ uint32_t ecx;
     ;
     switch (pnx_entry)
     {
-    case 0x1006adcau: ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1006adca;
-    case 0x1006adedu: ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1006aded;
+    case 0x1006adcau: ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1006adca;
+    case 0x1006adedu: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1006aded;
     default: break;
     }
 E_1006adc0:
@@ -30,7 +30,7 @@ E_1006adca:
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (224))))(ecx, t1, ecx);
-    t4 = in_edx;
+    t4 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;

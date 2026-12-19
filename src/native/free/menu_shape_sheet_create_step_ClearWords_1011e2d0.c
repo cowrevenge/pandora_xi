@@ -5,7 +5,7 @@
 #include "CTkObList_ctor_10126350.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void menu_shape_sheet_create_step_ClearWords(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void menu_shape_sheet_create_step_ClearWords(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -13,7 +13,7 @@ void menu_shape_sheet_create_step_ClearWords(uint32_t param_1, uint32_t in_eax, 
 
     (NetCellFont_ClearWords(XI_CAST(uint32_t *, param_1)), 0u);
       (CTkObList_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 4))), 0u);
-      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 4)), in_eax, (uint32_t)((int)param_1 + 4), in_edx), 0u);
+      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 4)), (*out_eax), (uint32_t)((int)param_1 + 4), (*out_edx)), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

@@ -5,7 +5,7 @@
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-void menu_windowps_fn_10216720(struct menu_windowps *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_windowps_fn_10216720(struct menu_windowps *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -38,7 +38,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 8u), 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -49,7 +49,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t3 = (KaHelpMes_ClearHelpMes_wrapper(XI_CAST(unsigned char *, ecx), &pnx_callee_eax), 0u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x10664530u)) == 0u)
         {
             eax = t3;
@@ -64,7 +64,7 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             t5 = (CTkTitle_ClearTitleString_wrapper(XI_CAST(unsigned char *, ecx), &pnx_callee_ecx), 0u);
-            t6 = machine_edx;
+            t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }
@@ -77,7 +77,7 @@ uint32_t eax;
         t7 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))))(ecx, 1u);
-        t9 = machine_edx;
+        t9 = (*out_edx);
         self->field_0x14 = (uint32_t)(0u);
 ;
         eax = t8;

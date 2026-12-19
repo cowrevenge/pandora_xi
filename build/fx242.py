@@ -184,6 +184,17 @@ def main() -> int:
     mach = {e for e, r in reg0.items() if isinstance(r, dict) and r.get('kind') == 'machine'}
     print('machine-tier rows (not nativeize product, excluded): %d' % len(mach))
     HOLD = fz | mach
+    # rows this release put back to HEAD (build/withhold242.py) must STAY at HEAD: re-rendering one would
+    # widen its header again and break the held caller that forced the withhold in the first place.
+    for _f in ('fixred242_plan.json', 'withheld242.json', 'freeclose242_plan.json', 'withholdheld242_plan.json'):
+        _p = os.path.join(HERE, _f)
+        if os.path.isfile(_p):
+            try:
+                _pl = json.load(open(_p, encoding='utf-8'))
+            except Exception:
+                _pl = {}
+            HOLD |= {str(x).lower() for x in (_pl.get('withheld') or [])}
+            HOLD |= {str(x).lower() for x in (_pl.get('unsafe_removed') or [])}
     todo = {x.strip().lower().replace('0x', '') for x in a.entries.split(',') if x.strip()}
     if a.entries_file:
         p = a.entries_file if os.path.isabs(a.entries_file) else os.path.join(ROOT, a.entries_file)

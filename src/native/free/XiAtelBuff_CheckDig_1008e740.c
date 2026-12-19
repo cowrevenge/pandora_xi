@@ -1,14 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008e740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_CheckDig_1008e740.h"
+#include "XiControlActor_SetAutoRunning_100a6070.h"
 #include "XiSkeletonActor_IsIdleMotion_100d65b0.h"
+#include "send_0x063_dig_10088270.h"
 
-void XiAtelBuff_CheckDig(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiAtelBuff_CheckDig(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -48,14 +50,14 @@ uint32_t eax;
         eax = xi_ld32(self + (464));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100a6070u)(0u);
-        t1 = machine_edx;
+        (XiControlActor_SetAutoRunning(0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (*out_edx);
         edx = t1;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = XiSkeletonActor_IsIdleMotion(XI_CAST(unsigned char *, xi_ld32(self + (160))), 1u, 0u, 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = machine_edx;
+    t2 = XiSkeletonActor_IsIdleMotion(XI_CAST(unsigned char *, xi_ld32(self + (160))), 1u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
     if ((uint8_t)t2 == 0u) goto L_1008e867;
     edx = t3;
     t4 = xi_ld32(self + (164));
@@ -86,13 +88,13 @@ L_1008e7b5: ;
     t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (672))))(t9, 0x726f6863u, t9);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((uint8_t)t11 != 0u) goto L_1008e867;
     ecx = t12;
     edx = t13;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10088270u)(0u, 0x11u);
+    t14 = send_0x063_dig(XI_CAST(unsigned char *, 0u), 0x11u, 0x11u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t14 == 0u) goto L_1008e867;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (2008), (uint32_t)(0x20202020u));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (164))) + (2008), (uint32_t)(0x20202020u));
@@ -102,7 +104,7 @@ L_1008e7b5: ;
 L_1008e83e: ;
     if ((xi_ld32(self + (464)) >> 8u & 2u) == 0u) goto L_1008e867;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10088270u)(0u, 0x11u);
+    t16 = send_0x063_dig(XI_CAST(unsigned char *, 0u), 0x11u, 0x11u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t16 == 0u) goto L_1008e867;
     eax = xi_ld32(self + (300));
 L_1008e85f: ;

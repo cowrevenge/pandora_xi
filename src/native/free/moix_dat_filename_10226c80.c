@@ -25,7 +25,7 @@ L_10226c85: ;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10662db0u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), 1u, 0u, 0x1037cc04u, (uint32_t)(uintptr_t)(self), 0x80u, 0x10226cc0u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), 1u, 0u, 0x1037cc04u, (uint32_t)(uintptr_t)(self), 0x80u, 0x10226cc0u, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     }
     return (uint32_t)(uintptr_t)(self);
     return eax;

@@ -4,9 +4,10 @@
 #include "BlueMagicSetListMenu_do_C_101fdb40.h"
 #include "YkWndTrackMenu_OnInitialUpdatePrimitive_shared_step_step_OnInitialUpdatePrimitive_shared_step_a_101fdaf0.h"
 
-uint32_t YkWndMapList_fn_101fd220(struct YkWndMapList *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMapList_fn_101fd220(struct YkWndMapList *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,8 +32,8 @@ L_101fd247: ;
 ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (YkWndTrackMenu_OnInitialUpdatePrimitive_shared_step_step_OnInitialUpdatePrimitive_shared_step_a((uint32_t)(uintptr_t)(self), arg1, t1, eax, (uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (YkWndTrackMenu_OnInitialUpdatePrimitive_shared_step_step_OnInitialUpdatePrimitive_shared_step_a((uint32_t)(uintptr_t)(self), arg1, t1, &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         eax = t2;

@@ -3,7 +3,7 @@
 #include "YmResource_SetEmapAlphaMode_10071e30.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-uint32_t YmResource_SetEmapAlphaMode(unsigned char *self, uint32_t param, uint32_t eax, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t YmResource_SetEmapAlphaMode(unsigned char *self, uint32_t param, uint32_t eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,7 +17,7 @@ uint32_t ecx;
     /* 10071e37: jne 0x10071e49 */
     if (xi_ld32(XI_PTR(unsigned char *, param) + (0)) != 6u)
     {
-        return in_eax;
+        return (*out_eax);
     }
 
     /* 10071e39: mov ecx, dword ptr [ecx + 0x14] */
@@ -35,6 +35,6 @@ uint32_t ecx;
     (YmResource_fn_10071050(0u, ecx, 0u, 0u, 0u), 0u);
 
     /* 10071e49: ret 4 */
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

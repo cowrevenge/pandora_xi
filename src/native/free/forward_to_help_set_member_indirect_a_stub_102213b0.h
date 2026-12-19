@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void forward_to_help_set_member_indirect_a_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void forward_to_help_set_member_indirect_a_stub(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_10220e80_102213b0(uint32_t a0, uint32_t a1);

@@ -115,7 +115,7 @@ const unsigned char *prologue_esp = pnx_sp0 + (-16);
     const uint32_t idx2 = arg2 + 2u;
 
     xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
-    (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(storage, count, idx2, arg3, 0u, 0u, storage, count, idx2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(storage, count, idx2, arg3, storage, count, idx2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
     return in_eax;

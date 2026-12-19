@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsCSKLogic_closeCSK(uint32_t *param_1, uint32_t in_edx);
+void FsCSKLogic_closeCSK(uint32_t *param_1, uint32_t *out_edx);

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x0E8_camp_b_10098140.h"
 
-void send_0x0E8_camp_b(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void send_0x0E8_camp_b(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -43,8 +43,8 @@ uint32_t eax;
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
                 t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0xe8u, t1, t1);
-                t3 = in_ecx;
-                t4 = machine_edx;
+                t3 = (*out_ecx);
+                t4 = (*out_edx);
                 if (t2 == 0u)
                 {
                     eax = t2;
@@ -59,7 +59,7 @@ uint32_t eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
                     t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(eax, 8u, 0u);
-                    t6 = machine_edx;
+                    t6 = (*out_edx);
                     eax = t5;
                     edx = t6;
                 }

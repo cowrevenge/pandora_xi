@@ -4,9 +4,8 @@
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 #include "KzMotionQueList_read_members_for_GetPrev_1001b1c0.h"
 
-void KzMotionQueList_KzMotionQueList_GetPrev(uint32_t pnx_entry, struct KzMotionQueList *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void KzMotionQueList_KzMotionQueList_GetPrev(uint32_t pnx_entry, struct KzMotionQueList *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -21,10 +20,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1001b0fcu: eax = in_eax; self = XI_CAST(struct KzMotionQueList *, in_ecx); edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b0fc;
-    case 0x1001b10fu: eax = in_eax; self = XI_CAST(struct KzMotionQueList *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b10f;
-    case 0x1001b119u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b119;
-    case 0x1001b12cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b12c;
+    case 0x1001b0fcu: eax = (*out_eax); self = XI_CAST(struct KzMotionQueList *, (*out_ecx)); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b0fc;
+    case 0x1001b10fu: eax = (*out_eax); self = XI_CAST(struct KzMotionQueList *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b10f;
+    case 0x1001b119u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b119;
+    case 0x1001b12cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b12c;
     default: break;
     }
 E_1001b0f0:
@@ -46,9 +45,9 @@ E_1001b10f:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (KzMotionQueList_read_members_for_GetPrev(XI_PTRP(uint32_t *, self), arg1, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = (KzMotionQueList_read_members_for_GetPrev(XI_PTRP(uint32_t *, self), arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;

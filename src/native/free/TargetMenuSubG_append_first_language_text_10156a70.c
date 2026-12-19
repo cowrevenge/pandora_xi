@@ -4,8 +4,9 @@
 #include "TextInputFiles_Append_1018d440.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-void TargetMenuSubG_append_first_language_text(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void TargetMenuSubG_append_first_language_text(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -23,7 +24,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = (XiString_Assign_cstr(t1, arg1, edx), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (xi_ld32(self + (4)) == 3u)
     {
         eax = t2;
@@ -37,15 +38,15 @@ uint32_t eax;
         {
             *out_eax = eax;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t4 = (TextInputFiles_Append(0x1034f2b8u, arg1, edx), 0u);
+            t4 = (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t4;
         }
         t5 = xi_ld32(self + (32));
         *out_eax = eax;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t6 = (TextInputFiles_Append(t5, arg1, edx), 0u);
-        t7 = machine_edx;
+        t6 = (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FDtDataSet_FDtDataSet_do_GetNode(struct FDtDataSet *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx);
+void FDtDataSet_FDtDataSet_do_GetNode(struct FDtDataSet *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);

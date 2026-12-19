@@ -21,7 +21,7 @@
 #include "ntUdpClose_return_true_helper_h_100f09c0.h"
 #include "ntUdpClose_step_free_100e43f0.h"
 
-void ntUdpClose(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void ntUdpClose(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -32,33 +32,33 @@ void ntUdpClose(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if (param_1 == (uint32_t)0x0) {
-        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (0));
       if ((iVar1 != 0) && ((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar1) + (4)) == '\x02')) {
-        call_closesocket(0u, 0u, iVar1, in_esi, &pnx_callee_eax, &pnx_callee_esi);
+        call_closesocket(0u, 0u, iVar1, &pnx_callee_eax, &pnx_callee_esi);
       }
-      (FDtXiGmParamEnd(0u, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (gcSwitchEnd(in_eax, &pnx_callee_eax), 0u);
-      (gcBazaarEnd(in_eax, &pnx_callee_eax), 0u);
-      (gcTrackingEnd(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper_f(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper_b(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper_c(in_eax, &pnx_callee_eax), 0u);
-      (gcGmEnd(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper_d(in_eax, &pnx_callee_eax), 0u);
-      (gcShopEnd(in_eax, &pnx_callee_eax), 0u);
+      (FDtXiGmParamEnd(0u, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (gcSwitchEnd(&pnx_callee_eax), 0u);
+      (gcBazaarEnd(&pnx_callee_eax), 0u);
+      (gcTrackingEnd(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper_f(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper_b(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper_c(&pnx_callee_eax), 0u);
+      (gcGmEnd(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper_d(&pnx_callee_eax), 0u);
+      (gcShopEnd(&pnx_callee_eax), 0u);
       ntUdpClose_inner_step();
-      (ntUdpClose_return_true_helper_e(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper_g(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper_h(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper(in_eax, &pnx_callee_eax), 0u);
-      (gcChatEnd(in_eax, &pnx_callee_eax), 0u);
-      (ntUdpClose_return_true_helper_a(in_eax, &pnx_callee_eax), 0u);
-      ntUdpClose_step_free(XI_CAST(unsigned char *, in_ecx), param_1, 0u, in_eax, 0u, in_edx, 0u, in_eax);
+      (ntUdpClose_return_true_helper_e(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper_g(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper_h(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper(&pnx_callee_eax), 0u);
+      (gcChatEnd(&pnx_callee_eax), 0u);
+      (ntUdpClose_return_true_helper_a(&pnx_callee_eax), 0u);
+      ntUdpClose_step_free(XI_CAST(unsigned char *, (*out_ecx)), param_1, 0u, (*out_eax), 0u, (*out_edx), 0u, (*out_eax));
       xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(0));
       XI_GLOBAL(uint32_t, 0x104dfd98u) = (uint32_t)(0);
 ;
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

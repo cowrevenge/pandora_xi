@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkDelivery_PhaseSetbackCheck(unsigned char *self, uint32_t in_ecx);
+void CTkDelivery_PhaseSetbackCheck(unsigned char *self, uint32_t *out_ecx);

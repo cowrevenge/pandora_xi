@@ -3,7 +3,7 @@
 #include "FsFileThreadManager_doRemove_101a0750.h"
 #include "TextInputFiles_DeleteFile_101be670.h"
 
-void FsFileThreadManager_doRemove(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void FsFileThreadManager_doRemove(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void FsFileThreadManager_doRemove(uint32_t in_eax, uint32_t in_ecx, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    TextInputFiles_DeleteFile(in_eax, in_eax, in_edx, in_edx, in_eax, &pnx_callee_eax, &pnx_callee_edx);
+    TextInputFiles_DeleteFile(in_eax, in_eax, (*out_edx), in_eax, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

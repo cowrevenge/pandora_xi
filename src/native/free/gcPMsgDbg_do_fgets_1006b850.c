@@ -3,7 +3,7 @@
 #include "gcPMsgDbg_do_fgets_1006b850.h"
 #include "fn_10313fa8_10313fa8.h"
 
-void gcPMsgDbg_do_fgets(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcPMsgDbg_do_fgets(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -12,7 +12,7 @@ void gcPMsgDbg_do_fgets(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, ui
     int iVar2;
     uint32_t pcVar3;
     uint32_t pcVar4;
-    iVar2 = fn_10313fa8(in_ecx, in_edx, in_ecx, in_eax, 0u, 0u, 0u);
+    iVar2 = fn_10313fa8((*out_edx), (*out_ecx), (*out_eax), (*out_eax), 0u, (*out_ecx), (*out_edx));
       if (iVar2 == 0) {
         *out_eax = (uint32_t)((uint32_t)0x0); return;
       }

@@ -3,9 +3,10 @@
 #include "FsMacroEditor_global_state_small_101a6140.h"
 #include "TextInputFiles_do_reload_user_data_101a2b60.h"
 
-uint32_t FsMacroEditor_global_state_small(uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t *out_eax)
+uint32_t FsMacroEditor_global_state_small(uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t edx, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 const uint32_t low = (uint8_t)arg1;
 
     /* 101a6140: mov al, byte ptr [esp + 8]
@@ -16,21 +17,21 @@ const uint32_t low = (uint8_t)arg1;
         /* 101a6153: ret
            eax has only its low byte replaced by the loaded byte; upper bytes are unchanged.
            edx is unchanged. */
-        return (in_eax & 0xFFFFFF00u) | low;
+        return ((*out_eax) & 0xFFFFFF00u) | low;
     }
 
     /* 101a6148: mov ecx, dword ptr [0x10662794] */
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10662794u));
 
     /* Preserve the effect of the preceding mov al, byte ptr [esp + 8] before the tail call. */
-    *out_eax = (in_eax & 0xFFFFFF00u) | low;
+    *out_eax = ((*out_eax) & 0xFFFFFF00u) | low;
 
     /* 101a614e: jmp 0x101a2b60
        Tail call with ecx set to the global object pointer.  The target ends in a bare ret,
        so the caller pops its stack arguments.  Pass this function's stack arguments through. */
-    (TextInputFiles_do_reload_user_data(XI_CAST(uint32_t *, ecx), 0u, ecx, 0u, &pnx_callee_eax), 0u);
+    (TextInputFiles_do_reload_user_data(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* eax and edx are whatever the tail-called target left in them. */
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

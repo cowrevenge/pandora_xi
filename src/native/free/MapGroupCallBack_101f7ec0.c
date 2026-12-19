@@ -8,13 +8,11 @@
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "Yk_FindEntryIndex_101f7430.h"
 
-void MapGroupCallBack(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void MapGroupCallBack(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -66,9 +64,9 @@ uint32_t eax;
     t1 = (XI_GLOBAL(uint32_t, 0x10631f24u));
     t2 = arg_0x8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = CheckFloorNumber(XI_CAST(unsigned char *, t1), arg4, arg5, arg6, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t3 = CheckFloorNumber(XI_CAST(unsigned char *, t1), arg4, arg5, arg6, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 != (uint32_t)(int16_t)t2) goto L_101f7fce;
     eax = t3;
     ecx = t4;
@@ -79,13 +77,13 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 5u, &pnx_callee_edx);
-    t7 = in_ecx;
-    t8 = in_edx;
+    t6 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 5u, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     *out_edx = t8;
     t9 = xi_ld8(XI_PTR(unsigned char *, t6) + (52));
-    t10 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t11 = in_edx;
+    t10 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     if (t10 == 0u) goto L_101f7fce;
     edx = t11;
     ebx = (in_ebx & 0xffffff00u) | (t9 & 3u);
@@ -96,8 +94,8 @@ L_101f7f5c: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t12 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t13 = in_edx;
+    t12 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_edx);
     if (t12 != 0u)
     {
         edx = t13;
@@ -125,8 +123,8 @@ L_101f7f77: ;
     *out_eax = (uint32_t)(int16_t)arg1;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
     t14 = Yk_FindEntryIndex((uint32_t)(int16_t)arg1, edi, 0u, ebx);
-    t15 = in_ecx;
-    t16 = in_edx;
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f7570u)(t14, (uint32_t)(uintptr_t)(pnx_sp0 + (12)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)));

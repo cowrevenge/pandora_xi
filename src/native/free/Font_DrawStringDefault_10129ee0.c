@@ -3,7 +3,7 @@
 #include "Font_DrawStringDefault_10129ee0.h"
 #include "Font_MeasureString_1011bfd0.h"
 
-void Font_DrawStringDefault(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void Font_DrawStringDefault(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -17,7 +17,7 @@ void Font_DrawStringDefault(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    Font_MeasureString(0u, 0u, in_eax, 1065353216u, in_edi, in_edx, in_esi, in_ebp, in_edi, in_edx, in_esi, in_eax, 1065353216u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    Font_MeasureString(0u, 0u, in_eax, 1065353216u, in_esi, in_ebp, in_edi, in_esi, in_eax, 1065353216u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

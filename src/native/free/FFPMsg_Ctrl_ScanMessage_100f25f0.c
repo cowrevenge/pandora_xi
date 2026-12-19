@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f25f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFPMsg_Ctrl_ScanMessage_100f25f0.h"
+#include "FFMsg_MsgOperation_InitMessageScanOperation_100f3bb0.h"
 
 uint32_t FFPMsg_Ctrl_ScanMessage(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,7 +27,7 @@ L_100f2601: ;
     t1 = (arg1 & 0xffff0000u) | xi_ld16(self + (8));
     *out_eax = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f3bb0u)((uint32_t)(uintptr_t)(self), t1, arg1, arg2, arg3, arg4));
+    t2 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitMessageScanOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t1, arg1, arg2, arg3, arg4, 0u, 0u, 0u, &pnx_callee_eax));
     return t2;
     return 0u;
 }

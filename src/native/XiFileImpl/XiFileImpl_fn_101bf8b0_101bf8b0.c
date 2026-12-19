@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bf8b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_fn_101bf8b0_101bf8b0.h"
+#include "TextInputFiles_CopyPathByMode_101c3f40.h"
 
 void XiFileImpl_fn_101bf8b0(struct XiFileImpl *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[384];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 344;
@@ -30,7 +34,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284))));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-316), xi_ld32(pnx_sp0 + (-300)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c3f40u)((uint32_t)(uintptr_t)(pnx_sp0 + (-284)), 0x100u, arg1);
+    (TextInputFiles_CopyPathByMode(XI_PTRP(uint32_t *, self), (uint32_t)(uintptr_t)(pnx_sp0 + (-284)), 0x100u, arg1, 0u, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));

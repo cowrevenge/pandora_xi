@@ -45,7 +45,7 @@ L_1019aec6: ;
     *out_edi = 0u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), loc_1c, 1u, 1u, 0u, 0u, edx, edx, &pnx_callee_edx), 0u);
+    t1 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), loc_1c, 1u, 1u, 0u, 0u, edx, &pnx_callee_edx), 0u);
     eax = t1;
 L_1019aece: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));

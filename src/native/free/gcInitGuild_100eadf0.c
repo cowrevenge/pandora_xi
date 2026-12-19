@@ -3,7 +3,7 @@
 #include "gcInitGuild_100eadf0.h"
 #include "RecvPacketControl_100fc370.h"
 
-uint32_t gcInitGuild(uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcInitGuild(uint32_t in_df, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,8 +35,8 @@ uint32_t eax;
     *out_edx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = RecvPacketControl(0x83u, 0x100eaee0u, eax);
-    t3 = in_ecx;
-    t4 = in_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         ecx = t3;
@@ -50,8 +50,8 @@ L_100eae1e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     t5 = RecvPacketControl(0x82u, 0x100eafc0u, eax);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((uint8_t)t5 != 0u)
     {
         ecx = t6;
@@ -65,8 +65,8 @@ L_100eae35: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t8 = RecvPacketControl(0x85u, 0x100eb040u, eax);
-    t9 = in_ecx;
-    t10 = in_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((uint8_t)t8 != 0u)
     {
         ecx = t9;
@@ -80,8 +80,8 @@ L_100eae4c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t11 = RecvPacketControl(0x84u, 0x100eb060u, eax);
-    t12 = in_ecx;
-    t13 = in_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((uint8_t)t11 != 0u)
     {
         ecx = t12;

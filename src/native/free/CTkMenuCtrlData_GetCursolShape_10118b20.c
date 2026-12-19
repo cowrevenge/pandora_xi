@@ -20,6 +20,7 @@ uint32_t CTkMenuCtrlData_GetCursolShape(unsigned char *self, uint32_t ecx, uint3
     */
     const unsigned char *frame = pnx_sp0 - (8);
     const uint32_t local = (uint32_t)(uintptr_t)(frame) + 4u;   /* corresponds to (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) */
+
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
     uint32_t eax;
 

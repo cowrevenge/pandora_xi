@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_return_true_b(uint32_t in_eax, uint32_t *out_eax);
+void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_return_true_b(uint32_t *out_eax);

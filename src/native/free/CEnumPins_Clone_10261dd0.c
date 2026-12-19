@@ -4,11 +4,9 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CEnumPins_ctor_10261bd0.h"
 
-uint32_t CEnumPins_Clone(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CEnumPins_Clone(uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -58,16 +56,16 @@ L_10261e0b: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (20))))(t3);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == xi_ld32(XI_PTR(unsigned char *, arg1) + (16)))
     {
         ecx = t5;
         edx = t6;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(0x30u));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-        t7 = Allocator_Generic(0x30u, in_eax, edx, &pnx_callee_edx);
-        t8 = machine_edx;
+        t7 = Allocator_Generic(0x30u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = (*out_edx);
         arg_0x8 = (uint32_t)(t7);
         xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
         if (t7 == 0u)
@@ -84,8 +82,8 @@ L_10261e0b: ;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t9));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-            t10 = CEnumPins_ctor(0u, XI_CAST(unsigned char *, eax), t9, arg1, edi, edx, in_esi, in_fs_base, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-            t11 = machine_edx;
+            t10 = CEnumPins_ctor(0u, XI_CAST(unsigned char *, eax), t9, arg1, edi, edx, in_esi, in_fs_base, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t11 = (*out_edx);
             eax = t10;
             edx = t11;
         }

@@ -4,7 +4,7 @@
 #include "CTkObject_dtor_10126330.h"
 #include "diary_index_filename_101ccb40.h"
 
-void menu_album_fn_101eac00(struct menu_album *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_album_fn_101eac00(struct menu_album *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,12 +30,12 @@ uint32_t eax;
         *out_eax = in_eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = (diary_index_filename(esi, eax, edx), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (diary_index_filename(esi, eax, 0u, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         *out_edx = t3;
         t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10662f68u) = (uint32_t)(0u);
 ;
         eax = t4;

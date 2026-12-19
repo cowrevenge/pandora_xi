@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void macro_palette_key_char_is_valid(uint32_t param_1, uint32_t in_eax, uint32_t *out_eax);
+void macro_palette_key_char_is_valid(uint32_t param_1, uint32_t *out_eax);

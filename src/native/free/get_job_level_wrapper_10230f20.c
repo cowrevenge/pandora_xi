@@ -3,7 +3,7 @@
 #include "get_job_level_wrapper_10230f20.h"
 #include "get_job_level_100f0fb0.h"
 
-uint32_t get_job_level_wrapper(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t get_job_level_wrapper(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,8 +41,8 @@ L_10230f35: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t3 = get_job_level(t2, eax);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (arg_0x4 >= (uint8_t)t3)
     {
         eax = t3;

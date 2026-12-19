@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_inflateSetDictionary_102f749f.h"
 
-uint32_t D3DX_inflateSetDictionary(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t D3DX_inflateSetDictionary(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,7 +31,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10308ddfu)(1u, t2, edi, in_edi);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (t3 == xi_ld32(XI_PTR(unsigned char *, arg1) + (48))) goto L_102f74d4;
     edx = t4;
     loc_10 = 0xfffffffdu;
@@ -62,7 +62,7 @@ L_102f74d4: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10308da1u)(t7, t6, edx, in_edi, in_esi, in_ebp);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (0), (uint32_t)(7u));
     eax = 0u;
     edx = t8;

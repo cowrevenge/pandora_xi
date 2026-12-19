@@ -3,9 +3,8 @@
 #include "menu_abisortw_DrawStr_shared_step_10226e50.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t menu_abisortw_DrawStr_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_abisortw_DrawStr_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,8 +34,8 @@ double d9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10226e00u)(arg1);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0xffu) goto L_10226f19;
     eax = t1;
     ecx = t2;
@@ -61,8 +60,8 @@ L_10226ebd: ;
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t8 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032b160u))) * (double)(int32_t)t8)) / (double)(int32_t)arg2);
     xi_fpush(pnx_st, pnx_top, d9);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t11 = machine_edx;
+    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     q12 = (int64_t)cow_muls(0x88888889u, xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 8u)) + 0x3bu);
     t13 = (uint32_t)((int32_t)(cow_qhi(q12) + xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 8u)) + 0x3bu) >> 5u);
     t14 = xi_divs(t13 + (t13 >> 0x1fu), t10);

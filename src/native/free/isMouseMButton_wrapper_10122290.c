@@ -3,7 +3,7 @@
 #include "isMouseMButton_wrapper_10122290.h"
 #include "isMouseMButton_10120d70.h"
 
-uint32_t isMouseMButton_wrapper(uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t isMouseMButton_wrapper(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -13,7 +13,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = (isMouseMButton(4u, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

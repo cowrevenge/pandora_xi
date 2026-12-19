@@ -4,7 +4,7 @@
 #include "SendPendingTag_100a0510.h"
 #include "XiEvent_setwork_100af310.h"
 
-void XiEvent_CodeWaitServerResponse(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void XiEvent_CodeWaitServerResponse(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -21,7 +21,7 @@ void XiEvent_CodeWaitServerResponse(uint32_t param_1, uint32_t in_eax, uint32_t 
           xi_st8(XI_PTR(unsigned char *, param_1) + (602), (uint8_t)(1));
           return;
         }
-        cVar2 = SendPendingTag(in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar2 = SendPendingTag((*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar2 != '\0') {
           xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 2));
           xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388), (uint32_t)(0));
@@ -35,7 +35,7 @@ void XiEvent_CodeWaitServerResponse(uint32_t param_1, uint32_t in_eax, uint32_t 
           return;
         }
         if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (384)) & 1) == 0) {
-          (XiEvent_setwork(2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388)), in_eax, in_esi, in_edx, 0u), 0u);
+          (XiEvent_setwork(2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388)), in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
           xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 4));
         }
       }

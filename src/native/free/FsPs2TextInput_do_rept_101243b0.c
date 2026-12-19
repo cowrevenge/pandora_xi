@@ -4,7 +4,7 @@
 #include "FsKeyboard_rept_10124390.h"
 #include "NetCellFont_HalfKanaToFullWidth_10124360.h"
 
-uint32_t FsPs2TextInput_do_rept(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsPs2TextInput_do_rept(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,8 +41,8 @@ L_101243e5: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t3 = FsKeyboard_rept(ecx);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((uint8_t)t3 == 0u) goto L_1012440b;
     eax = t3;
     ecx = t4;

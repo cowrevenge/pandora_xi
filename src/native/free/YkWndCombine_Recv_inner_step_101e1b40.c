@@ -5,7 +5,9 @@
 
 void YkWndCombine_Recv_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -62,7 +64,7 @@ L_101e1bb9: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-40)));
-    (YkWndCombine_Recv_inner_step_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0u, eax, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, edx, in_esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (YkWndCombine_Recv_inner_step_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0u, eax, edi, edx, in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_101e1bc7: ;
     return;
 }

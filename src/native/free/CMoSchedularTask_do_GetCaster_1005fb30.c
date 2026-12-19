@@ -5,10 +5,9 @@
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "fn_10026e90_10026e90.h"
 
-uint32_t CMoSchedularTask_do_GetCaster(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoSchedularTask_do_GetCaster(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -98,8 +97,8 @@ L_1005fb67: ;
     xi_stf32(pnx_sp0 + (-8), (float)((float)d6));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-    t7 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
-    t8 = machine_edx;
+    t7 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t8 = (*out_edx);
     if (t7 == 0u)
     {
         eax = t7;
@@ -116,7 +115,7 @@ L_1005fb67: ;
             xi_st32(pnx_sp0 + (-36), (uint32_t)(edi + 0x44u));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t29 = fn_10026e90(edi + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx);
+            t29 = fn_10026e90(edi + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t *)(uintptr_t)(out_edx));
             d30 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (68));
             if ((xi_fsw(d30, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
             {
@@ -189,8 +188,8 @@ L_1005fb67: ;
             t44 = xi_ld32(pnx_sp0 + (-4));
             xi_st32(XI_PTR(unsigned char *, edi) + (240), (uint32_t)(t44));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t45 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x10330684u, t44, t44, &pnx_callee_eax, &pnx_callee_edx);
-            t46 = machine_edx;
+            t45 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x10330684u, t44, t44, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t46 = (*out_edx);
             if ((uint8_t)t45 == 0u)
             {
                 eax = t45;
@@ -220,7 +219,7 @@ L_1005fb67: ;
             else
             {
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t9 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
+    t9 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
                 t10 = xi_ld32(pnx_sp0 + (-16));
                 xi_st32(XI_PTR(unsigned char *, t9) + (228), (uint32_t)(t10));
                 t11 = xi_ld32(pnx_sp0 + (-12));
@@ -229,15 +228,15 @@ L_1005fb67: ;
                 xi_st32(XI_PTR(unsigned char *, t9) + (236), (uint32_t)(t12));
                 xi_st32(XI_PTR(unsigned char *, t9) + (240), (uint32_t)(0x3f800000u));
                 *out_edx = 0x3f800000u;
-    t13 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
-                t14 = in_ecx;
-                t15 = machine_edx;
+    t13 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+                t14 = (*out_ecx);
+                t15 = (*out_edx);
                 xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(t13 + 0x44u));
                 *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
                 *out_edx = t15;
-                t16 = fn_10026e90(t13 + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx);
-                t17 = machine_edx;
+                t16 = fn_10026e90(t13 + 0x44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t *)(uintptr_t)(out_edx));
+                t17 = (*out_edx);
                 d18 = (double)xi_ldf32(XI_PTR(unsigned char *, t13) + (68));
                 if ((xi_fsw(d18, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
                 {
@@ -329,7 +328,7 @@ L_1005fb67: ;
     t52 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
     t53 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t52) + (24))))((uint32_t)(uintptr_t)(self), 1u));
-    t54 = machine_edx;
+    t54 = (*out_edx);
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = edi;

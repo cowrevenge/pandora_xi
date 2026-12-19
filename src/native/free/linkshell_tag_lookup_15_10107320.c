@@ -3,7 +3,7 @@
 #include "linkshell_tag_lookup_15_10107320.h"
 #include "NetCellFont_LookupMaskedTable_101072d0.h"
 
-void linkshell_tag_lookup_15(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void linkshell_tag_lookup_15(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

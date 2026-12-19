@@ -3,7 +3,7 @@
 #include "free_set_errno_1031fea9_1031fea9.h"
 #include "free_errno_10319c89_10319c89.h"
 
-void free_set_errno_1031fea9(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx)
+void free_set_errno_1031fea9(uint32_t param_1, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -11,11 +11,11 @@ void free_set_errno_1031fea9(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     if (param_1 == 1) {
-        puVar1 = (uint32_t)(free_errno_10319c89(param_1, in_ecx, in_edx, &pnx_callee_eax), 0u);
+        puVar1 = (uint32_t)(free_errno_10319c89(param_1, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0x21));
       }
       else if ((1 < param_1) && (param_1 < 4)) {
-        puVar1 = (uint32_t)(free_errno_10319c89(param_1, in_ecx, in_edx, &pnx_callee_eax), 0u);
+        puVar1 = (uint32_t)(free_errno_10319c89(param_1, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0x22));
         return;
       }

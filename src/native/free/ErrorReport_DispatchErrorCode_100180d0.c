@@ -4,11 +4,11 @@
 #include "XiErrDisposeDialog_10018140.h"
 #include "XiErrMsgGetErrCode_10017d90.h"
 
-void ErrorReport_DispatchErrorCode(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void ErrorReport_DispatchErrorCode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,16 +44,16 @@ L_100180e9: ;
 L_100180fb: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (XiErrDisposeDialog(0u, arg1, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    (XiErrDisposeDialog(0u, arg1, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
     return;
 L_10018107: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t1 = XiErrMsgGetErrCode(0u, arg1, in_af, in_cf, in_df, eax, ecx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t2 = machine_edx;
+    t1 = XiErrMsgGetErrCode(ecx, arg1, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -67,7 +67,7 @@ L_10018107: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x1035097cu + xi_ld32(XI_PTR(unsigned char *, 0x1035098cu + esi * 0x10u)) * 4u))))(arg1, eax);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return;
 }

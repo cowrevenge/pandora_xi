@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085b50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiAtelActor_ConstructAtelSubObject_10085b50.h"
+#include "CXiAtelActor_ConstructAtelSubObject_step_free_buffer_1018c6b0.h"
 #include "CXiSchStatus_GetTarget_i_1018c790.h"
 #include "CXiSchStatus_ctor_1018c610.h"
 
-uint32_t CXiAtelActor_ConstructAtelSubObject(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CXiAtelActor_ConstructAtelSubObject(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,7 +31,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x10u, in_edi, in_esi);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -39,13 +41,13 @@ uint32_t eax;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t3 = (CXiSchStatus_ctor(eax, eax, edx, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t3 = (CXiSchStatus_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     if (t3 == 0u)
     {
         edx = t4;
         ebp = t3;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -54,12 +56,12 @@ uint32_t eax;
         ebp = t3;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1018c6b0u)((uint32_t)(uintptr_t)(self), 0u, 0u, arg1, 0u);
-        t5 = machine_edx;
+        (CXiAtelActor_ConstructAtelSubObject_step_free_buffer(ebp, (uint32_t)(uintptr_t)(self), 0u, 0u, arg1, 0u, edi, esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (*out_edx);
         if ((int32_t)arg1 <= 0)
         {
             edx = t5;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {
@@ -71,7 +73,7 @@ L_10085b8c: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
             CXiSchStatus_GetTarget_i(XI_CAST(unsigned char *, ebp), t6);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             if (loc_4 + xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (12))) + (32)) == 0u)
             {
                 edx = t7;

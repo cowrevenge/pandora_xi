@@ -5,6 +5,8 @@
 
 void SqinSkin_in_file_sqinSkin_a_shared_step(uint32_t param, uint32_t eax, uint32_t arg_0x4)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,5 +34,5 @@ if (param == 0u)
      * 8 bytes higher before invoking it.
      */
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (8))); return;
-    (SqdfShape_in_file_sqdfShape_c(adjusted, 0u, 0u, 0u, 0u), 0u);
+    (SqdfShape_in_file_sqdfShape_c(adjusted, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 }

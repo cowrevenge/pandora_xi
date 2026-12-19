@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqObjectDestroy_wrapper(uint32_t param_1, uint32_t sp0, uint32_t arg_0x4);
+void sqObjectDestroy_wrapper(uint32_t param_1, uint32_t arg_0x4);

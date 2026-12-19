@@ -3,7 +3,7 @@
 #include "MenuPanels_ConstructWithBase_1021de90.h"
 #include "CBaseVideoRenderer_ctor_1025fd70.h"
 
-void MenuPanels_ConstructWithBase(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax)
+void MenuPanels_ConstructWithBase(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t in_edi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -11,7 +11,7 @@ void MenuPanels_ConstructWithBase(uint32_t param_1, uint32_t param_2, uint32_t *
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CBaseVideoRenderer_ctor(XI_CAST(unsigned char *, param_1), 272129712u, 0u, in_eax, in_edi, in_edx, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi);
+    CBaseVideoRenderer_ctor(XI_CAST(unsigned char *, param_1), 272129712u, 0u, (*out_eax), in_edi, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033be90u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x1033be54u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x1033be40u));

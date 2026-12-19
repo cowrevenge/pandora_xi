@@ -3,7 +3,7 @@
 #include "MoDX_Update_10069f90.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void MoDX_Update(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void MoDX_Update(unsigned char *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

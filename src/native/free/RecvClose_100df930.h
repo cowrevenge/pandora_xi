@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void RecvClose(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx);
+void RecvClose(uint32_t param_1, uint32_t param_2, uint32_t *out_ecx, uint32_t *out_edx);

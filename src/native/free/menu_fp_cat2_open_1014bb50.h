@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_fp_cat2_open(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx);
+void menu_fp_cat2_open(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_edx);

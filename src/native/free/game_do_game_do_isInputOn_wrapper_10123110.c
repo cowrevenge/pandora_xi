@@ -3,7 +3,7 @@
 #include "game_do_game_do_isInputOn_wrapper_10123110.h"
 #include "game_do_game_do_isInputOn_10123120.h"
 
-void game_do_game_do_isInputOn_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void game_do_game_do_isInputOn_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void game_do_game_do_isInputOn_wrapper(uint32_t param_1, uint32_t in_eax, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    game_do_game_do_isInputOn(XI_CAST(unsigned char *, in_ecx), 48u, in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    game_do_game_do_isInputOn(XI_CAST(unsigned char *, (*out_ecx)), 48u, in_eax, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

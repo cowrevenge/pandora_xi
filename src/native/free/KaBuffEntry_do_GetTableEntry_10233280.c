@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaBuffEntry_do_GetTableEntry_10233280.h"
+#include "DmsgText_do_char_is_double_byte_lead_1025c190.h"
 #include "Menu_GetTableEntry_10220cf0.h"
 #include "XiString_c_str_1018d470.h"
 #include "get_font_by_index_101c8c30.h"
@@ -8,7 +9,7 @@
 #include "menu_do_menu_button_rect_get_10117240.h"
 #include "menu_do_menu_button_rect_get_a_10117150.h"
 
-void KaBuffEntry_do_GetTableEntry(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+void KaBuffEntry_do_GetTableEntry(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -66,7 +67,7 @@ L_102332a6: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t14 = Menu_GetTableEntry(0u, 0x23u);
-    t15 = machine_edx;
+    t15 = (*out_edx);
     t16 = arg1 + arg2 * 6u + 4u;
     eax = t16;
     edx = t15;
@@ -79,22 +80,22 @@ L_10233323: ;
     *out_edx = edx;
     t17 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    menu_button_draw_shape(XI_CAST(unsigned char *, t17), loc_18, loc_14, loc_10, 0u, &pnx_callee_eax);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    menu_button_draw_shape(XI_CAST(unsigned char *, t17), loc_18, loc_14, loc_10, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax);
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     ecx = t18;
     edx = t19;
 L_1023332a: ;
     if (arg4 != 0u)
     {
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1025c190u)((uint32_t)(uintptr_t)(self + 8u), arg4);
+        (DmsgText_do_char_is_double_byte_lead((uint32_t)(uintptr_t)(self + 8u), arg4, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t20 = xi_ld32(self + (4));
         t21 = 0x13fu - (arg1 + arg2 * 6u + 0x12u);
         *out_eax = t21;
         *out_edx = t20;
     t22 = (uint32_t)(uintptr_t)((XiString_c_str((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), &pnx_callee_eax), 0u));
-        t23 = machine_edx;
+        t23 = (*out_edx);
         t24 = arg1 + arg2 * 6u + 0x12u;
         *out_ebx = arg1;
         *out_edi = t24;
@@ -108,7 +109,7 @@ L_102332bc: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
     t11 = Menu_GetTableEntry(4u, 0xaau);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     eax = t11;
     edx = t12;
 L_1023331c: ;
@@ -136,9 +137,9 @@ L_102332de: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
     t6 = xi_ld32(self + (0));
     t7 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
-    menu_do_menu_button_rect_get_a(XI_CAST(unsigned char *, t6), t5, 1u, 0x3f4ccccdu, 0x3f4ccccdu, t4, 0u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    menu_do_menu_button_rect_get_a(XI_CAST(unsigned char *, t6), t5, 1u, 0x3f4ccccdu, 0x3f4ccccdu, t4, 0u, 0u, 0u, edx, 0u, 0u);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     ecx = t8;
     edx = t9;
     goto L_1023332a;

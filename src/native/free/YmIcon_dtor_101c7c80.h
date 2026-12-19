@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmIcon_dtor(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void YmIcon_dtor(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);

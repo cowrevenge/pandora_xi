@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10162510.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_fn_10162510_10162510.h"
+#include "CTkDrawMessageWindow_LogDraw_101622e0.h"
 
-void CTkDrawMessageWindow_fn_10162510(struct CTkDrawMessageWindow *self, uint32_t in_eax, uint32_t in_edx)
+void CTkDrawMessageWindow_fn_10162510(struct CTkDrawMessageWindow *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,7 +30,7 @@ uint32_t eax;
         t4 = (self->field_0x44);
         t5 = (self->field_0x40);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101622e0u)(t5, t4, t3, t2, t1, 0u);
+        (CTkDrawMessageWindow_LogDraw(0u, XI_PTRP(unsigned char *, self), t5, t4, t3, t2, t1, 0u, in_ebx, in_edi, t4, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, t2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
     return;
 }

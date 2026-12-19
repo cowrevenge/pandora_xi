@@ -5,13 +5,15 @@
 
 void XiEvent_CodeSetMainSpeed(unsigned char *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d2;
     uint32_t t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     d2 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(float, 0x1032a378u)));
     xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (360), (float)((float)d2));
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055bf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ease_do_shared_step_10055bf0.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "Lobby_noop_indirect_10044850.h"
 
 void ease_do_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
@@ -40,7 +41,7 @@ E_10055bf0:
     xi_st32(XI_PTR(unsigned char *, t5) + (2704), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+    (BeginEffectOffscreenPass_shared_step(0u, t6, 0u), 0u);
     esi = t6;
     loc_14 = t1;
     loc_10 = t7;

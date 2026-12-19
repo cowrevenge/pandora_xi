@@ -7,7 +7,8 @@ uint32_t FDtHist_SetAttrValue_inner_step_a(unsigned char *self, uint32_t arg1)
 uint32_t cf;
     uint32_t eax;
     uint32_t esi;
-    eax = (uint32_t)(uintptr_t)(self);
+
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     esi = 0u;
 L_1010e07c: ;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) > xi_ld32(XI_PTRP(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)(self)))) goto L_1010e097;

@@ -5,13 +5,13 @@
 #include "CTkSpoolMsg_StoreMsg_10136fd0.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 
-uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x28, uint32_t arg_0x2c, uint32_t arg_0x30, uint32_t arg_0x34, uint32_t arg_0x38, uint32_t arg_0x3c, uint32_t arg_0x40)
+uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x28, uint32_t arg_0x2c, uint32_t arg_0x30, uint32_t arg_0x34, uint32_t arg_0x38, uint32_t arg_0x3c, uint32_t arg_0x40, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,7 +40,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
      *   no stack arguments
      *   bare ret -> caller pops (none), so thiscall-cdecl.
      */
-    uint32_t pred = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), 0u, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi);
+    uint32_t pred = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     if ((pred & 0xFFu) == 0u)
     {
@@ -56,7 +56,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
          *   0x1036f928, 1, 0
          * and ecx = this = 0x10621838.
          */
-        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036F928u, 1u, 0u, in_ebx, 0x10621838u, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1036F928u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036F928u, 1u, 0u, in_ebx, 0x10621838u, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x1036F928u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     }
 
     /*
@@ -90,13 +90,13 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
 
     ecx = (XI_GLOBAL(uint32_t, 0x105781D8u));
 
-    eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, ecx), eax, eax, 0u, eax, 0u, 0u, ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, ecx), eax, eax, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     /*
      * FUN_10136fd0 leaves esp at (uint32_t)(uintptr_t)(pnx_sp0 + (-8)); the original then pops the saved
      * edi and esi and rets 0x40.  The judge compares both eax and edx.
      * eax is whatever the last call left in eax.  edx is whatever the calls
-     * above left in in_edx; this function does not explicitly restore edx.
+     * above left in (*out_edx); this function does not explicitly restore edx.
      */
     return eax;
     return eax;

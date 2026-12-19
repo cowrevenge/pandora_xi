@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t DmsgText_GetCell_wrapper(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx);
+uint32_t DmsgText_GetCell_wrapper(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t in_esi, uint32_t *out_edx);

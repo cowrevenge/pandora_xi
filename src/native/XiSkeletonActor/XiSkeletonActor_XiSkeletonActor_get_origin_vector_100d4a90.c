@@ -6,6 +6,8 @@
 
 void XiSkeletonActor_XiSkeletonActor_get_origin_vector(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;
@@ -31,6 +33,6 @@ double d1;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)(self));
-    (XiSkeletonActor_get_origin_vector_inner_step((uint32_t)(uintptr_t)(self + 0x674u), (uint32_t)(uintptr_t)(self), 0u, arg1, (uint32_t)(uintptr_t)(self + 0x674u), 0u), 0u);
+    (XiSkeletonActor_get_origin_vector_inner_step((uint32_t)(uintptr_t)(self + 0x674u), (uint32_t)(uintptr_t)(self), 0u, arg1, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return;
 }

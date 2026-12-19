@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_state_free_102cd450.h"
 
-uint32_t atrac3_dec_state_free(uint32_t param, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t *out_eax)
+uint32_t atrac3_dec_state_free(uint32_t param, uint32_t eax, uint32_t edx, uint32_t *out_eax)
 {
 if (param == 0u)
     {
@@ -23,6 +23,6 @@ if (param == 0u)
     ((uint32_t (*)(void))(uintptr_t)(target))();
 
     /* The tail-jumped callee's final eax/edx are what the caller observes. */
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

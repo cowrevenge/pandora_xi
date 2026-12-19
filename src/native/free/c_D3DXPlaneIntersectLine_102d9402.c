@@ -3,7 +3,7 @@
 #include "c_D3DXPlaneIntersectLine_102d9402.h"
 #include "free_finite_10314508_10314508.h"
 
-uint32_t c_D3DXPlaneIntersectLine(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t c_D3DXPlaneIntersectLine(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,7 +44,7 @@ L_102d944d: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t4 = free_finite_10314508(cow_dlo(d3));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if (t4 != 0u)
     {
         edx = t5;

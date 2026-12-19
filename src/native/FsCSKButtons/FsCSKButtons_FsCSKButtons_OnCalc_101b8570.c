@@ -4,14 +4,13 @@
 #include "FsCSKButtons_do_font_find_gaiji_shape_for_char_10190280.h"
 #include "font_find_gaiji_shape_for_char_10190830.h"
 
-uint32_t FsCSKButtons_FsCSKButtons_OnCalc(struct FsCSKButtons *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsCSKButtons_FsCSKButtons_OnCalc(struct FsCSKButtons *self, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[1512];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -37,7 +36,7 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, self->field_0x8));
     xi_st32(pnx_sp0 + (-1444), xi_ld32(pnx_sp0 + (-1416)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (16))))((uint32_t)(uintptr_t)((self->field_0x8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), 0x168u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     if (xi_ld8(pnx_sp0 + (-1052)) != 0x7fu)
     {
         eax = t2;
@@ -61,8 +60,8 @@ L_101b85a2: ;
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052));
     xi_st32(pnx_sp0 + (1416), xi_ld32(pnx_sp0 + (-1416)));
-    t5 = FsCSKButtons_do_font_find_gaiji_shape_for_char(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), 0x168u, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t6 = in_edx;
+    t5 = FsCSKButtons_do_font_find_gaiji_shape_for_char((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), 0x168u, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = (*out_edx);
     if ((int32_t)t5 <= 0)
     {
         edx = t6;
@@ -100,8 +99,8 @@ L_101b8600: ;
     xi_st32(pnx_sp0 + (-1420), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412))));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1416), xi_ld32(pnx_sp0 + (-1400)));
-    t7 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t8 = in_edx;
+    t7 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1412)), (*out_edx), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-1416));
     *out_edx = t8;
     return t7;

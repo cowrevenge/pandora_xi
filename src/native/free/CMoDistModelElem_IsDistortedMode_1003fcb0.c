@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDistModelElem_IsDistortedMode_1003fcb0.h"
 
-void CMoDistModelElem_IsDistortedMode(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax)
+void CMoDistModelElem_IsDistortedMode(uint32_t *param_1, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,6 +14,6 @@ void CMoDistModelElem_IsDistortedMode(uint32_t *param_1, uint32_t in_eax, uint32
          && (bVar2 < 8)) {
         uVar1 = 1;
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(uVar1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

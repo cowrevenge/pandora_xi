@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void gmtell_close_window(uint32_t in_eax, uint32_t in_edx);
+void gmtell_close_window(uint32_t in_eax, uint32_t *out_edx);

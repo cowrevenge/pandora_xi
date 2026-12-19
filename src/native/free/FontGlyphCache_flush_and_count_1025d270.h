@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FontGlyphCache_flush_and_count(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void FontGlyphCache_flush_and_count(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);

@@ -5,7 +5,7 @@
 #include "script_value_free_owned_string_100683d0.h"
 #include "script_value_init_int_10068300.h"
 
-uint32_t script_do_script_value_init_int_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t script_do_script_value_init_int_a(unsigned char *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,14 +22,14 @@ uint32_t t1;
     *out_edx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
     t1 = (script_value_init_int(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint8_t)arg1), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     *out_edx = t2;
     t3 = (script_stack_push_value(XI_CAST(unsigned char *, t2), t1, 0u), 0u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (script_value_free_owned_string((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, 0u), 0u);
-    t6 = in_edx;
+    t5 = (script_value_free_owned_string((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
     return t5;
     return 0u;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_global_state_small_100e5f00.h"
 
-uint32_t menu_global_state_small(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_global_state_small(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,8 +15,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100e5f09u: eax = in_eax; in_edx = machine_edx; goto E_100e5f09;
-    case 0x100e5f16u: eax = in_eax; edx = machine_edx; goto E_100e5f16;
+    case 0x100e5f09u: eax = (*out_eax); in_edx = (*out_edx); goto E_100e5f09;
+    case 0x100e5f16u: eax = (*out_eax); edx = (*out_edx); goto E_100e5f16;
     default: break;
     }
 E_100e5f00:
@@ -34,7 +34,7 @@ E_100e5f09:
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(arg3, t1);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }

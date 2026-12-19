@@ -3,11 +3,18 @@
 #include "XiEvent_open_map_for_actor_101f78e0.h"
 #include "CheckFloorNumber_101811d0.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "YkWndMapMain_Open_101f9a50.h"
 
-uint32_t XiEvent_open_map_for_actor(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t XiEvent_open_map_for_actor(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -74,8 +81,8 @@ L_101f7917: ;
         {
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-            t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
-            t2 = machine_edx;
+            t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t2 = (*out_edx);
             if (t1 == 0u)
             {
                 loc_10 = 0u;
@@ -104,8 +111,8 @@ L_101f7917: ;
         }
         *out_edx = loc_10;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t10 = CheckFloorNumber(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))), loc_10, loc_c, loc_8, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
-        t11 = machine_edx;
+        t10 = CheckFloorNumber(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))), loc_10, loc_c, loc_8, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t11 = (*out_edx);
         edx = t11;
         esi = t10;
     }
@@ -114,7 +121,7 @@ L_101f7917: ;
         ecx = (XI_GLOBAL(uint32_t, 0x10663888u));
         *out_edi = edi;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f9a50u)(arg2, esi, edi, ebx, 1u, arg4, 1u);
+        (YkWndMapMain_Open(0u, XI_CAST(unsigned char *, ecx), arg2, esi, edi, ebx, 1u, arg4, 1u, in_zf, edi, esi, esi, ebx, 1u, arg4, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
     *out_edi = in_edi;
     return esi;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CSourcePosition_put_Rate_10268580.h"
 
-uint32_t CSourcePosition_put_Rate(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CSourcePosition_put_Rate(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,7 +26,7 @@ uint32_t t1;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (80))))(arg1);
-    t6 = in_edx;
+    t6 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;
     return t5;

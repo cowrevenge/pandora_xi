@@ -3,7 +3,7 @@
 #include "sse_D3DXVec3Normalize_a_native_102f983c.h"
 #include "pnx_simd.h"
 
-uint32_t sse_D3DXVec3Normalize_a_native(uint32_t pnx_entry, uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_ebp, uint32_t machine_edx, uint32_t arg_0x0, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t sse_D3DXVec3Normalize_a_native(uint32_t pnx_entry, uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_ebp, uint32_t arg_0x0, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -19,8 +19,8 @@ uint32_t edx;
 ;
     switch (pnx_entry)
     {
-    case 0x102f9851u: in_edx = machine_edx; in_ebp = machine_ebp; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_102f9851;
-    case 0x102f9870u: edx = machine_edx; goto E_102f9870;
+    case 0x102f9851u: in_edx = (*out_edx); in_ebp = machine_ebp; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_102f9851;
+    case 0x102f9870u: edx = (*out_edx); goto E_102f9870;
     default: break;
     }
 E_102f983c:
@@ -35,7 +35,7 @@ E_102f9851:
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-64)));
 
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10309370u)(xi_ld32(pnx_sp0 + (-80)), xi_ld32(pnx_sp0 + (-76)), xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)));
-    t1 = machine_edx;
+    t1 = (*out_edx);
     edx = t1;
 E_102f9870:
     { /* movaps xmm1, xmmword ptr [0x109fa050] */ uint32_t A = 0x109fa050u; pnx_xmm[1] = pnx_ld128(A); }

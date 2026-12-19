@@ -19,7 +19,6 @@ uint32_t FsTextInput_FsTextInput_getCandidateListIndex(struct FsTextInput *self,
     {
         return 0xFFFFFFFFu;
     }
-
-    return (self->m_selection);
+return (uint32_t)(uintptr_t)((self->m_selection));
     return 0u;
 }

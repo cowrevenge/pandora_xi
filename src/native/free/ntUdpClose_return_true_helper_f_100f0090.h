@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ntUdpClose_return_true_helper_f(uint32_t in_eax, uint32_t *out_eax);
+void ntUdpClose_return_true_helper_f(uint32_t *out_eax);

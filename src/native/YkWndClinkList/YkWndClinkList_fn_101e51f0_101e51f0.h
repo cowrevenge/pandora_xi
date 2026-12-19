@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndClinkList_fn_101e51f0(uint32_t param_1, uint32_t in_eax, uint32_t in_edx);
+void YkWndClinkList_fn_101e51f0(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);

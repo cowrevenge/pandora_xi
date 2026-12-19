@@ -4,7 +4,7 @@
 #include "CBaseList_ctor_QAEPBDZ_10269aa0.h"
 #include "FitFont_CreateEvent_10265b90.h"
 
-uint32_t CCmdQueue_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CCmdQueue_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -37,21 +37,21 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-24)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u));   /* kernel32.dll!InitializeCriticalSection */
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_edx = t3;
     t4 = (uint32_t)(uintptr_t)((CBaseList_ctor_QAEPBDZ((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u)), 0u));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(1u));
     *out_edx = t5;
     t6 = (uint32_t)(uintptr_t)((CBaseList_ctor_QAEPBDZ((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u)), 0u));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(2u));
     FitFont_CreateEvent((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x50u), 1u, 0u, &pnx_callee_eax, &pnx_callee_esi);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     t9 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(self + (84), (uint32_t)(0u));
     xi_st32(self + (88), (uint32_t)(0u));

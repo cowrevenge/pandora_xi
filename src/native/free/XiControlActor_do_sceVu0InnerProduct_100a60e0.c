@@ -4,9 +4,8 @@
 #include "XiControlActor_SetAutoRunning_100a6070.h"
 #include "sceVu0InnerProduct_10027530.h"
 
-void XiControlActor_do_sceVu0InnerProduct(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void XiControlActor_do_sceVu0InnerProduct(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -75,7 +74,7 @@ L_100a614c: ;
         XI_GLOBAL(uint32_t, 0x10487f70u) = (uint32_t)(t6);
 ;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (XiControlActor_SetAutoRunning(0u, machine_edx, 0u, &pnx_callee_edx), 0u);
+        (XiControlActor_SetAutoRunning(0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_100a6216: ;
         xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((XI_GLOBAL(uint32_t, 0x10487f64u))));
         t13 = (XI_GLOBAL(uint32_t, 0x10487f68u));

@@ -3,7 +3,7 @@
 #include "FsConfig_do__getIcon_101965d0.h"
 #include "FsKeyboardConfigMenuInterface__getIcon_10196730.h"
 
-uint32_t FsConfig_do__getIcon(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FsConfig_do__getIcon(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -37,28 +37,28 @@ L_101965ee: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     (FsKeyboardConfigMenuInterface__getIcon(0x10379b50u, 0xeu, arg1, arg2, 0x10379b50u, 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return 1u;
 L_10196609: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     (FsKeyboardConfigMenuInterface__getIcon(0x10379c30u, 0xeu, arg1, arg2, 0x10379c30u, 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return 1u;
 L_10196624: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     (FsKeyboardConfigMenuInterface__getIcon(0x10379d10u, 0xeu, arg1, arg2, 0x10379d10u, 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return 1u;
 L_1019663f: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     (FsKeyboardConfigMenuInterface__getIcon(0x10379df0u, 0xeu, arg1, arg2, 0x10379df0u, 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     edx = t2;
 L_10196654: ;
     *out_edx = edx;

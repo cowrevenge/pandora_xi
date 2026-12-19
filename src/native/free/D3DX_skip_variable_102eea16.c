@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_skip_variable_102eea16.h"
 
-uint32_t D3DX_skip_variable(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DX_skip_variable(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -56,7 +56,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
     t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))((uint32_t)(uintptr_t)(self)));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
         eax = t6;
@@ -83,7 +83,7 @@ L_102eea40: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (12))))(ecx);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     if ((uint8_t)t11 != 0u)
     {
         edx = t12;
@@ -108,7 +108,7 @@ L_102eea66: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4))))(t15);
-    t17 = machine_edx;
+    t17 = (*out_edx);
     t18 = arg_0x4;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(ebx + 1u));
     xi_st32(XI_PTR(unsigned char *, edi) + (4), (uint32_t)(t18 - 1u));

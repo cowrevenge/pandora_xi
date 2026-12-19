@@ -16,7 +16,8 @@ uint32_t eax = arg5;
     {
         eax = 0x101c4d50u;
     }
+
     new_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_fileImpl))));
-    return XiFileImpl_XiFileImpl_request_user_file_write(XI_CAST(struct XiFileImpl *, new_self), arg0, arg1, arg2, arg3, arg4, eax, 0u, eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
+    return XiFileImpl_XiFileImpl_request_user_file_write(XI_CAST(struct XiFileImpl *, new_self), arg0, arg1, arg2, arg3, arg4, eax, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
     return eax;
 }

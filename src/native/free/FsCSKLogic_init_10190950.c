@@ -3,7 +3,7 @@
 #include "FsCSKLogic_init_10190950.h"
 #include "FsCSKLogic_initialUpdate_10190bb0.h"
 
-void FsCSKLogic_init(uint32_t param_1, uint32_t param_2, uint32_t in_edx, uint32_t *out_eax)
+void FsCSKLogic_init(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

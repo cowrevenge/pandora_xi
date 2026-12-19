@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LoadOLEAut32_102659b0.h"
 
-void LoadOLEAut32(uint32_t in_eax, uint32_t *out_eax)
+void LoadOLEAut32(uint32_t *out_eax)
 {
 const uint32_t handle_global = 0x1067a29cu;
     uint32_t handle = xi_ld32(XI_PTR(unsigned char *, handle_global) + (0));
@@ -11,7 +11,7 @@ const uint32_t handle_global = 0x1067a29cu;
     {
         const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329134u));
         (void)((uint32_t (*)(uint32_t))(uintptr_t)(target))(0x10340914u);
-        handle = in_eax;
+        handle = (*out_eax);
         xi_st32(XI_PTR(unsigned char *, handle_global) + (0), (uint32_t)(handle));
     }
 

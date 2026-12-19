@@ -3,7 +3,7 @@
 #include "XiControlActor_XiControlActor_construct_static_XiControlActor_compute_100a5700.h"
 #include "XiControlActor_XiControlActor_compute_100a5730.h"
 
-void XiControlActor_XiControlActor_construct_static_XiControlActor_compute(uint32_t in_eax, uint32_t in_edx)
+void XiControlActor_XiControlActor_construct_static_XiControlActor_compute(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

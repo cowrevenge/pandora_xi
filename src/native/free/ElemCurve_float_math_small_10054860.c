@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ElemCurve_float_math_small_10054860.h"
 
-void ElemCurve_float_math_small(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void ElemCurve_float_math_small(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -10,12 +10,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10054863u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_10054863;
-    case 0x10054872u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_10054872;
-    case 0x10054879u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_10054879;
-    case 0x10054888u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_10054888;
-    case 0x1005488cu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1005488c;
-    case 0x10054890u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_10054890;
+    case 0x10054863u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054863;
+    case 0x10054872u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054872;
+    case 0x10054879u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054879;
+    case 0x10054888u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054888;
+    case 0x1005488cu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_1005488c;
+    case 0x10054890u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054890;
     default: break;
     }
 E_10054860:

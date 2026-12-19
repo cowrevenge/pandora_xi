@@ -4,11 +4,11 @@
 #include "CMoAttachments_Construct_1003b540.h"
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "CMoAttachments_SetTarget_1003b830.h"
+#include "YmTask_ctor_P12YmParentTask_10074790.h"
 
-uint32_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_q(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_q(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,19 +20,19 @@ uint32_t t1;
     uint32_t t6;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10074790u)(arg1);
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((YmTask_ctor_P12YmParentTask((uint32_t)(uintptr_t)(self), arg1, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)(uintptr_t)((CMoAttachments_Construct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_eax), 0u));
-    t4 = machine_edx;
+    t4 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032b9ecu));
     xi_stf32(self + (116), (float)((float)(double)(int32_t)arg3));
     xi_st32(self + (52), (uint32_t)(0x1032b9d0u));
     xi_st8(self + (120), (uint8_t)(1u));
     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), arg2, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t6 = machine_edx;
-    (CMoAttachments_SetTarget((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), arg2, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t5 = (uint32_t)(uintptr_t)((CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), arg2, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_edx);
+    (CMoAttachments_SetTarget((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), arg2, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

@@ -10,7 +10,7 @@
 #include "sqxfXformTD_Update_1026e210.h"
 #include "vec4_copy_1027a720.h"
 
-void camera_first_person_yaw_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void camera_first_person_yaw_step(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[164];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -72,8 +72,8 @@ double d10;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-60)));
     (scnGetFlags((uint32_t)(uintptr_t)(pnx_sp0 + (-44))), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (!(xi_ld32(pnx_sp0 + (-44)) >> 8u & 1u))
     {
         ecx = t1;
@@ -102,15 +102,15 @@ double d10;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
     t4 = (scnCameraGetInfo(loc_48, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-64), (uint32_t)(6u));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x3fu));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-52)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123970u)(0x3fu, 6u, in_esi, xi_ld32(pnx_sp0 + (-56)));
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     d10 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)-d10));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(7u));
@@ -118,8 +118,8 @@ double d10;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
     t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10123970u)(0x3fu, 7u, 0x3fu, 6u);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     d14 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(pnx_sp0 + (-48), (float)((float)(double)(float)-d14));
     d15 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) * (double)(XI_GLOBAL(float, 0x1033cd60u)));
@@ -168,8 +168,8 @@ double d10;
     *out_edx = t26;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-80)));
     t27 = (vec4_copy(XI_CAST(uint32_t *, t26), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
-    t28 = in_ecx;
-    t29 = machine_edx;
+    t28 = (*out_ecx);
+    t29 = (*out_edx);
     d30 = (double)xi_ldf32(pnx_sp0 + (-48));
     if ((xi_fsw(d30, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
@@ -226,7 +226,7 @@ double d10;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-68)));
     (SqQuatMul_Mul((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t39, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u), 0u);
-    t40 = machine_edx;
+    t40 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     t41 = xi_ld32(pnx_sp0 + (-56)) + 0x68u;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t41));
@@ -234,7 +234,7 @@ double d10;
     *out_ecx = t41;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-80)));
     t42 = (vec4_copy(XI_CAST(uint32_t *, t41), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
-    t43 = in_ecx;
+    t43 = (*out_ecx);
     t44 = xi_ld32(pnx_sp0 + (-56));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(t44));
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-88)));

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sound_command_set_listener_b_inner_step_1024ae70.h"
 
-void sound_command_set_listener_b_inner_step(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void sound_command_set_listener_b_inner_step(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,7 +26,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))((uint32_t)(uintptr_t)(self), 0x106690ccu);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     q2 = (int64_t)cow_muls(0x88888889u, arg4 * 0x32u);
     t3 = (uint32_t)((int32_t)(arg4 * 0x32u + cow_qhi(q2)) >> 5u);
     t4 = t3 + (t3 >> 0x1fu);

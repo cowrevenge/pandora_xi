@@ -3,7 +3,7 @@
 #include "c_D3DXQuaternionLn_102d8fa1.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXQuaternionLn(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void c_D3DXQuaternionLn(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,13 +35,13 @@ double d1;
 ;
     switch (pnx_entry)
     {
-    case 0x102d8fb9u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_102d8fb9;
-    case 0x102d8fc1u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d8fc1;
-    case 0x102d8fdcu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_102d8fdc;
-    case 0x102d8fe6u: ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_102d8fe6;
-    case 0x102d9002u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_102d9002;
-    case 0x102d9005u: ecx = in_ecx; edx = machine_edx; esi = machine_esi; loc_c = xi_ld32(pnx_sp0 + (-12)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9005;
-    case 0x102d9015u: ecx = in_ecx; edx = machine_edx; esi = machine_esi; loc_c = xi_ld32(pnx_sp0 + (-12)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9015;
+    case 0x102d8fb9u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_102d8fb9;
+    case 0x102d8fc1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_102d8fc1;
+    case 0x102d8fdcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_102d8fdc;
+    case 0x102d8fe6u: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_102d8fe6;
+    case 0x102d9002u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_102d9002;
+    case 0x102d9005u: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_c = xi_ld32(pnx_sp0 + (-12)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9005;
+    case 0x102d9015u: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_c = xi_ld32(pnx_sp0 + (-12)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_102d9015;
     default: break;
     }
 E_102d8fa1:
@@ -64,8 +64,8 @@ E_102d8fb9:
     xi_fpush(pnx_st, pnx_top, d2);
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-4)));
     t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10313820u)(in_esi, (uint32_t)(uintptr_t)(self)));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     d6 = xi_fpop(pnx_st, pnx_top);
     eax = t3;
     ecx = t4;
@@ -82,7 +82,7 @@ E_102d8fc1:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t8 = WithinEpsilon(cow_f2bits((double)(float)d7), cow_f2bits((double)(float)0.0), cow_f2bits((double)(float)d7), cow_f2bits((double)(float)0.0), pnx_st, pnx_top, 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     eax = t8;
     edx = t9;
 E_102d8fdc:

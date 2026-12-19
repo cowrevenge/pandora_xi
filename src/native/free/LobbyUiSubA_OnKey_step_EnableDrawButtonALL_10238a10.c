@@ -2,16 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LobbyUiSubA_OnKey_step_EnableDrawButtonALL_10238a10.h"
 #include "CIwPassMenu_wraps_GetCurPos_1023da70.h"
+#include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuCtrlData_EnableDrawButtonALL_1011a400.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 
-uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -56,14 +55,14 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = (CTkMenuCtrlData_EnableDrawButtonALL(XI_CAST(unsigned char *, ecx), eax, 0u, edx, edx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-        t2 = machine_edx;
+        t1 = (CTkMenuCtrlData_EnableDrawButtonALL(XI_CAST(unsigned char *, ecx), eax, 0u, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         *out_ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc4u))) + (8));
         *out_edx = t2;
         t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc4u))) + (8));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101192b0u)(2u, 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, 2u), 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         eax = t4;
         ecx = t5;
         edx = t6;
@@ -72,16 +71,16 @@ uint32_t eax;
     xi_st32(self + (20), (uint32_t)(1u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (SetMusicTrackVolume_B(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t7 = (SetMusicTrackVolume_B(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t7 & 0xffffff00u) | 1u;
 L_10238a64: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 5u;
     *out_edx = in_edx;
     t8 = (XI_GLOBAL(uint32_t, 0x1066901cu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = CIwPassMenu_wraps_GetCurPos(XI_CAST(unsigned char *, t8), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = CIwPassMenu_wraps_GetCurPos(XI_CAST(unsigned char *, t8), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if (t9 == 0u)
     {
         eax = t9;
@@ -100,7 +99,7 @@ L_10238a82: ;
     xi_st32(self + (20), (uint32_t)(1u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t12 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t12;
 L_10238a8d: ;
     return (eax & 0xffffff00u) | 1u;

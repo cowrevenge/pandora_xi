@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void chat_mode_flag_set(uint32_t param, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx);
+void chat_mode_flag_set(uint32_t param, uint32_t *out_eax, uint32_t *out_ecx);

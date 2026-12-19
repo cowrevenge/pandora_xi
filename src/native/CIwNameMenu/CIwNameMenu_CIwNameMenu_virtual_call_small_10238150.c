@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwNameMenu_CIwNameMenu_virtual_call_small_10238150.h"
 
-void CIwNameMenu_CIwNameMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CIwNameMenu_CIwNameMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,11 +18,11 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10238158u: in_edx = machine_edx; goto E_10238158;
-    case 0x1023815au: in_edx = machine_edx; goto E_1023815a;
-    case 0x1023815fu: eax = in_eax; in_edx = machine_edx; goto E_1023815f;
-    case 0x1023816du: edx = machine_edx; goto E_1023816d;
-    case 0x1023817au: eax = in_eax; edx = machine_edx; goto E_1023817a;
+    case 0x10238158u: in_edx = (*out_edx); goto E_10238158;
+    case 0x1023815au: in_edx = (*out_edx); goto E_1023815a;
+    case 0x1023815fu: eax = (*out_eax); in_edx = (*out_edx); goto E_1023815f;
+    case 0x1023816du: edx = (*out_edx); goto E_1023816d;
+    case 0x1023817au: eax = (*out_eax); edx = (*out_edx); goto E_1023817a;
     default: break;
     }
 E_10238150:
@@ -47,7 +47,7 @@ E_1023815f:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(arg3, 6u, 1u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return;
 L_1023816d: ;
@@ -57,7 +57,7 @@ E_1023816d:
     t4 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))(arg3, 5u, 1u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 L_1023817a: ;

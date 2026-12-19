@@ -3,7 +3,7 @@
 #include "YmVuAnmElem_wraps_ReturnZero_a_10044070.h"
 #include "DynVBCtor_ReturnZero_10043de0.h"
 
-void YmVuAnmElem_wraps_ReturnZero_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YmVuAnmElem_wraps_ReturnZero_a(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,8 +12,8 @@ void YmVuAnmElem_wraps_ReturnZero_a(uint32_t param_1, uint32_t in_eax, uint32_t 
     int iVar1;
     int iVar2;
     iVar1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
-      iVar2 = iVar1 * 0x20 + in_ecx;
-      xi_st32(XI_PTR(unsigned char *, iVar2) + (16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (iVar1 + 1) * 0x20 + in_ecx)) * xi_ld32(XI_PTR(unsigned char *, iVar2) + (28))));
+      iVar2 = iVar1 * 0x20 + (*out_ecx);
+      xi_st32(XI_PTR(unsigned char *, iVar2) + (16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (iVar1 + 1) * 0x20 + (*out_ecx))) * xi_ld32(XI_PTR(unsigned char *, iVar2) + (28))));
       xi_st32(XI_PTR(unsigned char *, iVar2) + (12), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, iVar2) + (20), (uint32_t)(0x2000));
       xi_st32(XI_PTR(unsigned char *, iVar2) + (8), (uint32_t)(0));

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x0A0_map_group_100f0670.h"
 
-uint32_t recv_0x0A0_map_group(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t recv_0x0A0_map_group(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,8 +21,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100f0680u: eax = machine_eax; ecx = in_ecx; edx = in_edx; in_esi = machine_esi; goto E_100f0680;
-    case 0x100f06a8u: eax = machine_eax; ecx = in_ecx; edx = in_edx; in_esi = machine_esi; goto E_100f06a8;
+    case 0x100f0680u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_100f0680;
+    case 0x100f06a8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_100f06a8;
     default: break;
     }
 E_100f0670:
@@ -46,7 +46,7 @@ E_100f0680:
         *out_edx = t5;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(ecx))(ecx, t6, t5, t4, t3, t2, t1);
-        t8 = in_edx;
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }

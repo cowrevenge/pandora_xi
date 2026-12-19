@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "soldier_bit_math_routine_101d7020.h"
 #include "YkSoldier_bit_math_small_a_101d6e20.h"
+#include "YkSoldier_compare_small_101d6dc0.h"
 
-uint32_t soldier_bit_math_routine(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t soldier_bit_math_routine(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,7 +21,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((YkSoldier_bit_math_small_a((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -34,7 +36,7 @@ uint32_t eax;
     return 0u;
 L_101d7048: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101d6dc0u)();
+    t3 = (uint32_t)(uintptr_t)((YkSoldier_compare_small((uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(arg1));
     xi_st32(XI_PTR(unsigned char *, t3) + (4), (uint32_t)(0u));
     t4 = xi_ld32(self + (4)) + 1u;

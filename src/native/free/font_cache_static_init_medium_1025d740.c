@@ -3,7 +3,7 @@
 #include "font_cache_static_init_medium_1025d740.h"
 #include "fn_103134c6_103134c6.h"
 
-void font_cache_static_init_medium(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void font_cache_static_init_medium(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +15,7 @@ void font_cache_static_init_medium(uint32_t in_eax, uint32_t in_ecx, uint32_t in
         XI_GLOBAL(uint32_t, 0x109b2a6cu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x109b2a6cu)) | 1);
 ;
       }
-      fn_103134c6(270889712u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      fn_103134c6(270889712u, in_eax, (*out_edx), in_eax, (*out_ecx), &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -4,10 +4,9 @@
 #include "KzObject_fn_1002b430_1002b430.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-uint32_t XiSkeletonActor_set_weapon_visible(uint32_t edx, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiSkeletonActor_set_weapon_visible(uint32_t edx, uint32_t in_ecx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,7 +21,7 @@ uint32_t ecx = in_ecx;
     if (ecx == 0u)
     {
         /* 1002c748: ret 0xc */
-        *out_edx = in_edx; /* leave edx exactly as left by FUN_1002b5a0 */
+        *out_edx = (*out_edx); /* leave edx exactly as left by FUN_1002b5a0 */
         return eax;
     }
 
@@ -40,10 +39,10 @@ uint32_t ecx = in_ecx;
     *out_edx = arg1;
 
     /* 1002c743: jmp 0x1002b430  (tail call, stdcall ret 12) */
-    const uint32_t result = (KzObject_fn_1002b430(XI_CAST(struct KzObject *, arg0), arg1, arg2, arg2, 0u, 0u, &pnx_callee_edx), 0u);
+    const uint32_t result = (KzObject_fn_1002b430(XI_CAST(struct KzObject *, arg0), arg1, arg2, arg2, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* The target's ret 12 returns to our caller; expose its final edx. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return result;
     return eax;
 }

@@ -5,7 +5,7 @@
 #include "YkWndSearchList_do_search_menu_get_string_id_shared_step_10107a80.h"
 #include "search_menu_get_string_id_1020a3e0.h"
 
-void YkWndSearchList_do_search_menu_get_string_id(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndSearchList_do_search_menu_get_string_id(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -28,8 +28,8 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (search_menu_get_string_id(arg2, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -49,8 +49,8 @@ L_1020a700: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
             t5 = FFWCaSetQueryDefaultZone(t4);
-            t6 = in_ecx;
-            t7 = machine_edx;
+            t6 = (*out_ecx);
+            t7 = (*out_edx);
             if ((t5 & 2u) == 0u)
             {
                 ecx = t6;
@@ -66,8 +66,8 @@ L_1020a700: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 (YkWndSearchList_do_search_menu_get_string_id_shared_step(arg1, edi, &pnx_callee_eax), 0u);
-                t8 = in_ecx;
-                t9 = machine_edx;
+                t8 = (*out_ecx);
+                t9 = (*out_edx);
                 ecx = t8;
                 edx = t9;
             }

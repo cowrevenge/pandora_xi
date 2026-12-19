@@ -3,7 +3,7 @@
 #include "OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper_10097ee0.h"
 #include "OnKeyDown_wraps_GetBitIndexForId_shared_step_10097eb0.h"
 
-void OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+void OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper(uint32_t arg1, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -37,7 +37,7 @@ uint32_t ecx;
     *out_edx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t2 = (OnKeyDown_wraps_GetBitIndexForId_shared_step((uint32_t)((int32_t)arg1 >> 5u), t1, &pnx_callee_eax), 0u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return;
 }

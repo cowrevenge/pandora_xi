@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006bb60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_strcmpi_wrapper_a_1006bb60_1006bb60.h"
+#include "free_strcmpi_10314060_10314060.h"
 
-void free_strcmpi_wrapper_a_1006bb60(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void free_strcmpi_wrapper_a_1006bb60(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -16,7 +18,7 @@ void free_strcmpi_wrapper_a_1006bb60(uint32_t param_1, uint32_t param_2, uint32_
         if (iVar1 == 0) {
           *out_eax = (uint32_t)(-1); return;
         }
-        iVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10314060u)(iVar1, param_2);
+        iVar1 = free_strcmpi_10314060(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_edx);
         if (iVar1 == 0) break;
         iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (8));
         param_1 = param_1 + 4u * (uint32_t)(2);

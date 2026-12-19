@@ -20,7 +20,7 @@ uint32_t init_D3DXQuaternionNormalize(uint32_t in_eax, uint32_t arg_0x4, uint32_
      * with one stack argument.  On return, esp is back at (uint32_t)(uintptr_t)(pnx_sp0 + (0)), exactly as in
      * the original instruction stream.
      */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /*
      * 102d8e02: jmp dword ptr [0x103cc460]

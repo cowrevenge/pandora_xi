@@ -3,7 +3,7 @@
 #include "TargetMenu_LoadMessageSetByState_shared_step_a_10155370.h"
 #include "TargetMenuSubG_compute_indirect_101569a0.h"
 
-void TargetMenu_LoadMessageSetByState_shared_step_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void TargetMenu_LoadMessageSetByState_shared_step_a(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,7 +11,7 @@ void TargetMenu_LoadMessageSetByState_shared_step_a(uint32_t param_1, uint32_t i
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103350ecu));
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      (TargetMenuSubG_compute_indirect(XI_CAST(uint32_t *, in_ecx)), 0u);
+      (TargetMenuSubG_compute_indirect(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10335168u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

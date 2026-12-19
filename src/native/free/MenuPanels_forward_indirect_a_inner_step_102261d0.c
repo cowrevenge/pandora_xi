@@ -6,6 +6,7 @@
 
 void MenuPanels_forward_indirect_a_inner_step(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* 102261d3: lea ecx, [esi + 0x10]; 102261d6: call 0x101c8050 */
     (MenuPanels_do_FreeBuffer((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x10u), (uint32_t)(uintptr_t)(self + 0x10u), 0u, 0u, &pnx_callee_esi), 0u);
@@ -14,5 +15,5 @@ void MenuPanels_forward_indirect_a_inner_step(unsigned char *self, uint32_t ecx,
     *out_esi = saved_esi;
 
     /* 102261de: jmp 0x10257860 */
-    (fs_free_owned_pointer((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
+    (fs_free_owned_pointer((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
 }

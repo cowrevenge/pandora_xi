@@ -1,11 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007d160.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_COMLINK_STRIKE2_1007d160.h"
+#include "gcGroupStrike2Set_100e9220.h"
 #include "normalize_player_name_case_10077c30.h"
 
-uint32_t cmdf_COM_COMLINK_STRIKE2(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cmdf_COM_COMLINK_STRIKE2(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,10 +19,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1007d16cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1007d16c;
-    case 0x1007d179u: eax = in_eax; edx = machine_edx; goto E_1007d179;
-    case 0x1007d191u: eax = in_eax; edx = machine_edx; goto E_1007d191;
-    case 0x1007d198u: eax = in_eax; edx = machine_edx; goto E_1007d198;
+    case 0x1007d16cu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1007d16c;
+    case 0x1007d179u: eax = (*out_eax); edx = (*out_edx); goto E_1007d179;
+    case 0x1007d191u: eax = (*out_eax); edx = (*out_edx); goto E_1007d191;
+    case 0x1007d198u: eax = (*out_eax); edx = (*out_edx); goto E_1007d198;
     default: break;
     }
 E_1007d160:
@@ -35,8 +35,8 @@ E_1007d160:
 E_1007d16c:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)(normalize_player_name_case((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), machine_edx, eax, machine_edx, eax, &pnx_callee_edx));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(normalize_player_name_case((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), (*out_edx), eax, (*out_edx), eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 1u)
     {
         edx = t2;
@@ -48,8 +48,8 @@ E_1007d179:
     *out_eax = eax;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e9220u)(1u, t3);
-    t5 = machine_edx;
+    t4 = gcGroupStrike2Set(XI_CAST(unsigned char *, 1u), t3, t3, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 1u)
     {
         edx = t5;

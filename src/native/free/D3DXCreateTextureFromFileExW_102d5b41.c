@@ -2,9 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXCreateTextureFromFileExW_102d5b41.h"
 #include "CD3DXFile_ctor_102e70c5.h"
+#include "CD3DXFile_dtor_102e72f2.h"
 #include "D3DXCreateTextureFromFileInMemoryEx_102d5a1d.h"
 
-uint32_t D3DXCreateTextureFromFileExW(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg13, uint32_t arg14, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DXCreateTextureFromFileExW(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg13, uint32_t arg14, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,12 +29,12 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-24)));
     t1 = (CD3DXFile_ctor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)))), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
     t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102e70d7u)(arg2, 1u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((int32_t)t3 < 0)
     {
         eax = t3;
@@ -65,13 +66,13 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         t8 = (D3DXCreateTextureFromFileInMemoryEx(arg1, t7, t6, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, eax, ecx, edx), 0u);
-        t9 = machine_edx;
+        t9 = (*out_edx);
         eax = t8;
         edx = t9;
     }
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(void))(uintptr_t)0x102e72f2u)();
-    t10 = machine_edx;
+    (CD3DXFile_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), eax, edx), 0u);
+    t10 = (*out_edx);
     *out_edx = t10;
     return eax;
     return eax;

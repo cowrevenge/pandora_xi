@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_DeleteFile_101be670.h"
 
-uint32_t TextInputFiles_DeleteFile(uint32_t param, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t r, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t TextInputFiles_DeleteFile(uint32_t param, uint32_t eax, uint32_t edx, uint32_t r, uint32_t *out_eax, uint32_t *out_edx)
 {
 const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329124u));
 
@@ -26,7 +26,7 @@ const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329124u));
     const uint32_t result = (r != 0u) ? 1u : 0xFFFFFFFFu;
 
     /* edx is not modified by the post-call instructions; preserve whatever the call left. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return result;
     return eax;

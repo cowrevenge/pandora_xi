@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t png_set_rgb_to_gray(uint32_t arg1);
+uint32_t png_set_rgb_to_gray_native(uint32_t arg1);

@@ -7,14 +7,12 @@
 #include "fn_10312031_10312031.h"
 #include "format_number_with_separators_101c9440.h"
 
-uint32_t YkWndItemCtrlAuction_YkWndItemCtrlAuction_OnKeyOK(struct YkWndItemCtrlAuction *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlAuction_YkWndItemCtrlAuction_OnKeyOK(struct YkWndItemCtrlAuction *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[612];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,8 +37,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-544), xi_ld32(pnx_sp0 + (-516)));
     t1 = YkWndSearchList_GetCurData(XI_PTRP(unsigned char *, self));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         ecx = t2;
@@ -58,7 +56,7 @@ L_101d901e: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
     xi_st32(pnx_sp0 + (-528), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (516), xi_ld32(pnx_sp0 + (-508)));
-    t5 = format_number_with_separators(t4, 0u, 1u, 0u, 0u, in_ecx, 0u, esi, &pnx_callee_ecx);
+    t5 = format_number_with_separators(t4, 0u, 1u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx));
     xi_st32(pnx_sp0 + (-520), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-524), (uint32_t)(esi + 0x1cu));
     xi_st32(pnx_sp0 + (-528), (uint32_t)(esi + 0xcu));
@@ -67,18 +65,18 @@ L_101d901e: ;
     xi_st32(pnx_sp0 + (-536), (uint32_t)(t6));
     *out_edx = esi + 0xcu;
     xi_st32(pnx_sp0 + (508), xi_ld32(pnx_sp0 + (-528)));
-    t7 = YkGetTimeString(t6, 1u, 0u, 0u, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t8 = machine_edx;
+    t7 = YkGetTimeString(t6, 1u, 0u, 0u, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-532), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-536), (uint32_t)(0x1037eeb4u));
     xi_st32(pnx_sp0 + (-540), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     xi_st32(pnx_sp0 + (528), xi_ld32(pnx_sp0 + (-520)));
-    t9 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))), 0x1037eeb4u, t7, eax, in_ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t9 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))), 0x1037eeb4u, t7, eax, in_ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-520), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-516)));
     t10 = CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     *out_edx = t11;
     return (t10 & 0xffffff00u) | 1u;
     return eax;

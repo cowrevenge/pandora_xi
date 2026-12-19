@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiLiftActor_OnDrawName_100c38d0.h"
 
-void XiLiftActor_OnDrawName(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiLiftActor_OnDrawName(uint32_t pnx_entry, unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,7 +16,7 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100c38eau: eax = in_eax; edx = in_edx; goto E_100c38ea;
+    case 0x100c38eau: eax = (*out_eax); edx = (*out_edx); goto E_100c38ea;
     default: break;
     }
 E_100c38d0:
@@ -28,7 +28,7 @@ E_100c38d0:
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-24)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (632))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-    t3 = in_edx;
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_100c38ea:

@@ -26,7 +26,7 @@ uint32_t eax;
         arg_0x4 = (uint32_t)(1u);
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    MenuPanelsSubD_do_free_buffers(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return;
+    MenuPanelsSubD_do_free_buffers(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), eax, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return;
     return;
 L_10231ab3: ;
     return;

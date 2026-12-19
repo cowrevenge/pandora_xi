@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBank_YkWndBank_on_key_page_scroll_101db9e0.h"
 
-uint32_t YkWndBank_YkWndBank_on_key_page_scroll(uint32_t param, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndBank_YkWndBank_on_key_page_scroll(uint32_t param, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax = (uint32_t)(int32_t)(int16_t)param;
 
@@ -30,10 +30,10 @@ uint32_t eax = (uint32_t)(int32_t)(int16_t)param;
     }
 
     /* 101dba0b: test al, al */
-    if ((in_eax & 0xFFu) == 0u)
+    if (((*out_eax) & 0xFFu) == 0u)
     {
         /* 101dba26: xor al, al; ret 8 */
-        return in_eax & 0xFFFFFF00u;
+        return (*out_eax) & 0xFFFFFF00u;
     }
 
     /* 101dba0f: mov eax, dword ptr [0x10663468] */
@@ -55,13 +55,13 @@ uint32_t eax = (uint32_t)(int32_t)(int16_t)param;
     ((uint32_t (*)(uint32_t))(uintptr_t)(target))(ecx);
 
     /* 101dba1c: cmp eax, 0x11 */
-    if (in_eax == 0x11u)
+    if ((*out_eax) == 0x11u)
     {
         /* 101dba26: xor al, al; ret 8 */
-        return in_eax & 0xFFFFFF00u;
+        return (*out_eax) & 0xFFFFFF00u;
     }
 
     /* 101dba21: mov al, 1; ret 8 */
-    return (in_eax & 0xFFFFFF00u) | 1u;
+    return ((*out_eax) & 0xFFFFFF00u) | 1u;
     return eax;
 }

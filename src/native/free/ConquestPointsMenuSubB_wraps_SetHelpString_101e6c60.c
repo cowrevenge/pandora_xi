@@ -3,7 +3,7 @@
 #include "ConquestPointsMenuSubB_wraps_SetHelpString_101e6c60.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 
-void ConquestPointsMenuSubB_wraps_SetHelpString(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void ConquestPointsMenuSubB_wraps_SetHelpString(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,7 +16,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     eax = arg1;
     edx = t1;
     esi = 6u;

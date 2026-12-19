@@ -3,7 +3,7 @@
 #include "CBaseVideoRenderer_OnRenderEnd_10260150.h"
 #include "CBaseVideoRenderer_ThrottleWait_102600b0.h"
 
-void CBaseVideoRenderer_OnRenderEnd(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CBaseVideoRenderer_OnRenderEnd(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,7 +40,7 @@ L_1026019b: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t3 = (uint32_t)(uintptr_t)((CBaseVideoRenderer_ThrottleWait((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
-    t4 = in_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return;
 }

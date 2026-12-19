@@ -3,7 +3,7 @@
 #include "XiEvent_CodeWorldPass2_100b9220.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
-void XiEvent_CodeWorldPass2(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiEvent_CodeWorldPass2(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -17,7 +17,7 @@ void XiEvent_CodeWorldPass2(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, 
     cVar2 = (XI_GLOBAL(uint32_t, 0x1048557au));
       cVar1 = (int8_t)xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (32)) + 1 + (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598))));
       if (cVar1 == '\0') {
-        iVar3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 27u, 0u, 0u, 0u, 0u, in_edx, in_edx, 27u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        iVar3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 27u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 27u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (iVar3 != 0) {
           xi_st16(XI_PTR(unsigned char *, iVar3) + (4), (uint16_t)(1));
           ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar3, 0x1c, 0);
@@ -37,7 +37,7 @@ void XiEvent_CodeWorldPass2(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, 
           }
           return;
         }
-        if ((cVar1 == '\x02') && (iVar3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 27u, 0u, 0u, 0u, 0u, in_edx, in_edx, 27u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), iVar3 != 0)) {
+        if ((cVar1 == '\x02') && (iVar3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 27u, 0u, 0u, 0u, 0u, (*out_edx), (*out_edx), 27u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), iVar3 != 0)) {
           xi_st16(XI_PTR(unsigned char *, iVar3) + (4), (uint16_t)(3));
           ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar3, 0x1c, 0);
           XI_GLOBAL(uint32_t, 0x1048557au) = (uint32_t)(1);

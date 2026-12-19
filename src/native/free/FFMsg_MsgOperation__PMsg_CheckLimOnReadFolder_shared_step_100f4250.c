@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
 
-uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,15 +21,15 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100f4259u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = machine_esi; goto E_100f4259;
-    case 0x100f4260u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_100f4260;
-    case 0x100f4268u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_100f4268;
-    case 0x100f4270u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = machine_esi; goto E_100f4270;
-    case 0x100f4283u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, machine_esi - 0xe48u); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f4283;
-    case 0x100f4287u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, machine_esi - 0xe48u); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f4287;
-    case 0x100f4291u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, machine_esi - 0xe48u); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f4291;
-    case 0x100f42a1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_100f42a1;
-    case 0x100f42a9u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_100f42a9;
+    case 0x100f4259u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4259;
+    case 0x100f4260u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_100f4260;
+    case 0x100f4268u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_100f4268;
+    case 0x100f4270u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4270;
+    case 0x100f4283u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, machine_esi - 0xe48u); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f4283;
+    case 0x100f4287u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, machine_esi - 0xe48u); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f4287;
+    case 0x100f4291u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, machine_esi - 0xe48u); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f4291;
+    case 0x100f42a1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_100f42a1;
+    case 0x100f42a9u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = machine_esi; goto E_100f42a9;
     default: break;
     }
 E_100f4250:
@@ -60,8 +60,8 @@ E_100f4270:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291e4u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u));   /* kernel32.dll!GetFileAttributesA */
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0xffffffffu)
     {
         eax = t2;
@@ -83,8 +83,8 @@ E_100f4287:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291e0u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u), t5);   /* kernel32.dll!SetFileAttributesA */
-            t7 = in_ecx;
-            t8 = machine_edx;
+            t7 = (*out_ecx);
+            t8 = (*out_edx);
             eax = t6;
             ecx = t7;
             edx = t8;

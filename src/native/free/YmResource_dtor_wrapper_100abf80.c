@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100abf80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResource_dtor_wrapper_100abf80.h"
+#include "XiActor_dtor_10082b40.h"
+#include "YmResource_dtor_1003b5c0.h"
 
-void YmResource_dtor_wrapper(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmResource_dtor_wrapper(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -13,10 +16,10 @@ uint32_t t1;
     xi_st32(self + (196), (uint32_t)(0x1032f91cu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b5c0u)();
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t2;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10082b40u)(t1, (uint32_t)(uintptr_t)(self), t2); return;
+    XiActor_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), t2, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

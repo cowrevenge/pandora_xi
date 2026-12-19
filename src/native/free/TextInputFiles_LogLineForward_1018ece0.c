@@ -5,13 +5,12 @@
 #include "FsBufferedLog_load_page_from_file_1018e800.h"
 #include "FsBufferedLog_pager_get_line_1018e7d0.h"
 #include "FsBufferedLog_pager_is_loaded_1018e7f0.h"
+#include "FsBufferedLog_pager_unload_1018e890.h"
 
-uint32_t TextInputFiles_LogLineForward(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t TextInputFiles_LogLineForward(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -61,8 +60,8 @@ L_1018ed03: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = (FsBufferedLog_pager_is_loaded(ecx, esi, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         ecx = t4;
@@ -71,26 +70,26 @@ L_1018ed03: ;
         {
             *out_edx = esi - 2u;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1018e890u)(esi - 2u);
-            t6 = in_edx;
+            (FsBufferedLog_pager_unload(ecx, esi - 2u, 0u, ecx, 0u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (*out_edx);
             edx = t6;
         }
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        FsBufferedLog_load_page_from_file(XI_CAST(unsigned char *, xi_ld32(self + (12))), esi, eax, (uint32_t)(uintptr_t)(xi_ld32(self + (12))), 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        FsBufferedLog_load_page_from_file(XI_CAST(unsigned char *, xi_ld32(self + (12))), esi, eax, (uint32_t)(uintptr_t)(xi_ld32(self + (12))), 0u, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     }
     t7 = xi_divs(xi_ld32(self + (16)), 0x32u);
     t8 = xi_mods(xi_ld32(self + (16)), 0x32u);
     *out_edx = t8;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = FsBufferedLog_pager_get_line(XI_CAST(unsigned char *, xi_ld32(self + (12))), esi, t8, edx, &pnx_callee_edx);
-    t10 = in_edx;
+    t9 = FsBufferedLog_pager_get_line(XI_CAST(unsigned char *, xi_ld32(self + (12))), esi, t8, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     *out_edx = t10;
     return t9;
 L_1018ed53: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = FsBufferedLog_ctor(XI_CAST(unsigned char *, xi_ld32(self + (4))), edx, edx, &pnx_callee_edx);
-    t12 = in_edx;
+    t11 = FsBufferedLog_ctor(XI_CAST(unsigned char *, xi_ld32(self + (4))), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_edx);
     *out_edx = t12;
     return t11;
     return eax;

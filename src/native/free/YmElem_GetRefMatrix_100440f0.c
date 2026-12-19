@@ -3,7 +3,7 @@
 #include "YmElem_GetRefMatrix_100440f0.h"
 #include "DynVBCtor_ReturnZero_10043de0.h"
 
-uint32_t YmElem_GetRefMatrix(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t YmElem_GetRefMatrix(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[100];
@@ -19,8 +19,8 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10044102u: eax = in_eax; ecx = in_ecx; in_esi = machine_esi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_10044102;
-    case 0x10044106u: eax = in_eax; ecx = in_ecx; in_esi = machine_esi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_10044106;
+    case 0x10044102u: eax = in_eax; ecx = (*out_ecx); in_esi = machine_esi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_10044102;
+    case 0x10044106u: eax = in_eax; ecx = (*out_ecx); in_esi = machine_esi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_10044106;
     default: break;
     }
 E_100440f0:
@@ -28,7 +28,7 @@ E_100440f0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-4)));
     t1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if (xi_ld32(XI_PTR(unsigned char *, t1 * 0x20u + t2 + 4u)) != 0u)
     {
         eax = t1 * 0x20u + t2;

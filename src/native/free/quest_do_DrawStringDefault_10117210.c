@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10117210.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "quest_do_DrawStringDefault_10117210.h"
+#include "Font_DrawStringDefault_10129ee0.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
 
 void quest_do_DrawStringDefault(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -19,7 +22,7 @@ uint32_t eax;
     }
 E_10117210:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10129ee0u)(arg3);
+    t1 = (Font_DrawStringDefault(arg3, eax, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     eax = t1;
 E_1011721e:
     *out_edi = arg3;

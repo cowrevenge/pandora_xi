@@ -3,12 +3,11 @@
 #include "Arg_global_state_routine_10077950.h"
 #include "fn_10312031_10312031.h"
 
-void Arg_global_state_routine(uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void Arg_global_state_routine(uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[632];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -63,8 +62,8 @@ L_100779cd: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (-564), xi_ld32(pnx_sp0 + (-540)));
-            t2 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544))), loc_22c, 0x103551e8u, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-            t3 = machine_edx;
+            t2 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544))), loc_22c, 0x103551e8u, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t3 = (*out_edx);
             eax = t2;
             edx = t3;
 L_100779d5: ;
@@ -76,7 +75,7 @@ L_100779d5: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-544)));
             t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10080dc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-544)), t4);
-            t6 = machine_edx;
+            t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }

@@ -3,7 +3,7 @@
 #include "XiFileImpl_swap_header_words_102445a0.h"
 #include "ByteSwap_ByteSwap32_1000d150.h"
 
-void XiFileImpl_swap_header_words(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiFileImpl_swap_header_words(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

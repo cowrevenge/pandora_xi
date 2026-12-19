@@ -6,9 +6,10 @@
 #include "pol_viewer_api_slot_698_wrapper_wrapper_10216050.h"
 #include "quest_number_format_reset_10212100.h"
 
-uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +28,8 @@ uint32_t eax;
     t1 = xi_ld32(self + (320));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (pol_viewer_api_slot_698_wrapper_wrapper(t1, 1u, ecx, edx, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (pol_viewer_api_slot_698_wrapper_wrapper(t1, 1u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     if ((int32_t)t2 <= 0)
     {
         eax = t2;
@@ -48,7 +49,7 @@ L_10213cb1: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
             t4 = (quest_number_format_reset(XI_CAST(uint32_t *, ecx)), 0u);
-            t5 = machine_edx;
+            t5 = (*out_edx);
             eax = t4;
             edx = t5;
         }
@@ -63,8 +64,8 @@ L_10213cb1: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (uint32_t)(uintptr_t)((menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-        t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)((menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }

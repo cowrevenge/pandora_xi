@@ -5,10 +5,9 @@
 #include "app_get_bg_width_10015680.h"
 #include "occlusion_query_entry_1006c280.h"
 
-uint32_t ScaleElemVisibilityByProbe(uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ScaleElemVisibilityByProbe(uint32_t arg3, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -75,8 +74,8 @@ L_1004e699: ;
         *out_edx = t10;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-40)));
         t11 = (app_get_bg_height(&pnx_callee_eax), 0u);
-        t12 = in_ecx;
-        t13 = in_edx;
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t12));
         arg_0x4 = (uint32_t)((uint16_t)t11);
         d14 = (double)(float)(double)(int32_t)arg_0x4;
@@ -85,7 +84,7 @@ L_1004e699: ;
         *out_ecx = t12;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
         t15 = (app_get_bg_width(&pnx_callee_eax), 0u);
-        t16 = in_ecx;
+        t16 = (*out_ecx);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t16));
         t17 = arg_0x8;
         arg_0x4 = (uint32_t)((uint16_t)t15);
@@ -95,7 +94,7 @@ L_1004e699: ;
         xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         *out_eax = (uint16_t)t15;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-20)));
-        t19 = occlusion_query_entry(XI_CAST(unsigned char *, arg3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t17, cow_f2bits(d18), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        t19 = occlusion_query_entry(XI_CAST(unsigned char *, arg3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t17, cow_f2bits(d18), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         arg_0x4 = (uint32_t)(t19);
     }
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032ae50u))));

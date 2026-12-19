@@ -33,7 +33,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             
             do
             {
-                (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, cur_esi), 0, 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, cur_esi), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
                 edi--;
                 if (edi == 0) break;
                 cur_esi -= 0x78u;
@@ -49,7 +49,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
     }
     else
     {
-        (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0, 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
         
         if (bl & 1)
         {

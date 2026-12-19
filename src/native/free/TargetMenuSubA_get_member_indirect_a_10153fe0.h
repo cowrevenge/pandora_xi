@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TargetMenuSubA_get_member_indirect_a(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void TargetMenuSubA_get_member_indirect_a(uint32_t *param_1, uint32_t *out_eax);

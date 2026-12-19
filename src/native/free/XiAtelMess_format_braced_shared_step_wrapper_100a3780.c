@@ -4,13 +4,14 @@
 #include "CTkChat_OnDrawPrimitive_call_helper_helper_100a3610.h"
 #include "XiAtelMess_format_braced_shared_step_100a36f0.h"
 
-uint32_t XiAtelMess_format_braced_shared_step_wrapper(uint32_t param1, uint32_t param2, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiAtelMess_format_braced_shared_step_wrapper(uint32_t param1, uint32_t param2, uint32_t ecx, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
 
     /* 100a3780: call 0x100a3610 */
-    eax = (CTkChat_OnDrawPrimitive_call_helper_helper(eax, 0u, 0u, &pnx_callee_eax), 0u);
+    eax = (CTkChat_OnDrawPrimitive_call_helper_helper((uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
     *out_eax = eax;
 
     /* 100a3785: mov ecx, dword ptr [esp + 8] */
@@ -26,6 +27,6 @@ uint32_t eax;
     eax = (XiAtelMess_format_braced_shared_step(eax, param1, param2), 0u);
     *out_eax = eax;
 
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

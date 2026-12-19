@@ -4,12 +4,10 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "FsTextInput_isInputOn_101b5c90.h"
 
-uint32_t CTkMenuMng_RequestOpenMainMenu(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkMenuMng_RequestOpenMainMenu(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,15 +22,15 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1015ee4cu: eax = in_eax; in_edx = machine_edx; goto E_1015ee4c;
-    case 0x1015ee53u: eax = in_eax; in_edx = machine_edx; goto E_1015ee53;
-    case 0x1015ee5du: eax = in_eax; in_edx = machine_edx; goto E_1015ee5d;
-    case 0x1015ee68u: eax = in_eax; edx = machine_edx; goto E_1015ee68;
-    case 0x1015ee6cu: eax = in_eax; edx = machine_edx; goto E_1015ee6c;
-    case 0x1015ee75u: eax = in_eax; edx = machine_edx; goto E_1015ee75;
-    case 0x1015ee7cu: eax = in_eax; edx = machine_edx; goto E_1015ee7c;
-    case 0x1015ee8fu: eax = in_eax; edx = machine_edx; goto E_1015ee8f;
-    case 0x1015ee92u: eax = in_eax; edx = machine_edx; goto E_1015ee92;
+    case 0x1015ee4cu: eax = (*out_eax); in_edx = (*out_edx); goto E_1015ee4c;
+    case 0x1015ee53u: eax = (*out_eax); in_edx = (*out_edx); goto E_1015ee53;
+    case 0x1015ee5du: eax = (*out_eax); in_edx = (*out_edx); goto E_1015ee5d;
+    case 0x1015ee68u: eax = (*out_eax); edx = (*out_edx); goto E_1015ee68;
+    case 0x1015ee6cu: eax = (*out_eax); edx = (*out_edx); goto E_1015ee6c;
+    case 0x1015ee75u: eax = (*out_eax); edx = (*out_edx); goto E_1015ee75;
+    case 0x1015ee7cu: eax = (*out_eax); edx = (*out_edx); goto E_1015ee7c;
+    case 0x1015ee8fu: eax = (*out_eax); edx = (*out_edx); goto E_1015ee8f;
+    case 0x1015ee92u: eax = (*out_eax); edx = (*out_edx); goto E_1015ee92;
     default: break;
     }
 E_1015ee40:
@@ -52,8 +50,8 @@ E_1015ee5d:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t2 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10662d40u))), &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10662d40u))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_1015ee68:
@@ -73,7 +71,7 @@ E_1015ee7c:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t5 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10371b4cu, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10371b4cu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t5 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10371b4cu, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 0x10371b4cu, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t5;
 E_1015ee8f:
     return (eax & 0xffffff00u) | 1u;

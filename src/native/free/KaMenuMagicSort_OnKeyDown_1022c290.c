@@ -2,13 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMagicSort_OnKeyDown_1022c290.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "KaMenuMagicSort_open_selected_menu_101df020.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 #include "menu_sortyn_fn_10222770_10222770.h"
 
-void KaMenuMagicSort_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void KaMenuMagicSort_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -39,16 +38,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1022c29au: in_edx = machine_edx; in_esi = machine_esi; goto E_1022c29a;
-    case 0x1022c29du: in_edx = machine_edx; in_esi = machine_esi; goto E_1022c29d;
-    case 0x1022c2a6u: eax = in_eax; in_edx = machine_edx; in_esi = machine_esi; goto E_1022c2a6;
-    case 0x1022c2c3u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = machine_esi; goto E_1022c2c3;
-    case 0x1022c2cbu: in_edx = machine_edx; in_esi = machine_esi; goto E_1022c2cb;
-    case 0x1022c2ceu: in_edx = machine_edx; in_esi = machine_esi; goto E_1022c2ce;
-    case 0x1022c2d1u: in_edx = machine_edx; in_esi = machine_esi; goto E_1022c2d1;
-    case 0x1022c2dfu: eax = in_eax; edx = machine_edx; in_esi = machine_esi; goto E_1022c2df;
-    case 0x1022c305u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_esi = machine_esi; goto E_1022c305;
-    case 0x1022c33eu: eax = in_eax; edx = machine_edx; in_esi = machine_esi; goto E_1022c33e;
+    case 0x1022c29au: in_edx = (*out_edx); in_esi = machine_esi; goto E_1022c29a;
+    case 0x1022c29du: in_edx = (*out_edx); in_esi = machine_esi; goto E_1022c29d;
+    case 0x1022c2a6u: eax = (*out_eax); in_edx = (*out_edx); in_esi = machine_esi; goto E_1022c2a6;
+    case 0x1022c2c3u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = machine_esi; goto E_1022c2c3;
+    case 0x1022c2cbu: in_edx = (*out_edx); in_esi = machine_esi; goto E_1022c2cb;
+    case 0x1022c2ceu: in_edx = (*out_edx); in_esi = machine_esi; goto E_1022c2ce;
+    case 0x1022c2d1u: in_edx = (*out_edx); in_esi = machine_esi; goto E_1022c2d1;
+    case 0x1022c2dfu: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_1022c2df;
+    case 0x1022c305u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); in_esi = machine_esi; goto E_1022c305;
+    case 0x1022c33eu: eax = (*out_eax); edx = (*out_edx); in_esi = machine_esi; goto E_1022c33e;
     default: break;
     }
 E_1022c290:
@@ -68,12 +67,12 @@ E_1022c2a6:
     *out_eax = (XI_GLOBAL(uint32_t, 0x10667a70u));
     t2 = (XI_GLOBAL(uint32_t, 0x10667a70u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, &pnx_callee_edx), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t4, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t7 = machine_edx;
+    t6 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t4, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t7;
     return;
@@ -91,8 +90,8 @@ E_1022c2ce:
     }
 E_1022c2d1:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x101df020u)();
-    t9 = machine_edx;
+    t8 = (KaMenuMagicSort_open_selected_menu(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066349cu))), (uint32_t)(int16_t)arg2 - 3u, 0u, 0u, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t9;
     return;
@@ -102,8 +101,8 @@ E_1022c2df:
     *out_eax = t10;
     t11 = (XI_GLOBAL(uint32_t, 0x10667a70u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t10, 0u, t11, &pnx_callee_edx), 0u);
-    t13 = machine_edx;
+    t12 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t10, 0u, t11, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (108), (uint32_t)(1u));
     *out_esi = in_esi;
     *out_edx = t13;
@@ -117,11 +116,11 @@ E_1022c305:
     t16 = (XI_GLOBAL(uint32_t, 0x10666ea4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x50u);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     *out_edx = t18;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-    t19 = menu_sortyn_fn_10222770(XI_CAST(struct menu_sortyn *, t16), 0x1022d240u, 0u, t17, 0u, 0u, t14, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t20 = machine_edx;
+    t19 = menu_sortyn_fn_10222770(XI_CAST(struct menu_sortyn *, t16), 0x1022d240u, 0u, t17, 0u, 0u, t14, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = (*out_edx);
     eax = t19;
     edx = t20;
 L_1022c33e: ;

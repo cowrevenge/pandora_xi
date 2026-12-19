@@ -17,7 +17,7 @@
 #include "NT_SYS_getTownNo_100db740.h"
 #include "NetCellFont_GetRecordWordFwd_100db780.h"
 
-uint32_t IwLoadCharInfo(uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t IwLoadCharInfo(uint32_t in_df, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -123,8 +123,8 @@ L_1023dc3e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t6 = (NT_SYS_getChrStatus(ebx, eax, ecx, edx), 0u);
-    t7 = in_edx;
+    t6 = (NT_SYS_getChrStatus(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     if (t6 == 0u)
     {
         eax = t6;
@@ -140,7 +140,7 @@ L_1023dc3e: ;
 L_1023dc64: ;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t8 = (NT_SYS_getChrName(ebx, eax, ecx, edx), 0u);
+        t8 = (NT_SYS_getChrName(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         esi = t8;
         edi = 0x1034f2b8u;
         ecx = 2u;
@@ -159,7 +159,7 @@ L_1023dc64: ;
             xi_st32(XI_PTR(unsigned char *, t10) + (40), (uint32_t)(1u));
             *out_eax = t10;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t11 = (NT_SYS_getChrName(ebx, eax, ecx, edx), 0u);
+            t11 = (NT_SYS_getChrName(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t11;
             ecx = (XI_GLOBAL(uint32_t, 0x10669080u));
             edx = ebp + (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x44u;
@@ -179,8 +179,8 @@ L_1023dcd5: ;
             *out_ecx = (XI_GLOBAL(uint32_t, 0x103601bcu));
             t13 = (XI_GLOBAL(uint32_t, 0x103601bcu));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t14 = (NT_NT_SYS_getWorldName(ebx, eax, ecx, edx), 0u);
-            t15 = in_ecx;
+            t14 = (NT_NT_SYS_getWorldName(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t15 = (*out_ecx);
             eax = t14;
             ecx = t15;
             edx = ebp + (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x54u;
@@ -204,36 +204,36 @@ L_1023dcf5: ;
             t19 = (XI_GLOBAL(uint32_t, 0x10669080u));
             xi_st32(XI_PTR(unsigned char *, ebp + t19 + 0x70u), (uint32_t)(t18));
             *out_edx = t19;
-            t20 = (NT_SYS_getMonsNo(ebx, eax, ecx, edx), 0u);
-            t21 = in_edx;
+            t20 = (NT_SYS_getMonsNo(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t21 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, ebp + (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x74u), (uint32_t)(t20));
-            t22 = (NT_SYS_getJob(ebx, eax, ecx, edx), 0u);
+            t22 = (NT_SYS_getJob(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t23 = (XI_GLOBAL(uint32_t, 0x10669080u));
             xi_st32(XI_PTR(unsigned char *, ebp + t23 + 0x78u), (uint32_t)(t22));
             *out_edx = t23;
-            t24 = (NT_SYS_getFaceNo(ebx, eax, ecx, edx), 0u);
-            t25 = in_edx;
+            t24 = (NT_SYS_getFaceNo(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t25 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, ebp + (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x7cu), (uint32_t)(t24));
-            t26 = (NT_SYS_getTownNo(ebx, eax, ecx, edx), 0u);
+            t26 = (NT_SYS_getTownNo(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t27 = (XI_GLOBAL(uint32_t, 0x10669080u));
             xi_st32(XI_PTR(unsigned char *, ebp + t27 + 0x80u), (uint32_t)(t26));
             *out_edx = t27;
-            t28 = (NT_SYS_getHair(ebx, eax, ecx, edx), 0u);
-            t29 = in_edx;
+            t28 = (NT_SYS_getHair(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t29 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, ebp + (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x84u), (uint32_t)(t28));
-            t30 = (NT_SYS_getSize(ebx, eax, ecx, edx), 0u);
+            t30 = (NT_SYS_getSize(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t31 = (XI_GLOBAL(uint32_t, 0x10669080u));
             xi_st32(XI_PTR(unsigned char *, ebp + t31 + 0x88u), (uint32_t)(t30));
             *out_edx = t31;
-            t32 = (NT_NT_SYS_getLv(ebx, eax, ecx, edx), 0u);
-            t33 = in_edx;
+            t32 = (NT_NT_SYS_getLv(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t33 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, ebp + (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x8cu), (uint32_t)(t32));
-            t34 = (IwLoadCharInfo_inner_step(ebx, eax, ecx, edx), 0u);
+            t34 = (IwLoadCharInfo_inner_step(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t35 = (XI_GLOBAL(uint32_t, 0x10669080u));
             xi_st32(XI_PTR(unsigned char *, ebp + t35 + 0x90u), (uint32_t)(t34));
             *out_edx = t35;
-            t36 = (NT_SYS_getRenameFlag(ebx, eax, ecx, edx), 0u);
-            t37 = in_edx;
+            t36 = (NT_SYS_getRenameFlag(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t37 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, ebp + (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x94u), (uint32_t)(t36));
             if (loc_8 != 1u)
             {
@@ -262,9 +262,9 @@ L_1023dcf5: ;
             *out_edx = edx;
             t39 = (XI_GLOBAL(uint32_t, 0x103601bcu));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t40 = (NT_NT_SYS_getArea(ebx, eax, ecx, edx), 0u);
-            t41 = in_ecx;
-            t42 = in_edx;
+            t40 = (NT_NT_SYS_getArea(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t41 = (*out_ecx);
+            t42 = (*out_edx);
             t43 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(4u, t40);
             if (t43 != 0u)
             {
@@ -290,7 +290,7 @@ L_1023de7e: ;
             edx = edx + 1u;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t45 = (NT_SYS_getEuip(ebx, eax, ecx, edx), 0u);
+            t45 = (NT_SYS_getEuip(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t45;
             ecx = 0u;
             edx = ebp + 0x9cu;

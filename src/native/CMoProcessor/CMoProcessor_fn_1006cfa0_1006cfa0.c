@@ -3,10 +3,9 @@
 #include "CMoProcessor_fn_1006cfa0_1006cfa0.h"
 #include "fn_103134c6_103134c6.h"
 
-void CMoProcessor_fn_1006cfa0(struct CMoProcessor *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CMoProcessor_fn_1006cfa0(struct CMoProcessor *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -58,8 +57,8 @@ uint32_t ecx;
 ;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(ecx | 1u);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        fn_103134c6(0x1006d090u, 0u, edx, 0u, ecx, &pnx_callee_ecx, &pnx_callee_edx);
-        t1 = machine_edx;
+        fn_103134c6(0x1006d090u, 0u, edx, 0u, ecx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = (*out_edx);
         edx = t1;
     }
     esi = 0x1047cef0u;

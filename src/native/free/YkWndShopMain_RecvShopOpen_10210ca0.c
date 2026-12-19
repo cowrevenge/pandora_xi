@@ -7,7 +7,7 @@
 #include "KmItem_SortSet_1021c7a0.h"
 #include "gcZoneActIndex_100fc2e0.h"
 
-void YkWndShopMain_RecvShopOpen(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void YkWndShopMain_RecvShopOpen(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -21,11 +21,11 @@ void YkWndShopMain_RecvShopOpen(uint32_t param_1, uint32_t param_2, uint32_t *pa
     int iVar2;
     char cVar3;
     uint16_t uVar4;
-    cVar3 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(XI_CAST(struct CTkMenuMng *, 274864184u), 131072u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    cVar3 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(XI_CAST(struct CTkMenuMng *, 274864184u), 131072u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
       if (((cVar3 != '\0') || ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (89)) != '\0')) ||
          ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (196)) != 0)) {
-        CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, 0u), in_ecx, 3u, in_ecx, in_edi, in_edx, in_esi, in_edi, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+        CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, 0u), (*out_ecx), 3u, in_ecx, in_edi, (*out_edx), in_esi, in_edi, (*out_edx), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       uVar4 = (gcZoneActIndex(&pnx_callee_eax), 0u);
       iVar2 = (XI_GLOBAL(uint32_t, 0x1066450cu));
@@ -39,9 +39,9 @@ void YkWndShopMain_RecvShopOpen(uint32_t param_1, uint32_t param_2, uint32_t *pa
         if ((XI_GLOBAL(uint32_t, 0x10664518u)) != 0) {
           xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664518u))) + (18), (uint8_t)((*(uint8_t *)((char *)(param_3) + 4u))));
         }
-        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272128968u, 1u, 0u, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272128968u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        KmItem_SortSet(XI_CAST(unsigned char *, in_ecx), 0u, 1u);
+        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272128968u, 1u, 0u, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272128968u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

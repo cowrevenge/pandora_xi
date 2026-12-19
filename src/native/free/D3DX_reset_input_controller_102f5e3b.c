@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_reset_input_controller_102f5e3b.h"
 
-uint32_t D3DX_reset_input_controller(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DX_reset_input_controller(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,14 +21,14 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (16))))((uint32_t)(uintptr_t)(self), arg1);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (400));
     *out_edx = t3;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (400));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (0))))(t2, arg1);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (140), (uint32_t)(0u));
     *out_edx = t6;
     return t5;

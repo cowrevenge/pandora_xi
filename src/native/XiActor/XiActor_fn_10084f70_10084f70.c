@@ -4,7 +4,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void XiActor_fn_10084f70(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void XiActor_fn_10084f70(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,8 +13,8 @@ void XiActor_fn_10084f70(uint32_t param_1, uint32_t param_2, uint32_t in_eax, ui
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032d400u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x1032d3e4u));
-      (YmResource_dtor(XI_CAST(unsigned char *, in_ecx), in_edx, in_edx, &pnx_callee_edx), 0u);
-      (CMoTask_Destructor(in_esi, in_eax, in_edx), 0u);
+      (YmResource_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_edx), &pnx_callee_edx), 0u);
+      (CMoTask_Destructor(in_esi, (*out_eax), (*out_edx)), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(in_esi);
       }

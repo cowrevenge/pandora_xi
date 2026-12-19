@@ -6,7 +6,7 @@
 #include "vec3_scale_to_100272e0.h"
 #include "vec3_sub_10027120.h"
 
-void VertexProc_12KzAfterImageFv_native(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void VertexProc_12KzAfterImageFv_native(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -130,7 +130,7 @@ L_1001c28a: ;
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
         xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-60)));
         sceVu0InnerProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u);
-        t4 = in_ecx;
+        t4 = (*out_ecx);
         d5 = xi_fpop(pnx_st, pnx_top);
         d6 = (double)(float)xi_fr(pnx_fcw, sqrt(d5));
         xi_stf32(pnx_sp0 + (-44), (float)((float)d6));
@@ -267,7 +267,7 @@ L_1001c42b: ;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-72)));
             sceVu0InnerProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u);
-            t25 = machine_edx;
+            t25 = (*out_edx);
             d26 = xi_fpop(pnx_st, pnx_top);
             d27 = (double)(float)xi_fr(pnx_fcw, sqrt(d26));
             xi_stf32(pnx_sp0 + (-44), (float)((float)d27));
@@ -278,7 +278,7 @@ L_1001c42b: ;
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-60)));
             (vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), cow_f2bits(d28)), 0u);
-            t29 = in_ecx;
+            t29 = (*out_ecx);
             d30 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-44)) * (double)xi_ldf32(self + (5396)));
             xi_stf32(pnx_sp0 + (-64), (float)((float)d30));
             xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
@@ -312,7 +312,7 @@ L_1001c42b: ;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-72)));
             sceVu0InnerProduct((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u);
-            t37 = machine_edx;
+            t37 = (*out_edx);
             d38 = xi_fpop(pnx_st, pnx_top);
             d39 = (double)(float)xi_fr(pnx_fcw, sqrt(d38));
             xi_stf32(pnx_sp0 + (-44), (float)((float)d39));
@@ -323,7 +323,7 @@ L_1001c42b: ;
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-60)));
             (vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), cow_f2bits(d40)), 0u);
-            t41 = in_ecx;
+            t41 = (*out_ecx);
             d42 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-44)) * (double)xi_ldf32(self + (5400)));
             xi_stf32(pnx_sp0 + (-64), (float)((float)d42));
             xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
@@ -402,7 +402,7 @@ L_1001c5eb: ;
             *out_ecx = t54;
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
             (vec3_sub(XI_CAST(uint32_t *, t54), XI_CAST(uint32_t *, t53), (uint32_t *)(uintptr_t)(uintptr_t)(self + 0x14ecu)), 0u);
-            t55 = in_ecx;
+            t55 = (*out_ecx);
             xi_st32(pnx_sp0 + (-76), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14ecu));
     t56 = (uint32_t)(uintptr_t)(edi + (uint32_t)(uintptr_t)(self) + 0xf40u);
             xi_st32(pnx_sp0 + (-80), (uint32_t)(t56));

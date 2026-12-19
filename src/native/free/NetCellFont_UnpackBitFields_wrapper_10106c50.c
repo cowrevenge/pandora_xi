@@ -3,13 +3,13 @@
 #include "NetCellFont_UnpackBitFields_wrapper_10106c50.h"
 #include "NetCellFont_UnpackBitFields_101061d0.h"
 
-void NetCellFont_UnpackBitFields_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void NetCellFont_UnpackBitFields_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    NetCellFont_UnpackBitFields(XI_CAST(unsigned char *, in_ecx), in_edx, in_ecx, in_eax, 3u, 7u, in_edx, in_ecx);
+    NetCellFont_UnpackBitFields(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_ecx), in_eax, 3u, 7u, (*out_edx), (*out_ecx));
       return;
 /* COW_LIFTED END */
 }

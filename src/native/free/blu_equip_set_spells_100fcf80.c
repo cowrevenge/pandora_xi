@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fcf80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "blu_equip_set_spells_100fcf80.h"
+#include "send_0x102_extended_job_100fd0b0.h"
 
 uint32_t blu_equip_set_spells(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[248];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 208;
@@ -62,7 +66,7 @@ L_100fd043: ;
     xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156))));
     xi_st32(pnx_sp0 + (-176), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-180), xi_ld32(pnx_sp0 + (-168)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fd0b0u)(arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)));
+    t1 = send_0x102_extended_job(XI_CAST(unsigned char *, arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return t1;
 L_100fd03d: ;
     eax = xi_ld8(XI_PTR(unsigned char *, edx + (uint16_t)arg3 + 4u));

@@ -4,10 +4,11 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "KaMenuMount_do_free_buffers_10226650.h"
 
-void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf)
+void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -16,7 +17,7 @@ void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_eax, uint32_t in_eb
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
-      (KaMenuMount_do_free_buffers(param_1, xi_ld32(XI_PTR(unsigned char *, param_1) + (104)), in_eax, param_1, 0u, in_edx, 0u), 0u);
+      (KaMenuMount_do_free_buffers(param_1, xi_ld32(XI_PTR(unsigned char *, param_1) + (104)), in_eax, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       iVar1 = (XI_GLOBAL(uint32_t, 0x10578474u));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578474u))) + (40), (uint32_t)(10));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (32), (uint32_t)(0));
@@ -24,7 +25,7 @@ void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_eax, uint32_t in_eb
       xi_st8(XI_PTR(unsigned char *, iVar1) + (48), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (52), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (44), (uint32_t)(1000));
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272037424u, 1u, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebx, in_edi, in_esi, 272037424u, 1u, in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272037424u, 1u, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, 272037424u, 1u, in_ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

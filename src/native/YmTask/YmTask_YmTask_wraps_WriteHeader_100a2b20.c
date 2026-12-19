@@ -3,7 +3,7 @@
 #include "YmTask_YmTask_wraps_WriteHeader_100a2b20.h"
 #include "YmTask_fn_100a2b70_100a2b70.h"
 
-void YmTask_YmTask_wraps_WriteHeader(struct YmTask *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx)
+void YmTask_YmTask_wraps_WriteHeader(struct YmTask *self, uint32_t in_ebx, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];

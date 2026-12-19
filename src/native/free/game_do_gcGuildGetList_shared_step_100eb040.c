@@ -3,9 +3,8 @@
 #include "game_do_gcGuildGetList_shared_step_100eb040.h"
 #include "gcGuildGetList_shared_step_100eaeb0.h"
 
-uint32_t game_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t game_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     uint32_t param_1 = 0u;
     uint32_t param_2 = 0u;
     unsigned char pnx_frame[72];
@@ -40,7 +39,7 @@ uint32_t game_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t arg2, uint32
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     xi_st32(pnx_sp0 + (0), (uint32_t)(arg3));
 
-    uint32_t r1 = gcGuildGetList_shared_step(1u, &pnx_callee_edx);
+    uint32_t r1 = gcGuildGetList_shared_step(1u, (uint32_t *)(uintptr_t)(out_edx));
 
     /*
        After cow_cdecl has popped its declared argument, restore the stack to
@@ -56,7 +55,7 @@ uint32_t game_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t arg2, uint32
        "mov al, 1", preserving bits 8..31.
     */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return (r2 & 0xFFFFFF00u) | 1u;
     return eax;

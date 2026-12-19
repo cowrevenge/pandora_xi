@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t TargetMenuSubG_append_second_language_text(unsigned char *self, uint32_t arg, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t TargetMenuSubG_append_second_language_text(unsigned char *self, uint32_t arg, uint32_t *out_eax, uint32_t *out_edx);

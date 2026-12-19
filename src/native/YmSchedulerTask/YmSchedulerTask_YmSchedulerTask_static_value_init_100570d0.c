@@ -3,7 +3,7 @@
 #include "YmSchedulerTask_YmSchedulerTask_static_value_init_100570d0.h"
 #include "script_value_free_owned_string_100683d0.h"
 
-void YmSchedulerTask_YmSchedulerTask_static_value_init(struct YmSchedulerTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmSchedulerTask_YmSchedulerTask_static_value_init(struct YmSchedulerTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +27,8 @@ L_10069b9d: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (script_value_free_owned_string(esi - 8u, eax, edx), 0u);
-    t2 = machine_edx;
+    t1 = (script_value_free_owned_string(esi - 8u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if (edi != 1u)
     {
         eax = t1;

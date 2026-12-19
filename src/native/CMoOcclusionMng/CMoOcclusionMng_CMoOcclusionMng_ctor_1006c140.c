@@ -3,7 +3,7 @@
 #include "CMoOcclusionMng_CMoOcclusionMng_ctor_1006c140.h"
 #include "CAcc_ctor_1000cfb0.h"
 
-uint32_t CMoOcclusionMng_CMoOcclusionMng_ctor(struct CMoOcclusionMng *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t CMoOcclusionMng_CMoOcclusionMng_ctor(struct CMoOcclusionMng *self, uint32_t in_esi, uint32_t *out_edx)
 {
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,7 +32,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t2));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (32))))(xi_ld32(XI_PTR(unsigned char *, t2) + (0)), t2, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)));
-    t3 = in_edx;
+    t3 = (*out_edx);
     t4 = xi_ld32(pnx_sp0 + (-36));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t4));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, t4) + (0)), t4);

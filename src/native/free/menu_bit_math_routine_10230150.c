@@ -7,7 +7,8 @@
 void menu_bit_math_routine(unsigned char *self, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[76];
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -27,7 +28,7 @@ uint32_t eax;
     arg_0x8 = (uint32_t)(t1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
+    KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10230170: ;
     t2 = xi_ld32(self + (8));
@@ -35,7 +36,7 @@ L_10230170: ;
     arg_0x4 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), eax, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
+    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), arg_0x4, arg_0x8, eax, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10230189: ;
     if ((int32_t)((uint32_t)(int16_t)arg_0x8 & 0x80000001u) >= 0)

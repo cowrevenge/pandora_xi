@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10072c90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_do_Sub_10072c90.h"
+#include "YmResourceFile_Sub_10073b80.h"
 
-void YmResourceFile_do_Sub(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmResourceFile_do_Sub(uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -48,8 +51,8 @@ L_10072ca4: ;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10073b80u)(eax);
-                t3 = machine_edx;
+                (YmResourceFile_Sub(0u, eax, eax, edx, in_esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t3 = (*out_edx);
                 eax = 0u;
                 edx = t3;
             }
@@ -59,8 +62,8 @@ L_10072ca4: ;
                 *out_edx = edx;
                 t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10073b80u)(eax);
-                t2 = machine_edx;
+                (YmResourceFile_Sub(0u, eax, eax, edx, in_esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t2 = (*out_edx);
                 eax = t1;
                 edx = t2;
             }

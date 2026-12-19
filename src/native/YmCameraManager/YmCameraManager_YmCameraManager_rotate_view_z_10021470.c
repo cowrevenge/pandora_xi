@@ -8,10 +8,8 @@
 #include "matrix44_rotate_y_10027bd0.h"
 #include "matrix44_set_identity_100279b0.h"
 
-void YmCameraManager_YmCameraManager_rotate_view_z(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmCameraManager_YmCameraManager_rotate_view_z(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[164];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 124;
@@ -36,12 +34,12 @@ double d10;
 ;
     switch (pnx_entry)
     {
-    case 0x10021498u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-84)); in_esi = xi_ld32(pnx_sp0 + (-80)); *out_edi = xi_ld32(pnx_sp0 + (-84)); *out_esi = xi_ld32(pnx_sp0 + (-80)); goto E_10021498;
-    case 0x100214a1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214a1;
-    case 0x100214b2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214b2;
-    case 0x100214c0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214c0;
-    case 0x100214cdu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214cd;
-    case 0x100214f5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100214f5;
+    case 0x10021498u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-84)); in_esi = xi_ld32(pnx_sp0 + (-80)); *out_edi = xi_ld32(pnx_sp0 + (-84)); *out_esi = xi_ld32(pnx_sp0 + (-80)); goto E_10021498;
+    case 0x100214a1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214a1;
+    case 0x100214b2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214b2;
+    case 0x100214c0u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214c0;
+    case 0x100214cdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YmCameraManager *, machine_esi); goto E_100214cd;
+    case 0x100214f5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100214f5;
     default: break;
     }
 E_10021470:
@@ -52,30 +50,30 @@ E_10021470:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-84)));
-    t1 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_10021498:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
     (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)))), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     edx = t3;
 E_100214a1:
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t4));
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t5 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t4, t4, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t5 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t4, t4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t5;
 E_100214b2:
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     ecx = t6;
     edx = t7;
 E_100214c0:
@@ -84,8 +82,8 @@ E_100214c0:
     *out_eax = (uint32_t)(uintptr_t)(self) + 0x50u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t8 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), eax, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t9 = machine_edx;
+    t8 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     eax = t8;
     edx = t9;
 E_100214cd:
@@ -102,7 +100,7 @@ E_100214cd:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
     t13 = (MathVector_Nop(), 0u);
-    t14 = machine_edx;
+    t14 = (*out_edx);
     eax = t13;
     edx = t14;
 E_100214f5:

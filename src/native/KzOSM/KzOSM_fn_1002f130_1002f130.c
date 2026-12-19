@@ -3,7 +3,7 @@
 #include "KzOSM_fn_1002f130_1002f130.h"
 #include "KzOSM_GetAsignElemTab_1002f160.h"
 
-void KzOSM_fn_1002f130(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void KzOSM_fn_1002f130(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

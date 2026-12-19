@@ -4,7 +4,7 @@
 #include "TargetMenu_DestroyDrawMenu_10141ad0.h"
 #include "ntGameTimeGet_101039e0.h"
 
-void AbilitySortMenuSubH_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void AbilitySortMenuSubH_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -21,7 +21,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (xi_ld32(self + (28)) <= t1)
     {
         eax = t1;
@@ -41,8 +41,8 @@ L_10141a41: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (TargetMenu_DestroyDrawMenu(eax, edx), 0u);
-    t5 = machine_edx;
+    t4 = (TargetMenu_DestroyDrawMenu(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 }

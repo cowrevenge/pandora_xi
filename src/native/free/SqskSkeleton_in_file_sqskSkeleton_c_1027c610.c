@@ -4,10 +4,9 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqMemPoolAlloc_wrapper_10291330.h"
 
-void SqskSkeleton_in_file_sqskSkeleton_c(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void SqskSkeleton_in_file_sqskSkeleton_c(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,8 +33,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = (SqMem_AllocZeroed(arg1, 4u, 0x103b40ecu, 0x290u, eax, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1099d20cu) = (uint32_t)(t1);
 ;
         if ((int32_t)arg1 <= 0)
@@ -50,8 +49,8 @@ uint32_t eax;
 L_1027c640: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t4 = sqMemPoolAlloc_wrapper(0x103b4494u, 0x103b40ecu, 0x292u, 0u, edx, edx, &pnx_callee_edx);
-        t5 = machine_edx;
+        t4 = sqMemPoolAlloc_wrapper(0x103b4494u, 0x103b40ecu, 0x292u, 0u, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_edx);
         t6 = (XI_GLOBAL(uint32_t, 0x1099d20cu));
         xi_st32(XI_PTR(unsigned char *, esi * 4u + t6), (uint32_t)(t4));
         if ((int32_t)(esi + 1u) < (int32_t)arg1)

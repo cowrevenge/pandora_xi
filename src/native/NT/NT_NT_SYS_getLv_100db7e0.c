@@ -3,7 +3,7 @@
 #include "NT_NT_SYS_getLv_100db7e0.h"
 #include "gcLoginGetLv_100efc40.h"
 
-void NT_NT_SYS_getLv(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void NT_NT_SYS_getLv(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

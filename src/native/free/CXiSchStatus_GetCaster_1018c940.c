@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSchStatus_GetCaster_1018c940.h"
 
-uint32_t CXiSchStatus_GetCaster(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CXiSchStatus_GetCaster(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -10,12 +10,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1018c947u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_1018c947;
-    case 0x1018c94eu: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_1018c94e;
-    case 0x1018c954u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1018c954;
-    case 0x1018c962u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1018c962;
-    case 0x1018c96eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1018c96e;
-    case 0x1018c975u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1018c975;
+    case 0x1018c947u: eax = in_eax; ecx = in_ecx; in_edx = (*out_edx); goto E_1018c947;
+    case 0x1018c94eu: eax = in_eax; ecx = in_ecx; in_edx = (*out_edx); goto E_1018c94e;
+    case 0x1018c954u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1018c954;
+    case 0x1018c962u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1018c962;
+    case 0x1018c96eu: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1018c96e;
+    case 0x1018c975u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1018c975;
     default: break;
     }
 E_1018c940:

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyObject_CYyObject_dtor_inner_step_10039490.h"
 
-void CYyObject_CYyObject_dtor_inner_step(struct CYyObject *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CYyObject_CYyObject_dtor_inner_step(struct CYyObject *self, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,7 +34,7 @@ L_100394a4: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))))(ecx, 1u);
-            t1 = machine_edx;
+            t1 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
             edx = t1;
         }

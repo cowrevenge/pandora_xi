@@ -6,10 +6,8 @@
 #include "YkJpeg_YkJpeg_EncodeChecked_101d0600.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t YkJpeg_YkJpeg_CaptureAndEncode(struct YkJpeg *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t YkJpeg_YkJpeg_CaptureAndEncode(struct YkJpeg *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,9 +29,9 @@ uint32_t eax;
     t1 = arg2 * arg3 * 4u;
     *out_eax = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = Allocator_Generic(t1, in_eax, in_edx, &pnx_callee_edx);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = Allocator_Generic(t1, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -48,14 +46,14 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-        t5 = YkCommon_BeginCapture(0u, esi, arg2, arg3, eax, &pnx_callee_eax);
-        t6 = machine_edx;
+        t5 = YkCommon_BeginCapture(0u, esi, arg2, arg3, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax));
+        t6 = (*out_edx);
         *out_ebx = in_ebx & 0xffffff00u;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-        t7 = YkJpeg_YkJpeg_EncodeChecked(XI_CAST(struct YkJpeg *, arg1), arg2, arg3, esi, 0x5au, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t7 = YkJpeg_YkJpeg_EncodeChecked(XI_CAST(struct YkJpeg *, arg1), arg2, arg3, esi, 0x5au, 0u, 0u, 0u, 0u, ebx, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         t10 = operator_delete(esi, eax);
         eax = t10;
         ebx = (in_ebx & 0xffffff00u) | t7 == 0u;

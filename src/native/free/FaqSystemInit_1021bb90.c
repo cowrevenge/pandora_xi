@@ -5,10 +5,9 @@
 #include "FaqSystem_create_window_102174f0.h"
 #include "FaqWndMainW_ctor_102175c0.h"
 
-void FaqSystemInit(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void FaqSystemInit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,9 +28,9 @@ uint32_t eax;
         goto L_1021bbc5;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = Allocator_Generic(0x37cu, in_eax, in_edx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = Allocator_Generic(0x37cu, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -43,18 +42,18 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = (FaqWndMainW_ctor(eax, eax, eax, edx, &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (FaqWndMainW_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x106646a0u) = (uint32_t)(t4);
 ;
     *out_edx = t6;
-    FaqSystem_create_window(t6, t6, (uint32_t *)(uintptr_t)(out_edx)); return;
+    FaqSystem_create_window(t6, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_1021bbbb: ;
     XI_GLOBAL(uint32_t, 0x106646a0u) = (uint32_t)(0u);
 ;
 L_1021bbc5: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    FaqSystem_create_window(edx, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    FaqSystem_create_window(edx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

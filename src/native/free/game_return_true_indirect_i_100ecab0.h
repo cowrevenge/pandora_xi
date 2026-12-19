@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_return_true_indirect_i(uint32_t in_eax, uint32_t *out_eax);
+void game_return_true_indirect_i(uint32_t *out_eax);

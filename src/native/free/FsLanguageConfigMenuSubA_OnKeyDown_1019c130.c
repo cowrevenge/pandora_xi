@@ -4,7 +4,7 @@
 #include "FsConfig_setConfigValue_10193830.h"
 #include "config_get_value_10193850.h"
 
-void FsLanguageConfigMenuSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void FsLanguageConfigMenuSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -45,13 +45,13 @@ uint32_t eax;
                 t2 = xi_ld32(XI_PTR(unsigned char *, 0x1037a0b0u + (uint32_t)(int16_t)arg2 * 8u));
                 *out_ecx = t2;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                t3 = (FsConfig_setConfigValue(t2, t1, t1, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-                t4 = in_ecx;
+                t3 = (FsConfig_setConfigValue(t2, t1, t1, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+                t4 = (*out_ecx);
                 t5 = xi_ld32(XI_PTR(unsigned char *, 0x1037a0b8u + (uint32_t)(int16_t)arg2 * 8u - 8u));
                 *out_ecx = t4;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-                t6 = (config_get_value(t5, t3, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-                t7 = in_ecx;
+                t6 = (config_get_value(t5, t3, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+                t7 = (*out_ecx);
                 t8 = (uint32_t)(int16_t)arg2 - 1u;
                 xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)((int32_t)(t8 - (uint32_t)((int32_t)t8 >> 0x1fu)) >> 1u) + 0x18u), (uint8_t)(t6 != 0u));
                 eax = (uint32_t)((int32_t)(t8 - (uint32_t)((int32_t)t8 >> 0x1fu)) >> 1u);

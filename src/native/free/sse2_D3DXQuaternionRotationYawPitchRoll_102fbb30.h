@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sse2_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx, uint32_t *out_esi);
+void sse2_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_edx, uint32_t *out_esi);

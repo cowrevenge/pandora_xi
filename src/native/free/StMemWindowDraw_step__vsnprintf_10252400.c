@@ -3,7 +3,7 @@
 #include "StMemWindowDraw_step__vsnprintf_10252400.h"
 #include "Font_QueueText_100384b0.h"
 
-void StMemWindowDraw_step__vsnprintf(uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void StMemWindowDraw_step__vsnprintf(uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[348];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,8 +33,8 @@ unsigned af;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     xi_st32(pnx_sp0 + (-280), xi_ld32(pnx_sp0 + (-252)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314d45u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0xffu, arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), in_edi, xi_ld32(pnx_sp0 + (-256)));
-    t1 = in_ecx;
-    t2 = in_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-264), (uint32_t)(0u));
     d3 = (double)(float)(double)(int32_t)(XI_GLOBAL(uint32_t, 0x103899ecu));
     xi_stf32(pnx_sp0 + (-268), (float)((float)d3));
@@ -44,7 +44,7 @@ unsigned af;
     *out_ecx = t1;
     xi_st32(pnx_sp0 + (252), xi_ld32(pnx_sp0 + (-260)));
     (Font_QueueText((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), cow_f2bits(d4), cow_f2bits(d3), 0u, 0u), 0u);
-    t5 = in_ecx;
+    t5 = (*out_ecx);
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     eax = 0u;
     ecx = 0xffffffffu;

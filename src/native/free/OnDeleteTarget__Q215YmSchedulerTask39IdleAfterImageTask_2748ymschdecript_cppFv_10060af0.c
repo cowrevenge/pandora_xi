@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv_10060af0.h"
 
-uint32_t OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(unsigned char *self, uint32_t eax, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(unsigned char *self, uint32_t eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t ecx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
@@ -14,14 +14,14 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         *out_ecx = ecx;
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(ecx, 1u);
 
-        *out_eax = (in_eax & 0xFFFFFF00u) | 1u;
-        *out_edx = in_edx;
-        return in_eax;
+        *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;
+        *out_edx = (*out_edx);
+        return (*out_eax);
     }
 
     *out_ecx = ecx;
-    *out_eax = (in_eax & 0xFFFFFF00u) | 1u;
-    *out_edx = in_edx;
-    return in_eax;
+    *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;
+    *out_edx = (*out_edx);
+    return (*out_eax);
     return eax;
 }

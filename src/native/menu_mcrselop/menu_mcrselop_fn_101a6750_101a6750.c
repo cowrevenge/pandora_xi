@@ -5,11 +5,10 @@
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "macro_format_default_name_101a2980.h"
 
-void menu_mcrselop_fn_101a6750(struct menu_mcrselop *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_mcrselop_fn_101a6750(struct menu_mcrselop *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -46,12 +45,12 @@ uint32_t eax;
             t1 = (self->field_0x6c);
             t2 = (self->field_0x1c);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t3 = XiTextInputContext_getString(XI_CAST(unsigned char *, ecx), 0u, 0u, t1 * 5u, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
-            t4 = machine_edx;
+            t3 = XiTextInputContext_getString(XI_CAST(unsigned char *, ecx), 0u, 0u, t1 * 5u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t4 = (*out_edx);
             t5 = t2 + t1 * 0x14u;
             *out_edx = t4;
-            t6 = (macro_format_default_name(0u, XI_CAST(unsigned char *, (self->field_0x14)), t5, t3, (uint32_t)(uintptr_t)((self->field_0x14)), edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-            t7 = machine_edx;
+            t6 = (macro_format_default_name(0u, XI_CAST(unsigned char *, (self->field_0x14)), t5, t3, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t7 = (*out_edx);
             eax = t6;
             edx = t7;
         }
@@ -64,14 +63,14 @@ uint32_t eax;
         t8 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
         t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (12))))(ecx, 1u);
-        t10 = machine_edx;
+        t10 = (*out_edx);
         self->field_0x20 = (uint32_t)(0u);
 ;
         eax = t9;
         edx = t10;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
+    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((self->field_0x8) != 0u)
     {
         eax = (self->field_0x8);

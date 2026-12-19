@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159e90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper_10159e90.h"
+#include "CTkItemData_LoadItemDataNow_NOICON_shared_step_1015af60.h"
 
-void CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,8 +22,8 @@ uint32_t eax;
 L_10159e9c: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1015af60u)();
-    t2 = machine_edx;
+    t1 = CTkItemData_LoadItemDataNow_NOICON_shared_step(XI_CAST(unsigned char *, esi - 0x15acu), eax, esi - 0x15acu, esi, eax, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (edi != 1u)
     {
         eax = t1;

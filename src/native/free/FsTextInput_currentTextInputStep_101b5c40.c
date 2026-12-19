@@ -1,14 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b5c40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_currentTextInputStep_101b5c40.h"
+#include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 
-uint32_t FsTextInput_currentTextInputStep(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t FsTextInput_currentTextInputStep(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t EAX_new = 0u;
 uint8_t al;
 
     /* call 0x101b6e90 (cdecl, caller pops) */
-    ((uint32_t (*)(void))(uintptr_t)0x101b6e90u)();
+    (FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(0u), eax, &pnx_callee_eax), 0u);
     eax = in_eax;
 
     /* dec al */
@@ -29,7 +31,7 @@ uint8_t al;
           So CF remains whatever it was before the call or from previous ops. 
           Wait, the callee FUN_101b6e90 might have set flags. But we don't know them.
           However, `sbb eax, eax` computes `eax - eax - CF`.
-          If CF = 0, result is 0. If CF=1, result is 0xFFFFFFFF.
+          If CF=0, result is 0. If CF=1, result is 0xFFFFFFFF.
           
           Let's look at the sequence again:
           call -> al has some value V.
@@ -82,26 +84,26 @@ uint8_t al;
           
           What about EDX? The original instructions do not touch EDX. 
           The callee might have touched it. We must preserve whatever the callee left in EDX.
-          Since we call `cow_cdecl`, the helper updates `in_edx` if the callee modified it (or rather, the callee's execution context is handled). 
+          Since we call `cow_cdecl`, the helper updates `(*out_edx)` if the callee modified it (or rather, the callee's execution context is handled). 
           Wait, `cow_cdecl` returns void? No, usually these helpers update the guest state `g`.
-          The prompt says: "Leave in eax and edx exactly what the original leaves... assign *(uint32_t)(uintptr_t)(out_edx) = <value> in cow_fn before returning."
+          The prompt says: "Leave in eax and edx exactly what the original leaves... assign (*out_edx) = <value> in cow_fn before returning."
           
           If I just return the calculated value for EAX, and leave EDX alone (as it was updated by the call), that should be correct.
-          However, `cow_cdecl` might not automatically update `in_eax` and `in_edx` in a way that persists if I overwrite them locally? 
-          The example shows reading `in_ecx` and returning a value. It doesn't show calling another function.
+          However, `cow_cdecl` might not automatically update `in_eax` and `(*out_edx)` in a way that persists if I overwrite them locally? 
+          The example shows reading `(*out_ecx)` and returning a value. It doesn't show calling another function.
           
           Let's look at the recompiler code provided:
           `REGS_STORE; f_101b6e90(g); REGS_LOAD;`
           This implies that after the call, `eax` and `edx` (and others) are loaded from `g`.
           So I should read `in_eax` after the call to get AL.
-          And `in_edx` is already in `g`. I don't need to change it unless my logic does. My logic doesn't touch EDX.
+          And `(*out_edx)` is already in `g`. I don't need to change it unless my logic does. My logic doesn't touch EDX.
           
           So:
           1. Call callee.
           2. Read `in_eax` to get the return value's AL.
           3. Compute result based on AL == 1.
           4. Return result.
-          5. Ensure `in_edx` is whatever it was after the call (which it is, since we don't touch it).
+          5. Ensure `(*out_edx)` is whatever it was after the call (which it is, since we don't touch it).
     */
 
     /* After cow_cdecl, in_eax holds the return value of FUN_101b6e90 */

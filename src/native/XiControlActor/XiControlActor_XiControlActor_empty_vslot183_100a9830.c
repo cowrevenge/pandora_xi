@@ -13,5 +13,5 @@ void XiControlActor_XiControlActor_empty_vslot183(struct XiControlActor *self, u
 uint32_t t1;
     t1 = arg_0x4 + 0xdd6du;
     arg_0x4 = (uint32_t)(t1);
-    XiControlActor_XiControlActor_start_magic_resource_read(XI_PTRP(struct XiControlActor *, self), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, arg_0xc, t1, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx); return;
+    XiControlActor_XiControlActor_start_magic_resource_read(XI_PTRP(struct XiControlActor *, self), arg_0x4, arg_0x8, arg_0xc, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx); return;
 }

@@ -3,7 +3,7 @@
 #include "Chn_GetSubIndex_wrapper_a_1026f640.h"
 #include "Chn_GetSubIndex_1027df90.h"
 
-void Chn_GetSubIndex_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Chn_GetSubIndex_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

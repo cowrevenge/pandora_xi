@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneLogOut_100fc540.h"
 #include "enQueSet_100ddd20.h"
+#include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t gcZoneLogOut(uint32_t eax, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcZoneLogOut(uint32_t eax, uint32_t edx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +28,7 @@ const uint32_t saved_esi = esi;
     /* 100fc54a..100fc550: push 1; push 1; push 0xb; call 0x100fc3c0 */
     /* callee is cdecl (caller pops), source-order args are 0xb, 1, 1 */
     eax = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100FC3C0u)(0xBu, 1u, 1u);
-    edx = in_edx;
+    edx = (*out_edx);
 
     /* 100fc555: mov esi, eax */
     esi = eax;
@@ -60,12 +60,12 @@ const uint32_t saved_esi = esi;
     xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) - (uint32_t)(4u)));
     arg_0x4 = (uint32_t)(2u);
     (void)((uint32_t (*)(void))(uintptr_t)0x100FC180u)();
-    edx = in_edx;
+    edx = (*out_edx);
 
     /* 100fc56f..100fc574: push 0; push 0x1c; push esi; call 0x100ddd20 */
     /* callee is cdecl (caller pops), source-order args are esi, 0x1c, 0 */
-    eax = (enQueSet(esi, 0x1Cu, 0u, &pnx_callee_edx), 0u);
-    edx = in_edx;
+    eax = (enQueSet(esi, 0x1Cu, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    edx = (*out_edx);
 
     /* 100fc579: add esp, 0x10 */
     /*

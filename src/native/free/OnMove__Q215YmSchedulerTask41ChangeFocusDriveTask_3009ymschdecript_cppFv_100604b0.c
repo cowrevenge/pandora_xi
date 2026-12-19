@@ -3,9 +3,8 @@
 #include "OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv_100604b0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv(unsigned char *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -63,7 +62,7 @@ double d1;
     t8 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t9 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (24))))((uint32_t)(uintptr_t)(self), 1u));
-    t10 = in_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return (t9 & 0xffffff00u) | 1u;
 L_10060509: ;
@@ -74,8 +73,8 @@ L_10060509: ;
     d14 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, x0 / (double)xi_ldf32(self + (56))));
     xi_fpush(pnx_st, pnx_top, d13);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t16 = in_ecx;
+    t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t16 = (*out_ecx);
     XI_GLOBAL(uint32_t, 0x1065ca4cu) = (uint32_t)(t15);
 ;
     d17 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (72)) - (double)xi_ldf32(self + (68))) * d14) + (double)xi_ldf32(self + (68)));
@@ -86,8 +85,8 @@ L_10060509: ;
     *out_edx = t19;
     d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t19 * d14) + (double)(int32_t)t18);
     xi_fpush(pnx_st, pnx_top, d20);
-    t21 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t22 = in_edx;
+    t21 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t22 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1065ca48u) = (uint32_t)(t21);
 ;
     d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (88)) - (double)xi_ldf32(self + (84))) * d14) + (double)xi_ldf32(self + (84)));

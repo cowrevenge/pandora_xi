@@ -3,7 +3,7 @@
 #include "RecvItemChange_101e3460.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-uint32_t RecvItemChange(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t RecvItemChange(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +39,7 @@ uint32_t eax;
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
                 t1 = (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x20u), 0u);
-                t2 = machine_edx;
+                t2 = (*out_edx);
                 eax = t1;
                 edx = t2;
             }

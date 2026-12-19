@@ -20,6 +20,6 @@ const uint32_t self = (XI_GLOBAL(uint32_t, 0x106218FCu));
 
     arg_0x4 = (uint32_t)(arg);
 
-    return YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, self), arg, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    return YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, self), arg, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return 0u;
 }

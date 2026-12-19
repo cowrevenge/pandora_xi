@@ -3,7 +3,7 @@
 #include "game_do_std_do_std_Xran_b_shared_step_a_102553d0.h"
 #include "operator_delete_10311bf0.h"
 
-void game_do_std_do_std_Xran_b_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void game_do_std_do_std_Xran_b_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -51,8 +51,8 @@ L_102553fb: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     operator_delete(eax, eax);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     ecx = t1;
     edx = t2;
     goto L_10255404;

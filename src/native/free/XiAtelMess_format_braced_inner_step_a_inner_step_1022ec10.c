@@ -3,8 +3,9 @@
 #include "XiAtelMess_format_braced_inner_step_a_inner_step_1022ec10.h"
 #include "MenuPanelsSubC_OnDrawPrimitive_forward_helper_1022f140.h"
 
-uint32_t XiAtelMess_format_braced_inner_step_a_inner_step(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiAtelMess_format_braced_inner_step_a_inner_step(uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,8 +20,8 @@ L_1022ec1c: ;
     *out_eax = arg1 * 0x25u;
     *out_edx = arg1 * 9u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (MenuPanelsSubC_OnDrawPrimitive_forward_helper(eax, 0x10667a90u + arg1 * 0x94u, edx), 0u);
-    t2 = in_edx;
+    t1 = (MenuPanelsSubC_OnDrawPrimitive_forward_helper(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, t1) + (0)) != 0x5fu)
     {
         eax = t1;

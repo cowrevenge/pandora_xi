@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_EnableDrawButton_101192e0.h"
 #include "operator_delete_10311bf0.h"
 
-void FsSkb_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+void FsSkb_OnDestroyPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,7 +48,7 @@ L_101af104: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(xi_ld32(self + (8))), edi, eax, edx), 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         if ((int32_t)(edi + 1u) < 83)
         {
             eax = t1;
@@ -69,33 +69,33 @@ L_101af104: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
             t3 = (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 4u, eax, edx), 0u);
-            t4 = machine_edx;
+            t4 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t4;
             t5 = (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0x55u, eax, edx), 0u);
-            t6 = machine_edx;
+            t6 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t6;
             t7 = (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0x56u, eax, edx), 0u);
-            t8 = machine_edx;
+            t8 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t8;
             t9 = (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0x57u, eax, edx), 0u);
-            t10 = machine_edx;
+            t10 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t10;
             t11 = (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, eax, edx), 0u);
-            t12 = machine_edx;
+            t12 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t12;
             t13 = (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, eax, edx), 0u);
-            t14 = machine_edx;
+            t14 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t14;
             t15 = xi_ld32(self + (8));
             (CTkMenuCtrlData_EnableDrawButton(t15, 3u, eax, edx), 0u);
-            t16 = in_ecx;
-            t17 = machine_edx;
+            t16 = (*out_ecx);
+            t17 = (*out_edx);
             ecx = t16;
             edx = t17;
         }
@@ -108,8 +108,8 @@ L_101af104: ;
             eax = xi_ld32(self + (48));
             *out_eax = eax - 4u;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t18 = operator_delete(eax - 4u, in_eax);
-            t19 = machine_edx;
+            t18 = operator_delete(eax - 4u, (*out_eax));
+            t19 = (*out_edx);
             eax = t18;
             edx = t19;
         }

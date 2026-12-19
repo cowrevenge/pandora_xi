@@ -3,7 +3,7 @@
 #include "CTkEquip_fn_10132e60_10132e60.h"
 #include "FFwNumLabel_DrawNumber_10131440.h"
 
-void CTkEquip_fn_10132e60(struct CTkEquip *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx)
+void CTkEquip_fn_10132e60(struct CTkEquip *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

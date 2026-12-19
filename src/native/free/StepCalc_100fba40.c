@@ -8,10 +8,8 @@
 #include "gcZone_set_pending_zone_id_100fa940.h"
 #include "net_md5_of_two_buffers_100dd800.h"
 
-uint32_t StepCalc(uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t StepCalc(uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -55,9 +53,9 @@ L_100fba5b: ;
     *out_ecx = t2;
     *out_edx = esi + 0x40u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = net_md5_of_two_buffers(esi + 0x40u, 0x10u, arg2, 0xfu, arg3 + 0x1048u, t2, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t3 = net_md5_of_two_buffers(esi + 0x40u, 0x10u, arg2, 0xfu, arg3 + 0x1048u, t2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 == 0x10u)
     {
         ecx = t4;
@@ -69,8 +67,8 @@ L_100fba5b: ;
 L_100fba8b: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    fn_10312090(esi + 0x31u, arg2, 0xfu, esi + 0x31u, in_edx, &pnx_callee_edx);
-    t6 = in_ecx;
+    fn_10312090(esi + 0x31u, arg2, 0xfu, esi + 0x31u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
     xi_st16(XI_PTR(unsigned char *, esi) + (88), (uint16_t)((uint8_t)arg4));
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(arg1));
     eax = arg6;
@@ -93,9 +91,9 @@ L_100fbab6: ;
     *out_eax = t9;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = (call_XiInfoRead_stub(in_eax, in_ecx, (edx & 0xffff0000u) | t8), 0u);
-    t11 = in_ecx;
-    t12 = in_edx;
+    t10 = (call_XiInfoRead_stub((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (t10 != 0u)
     {
         eax = t10;
@@ -122,9 +120,9 @@ L_100fbab6: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = (call_XiInfoRead_stub_a(in_eax, in_ecx, edx), 0u);
-    t15 = in_ecx;
-    t16 = in_edx;
+    t14 = (call_XiInfoRead_stub_a((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if (t14 == 0u)
     {
         ecx = t15;
@@ -161,9 +159,9 @@ L_100fbb17: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = (enQueSet(esi, 0x5cu, 0u, &pnx_callee_edx), 0u);
-    t19 = in_ecx;
-    t20 = in_edx;
+    t18 = (enQueSet(esi, 0x5cu, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
     t21 = (gcZone_set_pending_zone_id((uint32_t)(uint16_t)(2u)), 0u);
     return (t21 & 0xffffff00u) | 1u;

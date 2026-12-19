@@ -3,10 +3,19 @@
 #include "menu_mp_pmode_OnDrawPrimitive_10141300.h"
 #include "CTkMenuCtrlData_Blur4Draw_10119f80.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "YmMenuShape_Draw_1011fb60.h"
+#include "YmMenuShape_ExtraDraw_1011fc80.h"
 
-void menu_mp_pmode_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_mp_pmode_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -83,8 +92,8 @@ L_10141346: ;
             *out_edi = edi;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-28)));
-            (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), edi, 1u, 1u, 0u, edi, edx, edx, &pnx_callee_edx), 0u);
-            t3 = machine_edx;
+            (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), edi, 1u, 1u, 0u, edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t3 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) == 0u)
             {
                 edx = t3;
@@ -103,8 +112,8 @@ L_10141346: ;
                     xi_st32(pnx_sp0 + (-48), (uint32_t)(t11));
                     *out_edx = t11;
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(t11, t10, 0x80808080u, 0u, 0u);
-                    t12 = machine_edx;
+                    (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), t11, t10, 0x80808080u, 0u, 0u, ebp, in_ebx, ecx, edi, edx, in_esi, in_fswx, ebp, in_ebx, edi, edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    t12 = (*out_edx);
                     edx = t12;
                 }
                 else
@@ -124,8 +133,8 @@ L_10141346: ;
                         xi_st32(pnx_sp0 + (-60), (uint32_t)(t8));
                         *out_edx = t8;
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fc80u)(t8, t7, 0x3f800000u, 0x3f800000u, 0x80805020u, 0u, 0u, 0u);
-                        t9 = machine_edx;
+                        (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, ecx), t8, t7, 0x3f800000u, 0x3f800000u, 0x80805020u, 0u, 0u, 0u, ebp, in_ebx, ecx, edi, edx, in_esi, in_fswx, ebp, in_ebx, edi, edx, in_esi, 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                        t9 = (*out_edx);
                         edx = t9;
                     }
                     else
@@ -141,8 +150,8 @@ L_10141346: ;
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(ecx));
                         *out_edx = t5;
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                        (CTkMenuCtrlData_Blur4Draw(ecx, t5, t4, 0x1eu, edx, eax, edx), 0u);
-                        t6 = machine_edx;
+                        (CTkMenuCtrlData_Blur4Draw(eax, ecx, t5, t4, 0x1eu, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t6 = (*out_edx);
                         edx = t6;
                     }
                 }

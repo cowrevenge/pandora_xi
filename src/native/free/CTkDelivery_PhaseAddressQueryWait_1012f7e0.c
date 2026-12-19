@@ -5,9 +5,8 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkDelivery_PhaseAddressQueryWait(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkDelivery_PhaseAddressQueryWait(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -46,7 +45,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (8));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, &pnx_callee_edx), 0u);
+    t2 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t3) + (93), (uint8_t)(0u));
     xi_st16(self + (436), (uint16_t)(9u));
@@ -58,8 +57,8 @@ uint32_t eax;
 L_1012f851: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     t5 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t5) + (93), (uint8_t)(0u));
     xi_st16(self + (436), (uint16_t)(5u));

@@ -16,7 +16,7 @@ unsigned af;
     unsigned zf;
 
     eax = arg2;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1023f45e: ;
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
     xi_st8(XI_PTR(unsigned char *, arg1 + eax - arg2), (uint8_t)((uint8_t)t1));

@@ -4,11 +4,8 @@
 #include "fn_10312eed_10312eed.h"
 #include "gcFriendPolDbTableRelease_100e7ea0.h"
 
-void gcFriendPolDbTableUseEnd(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcFriendPolDbTableUseEnd(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,13 +35,13 @@ uint32_t eax;
         {
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            (gcFriendPolDbTableRelease(in_eax, in_ecx, in_edx), 0u);
-            t1 = in_ecx;
+            (gcFriendPolDbTableRelease((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t1 = (*out_ecx);
             t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2060));
             *out_eax = t2;
             t3 = (XI_GLOBAL(uint32_t, 0x104df770u));
-            t4 = (fn_10312eed(XI_CAST(unsigned char *, t1), t2, in_eax, 0u, 0u, t1, 0u, t3, 0u, 0u, t3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-            t5 = machine_edx;
+            t4 = (fn_10312eed(XI_CAST(unsigned char *, t1), t2, (*out_eax), 0u, 0u, t1, 0u, t3, 0u, 0u, t3, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2060), (uint32_t)(0u));
             eax = t4;
             edx = t5;

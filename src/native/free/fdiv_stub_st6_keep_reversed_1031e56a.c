@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fdiv_stub_st6_keep_reversed_1031e56a.h"
 
-uint32_t fdiv_stub_st6_keep_reversed(uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t fdiv_stub_st6_keep_reversed(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ double d3;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (24)));
 
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031dfe0u)(xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     eax = t1;
     edx = t2;

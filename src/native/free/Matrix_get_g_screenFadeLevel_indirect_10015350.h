@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Matrix_get_g_screenFadeLevel_indirect(uint32_t in_eax, uint32_t *out_eax);
+void Matrix_get_g_screenFadeLevel_indirect(uint32_t *out_eax);

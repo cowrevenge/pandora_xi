@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXText_OnDeleteFont_102f4b1d.h"
 
-uint32_t CD3DXText_OnDeleteFont(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
+uint32_t CD3DXText_OnDeleteFont(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,10 +12,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102f4b24u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; in_esi = machine_esi; goto E_102f4b24;
-    case 0x102f4b31u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102f4b31;
-    case 0x102f4b3cu: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102f4b3c;
-    case 0x102f4b3du: eax = in_eax; edx = in_edx; in_esi = machine_esi; goto E_102f4b3d;
+    case 0x102f4b24u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); in_esi = machine_esi; goto E_102f4b24;
+    case 0x102f4b31u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102f4b31;
+    case 0x102f4b3cu: eax = in_eax; edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102f4b3c;
+    case 0x102f4b3du: eax = in_eax; edx = (*out_edx); in_esi = machine_esi; goto E_102f4b3d;
     default: break;
     }
 E_102f4b1d:

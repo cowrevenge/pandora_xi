@@ -4,7 +4,7 @@
 #include "MenuPanels_GetBitIndexForId_1022afb0.h"
 #include "OnKeyDown_wraps_GetBitIndexForId_shared_step_10097eb0.h"
 
-uint32_t OnKeyDown_wraps_GetBitIndexForId(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
+uint32_t OnKeyDown_wraps_GetBitIndexForId(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[96];
@@ -19,7 +19,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-4)));
     (MenuPanels_GetBitIndexForId(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), arg1, in_of, in_pf, in_sf, in_zf, arg1), 0u);
-    t1 = in_edx;
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));

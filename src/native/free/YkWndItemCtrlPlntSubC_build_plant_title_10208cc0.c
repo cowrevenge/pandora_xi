@@ -5,13 +5,12 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "YkWndItemCtrlPlntSubC_build_plant_title_shared_step_10208d50.h"
 
-void YkWndItemCtrlPlntSubC_build_plant_title(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndItemCtrlPlntSubC_build_plant_title(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -47,15 +46,15 @@ L_10208ce1: ;
     xi_st32(self + (16), (uint32_t)(0xffffffffu));
     *out_eax = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((YkWndItemCtrlPlntSubC_build_plant_title_shared_step((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), (in_edx & 0xffffff00u) | 0x12u), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((YkWndItemCtrlPlntSubC_build_plant_title_shared_step((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_edx = t3;
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0x14u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     t6 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, arg2), eax, arg2, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t6) + (64), (uint32_t)(t4));
     *out_edx = t7;
     return;
@@ -66,8 +65,8 @@ L_10208d19: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t8 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x57u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x57u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t9 = machine_edx;
+    t8 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x57u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x57u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 }

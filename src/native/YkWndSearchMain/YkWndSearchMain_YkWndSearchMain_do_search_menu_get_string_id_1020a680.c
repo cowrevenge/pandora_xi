@@ -4,7 +4,7 @@
 #include "search_menu_get_string_id_1020a3e0.h"
 #include "search_return_constant_indirect_1020a400.h"
 
-uint32_t YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(struct YkWndSearchMain *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(struct YkWndSearchMain *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -23,9 +23,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (search_return_constant_indirect(in_eax, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = in_edx;
+    t1 = (search_return_constant_indirect(&pnx_callee_eax), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((int32_t)(uint16_t)t1 <= 0)
     {
         eax = t1;
@@ -39,8 +39,8 @@ L_1020a697: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = (search_menu_get_string_id(edx, &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;

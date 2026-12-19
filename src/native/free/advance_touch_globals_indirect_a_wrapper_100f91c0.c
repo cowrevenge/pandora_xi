@@ -4,7 +4,7 @@
 #include "advance_touch_globals_indirect_100dc250.h"
 #include "advance_touch_globals_indirect_a_100dc260.h"
 
-void advance_touch_globals_indirect_a_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void advance_touch_globals_indirect_a_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

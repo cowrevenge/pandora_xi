@@ -5,7 +5,7 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "YkDiary_ctor_101cc9c0.h"
 
-void menu_album_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void menu_album_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,7 +13,7 @@ void menu_album_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t this_00;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, in_ecx)), 0u);
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
@@ -21,9 +21,9 @@ void menu_album_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_
       xi_st16(XI_PTR(unsigned char *, param_1) + (20), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (26), (uint16_t)(0));
       if ((XI_GLOBAL(uint32_t, 0x10662f68u)) == 0) {
-        this_00 = (uint32_t)Mem_AllocDefault(1012u, in_edx, in_edx, &pnx_callee_edx);
+        this_00 = (uint32_t)Mem_AllocDefault(1012u, (*out_edx), (*out_edx), &pnx_callee_edx);
         if (this_00 != (uint32_t)0x0) {
-          XI_GLOBAL(uint32_t, 0x10662f68u) = (uint32_t)((YkDiary_ctor(this_00, 272095136u, this_00, in_edx, &pnx_callee_eax), 0u));
+          XI_GLOBAL(uint32_t, 0x10662f68u) = (uint32_t)((YkDiary_ctor(this_00, 272095136u, this_00, (*out_edx), &pnx_callee_eax), 0u));
 ;
           *out_eax = (uint32_t)(param_1); return;
         }

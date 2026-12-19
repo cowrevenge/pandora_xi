@@ -3,13 +3,13 @@
 #include "FFWCaSetQueryRace_wrapper_inner_step_10107e50.h"
 #include "FFWCaClrQueryRank_wrapper_inner_step_shared_step_10107780.h"
 
-void FFWCaSetQueryRace_wrapper_inner_step(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void FFWCaSetQueryRace_wrapper_inner_step(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    FFWCaClrQueryRank_wrapper_inner_step_shared_step(in_ecx, 5u, in_eax, 0u, in_edx);
+    FFWCaClrQueryRank_wrapper_inner_step_shared_step((*out_ecx), 5u, in_eax, 0u, (*out_edx));
       return;
 /* COW_LIFTED END */
 }

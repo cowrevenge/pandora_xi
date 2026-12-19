@@ -5,9 +5,9 @@
 #include "CMediaType_dtor_1026a140.h"
 #include "operator_delete_10311bf0.h"
 
-void CBasePin_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax)
+void CBasePin_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -32,12 +32,12 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     *out_eax = t2;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
-    t3 = operator_delete(t2, in_eax);
-    t4 = machine_edx;
-    t5 = (uint32_t)(uintptr_t)((CMediaType_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, t4), 0u));
-    t6 = machine_edx;
+    t3 = operator_delete(t2, (*out_eax));
+    t4 = (*out_edx);
+    t5 = (uint32_t)(uintptr_t)((CMediaType_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
-    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (uint32_t)(uintptr_t)(self + 4u), t6, t6, &pnx_callee_edx), 0u);
+    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), t6, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t7));
     return;

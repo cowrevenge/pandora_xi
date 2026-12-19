@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CRendererInputPin_EndOfStream_1025f980.h"
 
-uint32_t CRendererInputPin_EndOfStream(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CRendererInputPin_EndOfStream(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -69,22 +69,22 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-32)));
     t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t4))((uint32_t)(uintptr_t)(self), t2));
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     t8 = xi_ld32(XI_PTR(unsigned char *, t3) + (204)) + 0x94u;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t8));
     *out_edx = t7;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t4))(t6, t8);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     t10 = xi_ld32(XI_PTR(unsigned char *, t3) + (-12));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(1u));
     *out_eax = t10;
     *out_edx = t9;
     t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (56))))(t3 - 0xcu);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if (t11 != 0u)
     {
         eax = t11;
@@ -110,8 +110,8 @@ uint32_t eax;
         t15 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (204))) + (0));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
         t16 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t15) + (104))))(t14);
-        t17 = in_ecx;
-        t18 = machine_edx;
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         if ((int32_t)t16 < 0)
         {
             eax = t16;
@@ -134,8 +134,8 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
             t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10262f40u)(ebx);
-            t20 = in_ecx;
-            t21 = machine_edx;
+            t20 = (*out_ecx);
+            t21 = (*out_edx);
             eax = t19;
             ecx = t20;
             edx = t21;
@@ -153,12 +153,12 @@ uint32_t eax;
     t22 = (XI_GLOBAL(uint32_t, 0x10329188u));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
     t23 = ((uint32_t (*)(uint32_t))(uintptr_t)(t22))(edi);   /* kernel32.dll!LeaveCriticalSection */
-    t24 = in_ecx;
-    t25 = machine_edx;
+    t24 = (*out_ecx);
+    t25 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
     *out_edx = t25;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t22))(t24, esi);
-    t26 = machine_edx;
+    t26 = (*out_edx);
     t27 = xi_ld32(pnx_sp0 + (-12));
     t28 = xi_ld32(pnx_sp0 + (-20));
     t29 = xi_ld32(pnx_sp0 + (-24));

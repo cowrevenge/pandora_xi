@@ -5,6 +5,8 @@
 
 void SqVtx_ClearEntriesAlt(unsigned char *self, uint32_t edi, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_esi, uint32_t esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t esp = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +35,7 @@ void SqVtx_ClearEntriesAlt(unsigned char *self, uint32_t edi, uint32_t entry_ebp
         *out_esi = (uint32_t)(uintptr_t)(self);
         *out_edi = 0u;
 
-        (sqVtxAllocateField((uint32_t)(uintptr_t)(self), 4u, 3u, 0u, 0u, 0u, 0u), 0u);
+        (sqVtxAllocateField((uint32_t)(uintptr_t)(self), 4u, 3u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         /* The caller pops the three arguments. */
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));

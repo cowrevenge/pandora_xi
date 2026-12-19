@@ -5,13 +5,16 @@
 #include "SqsSePlay_10072290.h"
 #include "VCalibrate2_fn_1017ac40_1017ac40.h"
 #include "XiDoorActor_ActivateEntModel_100acd30.h"
+#include "XiDoorActor_OpenDoor_100ad1e0.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 #include "YmScheduler_CalcTotalFrame_10056ae0.h"
 
-void XiDoorActor_InitOpenDoor(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiDoorActor_InitOpenDoor(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -52,8 +55,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     *out_edx = t1;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 1u, t1, edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 1u, t1, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if ((uint32_t)(uintptr_t)(self) == 0u)
     {
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
@@ -66,7 +69,7 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t3 = (YmResourceFile_FindResourceUnder((uint32_t)(uintptr_t)(xi_ld32(self + (0))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), 7u, edi), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
@@ -81,18 +84,18 @@ uint32_t eax;
     *out_edx = edx;
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, t5), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, eax, machine_edx, &pnx_callee_eax, &pnx_callee_edx));
-    t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, t5), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t7 = (*out_edx);
     *out_edx = t7;
     (YmScheduler_CalcTotalFrame(XI_CAST(unsigned char *, t5)), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
     t9 = xi_ld32(XI_PTR(unsigned char *, t5) + (124));
     xi_st32(self + (2172), (uint32_t)(t9));
     *out_eax = t9;
     *out_edx = t8;
-    t10 = (uint32_t)(uintptr_t)((XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u));
-    t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)((XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (*out_edx);
     xi_st8(self + (2168), (uint8_t)(1u));
     if ((uint8_t)arg1 != 0u)
     {
@@ -104,7 +107,7 @@ uint32_t eax;
     t12 = xi_ld32(self + (2156));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = VCalibrate2_fn_1017ac40(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t12, 0u, edx, &pnx_callee_edx);
+    t13 = VCalibrate2_fn_1017ac40(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t12, 0u, (uint32_t *)(uintptr_t)(out_edx));
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     return;
@@ -112,7 +115,7 @@ L_100ad10f: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ad1e0u)(arg1);
+    t14 = (uint32_t)(uintptr_t)((XiDoorActor_OpenDoor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     return;
@@ -120,7 +123,7 @@ L_100ad121: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ad1e0u)(0u);
+    t15 = (uint32_t)(uintptr_t)((XiDoorActor_OpenDoor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     eax = t15;
 L_100ad12a: ;
     *out_esi = xi_ld32(pnx_sp0 + (-8));

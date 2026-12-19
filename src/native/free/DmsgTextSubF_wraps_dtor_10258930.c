@@ -5,12 +5,13 @@
 
 void DmsgTextSubF_wraps_dtor(unsigned char *self, uint32_t in_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 xi_st32(self + (0), (uint32_t)(0x1033ce94u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (XiString_dtor((uint32_t)(uintptr_t)(self + 4u), 0u, in_edx), 0u);
+    (XiString_dtor((uint32_t)(uintptr_t)(self + 4u), 0u, &pnx_callee_edx), 0u);
     xi_st32(self + (0), (uint32_t)(0x1033ce88u));
     return;
 }

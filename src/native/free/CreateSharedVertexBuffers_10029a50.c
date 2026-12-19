@@ -8,10 +8,8 @@
 #include "Post_CreateScreenEffectTargets_10038930.h"
 #include "matrix44_set_identity_100279b0.h"
 
-void CreateSharedVertexBuffers(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CreateSharedVertexBuffers(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,8 +44,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     (matrix44_set_identity(XI_CAST(uint32_t *, 0x104574b8u)), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10457148u) = (uint32_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x1045714cu) = (uint32_t)(0u);
@@ -97,8 +95,8 @@ uint32_t eax;
     t11 = (XI_GLOBAL(uint32_t, 0x10457540u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (92))))(t10, t9, 0x4000u, 0x208u, 0x112u, t11, 0x10457154u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if ((int32_t)t12 < 0)
     {
         eax = t12;
@@ -115,24 +113,24 @@ L_10029b3e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t15 = ((uint32_t (*)(void))(uintptr_t)0x1001d0a0u)();
-    t16 = in_ecx;
-    t17 = machine_edx;
+    t16 = (*out_ecx);
+    t17 = (*out_edx);
     *out_ecx = t16;
-    t18 = (BoneShadow_InitTargets(in_eax, in_ecx, t17), 0u);
-    t19 = in_ecx;
-    t20 = machine_edx;
+    t18 = (BoneShadow_InitTargets((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     *out_ecx = t19;
     *out_edx = t20;
-    t21 = (Post_CreateScreenEffectTargets(0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t22 = in_ecx;
-    t23 = machine_edx;
+    t21 = (Post_CreateScreenEffectTargets(0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = (*out_ecx);
+    t23 = (*out_edx);
     *out_ecx = t22;
     *out_edx = t23;
     t24 = (CreateSharedVertexBuffers_noop_helper(), 0u);
-    t25 = in_ecx;
-    t26 = machine_edx;
+    t25 = (*out_ecx);
+    t26 = (*out_edx);
     *out_edx = t26;
-    CreateSharedVertexBuffers_inner_step(t24, t25, t26); return;
+    CreateSharedVertexBuffers_inner_step(t24, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10029b57: ;
     return;
 }

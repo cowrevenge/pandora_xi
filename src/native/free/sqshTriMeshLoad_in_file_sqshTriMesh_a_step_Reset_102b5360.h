@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqshTriMeshLoad_in_file_sqshTriMesh_a_step_Reset(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void sqshTriMeshLoad_in_file_sqshTriMesh_a_step_Reset(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

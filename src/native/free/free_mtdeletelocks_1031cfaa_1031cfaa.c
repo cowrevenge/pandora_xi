@@ -3,11 +3,8 @@
 #include "free_mtdeletelocks_1031cfaa_1031cfaa.h"
 #include "fn_10312eed_10312eed.h"
 
-void free_mtdeletelocks_1031cfaa(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void free_mtdeletelocks_1031cfaa(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -55,12 +52,12 @@ L_1031cfb7: ;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
                         t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, eax);
-                        t2 = in_ecx;
-                        t3 = machine_edx;
+                        t2 = (*out_ecx);
+                        t3 = (*out_edx);
                         t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-                        t5 = (fn_10312eed(XI_CAST(unsigned char *, t2), t4, in_eax, 0u, 0u, t2, edi, t3, esi, 0u, t3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-                        t6 = machine_edx;
+                        t5 = (fn_10312eed(XI_CAST(unsigned char *, t2), t4, (*out_eax), 0u, 0u, t2, edi, t3, esi, 0u, t3, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t6 = (*out_edx);
                         eax = t5;
                         ecx = t4;
                         edx = t6;
@@ -78,16 +75,16 @@ L_1031cfb7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(ecx, (XI_GLOBAL(uint32_t, 0x103d2a04u)));
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     *out_edx = t9;
     t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(t8, (XI_GLOBAL(uint32_t, 0x103d2a14u)));
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     *out_edx = t12;
     t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(t11, (XI_GLOBAL(uint32_t, 0x103d2a24u)));
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(edi))(t14, (XI_GLOBAL(uint32_t, 0x103d29e4u)));
     return;
 }

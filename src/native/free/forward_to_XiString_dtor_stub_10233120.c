@@ -5,6 +5,7 @@
 
 void forward_to_XiString_dtor_stub(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
 {
-XiString_dtor((uint32_t)(uintptr_t)(self + 0x1cu), in_eax, in_edx); return;
+    uint32_t pnx_callee_edx = 0u;
+XiString_dtor((uint32_t)(uintptr_t)(self + 0x1cu), in_eax, &pnx_callee_edx); return;
     return;
 }

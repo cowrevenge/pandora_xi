@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DX_start_input_pass_Z(uint32_t param_1, uint32_t in_eax, uint32_t in_edx);
+void D3DX_start_input_pass_Z(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);
 extern void pnx_tail_10302f25_10302f64(uint32_t a0);

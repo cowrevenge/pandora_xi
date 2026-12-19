@@ -3,7 +3,7 @@
 #include "D3DX_access_virt_sarray_102f64e7.h"
 #include "D3DX_do_sarray_io_102f63d4.h"
 
-uint32_t D3DX_access_virt_sarray(uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_access_virt_sarray(uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +39,7 @@ L_102f6508: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(arg3, arg1);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     ecx = arg1;
     edx = t1;
 L_102f651f: ;
@@ -64,7 +64,7 @@ L_102f6530: ;
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))))(ecx, arg1);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         eax = t3;
         ecx = arg1;
         edx = t4;
@@ -75,7 +75,7 @@ L_102f6530: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         (D3DX_do_sarray_io(arg1, 1u, 0u), 0u);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, arg2) + (33), (uint8_t)(0u));
         ecx = 1u;
         edx = t5;
@@ -100,7 +100,7 @@ L_102f6530: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     (D3DX_do_sarray_io(arg1, 0u, 0u), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     ecx = 0u;
     edx = t6;
 L_102f6577: ;
@@ -118,7 +118,7 @@ L_102f6577: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(ecx, arg1);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             ecx = arg1;
             edx = t7;
         }
@@ -153,7 +153,7 @@ L_102f65bd: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102f595eu)(t10, t9, in_edi);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     ecx = t9;
     edx = t11;
     edi = edi + 1u;
@@ -164,7 +164,7 @@ L_102f65d3: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), arg1);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     edx = t12;
     goto L_102f65eb;
     return eax;

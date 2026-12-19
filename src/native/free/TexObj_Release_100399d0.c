@@ -3,7 +3,7 @@
 #include "TexObj_Release_100399d0.h"
 #include "TexObj_wraps_GetField8_1003ab10.h"
 
-void TexObj_Release(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+void TexObj_Release(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -21,7 +21,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((TexObj_wraps_GetField8((uint32_t)(uintptr_t)(self), eax, (XI_GLOBAL(uint32_t, 0x1047b970u)), edx, &pnx_callee_eax), 0u));
+    t1 = (TexObj_wraps_GetField8((XI_GLOBAL(uint32_t, 0x1047b970u)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (t1 != 0u)
     {
         eax = t1;
@@ -41,8 +41,8 @@ uint32_t eax;
             t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))))(t4, eax);
-            t5 = in_ecx;
-            t6 = in_edx;
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
             xi_st32(self + (64), (uint32_t)(0u));
             ecx = t5;
             edx = t6;
@@ -54,7 +54,7 @@ uint32_t eax;
             t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (8))))(ecx, eax);
-            t8 = in_edx;
+            t8 = (*out_edx);
             xi_st32(self + (68), (uint32_t)(0u));
             edx = t8;
         }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_GetArrowPos_100d06f0.h"
 
-uint32_t CXiSkeletonActor_GetArrowPos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CXiSkeletonActor_GetArrowPos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,7 +18,7 @@ double d4;
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (172))))((uint32_t)(uintptr_t)(self), arg1));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (452))))((uint32_t)(uintptr_t)(self), (uint8_t)t2);
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (2240)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
@@ -26,7 +26,7 @@ double d4;
     *out_edx = arg2;
     t5 = xi_ld32(self + (0));
     t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (640))))((uint32_t)(uintptr_t)(self), arg1, arg2, arg3));
-    t7 = machine_edx;
+    t7 = (*out_edx);
     *out_edx = t7;
     return t6;
     return 0u;

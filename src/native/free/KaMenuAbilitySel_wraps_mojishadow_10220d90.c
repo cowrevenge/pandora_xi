@@ -5,6 +5,8 @@
 
 void KaMenuAbilitySel_wraps_mojishadow(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -32,7 +34,7 @@ E_10220da8:
         t1 = arg3 + xi_ld32(XI_PTR(unsigned char *, esi) + (8));
         t2 = arg2 + xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        (mojishadow(t2, t1, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0u, 0x80808080u, 0u, 0u), 0u);
+        (mojishadow(t2, t1, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0u, 0x80808080u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         if (ebp != 1u)
         {
             ebp = ebp - 1u;

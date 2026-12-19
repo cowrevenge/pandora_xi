@@ -7,12 +7,10 @@
 #include "macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b_101a78a0.h"
 #include "system_message_show_formatted_100a1ab0.h"
 
-void macro_do_system_message_show_formatted(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void macro_do_system_message_show_formatted(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -79,9 +77,9 @@ L_101a7948: ;
     xi_st32(pnx_sp0 + (-108), (uint32_t)(edi));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-92)));
-    t2 = (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(edi, ebx + edi, ebx + edi, edx, &pnx_callee_edx), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(edi, ebx + edi, ebx + edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (ebp != 1u)
     {
         ecx = t3;
@@ -109,9 +107,9 @@ L_101a795d: ;
         *out_ecx = t5;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-100)));
-        t6 = (macro_do_system_message_show_formatted_inner_step(t5, eax, &pnx_callee_eax), 0u);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t6 = (macro_do_system_message_show_formatted_inner_step(t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if ((uint8_t)t6 == 0u)
         {
             eax = t6;
@@ -130,9 +128,9 @@ L_101a795d: ;
         *out_ecx = ecx;
         *out_edx = t9;
         xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-100)));
-        t11 = macro_do_gcItemMaxSpaceGet_a(0u, ecx, t10, t9, eax, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t12 = in_ecx;
-        t13 = machine_edx;
+        t11 = macro_do_gcItemMaxSpaceGet_a(0u, ecx, t10, t9, edi, esi, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         if ((uint8_t)t11 != 0u)
         {
             eax = t11;
@@ -154,8 +152,8 @@ L_101a7999: ;
         *out_edx = t14;
         xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-84)));
         t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a7810u)(t15, t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), esi, xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), xi_ld32(pnx_sp0 + (-92)), xi_ld32(pnx_sp0 + (-88)));
-        t17 = in_ecx;
-        t18 = machine_edx;
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         if ((uint8_t)t16 != 1u)
         {
             eax = t16;
@@ -196,9 +194,9 @@ L_101a79da: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-100)));
-        t21 = (macro_do_system_message_show_formatted_inner_step(t20, eax, &pnx_callee_eax), 0u);
-        t22 = in_ecx;
-        t23 = machine_edx;
+        t21 = (macro_do_system_message_show_formatted_inner_step(t20, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t22 = (*out_ecx);
+        t23 = (*out_edx);
         if ((uint8_t)t21 != 0u)
         {
             eax = t21;
@@ -221,9 +219,9 @@ L_101a79da: ;
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
             *out_edx = t25;
             xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-4)));
-            t26 = macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), esi, ebx, edi, edx, esi, edx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-            t27 = in_ecx;
-            t28 = machine_edx;
+            t26 = macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), esi, ebx, edi, (*out_edx), esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            t27 = (*out_ecx);
+            t28 = (*out_edx);
             if ((uint8_t)t26 == 0u)
             {
                 eax = t26;
@@ -249,9 +247,9 @@ L_101a79da: ;
                     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-100)));
-                    t34 = system_message_show_formatted(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), in_df, eax, ebp, ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-                    t35 = in_ecx;
-                    t36 = machine_edx;
+                    t34 = system_message_show_formatted(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), in_df, ebp, edi, edx, esi, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                    t35 = (*out_ecx);
+                    t36 = (*out_edx);
                     eax = t34;
                     ecx = t35;
                     edx = t36;

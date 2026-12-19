@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100641b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPMsgDebug_inner_step_a_shared_step_100641b0.h"
+#include "gcPMsgDbg_forward_indirect_call_helper_helper_1006ba30.h"
 #include "operator_delete_10311bf0.h"
 
-void gcPMsgDebug_inner_step_a_shared_step(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void gcPMsgDebug_inner_step_a_shared_step(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,7 +20,7 @@ uint32_t eax;
     if (xi_ld32(self + (16)) == 0u)
     {
         eax = xi_ld32(self + (16));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -27,7 +28,7 @@ uint32_t eax;
         if (xi_ld32(self + (12)) == 0u)
         {
             eax = xi_ld32(self + (12));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -35,9 +36,9 @@ uint32_t eax;
             eax = xi_ld32(self + (12));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = operator_delete(eax, in_eax);
-            t2 = in_ecx;
-            t3 = machine_edx;
+            t1 = operator_delete(eax, (*out_eax));
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             eax = t1;
             ecx = t2;
             edx = t3;
@@ -54,14 +55,14 @@ uint32_t eax;
             eax = xi_ld32(self + (24));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = operator_delete(eax, in_eax);
-            t5 = machine_edx;
+            t4 = operator_delete(eax, (*out_eax));
+            t5 = (*out_edx);
             eax = t4;
             edx = t5;
         }
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1006ba30u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
+    gcPMsgDbg_forward_indirect_call_helper_helper(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

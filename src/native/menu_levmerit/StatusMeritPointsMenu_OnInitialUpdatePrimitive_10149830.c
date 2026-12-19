@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-void StatusMeritPointsMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void StatusMeritPointsMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -16,7 +16,7 @@ void StatusMeritPointsMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t i
     char cVar1;
     cVar1 = player_can_use_item_gate();
       if (cVar1 != '\0') {
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), 5u, 2u, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 5u, 2u, in_eax, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

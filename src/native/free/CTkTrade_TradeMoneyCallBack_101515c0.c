@@ -3,7 +3,7 @@
 #include "CTkTrade_TradeMoneyCallBack_101515c0.h"
 #include "CTkTrade_SetTrade_101511a0.h"
 
-void CTkTrade_TradeMoneyCallBack(uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkTrade_TradeMoneyCallBack(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -27,8 +27,8 @@ uint32_t eax;
         *out_eax = arg1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = CTkTrade_SetTrade(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578484u))), 0u, 0xffffu, arg1, in_ebx, (XI_GLOBAL(uint32_t, 0x10578484u)), in_edi, edx, in_esi, in_esi, 0xffffu, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
-        t2 = machine_edx;
+        t1 = CTkTrade_SetTrade(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578484u))), 0u, 0xffffu, arg1, in_edi, in_esi, in_esi, 0xffffu, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }

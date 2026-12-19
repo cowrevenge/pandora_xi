@@ -5,10 +5,9 @@
 #include "app_get_bg_width_10015680.h"
 #include "occlusion_query_entry_1006c280.h"
 
-uint32_t YmGenerater_GetPos(uint32_t arg4, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmGenerater_GetPos(uint32_t arg4, uint32_t arg2, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -53,7 +52,7 @@ double d1;
     t5 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-20)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (140))))((XI_GLOBAL(uint32_t, 0x1047cf7cu)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), arg2, 8u, t4, t3, cow_f2bits(d2), cow_f2bits(d1));
-    t6 = in_edx;
+    t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2708)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2708));
@@ -101,8 +100,8 @@ L_1004a8d7: ;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-40)));
     t12 = (app_get_bg_height(&pnx_callee_eax), 0u);
-    t13 = in_ecx;
-    t14 = in_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t13));
     arg_0xc = (uint32_t)((uint16_t)t12);
     d15 = (double)(float)(double)(int32_t)arg_0xc;
@@ -111,7 +110,7 @@ L_1004a8d7: ;
     *out_ecx = t13;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
     t16 = (app_get_bg_width(&pnx_callee_eax), 0u);
-    t17 = in_ecx;
+    t17 = (*out_ecx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t17));
     t18 = arg_0x4;
     arg_0xc = (uint32_t)((uint16_t)t16);
@@ -122,8 +121,8 @@ L_1004a8d7: ;
     *out_eax = (uint16_t)t16;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-20)));
-    t20 = occlusion_query_entry(XI_CAST(unsigned char *, arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t18, cow_f2bits(d19), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t21 = in_edx;
+    t20 = occlusion_query_entry(XI_CAST(unsigned char *, arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t18, cow_f2bits(d19), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t21 = (*out_edx);
     if (t20 == 0u)
     {
         eax = t20;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMap_FindEntryByName_10170f30.h"
 
-uint32_t ZoneMap_FindEntryByName(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ZoneMap_FindEntryByName(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,15 +26,15 @@ uint32_t eax;
     }
     esi = xi_ld32(self + (4));
     if (esi == 0u) goto L_10170f61;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
 L_10170f48: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(arg1, esi + 8u, 0x10u, in_edi, in_esi);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u) goto L_10170fc6;
     ecx = t2;
     edx = t3;
@@ -49,11 +49,11 @@ L_10170f69: ;
     if (esi == 0u)
     {
         eax = arg2;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_10170f94;
     }
     eax = arg2;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
 L_10170f71: ;
     if (xi_ld8(XI_PTR(unsigned char *, esi) + (221)) == 0u)
@@ -65,8 +65,8 @@ L_10170f71: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(arg1, esi + 8u, 0x10u, in_edi, in_esi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u) goto L_10170fc6;
     eax = t4;
     ecx = t5;
@@ -89,7 +89,7 @@ L_10170f9b: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(arg1, esi + 8u, 0x10u, in_edi, in_esi);
-    t8 = in_ecx;
+    t8 = (*out_ecx);
     if (t7 == 0u) goto L_10170fc6;
     eax = t7;
     ecx = t8;

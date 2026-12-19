@@ -3,7 +3,7 @@
 #include "YmDistVumElem_fn_1003f8a0_1003f8a0.h"
 #include "Mem_AllocObject_10028640.h"
 
-uint32_t YmDistVumElem_fn_1003f8a0(struct YmDistVumElem *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t YmDistVumElem_fn_1003f8a0(struct YmDistVumElem *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[176];
@@ -58,7 +58,7 @@ double d11;
     xi_st32(pnx_sp0 + (-104), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-108), xi_ld32(pnx_sp0 + (-96)));
     t2 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), t1, 4u, in_edx, in_edx, &pnx_callee_edx);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t2));
     if ((int32_t)(uint32_t)((int32_t)(uint32_t)(int8_t)((self->field_0x32) * 2u) >> 1u) <= 0)
     {

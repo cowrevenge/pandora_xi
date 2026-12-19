@@ -4,9 +4,8 @@
 #include "YmSchedulerTask_IsCasterKindOf_10062770.h"
 #include "YmSchedulerTask_IsTargetKindOf_100627d0.h"
 
-void YmSchedulerTask_YmSchedulerTask_check_caster_and_target_kinds(struct YmSchedulerTask *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmSchedulerTask_YmSchedulerTask_check_caster_and_target_kinds(struct YmSchedulerTask *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,8 +42,8 @@ L_10056f8b: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, esi), edx, edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, esi), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 != arg1)
     {
         eax = t1;
@@ -54,8 +53,8 @@ L_10056f8b: ;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = YmSchedulerTask_IsTargetKindOf(XI_CAST(unsigned char *, esi), edx, edx, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = YmSchedulerTask_IsTargetKindOf(XI_CAST(unsigned char *, esi), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     if (t3 == arg2) goto L_10056fd2;
     eax = t3;
     edx = t4;
@@ -93,7 +92,7 @@ L_10056ff3: ;
     t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (24))))(esi, 1u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     edx = t6;
     goto L_10056f7c;
 }

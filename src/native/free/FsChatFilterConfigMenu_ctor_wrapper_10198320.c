@@ -3,14 +3,16 @@
 #include "FsChatFilterConfigMenu_ctor_wrapper_10198320.h"
 #include "FsChatFilterConfigMenu_ctor_10197a90.h"
 
-void FsChatFilterConfigMenu_ctor_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void FsChatFilterConfigMenu_ctor_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FsChatFilterConfigMenu_ctor(param_1, in_eax, param_1, in_edx, &pnx_callee_eax), 0u);
+    (FsChatFilterConfigMenu_ctor(param_1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336bb0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0));
       *out_eax = (uint32_t)(param_1); return;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void VCalibrate2_fn_10178f70(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi);
+void VCalibrate2_fn_10178f70(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx);

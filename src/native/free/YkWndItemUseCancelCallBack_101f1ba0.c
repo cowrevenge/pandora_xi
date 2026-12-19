@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemUseCancelCallBack_101f1ba0.h"
 
-uint32_t YkWndItemUseCancelCallBack(unsigned char *self, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndItemUseCancelCallBack(unsigned char *self, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* mov al, byte ptr [esp + 4] */
     eax = (eax & 0xFFFFFF00u) | (arg & 0xFFu);
@@ -38,10 +38,10 @@ uint32_t YkWndItemUseCancelCallBack(unsigned char *self, uint32_t arg, uint32_t 
 
     /*
        After the call, eax and edx contain whatever the callee left there.
-       The helper updates in_eax/in_edx; return the final eax and leave edx
+       The helper updates (*out_eax)/(*out_edx); return the final eax and leave edx
        exactly as the call left it.
     */
-    *out_edx = in_edx;
-    return in_eax;
+    *out_edx = (*out_edx);
+    return (*out_eax);
     return eax;
 }

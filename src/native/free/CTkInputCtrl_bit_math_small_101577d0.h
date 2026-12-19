@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkInputCtrl_bit_math_small(unsigned char *self, uint32_t index, uint32_t in_edx, uint32_t *out_edx);
+uint32_t CTkInputCtrl_bit_math_small(unsigned char *self, uint32_t index, uint32_t *out_edx);

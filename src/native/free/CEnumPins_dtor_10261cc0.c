@@ -3,8 +3,9 @@
 #include "CEnumPins_dtor_10261cc0.h"
 #include "CGenericList_dtor_10269ac0.h"
 
-void CEnumPins_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CEnumPins_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -30,9 +31,9 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, t2) + (0)), t2);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
-    (CGenericList_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x18u), 0u, (uint32_t)(uintptr_t)(self + 0x18u), t4, 0u, 0u, t4), 0u);
+    (CGenericList_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x18u), 0u, t4, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t5));
     return;

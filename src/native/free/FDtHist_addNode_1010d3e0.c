@@ -7,13 +7,11 @@
 #include "FDtHist_do_free_tail_node_1010d350.h"
 #include "FDtHist_unlink_all_nodes_1010e7c0.h"
 
-uint32_t FDtHist_addNode(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t FDtHist_addNode(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -89,8 +87,8 @@ L_1010d45b: ;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 0u) goto L_1010d4b1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (FDtHist_do_free_tail_node((unsigned char *)(uintptr_t)(uintptr_t)(self), xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0u, 0u, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ebp, &pnx_callee_ebx), 0u);
-    t1 = machine_edx;
+    (FDtHist_do_free_tail_node((unsigned char *)(uintptr_t)(uintptr_t)(self), xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0u)
     {
         edx = t1;
@@ -126,12 +124,12 @@ L_1010d45b: ;
     *out_edi = edi;
     *out_ebp = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = (FDtHist_unlink_all_nodes(0u, XI_CAST(unsigned char *, edi), eax, in_ebp, in_ebx, edi, edi, edx, esi, eax, in_ebp, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (FDtHist_unlink_all_nodes(0u, XI_CAST(unsigned char *, edi), eax, in_ebp, in_ebx, edi, edx, esi, in_ebp, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     *out_edx = t6;
     ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(edi);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st16(self + (42), (uint16_t)((uint16_t)(xi_ld16(self + (42)) - 1u)));
     edx = t7;
     goto L_1010d45b;
@@ -139,9 +137,9 @@ L_1010d4b1: ;
     *out_edx = edx;
     t8 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t9 = (FDtDataSet_FDtDataSet_GetNode(XI_CAST(uint32_t *, t8), arg1, &pnx_callee_eax), 0u);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = (FDtDataSet_FDtDataSet_GetNode(XI_CAST(uint32_t *, t8), arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     arg_0x8 = (uint32_t)(t9);
     if (t9 == 0u)
     {
@@ -155,9 +153,9 @@ L_1010d4b1: ;
         xi_st16(self + (72), (uint16_t)(0u));
         xi_st16(self + (70), (uint16_t)(0u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t12 = Allocator_Generic(0x28u, in_eax, edx, &pnx_callee_edx);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t12 = Allocator_Generic(0x28u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         if (t12 == 0u)
         {
             eax = t12;
@@ -187,7 +185,7 @@ L_1010d4b1: ;
         }
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t15 = (FDtDataSet_fn_101085e0(0xcu, in_eax, in_ecx, edx), 0u);
+        t15 = (FDtDataSet_fn_101085e0(0xcu, (*out_eax), 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if (t15 == 0u)
         {
             eax = 0u;

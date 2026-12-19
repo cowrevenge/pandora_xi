@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10109ca0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GNString_Decorder_10109ca0.h"
+#include "fn_1031479c_1031479c.h"
 
-void GNString_Decorder(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void GNString_Decorder(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,7 +37,7 @@ uint32_t eax;
         goto L_10109d66;
     }
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
     esi = arg1;
@@ -71,9 +72,9 @@ L_10109cda: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031479cu)((uint8_t)eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = fn_1031479c(XI_CAST(unsigned char *, (uint8_t)eax), (uint8_t)eax, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -87,9 +88,9 @@ L_10109cda: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031479cu)(t4);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = fn_1031479c(XI_CAST(unsigned char *, t4), t4, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (t5 == 0u)
     {
         eax = t5;
@@ -102,9 +103,9 @@ L_10109cda: ;
     *out_ecx = t8;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031479cu)(t8);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = fn_1031479c(XI_CAST(unsigned char *, t8), t8, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if (t9 == 0u)
     {
         eax = t9;

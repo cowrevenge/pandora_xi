@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_do_gcZoneSendQueSearch_wrapper_10232ab0.h"
 #include "MenuPanelsSubD_test_global_indirect_10232760.h"
+#include "recv_do_gcZoneSendQueSearch_10098fe0.h"
 
-void recv_do_gcZoneSendQueSearch_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void recv_do_gcZoneSendQueSearch_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -27,9 +28,9 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = (MenuPanelsSubD_test_global_indirect((in_eax & 0xffffff00u) | (uint8_t)arg2, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (MenuPanelsSubD_test_global_indirect(&pnx_callee_eax), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             eax = t1;
@@ -41,8 +42,8 @@ uint32_t eax;
             edx = t3;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10098fe0u)(1u, arg1);
-            t5 = machine_edx;
+            t4 = recv_do_gcZoneSendQueSearch(XI_CAST(unsigned char *, 1u), arg1, arg1, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t5 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0u);
 ;
             eax = t4;

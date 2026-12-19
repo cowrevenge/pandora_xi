@@ -5,9 +5,8 @@
 #include "YkWndShop_clear_sell_slots_1020fea0.h"
 #include "YkWndShop_set_sell_item_1020fe70.h"
 
-void YkWndShop_add_sell_item(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndShop_add_sell_item(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,9 +26,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = CTkInspect_fn_100eb490(0u, arg1, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = CTkInspect_fn_100eb490(0u, arg1, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         ecx = t2;
@@ -44,7 +43,7 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
             t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x1e8u, in_edi, in_esi);
-            t5 = machine_edx;
+            t5 = (*out_edx);
             if (t4 == 0u)
             {
                 eax = t4;
@@ -59,9 +58,9 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                t6 = (YkWndShop_clear_sell_slots(XI_CAST(unsigned char *, ecx), &pnx_callee_edx), 0u);
-                t7 = in_ecx;
-                t8 = machine_edx;
+                t6 = (YkWndShop_clear_sell_slots(XI_CAST(unsigned char *, ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t7 = (*out_ecx);
+                t8 = (*out_edx);
                 eax = t6;
                 ecx = t7;
                 edx = t8;
@@ -70,7 +69,7 @@ uint32_t eax;
         }
         t9 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (YkWndShop_set_sell_item(XI_CAST(unsigned char *, xi_ld32(self + (20))), t9, arg2, (uint32_t)(uintptr_t)(xi_ld32(self + (20)))), 0u);
+        (YkWndShop_set_sell_item(XI_CAST(unsigned char *, xi_ld32(self + (20))), t9, arg2, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     }
     return;
 }

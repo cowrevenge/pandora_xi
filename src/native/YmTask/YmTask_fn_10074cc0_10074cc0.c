@@ -5,8 +5,9 @@
 
 void YmTask_fn_10074cc0(struct YmTask *self, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -30,5 +31,5 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t1;
-    CMoDX_get_ot_by_priority_step_CreateElemMcb(0u, XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(self), t1, in_esi, t1, in_esi, &pnx_callee_esi); return;
+    CMoDX_get_ot_by_priority_step_CreateElemMcb(0u, XI_PTRP(unsigned char *, self), arg_0x4, arg_0x8, t1, in_esi, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 }

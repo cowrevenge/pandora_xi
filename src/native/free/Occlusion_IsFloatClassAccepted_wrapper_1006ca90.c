@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Occlusion_IsFloatClassAccepted_wrapper_1006ca90.h"
 
-uint32_t Occlusion_IsFloatClassAccepted_wrapper(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Occlusion_IsFloatClassAccepted_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,7 +23,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1006ca20u)(t1, in_esi);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         edx = t3;
@@ -39,8 +39,8 @@ L_1006caa6: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1006ca20u)(t4, in_esi);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((uint8_t)t5 != 0u)
     {
         ecx = t6;
@@ -55,7 +55,7 @@ L_1006cab8: ;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1006ca20u)(t8, in_esi);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return (t9 & 0xffffff00u) | (uint8_t)t9 != 0u;
     return eax;

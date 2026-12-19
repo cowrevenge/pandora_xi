@@ -3,10 +3,10 @@
 #include "FsFileThreadManager_doGetStat_101a0730.h"
 #include "TextInputFiles_FillSizeAndThreeDates_101be6c0.h"
 
-uint32_t FsFileThreadManager_doGetStat(uint32_t sp0, uint32_t a0, uint32_t a1, uint32_t a2, uint32_t eax, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t FsFileThreadManager_doGetStat(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t eax, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -14,9 +14,9 @@ uint32_t FsFileThreadManager_doGetStat(uint32_t sp0, uint32_t a0, uint32_t a1, u
     (void)a1;
     (void)a2;
     const unsigned char *ecx = pnx_sp0 + (12);
-    TextInputFiles_FillSizeAndThreeDates((uint32_t)(uintptr_t)(ecx), eax, 0u, 0u, 0x1066278cu, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    TextInputFiles_FillSizeAndThreeDates(0x1066278cu, (uint32_t)(uintptr_t)(ecx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return in_eax;
     return 0u;
 }

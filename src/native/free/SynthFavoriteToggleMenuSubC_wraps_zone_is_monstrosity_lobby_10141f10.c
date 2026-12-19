@@ -4,7 +4,7 @@
 #include "menu_mp_fn_10141c20_10141c20.h"
 #include "zone_is_monstrosity_lobby_10141b80.h"
 
-uint32_t SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -25,8 +25,8 @@ L_10141f18: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = menu_mp_fn_10141c20(esi, 0u, &pnx_callee_eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint16_t)t1 == arg1) goto L_10141f46;
     ecx = t2;
     edx = t3;

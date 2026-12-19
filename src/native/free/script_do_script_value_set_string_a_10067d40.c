@@ -3,10 +3,9 @@
 #include "script_do_script_value_set_string_a_10067d40.h"
 #include "script_value_set_string_100679e0.h"
 
-uint32_t script_do_script_value_set_string_a(unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t script_do_script_value_set_string_a(unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[1108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1068;
@@ -53,8 +52,8 @@ L_10067d53: ;
     t2 = (XI_GLOBAL(uint16_t, 0x1034f2b8u));
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t2));
     xi_st32(pnx_sp0 + (-1040), xi_ld32(pnx_sp0 + (-1032)));
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t3 = in_edx;
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0u, edi, edx, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     *out_edx = t3;
     return (uint32_t)(uintptr_t)(self);
     return eax;

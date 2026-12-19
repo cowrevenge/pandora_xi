@@ -7,11 +7,12 @@
 #include "FileMng_ResolveOrExit_101c4af0.h"
 #include "Scene_GetTableValue_1025b580.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
+#include "YkCommon_Load_101c80c0.h"
 
-void MenuPanels_LoadDMsgTable(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void MenuPanels_LoadDMsgTable(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,14 +45,14 @@ uint32_t cf;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = Scene_GetTableValue(0x61u, in_edx, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = Scene_GetTableValue(0x61u, in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-    t4 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t3), t1, eax, t3, edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t3), t1, eax, t3, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((int32_t)t4 < 0)
     {
         eax = t4;
@@ -65,15 +66,15 @@ uint32_t cf;
         edi = t4;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t7 = Allocator_Generic(edi, in_eax, edx, &pnx_callee_edx);
-        t8 = machine_edx;
+        t7 = Allocator_Generic(edi, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = (*out_edx);
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_edx = t8;
         t9 = (XI_GLOBAL(uint32_t, 0x10662dccu));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t10 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t9), esi, t7, edi, 0u, eax, t9, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t10 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t9), esi, t7, edi, 0u, eax, t9, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         if ((int32_t)t10 < 0)
         {
             eax = t10;
@@ -87,8 +88,8 @@ uint32_t cf;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t13 = (DmsgText_GetDMsgTable(&pnx_callee_eax), 0u);
-            t14 = machine_edx;
+            t13 = (DmsgText_GetDMsgTable((uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t14 = (*out_edx);
             eax = t13;
             ecx = ebp;
             edx = t14;
@@ -128,11 +129,11 @@ L_10226285: ;
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t15 = (uint32_t)(uintptr_t)((DmsgText_Assign((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, edi, edx), 0u));
-                t16 = in_ecx;
-                t17 = machine_edx;
-                t18 = Scene_GetTableValue(0x62u, t17, t17, &pnx_callee_edx);
-                t19 = machine_edx;
-                t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c80c0u)(t18);
+                t16 = (*out_ecx);
+                t17 = (*out_edx);
+                t18 = Scene_GetTableValue(0x62u, t17, t17, (uint32_t *)(uintptr_t)(out_edx));
+                t19 = (*out_edx);
+    t20 = (uint32_t)(uintptr_t)(YkCommon_Load((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u), t18, eax, ebp, 0u, edi, edx, esi, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                 eax = t20;
             }
         }

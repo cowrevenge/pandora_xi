@@ -4,9 +4,8 @@
 #include "YkFurniture_CanBePut_101cebf0.h"
 #include "YkFurniture_ResetColor_101ce9e0.h"
 
-void YkFurniture_ResetColor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkFurniture_ResetColor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,7 +23,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t1 = (uint32_t)(uintptr_t)(YkFurniture_CanBePut((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t2;
@@ -39,8 +38,8 @@ L_101cea0f: ;
                 ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                (YkFurniture_ResetColor(XI_CAST(unsigned char *, ecx), arg1, edx, edx, &pnx_callee_edx), 0u);
-                t3 = machine_edx;
+                (YkFurniture_ResetColor(XI_CAST(unsigned char *, ecx), arg1, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t3 = (*out_edx);
                 edx = t3;
             }
             if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(self + (108)))

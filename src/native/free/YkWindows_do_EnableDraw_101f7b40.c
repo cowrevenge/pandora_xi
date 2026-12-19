@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWindows_do_EnableDraw_101f7b40.h"
 #include "KaListBox_EnableDrawScroll_10221c60.h"
+#include "KaListBox_EnableDraw_10221c70.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
-void YkWindows_do_EnableDraw(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWindows_do_EnableDraw(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,13 +33,13 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x10668ed8u));
         *out_eax = in_eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x10221c70u)();
-        t2 = machine_edx;
+        t1 = (KaListBox_EnableDraw(XI_CAST(unsigned char *, ecx), in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         *out_edx = t2;
         t3 = (XI_GLOBAL(uint32_t, 0x10668ed8u));
-        (KaListBox_EnableDrawScroll(XI_CAST(uint32_t *, t3), eax, t3, edx), 0u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        (KaListBox_EnableDrawScroll(XI_CAST(uint32_t *, t3), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)
         {
             eax = (XI_GLOBAL(uint32_t, 0x1057847cu));
@@ -51,11 +54,11 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xddu);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             *out_edx = t7;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-            t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150ce0u)(t6, 2u);
-            t9 = machine_edx;
+            t8 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t6, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t9 = (*out_edx);
             eax = t8;
             edx = t9;
         }

@@ -4,7 +4,7 @@
 #include "enDirCli_100dd9d0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void enDirCliToNet(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void enDirCliToNet(unsigned char *self, uint32_t arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
 double d4;
     uint32_t t1;
@@ -14,8 +14,8 @@ double d4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * (double)(XI_GLOBAL(float, 0x1032a344u))) * (double)(XI_GLOBAL(float, 0x10331814u))));

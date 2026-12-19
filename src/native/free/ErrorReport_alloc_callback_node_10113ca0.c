@@ -5,10 +5,9 @@
 #include "ErrorReport_alloc_callback_node_inner_step_100f7620.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t ErrorReport_alloc_callback_node(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ErrorReport_alloc_callback_node(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,8 +24,8 @@ uint32_t eax;
     return 0u;
 L_10113cac: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = Allocator_Generic(8u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = Allocator_Generic(8u, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -41,9 +40,9 @@ L_10113cac: ;
     *out_ecx = arg2;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ErrorReport_alloc_callback_node_inner_step(arg1, 0x10113c50u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = ErrorReport_alloc_callback_node_inner_step(arg1, 0x10113c50u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 == 0u)
     {
         edx = t5;
@@ -61,7 +60,7 @@ L_10113cac: ;
         }
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         operator_delete(eax, in_eax);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         edx = t6;
     }
     XI_GLOBAL(uint32_t, 0x104e1b68u) = (uint32_t)(0u);

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkInputCtrl_fn_10157640(struct CTkInputCtrl *self, uint32_t eax, uint32_t ecx, uint32_t in_eax, uint32_t *out_eax);
+uint32_t CTkInputCtrl_fn_10157640(struct CTkInputCtrl *self, uint32_t eax, uint32_t ecx, uint32_t *out_eax);

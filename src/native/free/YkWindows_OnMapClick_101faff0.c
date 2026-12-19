@@ -4,13 +4,13 @@
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 #include "YkWindows_MapEntryForTargetOrArea_101f79e0.h"
 
-void YkWindows_OnMapClick(uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edx)
+void YkWindows_OnMapClick(uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -54,8 +54,8 @@ uint32_t eax;
     t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
     t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (2));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = YkWindows_MapEntryForTargetOrArea(XI_CAST(unsigned char *, t4), t4, ecx, (uint32_t)(int16_t)esi, t3, ebx, t4, 0u, arg2, 0u, (uint32_t)(int16_t)esi, arg2, (uint32_t)(int16_t)esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx);
-    t6 = in_edx;
+    t5 = YkWindows_MapEntryForTargetOrArea(XI_CAST(unsigned char *, t4), t4, ecx, (uint32_t)(int16_t)esi, t3, ebx, 0u, arg2, 0u, (uint32_t)(int16_t)esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_101fb052: ;
@@ -70,8 +70,8 @@ L_101fb052: ;
         *out_edx = (XI_GLOBAL(uint32_t, 0x1057823cu));
         t8 = (XI_GLOBAL(uint32_t, 0x1057823cu));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t9 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, in_ebp, ebx, 0x10621838u, in_edi, in_edx, esi, t7, in_ebp, ebx, in_edi, in_edx, esi, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t10 = in_edx;
+        t9 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, in_ebp, ebx, 0x10621838u, in_edi, (*out_edx), esi, t7, in_ebp, ebx, in_edi, (*out_edx), esi, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }

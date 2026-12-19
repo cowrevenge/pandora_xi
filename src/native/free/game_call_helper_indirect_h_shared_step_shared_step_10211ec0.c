@@ -3,15 +3,17 @@
 #include "game_call_helper_indirect_h_shared_step_shared_step_10211ec0.h"
 #include "YkBuffer_wraps_mojishadow_do_next_char_to_sq_102173e0.h"
 
-void game_call_helper_indirect_h_shared_step_shared_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
+void game_call_helper_indirect_h_shared_step_shared_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     iVar1 = ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (8))))();
       if (iVar1 != 0) {
-        (YkBuffer_wraps_mojishadow_do_next_char_to_sq(iVar1, param_2, param_3, (in_esi + 16u), in_edx), 0u);
+        (YkBuffer_wraps_mojishadow_do_next_char_to_sq(iVar1, param_2, param_3, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

@@ -5,11 +5,11 @@
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-uint32_t menu_mp_OnKeyDown_step_SetCurPos(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_mp_OnKeyDown_step_SetCurPos(uint32_t arg1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -60,20 +60,20 @@ L_10143c39: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578288u))) + (28));
     *out_edx = t2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), t2, 0u, (XI_GLOBAL(uint32_t, 0x10578288u)), ecx, edi, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t3 = in_edx;
+    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), t2, 0u, 0u, (XI_GLOBAL(uint32_t, 0x10578288u)), 0u, ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578280u))) + (8));
     *out_eax = (XI_GLOBAL(uint32_t, 0x10578280u));
     t5 = (XI_GLOBAL(uint32_t, 0x10578280u));
-    t6 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0u, t3, &pnx_callee_edx), 0u);
+    t6 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0u, t3, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t6 & 0xffffff00u) | 1u;
 L_10143c66: ;
     loc_14 = edx;
 L_10143c7f: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), loc_14, 0u, eax, ecx, edi, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    t8 = (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), loc_14, 0u, 0u, eax, 0u, ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578280u))) + (8));
-    t10 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t9, 0u, t9, &pnx_callee_edx), 0u);
+    t10 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t9, 0u, t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t10 & 0xffffff00u) | 1u;
 L_10143c6b: ;
     return eax & 0xffffff00u;

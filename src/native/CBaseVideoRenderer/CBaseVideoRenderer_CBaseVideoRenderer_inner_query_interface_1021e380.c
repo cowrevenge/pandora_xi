@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseVideoRenderer_CBaseVideoRenderer_inner_query_interface_1021e380.h"
 
-void CBaseVideoRenderer_CBaseVideoRenderer_inner_query_interface(uint32_t pnx_entry, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4)
+void CBaseVideoRenderer_CBaseVideoRenderer_inner_query_interface(uint32_t pnx_entry, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -12,7 +12,7 @@ uint32_t t1;
     ;
     switch (pnx_entry)
     {
-    case 0x1021df40u: in_edx = machine_edx; goto E_1021df40;
+    case 0x1021df40u: in_edx = (*out_edx); goto E_1021df40;
     default: break;
     }
 E_1021e380:

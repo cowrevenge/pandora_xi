@@ -4,9 +4,8 @@
 #include "D3DXMatrixPerspectiveFovRH_102d83e6.h"
 #include "Matrix_Copy_100279f0.h"
 
-uint32_t YmDB_set_perspective_projection(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmDB_set_perspective_projection(unsigned char *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +26,8 @@ double d3;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t6 = (uint32_t)(uintptr_t)((D3DXMatrixPerspectiveFovRH((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x154u), cow_f2bits(d5), cow_f2bits(d3), t2, t1, pnx_st, pnx_top, 0u), 0u));
-    t7 = machine_edx;
-    t8 = (uint32_t)(uintptr_t)(Matrix_Copy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x154u), &pnx_callee_edx));
+    t7 = (*out_edx);
+    t8 = (uint32_t)(uintptr_t)(Matrix_Copy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x154u), (uint32_t *)(uintptr_t)(out_edx)));
     return t8;
     return 0u;
 }

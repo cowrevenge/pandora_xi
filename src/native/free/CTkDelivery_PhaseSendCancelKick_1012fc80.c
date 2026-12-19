@@ -4,16 +4,17 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "SendReqPost_cancel_100f7d40.h"
 
-void CTkDelivery_PhaseSendCancelKick(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkDelivery_PhaseSendCancelKick(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     char cVar2;
-    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, in_edx, &pnx_callee_edx), 0u);
+    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, (*out_edx), &pnx_callee_edx), 0u);
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (444));
       if ((iVar1 < 0) || (7 < iVar1)) {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
@@ -21,7 +22,7 @@ void CTkDelivery_PhaseSendCancelKick(uint32_t param_1, uint32_t in_eax, uint32_t
         xi_st16(XI_PTR(unsigned char *, param_1) + (436), (uint16_t)(0x10));
         return;
       }
-      cVar2 = (SendReqPost_cancel(2, iVar1, in_ecx, in_edx, &pnx_callee_eax), 0u);
+      cVar2 = (SendReqPost_cancel(2, iVar1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if (cVar2 == '\0') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
         xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(0));

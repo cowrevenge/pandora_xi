@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10073a60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_fn_10073a60_10073a60.h"
+#include "YmResource_fn_10072030_10072030.h"
 
-void YmResourceFile_fn_10073a60(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmResourceFile_fn_10073a60(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,9 +18,9 @@ uint32_t eax;
     uint32_t t5;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10072030u)();
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (YmResource_fn_10072030(XI_CAST(struct YmResource *, arg1), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (!(arg2 & 1u))
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) & 0x7fu;

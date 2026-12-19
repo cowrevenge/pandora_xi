@@ -4,9 +4,8 @@
 #include "SoundVolume_SetVolumeVector_10036f50.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSepRes_PlayHere(unsigned char *self, uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSepRes_PlayHere(unsigned char *self, uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -42,8 +41,8 @@ double d2;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24));
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-20)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10036c70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24)), arg1, arg2, arg3, arg4, 0u, 0u);
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 != 0u)
     {
         eax = t3;
@@ -53,11 +52,11 @@ double d2;
         d6 = xi_fr(pnx_fcw, (double)(int32_t)arg6 * (double)(XI_GLOBAL(float, 0x10351704u)));
         xi_fpush(pnx_st, pnx_top, d6);
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-        t8 = in_edx;
+        t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t7));
         xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-        SoundVolume_SetVolumeVector((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t7, in_edx, in_edx, &pnx_callee_edx);
+        SoundVolume_SetVolumeVector((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t7, (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     }
     return;
 }

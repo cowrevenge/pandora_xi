@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqStructArray_e_wrapper_b_102b3a30.h"
+#include "game_in_file_sqStructArray_e_102b3b20.h"
 
-void game_in_file_sqStructArray_e_wrapper_b(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx)
+void game_in_file_sqStructArray_e_wrapper_b(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,7 +12,7 @@ void game_in_file_sqStructArray_e_wrapper_b(uint32_t *param_1, uint32_t *param_2
     uint32_t uVar2;
     uint32_t puVar3;
     uint32_t puVar4;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102b3b20u)(in_edi, in_eax);
+    game_in_file_sqStructArray_e(in_edi, in_eax, 0u, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u);
     uVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_2) + 32u)) * (int32_t)(*(uint32_t *)((char *)(param_2) + 20u)));
     puVar3 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 36u)));
     puVar4 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 36u)));

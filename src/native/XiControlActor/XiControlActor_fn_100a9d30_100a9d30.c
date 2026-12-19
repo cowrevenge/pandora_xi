@@ -6,10 +6,8 @@
 #include "YmResource_dtor_1003b5c0.h"
 #include "operator_delete_10311bf0.h"
 
-void XiControlActor_fn_100a9d30(struct XiControlActor *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiControlActor_fn_100a9d30(struct XiControlActor *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,19 +37,19 @@ uint32_t eax;
         edi = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t2 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, edi), in_eax, edi, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
-        t5 = operator_delete(edi, machine_eax);
-        t6 = machine_edx;
+        t2 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, edi), in_eax, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
+        t5 = operator_delete(edi, (*out_eax));
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = (YmResource_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (YmResource_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t8;
     CMoTask_Destructor((uint32_t)(uintptr_t)(self), t7, t8); return;

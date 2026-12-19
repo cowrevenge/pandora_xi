@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t menu_bluinven_fn_101fd980(struct menu_bluinven *self);
+uint32_t menu_bluinven_fn_101fd980(struct menu_bluinven *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi);

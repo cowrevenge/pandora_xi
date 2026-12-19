@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndBazarMessage_fn_101ddac0(struct YkWndBazarMessage *self, uint32_t sp0, uint32_t arg_0x4);
+void YkWndBazarMessage_fn_101ddac0(struct YkWndBazarMessage *self, uint32_t arg_0x4);

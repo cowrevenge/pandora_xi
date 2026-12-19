@@ -12,7 +12,7 @@ uint32_t member = xi_ld32(self + (8));
 
     if (member != 0u)
     {
-        (CTkMenuCtrlData_DisableDrawButtonALL(XI_CAST(unsigned char *, member), 0u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        (CTkMenuCtrlData_DisableDrawButtonALL(XI_CAST(unsigned char *, member), 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx), 0u);
     }
 
     (KaListBox_DisableDrawCursor((uint32_t)(uintptr_t)(self)), 0u);

@@ -4,7 +4,7 @@
 #include "YmResourceFile_FindFile_10072270.h"
 #include "YmResourceFile_FindResourceNextMine_shared_step_10072850.h"
 
-uint32_t CMoSchedularTask_do_FindFile_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CMoSchedularTask_do_FindFile_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -34,14 +34,14 @@ uint32_t eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((YmResourceFile_FindFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-            t2 = in_edx;
+            t2 = (*out_edx);
             eax = t1;
             edx = t2;
         }
         else
         {
             edx = edx + 1u;
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         xi_st32(XI_PTR(unsigned char *, eax) + (56), (uint32_t)(edx));
         if (xi_ld32(XI_PTR(unsigned char *, eax) + (8)) == 0u)
@@ -57,7 +57,7 @@ uint32_t eax;
     *out_edx = arg4 & arg5;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     (YmResourceFile_FindResourceNextMine_shared_step(arg1, ecx, arg3, arg4 & arg5, arg5, edx, 1u, arg3, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return arg1;
     return eax;

@@ -21,7 +21,7 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1592));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1580));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = game_in_file_sqimImageTIFF(arg1, 0x102a8270u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t3 = game_in_file_sqimImageTIFF(arg1, 0x102a8270u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t3 != 0u)
     {
         edi = t1 * (uint32_t)(uintptr_t)(t2);

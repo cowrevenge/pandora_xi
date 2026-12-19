@@ -3,7 +3,7 @@
 #include "chat_is_ver_command_10077b40.h"
 #include "Arg_FindInSortedTable_10077ad0.h"
 
-uint32_t chat_is_ver_command(uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t machine_eax)
+uint32_t chat_is_ver_command(uint32_t arg2, uint32_t in_eax, uint32_t machine_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);

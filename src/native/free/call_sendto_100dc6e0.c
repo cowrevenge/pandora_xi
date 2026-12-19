@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "call_sendto_100dc6e0.h"
 
-uint32_t call_sendto(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t *out_eax)
+uint32_t call_sendto(uint32_t pnx_entry, uint32_t arg1, uint32_t *out_eax)
 {
 uint32_t eax;
     uint32_t t1;
@@ -10,7 +10,7 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100dc701u: eax = in_eax; goto E_100dc701;
+    case 0x100dc701u: eax = (*out_eax); goto E_100dc701;
     default: break;
     }
 E_100dc6e0:

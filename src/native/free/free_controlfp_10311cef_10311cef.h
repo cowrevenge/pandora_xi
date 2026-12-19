@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_controlfp_10311cef(uint32_t param1, uint32_t param2);
+void free_controlfp_10311cef(uint32_t param1, uint32_t param2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);

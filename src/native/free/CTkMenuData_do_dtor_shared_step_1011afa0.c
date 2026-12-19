@@ -4,7 +4,7 @@
 #include "CTkMenuData_dtor_shared_step_1011b690.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CTkMenuData_do_dtor_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkMenuData_do_dtor_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,9 +39,9 @@ L_1011afc1: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t1 = (CTkMenuData_dtor_shared_step(esi - 0x14u, eax, edx), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (CTkMenuData_dtor_shared_step(esi - 0x14u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (edi != 1u)
         {
             eax = t1;
@@ -59,7 +59,7 @@ L_1011afc1: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
         operator_delete((uint32_t)(uintptr_t)(self - 4u), eax);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         edx = t4;
     }
     *out_edx = edx;
@@ -68,9 +68,9 @@ L_1011afe5: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t5 = (uint32_t)(uintptr_t)((CTkMenuData_dtor_shared_step((uint32_t)(uintptr_t)(self), eax, edx), 0u));
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)((CTkMenuData_dtor_shared_step((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t7;
@@ -83,7 +83,7 @@ L_1011afe5: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         operator_delete((uint32_t)(uintptr_t)(self), eax);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         edx = t8;
     }
     *out_edx = edx;

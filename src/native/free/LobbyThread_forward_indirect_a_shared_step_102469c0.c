@@ -3,7 +3,7 @@
 #include "LobbyThread_forward_indirect_a_shared_step_102469c0.h"
 #include "operator_delete_10311bf0.h"
 
-void LobbyThread_forward_indirect_a_shared_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void LobbyThread_forward_indirect_a_shared_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +27,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         operator_delete(eax, eax);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         xi_st32(self + (4), (uint32_t)(0u));
         ecx = t1;
         edx = t2;
@@ -40,8 +40,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         operator_delete(eax, eax);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(0u));
         ecx = t3;
         edx = t4;

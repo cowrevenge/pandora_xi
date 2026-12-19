@@ -5,13 +5,12 @@
 #include "CTkInputCtrl_SetTargetActionCallBack_10159440.h"
 #include "CTkInputCtrl_SetTarget_P10CTkXiActorc_10157b40.h"
 
-void KaMenuAbilitySelSubA_OnKeyDown_step_GetTargetActor(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void KaMenuAbilitySelSubA_OnKeyDown_step_GetTargetActor(uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +26,8 @@ uint32_t ecx;
         ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = CKaTarget_GetTargetActor(XI_CAST(unsigned char *, ecx), machine_edx, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = CKaTarget_GetTargetActor(XI_CAST(unsigned char *, ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
         edx = t2;
         esi = t1;
@@ -41,13 +40,13 @@ uint32_t ecx;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    CTkInputCtrl_SetTargetActionCallBack(XI_CAST(unsigned char *, ecx), 0x10225c50u, 0x7fu, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t3 = machine_edx;
+    CTkInputCtrl_SetTargetActionCallBack(XI_CAST(unsigned char *, ecx), 0x10225c50u, 0x7fu, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if (esi != 0u)
     {
         edx = t3;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        CTkInputCtrl_SetTarget_P10CTkXiActorc(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), esi, 0u, 0u, 0u, (XI_GLOBAL(uint32_t, 0x1057876cu)), 0u, edx, esi, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        CTkInputCtrl_SetTarget_P10CTkXiActorc(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), esi, 0u, 0u, 0u, (XI_GLOBAL(uint32_t, 0x1057876cu)), 0u, edx, esi, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     }
     return;
 }

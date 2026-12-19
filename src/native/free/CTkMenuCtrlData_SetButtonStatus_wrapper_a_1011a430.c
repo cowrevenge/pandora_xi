@@ -3,11 +3,10 @@
 #include "CTkMenuCtrlData_SetButtonStatus_wrapper_a_1011a430.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void CTkMenuCtrlData_SetButtonStatus_wrapper_a(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CTkMenuCtrlData_SetButtonStatus_wrapper_a(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,8 +27,8 @@ uint32_t eax;
 L_1011a43f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMenuCtrlData_SetButtonStatus((unsigned char *)(uintptr_t)(uintptr_t)(self), 5u, esi, eax, (uint32_t)(uintptr_t)(self), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t1 = machine_edx;
+    (CTkMenuCtrlData_SetButtonStatus((unsigned char *)(uintptr_t)(uintptr_t)(self), 5u, esi, eax, (uint32_t)(uintptr_t)(self), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (*out_edx);
     if ((int32_t)(esi + 1u) <= (int16_t)xi_ld16(self + (88)))
     {
         eax = (uint32_t)(int16_t)xi_ld16(self + (88));

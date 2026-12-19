@@ -62,6 +62,7 @@ uint32_t flag;
     else
     {
         uint32_t off = xi_ld32(self + (8652));
+
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + off + 0x3c8u);
         for (uint32_t i = 0u; i < (count >> 2u); ++i)
         {
@@ -72,6 +73,7 @@ uint32_t flag;
         {
             xi_st8(XI_PTR(unsigned char *, dst + (count & ~3u) + i), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, src + (count & ~3u) + i))));
         }
+
     first_arg = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + off + 0x3c8u);
     this_arg = (uint32_t)(uintptr_t)((xi_ld32(self + (4)) << 4) + (uint32_t)(uintptr_t)(self) + 8u);
     }

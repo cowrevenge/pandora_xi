@@ -3,11 +3,10 @@
 #include "init_D3DXVec2Transform_102d646b.h"
 #include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXVec2Transform(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t init_D3DXVec2Transform(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,7 +20,7 @@ uint32_t init_D3DXVec2Transform(uint32_t eax, uint32_t edx, uint32_t in_eax, uin
        FUN_102e7670 is stdcall and ends in ret 4, so it pops its own one
        stack argument.  The original returns to esp == (uint32_t)(uintptr_t)(pnx_sp0 + (0)) after this call.
     */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     /*
        102d6472: jmp dword ptr [0x103cc410]
@@ -40,7 +39,7 @@ uint32_t init_D3DXVec2Transform(uint32_t eax, uint32_t edx, uint32_t in_eax, uin
 
     /* eax and edx are both observable.  The tail target leaves them; copy edx
        back into the guest context and return eax. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return in_eax;
     return 0u;
 }

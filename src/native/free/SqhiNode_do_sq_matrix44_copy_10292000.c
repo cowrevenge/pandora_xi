@@ -7,7 +7,7 @@
 #include "SqhiNode_do_sq_matrix44_copy_shared_step_10280020.h"
 #include "sq_matrix44_copy_1027eb30.h"
 
-void SqhiNode_do_sq_matrix44_copy(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_af, uint32_t machine_cf, uint32_t machine_edx, uint32_t machine_of, uint32_t machine_pf, uint32_t machine_sf, uint32_t machine_zf, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void SqhiNode_do_sq_matrix44_copy(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_af, uint32_t machine_cf, uint32_t machine_of, uint32_t machine_pf, uint32_t machine_sf, uint32_t machine_zf, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -60,8 +60,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (sq_matrix44_copy(0x109a27e8u, arg1 + 0x24u, 0u), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (104)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (104));
@@ -71,8 +71,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         (SqMatrixConnect_SetIdentity(0x109a27a8u, eax, ecx, edx), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         ecx = t5;
         edx = t6;
     }
@@ -91,8 +91,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         (sq_matrix44_copy(0x109a27a8u, eax + 0x24u, 0u), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         ecx = t3;
         edx = t4;
     }
@@ -113,8 +113,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t13 = (sq_matrix44_copy(arg1 + 0x24u, 0x109a27a8u, 0u), 0u);
-        t14 = in_ecx;
-        t15 = machine_edx;
+        t14 = (*out_ecx);
+        t15 = (*out_edx);
         eax = t13;
         ecx = t14;
         edx = t15;
@@ -126,16 +126,16 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         (SqDebug_InvokeCallback18(XI_CAST(unsigned char *, eax), eax, ecx), 0u);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (100)) + 0x1cu;
         *out_eax = t9;
         *out_ecx = t7;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         t10 = (SqMat44_Multiply(arg1 + 0x24u, 0x109a27a8u, t9, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         eax = t10;
         ecx = t11;
         edx = t12;
@@ -151,7 +151,7 @@ uint32_t eax;
         *out_ecx = arg1 + 0x78u;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
         t16 = (SqhiNode_do_sq_matrix44_copy_shared_step(XI_CAST(uint32_t *, arg1 + 0x78u), XI_CAST(uint32_t *, 0x109a27e8u), XI_CAST(uint32_t *, arg1 + 0x24u)), 0u);
-        t17 = in_ecx;
+        t17 = (*out_ecx);
         *out_cf = machine_cf;
         *out_pf = machine_pf;
         *out_af = machine_af;
@@ -161,8 +161,8 @@ uint32_t eax;
         *out_ecx = t17;
         *out_edx = arg1 + 0xb8u;
         t18 = (sq_matrix44_copy(arg1 + 0xb8u, arg1 + 0x24u, 0u), 0u);
-        t19 = in_ecx;
-        t20 = machine_edx;
+        t19 = (*out_ecx);
+        t20 = (*out_edx);
         eax = t18;
         ecx = t19;
         edx = t20;
@@ -175,8 +175,8 @@ L_1029209d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292000u)(esi, in_edi, in_esi);
-    t22 = in_ecx;
-    t23 = machine_edx;
+    t22 = (*out_ecx);
+    t23 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (112)) != 0u)
     {
         eax = t21;

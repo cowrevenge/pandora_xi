@@ -3,10 +3,8 @@
 #include "sqshQuadMeshCalcVertexIndices_float_math_routine_a_102bc3a0.h"
 #include "sqshQuadMeshCalcVertexIndices_float_math_routine_102bc2d0.h"
 
-void sqshQuadMeshCalcVertexIndices_float_math_routine_a(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void sqshQuadMeshCalcVertexIndices_float_math_routine_a(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -26,12 +24,12 @@ double d2;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg2));
     *out_ecx = arg2;
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-52)));
-    (sqshQuadMeshCalcVertexIndices_float_math_routine(arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), 0u, esi, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t1 = in_ecx;
+    (sqshQuadMeshCalcVertexIndices_float_math_routine(arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), 0u, esi, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), pnx_st, pnx_top, 0u), 0u);
+    t1 = (*out_ecx);
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-    (sqshQuadMeshCalcVertexIndices_float_math_routine(arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0u, esi, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (sqshQuadMeshCalcVertexIndices_float_math_routine(arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0u, esi, arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u), 0u);
     xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg5) + (4), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg5) + (8), (uint32_t)(0u));

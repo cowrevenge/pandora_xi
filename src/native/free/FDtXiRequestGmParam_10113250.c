@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXiRequestGmParam_10113250.h"
 
-void FDtXiRequestGmParam(uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
+void FDtXiRequestGmParam(uint32_t *out_eax, uint32_t *out_ecx)
 {
 const uint32_t counter_addr = 0x104E1B5Cu;
 
@@ -19,7 +19,7 @@ const uint32_t counter_addr = 0x104E1B5Cu;
     {
         uint16_t cx = xi_ld16(XI_PTR(unsigned char *, counter_addr) + (0));
 
-        *out_ecx = (in_ecx & 0xFFFF0000u) | (uint32_t)cx;
+        *out_ecx = ((*out_ecx) & 0xFFFF0000u) | (uint32_t)cx;
         *out_eax = p;
 
         xi_st16(XI_PTR(unsigned char *, p) + (4), (uint16_t)(cx));

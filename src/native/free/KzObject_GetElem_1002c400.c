@@ -7,10 +7,9 @@
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 #include "vec3_add_inplace_10026f20.h"
 
-uint32_t KzObject_GetElem(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KzObject_GetElem(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -37,7 +36,7 @@ double d5;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-44)));
     t1 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
         eax = t1;
@@ -69,8 +68,8 @@ L_1002c43b: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(2u));
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    (KzModelHd_SendTexture(XI_CAST(unsigned char *, t3), 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t4 = in_ecx;
+    (KzModelHd_SendTexture(XI_CAST(unsigned char *, t3), 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_ecx);
     d5 = (double)(float)(double)xi_ldf32(self + (36));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d5));
     d6 = (double)(float)(double)xi_ldf32(self + (44));
@@ -99,7 +98,7 @@ L_1002c4b2: ;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-44)));
     t10 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t11 = in_edx;
+    t11 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t10) + (0)) != 0u)
     {
         eax = t10;
@@ -130,7 +129,7 @@ L_1002c4e5: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg2));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t12 = (KzObject_fn_1002a750(XI_CAST(struct KzObject *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), arg2, arg3, edx, edx, &pnx_callee_edx), 0u);
+    t12 = (KzObject_fn_1002a750(XI_CAST(struct KzObject *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), arg2, arg3, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-36));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));

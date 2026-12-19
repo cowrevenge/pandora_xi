@@ -10,6 +10,6 @@ if ((int32_t)index >= 9)
     }
 
     const uint32_t table = 0x1032A410u;
-    return (uint32_t)(int32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, table + index));
+return (uint32_t)(uintptr_t)((uint32_t)(int32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, table + index)));
     return 0u;
 }

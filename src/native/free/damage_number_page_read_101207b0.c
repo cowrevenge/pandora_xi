@@ -27,7 +27,7 @@ uint32_t eax;
     }
     eax = xi_ld32(self + (48));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (damage_number_layout_read((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (damage_number_layout_read((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if (xi_ld32(self + (48)) != 0u)
     {
         eax = xi_ld32(self + (48));

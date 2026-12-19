@@ -1,13 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ae180.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ElemIdle_do_GetGlobalDword_wrapper_100ae180.h"
+#include "EventMess_file_load_100ae1e0.h"
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
 #include "XiEvent_GetGlobalDword_100ae350.h"
 #include "XiEvent_GetGlobalDword_wrapper_100ae360.h"
 
-uint32_t ElemIdle_do_GetGlobalDword_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ElemIdle_do_GetGlobalDword_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,14 +40,14 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (XiEvent_GetGlobalDword_wrapper(eax, ecx, edx), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (XiEvent_GetGlobalDword_wrapper(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     *out_eax = arg1;
     *out_ecx = t1;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae1e0u)(arg1);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = (EventMess_file_load(0u, arg1, (*out_eax), in_edi, t2, esi, in_edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     eax = t3;
     ecx = t4;
     edx = t5;
@@ -56,8 +58,8 @@ L_100ae199: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t6 = XiEvent_GetGlobalDword();
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if (t6 == 0xffffffffu)
     {
         eax = t6;
@@ -72,8 +74,8 @@ L_100ae199: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t9 = XiEvent_GetGlobalDword();
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if (t9 == 1u)
     {
         eax = t9;
@@ -87,8 +89,8 @@ L_100ae199: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t12 = XiEvent_GetGlobalDword();
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if (t12 == 2u)
     {
         eax = t12;
@@ -102,8 +104,8 @@ L_100ae199: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(esi))(ecx, 1u);
-    t16 = in_ecx;
-    t17 = machine_edx;
+    t16 = (*out_ecx);
+    t17 = (*out_edx);
     eax = t15;
     ecx = t16;
     edx = t17;
@@ -114,8 +116,8 @@ L_100ae1bd: ;
 L_100ae1c1: ;
     t18 = (XI_GLOBAL(uint32_t, 0x10489908u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t19 = (XiAtelBuff_empty_a_wrapper(t18, (XI_GLOBAL(uint32_t, 0x104897f0u)), eax, t18, &pnx_callee_eax), 0u);
-    t20 = machine_edx;
+    t19 = (XiAtelBuff_empty_a_wrapper(t18, (XI_GLOBAL(uint32_t, 0x104897f0u)), eax, t18, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (*out_edx);
     eax = t19;
     edx = t20;
 L_100ae1d7: ;

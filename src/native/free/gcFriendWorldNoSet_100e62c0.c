@@ -17,7 +17,7 @@ uint32_t t1;
 E_100e62c0:
     t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st16(XI_PTR(unsigned char *, t1) + (304), (uint16_t)((uint16_t)arg1));
-    gcFriendRefSet(0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    gcFriendRefSet(0u, &pnx_callee_eax, &pnx_callee_edx);
 E_100e62d6:
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (308), (uint8_t)(0u));
     return;

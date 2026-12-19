@@ -11,6 +11,7 @@ const uint32_t global = (XI_GLOBAL(uint32_t, 0x104DFD98u));
     {
         return 1u;
     }
+
     a = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->field_0x14)));
     const uint32_t b = xi_ld32(XI_PTR(unsigned char *, global) + (104648));
 

@@ -5,7 +5,7 @@
 #include "gcConfSet2_100e46a0.h"
 #include "gcConfSet_100e4520.h"
 
-uint32_t cmd_recruit(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_recruit(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -42,9 +42,9 @@ unsigned af;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (cmd_recruit_get_global_helper(in_eax, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (cmd_recruit_get_global_helper(&pnx_callee_eax), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t3;
@@ -57,7 +57,7 @@ L_1007d885: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = gcConfSet(0xbu, edx);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 L_1007d899: ;
@@ -91,7 +91,7 @@ L_1007d8a4: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t7 = gcConfSet2(0xbu, 1u, &pnx_callee_eax);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
     goto L_1007d899;
@@ -118,7 +118,7 @@ L_1007d8d5: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t9 = gcConfSet2(0xbu, eax, &pnx_callee_eax);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     if ((uint8_t)t9 == 1u)
     {
         edx = t10;

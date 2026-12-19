@@ -7,10 +7,8 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-uint32_t CXiActor_AddTimerTask(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiActor_AddTimerTask(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -31,18 +29,18 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10084e96u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10084e96;
-    case 0x10084ee7u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10084ee7;
+    case 0x10084e96u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10084e96;
+    case 0x10084ee7u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10084ee7;
     default: break;
     }
 E_10084e70:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x7cu, 4u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
@@ -57,22 +55,22 @@ E_10084e70:
         esi = t1;
 E_10084e96:
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t5 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t6 = machine_edx;
+        t5 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = (*out_edx);
         *out_edx = t6;
-        (CMoAttachments_Construct(esi + 0x34u, eax, esi + 0x34u, edx, esi, &pnx_callee_eax), 0u);
-        t7 = machine_edx;
+        (CMoAttachments_Construct(esi + 0x34u, eax, esi + 0x34u, edx, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032d400u));
         xi_st32(XI_PTR(unsigned char *, esi) + (120), (uint32_t)(arg2));
         xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(0x1032d3e4u));
         xi_stf32(XI_PTR(unsigned char *, esi) + (116), (float)((float)(double)(int64_t)cow_i64(arg1, 0u)));
         *out_eax = arg1;
         *out_edx = t7;
-        t8 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t9 = machine_edx;
+        t8 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
         *out_edx = t9;
-        t10 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t11 = machine_edx;
+        t10 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (*out_edx);
         eax = t10;
         edx = t11;
     }

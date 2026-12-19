@@ -3,10 +3,9 @@
 #include "EquipSetMenu_wraps_macro_set_default_name_101a87a0.h"
 #include "macro_set_default_name_101a7530.h"
 
-void EquipSetMenu_wraps_macro_set_default_name(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_edx)
+void EquipSetMenu_wraps_macro_set_default_name(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,8 +36,8 @@ L_101a87b9: ;
         *out_ebx = ebx;
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        (macro_set_default_name(t2, t1, (uint32_t)(uintptr_t)(xi_ld32(self + (4))), 0u, in_ecx, machine_edx, esi, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t3 = machine_edx;
+        (macro_set_default_name(t2, t1, (uint32_t)(uintptr_t)(xi_ld32(self + (4))), 0u, (*out_ecx), (*out_edx), esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_edx);
         if ((int32_t)(esi + 0x50u) < 1600)
         {
             edx = t3;

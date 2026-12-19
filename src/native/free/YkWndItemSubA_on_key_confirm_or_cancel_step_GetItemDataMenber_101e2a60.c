@@ -1,11 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e2a60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemSubA_on_key_confirm_or_cancel_step_GetItemDataMenber_101e2a60.h"
+#include "CTkItemData_GetItemDataMenber_1015b9e0.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "menu_tskill2_fn_101e0e30_101e0e30.h"
 
-void YkWndItemSubA_on_key_confirm_or_cancel_step_GetItemDataMenber(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemSubA_on_key_confirm_or_cancel_step_GetItemDataMenber(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -32,8 +39,8 @@ uint32_t eax;
         *out_edx = in_edx;
         t1 = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1015b9e0u)(t1);
-        t3 = machine_edx;
+        t2 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t3 = (*out_edx);
         if (t2 != 0u)
         {
             eax = t2;
@@ -43,9 +50,9 @@ uint32_t eax;
                 ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (5300));
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x77u, 0u);
-                t5 = in_ecx;
-                t6 = machine_edx;
+                t4 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 0x77u, 0u, eax, 0u, edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t5 = (*out_ecx);
+                t6 = (*out_edx);
                 if ((uint8_t)t4 == 0u)
                 {
                     eax = t4;
@@ -61,16 +68,16 @@ uint32_t eax;
                 *out_edx = t7;
                 t9 = (XI_GLOBAL(uint32_t, 0x106634acu));
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101e0e30u)(t8, t7, 1u);
-                t11 = in_ecx;
-                t12 = machine_edx;
+                t10 = menu_tskill2_fn_101e0e30(XI_CAST(struct menu_tskill2 *, t9), t8, t7, 1u, 0u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t11 = (*out_ecx);
+                t12 = (*out_edx);
                 if ((uint8_t)t10 != 0u) goto L_101e2ab8;
                 eax = t10;
                 ecx = t11;
                 edx = t12;
 L_101e2ab3: ;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+                (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             }
         }
     }

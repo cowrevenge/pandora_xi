@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiMovie_CXiMovie_ctor_1021d7f0.h"
 
-uint32_t CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct CXiMovie *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct CXiMovie *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,14 +21,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1021d812u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d812;
-    case 0x1021d818u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d818;
-    case 0x1021d822u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d822;
-    case 0x1021d828u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d828;
-    case 0x1021d832u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d832;
-    case 0x1021d838u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d838;
-    case 0x1021d842u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d842;
-    case 0x1021d848u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d848;
+    case 0x1021d812u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d812;
+    case 0x1021d818u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d818;
+    case 0x1021d822u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d822;
+    case 0x1021d828u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d828;
+    case 0x1021d832u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d832;
+    case 0x1021d838u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d838;
+    case 0x1021d842u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d842;
+    case 0x1021d848u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct CXiMovie *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1021d848;
     default: break;
     }
 E_1021d7f0:
@@ -57,8 +57,8 @@ E_1021d812:
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))))(t1, eax);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         ecx = t2;
         edx = t3;
     }
@@ -73,8 +73,8 @@ E_1021d822:
         t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))))(ecx, eax);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         ecx = t5;
         edx = t6;
     }
@@ -88,7 +88,7 @@ E_1021d832:
         t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (8))))(t7, eax);
-        t8 = in_ecx;
+        t8 = (*out_ecx);
         ecx = t8;
     }
 E_1021d838:

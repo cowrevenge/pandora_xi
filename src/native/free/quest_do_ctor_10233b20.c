@@ -1,16 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233b20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "quest_do_ctor_10233b20.h"
+#include "KaBuffEntry_ctor_10233250.h"
 #include "KaBuffEntry_do_GetTableEntry_10233280.h"
 #include "KaBuffEntry_dtor_10233240.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a_10231e90.h"
 
-void quest_do_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void quest_do_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -39,9 +39,9 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
         *out_edx = arg1;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10233250u)(arg1, arg3);
-        t2 = in_ecx;
-        t3 = in_edx;
+        (KaBuffEntry_ctor((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), arg1, arg3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
         t4 = xi_ld32(self + (108));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t4));
@@ -49,16 +49,16 @@ uint32_t eax;
         *out_edx = t3;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
         t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022f330u)(t4, edi, in_edi);
-        t6 = in_edx;
+        t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
         *out_edx = t6;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-        t7 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), 0u, 0u, 0u, t5, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), edi, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-        t8 = in_edx;
-        (KaBuffEntry_dtor(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u), 0u);
+        t7 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), 0u, 0u, 0u, t5, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
+        (KaBuffEntry_dtor(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

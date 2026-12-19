@@ -4,11 +4,11 @@
 #include "XiEvent_XiEvent_close_map_window_100b2a60.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_open_mapframe_menu_100b2570.h"
+#include "YkWndMapMain_AddMark_iiff_101f8da0.h"
 #include "YkWndMapMain_RenameMark_101f8e30.h"
 
-void XiEvent_CodeMapEditMarker(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+void XiEvent_CodeMapEditMarker(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -53,15 +53,15 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-        t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t3 = (*out_edx);
         *out_edx = t3;
-    t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(4u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-        t5 = machine_edx;
+    t4 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t5 = (*out_edx);
         *out_edx = t5;
-    t6 = (uint32_t)(uintptr_t)((XiEvent_getwork(6u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
-        t7 = in_ecx;
-        t8 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x10663888u)) != 0u)
         {
             eax = (XI_GLOBAL(uint32_t, 0x10663888u));
@@ -79,8 +79,8 @@ uint32_t eax;
                 *out_eax = (uint32_t)(int16_t)edi;
                 *out_edx = (uint32_t)(int16_t)ebp;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t9 = (XiEvent_open_mapframe_menu(4u, (uint32_t)(int16_t)edi, (uint32_t)(int16_t)ebp, 0u, 0u, ecx, edx, edx, &pnx_callee_edx), 0u);
-                t10 = machine_edx;
+                t9 = (XiEvent_open_mapframe_menu(4u, (uint32_t)(int16_t)edi, (uint32_t)(int16_t)ebp, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t10 = (*out_edx);
                 eax = t9;
                 edx = t10;
             }
@@ -90,20 +90,20 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101f8da0u)(1u, (uint32_t)(int16_t)ebx);
-            t12 = machine_edx;
+            t11 = (YkWndMapMain_AddMark_iiff((XI_GLOBAL(uint32_t, 0x10663888u)), 1u, (uint32_t)(int16_t)ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t12 = (*out_edx);
             *out_edx = t12;
             t13 = (XI_GLOBAL(uint32_t, 0x10663888u));
             t14 = (YkWndMapMain_RenameMark(t13, 1u, (uint32_t)(int16_t)ebx, XI_CAST(uint32_t *, 0x103d3c84u)), 0u);
-            t15 = in_ecx;
-            t16 = machine_edx;
+            t15 = (*out_ecx);
+            t16 = (*out_edx);
             if (loc_4 >> 0x18u != 0u)
             {
                 eax = (t14 & 0xffffff00u) | loc_4 >> 0x18u;
                 ecx = t15;
                 edx = t16;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                (XiEvent_XiEvent_close_map_window(eax, edx), 0u);
+                (XiEvent_XiEvent_close_map_window(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             }
         }
     }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t FDtFileParser__parseTextVer1(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx);
+uint32_t FDtFileParser__parseTextVer1(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_zf, uint32_t *out_edx);

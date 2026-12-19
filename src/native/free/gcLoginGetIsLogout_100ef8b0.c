@@ -4,7 +4,7 @@
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-void gcLoginGetIsLogout(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcLoginGetIsLogout(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -17,7 +17,7 @@ void gcLoginGetIsLogout(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
         if (-1 < cVar1) {
           bVar2 = KmItem_fn_100fc160();
           if ((bVar2 & 0x44) == 4) {
-            gcZoneFlgOrSet(128u, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ecx, in_edx, &pnx_callee_edx);
+            gcZoneFlgOrSet(128u, (XI_GLOBAL(uint32_t, 0x104dfd98u)), (*out_ecx), (*out_edx), &pnx_callee_edx);
             *out_eax = (uint32_t)(1); return;
           }
         }

@@ -3,7 +3,7 @@
 #include "perror_fragment_wrapper_j_1026d2f9.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_j(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void perror_fragment_wrapper_j(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,9 +25,9 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1026d31au: eax = in_eax; ecx = in_ecx; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026d31a;
-    case 0x1026d321u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1026d321;
-    case 0x1026d329u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1026d329;
+    case 0x1026d31au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026d31a;
+    case 0x1026d321u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026d321;
+    case 0x1026d329u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1026d329;
     default: break;
     }
 E_1026d2f9:
@@ -43,8 +43,8 @@ E_1026d2f9:
     *out_edx = t1;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032943cu)))(t2, t1, arg2);   /* ws2_32.dll!WSAEventSelect */
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     eax = t3;
     ecx = t4;
     edx = t5;
@@ -60,8 +60,8 @@ E_1026d31a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t6 = (perror_fragment(0u), 0u);
-    t7 = in_ecx;
-    t8 = in_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     eax = t6;
     ecx = t7;
     edx = t8;

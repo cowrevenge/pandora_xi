@@ -3,11 +3,9 @@
 #include "Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP_1001dd00.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -36,22 +34,22 @@ double d1;
 ;
     switch (pnx_entry)
     {
-    case 0x1001ddf2u: eax = in_eax; edx = in_edx; goto E_1001ddf2;
-    case 0x1001de08u: eax = in_eax; edx = in_edx; goto E_1001de08;
-    case 0x1001de20u: eax = in_eax; edx = in_edx; goto E_1001de20;
-    case 0x1001de38u: eax = in_eax; edx = in_edx; goto E_1001de38;
-    case 0x1001de50u: eax = in_eax; edx = in_edx; goto E_1001de50;
-    case 0x1001de68u: eax = in_eax; edx = in_edx; goto E_1001de68;
-    case 0x1001de80u: eax = in_eax; edx = in_edx; goto E_1001de80;
-    case 0x1001de98u: eax = in_eax; edx = in_edx; goto E_1001de98;
-    case 0x1001deb0u: eax = in_eax; edx = in_edx; goto E_1001deb0;
-    case 0x1001dec8u: eax = in_eax; edx = in_edx; goto E_1001dec8;
-    case 0x1001dee0u: eax = in_eax; edx = in_edx; goto E_1001dee0;
-    case 0x1001def8u: eax = in_eax; edx = in_edx; goto E_1001def8;
-    case 0x1001df0fu: eax = in_eax; edx = in_edx; goto E_1001df0f;
-    case 0x1001df25u: eax = in_eax; edx = in_edx; goto E_1001df25;
-    case 0x1001df3au: eax = in_eax; edx = in_edx; goto E_1001df3a;
-    case 0x1001df50u: eax = in_eax; edx = in_edx; goto E_1001df50;
+    case 0x1001ddf2u: eax = (*out_eax); edx = (*out_edx); goto E_1001ddf2;
+    case 0x1001de08u: eax = (*out_eax); edx = (*out_edx); goto E_1001de08;
+    case 0x1001de20u: eax = (*out_eax); edx = (*out_edx); goto E_1001de20;
+    case 0x1001de38u: eax = (*out_eax); edx = (*out_edx); goto E_1001de38;
+    case 0x1001de50u: eax = (*out_eax); edx = (*out_edx); goto E_1001de50;
+    case 0x1001de68u: eax = (*out_eax); edx = (*out_edx); goto E_1001de68;
+    case 0x1001de80u: eax = (*out_eax); edx = (*out_edx); goto E_1001de80;
+    case 0x1001de98u: eax = (*out_eax); edx = (*out_edx); goto E_1001de98;
+    case 0x1001deb0u: eax = (*out_eax); edx = (*out_edx); goto E_1001deb0;
+    case 0x1001dec8u: eax = (*out_eax); edx = (*out_edx); goto E_1001dec8;
+    case 0x1001dee0u: eax = (*out_eax); edx = (*out_edx); goto E_1001dee0;
+    case 0x1001def8u: eax = (*out_eax); edx = (*out_edx); goto E_1001def8;
+    case 0x1001df0fu: eax = (*out_eax); edx = (*out_edx); goto E_1001df0f;
+    case 0x1001df25u: eax = (*out_eax); edx = (*out_edx); goto E_1001df25;
+    case 0x1001df3au: eax = (*out_eax); edx = (*out_edx); goto E_1001df3a;
+    case 0x1001df50u: eax = (*out_eax); edx = (*out_edx); goto E_1001df50;
     default: break;
     }
 E_1001dd00:
@@ -193,8 +191,8 @@ E_1001df0f:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(5u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112));
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-112)));
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t17 = in_edx;
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu, 0u, 0u, 0u, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t17 = (*out_edx);
     edx = t17;
 E_1001df25:
     xi_st32(pnx_sp0 + (-116), (uint32_t)(1u));

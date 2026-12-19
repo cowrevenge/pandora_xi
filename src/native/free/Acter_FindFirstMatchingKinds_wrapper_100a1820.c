@@ -3,8 +3,9 @@
 #include "Acter_FindFirstMatchingKinds_wrapper_100a1820.h"
 #include "YkMyroom_fn_100a0080_100a0080.h"
 
-uint32_t Acter_FindFirstMatchingKinds_wrapper(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Acter_FindFirstMatchingKinds_wrapper(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,8 +18,8 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = (YkMyroom_fn_100a0080(eax, ecx, edx), 0u);
-    t2 = machine_edx;
+    t1 = (YkMyroom_fn_100a0080(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((uint32_t)(int16_t)t1 == 0u)
     {
         eax = (uint32_t)(int16_t)t1;
@@ -41,7 +42,7 @@ uint32_t eax;
     t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (672))))(ecx, edx, ecx);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if ((uint8_t)t4 != 1u)
     {
         eax = t4;

@@ -4,7 +4,7 @@
 #include "CTkMenuResource_do_RecvEquipList_shared_step_100e4be0.h"
 #include "RecvEquipList_100e4c00.h"
 
-uint32_t merit_do_RecvEquipList(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t merit_do_RecvEquipList(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,7 +24,7 @@ uint32_t eax;
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = (CTkMenuResource_do_RecvEquipList_shared_step(t1, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((int32_t)(uint16_t)t2 <= 0)
     {
         ebx = 0u;
@@ -39,7 +39,7 @@ L_10161035: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
         t4 = RecvEquipList((XI_GLOBAL(uint32_t, 0x104dfd98u)), esi);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         if (t4 == 0u)
         {
             edx = t5;

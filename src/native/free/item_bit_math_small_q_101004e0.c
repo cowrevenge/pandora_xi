@@ -3,7 +3,7 @@
 #include "item_bit_math_small_q_101004e0.h"
 #include "item_bit_math_routine_a_101003e0.h"
 
-uint32_t item_bit_math_small_q(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t item_bit_math_small_q(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,12 +17,12 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (item_bit_math_routine_a(arg1, 0x8eu, (uint16_t)arg3), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101003e0u)(arg1, 0xc3u, (uint16_t)arg3, arg1, 0x8eu, (uint16_t)arg3, in_edi, in_esi);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;

@@ -4,7 +4,7 @@
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 
-uint32_t CTkMenuCtrlData_GetButtonShape(uint32_t sp0, unsigned char *self, uint32_t *out0, uint32_t *out1, uint32_t eax, uint32_t saved_esi, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_GetButtonShape(unsigned char *self, uint32_t *out0, uint32_t *out1, uint32_t eax, uint32_t saved_esi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;

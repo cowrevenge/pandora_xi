@@ -3,16 +3,17 @@
 #include "YkWndPartyLeader1_fn_102061e0_102061e0.h"
 #include "CheckPartyType_102053a0.h"
 #include "YkWndPartyLeader1_OnInitialUpdatePrimitive_102054a0.h"
+#include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_10205470.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a_10205440.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo_102053d0.h"
 #include "YkWndParty_MasterCallBack_10205420.h"
 #include "YkWndParty_OnDrawCalc_102056c0.h"
 
-void YkWndPartyLeader1_fn_102061e0(struct YkWndPartyLeader1 *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndPartyLeader1_fn_102061e0(struct YkWndPartyLeader1 *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,8 +48,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(eax, 0u, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -56,11 +57,11 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(7u);
-        t8 = machine_edx;
+        t7 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus(XI_PTRP(struct YkWndPartyLeader1 *, self), 7u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
         *out_edx = t8;
-        t9 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 6u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
-        t10 = machine_edx;
+        t9 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 6u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }
@@ -71,19 +72,19 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 7u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
-        t4 = machine_edx;
+        t3 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 7u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         *out_edx = t4;
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(6u);
-        t6 = machine_edx;
+        t5 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus(XI_PTRP(struct YkWndPartyLeader1 *, self), 6u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = (CheckPartyType(eax, 0u, edx, &pnx_callee_eax), 0u);
-    t12 = machine_edx;
+    t11 = (CheckPartyType(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         eax = t11;
@@ -91,11 +92,11 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t17 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 4u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
-        t18 = machine_edx;
+        t17 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 4u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = (*out_edx);
         *out_edx = t18;
-        t19 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 5u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
-        t20 = machine_edx;
+        t19 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 5u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t20 = (*out_edx);
         eax = t19;
         edx = t20;
     }
@@ -106,19 +107,19 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(4u);
-        t14 = machine_edx;
+        t13 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus(XI_PTRP(struct YkWndPartyLeader1 *, self), 4u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (*out_edx);
         *out_edx = t14;
-        t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(5u);
-        t16 = machine_edx;
+        t15 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus(XI_PTRP(struct YkWndPartyLeader1 *, self), 5u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (*out_edx);
         eax = t15;
         edx = t16;
     }
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t21 = (YkWndParty_MasterCallBack(eax, 0u, edx, &pnx_callee_eax), 0u);
-    t22 = machine_edx;
+    t21 = (YkWndParty_MasterCallBack(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = (*out_edx);
     if ((uint8_t)t21 == 0u)
     {
         eax = t21;
@@ -135,12 +136,12 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (YkWndPartyLeader1_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 8u, loc_c, loc_8, eax, (uint32_t)(uintptr_t)(self), 0u, edx, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    t23 = machine_edx;
+    (YkWndPartyLeader1_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 8u, loc_c, loc_8, eax, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (*out_edx);
     *out_eax = arg1;
     *out_edx = t23;
-    t24 = (YkWndParty_OnDrawCalc(XI_PTRP(unsigned char *, self), arg1, eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t25 = machine_edx;
+    t24 = (YkWndParty_OnDrawCalc(XI_PTRP(unsigned char *, self), arg1, eax, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t25 = (*out_edx);
     *out_edx = t25;
     return;
 }

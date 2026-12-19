@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10146fb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersona_OnUpdatePrimitive_10146fb0.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-uint32_t CTkPersona_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkPersona_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     uint32_t ecx = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     const uint8_t b = xi_ld8(XI_PTR(unsigned char *, ecx) + (16));
     eax = (eax & 0xFFFFFF00u) | (uint32_t)b;
 
@@ -18,10 +22,10 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         *out_ecx = callee_self;
         *out_edx = edx;
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)(arg);
+        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, callee_self), arg, 0u, edx, 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
-        eax = in_eax;
-        edx = in_edx;
+        eax = (*out_eax);
+        edx = (*out_edx);
     }
 
     *out_eax = eax;

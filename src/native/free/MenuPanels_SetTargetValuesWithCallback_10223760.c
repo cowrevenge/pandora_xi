@@ -5,9 +5,10 @@
 #include "CTkInputCtrl_fn_10157860_10157860.h"
 #include "menu_abisortw_fn_10224160_10224160.h"
 
-void MenuPanels_SetTargetValuesWithCallback(uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanels_SetTargetValuesWithCallback(uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -34,7 +35,7 @@ uint32_t eax;
         esi = arg_0x4;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-        t1 = (menu_abisortw_fn_10224160(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10667148u))), esi, eax, (XI_GLOBAL(uint32_t, 0x10667148u)), 0u, &pnx_callee_eax), 0u);
+        t1 = (menu_abisortw_fn_10224160(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10667148u))), esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if (t1 == 0u)
         {
             ebx = in_ebx & 0xffffff00u;
@@ -57,7 +58,7 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t3 = (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 1u), 0u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
     (CTkInputCtrl_fn_10157860(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), edi, esi), 0u);

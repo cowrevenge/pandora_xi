@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_threadstart_fragment_10315122_10315122.h"
 
-uint32_t free_threadstart_fragment_10315122(uint32_t ebp, uint32_t edx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_threadstart_fragment_10315122(uint32_t ebp, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax = xi_ld32(XI_PTR(unsigned char *, ebp) + (4294967276));   /* [ebp - 0x14] */
     uint32_t ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));                 /* [eax] */
@@ -18,7 +18,7 @@ uint32_t eax = xi_ld32(XI_PTR(unsigned char *, ebp) + (4294967276));   /* [ebp -
     uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1032069bu)(ecx, eax);
 
     /* Preserve edx exactly as left by the call. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return result;
     return eax;

@@ -4,15 +4,14 @@
 #include "DmsgText_GetEntryPtr_10257510.h"
 #include "TargetMenu_SetString_set_member_helper_10156bf0.h"
 
-uint32_t DmsgText_GetEntryPtr_wrapper_a(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t DmsgText_GetEntryPtr_wrapper_a(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = DmsgText_GetEntryPtr(0u, arg2, 0u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = DmsgText_GetEntryPtr(0u, arg2, 0u, in_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     (TargetMenu_SetString_set_member_helper(XI_CAST(uint32_t *, arg1), t1), 0u);
     return 1u;
     return 0u;

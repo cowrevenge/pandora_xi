@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AbilitySortMenuSubI_global_state_small_1012e0a0.h"
 
-uint32_t AbilitySortMenuSubI_global_state_small(uint32_t unused_arg0, uint32_t arg1, uint32_t eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t AbilitySortMenuSubI_global_state_small(uint32_t unused_arg0, uint32_t arg1, uint32_t eax, uint32_t *out_edx)
 {
 (void)unused_arg0;
 
@@ -10,14 +10,14 @@ uint32_t AbilitySortMenuSubI_global_state_small(uint32_t unused_arg0, uint32_t a
 
     if (flag == 0u)
     {
-        *out_edx = in_edx;
+        *out_edx = (*out_edx);
         return eax & 0xFFFFFF00u;
     }
 
     uint32_t ptr = (XI_GLOBAL(uint32_t, 0x10578194u));
     xi_st8(XI_PTR(unsigned char *, ptr) + (36), (uint8_t)(1u));
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return ptr;
     return 0u;
 }

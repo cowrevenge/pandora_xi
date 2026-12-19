@@ -4,7 +4,7 @@
 #include "FsBufferedLog_write_page_to_file_1018e0e0.h"
 #include "operator_delete_10311bf0.h"
 
-void FsBufferedLog_pager_unload(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void FsBufferedLog_pager_unload(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -18,8 +18,8 @@ void FsBufferedLog_pager_unload(uint32_t param_1, uint32_t param_2, uint32_t in_
     int iVar1;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 4 + param_2 * 4));
       if (iVar1 != 0) {
-        (FsBufferedLog_write_page_to_file(0u, XI_CAST(unsigned char *, 0u), in_esi, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        operator_delete(in_esi, in_eax);
+        (FsBufferedLog_write_page_to_file(0u, XI_CAST(unsigned char *, 0u), in_esi, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        operator_delete(in_esi, (*out_eax));
         xi_st32(XI_PTR(unsigned char *, param_1 + 4 + param_2 * 4), (uint32_t)(0));
       }
       *out_eax = (uint32_t)(1); return;

@@ -5,14 +5,12 @@
 #include "FsTextInput_IsMarkerAt_101ad1b0.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-uint32_t FsPhraseConstructor_FsPhraseConstructor_build_phrase_text(struct FsPhraseConstructor *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsPhraseConstructor_FsPhraseConstructor_build_phrase_text(struct FsPhraseConstructor *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[576];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -62,8 +60,8 @@ L_101ac8dd: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-508), xi_ld32(pnx_sp0 + (-476)));
     t1 = FsTextInput_IsMarkerAt(arg1, esi);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         xi_st32(pnx_sp0 + (-480), (uint32_t)(arg4));
@@ -77,8 +75,8 @@ L_101ac8dd: ;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-460));
         *out_edx = arg3;
         xi_st32(pnx_sp0 + (476), xi_ld32(pnx_sp0 + (-476)));
-        t6 = FsTextInput_ExpandMarkedPhrase((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1 + esi), 0x80u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452)), 0x1c2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-460)), arg3, arg4, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, esi, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t7 = machine_edx;
+        t6 = FsTextInput_ExpandMarkedPhrase((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1 + esi), 0x80u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452)), 0x1c2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-460)), arg3, arg4, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, esi, 0u, 0u, eax, 0u, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t7 = (*out_edx);
         if ((int32_t)t6 < 0)
         {
             eax = t6;

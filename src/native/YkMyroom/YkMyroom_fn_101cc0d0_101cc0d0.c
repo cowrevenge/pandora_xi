@@ -12,10 +12,9 @@
 #include "player_is_on_mount_101cbe60.h"
 #include "player_status_blocks_action_101cbec0.h"
 
-uint32_t YkMyroom_fn_101cc0d0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkMyroom_fn_101cc0d0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,9 +61,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (YkMyroom_fn_101cbe90(in_eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (YkMyroom_fn_101cbe90(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -90,8 +89,8 @@ L_101cc192: ;
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t27 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), esi, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-            t28 = machine_edx;
+            t27 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), esi, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t28 = (*out_edx);
             eax = t27;
             edx = t28;
         }
@@ -104,9 +103,9 @@ L_101cc0f2: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (player_status_blocks_action(eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (player_status_blocks_action(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         eax = t4;
@@ -123,9 +122,9 @@ L_101cc10a: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (player_is_on_chocobo(eax, in_ecx, machine_edx), 0u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = (player_is_on_chocobo(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
         eax = t7;
@@ -138,9 +137,9 @@ L_101cc10a: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = (player_is_on_mount(eax, in_ecx, machine_edx), 0u);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t10 = (player_is_on_mount(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if ((uint8_t)t10 == 0u)
     {
         eax = t10;
@@ -158,9 +157,9 @@ L_101cc128: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t13 = (call_player_actor_status_is_stub(eax, in_ecx, machine_edx), 0u);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t13 = (call_player_actor_status_is_stub(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     if ((uint8_t)t13 == 0u)
     {
         eax = t13;
@@ -177,9 +176,9 @@ L_101cc13d: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = (CTkEquip_CTkEquip_call_YkGetItemNo(eax, in_ecx, machine_edx), 0u);
-    t17 = in_ecx;
-    t18 = machine_edx;
+    t16 = (CTkEquip_CTkEquip_call_YkGetItemNo(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     if ((uint8_t)t16 == 0u)
     {
         eax = t16;
@@ -197,8 +196,8 @@ L_101cc152: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t19 = player_actor_get_status(eax);
-    t20 = in_ecx;
-    t21 = machine_edx;
+    t20 = (*out_ecx);
+    t21 = (*out_edx);
     if ((uint8_t)t19 == 0u)
     {
         eax = t19;
@@ -215,9 +214,9 @@ L_101cc167: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t22 = player_in_mog_house_or_nomad(0u, edx, edx, &pnx_callee_edx);
-    t23 = in_ecx;
-    t24 = machine_edx;
+    t22 = player_in_mog_house_or_nomad(0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t23 = (*out_ecx);
+    t24 = (*out_edx);
     if ((uint8_t)t22 != 0u)
     {
         eax = t22;
@@ -237,8 +236,8 @@ L_101cc17e: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t25 = (CTkMyRoom_OnDrawCalc_get_global_helper(eax, &pnx_callee_eax), 0u);
-    t26 = machine_edx;
+    t25 = (CTkMyRoom_OnDrawCalc_get_global_helper(&pnx_callee_eax), 0u);
+    t26 = (*out_edx);
     if ((uint8_t)t25 == 0u)
     {
         eax = t25;

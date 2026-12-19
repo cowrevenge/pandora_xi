@@ -6,13 +6,11 @@
 #include "StateBlockHolder_ApplyRenderStates_1006af00.h"
 #include "fn_103134c6_103134c6.h"
 
-void YmElem_RestoreDevice(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmElem_RestoreDevice(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -63,7 +61,7 @@ L_10047321: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-64)));
     ((uint32_t (*)(uint32_t))(uintptr_t)0x10046550u)(0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     edx = t1;
 L_10047328: ;
     t2 = (XI_GLOBAL(uint32_t, 0x1047bfa8u)) + 0xb50u;
@@ -73,8 +71,8 @@ L_10047328: ;
     t3 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
     t4 = (CMoDX_SetViewMatrix(t3, t2, eax, t3, edx), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x1047bbc4u)) & 1u)
     {
         eax = (t4 & 0xffffff00u) | 1u;
@@ -91,19 +89,19 @@ L_10047328: ;
         *out_edx = (edx & 0xffffff00u) | (uint8_t)(ecx | eax);
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
         t7 = (MoDX_SetInvalid(XI_CAST(uint32_t *, 0x1047bc1cu)), 0u);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-68), (uint32_t)(0x100473e0u));
         *out_edx = t9;
-        t10 = fn_103134c6(0x100473e0u, eax, edx, eax, ecx, &pnx_callee_ecx, &pnx_callee_edx);
-        t11 = machine_edx;
+        t10 = fn_103134c6(0x100473e0u, eax, edx, eax, ecx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t11 = (*out_edx);
         eax = t10;
         edx = t11;
     }
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x10353668u));
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-    (StateBlockHolder_ApplyRenderStates(0u, XI_CAST(unsigned char *, 0x1047bc1cu), 0x10353668u, eax, in_ebx, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t12 = in_ecx;
+    (StateBlockHolder_ApplyRenderStates(0u, XI_CAST(unsigned char *, 0x1047bc1cu), 0x10353668u, in_ebx, edi, edx, esi, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t12 = (*out_ecx);
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))) + (234904)) == 0u)
     {
         ecx = (t12 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))) + (234904));

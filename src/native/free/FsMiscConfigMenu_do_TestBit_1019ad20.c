@@ -3,7 +3,7 @@
 #include "FsMiscConfigMenu_do_TestBit_1019ad20.h"
 #include "TextInputFiles_TestBit_101938d0.h"
 
-void FsMiscConfigMenu_do_TestBit(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void FsMiscConfigMenu_do_TestBit(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -32,7 +32,7 @@ void FsMiscConfigMenu_do_TestBit(uint32_t *param_1, uint32_t param_2, uint32_t p
 ;
         return;
       case 0x99:
-        uVar1 = TextInputFiles_TestBit(param_3, 2, 0u, &pnx_callee_edx);
+        uVar1 = TextInputFiles_TestBit(param_3, 2, (*out_edx), &pnx_callee_edx);
         *(uint32_t *)((char *)(param_1) + 76u) = (uint32_t)(uVar1 & 0xff);
 ;
         return;

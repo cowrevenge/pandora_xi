@@ -3,7 +3,7 @@
 #include "YmScheduler_fn_1003fda0_1003fda0.h"
 #include "YmScheduler_fn_1003fd70_1003fd70.h"
 
-uint32_t YmScheduler_fn_1003fda0(struct YmScheduler *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t YmScheduler_fn_1003fda0(struct YmScheduler *self, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -33,7 +33,7 @@ double d1;
     double x0;
     d1 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t2 = (YmScheduler_fn_1003fd70((uint32_t)(uintptr_t)(self), in_eax, in_edx, &pnx_callee_eax), 0u);
+    t2 = (YmScheduler_fn_1003fd70((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((self->field_0x36) == 0u)
     {
         x0 = d1;

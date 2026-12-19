@@ -3,7 +3,7 @@
 #include "D3DX_png_destroy_info_struct_102f2189.h"
 #include "D3DX_png_destroy_struct_102f762a.h"
 
-void D3DX_png_destroy_info_struct(uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void D3DX_png_destroy_info_struct(uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,8 +35,8 @@ uint32_t eax;
             while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t1 = D3DX_png_destroy_struct(edx, machine_eax, ecx, edx);
-            t2 = machine_edx;
+            t1 = D3DX_png_destroy_struct(edx, (*out_eax), ecx, edx);
+            t2 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(0u));
             eax = t1;
             edx = t2;

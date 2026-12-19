@@ -3,7 +3,7 @@
 #include "ZoneMap_FindPrevious_10188970.h"
 #include "ZoneMap_GetCurrent_10188900.h"
 
-uint32_t ZoneMap_FindPrevious(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
+uint32_t ZoneMap_FindPrevious(unsigned char *self, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -16,7 +16,7 @@ uint32_t eax;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (ZoneMap_GetCurrent(&pnx_callee_eax), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (t1 == 0u) goto L_1018898b;
     eax = t1;
     edx = t2;

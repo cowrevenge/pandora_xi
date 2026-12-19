@@ -4,7 +4,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void OnMoveSubA_vector_deleting_dtor_body(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void OnMoveSubA_vector_deleting_dtor_body(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,8 +12,8 @@ void OnMoveSubA_vector_deleting_dtor_body(uint32_t param_1, uint32_t param_2, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((param_2 & 2) == 0) {
-        (YmResource_dtor(XI_CAST(unsigned char *, in_ecx), in_edx, in_edx, &pnx_callee_edx), 0u);
-        (CMoTask_Destructor(in_ecx, in_eax, in_edx), 0u);
+        (YmResource_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_edx), &pnx_callee_edx), 0u);
+        (CMoTask_Destructor((*out_ecx), (*out_eax), (*out_edx)), 0u);
         if ((param_2 & 1) != 0) {
           ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(param_1);
         }
@@ -22,8 +22,8 @@ void OnMoveSubA_vector_deleting_dtor_body(uint32_t param_1, uint32_t param_2, ui
       iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (-4));
       if (-1 < iVar1 + -1) {
         do {
-          (YmResource_dtor(XI_CAST(unsigned char *, in_ecx), in_edx, in_edx, &pnx_callee_edx), 0u);
-          (CMoTask_Destructor(in_ecx, in_eax, in_edx), 0u);
+          (YmResource_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_edx), &pnx_callee_edx), 0u);
+          (CMoTask_Destructor((*out_ecx), (*out_eax), (*out_edx)), 0u);
           iVar1 = iVar1 + -1;
         } while (iVar1 != 0);
       }

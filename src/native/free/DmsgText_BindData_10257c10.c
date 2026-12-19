@@ -3,7 +3,7 @@
 #include "DmsgText_BindData_10257c10.h"
 #include "DmsgText_InvertBytes_10257300.h"
 
-void DmsgText_BindData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi)
+void DmsgText_BindData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];

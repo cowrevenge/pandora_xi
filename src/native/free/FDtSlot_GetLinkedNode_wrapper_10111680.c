@@ -4,7 +4,7 @@
 #include "FDtHist_wraps_LinkedText_shared_step_101115b0.h"
 #include "FDtSubSlot_fn_10110b10_10110b10.h"
 
-uint32_t FDtSlot_GetLinkedNode_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FDtSlot_GetLinkedNode_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -20,7 +20,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = (uint32_t)(uintptr_t)((FDtHist_wraps_LinkedText_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -31,7 +31,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t3 = (FDtSubSlot_fn_10110b10(XI_CAST(uint32_t *, eax), &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return t3;
 L_1011169c: ;

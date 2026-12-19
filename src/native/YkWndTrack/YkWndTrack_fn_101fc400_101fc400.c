@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndTrack_fn_101fc400_101fc400.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWndMap3_OnKeyDown_step_DisableMarkEdit_101f8b20.h"
 #include "YkWndMapList_EnableEdit_101fbd90.h"
+#include "YkWndMapMain_AddMark_iiff_101f8da0.h"
 #include "YkWndMapMain_ShowMark_101f8de0.h"
 
-void YkWndTrack_fn_101fc400(struct YkWndTrack *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndTrack_fn_101fc400(struct YkWndTrack *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,11 +65,11 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = (uint32_t)(int16_t)arg2 - 3u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YkWndMapList_EnableEdit(XI_CAST(unsigned char *, eax), eax, 0u, edx, 0u, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    t1 = (YkWndMapList_EnableEdit(XI_CAST(unsigned char *, eax), eax, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
     return;
 L_101fc452: ;
@@ -79,11 +82,11 @@ L_101fc452: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x101f8b20u)();
-    t6 = machine_edx;
+    t5 = (YkWndMap3_OnKeyDown_step_DisableMarkEdit(XI_CAST(unsigned char *, ecx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 L_101fc471: ;
@@ -91,11 +94,11 @@ L_101fc471: ;
     *out_eax = t9;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101f8da0u)(0u, t9);
-    t11 = machine_edx;
+    t10 = (YkWndMapMain_AddMark_iiff(ecx, 0u, t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     *out_edx = t11;
-    t12 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, &pnx_callee_edx), 0u);
-    t13 = machine_edx;
+    t12 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (*out_edx);
     *out_edx = t13;
     return;
 L_101fc48f: ;
@@ -110,7 +113,7 @@ L_101fc48f: ;
         *out_edx = t14;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t15 = (YkWndMapMain_ShowMark(XI_CAST(unsigned char *, ecx), 0u, t14), 0u);
-        t16 = machine_edx;
+        t16 = (*out_edx);
         eax = t15;
         edx = t16;
     }
@@ -118,8 +121,8 @@ L_101fc4a0: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, &pnx_callee_edx), 0u);
-    t18 = machine_edx;
+    t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (*out_edx);
     eax = t17;
     edx = t18;
 L_101fc4af: ;

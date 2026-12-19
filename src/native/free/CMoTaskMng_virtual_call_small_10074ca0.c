@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoTaskMng_virtual_call_small_10074ca0.h"
 
-uint32_t CMoTaskMng_virtual_call_small(unsigned char *self, uint32_t entry_eax, uint32_t entry_edx, uint32_t entry_esi, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoTaskMng_virtual_call_small(unsigned char *self, uint32_t entry_eax, uint32_t entry_edx, uint32_t entry_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
 uint32_t node = xi_ld32(self + (3408));
 
@@ -31,6 +31,6 @@ uint32_t node = xi_ld32(self + (3408));
     }
 
     *out_esi = entry_esi;
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

@@ -3,9 +3,8 @@
 #include "rand_wrapper_10234f90.h"
 #include "rand_103149e0.h"
 
-void rand_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx)
+void rand_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -16,12 +15,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10234fb2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10234fb2;
-    case 0x10234fbcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10234fbc;
+    case 0x10234fb2u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_10234fb2;
+    case 0x10234fbcu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_10234fbc;
     default: break;
     }
 E_10234f90:
-    t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, &pnx_callee_edx));
+    t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = xi_divs(t1, xi_ld32(XI_PTR(unsigned char *, 0x10386c70u + arg2 * 4u)));
     t3 = xi_mods(t1, xi_ld32(XI_PTR(unsigned char *, 0x10386c70u + arg2 * 4u)));
     eax = t3 * 3u;

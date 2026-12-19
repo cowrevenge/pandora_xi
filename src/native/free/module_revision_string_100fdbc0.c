@@ -3,7 +3,7 @@
 #include "module_revision_string_100fdbc0.h"
 #include "fn_103128b2_103128b2.h"
 
-uint32_t module_revision_string(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t module_revision_string(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +39,7 @@ L_100fdbdc: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = (fn_103128b2(ecx), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return eax;

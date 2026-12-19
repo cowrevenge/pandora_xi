@@ -4,7 +4,7 @@
 #include "CTkTrade_ClearAllStatus_10151140.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t CTkTrade_ctor(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CTkTrade_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,7 +20,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st16(self + (14), (uint16_t)(0xffffu));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st8(self + (12), (uint8_t)(1u));
@@ -31,8 +31,8 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x10335060u));
     *out_edx = t2;
     (CTkTrade_ClearAllStatus((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st32(self + (40), (uint32_t)(0u));
     xi_st32(self + (116), (uint32_t)(0u));
     xi_st32(self + (120), (uint32_t)(0u));

@@ -6,14 +6,11 @@
 #include "YkWndMapMain_Open_101f9a50.h"
 #include "Yk_FindEntryIndex_101f7430.h"
 
-uint32_t YkWindows_MapEntryForTargetOrArea(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWindows_MapEntryForTargetOrArea(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -56,8 +53,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t3 = machine_edx;
+    t2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -79,9 +76,9 @@ uint32_t eax;
     *out_eax = t10;
     *out_edx = t6;
     t11 = (XI_GLOBAL(uint32_t, 0x10631f24u));
-    t12 = CheckFloorNumber(XI_CAST(unsigned char *, t11), t6, t8, t10, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t12 = CheckFloorNumber(XI_CAST(unsigned char *, t11), t6, t8, t10, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     eax = t12;
     ecx = t13;
     edx = t14;
@@ -102,7 +99,7 @@ L_101f7a63: ;
     *out_edi = arg2;
     *out_eax = t16;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t17 = (YkWndMapMain_Open(0u, XI_CAST(unsigned char *, ebx), arg2, esi, arg1, arg4, 0u, t16, 1u, edx, esi, in_zf, in_edi, edx, esi, esi, arg4, 0u, t16, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t17 = (YkWndMapMain_Open(0u, XI_CAST(unsigned char *, ebx), arg2, esi, arg1, arg4, 0u, t16, 1u, in_zf, in_edi, esi, esi, arg4, 0u, t16, 1u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return (t17 & 0xffffff00u) | 1u;

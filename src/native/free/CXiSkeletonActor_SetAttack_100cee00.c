@@ -10,7 +10,6 @@ uint32_t CXiSkeletonActor_SetAttack(unsigned char *self, uint32_t arg4, uint32_t
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,8 +35,8 @@ uint32_t t1;
     arg_0xa = (uint32_t)(0u);
     arg_0x8 = (uint32_t)(0x14u);
     *out_edx = arg4;
-    t3 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t2), arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 0u, 1u, 0u, in_af, in_cf, in_df, in_eax, in_ebp, in_ebx, t2, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t4 = in_edx;
+    t3 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t2), arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 0u, 1u, 0u, in_af, in_cf, in_df, in_eax, in_ebp, in_ebx, t2, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_edx);
     *out_edx = t4;
     return t3;
     return 0u;

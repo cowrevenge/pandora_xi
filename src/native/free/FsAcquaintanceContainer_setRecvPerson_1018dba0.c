@@ -57,7 +57,7 @@ E_1018dba0:
     {
         edi = (uint32_t)(int8_t)xi_ld8(self + (414));
 E_1018dbb6:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x11eu);
         ebp = 0u;
@@ -164,7 +164,7 @@ E_1018dc41:
     }
 E_1018dc47:
     eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1018dc57: ;
 E_1018dc57:
     t3 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));

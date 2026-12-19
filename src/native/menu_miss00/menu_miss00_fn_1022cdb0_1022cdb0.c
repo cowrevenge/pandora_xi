@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_miss00_fn_1022cdb0_1022cdb0.h"
 
-void menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct menu_miss00 *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct menu_miss00 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +25,7 @@ uint32_t edx;
     switch (pnx_entry)
     {
     case 0x1022ce42u: in_esi = machine_esi; in_edi = machine_edi; goto E_1022ce42;
-    case 0x1022ce46u: edx = machine_edx; in_esi = machine_esi; in_edi = machine_edi; goto E_1022ce46;
+    case 0x1022ce46u: edx = (*out_edx); in_esi = machine_esi; in_edi = machine_edi; goto E_1022ce46;
     default: break;
     }
 E_1022cdb0:
@@ -37,8 +37,8 @@ E_1022cdb0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-56)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x4au);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0xecu));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(9u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t1));
@@ -48,8 +48,8 @@ E_1022cdb0:
     *out_edx = t3;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-64)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0xecu);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0x4bu));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(9u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t4));
@@ -59,8 +59,8 @@ E_1022cdb0:
     *out_edx = t6;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-72)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x4bu);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x4cu));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(9u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t7));
@@ -89,7 +89,7 @@ E_1022ce46:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-40)));
     t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10220d90u)(edx, arg1, arg2, 2u, xi_ld32(pnx_sp0 + (-48)), 0xau);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t12;

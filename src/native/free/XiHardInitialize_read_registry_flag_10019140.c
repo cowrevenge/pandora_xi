@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiHardInitialize_read_registry_flag_10019140.h"
 
-void XiHardInitialize_read_registry_flag(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void XiHardInitialize_read_registry_flag(uint32_t pnx_entry, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,16 +16,16 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1001915au: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1001915a;
-    case 0x1001915eu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1001915e;
-    case 0x10019169u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10019169;
-    case 0x1001916eu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1001916e;
-    case 0x10019176u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10019176;
-    case 0x1001917bu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1001917b;
-    case 0x1001918cu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1001918c;
-    case 0x10019190u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10019190;
-    case 0x10019192u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_10019192;
-    case 0x1001919eu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1001919e;
+    case 0x1001915au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1001915a;
+    case 0x1001915eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1001915e;
+    case 0x10019169u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10019169;
+    case 0x1001916eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1001916e;
+    case 0x10019176u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10019176;
+    case 0x1001917bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1001917b;
+    case 0x1001918cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1001918c;
+    case 0x10019190u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10019190;
+    case 0x10019192u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10019192;
+    case 0x1001919eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1001919e;
     default: break;
     }
 E_10019140:

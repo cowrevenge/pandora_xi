@@ -3,7 +3,7 @@
 #include "atrac3_enc_destroy_102c9dd0.h"
 #include "fn_10312eed_10312eed.h"
 
-void atrac3_enc_destroy(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void atrac3_enc_destroy(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,9 +15,9 @@ void atrac3_enc_destroy(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx, uint
     iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (0));
       if (iVar1 != 0) {
         if (xi_ld32(XI_PTR(unsigned char *, iVar1) + (36)) != 0) {
-          (fn_10312eed(XI_CAST(unsigned char *, in_ecx), xi_ld32(XI_PTR(unsigned char *, iVar1) + (36)), param_1, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, iVar1) + (36)), param_1, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
-        (fn_10312eed(XI_CAST(unsigned char *, in_ecx), iVar1, param_1, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_1, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */

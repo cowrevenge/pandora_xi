@@ -4,7 +4,7 @@
 #include "CXiTimer_CXiTimer_ctor_10019210.h"
 #include "CXiTimer_CXiTimer_start_high_resolution_10019300.h"
 
-uint32_t CXiTimer_do_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiTimer_do_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -26,10 +26,10 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1001928bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001928b;
-    case 0x1001929cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_1001929c;
-    case 0x100192c2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_100192c2;
-    case 0x100192c9u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); goto E_100192c9;
+    case 0x1001928bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001928b;
+    case 0x1001929cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_1001929c;
+    case 0x100192c2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_100192c2;
+    case 0x100192c9u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_100192c9;
     default: break;
     }
 E_10019280:
@@ -37,8 +37,8 @@ E_10019280:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-12)));
     (CXiTimer_CXiTimer_ctor((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     ecx = t1;
     edx = t2;
 E_1001928b:
@@ -60,13 +60,13 @@ E_1001929c:
     *out_edx = t4;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291acu)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u));   /* kernel32.dll!QueryPerformanceCounter */
-    t6 = machine_edx;
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_100192c2:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     (CXiTimer_CXiTimer_start_high_resolution(0u, (struct CXiTimer *)(uintptr_t)(uintptr_t)(self), in_ebx, in_edi, in_esi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     edx = t7;
 E_100192c9:
     *out_esi = xi_ld32(pnx_sp0 + (-12));

@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cmbhwin_fn_101e2e50_101e2e50.h"
 
-void menu_cmbhwin_fn_101e2e50(uint32_t in_eax, uint32_t *out_eax)
+void menu_cmbhwin_fn_101e2e50(uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((in_eax & 0xffff0000u) | ((uint32_t)(3) & 0xffffu)); return;
+    *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)(3) & 0xffffu)); return;
 /* COW_LIFTED END */
 }

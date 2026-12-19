@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqgxContext_do_M4fInverse(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx);
+void SqgxContext_do_M4fInverse(uint32_t arg1, uint32_t *out_edx);

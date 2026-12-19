@@ -3,7 +3,7 @@
 #include "gcPMsgDebug_forward_helper_inner_step_10065e80.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uint32_t gcPMsgDebug_forward_helper_inner_step(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t gcPMsgDebug_forward_helper_inner_step(unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -21,7 +21,7 @@ uint32_t ebp;
     t1 = xi_ld32(self + (4));
     *out_eax = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = Allocator_Generic(t1, in_eax, in_edx, &pnx_callee_edx);
+    t2 = Allocator_Generic(t1, (*out_eax), in_edx, &pnx_callee_edx);
     ebx = xi_ld32(self + (4));
     ebp = t2;
     loc_4 = t2;

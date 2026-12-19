@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t sqxfXformTD_logic_small(uint32_t param_1, uint32_t param_2, uint32_t edx, uint32_t in_edx, uint32_t *out_edx);
+uint32_t sqxfXformTD_logic_small(uint32_t param_1, uint32_t param_2, uint32_t edx, uint32_t *out_edx);

@@ -8,7 +8,7 @@
 #include "sqmdModelFindTextureTag_10279e80.h"
 #include "sqmdModelFindUpdaterTag_10279f60.h"
 
-void SqmdModel_in_file_sqmdModel(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void SqmdModel_in_file_sqmdModel(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -21,29 +21,29 @@ void SqmdModel_in_file_sqmdModel(uint32_t param_1, uint32_t param_2, uint32_t pa
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (112)) == 0) {
-        sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
-        sq_debug_printf(272317904u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272316316u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(272317904u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(0); return;
       }
       switch(param_3) {
       case 0:
-        uVar1 = (sqmdModelFindTextureTag(param_1, param_2, param_1, in_ecx, in_edx, 0u, &pnx_callee_eax), 0u);
+        uVar1 = (sqmdModelFindTextureTag(param_1, param_2, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         *out_eax = (uint32_t)(uVar1); return;
       case 1:
-        uVar1 = sqmdModelFindShaderTag(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        uVar1 = sqmdModelFindShaderTag(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(uVar1); return;
       case 2:
-        uVar1 = sqmdModelFindUpdaterTag(0u, XI_CAST(unsigned char *, 0u), in_ecx, param_1, param_2, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        uVar1 = sqmdModelFindUpdaterTag(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, param_2, in_edi, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(uVar1); return;
       case 3:
-        uVar1 = sqmdModelFindShapeTag(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        uVar1 = sqmdModelFindShapeTag(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(uVar1); return;
       case 4:
-        uVar1 = sqmdModelFindAuxTag(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        uVar1 = sqmdModelFindAuxTag(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(uVar1); return;
       default:
-        sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
-        sq_debug_printf(0x103b3db8u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272316316u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103b3db8u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *out_eax = (uint32_t)(0); return;
       }
 /* COW_LIFTED END */

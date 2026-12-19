@@ -3,7 +3,7 @@
 #include "CBaseRenderer_SendNotifyWindow_1025f700.h"
 #include "CBaseFilter_NotifyEvent_10261a00.h"
 
-void CBaseRenderer_SendNotifyWindow(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void CBaseRenderer_SendNotifyWindow(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[96];
@@ -30,7 +30,7 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), arg1, 0x1033e7e8u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
-    t2 = in_edx;
+    t2 = (*out_edx);
     if ((int32_t)t1 < 0)
     {
         eax = t1;
@@ -46,13 +46,13 @@ uint32_t eax;
         t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (12))))(t3, arg1, 0x19u, arg2, 0u);
-        t4 = in_ecx;
+        t4 = (*out_ecx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
         *out_eax = arg1;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))))(t4, arg1);
-        t7 = in_edx;
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
@@ -63,7 +63,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t8 = (uint32_t)(uintptr_t)(CBaseFilter_NotifyEvent((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x19u, arg2, 0u, &pnx_callee_eax));
-    t9 = in_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 }

@@ -4,7 +4,7 @@
 #include "CMoResource_FindInScope_10072430.h"
 #include "TexMgr_GetField8_1003aab0.h"
 
-uint32_t ParseZoneMeshData_step_FindInScope_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t ParseZoneMeshData_step_FindInScope_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[100];
@@ -31,7 +31,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
     t1 = (CMoResource_FindInScope(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))), arg2, 0x20u, 0u), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
         edx = t2;
@@ -52,7 +52,7 @@ L_1003ad6e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(esi + 0x31u, arg1, 0x10u, in_edi, in_esi);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (t3 != 0u)
     {
         edx = t4;
@@ -62,7 +62,7 @@ L_1003ad6e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t5 = (uint32_t)(uintptr_t)((TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t5) + (0)) == 0u)
     {
         edx = t6;

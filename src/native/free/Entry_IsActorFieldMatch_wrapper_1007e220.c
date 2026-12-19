@@ -3,13 +3,13 @@
 #include "Entry_IsActorFieldMatch_wrapper_1007e220.h"
 #include "CKaTarget_fn_10159e10_10159e10.h"
 
-void Entry_IsActorFieldMatch_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void Entry_IsActorFieldMatch_wrapper(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = CKaTarget_fn_10159e10(in_esi, in_eax);
+    cVar1 = CKaTarget_fn_10159e10(in_esi, (*out_eax));
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }

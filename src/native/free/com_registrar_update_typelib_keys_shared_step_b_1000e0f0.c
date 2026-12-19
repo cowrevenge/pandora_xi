@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "com_registrar_update_typelib_keys_shared_step_b_1000e0f0.h"
 
-uint32_t com_registrar_update_typelib_keys_shared_step_b(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t com_registrar_update_typelib_keys_shared_step_b(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -58,7 +58,7 @@ L_1000e118: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, eax);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t2));
     edx = t3;
     goto L_1000e0fc;
@@ -82,8 +82,8 @@ L_1000e133: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, edi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t4));
     if (xi_ld8(XI_PTR(unsigned char *, t4) + (0)) == 0u)
     {
@@ -99,8 +99,8 @@ L_1000e14e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, eax);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, t7) + (0)) != 0x27u)
     {
         edx = t9;
@@ -120,8 +120,8 @@ L_1000e15d: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, eax);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         xi_st32(self + (0), (uint32_t)(t10));
         eax = t10;
         ecx = t11;
@@ -193,8 +193,8 @@ L_1000e1da: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, edi);
-    t19 = in_ecx;
-    t20 = machine_edx;
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t18));
     if (edi >= t18)
     {

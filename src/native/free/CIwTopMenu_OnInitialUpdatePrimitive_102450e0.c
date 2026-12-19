@@ -3,7 +3,7 @@
 #include "CIwTopMenu_OnInitialUpdatePrimitive_102450e0.h"
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 
-void CIwTopMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CIwTopMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -24,8 +24,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102450f9u: eax = in_eax; edx = in_edx; goto E_102450f9;
-    case 0x10245118u: eax = in_eax; edx = in_edx; goto E_10245118;
+    case 0x102450f9u: eax = (*out_eax); edx = (*out_edx); goto E_102450f9;
+    case 0x10245118u: eax = (*out_eax); edx = (*out_edx); goto E_10245118;
     default: break;
     }
 E_102450e0:
@@ -36,7 +36,7 @@ E_102450e0:
     *out_eax = t1;
     *out_edx = t2;
     t3 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, xi_ld32(self + (8))), eax, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-    t4 = in_edx;
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_102450f9:
@@ -46,7 +46,7 @@ E_102450f9:
     t5 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (40))))((XI_GLOBAL(uint32_t, 0x10662d40u)), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
-    t7 = in_edx;
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
 E_10245118:

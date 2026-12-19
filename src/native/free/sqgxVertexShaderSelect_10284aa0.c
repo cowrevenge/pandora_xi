@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10284aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxVertexShaderSelect_10284aa0.h"
+#include "sqgxVertexShaderCreate_10284970.h"
 
-void sqgxVertexShaderSelect()
+void sqgxVertexShaderSelect(uint32_t in_ebp)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,7 +68,7 @@ L_10284af5: ;
     t2 = 0x103b4910u + esi * 4u;
     xi_st32(XI_PTR(unsigned char *, 0x103b5914u + esi * 8u), (uint32_t)(edx));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10284970u)(t2);
+    (sqgxVertexShaderCreate(0u, t2, eax, in_ebp, edi, esi, in_ebp, edi, esi, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t3 = (XI_GLOBAL(uint32_t, 0x109a2744u)) + 1u;
     XI_GLOBAL(uint32_t, 0x109a2744u) = (uint32_t)(t3);
 ;

@@ -5,7 +5,7 @@
 #include "CD3DXFile_dtor_102e72f2.h"
 #include "D3DXCreateCubeTextureFromFileInMemoryEx_102d5a5d.h"
 
-uint32_t D3DXCreateCubeTextureFromFileExW(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x28, uint32_t arg_0x2c, uint32_t arg_0x30, uint32_t arg_0x34, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DXCreateCubeTextureFromFileExW(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x28, uint32_t arg_0x2c, uint32_t arg_0x30, uint32_t arg_0x34, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,11 +41,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x102d5d13u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_102d5d13;
-    case 0x102d5d20u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_102d5d20;
-    case 0x102d5d24u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_102d5d24;
-    case 0x102d5d53u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_102d5d53;
-    case 0x102d5d5du: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_102d5d5d;
+    case 0x102d5d13u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_102d5d13;
+    case 0x102d5d20u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_102d5d20;
+    case 0x102d5d24u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_102d5d24;
+    case 0x102d5d53u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_102d5d53;
+    case 0x102d5d5du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_102d5d5d;
     default: break;
     }
 E_102d5d04:
@@ -55,7 +55,7 @@ E_102d5d04:
     xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-24)));
 
     t1 = (CD3DXFile_ctor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)))), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_102d5d13:
@@ -66,8 +66,8 @@ E_102d5d13:
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102e70d7u)(t3, 1u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
@@ -108,7 +108,7 @@ E_102d5d24:
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
         t21 = (D3DXCreateCubeTextureFromFileInMemoryEx(t20, t19, t18, t17, t16, t15, t14, t13, t12, t11, t10, t9, t8, t7, eax, ecx, edx), 0u);
-        t22 = machine_edx;
+        t22 = (*out_edx);
         eax = t21;
         edx = t22;
     }
@@ -116,7 +116,7 @@ E_102d5d53:
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
     (CD3DXFile_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), eax, edx), 0u);
-    t23 = machine_edx;
+    t23 = (*out_edx);
     edx = t23;
     esi = eax;
 E_102d5d5d:

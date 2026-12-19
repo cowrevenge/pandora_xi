@@ -3,9 +3,8 @@
 #include "chat_do_ClassifyChar_1018fd30.h"
 #include "Text_ClassifyChar_1018fa20.h"
 
-uint32_t chat_do_ClassifyChar(uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t chat_do_ClassifyChar(uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -55,9 +54,9 @@ L_1018fd4e: ;
     *out_ecx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = Text_ClassifyChar(t3, t2, edx, edx, &pnx_callee_edx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = Text_ClassifyChar(t3, t2, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 3u)
     {
         eax = t4;

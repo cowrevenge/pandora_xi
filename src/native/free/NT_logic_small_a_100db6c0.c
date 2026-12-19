@@ -3,7 +3,7 @@
 #include "NT_logic_small_a_100db6c0.h"
 #include "NT_global_state_small_b_100ef7a0.h"
 
-void NT_logic_small_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void NT_logic_small_a(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

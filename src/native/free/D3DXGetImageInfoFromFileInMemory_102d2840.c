@@ -5,7 +5,7 @@
 #include "CD3DXImage_ctor_102daff3.h"
 #include "CD3DXImage_dtor_102db00c.h"
 
-void D3DXGetImageInfoFromFileInMemory(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t *out_eax)
+void D3DXGetImageInfoFromFileInMemory(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -19,13 +19,13 @@ void D3DXGetImageInfoFromFileInMemory(uint32_t param_1, uint32_t param_2, uint32
     int iVar1;
     int iVar2;
     uint8_t local_58[84];
-    (CD3DXImage_ctor(XI_CAST(uint32_t *, in_ecx)), 0u);
-      iVar1 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, 0u), (uint32_t)(uintptr_t)(local_58), param_1, param_2, param_3, 0, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_zf, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    (CD3DXImage_ctor(XI_CAST(uint32_t *, (*out_ecx))), 0u);
+      iVar1 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, 0u), (uint32_t)(uintptr_t)(local_58), param_1, param_2, param_3, 0, (*out_eax), in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_fswx, in_zf, in_ebx, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       iVar2 = 0;
       if (iVar1 < 0) {
         iVar2 = iVar1;
       }
-      (CD3DXImage_dtor(XI_PTRP(unsigned char *, local_58), 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CD3DXImage_dtor(XI_PTRP(unsigned char *, local_58), 0u, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(iVar2); return;
 /* COW_LIFTED END */
 }

@@ -6,12 +6,11 @@
 #include "YkZipSubB_OnKeyDown_set_member_helper_10245050.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
-void YkZip_fn_10244ec0(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkZip_fn_10244ec0(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -45,10 +44,10 @@ L_10244ed3: ;
     *out_eax = (XI_GLOBAL(uint32_t, 0x10669080u));
     t2 = (XI_GLOBAL(uint32_t, 0x10669080u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, &pnx_callee_edx), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
-    t6 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t4, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t3 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
+    t6 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t4, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (XI_GLOBAL(uint32_t, 0x10669078u));
     xi_st32(XI_PTR(unsigned char *, t7) + (44), (uint32_t)(0x11u));
     *out_edx = t7;
@@ -67,11 +66,11 @@ L_10244f0e: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10388888u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10388888u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t9 = machine_edx;
+    t8 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10388888u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10388888u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = (*out_edx);
     *out_edx = t9;
     t10 = (YkZipSubB_OnKeyDown_set_member_helper(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10669088u))), esi), 0u);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     eax = t10;
     edx = t11;
 L_10244f2d: ;

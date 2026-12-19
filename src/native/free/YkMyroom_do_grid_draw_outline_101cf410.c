@@ -3,7 +3,7 @@
 #include "YkMyroom_do_grid_draw_outline_101cf410.h"
 #include "grid_draw_outline_10177b40.h"
 
-void YkMyroom_do_grid_draw_outline(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void YkMyroom_do_grid_draw_outline(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -55,8 +55,8 @@ double d1;
     xi_stf32(pnx_sp0 + (-24), (float)((float)d9));
     *out_edx = arg3 >> 8u;
     xi_st32(pnx_sp0 + (-108), xi_ld32(pnx_sp0 + (-16)));
-    (grid_draw_outline((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), arg3, arg3 >> 8u, arg3 >> 0x10u, arg3 >> 0x18u, 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
-    t10 = in_edx;
+    (grid_draw_outline((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), arg3, arg3 >> 8u, arg3 >> 0x10u, arg3 >> 0x18u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
+    t10 = (*out_edx);
     *out_edx = t10;
     return;
 }

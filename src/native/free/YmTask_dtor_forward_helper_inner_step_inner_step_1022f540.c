@@ -3,7 +3,7 @@
 #include "YmTask_dtor_forward_helper_inner_step_inner_step_1022f540.h"
 #include "MenuPanels_do_file_request_list_cancel_and_free_1022ee90.h"
 
-void YmTask_dtor_forward_helper_inner_step_inner_step(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmTask_dtor_forward_helper_inner_step_inner_step(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +39,7 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 1u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10668ed8u) = (uint32_t)(0u);
 ;
         eax = t2;
@@ -53,7 +53,7 @@ uint32_t eax;
         t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (0))))(ecx, 1u);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10668ed4u) = (uint32_t)(0u);
 ;
         eax = t5;
@@ -67,7 +67,7 @@ uint32_t eax;
         t7 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))))(ecx, 1u);
-        t9 = machine_edx;
+        t9 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10668eccu) = (uint32_t)(0u);
 ;
         eax = t8;
@@ -81,7 +81,7 @@ uint32_t eax;
         t10 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (0))))(ecx, 1u);
-        t12 = machine_edx;
+        t12 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10668ed0u) = (uint32_t)(0u);
 ;
         eax = t11;
@@ -93,7 +93,7 @@ L_1022f5a0: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t13 = (MenuPanels_do_file_request_list_cancel_and_free(XI_CAST(unsigned char *, esi)), 0u);
-    t14 = machine_edx;
+    t14 = (*out_edx);
     if ((int32_t)(esi + 0x94u) < (int32_t)0x106689dcu)
     {
         eax = t13;

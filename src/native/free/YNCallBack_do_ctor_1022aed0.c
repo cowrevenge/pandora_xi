@@ -7,12 +7,10 @@
 #include "KaBuffEntry_dtor_10233240.h"
 #include "TargetMenu_GetEntryOrEmpty_10154550.h"
 
-void YNCallBack_do_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YNCallBack_do_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -31,11 +29,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1022aedcu: self = XI_CAST(unsigned char *, in_ecx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aedc;
-    case 0x1022aee1u: self = XI_CAST(unsigned char *, in_ecx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aee1;
-    case 0x1022aeebu: eax = in_eax; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aeeb;
-    case 0x1022aef1u: eax = in_eax; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aef1;
-    case 0x1022af2bu: eax = in_eax; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022af2b;
+    case 0x1022aedcu: self = XI_CAST(unsigned char *, (*out_ecx)); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aedc;
+    case 0x1022aee1u: self = XI_CAST(unsigned char *, (*out_ecx)); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aee1;
+    case 0x1022aeebu: eax = (*out_eax); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aeeb;
+    case 0x1022aef1u: eax = (*out_eax); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022aef1;
+    case 0x1022af2bu: eax = (*out_eax); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1022af2b;
     default: break;
     }
 E_1022aed0:
@@ -59,24 +57,24 @@ E_1022aef1:
                     *out_eax = arg1;
                     *out_edx = arg3;
                     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-24)));
-                    t1 = (KaBuffEntry_ctor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), arg1, arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u, &pnx_callee_eax), 0u);
-                    t2 = in_ecx;
-                    t3 = in_edx;
+                    t1 = (KaBuffEntry_ctor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), arg1, arg3, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t2 = (*out_ecx);
+                    t3 = (*out_edx);
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
-                    t4 = (CTkSocial_fn_10153ff0(t1, t2, t3, &pnx_callee_eax), 0u);
-                    t5 = in_edx;
+                    t4 = (CTkSocial_fn_10153ff0(t1, t2, t3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                    t5 = (*out_edx);
                     *out_edx = t5;
                     t6 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t4), xi_ld32(pnx_sp0 + (-28)), eax, t4, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
-                    t7 = in_edx;
+                    t7 = (*out_edx);
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(t6 + 1u));
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
                     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x12u));
                     *out_eax = t6 + 1u;
                     *out_edx = t7;
-                    t8 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), 0x12u, 0u, 0u, t6 + 1u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-                    t9 = in_edx;
-                    (KaBuffEntry_dtor(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u), 0u);
+                    t8 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), 0x12u, 0u, 0u, t6 + 1u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t9 = (*out_edx);
+                    (KaBuffEntry_dtor(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 }
             }
         }

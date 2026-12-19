@@ -4,7 +4,7 @@
 #include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -18,12 +18,12 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t in_eax, uint32_t 
     iVar4 = 0;
       iVar3 = 0;
       do {
-        uVar1 = menu_mp_fn_10141c20(iVar3, in_eax, &pnx_callee_eax);
+        uVar1 = menu_mp_fn_10141c20(iVar3, (*out_eax), &pnx_callee_eax);
         if ((uVar1 == 0) || (uVar1 == 0xffff)) {
           iVar2 = 0;
         }
         else {
-          iVar2 = YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, in_edx, in_edx, &pnx_callee_edx);
+          iVar2 = YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), &pnx_callee_edx);
         }
         iVar4 = iVar4 + iVar2;
         iVar3 = iVar3 + 1;

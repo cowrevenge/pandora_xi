@@ -4,7 +4,7 @@
 #include "FsMacroContainer_FsMacroContainer_reload_user_data_101a26c0.h"
 #include "TextInputFiles_SplitIndexBy20_101a2870.h"
 
-void FsMacroContainer_Destroy(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void FsMacroContainer_Destroy(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -19,7 +19,7 @@ void FsMacroContainer_Destroy(uint32_t param_1, uint32_t param_2, uint32_t in_ea
       if ((-1 < iVar1) && (iVar1 < 800)) {
         iVar2 = iVar1 / 2;
       }
-      (FsMacroContainer_FsMacroContainer_reload_user_data(XI_CAST(struct FsMacroContainer *, param_2), iVar2, 0x103d3c84u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (FsMacroContainer_FsMacroContainer_reload_user_data(XI_CAST(struct FsMacroContainer *, param_2), iVar2, 0x103d3c84u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_102a3da0_102a3da0.h"
 
-uint32_t fn_102a3da0(uint32_t param1, uint32_t param2, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fn_102a3da0(uint32_t param1, uint32_t param2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t ecx;
     uint32_t edx;
@@ -16,6 +16,6 @@ uint32_t ecx;
 
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103156f3u)(edx, ecx, 4u, param2);
 
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

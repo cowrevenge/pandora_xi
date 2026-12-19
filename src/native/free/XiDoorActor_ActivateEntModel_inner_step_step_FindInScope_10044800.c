@@ -3,7 +3,7 @@
 #include "XiDoorActor_ActivateEntModel_inner_step_step_FindInScope_10044800.h"
 #include "CMoResource_FindInScope_10072430.h"
 
-uint32_t XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(uint32_t arg1, uint32_t arg3, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);

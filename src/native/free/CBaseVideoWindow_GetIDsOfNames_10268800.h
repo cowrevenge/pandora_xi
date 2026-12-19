@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CBaseVideoWindow_GetIDsOfNames(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t p4, uint32_t p5, uint32_t p6, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t CBaseVideoWindow_GetIDsOfNames(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t p4, uint32_t p5, uint32_t p6, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx);

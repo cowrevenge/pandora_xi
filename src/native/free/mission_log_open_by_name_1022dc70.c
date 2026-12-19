@@ -3,7 +3,7 @@
 #include "mission_log_open_by_name_1022dc70.h"
 #include "menu_miss00_fn_1022dad0_1022dad0.h"
 
-void mission_log_open_by_name(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void mission_log_open_by_name(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,8 +30,8 @@ L_1022dc7c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t2 = menu_miss00_fn_1022dad0(t1);
-    t3 = in_ecx;
-    t4 = in_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
         ecx = t3;

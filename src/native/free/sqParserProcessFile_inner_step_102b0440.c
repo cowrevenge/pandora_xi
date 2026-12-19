@@ -3,7 +3,7 @@
 #include "sqParserProcessFile_inner_step_102b0440.h"
 #include "sqParserProcessFile_shared_step_102b05e0.h"
 
-uint32_t sqParserProcessFile_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqParserProcessFile_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[340];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,7 +34,7 @@ L_102b0453: ;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)) - arg1;
     xi_st32(pnx_sp0 + (-272), xi_ld32(pnx_sp0 + (-248)));
     t2 = sqParserProcessFile_shared_step(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;

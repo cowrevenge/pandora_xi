@@ -7,7 +7,7 @@
 #include "XiDancerActor_XiDancerActor_ctor_alt_100ab6c0.h"
 #include "XiSkeletonActor_XiSkeletonActor_Create_100d4330.h"
 
-void XiDancerActor_fn_100ab1b0(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void XiDancerActor_fn_100ab1b0(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -21,19 +21,19 @@ void XiDancerActor_fn_100ab1b0(uint32_t param_1, uint32_t param_2, uint32_t para
     uint32_t this_00;
     uint32_t uVar2;
     int iVar3;
-    (XiDancerActor_XiDancerActor_ctor_alt(param_1, in_eax, in_edx, &pnx_callee_eax), 0u);
+    (XiDancerActor_XiDancerActor_ctor_alt(param_1, &pnx_callee_eax, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032e890u));
       iVar3 = 0x3ff;
       iVar1 = (XI_GLOBAL(uint32_t, 0x10481aecu));
       while ((iVar1 != 0 && (iVar3 = iVar3 + -1, iVar3 != 0))) {
         iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar3)));
       }
-      this_00 = (uint32_t)Mem_AllocDefault(684u, in_edx, in_edx, &pnx_callee_edx);
+      this_00 = (uint32_t)Mem_AllocDefault(684u, (*out_edx), (*out_edx), &pnx_callee_edx);
       if (this_00 == (uint32_t)0x0) {
         uVar2 = 0;
       }
       else {
-        uVar2 = (XiActor_CXiActor_Construct(this_00, in_eax, in_edx, &pnx_callee_eax), 0u);
+        uVar2 = (XiActor_CXiActor_Construct(this_00, (*out_eax), (*out_edx), &pnx_callee_eax), 0u);
       }
       xi_st32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar3)), (uint32_t)(uVar2));
       (XiDancerActor_CXiDancerActor_InitBind(XI_CAST(struct XiDancerActor *, param_1), param_2, param_3, param_4, iVar3, &pnx_callee_edx), 0u);
@@ -46,7 +46,7 @@ void XiDancerActor_fn_100ab1b0(uint32_t param_1, uint32_t param_2, uint32_t para
         xi_st16(XI_PTR(unsigned char *, iVar1) + (244), (uint16_t)(0));
         xi_st32(XI_PTR(unsigned char *, iVar1) + (288), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (288)) & 0xfffffffe));
       }
-      XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

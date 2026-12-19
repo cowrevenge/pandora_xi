@@ -3,10 +3,9 @@
 #include "Sjis_IsCodeInSet_1011db40.h"
 #include "sjis_read_char_1011daa0.h"
 
-uint32_t Sjis_IsCodeInSet(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Sjis_IsCodeInSet(uint32_t pnx_entry, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -19,18 +18,18 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1011db4fu: eax = in_eax; edx = machine_edx; goto E_1011db4f;
-    case 0x1011db5du: eax = in_eax; edx = machine_edx; goto E_1011db5d;
-    case 0x1011db63u: eax = in_eax; edx = machine_edx; goto E_1011db63;
-    case 0x1011db69u: eax = in_eax; edx = machine_edx; goto E_1011db69;
-    case 0x1011db6fu: eax = in_eax; edx = machine_edx; goto E_1011db6f;
-    case 0x1011db75u: eax = in_eax; edx = machine_edx; goto E_1011db75;
-    case 0x1011db7bu: eax = in_eax; edx = machine_edx; goto E_1011db7b;
-    case 0x1011db81u: eax = in_eax; edx = machine_edx; goto E_1011db81;
-    case 0x1011db87u: eax = in_eax; edx = machine_edx; goto E_1011db87;
-    case 0x1011db8du: eax = in_eax; edx = machine_edx; goto E_1011db8d;
-    case 0x1011db93u: eax = in_eax; edx = machine_edx; goto E_1011db93;
-    case 0x1011db96u: eax = in_eax; edx = machine_edx; goto E_1011db96;
+    case 0x1011db4fu: eax = (*out_eax); edx = (*out_edx); goto E_1011db4f;
+    case 0x1011db5du: eax = (*out_eax); edx = (*out_edx); goto E_1011db5d;
+    case 0x1011db63u: eax = (*out_eax); edx = (*out_edx); goto E_1011db63;
+    case 0x1011db69u: eax = (*out_eax); edx = (*out_edx); goto E_1011db69;
+    case 0x1011db6fu: eax = (*out_eax); edx = (*out_edx); goto E_1011db6f;
+    case 0x1011db75u: eax = (*out_eax); edx = (*out_edx); goto E_1011db75;
+    case 0x1011db7bu: eax = (*out_eax); edx = (*out_edx); goto E_1011db7b;
+    case 0x1011db81u: eax = (*out_eax); edx = (*out_edx); goto E_1011db81;
+    case 0x1011db87u: eax = (*out_eax); edx = (*out_edx); goto E_1011db87;
+    case 0x1011db8du: eax = (*out_eax); edx = (*out_edx); goto E_1011db8d;
+    case 0x1011db93u: eax = (*out_eax); edx = (*out_edx); goto E_1011db93;
+    case 0x1011db96u: eax = (*out_eax); edx = (*out_edx); goto E_1011db96;
     default: break;
     }
 E_1011db40:
@@ -40,8 +39,8 @@ E_1011db40:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (0)));
-    t2 = sjis_read_char(XI_CAST(unsigned char *, t1), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), t1, edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t3 = machine_edx;
+    t2 = sjis_read_char(XI_CAST(unsigned char *, t1), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), t1, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_1011db4f:

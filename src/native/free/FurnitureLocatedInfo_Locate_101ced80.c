@@ -11,10 +11,9 @@
 #include "YkFurniture_GetZSize_101ceb40.h"
 #include "YkFurniture_GetZ_101ceae0.h"
 
-uint32_t FurnitureLocatedInfo_Locate(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t FurnitureLocatedInfo_Locate(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -69,8 +68,8 @@ uint32_t eax;
     t1 = arg_0x4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = (uint32_t)(uintptr_t)(FurnitureLocatedInfo_DispAvailableGrid((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, (uint32_t)(uintptr_t)(self), edi, edx, esi, edx, &pnx_callee_edx));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)(FurnitureLocatedInfo_DispAvailableGrid((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, edi, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         edx = t3;
@@ -83,8 +82,8 @@ L_101ceda1: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
     t4 = YkFurniture_CanHang(XI_CAST(unsigned char *, esi));
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         ecx = t5;
@@ -96,7 +95,7 @@ L_101ceda1: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t7 = (YkFurniture_GetX(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     t9 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
     xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1040u), (uint8_t)((uint8_t)t9));
     xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1041u), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (16))));
@@ -106,22 +105,22 @@ L_101cede6: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t10 = (YkFurniture_GetXSize(ecx, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     *out_edx = t11;
     t12 = (YkFurniture_GetX(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     *out_edx = t14;
     t15 = (YkFurniture_GetZSize(t13, &pnx_callee_eax), 0u);
-    t16 = machine_edx;
+    t16 = (*out_edx);
     *out_edx = t16;
     t17 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     *out_edx = t19;
     t20 = (YkFurniture_GetY(XI_CAST(uint32_t *, t18), &pnx_callee_eax), 0u);
-    t21 = in_ecx;
-    t22 = machine_edx;
+    t21 = (*out_ecx);
+    t22 = (*out_edx);
     if (t20 != 0u)
     {
         ecx = t21;
@@ -150,8 +149,8 @@ L_101cee32: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t24 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-    t25 = in_ecx;
-    t26 = machine_edx;
+    t25 = (*out_ecx);
+    t26 = (*out_edx);
     if ((int32_t)t24 >= (int32_t)ebx)
     {
         eax = t24;
@@ -171,8 +170,8 @@ L_101cee45: ;
         t27 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         t28 = YkFurniture_CanBePut(XI_CAST(unsigned char *, esi));
-        t29 = in_ecx;
-        t30 = machine_edx;
+        t29 = (*out_ecx);
+        t30 = (*out_edx);
         if ((uint8_t)t28 == 0u)
         {
             eax = t28;
@@ -187,8 +186,8 @@ L_101cee45: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
             t31 = (FurnitureLocatedInfo_get_item_id(ecx, &pnx_callee_eax), 0u);
-            t32 = in_ecx;
-            t33 = machine_edx;
+            t32 = (*out_ecx);
+            t33 = (*out_edx);
             xi_st16(XI_PTR(unsigned char *, t33) + (2), (uint16_t)((uint16_t)t31));
             t34 = xi_ld8(XI_PTR(unsigned char *, t33) + (0));
             xi_st8(XI_PTR(unsigned char *, t33) + (0), (uint8_t)(t34 & 0xfeu));
@@ -230,7 +229,7 @@ L_101ceeab: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
         t36 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-        t37 = machine_edx;
+        t37 = (*out_edx);
         if ((int32_t)t36 >= (int32_t)ebx)
         {
             eax = t36;

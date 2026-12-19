@@ -1,11 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022cd40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_miss00_fn_1022cd40_1022cd40.h"
+#include "CTkTitle_ClearTitleString_10150d40.h"
 #include "CheckUse_i_shared_step_10101d00.h"
 #include "KaHelpMes_ClearHelpMes_102211b0.h"
 #include "menu_miss00_fn_1022c770_1022c770.h"
 
-void menu_miss00_fn_1022cd40(struct menu_miss00 *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_miss00_fn_1022cd40(struct menu_miss00 *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -35,9 +36,9 @@ uint32_t eax;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (menu_miss00_fn_1022c770(XI_PTRP(uint32_t *, self), 0xffffffffu, eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (menu_miss00_fn_1022c770(XI_PTRP(uint32_t *, self), 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (t1 == 0u)
         {
             eax = t1;
@@ -53,16 +54,16 @@ uint32_t eax;
             t6 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (10));
             *out_eax = t6;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t7 = (CheckUse_i_shared_step(t6, t5, t4, 0x10485a30u, t4), 0u);
+            t7 = (CheckUse_i_shared_step(t4, t6, t5, t4, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
             xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578474u))) + (32), (uint32_t)((uint16_t)t7));
             *out_eax = (uint16_t)t7;
             *out_edx = (XI_GLOBAL(uint32_t, 0x105781f8u));
             t8 = (XI_GLOBAL(uint32_t, 0x105781f8u));
             t9 = (KaHelpMes_ClearHelpMes(t8 + 0x20u, 2u, edx), 0u);
-            t10 = machine_edx;
+            t10 = (*out_edx);
             *out_edx = t10;
-            t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10150d40u)(2u);
-            t12 = machine_edx;
+            t11 = (CTkTitle_ClearTitleString((XI_GLOBAL(uint32_t, 0x1057847cu)), 2u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t12 = (*out_edx);
             self->field_0xbc = (uint8_t)(0u);
 ;
             eax = t11;

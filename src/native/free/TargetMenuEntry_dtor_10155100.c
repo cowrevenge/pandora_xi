@@ -5,8 +5,9 @@
 #include "Entry_ReleaseField4Zero_10155140.h"
 #include "forward_to_DmsgTextSubD_reset_member_indirect_stub_10154f30.h"
 
-void TargetMenuEntry_dtor(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void TargetMenuEntry_dtor(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,11 +18,11 @@ uint32_t t1;
     xi_st32(self + (0), (uint32_t)(0x1033515cu));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((Entry_ReleaseField4Zero((uint32_t)(uintptr_t)(self), 0u, 0u), 0u));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((Entry_ReleaseField4Zero((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((forward_to_DmsgTextSubD_reset_member_indirect_stub((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u), 0u));
-    t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)((forward_to_DmsgTextSubD_reset_member_indirect_stub((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t4;
     CTkMenuPrimitive_set_base_vtable((uint32_t *)(uintptr_t)(uintptr_t)(self)); return;

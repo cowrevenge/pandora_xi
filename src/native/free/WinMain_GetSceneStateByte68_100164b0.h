@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void WinMain_GetSceneStateByte68(uint32_t in_eax, uint32_t *out_eax);
+void WinMain_GetSceneStateByte68(uint32_t *out_eax);

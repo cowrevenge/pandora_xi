@@ -21,7 +21,7 @@ uint32_t eax;
 L_10151350: ;
     *out_eax = in_eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = gcItemTradeCancellSet(0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t1 = gcItemTradeCancellSet(0u, &pnx_callee_eax, &pnx_callee_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

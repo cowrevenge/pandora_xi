@@ -3,7 +3,7 @@
 #include "MenuPanels_reset_buff_list_102282c0.h"
 #include "MenuPanels_reset_buff_list_reset_member_helper_10228250.h"
 
-void MenuPanels_reset_buff_list(unsigned char *self, uint32_t in_ecx, uint32_t *out_edx)
+void MenuPanels_reset_buff_list(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -13,7 +13,7 @@ uint32_t eax;
     xi_st16(self + (632), (uint16_t)(0u));
     xi_st8(self + (634), (uint8_t)(1u));
     (MenuPanels_reset_buff_list_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     eax = 0u;
     ecx = t1;
     edx = t1 + 0x234u;

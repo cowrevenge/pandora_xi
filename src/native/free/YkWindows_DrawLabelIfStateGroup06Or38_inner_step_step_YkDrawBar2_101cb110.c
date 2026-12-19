@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb110.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2_101cb110.h"
+#include "YkDrawBar2_101caf00.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,14 +21,14 @@ uint32_t t1;
     uint32_t t6;
     *out_edx = in_edx;
     t1 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_ecx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t3 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
+    t4 = (*out_ecx);
     t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (392));
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (388));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101caf00u)(arg1, arg2, t6, t5, arg3, arg4, arg5, arg6, arg7, arg8);
+    (YkDrawBar2(arg1, arg2, t6, t5, arg3, arg4, arg5, arg6, arg7, arg8, 0u, t6, 0u, (*out_edx), arg4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

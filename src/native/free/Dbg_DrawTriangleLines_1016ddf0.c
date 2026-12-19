@@ -3,11 +3,10 @@
 #include "Dbg_DrawTriangleLines_1016ddf0.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-uint32_t Dbg_DrawTriangleLines(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Dbg_DrawTriangleLines(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -136,8 +135,8 @@ double d10;
 ;
     *out_eax = arg3;
     *out_edx = t18;
-    t21 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t15), 2u, 3u, 0x10621988u, 0x10u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t22 = in_edx;
+    t21 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t15), 2u, 3u, 0x10621988u, 0x10u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t22 = (*out_edx);
     *out_edx = t22;
     return t21;
     return 0u;

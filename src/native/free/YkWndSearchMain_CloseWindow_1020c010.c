@@ -3,7 +3,7 @@
 #include "YkWndSearchMain_CloseWindow_1020c010.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void YkWndSearchMain_CloseWindow(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndSearchMain_CloseWindow(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,9 +13,9 @@ void YkWndSearchMain_CloseWindow(uint32_t in_eax, uint32_t in_ecx, uint32_t in_e
     if ((XI_GLOBAL(uint32_t, 0x1057847cu)) != 0) {
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
       }
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272128552u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272128592u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272128572u, in_edx, 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272128552u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272128592u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272128572u, (*out_edx), 0u, &pnx_callee_edx), 0u);
       XI_GLOBAL(uint32_t, 0x106644d8u) = (uint32_t)(0);
 ;
       return;

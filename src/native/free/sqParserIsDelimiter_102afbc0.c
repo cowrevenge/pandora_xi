@@ -5,6 +5,7 @@
 
 uint32_t sqParserIsDelimiter(uint32_t arg1, uint32_t in_eax, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -14,7 +15,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x103bf638u)) != 1u) goto L_102afbe5;
     *out_eax = in_eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = fn_103129b8(XI_CAST(unsigned char *, 0u), 0x103bf63cu, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x103bf63cu);
+    t1 = fn_103129b8(XI_CAST(unsigned char *, 0u), 0x103bf63cu, 0u, 0u, 0u, 0u, 0u, 0u, 0x103bf63cu, &pnx_callee_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
     if (t1 != 0u)
     {

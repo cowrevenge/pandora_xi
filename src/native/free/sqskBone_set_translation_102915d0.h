@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqskBone_set_translation(uint32_t *sp0, uint32_t arg_0x4, uint32_t arg_0x8);
+void sqskBone_set_translation(uint32_t arg_0x4, uint32_t arg_0x8);

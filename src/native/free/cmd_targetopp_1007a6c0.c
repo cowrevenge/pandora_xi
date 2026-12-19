@@ -1,11 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007a6c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_targetopp_1007a6c0.h"
+#include "CTkInputCtrl_SetTarget_P10CTkXiActorc_10157b40.h"
 #include "CXiActor_FindNearestToTarget_Mode0_10083ec0.h"
 #include "YkMyroom_fn_101cbdf0_101cbdf0.h"
 
-uint32_t cmd_targetopp(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_targetopp(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,8 +27,8 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = YkMyroom_fn_101cbdf0(1u, in_eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t3;
@@ -35,8 +41,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t4 = (CXiActor_FindNearestToTarget_Mode0(0x10u, 0u, eax, ecx, edx), 0u);
-        t5 = machine_edx;
+        t4 = (CXiActor_FindNearestToTarget_Mode0(0x10u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
         {
             edx = t5;
@@ -49,8 +55,8 @@ uint32_t eax;
             if (eax != 0u)
             {
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10157b40u)(eax, 1u, 0u);
-                t6 = machine_edx;
+                CTkInputCtrl_SetTarget_P10CTkXiActorc(XI_CAST(unsigned char *, ecx), eax, 1u, 0u, 0u, ecx, 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t6 = (*out_edx);
                 edx = t6;
             }
         }

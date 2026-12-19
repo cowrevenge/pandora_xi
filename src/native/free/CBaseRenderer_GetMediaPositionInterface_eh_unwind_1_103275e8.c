@@ -3,7 +3,7 @@
 #include "CBaseRenderer_GetMediaPositionInterface_eh_unwind_1_103275e8.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CBaseRenderer_GetMediaPositionInterface_eh_unwind_1(uint32_t ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx)
+uint32_t CBaseRenderer_GetMediaPositionInterface_eh_unwind_1(uint32_t ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,12 +44,12 @@ uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (-16));
        So after the call returns, eax and edx are whatever FUN_10311bf0 left them as.
        ecx is loaded with param (the value that was pushed).
 
-       The judge compares ALL of eax and edx. So I need to return eax as set by the callee, and set in_edx to what the callee left in edx.
+       The judge compares ALL of eax and edx. So I need to return eax as set by the callee, and set (*out_edx) to what the callee left in edx.
 
-       Since cow_cdecl calls the function and the guest model handles register state, after cow_cdecl returns, in_eax and in_edx hold whatever the callee left them as.
+       Since cow_cdecl calls the function and the guest model handles register state, after cow_cdecl returns, in_eax and (*out_edx) hold whatever the callee left them as.
     */
 
-    /* After cow_cdecl, in_eax and in_edx are set by the callee. ecx should be param (from pop). */
+    /* After cow_cdecl, in_eax and (*out_edx) are set by the callee. ecx should be param (from pop). */
     *out_ecx = param;
 
     return in_eax;

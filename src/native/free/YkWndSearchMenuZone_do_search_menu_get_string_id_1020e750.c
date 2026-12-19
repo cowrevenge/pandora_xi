@@ -4,7 +4,7 @@
 #include "FFWCaSetQueryDefaultZone_101070f0.h"
 #include "search_menu_get_string_id_1020a3e0.h"
 
-uint32_t YkWndSearchMenuZone_do_search_menu_get_string_id(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndSearchMenuZone_do_search_menu_get_string_id(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -26,8 +26,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (search_menu_get_string_id(arg1, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         edi = 0u;
@@ -51,8 +51,8 @@ L_1020e76c: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
             t5 = FFWCaSetQueryDefaultZone(t4);
-            t6 = in_ecx;
-            t7 = machine_edx;
+            t6 = (*out_ecx);
+            t7 = (*out_edx);
             if ((t5 & 2u) == 0u)
             {
                 ecx = t6;

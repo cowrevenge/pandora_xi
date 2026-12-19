@@ -3,7 +3,7 @@
 #include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 #include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_inner_step_100e0740.h"
 
-void gcInitBlack_do_game_do_FindByNormalizedName_shared_step(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcInitBlack_do_game_do_FindByNormalizedName_shared_step(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -12,7 +12,7 @@ void gcInitBlack_do_game_do_FindByNormalizedName_shared_step(uint32_t *param_1, 
     short sVar2;
     sVar2 = gcInitBlack_do_game_do_FindByNormalizedName_shared_step_inner_step();
       if (sVar2 < 0) {
-        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x1a6a4 + sVar2 * 0x1c);
       xi_st16(XI_PTR(unsigned char *, puVar1) + (4), (uint16_t)(0));
@@ -31,6 +31,6 @@ void gcInitBlack_do_game_do_FindByNormalizedName_shared_step(uint32_t *param_1, 
         xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x1a6a4 + (int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108194)) * 0x1c), (uint16_t)(sVar2));
       }
       xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108194), (uint16_t)(sVar2));
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

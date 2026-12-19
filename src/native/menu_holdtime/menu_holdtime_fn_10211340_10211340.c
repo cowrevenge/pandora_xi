@@ -5,7 +5,7 @@
 #include "YkWndYesno_answer_no_1012cad0.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 
-void menu_holdtime_fn_10211340(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_holdtime_fn_10211340(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -16,9 +16,9 @@ void menu_holdtime_fn_10211340(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, in_ecx), in_edx, 0u, in_edx, &pnx_callee_edx, &pnx_callee_esi);
+    cVar1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), (*out_edx), 0u, (*out_edx), &pnx_callee_edx, &pnx_callee_esi);
       if ((cVar1 != '\0') && ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578188u))) + (36)) != '\0')) {
-        (SetMusicTrackVolume_B(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SetMusicTrackVolume_B(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
     pnx_tail_1012cad0_10211340((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578188u)))));
     return;

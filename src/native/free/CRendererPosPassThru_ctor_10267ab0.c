@@ -3,7 +3,7 @@
 #include "CRendererPosPassThru_ctor_10267ab0.h"
 #include "CPosPassThru_ctor_inner_10267150.h"
 
-uint32_t CRendererPosPassThru_ctor(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CRendererPosPassThru_ctor(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -13,8 +13,8 @@ uint32_t t1;
     uint32_t t2;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((CPosPassThru_ctor_inner((uint32_t)(uintptr_t)(self), arg1, arg2, XI_CAST(uint32_t *, arg3), arg4, 0u, &pnx_callee_eax), 0u));
-    t2 = in_edx;
+    t1 = (uint32_t)(uintptr_t)((CPosPassThru_ctor_inner((uint32_t)(uintptr_t)(self), arg1, arg2, XI_CAST(uint32_t *, arg3), arg4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329184u))))((uint32_t)(uintptr_t)(self + 0x1cu), (uint32_t)(uintptr_t)(self + 0x1cu));
     xi_st32(self + (72), (uint32_t)(1u));
     xi_st32(self + (56), (uint32_t)(0u));

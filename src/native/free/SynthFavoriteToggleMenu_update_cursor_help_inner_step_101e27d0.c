@@ -5,8 +5,9 @@
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_101e2700.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a_101e26b0.h"
 
-void SynthFavoriteToggleMenu_update_cursor_help_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void SynthFavoriteToggleMenu_update_cursor_help_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -53,7 +54,7 @@ L_101e27e7: ;
     xi_st16(pnx_sp0 + (-12), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (-132), xi_ld32(pnx_sp0 + (-124)));
     t1 = (uint32_t)(uintptr_t)(SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -62,8 +63,8 @@ L_101e27e7: ;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-        t3 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, ecx, edx), 0u);
-        t4 = in_edx;
+        t3 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         xi_st32(pnx_sp0 + (-128), (uint32_t)(arg1));
         (SynthFavoriteToggleMenu_update_cursor_help_inner_step_inner_step(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, 0u), 0u);
     }

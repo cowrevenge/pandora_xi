@@ -9,7 +9,7 @@ uint32_t eax;
     uint32_t edx;
 
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = arg1;
 L_103234b6: ;
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, edx) + (0)) < 65)

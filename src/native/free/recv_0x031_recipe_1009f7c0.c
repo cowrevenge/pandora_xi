@@ -4,7 +4,7 @@
 #include "RecvDebufPrint_1009f960.h"
 #include "recv_0x031_recipe_inner_step_1009f8e0.h"
 
-uint32_t recv_0x031_recipe(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x031_recipe(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -112,7 +112,7 @@ L_1009f874: ;
 ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     (recv_0x031_recipe_inner_step(arg3, t6), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     t8 = xi_ld16(XI_PTR(unsigned char *, arg3) + (14));
     XI_GLOBAL(uint32_t, 0x1048894cu) = (uint32_t)(t8);
 ;

@@ -5,11 +5,9 @@
 #include "gcItemLookNext_100eb570.h"
 #include "gcItemLookStart_100eb530.h"
 
-uint32_t CTkEquip_IsEquipmentNo(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkEquip_IsEquipmentNo(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -53,9 +51,9 @@ L_10131ff2: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-    t2 = gcItemLookStart(t1, eax, ecx, edx);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = gcItemLookStart(t1, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -78,9 +76,9 @@ L_10132003: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
     *out_ebx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t6 = (uint32_t)(uintptr_t)(CTkEquip_IsEquipment((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, esi, 0u, (uint32_t)(uintptr_t)(self), t5, t5, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx));
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)(CTkEquip_IsEquipment((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, esi, 0u, t5, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if ((uint8_t)t6 != 0u)
     {
         eax = t6;
@@ -93,8 +91,8 @@ L_1013201d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
     t9 = gcItemLookNext();
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if (t9 != 0u)
     {
         eax = t9;

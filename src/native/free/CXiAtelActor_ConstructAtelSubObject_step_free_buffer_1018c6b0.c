@@ -7,7 +7,7 @@
 #include "CXiSchStatus_free_buffer_1018d100.h"
 #include "Mem_AllocDefault_1002c890.h"
 
-void CXiAtelActor_ConstructAtelSubObject_step_free_buffer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void CXiAtelActor_ConstructAtelSubObject_step_free_buffer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -20,22 +20,22 @@ void CXiAtelActor_ConstructAtelSubObject_step_free_buffer(uint32_t param_1, uint
     uint32_t uVar2;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (12));
       if (iVar1 != 0) {
-        (CXiSchStatus_free_buffer(in_edi, in_eax, in_edx), 0u);
+        (CXiSchStatus_free_buffer(in_edi, in_eax, &pnx_callee_edx), 0u);
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_edi);
         xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
       }
-      iVar1 = Mem_AllocDefault(104u, in_edx, in_edx, &pnx_callee_edx);
+      iVar1 = Mem_AllocDefault(104u, (*out_edx), (*out_edx), &pnx_callee_edx);
       if (iVar1 == 0) {
         uVar2 = 0;
       }
       else {
-        uVar2 = (CMoSchedularTask_Interpret_step_ctor_shared_step(in_ecx, &pnx_callee_eax), 0u);
+        uVar2 = (CMoSchedularTask_Interpret_step_ctor_shared_step((*out_ecx), &pnx_callee_eax), 0u);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(uVar2));
-      (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, 0u), in_ecx, 64u, in_edi, in_edx, in_esi, in_esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
+      (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 64u, in_edi, (*out_edx), in_esi, in_esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (112)) != 0) {
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (112))) + (120))));
-        uVar2 = CXiMainToCalc_ctor(0u, 0u, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (8)), in_ecx);
+        uVar2 = CXiMainToCalc_ctor(0u, 0u, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (8)), (*out_ecx));
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (4), (uint32_t)(uVar2));
       }
       xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (12), (uint32_t)(param_3));

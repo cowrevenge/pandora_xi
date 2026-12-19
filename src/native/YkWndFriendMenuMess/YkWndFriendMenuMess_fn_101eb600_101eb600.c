@@ -6,10 +6,10 @@
 #include "YkWndFriendMenuMess_fn_101ead30_101ead30.h"
 #include "YkWndList_SetItem_101f7020.h"
 
-void YkWndFriendMenuMess_fn_101eb600(struct YkWndFriendMenuMess *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndFriendMenuMess_fn_101eb600(struct YkWndFriendMenuMess *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,8 +35,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fecu, edx, 0u, &pnx_callee_edx), 0u);
-        t2 = machine_edx;
+        t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fecu, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -47,25 +47,25 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t3 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, edx, 0u, &pnx_callee_edx), 0u);
-    t6 = machine_edx;
+    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     self->field_0x34 = (uint32_t)(0u);
 ;
     self->field_0x49 = (uint8_t)(1u);
 ;
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = t6;
-    t7 = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = t8;
-    YkWndFriendMenuMess_fn_101ead30((uint32_t)(uintptr_t)(self), t7, (uint32_t)(uintptr_t)(self), t8); return;
+    YkWndFriendMenuMess_fn_101ead30((uint32_t)(uintptr_t)(self), t7, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

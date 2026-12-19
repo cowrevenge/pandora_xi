@@ -3,7 +3,7 @@
 #include "free_local_unwind2_103165ea_103165ea.h"
 #include "free_NLG_Notify_1031667e_1031667e.h"
 
-uint32_t free_local_unwind2_103165ea(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t free_local_unwind2_103165ea(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,11 +49,11 @@ L_10316607: ;
         t3 = xi_ld32(XI_PTR(unsigned char *, ebx + esi * 4u + 8u));
         xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-28)));
         t4 = (free_NLG_Notify_1031667e(ecx, XI_CAST(uint32_t *, 0x101u)), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         *out_edx = t6;
         ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx + esi * 4u + 8u))))();
-        t7 = machine_edx;
+        t7 = (*out_edx);
         edx = t7;
     }
     goto L_10316607;

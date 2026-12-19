@@ -5,7 +5,7 @@
 #include "YkMyroom_SetFurnitureInitedFlag_101d30f0.h"
 #include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
 
-void MogLayout4Menu_OnDrawCalc(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void MogLayout4Menu_OnDrawCalc(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,10 +14,10 @@ void MogLayout4Menu_OnDrawCalc(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     int iVar2;
-    uVar1 = (YkMyroom_SetFurnitureInitedFlag(in_ecx, &pnx_callee_eax), 0u);
-      iVar2 = YkMyroom_YkMyroom_find_furniture_by_actor(XI_CAST(struct YkMyroom *, in_ecx), uVar1, in_edx, in_edx, &pnx_callee_edx);
+    uVar1 = (YkMyroom_SetFurnitureInitedFlag((*out_ecx), &pnx_callee_eax), 0u);
+      iVar2 = YkMyroom_YkMyroom_find_furniture_by_actor(XI_CAST(struct YkMyroom *, (*out_ecx)), uVar1, (*out_edx), &pnx_callee_edx);
       if ((iVar2 != 0) && ((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (10)) != 0xe)) {
-        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

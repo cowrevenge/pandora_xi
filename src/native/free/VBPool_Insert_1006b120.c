@@ -17,7 +17,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1006b128: ;
     if (xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 8u)) == 0u) goto L_1006b191;
     ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 8u));

@@ -10,10 +10,9 @@
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "vec3_scale_inplace_100272b0.h"
 
-uint32_t Skel_do_D3DXMatrixLookAtLH(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Skel_do_D3DXMatrixLookAtLH(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[220];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 180;
@@ -76,16 +75,16 @@ double d10;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d8161u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)));
-    t2 = in_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))));
-    t3 = (Mat4_TransformNormal(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), arg3, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
-    t4 = in_ecx;
+    t3 = (Mat4_TransformNormal(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), arg3, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_ecx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x40000000u));
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112));
     (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))), 0x40000000u), 0u);
-    t5 = in_edx;
+    t5 = (*out_edx);
     t6 = xi_ld32(XI_PTR(unsigned char *, arg4) + (4));
     xi_st32(pnx_sp0 + (-128), (uint32_t)(t6));
     if ((double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0)) != (double)(XI_GLOBAL(float, 0x103295d8u)))
@@ -185,16 +184,16 @@ double d10;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
     t18 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-    t19 = in_edx;
+    t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1));
     *out_edx = t19;
-    t20 = Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t21 = in_ecx;
-    t22 = in_edx;
+    t20 = Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t21 = (*out_ecx);
+    t22 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1));
     *out_edx = t22;
     t23 = (YmCameraManager_fn_100274b0(arg1, t20, 0u, pnx_st, pnx_top, 0u), 0u);
-    t24 = in_edx;
+    t24 = (*out_edx);
     t25 = (MathVector_Nop(), 0u);
     return (t25 & 0xffffff00u) | 1u;
 L_1003512f: ;
@@ -203,8 +202,8 @@ L_1003512f: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-    t26 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), arg3, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t27 = in_edx;
+    t26 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), arg3, eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t27 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0x3f800000u));
     t28 = (MathVector_Nop(), 0u);
     return t28 & 0xffffff00u;

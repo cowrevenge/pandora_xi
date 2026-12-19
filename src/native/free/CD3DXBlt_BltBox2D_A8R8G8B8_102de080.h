@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CD3DXBlt_BltBox2D_A8R8G8B8(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);
+void CD3DXBlt_BltBox2D_A8R8G8B8(unsigned char *self, uint32_t *out_edx);

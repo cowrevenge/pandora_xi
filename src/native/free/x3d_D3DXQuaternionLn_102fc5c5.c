@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102fc5c5.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "x3d_D3DXQuaternionLn_102fc5c5.h"
+#include "a_acos_1030a000.h"
+#include "a_sin_1030a700.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXQuaternionLn(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void x3d_D3DXQuaternionLn(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -33,15 +35,15 @@ uint32_t ecx;
         *out_ecx = ecx;
         *out_edx = arg2;
         xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-12)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x1030a000u)();
-        t2 = in_ecx;
-        t3 = in_edx;
+        t1 = a_acos(0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         { /* movd dword ptr [esp], mm0 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-12)); xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)((uint32_t)((uint32_t)pnx_mm[0]))); }
         xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx));
         *out_ecx = t2;
         ((uint32_t (*)(void))(uintptr_t)0x1030a700u)();
-        t4 = in_ecx;
+        t4 = (*out_ecx);
         { /* movq mm3, mm0 */ pnx_mm[3] = pnx_mm[0]; }
         { /* pand mm3, qword ptr [0x103484c0] */ uint32_t A = 0x103484c0u; pnx_mm[3] = mmx_pand(pnx_mm[3], pnx_ld64(A)); }
         { /* pfcmpge mm3, qword ptr [0x103484c8] */ uint32_t A = 0x103484c8u; pnx_mm[3] = n3d_pfcmpge(pnx_mm[3], pnx_ld64(A)); }

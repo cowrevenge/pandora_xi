@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t Input_logic_small_a(uint32_t arg, uint32_t edx, uint32_t in_edx, uint32_t *out_edx);
+uint32_t Input_logic_small_a(uint32_t arg, uint32_t edx, uint32_t *out_edx);

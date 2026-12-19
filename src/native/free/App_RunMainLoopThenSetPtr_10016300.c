@@ -3,7 +3,7 @@
 #include "App_RunMainLoopThenSetPtr_10016300.h"
 #include "CApp_get_instance_10016410.h"
 
-void App_RunMainLoopThenSetPtr(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void App_RunMainLoopThenSetPtr(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -5,7 +5,8 @@
 
 void WinMain_forward_indirect(unsigned char *self, uint32_t edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 xi_st32(self + (0), (uint32_t)(0x10329EC0u));
-    (Shader_forward_indirect_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self + 0xCu), (uint32_t)(uintptr_t)(self + 0xCu), edx, edx, &pnx_callee_edx), 0u);
+    (Shader_forward_indirect_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self + 0xCu), edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 }

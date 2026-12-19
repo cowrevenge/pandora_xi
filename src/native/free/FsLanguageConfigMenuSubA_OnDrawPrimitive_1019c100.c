@@ -3,7 +3,7 @@
 #include "FsLanguageConfigMenuSubA_OnDrawPrimitive_1019c100.h"
 #include "FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate_1019c060.h"
 
-void FsLanguageConfigMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void FsLanguageConfigMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char pnx_frame[72];
@@ -35,8 +35,8 @@ L_1019c10d: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)((FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_10, edi, esi, &pnx_callee_edi), 0u));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_10, 0u, 0u, edi, edx, esi, 0u, &pnx_callee_edi), 0u));
+    t2 = (*out_edx);
     if ((int32_t)(esi + 2u) < 15)
     {
         eax = t1;

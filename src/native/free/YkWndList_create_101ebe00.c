@@ -5,10 +5,9 @@
 #include "YkWndList_create_step_ClearWords_101ec0d0.h"
 #include "Yk_InitBase_101f67c0.h"
 
-uint32_t YkWndList_create(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndList_create(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -23,9 +22,9 @@ uint32_t eax;
     uint32_t t6;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    Yk_InitBase((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    Yk_InitBase((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x10339e48u));
     if ((XI_GLOBAL(uint32_t, 0x106636a0u)) != 0u)
     {
@@ -36,8 +35,8 @@ uint32_t eax;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = Allocator_Generic(0x50u, eax, edx, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = Allocator_Generic(0x50u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     if (t3 == 0u)
     {
         edx = t4;
@@ -47,8 +46,8 @@ uint32_t eax;
     edx = t4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (YkWndList_create_step_ClearWords(eax, eax, eax, edx, 0u, &pnx_callee_eax), 0u);
-    t6 = machine_edx;
+    t5 = (YkWndList_create_step_ClearWords(eax, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x106636a0u) = (uint32_t)(t5);
 ;
     *out_edx = t6;

@@ -3,7 +3,7 @@
 #include "YkMyroom_YkMyroom_place_furniture_by_item_101d4ba0.h"
 #include "YkMyroom_fn_101d4c20_101d4c20.h"
 
-void YkMyroom_YkMyroom_place_furniture_by_item(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx)
+void YkMyroom_YkMyroom_place_furniture_by_item(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

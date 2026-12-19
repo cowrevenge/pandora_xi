@@ -36,6 +36,6 @@ L_101d3e7b: ;
 L_101d3e9b: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = eax + esi * 0x51u;
-    return (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTRP(unsigned char *, eax * 4u + esi * 0x144u + (uint32_t)(uintptr_t)(self) + 0x4cu))), eax + esi * 0x48u, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
+    return (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTRP(unsigned char *, eax * 4u + esi * 0x144u + (uint32_t)(uintptr_t)(self) + 0x4cu))), (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
     return eax;
 }

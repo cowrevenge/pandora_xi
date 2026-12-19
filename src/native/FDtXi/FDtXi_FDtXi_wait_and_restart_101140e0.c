@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXi_FDtXi_wait_and_restart_101140e0.h"
 
-uint32_t FDtXi_FDtXi_wait_and_restart(uint32_t pnx_entry, struct FDtXi *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FDtXi_FDtXi_wait_and_restart(uint32_t pnx_entry, struct FDtXi *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,8 +15,8 @@ uint32_t edx;
     ;
     switch (pnx_entry)
     {
-    case 0x101140f3u: edx = machine_edx; self = XI_CAST(struct FDtXi *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101140f3;
-    case 0x1011410cu: edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1011410c;
+    case 0x101140f3u: edx = (*out_edx); self = XI_CAST(struct FDtXi *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101140f3;
+    case 0x1011410cu: edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1011410c;
     default: break;
     }
 E_101140e0:
@@ -25,7 +25,7 @@ E_101140e0:
     t1 = ((uint32_t)(uintptr_t)self->field_0x0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)))(t1, 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (t2 != 0xffffffffu)
     {
         edx = t3;

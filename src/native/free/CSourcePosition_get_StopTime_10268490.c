@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CSourcePosition_get_StopTime_10268490.h"
 
-uint32_t CSourcePosition_get_StopTime(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CSourcePosition_get_StopTime(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,13 +22,13 @@ L_102684a2: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(t1);   /* kernel32.dll!EnterCriticalSection */
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     d5 = xi_fr(pnx_fcw, (double)(int64_t)(int64_t)xi_ld64(XI_PTR(unsigned char *, arg1) + (40)) * (XI_GLOBAL(double, 0x10340ac8u)));
-    xi_stf64(XI_PTR(unsigned char *, arg2) + (0), (uint64_t)(d5));
+    xi_stf64(XI_PTR(unsigned char *, arg2) + (0), (double)(d5));
     *out_edx = t4;
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(t1);   /* kernel32.dll!LeaveCriticalSection */
-    t6 = machine_edx;
+    t6 = (*out_edx);
     *out_edx = t6;
     return 0u;
     return 0u;

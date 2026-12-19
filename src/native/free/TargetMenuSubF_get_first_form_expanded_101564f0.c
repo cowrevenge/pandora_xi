@@ -3,7 +3,7 @@
 #include "TargetMenuSubF_get_first_form_expanded_101564f0.h"
 #include "TargetMenuSubF_do_AppendN_101558a0.h"
 
-void TargetMenuSubF_get_first_form_expanded(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void TargetMenuSubF_get_first_form_expanded(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,8 +18,8 @@ uint32_t t1;
     ;
     switch (pnx_entry)
     {
-    case 0x101564f7u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_101564f7;
-    case 0x101564fcu: self = XI_CAST(unsigned char *, in_ecx); goto E_101564fc;
+    case 0x101564f7u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_101564f7;
+    case 0x101564fcu: self = XI_CAST(unsigned char *, (*out_ecx)); goto E_101564fc;
     default: break;
     }
 E_101564f0:
@@ -37,8 +37,8 @@ E_101564fc:
     *out_eax = t4;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = (TargetMenuSubF_do_AppendN(t5, t4, t3, arg1, arg2, arg3, t2, t1, 0u, 0u, 0u, 0u, 0u, t5, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
-    t7 = machine_edx;
+    t6 = (TargetMenuSubF_do_AppendN(t5, t5, t4, t3, arg1, arg2, arg3, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     *out_edx = t7;
     return;
 }

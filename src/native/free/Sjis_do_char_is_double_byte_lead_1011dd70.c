@@ -4,10 +4,9 @@
 #include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t Sjis_do_char_is_double_byte_lead(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Sjis_do_char_is_double_byte_lead(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -71,14 +70,14 @@ L_1011ddc0: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-28)));
     t1 = (char_is_double_byte_lead(esi, 0u, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(pnx_sp0 + (-12))))(esi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         ebp = t1;
@@ -104,8 +103,8 @@ L_1011ddc0: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2 + ebx));
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    fn_10312090(arg2 + ebx, esi, edi, arg2 + ebx, machine_edx, &pnx_callee_edx);
-    t8 = machine_edx;
+    fn_10312090(arg2 + ebx, esi, edi, arg2 + ebx, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     t9 = ebp + xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t9));
     if (xi_ld8(XI_PTR(unsigned char *, arg4 + t9)) != 0u)

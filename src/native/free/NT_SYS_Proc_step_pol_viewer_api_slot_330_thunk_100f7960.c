@@ -4,7 +4,7 @@
 #include "POL_HANDLE_OpenLevelGet_100f1670.h"
 #include "sqKbdUninitAPI_100f7a00.h"
 
-void NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -20,9 +20,9 @@ void NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(uint32_t in_eax, uint32_t in
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (36))));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (40), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (16), (uint32_t)(0xffffffff));
-      (sqKbdUninitAPI(in_ecx, in_edx), 0u);
-      uVar1 = POL_HANDLE_OpenLevelGet(0u, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+      (sqKbdUninitAPI((*out_ecx), (*out_edx)), 0u);
+      uVar1 = POL_HANDLE_OpenLevelGet(0u, 0u, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(uVar1));
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

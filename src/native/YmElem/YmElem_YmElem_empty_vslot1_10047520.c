@@ -27,7 +27,7 @@ L_1004752e: ;
     arg_0x4 = (uint32_t)(1u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t1;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(eax, (uint32_t)(uintptr_t)(self), t1); return;
 L_1004753f: ;
     return;
 }

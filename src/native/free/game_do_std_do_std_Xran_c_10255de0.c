@@ -4,13 +4,12 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "std_do_std_Xran_c_10255f70.h"
 
-void game_do_std_do_std_Xran_c(unsigned char *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+void game_do_std_do_std_Xran_c(unsigned char *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -69,7 +68,7 @@ L_10255e03: ;
             }
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t3 = Allocator_Generic(eax * 0x1cu, in_eax, edx, &pnx_callee_edx);
+            t3 = Allocator_Generic(eax * 0x1cu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(XI_PTR(unsigned char *, loc_4) + (-32), (uint32_t)(t3));
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (-16)) == xi_ld32(XI_PTR(unsigned char *, esi) + (-12)))
             {
@@ -89,8 +88,8 @@ L_10255e62: ;
                 *out_edi = edi;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-                t4 = std_do_std_Xran_c(0u, XI_CAST(unsigned char *, edi), ebx, in_af, in_cf, in_df, eax, ebp, ebx, edi, edi, in_edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-                t5 = in_edx;
+                t4 = std_do_std_Xran_c(0u, XI_CAST(unsigned char *, edi), ebx, in_af, in_cf, in_df, ebp, ebx, edi, (*out_edx), esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t5 = (*out_edx);
                 eax = t4;
                 edx = t5;
             }
@@ -122,7 +121,7 @@ L_10255e78: ;
             }
             *out_eax = eax;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-            t6 = Allocator_Generic(eax * 4u, in_eax, edx, &pnx_callee_edx);
+            t6 = Allocator_Generic(eax * 4u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(XI_PTR(unsigned char *, ebx) + (-16), (uint32_t)(t6));
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == xi_ld32(XI_PTR(unsigned char *, esi) + (4)))
             {
@@ -168,7 +167,7 @@ L_10255ece: ;
             }
             *out_eax = eax << 3u;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t8 = Allocator_Generic(eax << 3u, in_eax, edx, &pnx_callee_edx);
+            t8 = Allocator_Generic(eax << 3u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(t8));
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (16)) == xi_ld32(XI_PTR(unsigned char *, esi) + (20)))
             {

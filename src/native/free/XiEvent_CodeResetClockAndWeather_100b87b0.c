@@ -4,10 +4,9 @@
 #include "EnableGameTimer_10XiDateTimeFv_native_1018c4d0.h"
 #include "XiEvent_reset_place_and_weather_100940f0.h"
 
-void XiEvent_CodeResetClockAndWeather(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiEvent_CodeResetClockAndWeather(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,8 +29,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = (EnableGameTimer_10XiDateTimeFv_native(), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         XI_GLOBAL(uint8_t, 0x1065cb20u) = (uint8_t)(0u);
 ;
         eax = t1;
@@ -39,7 +38,7 @@ uint32_t eax;
         edx = t3;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (XiEvent_reset_place_and_weather(eax, ecx, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (XiEvent_reset_place_and_weather(eax, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 1u)));
     return;
 }

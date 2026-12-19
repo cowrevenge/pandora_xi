@@ -4,15 +4,14 @@
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkStringDlg_CancelOpe(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8)
+void CTkStringDlg_CancelOpe(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -21,16 +20,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1014f70bu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1014f70b;
-    case 0x1014f712u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1014f712;
-    case 0x1014f71cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1014f71c;
-    case 0x1014f734u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1014f734;
-    case 0x1014f73eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014f73e;
-    case 0x1014f741u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014f741;
-    case 0x1014f744u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014f744;
+    case 0x1014f70bu: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1014f70b;
+    case 0x1014f712u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1014f712;
+    case 0x1014f71cu: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1014f71c;
+    case 0x1014f734u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1014f734;
+    case 0x1014f73eu: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014f73e;
+    case 0x1014f741u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014f741;
+    case 0x1014f744u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014f744;
     case 0x1014f74du: eax = in_eax; goto E_1014f74d;
-    case 0x1014f750u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014f750;
-    case 0x1014f75cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1014f75c;
+    case 0x1014f750u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014f750;
+    case 0x1014f75cu: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1014f75c;
     default: break;
     }
 E_1014f700:
@@ -55,7 +54,7 @@ E_1014f71c:
     arg_0x8 = (uint32_t)(0u);
     arg_0x4 = (uint32_t)(1u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t2), in_af, in_cf, in_df, eax, in_ebp, in_ebx, t2, in_edi, in_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_edi, in_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t2), in_af, in_cf, in_df, eax, in_ebp, in_ebx, t2, in_edi, in_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_edi, in_edx, in_esi, arg_0x4, arg_0x8, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_1014f734: ;
 E_1014f734:
@@ -83,6 +82,6 @@ E_1014f750:
 L_1014f75c: ;
 E_1014f75c:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (YmSePlayBeep((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (YmSePlayBeep((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

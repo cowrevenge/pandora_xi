@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_gcGroupSetComlinkMessageCallBack_100ea780.h"
 
-uint32_t game_do_gcGroupSetComlinkMessageCallBack(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t game_do_gcGroupSetComlinkMessageCallBack(uint32_t arg1, uint32_t in_edi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -56,7 +56,7 @@ L_100ea7ca: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eaab0u)(edx, t7, t6, loc_c, in_edi);
-        t9 = in_edx;
+        t9 = (*out_edx);
         eax = t8;
         edx = t9;
     }

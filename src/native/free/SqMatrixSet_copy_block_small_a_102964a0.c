@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrixSet_copy_block_small_a_102964a0.h"
 
-uint32_t SqMatrixSet_copy_block_small_a(uint32_t src, uint32_t dst, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t SqMatrixSet_copy_block_small_a(uint32_t src, uint32_t dst, uint32_t eax, uint32_t edx, uint32_t *out_edx)
 {
 for (uint32_t i = 0u; i < 9u; ++i)
     {
@@ -11,7 +11,7 @@ for (uint32_t i = 0u; i < 9u; ++i)
     }
 
     /* The original does not modify edx; leave it as it was on entry. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return eax;
     return 0u;

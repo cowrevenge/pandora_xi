@@ -5,10 +5,9 @@
 #include "Menu_GetGlobalTableEntry_10220d10.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void KaWindow_Draw(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void KaWindow_Draw(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -74,25 +73,25 @@ double d2;
     d2 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, 0u) * xi_fr(pnx_fcw, (double)arg_0xc - (double)(XI_GLOBAL(float, 0x1032961cu)))));
     xi_fpush(pnx_st, pnx_top, d2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     t5 = xi_ld32(self + (4)) >> 1u;
     *out_ecx = t5;
     *out_edx = t4;
     d6 = xi_fr(pnx_fcw, (double)(int32_t)arg2 - xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t5, 0u) * xi_fr(pnx_fcw, (double)arg_0x10 - (double)(XI_GLOBAL(float, 0x1032961cu)))));
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     t10 = -(xi_ld8(self + (8)) != 0u) & 9u;
     t11 = (Menu_GetGlobalTableEntry(t10, &pnx_callee_eax), 0u);
     t12 = xi_ld32(self + (4));
     *out_ebx = arg5;
     *out_edx = xi_ld32(self + (0));
     t13 = xi_ld32(self + (0));
-    t14 = (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t11), t3, t7, 0u, 0u, t13, t12, arg3, arg4, arg5, arg6, 0u, eax, t11, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t14 = (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t11), t3, t7, 0u, 0u, t13, t12, arg3, arg4, arg5, arg6, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if (arg_0x1c != 0u)
     {
         eax = (t14 & 0xffffff00u) | arg_0x1c;
@@ -112,17 +111,17 @@ double d2;
         t20 = arg_0x1c;
         *out_ebx = arg5;
         *out_edx = arg3;
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t19), edi, ebp, 0x18u, 0u, t20, 5u, arg3, arg4, arg5, 0u, 0u, eax, t19, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t21 = in_ecx;
-        t22 = machine_edx;
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t19), edi, ebp, 0x18u, 0u, t20, 5u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t21 = (*out_ecx);
+        t22 = (*out_edx);
         t23 = (Menu_GetGlobalTableEntry(7u, &pnx_callee_eax), 0u);
         t24 = arg_0x1c;
         t25 = arg_0x4;
         *out_ebx = arg5;
         *out_edx = t24;
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t23), edi, ebp, 0x18u, t25, t24, 5u, arg3, arg4, arg5, 0u, 0u, eax, t23, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t26 = in_ecx;
-        t27 = machine_edx;
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t23), edi, ebp, 0x18u, t25, t24, 5u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t26 = (*out_ecx);
+        t27 = (*out_edx);
         if (xi_ld32(self + (4)) <= 0x30u)
         {
             ecx = t26;
@@ -140,17 +139,17 @@ double d2;
             t30 = arg_0x4;
             *out_ebx = arg5;
             *out_edx = t30;
-            (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t29), edi, ebp, 0u, 0x18u, 5u, t30, arg3, arg4, arg5, 0u, 0u, eax, t29, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-            t31 = in_ecx;
-            t32 = machine_edx;
+            (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t29), edi, ebp, 0u, 0x18u, 5u, t30, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t31 = (*out_ecx);
+            t32 = (*out_edx);
             t33 = (Menu_GetGlobalTableEntry(5u, &pnx_callee_eax), 0u);
             t34 = arg_0x4;
             t35 = arg_0x1c;
             *out_ebx = arg5;
             *out_edx = t35;
-            (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t33), edi, ebp, t35, 0x18u, 5u, t34, arg3, arg4, arg5, 0u, 0u, eax, t33, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-            t36 = in_ecx;
-            t37 = machine_edx;
+            (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t33), edi, ebp, t35, 0x18u, 5u, t34, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t36 = (*out_ecx);
+            t37 = (*out_edx);
             ecx = t36;
             edx = t37;
         }
@@ -161,26 +160,26 @@ double d2;
         t40 = (Menu_GetGlobalTableEntry(1u, &pnx_callee_eax), 0u);
         *out_ebx = arg5;
         *out_edx = arg3;
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t40), edi, ebp, 0u, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t40, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t41 = in_ecx;
-        t42 = machine_edx;
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t40), edi, ebp, 0u, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t41 = (*out_ecx);
+        t42 = (*out_edx);
         t43 = (Menu_GetGlobalTableEntry(3u, &pnx_callee_eax), 0u);
         t44 = arg_0x1c;
         *out_ebx = arg5;
         *out_edx = arg3;
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t43), edi, ebp, t44, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t43, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t45 = in_ecx;
-        t46 = machine_edx;
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t43), edi, ebp, t44, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t45 = (*out_ecx);
+        t46 = (*out_edx);
         t47 = (Menu_GetGlobalTableEntry(6u, &pnx_callee_eax), 0u);
         *out_ebx = arg5;
         *out_edx = arg4;
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t47), edi, ebp, 0u, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t47, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t48 = in_ecx;
-        t49 = machine_edx;
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t47), edi, ebp, 0u, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t48 = (*out_ecx);
+        t49 = (*out_edx);
         t50 = (Menu_GetGlobalTableEntry(8u, &pnx_callee_eax), 0u);
         t51 = arg_0x1c;
         *out_ebx = arg5;
-        t52 = (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t50), edi, ebp, t51, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t50, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t52 = (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t50), edi, ebp, t51, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t52;
     }
     *out_ebx = in_ebx;

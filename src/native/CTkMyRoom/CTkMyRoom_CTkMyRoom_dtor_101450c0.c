@@ -3,7 +3,7 @@
 #include "CTkMyRoom_CTkMyRoom_dtor_101450c0.h"
 #include "CTkObject_dtor_10126330.h"
 
-void CTkMyRoom_CTkMyRoom_dtor(struct CTkMyRoom *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkMyRoom_CTkMyRoom_dtor(struct CTkMyRoom *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -47,7 +47,7 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 1u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105782bcu) = (uint32_t)(0u);
 ;
         eax = t2;
@@ -61,7 +61,7 @@ uint32_t eax;
         t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (0))))(ecx, 1u);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105782c0u) = (uint32_t)(0u);
 ;
         eax = t5;
@@ -75,7 +75,7 @@ uint32_t eax;
         t7 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))))(ecx, 1u);
-        t9 = machine_edx;
+        t9 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105782c4u) = (uint32_t)(0u);
 ;
         eax = t8;
@@ -89,7 +89,7 @@ uint32_t eax;
         t10 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (0))))(ecx, 1u);
-        t12 = machine_edx;
+        t12 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105782b8u) = (uint32_t)(0u);
 ;
         eax = t11;
@@ -103,7 +103,7 @@ uint32_t eax;
         t13 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))))(ecx, 1u);
-        t15 = machine_edx;
+        t15 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105782c8u) = (uint32_t)(0u);
 ;
         eax = t14;
@@ -117,7 +117,7 @@ uint32_t eax;
         t16 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t16) + (0))))(ecx, 1u);
-        t18 = machine_edx;
+        t18 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105782ccu) = (uint32_t)(0u);
 ;
         eax = t17;
@@ -131,7 +131,7 @@ uint32_t eax;
         t19 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (0))))(ecx, 1u);
-        t21 = machine_edx;
+        t21 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105782d0u) = (uint32_t)(0u);
 ;
         eax = t20;

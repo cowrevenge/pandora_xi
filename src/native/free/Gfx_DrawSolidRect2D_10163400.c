@@ -5,7 +5,7 @@
 #include "CTkMenuMng_fn_101604b0_101604b0.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void Gfx_DrawSolidRect2D(uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void Gfx_DrawSolidRect2D(uint32_t arg2, uint32_t in_ecx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -83,8 +83,8 @@ double d11;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(arg2));
     *out_edx = (uint32_t)(int16_t)t7;
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (0)));
-    (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, in_ecx), arg2, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t13 = in_edx;
+    (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, in_ecx), arg2, 0u, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(7u));
     t14 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
@@ -164,11 +164,11 @@ double d11;
     xi_st32(pnx_sp0 + (-92), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(5u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
-    t28 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), 0x14u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t29 = in_edx;
+    t28 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), 0x14u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t29 = (*out_edx);
     *out_edx = t29;
-    t30 = (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t28, (XI_GLOBAL(uint32_t, 0x1045666cu)), in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t31 = in_edx;
-    (CTkMenuMng_fn_101604b0(in_ecx, t31), 0u);
+    t30 = (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t28, (XI_GLOBAL(uint32_t, 0x1045666cu)), (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t31 = (*out_edx);
+    (CTkMenuMng_fn_101604b0((*out_ecx), t31), 0u);
     return;
 }

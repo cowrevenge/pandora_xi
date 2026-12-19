@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CRendererPosPassThru_RegisterMediaTime_QAEJ_J0Z_10267c90.h"
 
-uint32_t CRendererPosPassThru_RegisterMediaTime_QAEJ_J0Z(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CRendererPosPassThru_RegisterMediaTime_QAEJ_J0Z(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,7 +17,7 @@ uint32_t t1;
     xi_st32(self + (72), (uint32_t)(0u));
     *out_edx = arg3;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(arg2, (uint32_t)(uintptr_t)(self + 0x1cu));
-    t1 = in_edx;
+    t1 = (*out_edx);
     *out_edx = t1;
     return 0u;
     return 0u;

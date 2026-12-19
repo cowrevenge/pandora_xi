@@ -3,9 +3,11 @@
 #include "CMoProcessor_fn_10070e40_10070e40.h"
 #include "CMoProcessor_CMoProcessor_CalcScreenBoundsAndVisible_1006ed10.h"
 
-void CMoProcessor_fn_10070e40(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c)
+void CMoProcessor_fn_10070e40(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t in_eax, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -13,7 +15,7 @@ void CMoProcessor_fn_10070e40(uint32_t param_1, uint32_t param_2, uint32_t param
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMoProcessor_CMoProcessor_CalcScreenBoundsAndVisible(0u, XI_CAST(struct CMoProcessor *, 0u), in_ecx, in_edx, in_eax, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, in_fswx, in_edi, in_esi, arg_0x10, arg_0x14, arg_0x18, arg_0x1c, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (CMoProcessor_CMoProcessor_CalcScreenBoundsAndVisible(0u, XI_CAST(struct CMoProcessor *, 0u), (*out_ecx), (*out_edx), in_eax, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, in_esi, arg_0x10, arg_0x14, arg_0x18, arg_0x1c, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
       return;
 /* COW_LIFTED END */

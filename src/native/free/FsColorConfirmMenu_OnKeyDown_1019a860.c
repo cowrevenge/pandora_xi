@@ -3,7 +3,7 @@
 #include "FsColorConfirmMenu_OnKeyDown_1019a860.h"
 #include "menu_windowps_fn_10193a10_10193a10.h"
 
-void FsColorConfirmMenu_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsColorConfirmMenu_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

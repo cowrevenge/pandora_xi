@@ -3,7 +3,7 @@
 #include "sqskBone_do_SetIdentity_wrapper_wrapper_1027ca40.h"
 #include "sqskBone_do_SetIdentity_wrapper_1027cab0.h"
 
-void sqskBone_do_SetIdentity_wrapper_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void sqskBone_do_SetIdentity_wrapper_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +14,7 @@ void sqskBone_do_SetIdentity_wrapper_wrapper(uint32_t *param_1, uint32_t in_eax,
     uVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 112u)));
       *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(0);
 ;
-      (sqskBone_do_SetIdentity_wrapper(XI_CAST(unsigned char *, in_ecx), in_esi, in_eax, 0u, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (sqskBone_do_SetIdentity_wrapper(XI_CAST(unsigned char *, (*out_ecx)), in_esi, in_eax, 0u, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(uVar1);
 ;
       return;

@@ -3,7 +3,7 @@
 #include "nt_queue_push_1026d1d4.h"
 #include "perror_fragment_10316dab.h"
 
-void nt_queue_push(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void nt_queue_push(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -55,8 +55,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))))(ecx, 0x103b0fb8u);
-        t3 = in_ecx;
-        t4 = in_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         *out_cf = 0u;
         *out_pf = PARITY(0u);
         *out_af = 0u;
@@ -66,8 +66,8 @@ uint32_t eax;
         *out_ecx = t3;
         *out_edx = t4;
         t5 = (perror_fragment(0u), 0u);
-        t6 = in_ecx;
-        t7 = in_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         eax = 0xffffffffu;
         ecx = t6;
         edx = t7;

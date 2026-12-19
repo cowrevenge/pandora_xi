@@ -6,6 +6,8 @@
 uint32_t get_do_get_job_level_wrapper_b_inner_step(unsigned char *self, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,7 +31,7 @@ L_10230efb: ;
 L_10230f06: ;
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (uint32_t)(uintptr_t)((get_do_get_job_level_wrapper_b_inner_step_inner_step(t2, eax, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)((get_do_get_job_level_wrapper_b_inner_step_inner_step((uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     return (t3 & 0xffffff00u) | (uint8_t)t3 != 0u;
     return eax;
 }

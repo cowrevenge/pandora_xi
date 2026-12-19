@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndBazarBuyCtrl_SetBazarChar(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_edx);
+void YkWndBazarBuyCtrl_SetBazarChar(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_edx);

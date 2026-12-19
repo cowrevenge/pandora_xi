@@ -3,7 +3,7 @@
 #include "YkWndBank_free_list_101dc1d0.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndBank_free_list(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void YkWndBank_free_list(unsigned char *self, uint32_t in_edx, uint32_t *out_eax)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,7 +19,7 @@ uint32_t eax;
         eax = xi_ld32(self + (84));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = operator_delete(eax, in_eax);
+        t1 = operator_delete(eax, (*out_eax));
         xi_st32(self + (84), (uint32_t)(0u));
         eax = t1;
     }

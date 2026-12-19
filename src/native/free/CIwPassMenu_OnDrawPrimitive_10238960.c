@@ -4,13 +4,15 @@
 #include "CIwPassMenu_OnDrawPrimitive_get_member_helper_1023da60.h"
 #include "CIwPassMenu_wraps_GetCurPos_1023da70.h"
 #include "CTkMenuCtrlData_DisableDrawButtonALL_1011a3d0.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "mojishadow_10129f00.h"
 
-void CIwPassMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void CIwPassMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -40,8 +42,8 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
-    t2 = (CIwPassMenu_OnDrawPrimitive_get_member_helper(XI_CAST(uint32_t *, t1), in_eax, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t2 = (CIwPassMenu_OnDrawPrimitive_get_member_helper(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
+    t3 = (*out_edx);
     if ((int16_t)t2 > 0)
     {
         edx = t3;
@@ -56,8 +58,8 @@ L_1023899a: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
-    t5 = machine_edx;
+    t4 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066901cu))) + (82)) == 0u)
     {
         eax = t4;
@@ -69,8 +71,8 @@ L_1023899a: ;
         edx = t5;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t6 = CIwPassMenu_wraps_GetCurPos(XI_CAST(unsigned char *, ecx), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t7 = in_ecx;
+        t6 = CIwPassMenu_wraps_GetCurPos(XI_CAST(unsigned char *, ecx), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_ecx);
         if (t6 == 0u)
         {
             eax = t6;
@@ -102,8 +104,8 @@ L_102389c3: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t10));
     *out_edx = t10;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (mojishadow(t10, t9, (uint32_t)(uintptr_t)(self + 0x1cu), 0u, 0x80808080u, ecx, edx), 0u);
-    t11 = machine_edx;
+    (mojishadow(t10, t9, (uint32_t)(uintptr_t)(self + 0x1cu), 0u, 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc4u))) + (8)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x10668fc4u));
@@ -117,8 +119,8 @@ L_102389c3: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t12 = (CTkMenuCtrlData_DisableDrawButtonALL(XI_CAST(unsigned char *, ecx), eax, 0u, edx, edx, &pnx_callee_edi, &pnx_callee_edx), 0u);
-        t13 = machine_edx;
+        t12 = (CTkMenuCtrlData_DisableDrawButtonALL(XI_CAST(unsigned char *, ecx), eax, 0u, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (*out_edx);
         eax = t12;
         edx = t13;
     }

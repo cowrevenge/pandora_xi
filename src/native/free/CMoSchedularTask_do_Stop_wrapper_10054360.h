@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CMoSchedularTask_do_Stop_wrapper(unsigned char *self, uint32_t *ptr, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx);
+uint32_t CMoSchedularTask_do_Stop_wrapper(unsigned char *self, uint32_t *ptr, uint32_t *out_eax, uint32_t *out_ecx);

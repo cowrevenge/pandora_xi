@@ -1,19 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10217d20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqWndMainW_FaqWndMainW_OnUpdatePrimitive_10217d20.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "ShapeMng_FindShape_10120450.h"
 #include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "menu_conf3win_fn_101addc0_101addc0.h"
 
-void FaqWndMainW_FaqWndMainW_OnUpdatePrimitive(struct FaqWndMainW *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void FaqWndMainW_FaqWndMainW_OnUpdatePrimitive(struct FaqWndMainW *self, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -58,8 +60,8 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
-    t3 = in_ecx;
+    t2 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), 0u, (*out_edx), esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
     t4 = xi_ld16(pnx_sp0 + (-12));
     t5 = xi_ld16(pnx_sp0 + (-10));
     t6 = xi_ld32(pnx_sp0 + (-12));
@@ -105,9 +107,9 @@ uint32_t eax;
 ;
     *out_eax = t13;
     *out_edx = t12;
-    t14 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1037d46cu, eax, 0u, ebx, 0x104e1bf8u, 0u, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t15 = in_ecx;
-    t16 = in_edx;
+    t14 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1037d46cu, eax, 0u, ebx, 0x104e1bf8u, 0u, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     self->field_0x2a8 = (uint32_t)(t14);
 ;
     if (t14 == 0u)
@@ -131,11 +133,11 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t17 = YkMyroom_SetJobChange(0u);
-    t18 = in_edx;
+    t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t17));
     *out_edx = t18;
-    t19 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), t17, eax, 0u, ebx, 0x104e1bf8u, 0u, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t20 = in_edx;
+    t19 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), t17, eax, 0u, ebx, 0x104e1bf8u, 0u, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t20 = (*out_edx);
     if (t19 == 0u)
     {
         edx = t20;
@@ -153,8 +155,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t21 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036ffb4u, eax, 0u, ebx, 0x104e1bf8u, 0u, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t22 = in_edx;
+    t21 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036ffb4u, eax, 0u, ebx, 0x104e1bf8u, 0u, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t22 = (*out_edx);
     if (t21 == 0u)
     {
         edx = t22;
@@ -190,8 +192,8 @@ L_10217e72: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t23 = menu_conf3win_fn_101addc0(0x646e6977u, 0x183u, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t24 = in_edx;
+    t23 = menu_conf3win_fn_101addc0(0x646e6977u, 0x183u, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t24 = (*out_edx);
     self->field_0x2bc = (uint32_t)(t23);
 ;
     edx = t24;
@@ -213,8 +215,8 @@ L_10217e92: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-        t25 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 8u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t26 = in_edx;
+        t25 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 8u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t26 = (*out_edx);
         eax = t25;
         edx = t26;
     }

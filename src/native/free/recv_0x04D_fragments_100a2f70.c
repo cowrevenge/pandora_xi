@@ -4,13 +4,13 @@
 #include "fragment_packet_begin_100a2d20.h"
 #include "recv_0x04D_fragments_step_getMOTDSigForLang_100a2dd0.h"
 
-uint32_t recv_0x04D_fragments(uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t recv_0x04D_fragments(uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,8 +48,8 @@ L_100a2f8e: ;
     ecx = (XI_GLOBAL(uint32_t, 0x10487f08u));
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = recv_0x04D_fragments_step_getMOTDSigForLang(0u, XI_CAST(unsigned char *, ecx), arg3, eax, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t5 = in_edx;
+    t4 = recv_0x04D_fragments_step_getMOTDSigForLang(0u, XI_CAST(unsigned char *, ecx), arg3, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_edx);
     *out_edx = t5;
     return (t4 & 0xffffff00u) | 1u;
 L_100a2fa1: ;
@@ -61,8 +61,8 @@ L_100a2fa1: ;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10487f08u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t2 = fragment_packet_begin(0u, XI_CAST(unsigned char *, ecx), arg3, in_df, eax, in_ebp, in_ebx, ecx, in_edi, arg3, in_esi, in_ebx, in_edi, arg3, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t3 = in_edx;
+        t2 = fragment_packet_begin(0u, XI_CAST(unsigned char *, ecx), arg3, in_df, in_ebp, in_ebx, in_edi, arg3, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }

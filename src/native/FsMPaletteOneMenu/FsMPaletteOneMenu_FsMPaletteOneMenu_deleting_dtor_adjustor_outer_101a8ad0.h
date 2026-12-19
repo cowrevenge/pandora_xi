@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsMPaletteOneMenu_FsMPaletteOneMenu_deleting_dtor_adjustor_outer(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
-extern void pnx_tail_101a37d0_101a8ad0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6);
+void FsMPaletteOneMenu_FsMPaletteOneMenu_deleting_dtor_adjustor_outer(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
+extern void pnx_tail_101a37d0_101a8ad0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5);

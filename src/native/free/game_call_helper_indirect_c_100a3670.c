@@ -3,7 +3,7 @@
 #include "game_call_helper_indirect_c_100a3670.h"
 #include "game_call_helper_indirect_b_shared_step_100a3640.h"
 
-void game_call_helper_indirect_c(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void game_call_helper_indirect_c(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

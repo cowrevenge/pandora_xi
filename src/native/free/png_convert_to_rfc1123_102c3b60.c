@@ -8,7 +8,6 @@ uint32_t png_convert_to_rfc1123(unsigned char *self, uint32_t *data, uint32_t en
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t v = 0u;
     uint32_t rem6 = 0u;
@@ -21,6 +20,7 @@ if (xi_ld32(self + (528)) == 0u)
     v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c43fcu)((uint32_t)(uintptr_t)(self), 0x1du)));
         xi_st32(self + (528), (uint32_t)(v));
     }
+
     rem6 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(int32_t)((int32_t)(uint32_t)(*(uint8_t *)((char *)(data) + 6u)) % 61)));
     rem5 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(int32_t)((int32_t)(uint32_t)(*(uint8_t *)((char *)(data) + 5u)) % 60)));
     rem4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(int32_t)((int32_t)(uint32_t)(*(uint8_t *)((char *)(data) + 4u)) % 24)));
@@ -30,13 +30,13 @@ if (xi_ld32(self + (528)) == 0u)
 
     const uint32_t table_addr = (uint32_t)(0x10342f54u + (rem2 * 4u));
     rem3 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(int32_t)((int32_t)(uint32_t)(*(uint8_t *)((char *)(data) + 3u)) % 32)));
-    fn_10312031(0u, XI_CAST(unsigned char *, xi_ld32(self + (528))), 0x103c8458u, rem3, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, xi_ld32(self + (528))), 0x103c8458u, rem3, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     const uint32_t result = xi_ld32(self + (528));
 
     *out_esi = entry_esi;
     *out_edi = entry_edi;
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return result;
     return 0u;

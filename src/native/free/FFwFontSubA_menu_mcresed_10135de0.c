@@ -5,12 +5,11 @@
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 #include "get_font_by_index_101c8c30.h"
 
-uint32_t FFwFontSubA_menu_mcresed(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FFwFontSubA_menu_mcresed(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,9 +31,9 @@ L_10135df1: ;
     xi_st32(self + (116), (uint32_t)(arg1));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036f8c0u, 1u, 0u, ebx, 0x10621838u, in_edi, edx, esi, in_zf, ebx, in_edi, esi, 0x1036f8c0u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036f8c0u, 1u, 0u, ebx, 0x10621838u, in_edi, edx, esi, in_zf, ebx, in_edi, esi, 0x1036f8c0u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     ecx = t1;
     edx = t2;
     ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x78u);
@@ -43,9 +42,9 @@ L_10135e0e: ;
     t3 = esi + xi_ld32(self + (116));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(ebx, t3, t3, edx, &pnx_callee_edx), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(ebx, t3, t3, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((int32_t)(esi + 4u) < 64)
     {
         ecx = t4;

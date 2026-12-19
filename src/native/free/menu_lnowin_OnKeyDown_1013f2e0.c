@@ -5,9 +5,8 @@
 #include "gcItemTrophyAbsenceSet_wrapper_100ebd70.h"
 #include "menu_lnowin_fn_1013f320_1013f320.h"
 
-void menu_lnowin_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_lnowin_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -41,12 +40,12 @@ L_1013f2f5: ;
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (menu_lnowin_fn_1013f320(in_edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (menu_lnowin_fn_1013f320((uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t2), t2, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t5 = machine_edx;
+    t4 = (YmSePlayWindowSelect(XI_CAST(unsigned char *, t2), t2, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_1013f305: ;
@@ -59,10 +58,10 @@ L_1013f305: ;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = gcItemTrophyAbsenceSet_wrapper(edx, edx, &pnx_callee_edx);
-        t7 = machine_edx;
-        t8 = (menu_lnowin_fn_1013f320(t7), 0u);
-        t9 = machine_edx;
+        t6 = gcItemTrophyAbsenceSet_wrapper(edx, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_edx);
+        t8 = (menu_lnowin_fn_1013f320((uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
         eax = t8;
         edx = t9;
     }

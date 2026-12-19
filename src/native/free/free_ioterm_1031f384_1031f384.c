@@ -3,11 +3,9 @@
 #include "free_ioterm_1031f384_1031f384.h"
 #include "fn_10312eed_10312eed.h"
 
-void free_ioterm_1031f384(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+void free_ioterm_1031f384(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,8 +41,8 @@ L_1031f3a0: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
                 ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103292f4u))))(ecx, ebx);
-                t1 = in_ecx;
-                t2 = machine_edx;
+                t1 = (*out_ecx);
+                t2 = (*out_edx);
                 ecx = t1;
                 edx = t2;
             }
@@ -59,8 +57,8 @@ L_1031f3a0: ;
         }
         t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        (fn_10312eed(XI_CAST(unsigned char *, ecx), t3, in_eax, 0u, ebx, ecx, edi, edx, esi, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        t4 = machine_edx;
+        (fn_10312eed(XI_CAST(unsigned char *, ecx), t3, in_eax, 0u, ebx, ecx, edi, edx, esi, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
         ecx = t3;
         edx = t4;

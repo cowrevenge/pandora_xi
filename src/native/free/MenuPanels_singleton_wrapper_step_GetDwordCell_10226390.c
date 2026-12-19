@@ -5,6 +5,7 @@
 
 uint32_t MenuPanels_singleton_wrapper_step_GetDwordCell(unsigned char *self, uint32_t arg1)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -50,11 +51,11 @@ L_102263b6: ;
     goto L_102263b8;
 L_102263bf: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_edx));
+    t3 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx));
     return t3;
 L_102263ce: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_edx));
+    t2 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx));
     return t2;
 L_102263dd: ;
     return 0u;

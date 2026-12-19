@@ -4,7 +4,7 @@
 #include "FsTextInput_defaultCB_101ba1c0.h"
 #include "operator_delete_10311bf0.h"
 
-void FsTextInput_fn_101ba1a0(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void FsTextInput_fn_101ba1a0(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +13,7 @@ void FsTextInput_fn_101ba1a0(uint32_t param_1, uint32_t param_2, uint32_t in_eax
 
     (FsTextInput_defaultCB(XI_CAST(unsigned char *, param_1), &pnx_callee_eax), 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, in_eax);
+        operator_delete(in_esi, (*out_eax));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

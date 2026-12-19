@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void fn_100da520(uint32_t in_eax, uint32_t *out_eax);
+void fn_100da520(uint32_t *out_eax);

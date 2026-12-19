@@ -17,6 +17,7 @@ uint32_t eax = param;
 
     *out_eax = eax;
     *out_edx = edx;
+
     return (uint32_t)(uintptr_t)((Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, edx, &pnx_callee_edx), 0u));
     return eax;
 }

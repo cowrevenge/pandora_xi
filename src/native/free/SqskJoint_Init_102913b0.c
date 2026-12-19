@@ -3,8 +3,9 @@
 #include "SqskJoint_Init_102913b0.h"
 #include "SqVec_SetXyz_10274690.h"
 #include "SqVec_ZeroDwords_10274660.h"
+#include "SqxfXformM_Init_10289f70.h"
 
-void SqskJoint_Init(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqskJoint_Init(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,9 +19,9 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10289f70u)(arg1);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (SqxfXformM_Init(XI_CAST(unsigned char *, arg1), 0u, arg1), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0xb0002u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0x10291440u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0x10291450u));
@@ -31,11 +32,11 @@ uint32_t t1;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t3 = (SqVec_ZeroDwords(XI_CAST(uint32_t *, arg1 + 0x5cu)), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_ecx = arg1 + 0x68u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027a710u)(arg1 + 0x68u);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     (SqVec_SetXyz(XI_CAST(uint32_t *, arg1 + 0x78u), 0x3f800000u, 0x3f800000u, 0x3f800000u), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (132), (uint32_t)(0u));

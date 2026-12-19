@@ -4,7 +4,7 @@
 #include "SqBounds_Reset_1028d9c0.h"
 #include "game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step_102bacf0.h"
 
-void game_in_file_sqshSuQuadMesh_d_step_Reset(uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqshSuQuadMesh_d_step_Reset(uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -30,8 +30,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (SqBounds_Reset(XI_CAST(uint32_t *, arg1 + 0x14u)), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (56), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(0u));

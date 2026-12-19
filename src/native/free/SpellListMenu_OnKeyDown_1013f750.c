@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f750.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SpellListMenu_OnKeyDown_1013f750.h"
+#include "KaMenuMagicOpenMenu_1022b220.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-void SpellListMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void SpellListMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,8 +49,8 @@ L_1013f7a2: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = player_can_use_item_gate();
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         eax = t2;
@@ -64,8 +65,8 @@ L_1013f7a2: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022b220u)(esi, 1u, 0u);
-    t6 = machine_edx;
+    t5 = (KaMenuMagicOpenMenu(esi, 1u, 0u, 0u, 0u, 0u, edx, esi, 0u), 0u);
+    t6 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;
     return;
@@ -95,8 +96,8 @@ L_1013f7bc: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022b220u)(esi, 0u, 0u);
-    t8 = machine_edx;
+    t7 = (KaMenuMagicOpenMenu(esi, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u), 0u);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_1013f7c7: ;

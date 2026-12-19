@@ -4,7 +4,7 @@
 #include "D3DX_midct8x8aan_1030ceea.h"
 #include "D3DX_pidct8x8aan_1030cb8f.h"
 
-void D3DX_jpeg_idct_ifast(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void D3DX_jpeg_idct_ifast(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[220];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,7 +36,7 @@ uint32_t eax;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-148)));
         t6 = (D3DX_pidct8x8aan(XI_CAST(unsigned char *, ecx), arg3, loc_a8, loc_a4, arg4, arg5, loc_98, 0u, edx), 0u);
-        t7 = in_edx;
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
@@ -51,8 +51,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-76)));
-        t4 = (D3DX_midct8x8aan(arg3, loc_a8, loc_a4, arg4, arg5, loc_98, xi_ld32(pnx_sp0 + (-148)), xi_ld32(pnx_sp0 + (-144)), xi_ld32(pnx_sp0 + (-140)), eax, 0u, 0u, 0u), 0u);
-        t5 = in_edx;
+        t4 = (D3DX_midct8x8aan(arg3, loc_a8, loc_a4, arg4, arg5, loc_98, xi_ld32(pnx_sp0 + (-148)), xi_ld32(pnx_sp0 + (-144)), xi_ld32(pnx_sp0 + (-140)), (*out_eax), 0u, 0u, 0u), 0u);
+        t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }

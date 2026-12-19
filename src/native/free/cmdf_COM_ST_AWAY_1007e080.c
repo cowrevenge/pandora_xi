@@ -3,10 +3,14 @@
 #include "cmdf_COM_ST_AWAY_1007e080.h"
 #include "POLSTAT_OnlineStatSet_100f7a90.h"
 #include "gcConfSet2_100e46a0.h"
+#include "system_message_show_formatted_100a1ab0.h"
 
-uint32_t cmdf_COM_ST_AWAY(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmdf_COM_ST_AWAY(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -26,8 +30,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-84)));
     t1 = gcConfSet2(1u, 1u, &pnx_callee_eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t3;
@@ -41,7 +45,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
     POLSTAT_OnlineStatSet(1u, eax, ecx, edx);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     eax = 0u;
     ecx = 0x15u;
@@ -50,8 +54,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84))));
     *out_edx = t4;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-92)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-84)));
-    t5 = machine_edx;
+    system_message_show_formatted(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_edx);
     *out_edx = t5;
     return arg3;
 L_1007e0c5: ;

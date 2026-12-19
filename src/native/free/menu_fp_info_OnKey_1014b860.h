@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t menu_fp_info_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t menu_fp_info_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx);

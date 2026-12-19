@@ -8,7 +8,8 @@
 void menu_abisortw_fn_10226a70(struct menu_abisortw *self, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[76];
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -32,7 +33,7 @@ uint32_t eax;
     arg_0x8 = (uint32_t)(t1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    KaListBox_OnKeyDown(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
+    KaListBox_OnKeyDown(XI_PTRP(unsigned char *, self), arg_0x4, arg_0x8, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10226a95: ;
     self->field_0x64 = (uint32_t)(0u);
@@ -44,7 +45,7 @@ L_10226a95: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, t2) + (8));
     arg_0x4 = (uint32_t)(t3);
     *out_edx = t2;
-    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t2, (uint32_t *)(uintptr_t)(out_edx)); return;
+    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), arg_0x4, arg_0x8, t2, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10226acb: ;
     t4 = (self->field_0x30);

@@ -4,11 +4,9 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqMemFree_10276110.h"
 
-void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +24,7 @@ double d4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (SqMem_AllocZeroed(t1, 4u, 0x103bb254u, 0x46bu, eax, ecx, edi, edx, 0u, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) < 0)
     {
         eax = 0u;
@@ -53,9 +51,9 @@ L_10293099: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102930c0u)(arg1, edi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    sqMemFree(edi, 0x103bb254u, 0x470u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sqMemFree(edi, 0x103bb254u, 0x470u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

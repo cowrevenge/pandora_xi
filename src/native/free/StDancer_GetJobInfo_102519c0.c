@@ -3,11 +3,10 @@
 #include "StDancer_GetJobInfo_102519c0.h"
 #include "StAvatarGetMonolith_10250c40.h"
 
-uint32_t StDancer_GetJobInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_fswx, uint32_t machine_eax, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+uint32_t StDancer_GetJobInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_fswx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -24,17 +23,17 @@ double d4;
 ;
     switch (pnx_entry)
     {
-    case 0x102519ceu: eax = machine_eax; ecx = in_ecx; goto E_102519ce;
-    case 0x102519edu: eax = machine_eax; ecx = in_ecx; goto E_102519ed;
-    case 0x102519f8u: eax = machine_eax; ecx = in_ecx; goto E_102519f8;
-    case 0x10251a00u: eax = machine_eax; ecx = in_ecx; goto E_10251a00;
-    case 0x10251a07u: eax = machine_eax; ecx = in_ecx; goto E_10251a07;
-    case 0x10251a0fu: eax = machine_eax; ecx = in_ecx; goto E_10251a0f;
-    case 0x10251a20u: eax = machine_eax; ecx = in_ecx; goto E_10251a20;
-    case 0x10251a33u: eax = machine_eax; ecx = in_ecx; goto E_10251a33;
-    case 0x10251a7du: eax = machine_eax; ecx = in_ecx; goto E_10251a7d;
-    case 0x10251a8au: eax = machine_eax; ecx = in_ecx; goto E_10251a8a;
-    case 0x10251a92u: eax = machine_eax; ecx = in_ecx; goto E_10251a92;
+    case 0x102519ceu: eax = (*out_eax); ecx = (*out_ecx); goto E_102519ce;
+    case 0x102519edu: eax = (*out_eax); ecx = (*out_ecx); goto E_102519ed;
+    case 0x102519f8u: eax = (*out_eax); ecx = (*out_ecx); goto E_102519f8;
+    case 0x10251a00u: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a00;
+    case 0x10251a07u: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a07;
+    case 0x10251a0fu: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a0f;
+    case 0x10251a20u: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a20;
+    case 0x10251a33u: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a33;
+    case 0x10251a7du: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a7d;
+    case 0x10251a8au: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a8a;
+    case 0x10251a92u: eax = (*out_eax); ecx = (*out_ecx); goto E_10251a92;
     default: break;
     }
 E_102519c0:
@@ -52,7 +51,7 @@ E_102519ce:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x10669158u));
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
-    t2 = StAvatarGetMonolith(0x10669158u, arg1, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ecx, 0u, 0u, 0u, 0u, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_esi);
+    t2 = StAvatarGetMonolith(0x10669158u, arg1, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0u, 0u, 0u, t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     eax = t2;
 E_102519ed:
     if (eax != 0u) goto L_10251a92;

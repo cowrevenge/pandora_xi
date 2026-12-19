@@ -3,8 +3,9 @@
 #include "CYyOs2VtxBuffer_CYyOs2VtxBuffer_CYyOs2VtxBuffer_Destructor_1002d700.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "CYyVbMng_ReleaseVertexBuffer_1003b3c0.h"
+#include "YmFreeMem_prefixed_10028700.h"
 
-void CYyOs2VtxBuffer_CYyOs2VtxBuffer_CYyOs2VtxBuffer_Destructor(struct CYyOs2VtxBuffer *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CYyOs2VtxBuffer_CYyOs2VtxBuffer_CYyOs2VtxBuffer_Destructor(struct CYyOs2VtxBuffer *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,8 +43,8 @@ uint32_t eax;
         eax = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(eax);
-        t2 = machine_edx;
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
+        t2 = (*out_edx);
         self->field_0x5c = (void *)(uintptr_t)(0u);
 ;
         edx = t2;
@@ -57,7 +58,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         self->field_0x40 = (void *)(uintptr_t)(0u);
 ;
         edx = t4;
@@ -67,7 +68,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         CYyVbMng_ReleaseVertexBuffer((uint32_t)(uintptr_t)(self + 0x4cu));
-        t5 = machine_edx;
+        t5 = (*out_edx);
         self->field_0x4c = (uint32_t)(0u);
 ;
         edx = t5;
@@ -95,8 +96,8 @@ uint32_t eax;
         t8 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (312))))(ecx, t7, ecx);
-        t9 = in_ecx;
-        t10 = machine_edx;
+        t9 = (*out_ecx);
+        t10 = (*out_edx);
         self->field_0x64 = (uint32_t)(0u);
 ;
         ecx = t9;
@@ -113,9 +114,9 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(eax);
-        t12 = in_ecx;
-        t13 = machine_edx;
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         self->field_0x6a = (uint32_t)(0u);
 ;
         ecx = t12;
@@ -130,9 +131,9 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(eax);
-        t15 = in_ecx;
-        t16 = machine_edx;
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
+        t15 = (*out_ecx);
+        t16 = (*out_edx);
         self->field_0x72 = (uint32_t)(0u);
 ;
         ecx = t15;
@@ -164,8 +165,8 @@ L_1002d7bb: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028700u)(eax);
-        t18 = machine_edx;
+        t17 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
+        t18 = (*out_edx);
         self->field_0x7a = (uint32_t)(0u);
 ;
         eax = t17;

@@ -6,9 +6,8 @@
 #include "YkWndImage_SetAlphaAuto_101efad0.h"
 #include "xiGetTime_100dbe10.h"
 
-void menu_cnqframe_fn_101ee580(uint32_t pnx_entry, struct menu_cnqframe *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void menu_cnqframe_fn_101ee580(uint32_t pnx_entry, struct menu_cnqframe *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -26,10 +25,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101ee58bu: eax = machine_eax; self = XI_CAST(struct menu_cnqframe *, in_ecx); in_edx = machine_edx; in_ebx = machine_ebx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee58b;
-    case 0x101ee5a9u: eax = machine_eax; edx = machine_edx; self = XI_CAST(struct menu_cnqframe *, machine_esi); in_ebx = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee5a9;
-    case 0x101ee5b5u: eax = machine_eax; edx = machine_edx; self = XI_CAST(struct menu_cnqframe *, machine_esi); in_ebx = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee5b5;
-    case 0x101ee5ecu: eax = machine_eax; edx = machine_edx; in_ebx = machine_ebx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee5ec;
+    case 0x101ee58bu: eax = (*out_eax); self = XI_CAST(struct menu_cnqframe *, (*out_ecx)); in_edx = (*out_edx); in_ebx = machine_ebx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee58b;
+    case 0x101ee5a9u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct menu_cnqframe *, machine_esi); in_ebx = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee5a9;
+    case 0x101ee5b5u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct menu_cnqframe *, machine_esi); in_ebx = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee5b5;
+    case 0x101ee5ecu: eax = (*out_eax); edx = (*out_edx); in_ebx = machine_ebx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101ee5ec;
     default: break;
     }
 E_101ee580:
@@ -47,8 +46,8 @@ E_101ee58b:
         *out_eax = (eax & 0xffffff00u) | (uint8_t)(eax | 0x40u);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, edx, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         self->field_0xb0 = (uint32_t)(t1 + 3u);
 ;
         if ((self->field_0x8) == 0u)
@@ -71,17 +70,17 @@ E_101ee5b5:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t4 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         *out_edx = t5;
-        t6 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
-        t7 = machine_edx;
+        t6 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         self->field_0xb4 = (uint32_t)(0u);
 ;
         self->field_0xb8 = (uint32_t)(0u);
 ;
         *out_edx = t7;
         t8 = (YkWndImage_SetAlphaAuto(XI_PTRP(unsigned char *, self), 0xffu, 0x10u), 0u);
-        t9 = machine_edx;
+        t9 = (*out_edx);
         eax = t8;
         edx = t9;
     }

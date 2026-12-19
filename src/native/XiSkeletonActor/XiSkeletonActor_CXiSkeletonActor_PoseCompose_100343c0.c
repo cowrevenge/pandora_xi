@@ -8,10 +8,9 @@
 #include "Matrix_Copy_100279f0.h"
 #include "Vec3_MulInPlace_10027310.h"
 
-void XiSkeletonActor_CXiSkeletonActor_PoseCompose(struct XiSkeletonActor *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_edx)
+void XiSkeletonActor_CXiSkeletonActor_PoseCompose(struct XiSkeletonActor *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -104,7 +103,7 @@ L_1003442a: ;
             eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
             t2 = (XI_GLOBAL(uint32_t, 0x1045ec20u)) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (-2)) * 0x40u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-            Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(int8_t)eax * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t2, &pnx_callee_edx);
+            Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(int8_t)eax * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t2, (uint32_t *)(uintptr_t)(out_edx));
             t3 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(XI_PTR(unsigned char *, 0x1045ec28u + (uint32_t)(int8_t)t3 * 4u), (uint32_t)(1u));
             edx = (uint32_t)(int8_t)t3;
@@ -131,16 +130,16 @@ L_1003447f: ;
         t6 = (XI_GLOBAL(uint32_t, 0x1045ec20u));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
         (KzObject_SetScale(XI_CAST(uint32_t *, edi + t6), XI_CAST(uint32_t *, ebx + 0x1cu)), 0u);
-        t7 = machine_edx;
+        t7 = (*out_edx);
         t8 = edi + (XI_GLOBAL(uint32_t, 0x1045ec20u));
-        (KzFQuat_fn_10032fa0(XI_CAST(struct KzFQuat *, ebx), t8, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (KzFQuat_fn_10032fa0(XI_CAST(struct KzFQuat *, ebx), t8, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         *out_edx = ebx + 0x10u;
         KzObject_GetPos(XI_CAST(unsigned char *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), XI_CAST(uint32_t *, ebx + 0x10u));
-        t9 = machine_edx;
+        t9 = (*out_edx);
         t10 = t5 * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
         *out_edx = t9;
-        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t10, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t11 = machine_edx;
+        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t10, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, 0x1045ec28u + ebp * 4u), (uint32_t)(1u));
         edx = t11;
     }
@@ -183,7 +182,7 @@ L_10034519: ;
             t15 = xi_ld8(XI_PTR(unsigned char *, esi) + (-2));
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
             t16 = (Vec3_MulInPlace(XI_CAST(uint32_t *, t14), XI_CAST(uint32_t *, t13)), 0u);
-            t17 = machine_edx;
+            t17 = (*out_edx);
             eax = t16;
             edx = t17;
         }
@@ -198,15 +197,15 @@ L_10034519: ;
     t18 = (KzObject_SetScale(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1045ec20u))), XI_CAST(uint32_t *, 0x1045f04cu)), 0u);
     *out_edx = (XI_GLOBAL(uint32_t, 0x1045ec20u));
     t19 = (XI_GLOBAL(uint32_t, 0x1045ec20u));
-    t20 = (KzFQuat_fn_10032fa0(XI_CAST(struct KzFQuat *, 0x1045f030u), t19, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t21 = machine_edx;
+    t20 = (KzFQuat_fn_10032fa0(XI_CAST(struct KzFQuat *, 0x1045f030u), t19, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (*out_edx);
     *out_edx = t21;
     KzObject_GetPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec20u))), XI_CAST(uint32_t *, 0x1045f040u));
-    t22 = machine_edx;
+    t22 = (*out_edx);
     *out_eax = arg1;
     *out_edx = t22;
-    t23 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (XI_GLOBAL(uint32_t, 0x1045ec20u))), arg1, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t24 = machine_edx;
+    t23 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (XI_GLOBAL(uint32_t, 0x1045ec20u))), arg1, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (*out_edx);
     if ((int32_t)edi <= 1)
     {
         eax = t23;
@@ -224,15 +223,15 @@ L_100345b1: ;
         (KzObject_SetScale(XI_CAST(uint32_t *, esi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), XI_CAST(uint32_t *, ebx + 0x1cu)), 0u);
         t26 = esi + (XI_GLOBAL(uint32_t, 0x1045ec20u));
         *out_eax = t26;
-        t27 = (KzFQuat_fn_10032fa0(XI_CAST(struct KzFQuat *, ebx), t26, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t27 = (KzFQuat_fn_10032fa0(XI_CAST(struct KzFQuat *, ebx), t26, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         *out_edx = (XI_GLOBAL(uint32_t, 0x1045ec20u));
         t28 = (XI_GLOBAL(uint32_t, 0x1045ec20u));
         KzObject_GetPos(XI_CAST(unsigned char *, esi + t28), XI_CAST(uint32_t *, ebx + 0x10u));
-        t29 = machine_edx;
+        t29 = (*out_edx);
         t30 = t25 * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
         *out_edx = t29;
-        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, esi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t30, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t31 = machine_edx;
+        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, esi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t30, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t31 = (*out_edx);
         t32 = arg_0x14 - 1u;
         t33 = arg_0x14;
         arg_0x14 = (uint32_t)(t32);

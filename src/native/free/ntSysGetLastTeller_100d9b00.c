@@ -3,7 +3,7 @@
 #include "ntSysGetLastTeller_100d9b00.h"
 #include "FsAcquaintanceContainer_getRecvPerson_1018dc70.h"
 
-void ntSysGetLastTeller(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void ntSysGetLastTeller(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +13,7 @@ void ntSysGetLastTeller(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint3
     if ((XI_GLOBAL(uint32_t, 0x1066268cu)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar1 = (FsAcquaintanceContainer_getRecvPerson(in_ecx, 0u, &pnx_callee_eax), 0u);
+      uVar1 = (FsAcquaintanceContainer_getRecvPerson((*out_ecx), 0u, &pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

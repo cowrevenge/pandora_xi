@@ -6,11 +6,10 @@
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
 #include "XiSkeletonActor_XiSkeletonActor_clear_motion_queue_slot_100ce070.h"
 
-void XiEvent_CodeClearMotionQueue(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+void XiEvent_CodeClearMotionQueue(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,10 +33,10 @@ uint32_t eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
         xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
     t1 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, &pnx_callee_eax), 0u));
-        t2 = in_edx;
+        t2 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t3 = (uint32_t)(uintptr_t)(XiEvent_GetActorIndex(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, (uint32_t)(uintptr_t)(self), t2, in_esi, t2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
+    t3 = (uint32_t)(uintptr_t)(XiEvent_GetActorIndex(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), t2, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         if ((uint8_t)t3 == 1u)
         {
             xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
@@ -51,13 +50,13 @@ uint32_t eax;
                     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10330ebcu));
                     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (160));
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                    t5 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t4), 0x10330ebcu, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-                    t6 = in_edx;
+                    t5 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t4), 0x10330ebcu, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                    t6 = (*out_edx);
                     if ((uint8_t)t5 != 0u)
                     {
                         edx = t6;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        (XiSkeletonActor_XiSkeletonActor_clear_motion_queue_slot(XI_CAST(struct XiSkeletonActor *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (160))), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                        (XiSkeletonActor_XiSkeletonActor_clear_motion_queue_slot(XI_CAST(struct XiSkeletonActor *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (160))), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     }
                 }
             }

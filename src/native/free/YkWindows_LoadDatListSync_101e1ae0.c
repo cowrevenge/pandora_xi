@@ -3,10 +3,9 @@
 #include "YkWindows_LoadDatListSync_101e1ae0.h"
 #include "YkWindows_LoadDatSync_101e24f0.h"
 
-void YkWindows_LoadDatListSync(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWindows_LoadDatListSync(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +26,8 @@ L_101e1aea: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = YkWindows_LoadDatSync(XI_CAST(unsigned char *, esi), edi, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
-        t2 = machine_edx;
+        t1 = YkWindows_LoadDatSync(XI_CAST(unsigned char *, esi), edi, 0u, 0u, 0u, eax, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = (*out_edx);
         if ((uint8_t)t1 == 0u)
         {
             eax = t1;

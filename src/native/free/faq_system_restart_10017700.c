@@ -7,7 +7,7 @@
 #include "gcPolMessageInit_100f76b0.h"
 #include "nt_sys_clear_restart_flags_10017660.h"
 
-void faq_system_restart(uint32_t in_ecx, uint32_t in_edx)
+void faq_system_restart(uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -21,8 +21,8 @@ void faq_system_restart(uint32_t in_ecx, uint32_t in_edx)
       if (iVar1 < 0) {
         (ErrorReport_NoOpVarargsA(), 0u);
       }
-      gcPolMessageInit(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx);
-      NetCellFont_BeginGlobalRequests();
+      gcPolMessageInit((XI_GLOBAL(uint32_t, 0x10456a28u)), (*out_ecx), &pnx_callee_eax, &pnx_callee_ecx);
+      NetCellFont_BeginGlobalRequests((XI_GLOBAL(uint32_t, 0x10456a28u)), 0u, 0u, 0u, (*out_edx), 0u);
       XI_GLOBAL(uint32_t, 0x104570e0u) = (uint32_t)(0);
 ;
       return;

@@ -5,10 +5,8 @@
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_c_100f72b0.h"
 
-void YkWndMessage_YkWndMessage_do_AddMessage7Code37B(uint32_t pnx_entry, struct YkWndMessage *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndMessage_YkWndMessage_do_AddMessage7Code37B(uint32_t pnx_entry, struct YkWndMessage *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[248];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 208;
@@ -24,15 +22,15 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10200092u: eax = machine_eax; in_esi = xi_ld32(pnx_sp0 + (-132)); *out_esi = xi_ld32(pnx_sp0 + (-132)); goto E_10200092;
-    case 0x1020009fu: eax = machine_eax; edx = in_edx; goto E_1020009f;
-    case 0x102000a9u: eax = machine_eax; edx = in_edx; self = XI_CAST(struct YkWndMessage *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-132)); *out_esi = xi_ld32(pnx_sp0 + (-132)); goto E_102000a9;
-    case 0x102000f1u: eax = machine_eax; edx = in_edx; self = XI_CAST(struct YkWndMessage *, machine_esi); goto E_102000f1;
-    case 0x10200122u: eax = machine_eax; edx = in_edx; goto E_10200122;
-    case 0x10200129u: eax = machine_eax; edx = in_edx; goto E_10200129;
-    case 0x10200132u: eax = machine_eax; edx = in_edx; goto E_10200132;
-    case 0x1020013cu: eax = machine_eax; edx = in_edx; goto E_1020013c;
-    case 0x10200143u: eax = machine_eax; edx = in_edx; goto E_10200143;
+    case 0x10200092u: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-132)); *out_esi = xi_ld32(pnx_sp0 + (-132)); goto E_10200092;
+    case 0x1020009fu: eax = (*out_eax); edx = (*out_edx); goto E_1020009f;
+    case 0x102000a9u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YkWndMessage *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-132)); *out_esi = xi_ld32(pnx_sp0 + (-132)); goto E_102000a9;
+    case 0x102000f1u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YkWndMessage *, machine_esi); goto E_102000f1;
+    case 0x10200122u: eax = (*out_eax); edx = (*out_edx); goto E_10200122;
+    case 0x10200129u: eax = (*out_eax); edx = (*out_edx); goto E_10200129;
+    case 0x10200132u: eax = (*out_eax); edx = (*out_edx); goto E_10200132;
+    case 0x1020013cu: eax = (*out_eax); edx = (*out_edx); goto E_1020013c;
+    case 0x10200143u: eax = (*out_eax); edx = (*out_edx); goto E_10200143;
     default: break;
     }
 E_10200080:
@@ -42,7 +40,7 @@ E_10200080:
 E_10200092:
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x7au));
     xi_st32(pnx_sp0 + (-180), xi_ld32(pnx_sp0 + (-132)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
 E_1020009f:
     *out_esi = xi_ld32(pnx_sp0 + (-132));
     return;
@@ -80,7 +78,7 @@ E_102000f1:
     *out_edx = t2;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-172)));
     t5 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_c(t4, 0u, 0u, 0u);
-    t6 = in_edx;
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_10200122:
@@ -93,7 +91,7 @@ E_10200129:
 E_10200132:
             xi_st32(pnx_sp0 + (-136), (uint32_t)(0x10u));
             xi_st32(pnx_sp0 + (172), xi_ld32(pnx_sp0 + (-132)));
-            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
 E_1020013c:
         XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);

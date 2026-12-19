@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcItemMaxSpaceGet_100eb940.h"
 
-uint32_t gcItemMaxSpaceGet(uint32_t *sp0, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t gcItemMaxSpaceGet(uint32_t arg_0x4, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

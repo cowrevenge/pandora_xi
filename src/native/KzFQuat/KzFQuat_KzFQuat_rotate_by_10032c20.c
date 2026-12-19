@@ -4,7 +4,7 @@
 #include "KzFQuat_KzFQuat_mul_10032b50.h"
 #include "Quat_SetIdentityChained_10032a40.h"
 
-uint32_t KzFQuat_KzFQuat_rotate_by(struct KzFQuat *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KzFQuat_KzFQuat_rotate_by(struct KzFQuat *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
@@ -30,9 +30,9 @@ double d2;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(in_edi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-60)));
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), 0u, 0u, &pnx_callee_eax), 0u);
-    t1 = machine_edx;
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), 0u, 0u, &pnx_callee_eax), 0u);
+    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
+    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-48), (uint32_t)((self->field_0x0)));
     d2 = (double)(float)-(double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0));
     xi_stf32(pnx_sp0 + (-32), (float)((float)d2));

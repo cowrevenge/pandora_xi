@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_XiControlActor_get_magic_caster_100a96b0.h"
 #include "CXiSchStatus_GetCaster_1018c940.h"
+#include "CXiSchStatus_fn_1018ca20_1018ca20.h"
 
-uint32_t XiControlActor_XiControlActor_get_magic_caster(struct XiControlActor *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiControlActor_XiControlActor_get_magic_caster(struct XiControlActor *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,11 +20,11 @@ uint32_t eax;
     uint32_t t6;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, arg1), eax, arg1, edx, edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, arg1), eax, arg1, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
-    t4 = machine_edx;
+    t3 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, arg1), 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     if (t3 != 0u)
     {
         edx = t4;

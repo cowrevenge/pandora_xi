@@ -6,10 +6,9 @@
 #include "CBaseList_RemoveI_10269c30.h"
 #include "CCmdQueue_SetTimeAdvise_10269570.h"
 
-uint32_t CCmdQueue_Remove(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CCmdQueue_Remove(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -56,7 +55,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-40)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))))((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 8u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (48)) != 0u)
@@ -84,8 +83,8 @@ L_10269461: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
     t3 = (CBaseList_GetI(eax, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 == arg1)
     {
         ecx = t4;
@@ -98,8 +97,8 @@ L_10269461: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
     (CBaseList_GetNextI(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), &pnx_callee_eax), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-24)) != 0u)
     {
         eax = xi_ld32(pnx_sp0 + (-24));
@@ -115,7 +114,7 @@ L_102694b4: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))))(ecx, (uint32_t)(uintptr_t)(self + 8u));
-    t14 = machine_edx;
+    t14 = (*out_edx);
     t15 = xi_ld32(pnx_sp0 + (-12));
     t16 = xi_ld32(pnx_sp0 + (-28));
     t17 = xi_ld32(pnx_sp0 + (-32));
@@ -147,15 +146,15 @@ L_10269497: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
     CBaseList_RemoveI(XI_CAST(unsigned char *, esi), eax);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1 + 0xcu));
     *out_eax = arg1 + 0xcu;
     *out_edx = t8;
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (8))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (12)), arg1 + 0xcu);
-    t10 = machine_edx;
-    t11 = (uint32_t)(uintptr_t)((CCmdQueue_SetTimeAdvise((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), t10, t10, &pnx_callee_edx), 0u));
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t10 = (*out_edx);
+    t11 = (uint32_t)(uintptr_t)((CCmdQueue_SetTimeAdvise((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     eax = t11;
     ecx = t12;
     edx = t13;

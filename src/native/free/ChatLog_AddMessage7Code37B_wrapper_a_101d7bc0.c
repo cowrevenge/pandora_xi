@@ -30,7 +30,7 @@ uint32_t ecx;
     t3 = (t2 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (14));
     t4 = (arg1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex(XI_CAST(unsigned char *, ecx), t4, t3, t2, t1, ecx, 0u, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex(XI_CAST(unsigned char *, ecx), t4, t3, t2, t1, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return;
 L_101d7bf2: ;
     if ((uint8_t)edx == 0xf3u)

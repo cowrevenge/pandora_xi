@@ -3,7 +3,7 @@
 #include "JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper_1014b650.h"
 #include "JobPointCategoryMenuSubA_OnCreate_shared_step_1014b630.h"
 
-void JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

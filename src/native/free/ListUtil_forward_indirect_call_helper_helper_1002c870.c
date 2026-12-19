@@ -3,7 +3,7 @@
 #include "ListUtil_forward_indirect_call_helper_helper_1002c870.h"
 #include "ListUtil_return_false_indirect_1002c850.h"
 
-void ListUtil_forward_indirect_call_helper_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void ListUtil_forward_indirect_call_helper_helper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -5,10 +5,10 @@
 #include "MenuPanels_InitDrawRect_10234630.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 
-uint32_t CIwHnHead_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CIwHnHead_OnInitialUpdatePrimitive(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,18 +37,18 @@ uint32_t t1;
     *out_eax = t2;
     *out_edx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-    t4 = in_edx;
+    t3 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 2u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-    t6 = in_edx;
+    t5 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 2u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
-    t8 = in_edx;
-    t9 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 4u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    t7 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
+    t9 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 4u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (105), (uint8_t)(0u));
     t10 = (t9 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))) + (12));
-    (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(self + (8))), t10, 3u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), (XI_GLOBAL(uint32_t, 0x10578158u)), (XI_GLOBAL(uint32_t, 0x10578158u)), &pnx_callee_eax), 0u);
+    (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(self + (8))), t10, 3u, (XI_GLOBAL(uint32_t, 0x10578158u)), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (136));
     xi_st32(self + (3136), (uint32_t)(t11));
     t12 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u))) - 0x10u;
@@ -57,7 +57,7 @@ uint32_t t1;
     t13 = (XI_GLOBAL(uint32_t, 0x106218b8u));
     t14 = (XI_GLOBAL(uint32_t, 0x106218b4u));
     t15 = (MenuPanels_InitDrawRect(XI_CAST(uint32_t *, t11), t12, 0x40u, 0xaau, 3u, 0x40u), 0u);
-    t16 = in_edx;
+    t16 = (*out_edx);
     *out_edx = t16;
     return t15;
     return 0u;

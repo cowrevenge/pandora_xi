@@ -4,11 +4,9 @@
 #include "SqshTriStrip_in_file_sqshTriStrip_inner_step_102b44d0.h"
 #include "sqMemFree_10276110.h"
 
-void SqshTriStrip_in_file_sqshTriStrip(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqshTriStrip_in_file_sqshTriStrip(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -49,14 +47,14 @@ uint32_t eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
         (SqshTriStrip_in_file_sqshTriStrip_inner_step(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)))), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0x530u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0x103be980u));
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (72));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t7));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-        t8 = sqMemFree(t7, 0x103be980u, 0x530u, 0u, eax, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        t8 = sqMemFree(t7, 0x103be980u, 0x530u, 0u, eax, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(arg1));
         xi_st32(XI_PTR(unsigned char *, arg1) + (72), (uint32_t)(uintptr_t)(self));
         eax = t8;

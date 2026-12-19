@@ -4,7 +4,7 @@
 #include "KzFQuat_fn_10032a70_10032a70.h"
 #include "Quat_SetIdentityChained_10032a40.h"
 
-void Skel_LoadBindPoseToScratch(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void Skel_LoadBindPoseToScratch(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
@@ -26,8 +26,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-20)));
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, edx, &pnx_callee_eax), 0u);
-    t1 = machine_edx;
+    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
     if (xi_ld32(self + (4)) == 0u)
     {
         eax = xi_ld32(self + (4));
@@ -75,7 +75,7 @@ L_1003478d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t8 = (KzFQuat_fn_10032a70(), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 }

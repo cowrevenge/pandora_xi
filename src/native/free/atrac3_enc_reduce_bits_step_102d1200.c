@@ -5,8 +5,6 @@
 
 uint32_t atrac3_enc_reduce_bits_step(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,7 +32,7 @@ double d10;
     t3 = arg_0x8;
     t4 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (atrac3_enc_band_noise_level(t4, t3, t2, t1, esi, 0u, t4, t3, t1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (atrac3_enc_band_noise_level(t4, t3, t2, t1, esi, 0u, t4, t3, t1, pnx_st, pnx_top, 0u), 0u);
     t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (20)) * 0x2bu << 0x10u;
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x10344e4cu + t2 * 0xcu + (t5 >> 0x17u) * 0xcu - xi_ld32(XI_PTR(unsigned char *, t3) + (20)) * 4u)) - (t5 & 0x7f800000u);
     t7 = xi_ld32(XI_PTR(unsigned char *, 0x10344e9cu + t2 * 4u));

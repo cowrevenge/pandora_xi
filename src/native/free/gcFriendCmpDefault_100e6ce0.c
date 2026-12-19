@@ -7,7 +7,7 @@
 #include "gcFriendOnlineCheck_100e76e0.h"
 #include "gcFriendRealCheck_100e76a0.h"
 
-void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -59,7 +59,7 @@ void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uin
       }
       iVar4 = uVar3 - uVar2;
       if (iVar4 == 0) {
-        iVar4 = gcFriendCmpDefault_inner_step(param_1, param_2, 0u, in_edx);
+        iVar4 = gcFriendCmpDefault_inner_step(param_1, param_2, 0u, (*out_edx));
       }
       *out_eax = (uint32_t)(iVar4); return;
 /* COW_LIFTED END */

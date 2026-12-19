@@ -3,10 +3,9 @@
 #include "XiActor_XiActor_owner_is_skeleton_kind_10085510.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 
-uint32_t XiActor_XiActor_owner_is_skeleton_kind(struct XiActor *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiActor_XiActor_owner_is_skeleton_kind(struct XiActor *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,7 +33,7 @@ L_1008551d: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(esi);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         edx = t3;
@@ -46,9 +45,9 @@ L_1008551d: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))(esi, 0x1032b108u);
-    t6 = machine_edx;
-    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t5), 0x1032b108u, t6, t6, &pnx_callee_eax, &pnx_callee_edx);
-    t8 = machine_edx;
+    t6 = (*out_edx);
+    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t5), 0x1032b108u, t6, t6, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {
         edx = t8;

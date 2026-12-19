@@ -5,9 +5,11 @@
 
 void XiEvent_CodeSetEventModeLocal(unsigned char *self, uint32_t esi, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t addr = 0u;
 /* 100b6185: call 0x100af4b0 with one stack argument (1), callee pops it. */
-    uint32_t eax = (XiEvent_getwork(1u, eax, 0u, 0u), 0u);
+    uint32_t eax = (XiEvent_getwork(1u, eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* Original saved/restored esi around the call. */
     *out_esi = saved_esi;

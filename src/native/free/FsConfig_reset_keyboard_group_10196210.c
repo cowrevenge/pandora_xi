@@ -4,7 +4,7 @@
 #include "SetChatFilterValue_10193bc0.h"
 #include "config_get_value_10193850.h"
 
-void FsConfig_reset_keyboard_group(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void FsConfig_reset_keyboard_group(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -21,14 +21,14 @@ void FsConfig_reset_keyboard_group(uint32_t *param_1, uint32_t in_eax, uint32_t 
       do {
     iVar2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 4u)) + iVar3);
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (4)) == 0x43) {
-          uVar1 = (config_get_value(171u, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+          uVar1 = (config_get_value(171u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
         }
         else {
           uVar1 = xi_ld32(XI_PTR(unsigned char *, iVar2) + (32));
         }
         xi_st32(XI_PTR(unsigned char *, iVar2) + (8), (uint32_t)(uVar1));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (36)) != 0) {
-          (SetChatFilterValue(0u, XI_CAST(unsigned char *, 0u), in_ecx, xi_ld32(XI_PTR(unsigned char *, iVar2) + (4)), uVar1, in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          (SetChatFilterValue(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, iVar2) + (4)), uVar1, in_ecx, in_edi, (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }
         iVar3 = iVar3 + 0x2c;
       } while (iVar3 < 0x2051);

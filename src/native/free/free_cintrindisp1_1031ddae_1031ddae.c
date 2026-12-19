@@ -3,7 +3,7 @@
 #include "free_cintrindisp1_1031ddae_1031ddae.h"
 #include "free_ctrandisp2_1031de3a_1031de3a.h"
 
-uint32_t free_cintrindisp1_1031ddae(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t free_cintrindisp1_1031ddae(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_c0 = 0u;
     uint32_t pnx_callee_c2 = 0u;
@@ -36,8 +36,8 @@ double d11;
 ;
     switch (pnx_entry)
     {
-    case 0x1031ddcdu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031ddcd;
-    case 0x1031dde0u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031dde0;
+    case 0x1031ddcdu: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031ddcd;
+    case 0x1031dde0u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031dde0;
     default: break;
     }
 E_1031ddae:
@@ -57,8 +57,8 @@ E_1031ddc8:
     xi_st32(pnx_sp0 + (-732), xi_ld32(pnx_sp0 + (-728)));
 
     t2 = ((uint32_t (*)(void))(uintptr_t)0x1031af50u)();
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     t5 = machine_ebx;
     d6 = xi_fpop(pnx_st, pnx_top);
     (*pnx_top) = ((*pnx_top) - 1u) & 7u;
@@ -80,7 +80,7 @@ E_1031ddcd:
     xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
 
     t9 = (free_ctrandisp2_1031de3a(0u, 0u, 0u, 0u, 0u, 0u, eax, 0u, ebx, 0u, 0u, 0u, eax, 0u, ebx, 0u, 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_c0, &pnx_callee_c2, &pnx_callee_c3, &pnx_callee_df, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
     (*pnx_top) = ((*pnx_top) - 1u) & 7u;
     eax = t9;

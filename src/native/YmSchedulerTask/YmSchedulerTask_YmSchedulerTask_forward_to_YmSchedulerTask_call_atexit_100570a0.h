@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmSchedulerTask_YmSchedulerTask_forward_to_YmSchedulerTask_call_atexit(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void YmSchedulerTask_YmSchedulerTask_forward_to_YmSchedulerTask_call_atexit(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_100570c0_100570a0(uint32_t a0, uint32_t a1, uint32_t a2);

@@ -6,7 +6,7 @@
 #include "XiPng_XiPng_clear_102539e0.h"
 #include "XiPng_XiPng_load_from_file_10253a40.h"
 
-void XiPng_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+void XiPng_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -27,11 +27,11 @@ void XiPng_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32
         xi_st8(XI_PTR(unsigned char *, param_2 + 1u * (uint32_t)((int)param_1 + iVar2)), (uint8_t)(cVar1));
         param_2 = param_2 + 1;
       } while (cVar1 != '\0');
-      cVar1 = XiPng_XiPng_load_from_file(XI_CAST(struct XiPng *, in_ecx), param_3, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      cVar1 = XiPng_XiPng_load_from_file(XI_CAST(struct XiPng *, (*out_ecx)), param_3, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 != '\0') {
-        iVar2 = Mem_AllocDefault(124u, in_edx, in_edx, &pnx_callee_edx);
+        iVar2 = Mem_AllocDefault(124u, (*out_edx), (*out_edx), &pnx_callee_edx);
         if (iVar2 != 0) {
-          uVar3 = CYyIcon_CYyIcon_ctor(0u, XI_CAST(struct CYyIcon *, 0), xi_ld32(XI_PTR(unsigned char *, param_1) + (516)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (516))), in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+          uVar3 = CYyIcon_CYyIcon_ctor(0u, XI_CAST(struct CYyIcon *, 0), xi_ld32(XI_PTR(unsigned char *, param_1) + (516)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (516))), (*out_eax), in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_zf, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
           xi_st32(XI_PTR(unsigned char *, param_1) + (520), (uint32_t)(uVar3));
           *out_eax = (uint32_t)(param_1); return;
         }

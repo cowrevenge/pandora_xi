@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "nt_global_state_routine_100dbd20.h"
 
-uint32_t nt_global_state_routine(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t nt_global_state_routine(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,12 +16,12 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100dbd29u: eax = in_eax; ecx = in_ecx; goto E_100dbd29;
-    case 0x100dbd2cu: eax = in_eax; ecx = in_ecx; goto E_100dbd2c;
-    case 0x100dbd3cu: eax = in_eax; ecx = in_ecx; goto E_100dbd3c;
-    case 0x100dbd3fu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100dbd3f;
-    case 0x100dbd85u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100dbd85;
-    case 0x100dbd88u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100dbd88;
+    case 0x100dbd29u: eax = (*out_eax); ecx = (*out_ecx); goto E_100dbd29;
+    case 0x100dbd2cu: eax = (*out_eax); ecx = (*out_ecx); goto E_100dbd2c;
+    case 0x100dbd3cu: eax = (*out_eax); ecx = (*out_ecx); goto E_100dbd3c;
+    case 0x100dbd3fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100dbd3f;
+    case 0x100dbd85u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100dbd85;
+    case 0x100dbd88u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100dbd88;
     default: break;
     }
 E_100dbd20:

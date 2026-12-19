@@ -3,9 +3,8 @@
 #include "os_version_service_pack_string_10015fc0.h"
 #include "fn_10313683_10313683.h"
 
-uint32_t os_version_service_pack_string(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_zf, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_edi)
+uint32_t os_version_service_pack_string(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_zf, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[236];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,20 +18,20 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10015ff1u: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_10015ff1;
-    case 0x10016000u: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_10016000;
-    case 0x10016009u: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_10016009;
-    case 0x1001600fu: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_1001600f;
-    case 0x1001601eu: ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_1001601e;
-    case 0x10016027u: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_10016027;
-    case 0x1001602cu: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_1001602c;
-    case 0x1001603bu: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_1001603b;
-    case 0x10016044u: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_10016044;
-    case 0x10016046u: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_10016046;
-    case 0x10016055u: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_10016055;
-    case 0x1001605eu: eax = in_eax; in_edi = machine_edi; zf = in_zf; goto E_1001605e;
-    case 0x10016060u: eax = in_eax; in_edi = machine_edi; zf = in_zf; goto E_10016060;
-    case 0x1001609cu: eax = in_eax; ecx = in_ecx; in_edi = machine_edi; zf = in_zf; goto E_1001609c;
+    case 0x10015ff1u: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_10015ff1;
+    case 0x10016000u: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_10016000;
+    case 0x10016009u: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_10016009;
+    case 0x1001600fu: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_1001600f;
+    case 0x1001601eu: ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_1001601e;
+    case 0x10016027u: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_10016027;
+    case 0x1001602cu: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_1001602c;
+    case 0x1001603bu: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_1001603b;
+    case 0x10016044u: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_10016044;
+    case 0x10016046u: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_10016046;
+    case 0x10016055u: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_10016055;
+    case 0x1001605eu: eax = (*out_eax); in_edi = machine_edi; zf = in_zf; goto E_1001605e;
+    case 0x10016060u: eax = (*out_eax); in_edi = machine_edi; zf = in_zf; goto E_10016060;
+    case 0x1001609cu: eax = (*out_eax); ecx = (*out_ecx); in_edi = machine_edi; zf = in_zf; goto E_1001609c;
     default: break;
     }
 E_10015fc0:
@@ -111,7 +110,7 @@ E_10016060:
     xi_st32(pnx_sp0 + (-152), (uint32_t)(0u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-152)));
-    t1 = (fn_10313683(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), 0x1035069cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152)), 0u, ecx, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (fn_10313683(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), 0x1035069cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152)), 0u, ecx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     *out_edi = in_edi;
     return -(0u < (uint16_t)arg5) + 1u;
 L_1001609c: ;

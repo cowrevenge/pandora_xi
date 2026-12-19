@@ -1,10 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bc830.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCategory_fn_101bc830_101bc830.h"
+#include "YkCommon_CompareMapped_101c88a0.h"
 #include "fn_10312980_10312980.h"
+#include "free_strnicmp_10325d40_10325d40.h"
 
-uint32_t FsWordCategory_fn_101bc830(struct FsWordCategory *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t FsWordCategory_fn_101bc830(struct FsWordCategory *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,21 +47,21 @@ L_101bc85c: ;
     if (zf || sf != of) goto L_101bc87d;
     if ((int32_t)eax > 3) goto L_101bc87d;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c88a0u)(arg1, ecx, arg2, 1u);
-    t2 = in_edx;
+    t1 = YkCommon_CompareMapped(0u, arg1, ecx, arg2, 1u, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, arg1, ecx, arg2, 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
 L_101bc87d: ;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t3 = fn_10312980(arg1, ecx, arg2, 0u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     return t3;
 L_101bc890: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10325d40u)(arg1, ecx, arg2);
-    t6 = in_edx;
+    t5 = free_strnicmp_10325d40(arg1, ecx, arg2, in_eax, 0u, 0u, (*out_ecx), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
     return t5;
 L_101bc8a3: ;

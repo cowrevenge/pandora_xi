@@ -3,7 +3,7 @@
 #include "Plant3Menu_OnActive_10206b50.h"
 #include "plant_menu_set_active_flag_10206b20.h"
 
-void Plant3Menu_OnActive(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx)
+void Plant3Menu_OnActive(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

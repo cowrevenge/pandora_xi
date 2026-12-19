@@ -3,7 +3,7 @@
 #include "Chn_GetSubIndex_wrapper_1026f8d0.h"
 #include "Chn_GetSubIndex_1027df90.h"
 
-void Chn_GetSubIndex_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void Chn_GetSubIndex_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -35,7 +35,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t3 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t2), &pnx_callee_eax), 0u);
-        t4 = machine_edx;
+        t4 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t3));
         eax = t3;
         edx = t4;

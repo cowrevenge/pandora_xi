@@ -3,12 +3,12 @@
 #include "CCmdQueue_ctor_eh_unwind_0_10327f60.h"
 #include "call_DeleteCriticalSection_1025e8b0.h"
 
-void CCmdQueue_ctor_eh_unwind_0(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CCmdQueue_ctor_eh_unwind_0(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_1025e8b0_10327f60((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)));
+    pnx_tail_1025e8b0_10327f60((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))));
     return;
       return;
 /* COW_LIFTED END */

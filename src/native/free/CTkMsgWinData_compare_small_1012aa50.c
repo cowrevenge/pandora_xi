@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMsgWinData_compare_small_1012aa50.h"
 
-void CTkMsgWinData_compare_small(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkMsgWinData_compare_small(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,11 +15,11 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1012aa58u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1012aa58;
-    case 0x1012aa5eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1012aa5e;
-    case 0x1012aa65u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1012aa65;
-    case 0x1012aa6fu: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_1012aa6f;
-    case 0x1012aa73u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1012aa73;
+    case 0x1012aa58u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1012aa58;
+    case 0x1012aa5eu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1012aa5e;
+    case 0x1012aa65u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1012aa65;
+    case 0x1012aa6fu: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); goto E_1012aa6f;
+    case 0x1012aa73u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1012aa73;
     default: break;
     }
 E_1012aa50:
@@ -50,7 +50,7 @@ E_1012aa6f:
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(eax))(ecx, ecx);
-            t2 = machine_edx;
+            t2 = (*out_edx);
             eax = t1;
             edx = t2;
         }

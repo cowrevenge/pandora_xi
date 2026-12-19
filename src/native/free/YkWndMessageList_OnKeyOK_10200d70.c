@@ -6,10 +6,9 @@
 #include "YkWndMessageList_GetCurEntry_10200610.h"
 #include "pol_message_request_open_100f75f0.h"
 
-uint32_t YkWndMessageList_OnKeyOK(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMessageList_OnKeyOK(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,8 +29,8 @@ uint32_t eax;
     if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) == 0u) goto L_10200d8f;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 L_10200d89: ;
@@ -40,8 +39,8 @@ L_10200d89: ;
 L_10200d8f: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)((YkWndMessageList_GetCurEntry((uint32_t)(uintptr_t)(self), eax, edx, 0u, &pnx_callee_eax), 0u));
-    t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)((YkWndMessageList_GetCurEntry((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (*out_edx);
     if (t3 == 0u)
     {
         eax = t3;
@@ -58,7 +57,7 @@ L_10200d8f: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t9 = pol_message_request_open(t8, t7, t6, t5, &pnx_callee_eax);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     if (t9 != 0u)
     {
         eax = t9;
@@ -76,8 +75,8 @@ L_10200d8f: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t11 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t12 = machine_edx;
+        t11 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (*out_edx);
         eax = t11;
         edx = t12;
     }

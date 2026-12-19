@@ -19,7 +19,7 @@ uint32_t ecx;
     if ((XI_GLOBAL(uint32_t, 0x10578440u)) == 0u) goto L_1014bbdf;
     ecx = (XI_GLOBAL(uint32_t, 0x10578440u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    JobPointCategoryMenuSubA_do_SetItem(0u, XI_CAST(unsigned char *, ecx), in_eax, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    JobPointCategoryMenuSubA_do_SetItem(0u, XI_CAST(unsigned char *, ecx), in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
 L_1014bbdf: ;
     return;
 }

@@ -3,7 +3,7 @@
 #include "XiActor_AddLockStatus_10083300.h"
 #include "XiAtelBuff_AddLockStatus_100a4140.h"
 
-uint32_t XiActor_AddLockStatus(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+uint32_t XiActor_AddLockStatus(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -12,7 +12,7 @@ uint32_t XiActor_AddLockStatus(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
     if ((int32_t)(*(uint32_t *)((char *)(param_1) + 112u)) == 0) {
         return 0;
       }
-      return (XiAtelBuff_AddLockStatus(XI_CAST(uint32_t *, in_ecx)), 0u);
+      return (XiAtelBuff_AddLockStatus(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

@@ -3,10 +3,8 @@
 #include "SqhiNode_logic_small_10291fd0.h"
 #include "SqhiNode_logic_small_10291fd0.h"
 
-void SqhiNode_logic_small(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void SqhiNode_logic_small(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,7 +16,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = arg1;
 L_10291fd5: ;
@@ -33,9 +31,9 @@ L_10291fd5: ;
         eax = t1;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t2 = (SqhiNode_logic_small(XI_CAST(unsigned char *, ecx), eax, in_eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = (SqhiNode_logic_small(XI_CAST(unsigned char *, ecx), eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;

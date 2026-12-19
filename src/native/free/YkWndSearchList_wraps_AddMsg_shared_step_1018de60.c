@@ -22,7 +22,7 @@ unsigned af;
 
     if ((int32_t)xi_ld32(self + (4)) <= 0)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_4 = 0u;
     }
     else

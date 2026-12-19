@@ -4,11 +4,10 @@
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,8 +25,8 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, ecx), eax, ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-            t2 = machine_edx;
+            t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, ecx), eax, ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t2 = (*out_edx);
             (YmResource_fn_10071050(eax, 0x10662f18u, 0u, 0u, 0u), 0u);
             XI_GLOBAL(uint32_t, 0x10662f18u) = (uint32_t)(0u);
 ;

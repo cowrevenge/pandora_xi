@@ -3,14 +3,15 @@
 #include "CMediaType_assign_1026a210.h"
 #include "CMediaType_assign_am_type_1026a1f0.h"
 
-void CMediaType_assign(uint32_t param_1, uint32_t param_2, uint32_t in_edx, uint32_t *out_eax)
+void CMediaType_assign(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMediaType_assign_am_type(param_1, param_2, in_edx, &pnx_callee_eax), 0u);
+    (CMediaType_assign_am_type(param_1, param_2, &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

@@ -3,7 +3,7 @@
 #include "StMemWindowInit_10251d60.h"
 #include "StMemWindowDraw_do_FindArena_10275630.h"
 
-void StMemWindowInit(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx)
+void StMemWindowInit(uint32_t *param_1, uint32_t in_eax, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +15,7 @@ void StMemWindowInit(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32
 ;
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(1);
 ;
-      uVar1 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, in_ecx), in_edi, 0u, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+      uVar1 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, (*out_ecx)), in_edi, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uVar1);
 ;
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(10);

@@ -3,7 +3,7 @@
 #include "YmSchedulerTask_YmSchedulerTask_call_atexit_a_10057110.h"
 #include "fn_103134c6_103134c6.h"
 
-void YmSchedulerTask_YmSchedulerTask_call_atexit_a(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void YmSchedulerTask_YmSchedulerTask_call_atexit_a(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void YmSchedulerTask_YmSchedulerTask_call_atexit_a(uint32_t param_1, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    fn_103134c6(268792096u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    fn_103134c6(268792096u, in_eax, (*out_edx), in_eax, param_1, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -9,14 +9,12 @@
 #include "SqsdSampling_DrawPasses_102990b0.h"
 #include "SqsnScene_DrawPassByKind_step_ApplyLighting_102b2b40.h"
 
-void SqsnScene_DrawPassByKind(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8)
+void SqsnScene_DrawPassByKind(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -29,15 +27,15 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102a1f51u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f51;
-    case 0x102a1f58u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f58;
-    case 0x102a1f61u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f61;
-    case 0x102a1f6au: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f6a;
-    case 0x102a1f73u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f73;
-    case 0x102a1f7cu: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f7c;
-    case 0x102a1f85u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f85;
-    case 0x102a1f8eu: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; goto E_102a1f8e;
-    case 0x102a1f97u: eax = in_eax; ecx = in_ecx; goto E_102a1f97;
+    case 0x102a1f51u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f51;
+    case 0x102a1f58u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f58;
+    case 0x102a1f61u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f61;
+    case 0x102a1f6au: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f6a;
+    case 0x102a1f73u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f73;
+    case 0x102a1f7cu: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f7c;
+    case 0x102a1f85u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f85;
+    case 0x102a1f8eu: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_102a1f8e;
+    case 0x102a1f97u: eax = in_eax; ecx = (*out_ecx); goto E_102a1f97;
     default: break;
     }
 E_102a1f40:
@@ -62,43 +60,43 @@ L_102a1f58: ;
 E_102a1f58:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqsdSampling_DrawPasses(0u, ecx, in_edx, eax, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, in_fswx, in_ebx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    SqsdSampling_DrawPasses(0u, ecx, in_edx, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_102a1f61: ;
 E_102a1f61:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqsdAniso_DrawPasses(ecx, in_edx, eax, 0u, 0u, ecx, 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    SqsdAniso_DrawPasses(ecx, in_edx, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_102a1f6a: ;
 E_102a1f6a:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqsdGeneric_DrawPasses(ecx, in_edx, 0u, 0u, ecx, 0u, in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    SqsdGeneric_DrawPasses(ecx, in_edx, 0u, 0u, 0u, 0u, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_102a1f73: ;
 E_102a1f73:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqsdGlow_do_ApplyShader(0u, ecx, in_edx, eax, ecx, in_edx, in_esi, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return;
+    SqsdGlow_do_ApplyShader(0u, ecx, in_edx, in_edx, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_102a1f7c: ;
 E_102a1f7c:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqsdCartoon_Draw(0u, ecx, in_edx, eax, ecx, in_edi, in_edx, in_esi, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    SqsdCartoon_Draw(0u, ecx, in_edx, in_edi, in_edx, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_102a1f85: ;
 E_102a1f85:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    Drawable_DrawTwoPass(0u, ecx, in_edx, eax, ecx, in_edi, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    Drawable_DrawTwoPass(0u, ecx, in_edx, in_edi, in_esi, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_102a1f8e: ;
 E_102a1f8e:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqsnScene_DrawPassByKind_step_ApplyLighting(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, eax, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    SqsnScene_DrawPassByKind_step_ApplyLighting(0u, XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_102a1f97: ;
 E_102a1f97:

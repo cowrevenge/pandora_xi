@@ -5,10 +5,9 @@
 #include "XiAtelBuff_Reset_1008a350.h"
 #include "XiAtelBuff_fn_10092900_10092900.h"
 
-void char_update_reset_atel_buff(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx)
+void char_update_reset_atel_buff(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -44,13 +43,13 @@ L_10099a4d: ;
                 *out_ebx = arg2;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                t1 = (XiAtelBuff_EventDelete(XI_CAST(unsigned char *, ecx), (uint16_t)arg1, ecx, machine_edx, (uint16_t)arg1, &pnx_callee_eax), 0u);
-                t2 = machine_edx;
-                t3 = (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))), t2, esi, t2, &pnx_callee_edx), 0u);
-                t4 = machine_edx;
+                t1 = (XiAtelBuff_EventDelete(XI_CAST(unsigned char *, ecx), (uint16_t)arg1, ecx, (*out_edx), (uint16_t)arg1, &pnx_callee_eax), 0u);
+                t2 = (*out_edx);
+                t3 = (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))), t2, esi, t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t4 = (*out_edx);
                 *out_edx = t4;
-                t5 = (XiAtelBuff_Reset(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))), 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-                t6 = machine_edx;
+                t5 = (XiAtelBuff_Reset(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))), 0u, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
             }

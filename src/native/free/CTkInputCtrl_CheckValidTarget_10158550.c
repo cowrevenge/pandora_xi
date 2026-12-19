@@ -4,7 +4,7 @@
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "CKaTarget_fn_10159e10_10159e10.h"
 
-void CTkInputCtrl_CheckValidTarget(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkInputCtrl_CheckValidTarget(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -18,7 +18,7 @@ void CTkInputCtrl_CheckValidTarget(uint32_t param_1, uint32_t in_eax, uint32_t i
           if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (33)) == '\x01') {
             *out_eax = (uint32_t)(uVar2); return;
           }
-          cVar1 = CKaTarget_fn_10159e10(uVar2, in_eax);
+          cVar1 = CKaTarget_fn_10159e10(uVar2, (*out_eax));
           *out_eax = (uint32_t)(-(uint32_t)(cVar1 != '\0') & uVar2); return;
         }
       }

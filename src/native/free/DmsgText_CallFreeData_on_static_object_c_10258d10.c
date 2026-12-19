@@ -5,6 +5,7 @@
 
 uint32_t DmsgText_CallFreeData_on_static_object_c(uint32_t ecx, uint32_t edx, uint32_t edx_entry)
 {
+    uint32_t pnx_callee_edx = 0u;
 const uint32_t self = 0x10669444u;
 
     /*
@@ -18,6 +19,6 @@ const uint32_t self = 0x10669444u;
        edx through unchanged before the jump so that, if the callee preserves edx,
        the caller observes the same edx value as the original guest code.
     */
-    return (fs_free_owned_pointer(self, 0u, edx_entry), 0u);
+    return (fs_free_owned_pointer(self, 0u, &pnx_callee_edx), 0u);
     return 0u;
 }

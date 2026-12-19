@@ -8,6 +8,6 @@ if (arg2 != 0u) goto L_102680b0;
     return 0x80004003u;
 L_102680b0: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
-    return (~xi_ld32(XI_PTR(unsigned char *, arg1) + (48)) & xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) != 0u;
+return (uint32_t)(uintptr_t)((~xi_ld32(XI_PTR(unsigned char *, arg1) + (48)) & xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) != 0u);
     return 0u;
 }

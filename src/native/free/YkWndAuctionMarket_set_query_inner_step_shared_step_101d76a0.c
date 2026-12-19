@@ -3,9 +3,8 @@
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_101d76a0.h"
 #include "YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step_101d7620.h"
 
-uint32_t YkWndAuctionMarket_set_query_inner_step_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndAuctionMarket_set_query_inner_step_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
 uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -15,9 +14,9 @@ uint32_t ecx;
 
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = arg1;
-    t1 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step(arg1, edx, edx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = in_edx;
+    t1 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step(arg1, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 0u) goto L_101d76e4;
     ecx = t2;
     edx = t3;

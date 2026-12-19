@@ -5,10 +5,8 @@
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 
-void CIwHnYesNo_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CIwHnYesNo_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -31,14 +29,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1023f70cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1023f70c;
-    case 0x1023f719u: self = XI_CAST(unsigned char *, in_ecx); goto E_1023f719;
-    case 0x1023f720u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; goto E_1023f720;
-    case 0x1023f730u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; goto E_1023f730;
-    case 0x1023f73bu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1023f73b;
-    case 0x1023f755u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1023f755;
-    case 0x1023f75cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1023f75c;
-    case 0x1023f771u: eax = in_eax; edx = in_edx; goto E_1023f771;
+    case 0x1023f70cu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1023f70c;
+    case 0x1023f719u: self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1023f719;
+    case 0x1023f720u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); goto E_1023f720;
+    case 0x1023f730u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); goto E_1023f730;
+    case 0x1023f73bu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1023f73b;
+    case 0x1023f755u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1023f755;
+    case 0x1023f75cu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1023f75c;
+    case 0x1023f771u: eax = (*out_eax); edx = (*out_edx); goto E_1023f771;
     default: break;
     }
 E_1023f700:
@@ -84,8 +82,8 @@ E_1023f730:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = (uint32_t)(uintptr_t)((CTkMouse_fn_10037b30((struct CTkMouse *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
-    t12 = in_edx;
+    t11 = (uint32_t)(uintptr_t)((CTkMouse_fn_10037b30((struct CTkMouse *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (*out_edx);
     *out_edx = t12;
     return;
 L_1023f73b: ;
@@ -98,8 +96,8 @@ E_1023f73b:
     *out_eax = t5;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (uint32_t)(uintptr_t)((CTkMoneyCtrl_fn_10037b90((struct CTkMoneyCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
-    t8 = in_edx;
+    t7 = (uint32_t)(uintptr_t)((CTkMoneyCtrl_fn_10037b90((struct CTkMoneyCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 L_1023f755: ;
@@ -119,8 +117,8 @@ E_1023f75c:
         *out_eax = t2;
         *out_edx = 1u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (uint32_t)(uintptr_t)((SetMusicTrackVolume_B((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u));
-        t4 = in_edx;
+    t3 = (uint32_t)(uintptr_t)((SetMusicTrackVolume_B((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }

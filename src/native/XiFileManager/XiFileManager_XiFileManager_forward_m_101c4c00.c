@@ -35,7 +35,7 @@ const uint32_t new_self = ((uint32_t)(uintptr_t)self->m_fileImpl);
     const unsigned char *saved_esp = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(saved_esp) + 12u));
 
-    const uint32_t eax = XiFileImpl_XiFileImpl_wait_file_rename(XI_CAST(struct XiFileImpl *, new_self), arg0, arg1, 0u, 0u, 0u, 0u, &pnx_callee_edx);
+    const uint32_t eax = XiFileImpl_XiFileImpl_wait_file_rename(XI_CAST(struct XiFileImpl *, new_self), arg0, arg1, 0u, 0u, 0u, &pnx_callee_edx);
 
     xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)(saved_esp));
     return eax;

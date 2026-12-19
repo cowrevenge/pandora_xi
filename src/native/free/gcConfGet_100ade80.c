@@ -4,9 +4,8 @@
 #include "gcConfGet_inner_step_100e4960.h"
 #include "gcConfGet_inner_step_a_100ad8f0.h"
 
-uint32_t gcConfGet(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t gcConfGet(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,8 +26,8 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, eax + (uint8_t)arg_0x4 * 4u));
     *out_edx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = gcConfGet_inner_step(t1, eax, edx, &pnx_callee_edx);
-    t3 = in_edx;
+    t2 = gcConfGet_inner_step(t1, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         eax = t2;
@@ -38,8 +37,8 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = gcConfGet_inner_step_a(arg2, arg3, arg4, arg4, in_ecx, in_edx, &pnx_callee_edx);
-    t5 = in_edx;
+    t4 = gcConfGet_inner_step_a(arg2, arg3, arg4, arg4, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4;
 L_100adece: ;

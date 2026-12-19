@@ -4,10 +4,9 @@
 #include "CYyObject_IsKindOf_1002c8f0.h"
 #include "XiSkeletonActor_XiSkeletonActor_SpeakStop_100ce160.h"
 
-void XiEvent_CodeMESWAIT(unsigned char *self, uint32_t in_edx, uint32_t *out_eax)
+void XiEvent_CodeMESWAIT(unsigned char *self, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -53,14 +52,14 @@ L_100b2e0b: ;
                     edi = xi_ld32(XI_PTR(unsigned char *, eax) + (160));
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                    t2 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x10330ebcu, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-                    t3 = in_edx;
+                    t2 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x10330ebcu, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                    t3 = (*out_edx);
                     if ((uint8_t)t2 != 0u)
                     {
                         eax = t2;
                         edx = t3;
                         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                        (XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, edi), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                        (XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, edi), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     }
                 }
             }

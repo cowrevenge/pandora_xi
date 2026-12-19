@@ -3,11 +3,10 @@
 #include "CTkInspect_CTkInspect_MakeListWorld_10135120.h"
 #include "CTkEquip_IsEquipment_10131f10.h"
 
-uint32_t CTkInspect_CTkInspect_MakeListWorld(struct CTkInspect *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkInspect_CTkInspect_MakeListWorld(struct CTkInspect *self, uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,11 +44,11 @@ L_10135163: ;
     t1 = ((uint32_t)(uintptr_t)self->field_0x0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))))((uint32_t)(uintptr_t)(self));
-    t3 = in_edx;
+    t3 = (*out_edx);
     t4 = (t2 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     *out_eax = t4;
-    t5 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t4, t2, 0u, (XI_GLOBAL(uint32_t, 0x105781a8u)), t3, t3, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t6 = in_edx;
+    t5 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t4, t2, 0u, t3, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
     return (-((uint8_t)t5 != 0u) & 0xffd00fd0u) - 0x7f7f7f80u;
 L_1013518a: ;

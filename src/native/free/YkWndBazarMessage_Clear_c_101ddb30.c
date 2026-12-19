@@ -4,11 +4,9 @@
 #include "FsHistory_do_GetCharLength_1018fdf0.h"
 #include "cmd_chat_prepare_text_1018fb30.h"
 
-uint32_t YkWndBazarMessage_Clear_c(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkWndBazarMessage_Clear_c(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,10 +35,10 @@ L_101ddb3c: ;
             *out_edx = arg2 * 5u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             FsHistory_do_GetCharLength((unsigned char *)(uintptr_t)(uintptr_t)(arg2 + (uint32_t)(uintptr_t)(self)), arg1, t1, 0x29u, 0u, 0u, &pnx_callee_eax);
-            t2 = in_ecx;
-            t3 = in_edx;
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-            t4 = cmd_chat_prepare_text(t2, t1, t2, 0u, 0u, t1, &pnx_callee_ecx, &pnx_callee_edx);
+            t4 = cmd_chat_prepare_text(t2, t1, 0u, t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             eax = t4;
         }
     }

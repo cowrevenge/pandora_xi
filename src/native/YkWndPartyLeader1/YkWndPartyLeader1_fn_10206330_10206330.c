@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyLeader1_fn_10206330_10206330.h"
 #include "YkWndPartyLeader1_fn_10202d30_10202d30.h"
+#include "YkWndPartyMember_menu_prty_10205310.h"
 
-uint32_t YkWndPartyLeader1_fn_10206330(struct YkWndPartyLeader1 *self, uint32_t arg, uint32_t ecx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t YkWndPartyLeader1_fn_10206330(struct YkWndPartyLeader1 *self, uint32_t arg, uint32_t ecx, uint32_t in_ecx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,8 +23,8 @@ int32_t eax = (int32_t)(int16_t)arg;
         *out_eax = (uint32_t)(eax + 1); /* original eax is 0 before the call */
         *out_ecx = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(void))(uintptr_t)0x10205310u)();
-        return in_eax;
+        (YkWndPartyMember_menu_prty(XI_CAST(unsigned char *, in_ecx), 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        return (*out_eax);
     }
 
     /* 10206338: dec eax */
@@ -54,6 +57,6 @@ int32_t eax = (int32_t)(int16_t)arg;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     (YkWndPartyLeader1_fn_10202d30(0x10205350u, (uint32_t)eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
 
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

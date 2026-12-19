@@ -9,10 +9,11 @@
 #include "YkJpeg_YkJpeg_ctor_101d08c0.h"
 #include "YkJpeg_YkJpeg_ctor_alt_101d08d0.h"
 
-void screenshot_write_jpeg(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void screenshot_write_jpeg(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -26,16 +27,16 @@ void screenshot_write_jpeg(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, u
     uVar2 = 0;
       uVar3 = (Camera_GetWord10(&pnx_callee_eax), 0u);
       uVar4 = (Camera_GetWord12(&pnx_callee_eax), 0u);
-      this = (uint32_t)Mem_AllocDefault(3324u, in_edx, in_edx, &pnx_callee_edx);
+      this = (uint32_t)Mem_AllocDefault(3324u, (*out_edx), (*out_edx), &pnx_callee_edx);
       if (this != (uint32_t)0x0) {
-        iVar5 = (YkJpeg_YkJpeg_ctor(this, in_eax, in_edx, &pnx_callee_eax), 0u);
+        iVar5 = (YkJpeg_YkJpeg_ctor(this, &pnx_callee_eax, &pnx_callee_edx), 0u);
         if (iVar5 != 0) {
-          cVar1 = YkJpeg_YkJpeg_CaptureAndEncode(XI_CAST(struct YkJpeg *, in_ecx), iVar5, (uint32_t)uVar3, (uint32_t)uVar4, in_eax, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+          cVar1 = YkJpeg_YkJpeg_CaptureAndEncode(XI_CAST(struct YkJpeg *, (*out_ecx)), iVar5, (uint32_t)uVar3, (uint32_t)uVar4, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
           uVar2 = 0;
           if (cVar1 != '\0') {
             uVar2 = JpegScreenshot_WriteWithFileMngB(iVar5, param_1, &pnx_callee_eax);
           }
-          (YkJpeg_YkJpeg_ctor_alt(XI_CAST(uint32_t *, in_ecx), in_eax, in_ecx, in_edx), 0u);
+          (YkJpeg_YkJpeg_ctor_alt(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
           ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(iVar5);
         }
       }

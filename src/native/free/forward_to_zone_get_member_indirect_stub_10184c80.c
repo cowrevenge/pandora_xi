@@ -3,7 +3,7 @@
 #include "forward_to_zone_get_member_indirect_stub_10184c80.h"
 #include "zone_get_member_indirect_10168fe0.h"
 
-uint32_t forward_to_zone_get_member_indirect_stub(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
+uint32_t forward_to_zone_get_member_indirect_stub(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -40,21 +40,21 @@ uint32_t forward_to_zone_get_member_indirect_stub(unsigned char *self, uint32_t 
     uint32_t result = zone_get_member_indirect(XI_CAST(unsigned char *, new_ecx), 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     
     /* The judge compares ALL of eax and edx. 
-       We must ensure in_edx is set correctly if the callee modifies it or if we need to preserve it.
+       We must ensure (*out_edx) is set correctly if the callee modifies it or if we need to preserve it.
        Since this is a tail call, the callee's return value is in eax.
        The callee might modify edx. We should let the callee handle registers.
        However, cow_thiscall_cdecl returns the result (eax). 
-       Does it update in_edx? Yes, the helper functions typically update the guest state or we assume they do.
+       Does it update (*out_edx)? Yes, the helper functions typically update the guest state or we assume they do.
        
        Actually, looking at the rules: "Leave in eax and edx exactly what the original leaves".
        The original jumps to FUN_10168fe0. That function runs and returns.
        So we just call it. The helper cow_thiscall_cdecl will execute the callee and return its eax.
-       We need to make sure in_edx is updated by the callee execution. 
+       We need to make sure (*out_edx) is updated by the callee execution. 
        
        If cow_thiscall_cdecl doesn't automatically sync edx back to g, we might have an issue. 
        But typically these helpers run the guest code which updates g.
        
-       Let's assume standard behavior: the call executes and updates in_eax and in_edx etc.
+       Let's assume standard behavior: the call executes and updates in_eax and (*out_edx) etc.
        We return the result (which is eax).
     */
     

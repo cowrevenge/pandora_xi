@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoTaskMng_InitPool_10074ba0.h"
 #include "KzObject_fn_10074df0_10074df0.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 
-void CMoTaskMng_InitPool(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax)
+void CMoTaskMng_InitPool(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -22,8 +23,8 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
-    t1 = machine_edx;
+    (YmTask_fn_100748f0((struct YmTask *)(uintptr_t)(uintptr_t)(self + 4u), in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
     xi_st32(self + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u));
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u);
     edx = t1;
@@ -32,8 +33,8 @@ uint32_t eax;
 L_10074bbd: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
-    t3 = in_ecx;
+    t2 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, edi + 0x34u), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, edi) + (60), (uint32_t)(edi));
     xi_st32(XI_PTR(unsigned char *, edi) + (64), (uint32_t)(edi + 0x68u));
     if (ebp != 1u)
@@ -47,8 +48,8 @@ L_10074bbd: ;
     eax = t2;
     edx = edi + 0x68u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
-    t4 = machine_edx;
+    (YmTask_fn_100748f0((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0xcd0u), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     xi_st32(self + (3288), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc9cu));
     xi_st32(self + (3416), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
     xi_st32(self + (3412), (uint32_t)(0u));
@@ -61,8 +62,8 @@ L_10074bbd: ;
 L_10074c0f: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = (uint32_t)(uintptr_t)((KzObject_fn_10074df0((uint32_t)(uintptr_t)(self), 0u, eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
-    t6 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)((KzObject_fn_10074df0((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t5));
     if (ebx != 1u)
     {

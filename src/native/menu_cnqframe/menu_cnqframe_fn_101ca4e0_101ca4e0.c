@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cnqframe_fn_101ca4e0_101ca4e0.h"
 #include "font_char_advance_width_101ca390.h"
+#include "menu_cnqframe_fn_1011ce80_1011ce80.h"
 
-uint32_t menu_cnqframe_fn_101ca4e0(struct menu_cnqframe *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_cnqframe_fn_101ca4e0(struct menu_cnqframe *self, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,14 +42,14 @@ L_101ca4f6: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011ce80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = menu_cnqframe_fn_1011ce80(XI_CAST(struct menu_cnqframe *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), eax, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t4 = font_char_advance_width(t1);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (0)) != 0u)
     {
         ecx = arg_0x4;

@@ -5,7 +5,7 @@
 #include "sqgxTextureClamp_10281ca0.h"
 #include "sqgxTextureDecal_10281c70.h"
 
-void sqgxContext_SelectShaderMode(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqgxContext_SelectShaderMode(uint32_t arg1, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -85,8 +85,8 @@ L_10284bb9: ;
         t11 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (200))))(t11, t10, 0x16u, loc_4);
-        t13 = in_ecx;
-        t14 = in_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         eax = t12;
         ecx = t13;
         edx = t14;
@@ -145,8 +145,8 @@ L_10284c37: ;
         *out_edx = 0u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t23 = (sqgxTextureClamp(1u), 0u);
-        t24 = in_ecx;
-        t25 = in_edx;
+        t24 = (*out_ecx);
+        t25 = (*out_edx);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         (sqgxTextureDecal(1u), 0u);
         t26 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2840)) * 4u + 0xa34u)) | 2u;
@@ -161,8 +161,8 @@ L_10284c37: ;
         *out_edx = 0u;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
         t27 = (sqgxTextureClamp(1u), 0u);
-        t28 = in_ecx;
-        t29 = in_edx;
+        t28 = (*out_ecx);
+        t29 = (*out_edx);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         (sqgxTextureDecal(1u), 0u);
         t30 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2840)) * 4u + 0xa34u)) | 4u;
@@ -191,8 +191,8 @@ L_10284c37: ;
         *out_edx = 0u;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
         t33 = (sqgxTextureDecal(1u), 0u);
-        t34 = in_ecx;
-        t35 = in_edx;
+        t34 = (*out_ecx);
+        t35 = (*out_edx);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         (sqgxTextureClamp(0u), 0u);
         t36 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2840)) * 4u + 0xa34u)) | 4u;
@@ -226,8 +226,8 @@ L_10284c37: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t40 = (sqgxTextureDecal(0u), 0u);
-        t41 = in_ecx;
-        t42 = in_edx;
+        t41 = (*out_ecx);
+        t42 = (*out_edx);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         (sqgxTextureClamp(1u), 0u);
         eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
@@ -251,8 +251,8 @@ L_10284b97: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (200))))(ecx, t5, 0x16u, 2u);
-    t8 = in_ecx;
-    t9 = in_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     eax = t7;
     ecx = t8;
     edx = t9;

@@ -23,7 +23,7 @@ uint32_t eax;
         goto L_1012791a;
     }
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     edi = 0u;
 L_101278eb: ;

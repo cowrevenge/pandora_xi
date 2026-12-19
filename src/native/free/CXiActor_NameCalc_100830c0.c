@@ -5,11 +5,9 @@
 #include "app_get_frame_count_10014d50.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t CXiActor_NameCalc(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CXiActor_NameCalc(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_fswx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,7 +36,7 @@ double d15;
     t1 = arg_0xc;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, eax, ecx, edx, esi, in_fswx, edx, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, edx, esi, in_fswx, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t2 != 0u)
     {
         esi = t1;
@@ -71,7 +69,7 @@ L_10083108: ;
     t3 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (772))))((uint32_t)(uintptr_t)(self)));
-    t5 = in_edx;
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         edx = t5;
@@ -92,7 +90,7 @@ L_1008315e: ;
         t7 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
     t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (768))))((uint32_t)(uintptr_t)(self)));
-        t9 = in_edx;
+        t9 = (*out_edx);
         if ((uint8_t)t8 == 0u)
         {
             edx = t9;
@@ -115,7 +113,7 @@ L_1008315e: ;
         arg_0xc = (uint32_t)(t14);
         d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032a840u))))) * (double)(XI_GLOBAL(float, 0x1032b08cu))) + (double)(XI_GLOBAL(float, 0x1032d3dcu))) * (double)(int32_t)t11);
         xi_fpush(pnx_st, pnx_top, d15);
-        t16 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
+        t16 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t17 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) | ((t16 & 0xffffff00u) | (t16 & 0x80u)) << 0x11u;
         xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t17));
     }

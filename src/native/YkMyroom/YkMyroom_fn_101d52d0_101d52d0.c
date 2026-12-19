@@ -7,10 +7,9 @@
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void YkMyroom_fn_101d52d0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_fn_101d52d0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -59,9 +58,9 @@ L_101d52f3: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (YkMyroom_fn_100a0080(eax, ecx, edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (YkMyroom_fn_100a0080(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint16_t)t1 == 0u)
     {
         eax = t1;
@@ -76,9 +75,9 @@ L_101d52f3: ;
         *out_edx = edx;
         t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (160));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t5 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t5 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         if (t4 == 0u)
         {
             eax = t5;
@@ -98,8 +97,8 @@ L_101d52f3: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 t8 = (YmScheduler_LoadAndExecute(0x13aeu, 0x6e69616du, eax, edi, 0u, edx, &pnx_callee_eax), 0u);
-                t9 = in_ecx;
-                t10 = machine_edx;
+                t9 = (*out_ecx);
+                t10 = (*out_edx);
                 eax = t8;
                 ecx = t9;
                 edx = t10;
@@ -117,8 +116,8 @@ L_101d52f3: ;
     *out_edx = (edx & 0xffffff00u) | (uint8_t)arg2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a8030u)(0u, 1u, 0u);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((uint8_t)t11 != 0u) goto L_101d5367;
     eax = t11;
     ecx = t12;
@@ -128,7 +127,7 @@ L_101d52f3: ;
     return;
 L_101d5362: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_101d5367: ;
     return;
 }

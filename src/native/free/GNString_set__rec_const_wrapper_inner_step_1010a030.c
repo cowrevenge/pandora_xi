@@ -34,7 +34,7 @@ L_1010a058: ;
     eax = eax * 0xau;
     esi = esi + 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u), 0u);
+    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
     return;
 L_1010a070: ;
     if (arg1 < 0xau)
@@ -51,6 +51,6 @@ L_1010a070: ;
     }
 L_1010a07a: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u), 0u);
+    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
     return;
 }

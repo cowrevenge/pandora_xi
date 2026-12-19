@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_resetTextInput_101b5cd0.h"
 
-void FsTextInput_resetTextInput(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsTextInput_resetTextInput(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +33,7 @@ uint32_t eax;
         t1 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (52))))((uint32_t)(uintptr_t)(self)));
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
@@ -46,7 +46,7 @@ L_101b5cf1: ;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (48))))((uint32_t)(uintptr_t)(self));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     t6 = (XI_GLOBAL(uint32_t, 0x1066268cu));
     xi_st8(XI_PTR(unsigned char *, t6) + (269), (uint8_t)(0u));
     *out_edx = t5;

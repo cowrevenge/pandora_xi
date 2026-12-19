@@ -4,7 +4,7 @@
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "player_is_camping_flag_100882c0.h"
 
-void cmd_jump(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void cmd_jump(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -21,9 +21,9 @@ void cmd_jump(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_
       if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au))))) == 0) {
         *out_eax = (uint32_t)(-param_3); return;
       }
-      cVar3 = player_is_camping_flag(in_eax);
+      cVar3 = player_is_camping_flag((*out_eax));
       if (cVar3 != '\0') {
-        cVar3 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 119u, 0u, in_eax, 0u, 0u, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar3 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 119u, 0u, (*out_eax), 0u, (*out_edx), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar3 != '\0') {
           iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au)))))) + (368));
           if ((iVar2 != 0) && (iVar2 != 1)) {

@@ -4,10 +4,9 @@
 #include "cmd_parse_on_off_10079170.h"
 #include "free_strcmpi_10314060_10314060.h"
 
-uint32_t cmd_names(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_names(uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,8 +29,8 @@ uint32_t eax;
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     t3 = (cmd_parse_on_off(t1, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if (t3 != 1u)
     {
         eax = t3;
@@ -64,8 +63,8 @@ L_10079146: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (XI_GLOBAL(uint32_t, 0x103551e0u))));
     t9 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), t8, 0x103580a0u, in_eax, 0u, 0u, ecx, t9, 0u, t9, &pnx_callee_edx);
-    t11 = machine_edx;
+    t10 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), t8, 0x103580a0u, in_eax, 0u, 0u, ecx, t9, 0u, t9, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     if (t10 != 0u)
     {
         edx = t11;

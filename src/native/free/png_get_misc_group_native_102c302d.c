@@ -2,17 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_get_misc_group_native_102c302d.h"
 
-uint32_t png_get_misc_group_native(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t png_get_misc_group_native(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t edx;
     uint32_t t1;
     ;
     switch (pnx_entry)
     {
-    case 0x102c3038u: in_edx = machine_edx; goto E_102c3038;
-    case 0x102c303cu: in_edx = machine_edx; goto E_102c303c;
-    case 0x102c3044u: edx = machine_edx; goto E_102c3044;
-    case 0x102c304cu: edx = machine_edx; goto E_102c304c;
+    case 0x102c3038u: in_edx = (*out_edx); goto E_102c3038;
+    case 0x102c303cu: in_edx = (*out_edx); goto E_102c303c;
+    case 0x102c3044u: edx = (*out_edx); goto E_102c3044;
+    case 0x102c304cu: edx = (*out_edx); goto E_102c304c;
     default: break;
     }
 E_102c302d:

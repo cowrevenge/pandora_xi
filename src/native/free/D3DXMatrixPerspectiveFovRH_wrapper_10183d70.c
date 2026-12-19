@@ -3,7 +3,7 @@
 #include "D3DXMatrixPerspectiveFovRH_wrapper_10183d70.h"
 #include "D3DXMatrixPerspectiveFovRH_102d83e6.h"
 
-uint32_t D3DXMatrixPerspectiveFovRH_wrapper(uint32_t arg4, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t in_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DXMatrixPerspectiveFovRH_wrapper(uint32_t arg4, uint32_t arg9, uint32_t arg10, uint32_t arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,7 +15,7 @@ double d1;
     *out_eax = arg1;
     *out_edx = arg4;
     t2 = (D3DXMatrixPerspectiveFovRH(arg1, cow_f2bits(d1), arg4, arg9, arg10, pnx_st, pnx_top, 0u), 0u);
-    t3 = in_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return t2;
     return 0u;

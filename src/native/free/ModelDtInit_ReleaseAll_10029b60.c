@@ -7,7 +7,7 @@
 #include "PostCapture_ReleaseTextures_100389c0.h"
 #include "ProjTexTarget_Release_10025220.h"
 
-void ModelDtInit_ReleaseAll(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ModelDtInit_ReleaseAll(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,8 +48,8 @@ L_10029b66: ;
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))))(t1, eax);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
         eax = t2;
         ecx = t3;
@@ -64,22 +64,22 @@ L_10029b66: ;
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (ProjTexTarget_Release(eax, ecx, edx), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = (ProjTexTarget_Release(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
     t8 = (ModelDtInit_ReleaseAll_noop_helper(), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
-    t11 = (PostCapture_ReleaseTextures(eax, t9, t10), 0u);
-    t12 = in_ecx;
-    t13 = machine_edx;
-    t14 = (BoneShadow_ReleaseTargets(eax, t12, t13), 0u);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
+    t11 = (PostCapture_ReleaseTextures(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
+    t14 = (BoneShadow_ReleaseTargets(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t16;
-    ModelDt_release_shared_buffers(t14, t15, t16); return;
+    ModelDt_release_shared_buffers(t14, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

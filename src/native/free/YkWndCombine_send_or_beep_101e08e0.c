@@ -8,14 +8,12 @@
 #include "YkWndCombine_try_send_101e0f20.h"
 #include "YmSePlayBeep_10037c50.h"
 
-uint32_t YkWndCombine_send_or_beep(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndCombine_send_or_beep(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,9 +37,9 @@ double d5;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x77u, 0u, in_eax, 0u, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 0x77u, 0u, in_eax, 0u, in_edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         edx = t3;
@@ -52,7 +50,7 @@ double d5;
     edx = t3;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
+    t4 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     d5 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d5);
     return t4 & 0xffffff00u;
@@ -61,9 +59,9 @@ L_101e08fe: ;
     *out_edx = edx;
     t6 = (XI_GLOBAL(uint32_t, 0x10666e2cu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (uint32_t)(uintptr_t)(YkWndCombine_send_or_beep_step_gcItemIndex((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, &pnx_callee_ecx));
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = (uint32_t)(uintptr_t)(YkWndCombine_send_or_beep_step_gcItemIndex((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), t6, 0u, (uint32_t *)(uintptr_t)(out_ecx)));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
         eax = t7;
@@ -76,8 +74,8 @@ L_101e08fe: ;
     return eax;
 L_101e0915: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = (uint32_t)(uintptr_t)(YkWndCombine_Send((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x101e0940u, 0u, 0u, ecx, 0u, edx, 0u, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)(YkWndCombine_Send((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x101e0940u, 0u, 0u, 0u, edx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t11 = (*out_edx);
     if ((uint8_t)t10 != 0u)
     {
         eax = t10;
@@ -92,8 +90,8 @@ L_101e092a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t12 = (uint32_t)(uintptr_t)((YkWndCombine_save_ingredients((uint32_t)(uintptr_t)(self)), 0u));
-    t13 = machine_edx;
-    t14 = (uint32_t)(uintptr_t)((YkWndCombine_try_send((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, t13, 0u, &pnx_callee_edx), 0u));
+    t13 = (*out_edx);
+    t14 = (uint32_t)(uintptr_t)((YkWndCombine_try_send((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     *out_esi = in_esi;
     return (t14 & 0xffffff00u) | 1u;
     return eax;

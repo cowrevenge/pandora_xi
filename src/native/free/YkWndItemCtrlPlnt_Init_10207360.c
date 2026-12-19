@@ -3,12 +3,12 @@
 #include "YkWndItemCtrlPlnt_Init_10207360.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
 
-uint32_t YkWndItemCtrlPlnt_Init(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlnt_Init(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,13 +44,13 @@ uint32_t eax;
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (84))))((uint32_t)(uintptr_t)(self)));
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     *out_ecx = t3;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(t2);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = gcItemMaxSpaceGet(t2, (uint32_t *)(uintptr_t)(out_ecx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
         eax = t5;
@@ -69,9 +69,9 @@ L_1020737c: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t8 = CTkInspect_fn_100eb490(ebp, edi, &pnx_callee_edx);
-        t9 = in_ecx;
-        t10 = machine_edx;
+        t8 = CTkInspect_fn_100eb490(ebp, edi, (uint32_t *)(uintptr_t)(out_edx));
+        t9 = (*out_ecx);
+        t10 = (*out_edx);
         if (t8 == 0u)
         {
             eax = t8;
@@ -87,9 +87,9 @@ L_1020737c: ;
             *out_edx = edx;
             t11 = (XI_GLOBAL(uint32_t, 0x10621808u));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t12 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t11), xi_ld16(XI_PTR(unsigned char *, esi) + (0)), eax, t11, edi, edx, esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-            t13 = in_ecx;
-            t14 = machine_edx;
+            t12 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t11), xi_ld16(XI_PTR(unsigned char *, esi) + (0)), eax, t11, edi, edx, esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t13 = (*out_ecx);
+            t14 = (*out_edx);
             if (t12 == 0u)
             {
                 eax = t12;
@@ -123,9 +123,9 @@ L_1020737c: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(ebp);
-        t18 = in_ecx;
-        t19 = machine_edx;
+        t17 = gcItemMaxSpaceGet(ebp, (uint32_t *)(uintptr_t)(out_ecx));
+        t18 = (*out_ecx);
+        t19 = (*out_edx);
         if ((int32_t)(edi + 1u) < (int32_t)(uint8_t)t17)
         {
             eax = (uint8_t)t17;

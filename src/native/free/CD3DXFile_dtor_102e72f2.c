@@ -12,7 +12,7 @@ void CD3DXFile_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 if (xi_ld32(self + (0)) == 0xffffffffu) goto L_102e72fc;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CD3DXFile_Close((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx); return;
+    CD3DXFile_Close((unsigned char *)(uintptr_t)(uintptr_t)(self), in_edx, &pnx_callee_ecx, &pnx_callee_edx); return;
     return;
 L_102e72fc: ;
     return;

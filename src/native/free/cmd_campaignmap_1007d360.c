@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007d360.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_campaignmap_1007d360.h"
+#include "YkWndConquestMain_Open_101e7980.h"
 
-uint32_t cmd_campaignmap(uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t cmd_campaignmap(uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,8 +45,8 @@ uint32_t eax;
                 t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (246608));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101e7980u)(2u, t1);
-                t2 = machine_edx;
+                (YkWndConquestMain_Open(0u, XI_CAST(unsigned char *, ecx), 2u, t1, in_ebx, in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, 2u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t2 = (*out_edx);
                 edx = t2;
             }
         }

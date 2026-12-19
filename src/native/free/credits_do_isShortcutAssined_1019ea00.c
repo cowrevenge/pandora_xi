@@ -3,7 +3,7 @@
 #include "credits_do_isShortcutAssined_1019ea00.h"
 #include "isShortcutAssined_1019ed70.h"
 
-void credits_do_isShortcutAssined(unsigned char *self, uint32_t in_ecx, uint32_t in_edx)
+void credits_do_isShortcutAssined(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];

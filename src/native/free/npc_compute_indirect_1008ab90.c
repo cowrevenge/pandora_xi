@@ -5,6 +5,6 @@
 uint32_t npc_compute_indirect(uint32_t param)
 {
 const uint32_t addr = 0x1047d6a8u + (param * 4u);
-    return (uint32_t)(xi_ld8(XI_PTR(unsigned char *, addr) + (0)) & 1u);
+return (uint32_t)(uintptr_t)((uint32_t)(xi_ld8(XI_PTR(unsigned char *, addr) + (0)) & 1u));
     return 0u;
 }

@@ -3,12 +3,14 @@
 #include "MenuPanels_forward_indirect_b_10227380.h"
 #include "DmsgTextSubI_wraps_dtor_10258be0.h"
 
-void MenuPanels_forward_indirect_b(uint32_t in_eax, uint32_t in_edx)
+void MenuPanels_forward_indirect_b(uint32_t in_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10258be0_10227380((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, 0x106671a4u)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    pnx_tail_10258be0_10227380((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, 0x106671a4u)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

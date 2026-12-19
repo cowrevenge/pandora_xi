@@ -3,13 +3,12 @@
 #include "free_JkJobChangeYesNoCallback_1024cee0_1024cee0.h"
 #include "StDancer_SetJobLock_102518b0.h"
 #include "fn_10312031_10312031.h"
+#include "gcMyroomJobChangeSet_100f0f30.h"
 
-void free_JkJobChangeYesNoCallback_1024cee0(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void free_JkJobChangeYesNoCallback_1024cee0(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,7 +40,7 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
             (StDancer_SetJobLock(XI_CAST(unsigned char *, ecx), 0u, in_edx), 0u);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             edx = t7;
         }
     }
@@ -53,9 +52,9 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0x10350958u, 0xbbcu, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0x10350958u, 0xbbcu, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         t3 = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1066913cu));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
         t4 = (t2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669138u));
@@ -64,8 +63,8 @@ uint32_t eax;
 ;
         *out_edx = t4;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100f0f30u)(t4, t3);
-        t5 = machine_edx;
+        gcMyroomJobChangeSet(XI_CAST(unsigned char *, t4), t3, t3, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_edx);
         edx = t5;
     }
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105783ecu))) + (8)) == 0u)

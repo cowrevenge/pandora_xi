@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t AllianceList1Menu_close(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t saved_ebp, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp);
+uint32_t AllianceList1Menu_close(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t saved_ebp, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp);

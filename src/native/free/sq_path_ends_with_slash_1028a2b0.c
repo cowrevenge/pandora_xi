@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sq_path_ends_with_slash_1028a2b0.h"
 #include "fn_103129b8_103129b8.h"
+#include "pathSuffix_1028a600.h"
 
-uint32_t sq_path_ends_with_slash(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t sq_path_ends_with_slash(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,9 +46,9 @@ unsigned af;
 L_1028a2cc: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a600u)(arg1);
-    t2 = in_ecx;
-    t3 = in_edx;
+    t1 = pathSuffix(ecx, arg1, af, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, 0u, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         esi = t1;
@@ -54,7 +59,7 @@ L_1028a2cc: ;
         edx = t3;
         esi = t1;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        fn_103129b8(XI_CAST(unsigned char *, ecx), esi, 0x10354054u, 0u, 0u, edi, edx, esi, edx, 0x10354054u);
+        fn_103129b8(XI_CAST(unsigned char *, ecx), esi, 0x10354054u, 0u, 0u, edi, edx, esi, 0x10354054u, (uint32_t *)(uintptr_t)(out_edx));
     }
     return esi;
     return eax;

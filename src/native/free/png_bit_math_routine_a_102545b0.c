@@ -5,7 +5,7 @@
 #include "operator_delete_10311bf0.h"
 #include "std_compute_indirect_102555c0.h"
 
-void png_bit_math_routine_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void png_bit_math_routine_a(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -40,7 +40,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t2 = operator_delete(t1, eax);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(self + (36), (uint32_t)(0u));
     xi_st32(self + (40), (uint32_t)(0u));
     xi_st32(self + (44), (uint32_t)(0u));
@@ -49,8 +49,8 @@ uint32_t eax;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
     operator_delete(t4, eax);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st32(self + (24), (uint32_t)(0u));
     xi_st32(self + (28), (uint32_t)(0u));
@@ -79,7 +79,7 @@ L_102545e9: ;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t9 = (std_compute_indirect(t8, &pnx_callee_eax), 0u);
-        t10 = machine_edx;
+        t10 = (*out_edx);
         if (xi_ld8(XI_PTR(unsigned char *, t9) + (0)) == 0xffu)
         {
             eax = t9;
@@ -91,8 +91,8 @@ L_102545e9: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t12 = (std_compute_indirect(t11, &pnx_callee_eax), 0u);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, t12) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, t12) + (0)) - 1u)));
         ecx = t13;
         edx = t14;
@@ -120,9 +120,9 @@ L_1025461b: ;
     *out_ecx = esi;
     *out_edx = t16;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (call_operator_delete_stub(t16, t15, eax, edx), 0u);
-    t17 = in_ecx;
-    t18 = machine_edx;
+    (call_operator_delete_stub(t16, t15, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     ecx = t17;
     edx = t18;
     goto L_1025462e;

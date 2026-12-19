@@ -3,7 +3,7 @@
 #include "KaListBox_KaListBox_get_entry_1022a7d0.h"
 #include "KaListBox_get_entry_get_member_helper_102295d0.h"
 
-uint32_t KaListBox_KaListBox_get_entry(struct KaListBox *self, uint32_t arg1, uint32_t in_edx)
+uint32_t KaListBox_KaListBox_get_entry(struct KaListBox *self, uint32_t arg1, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -39,7 +39,7 @@ L_1022a7ed: ;
     return 0xffffffffu;
 L_1022a7f9: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (KaListBox_get_entry_get_member_helper(XI_CAST(uint32_t *, eax), eax, &pnx_callee_eax), 0u);
+    t1 = (KaListBox_get_entry_get_member_helper(XI_CAST(uint32_t *, eax), &pnx_callee_eax), 0u);
     return (uint32_t)(int16_t)t1;
     return eax;
 }

@@ -6,9 +6,8 @@
 #include "enDirCli_100dd9d0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct CalcMove *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct CalcMove *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,13 +40,13 @@ double d15;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = CalcMove_fn_10095680(XI_PTRP(struct CalcMove *, self), 0xffu);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u) goto L_1008b04c;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t3 = CalcMove_fn_100956a0(XI_PTRP(struct CalcMove *, self), 0xffu);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if ((uint8_t)t3 != 0u) goto L_1008b04c;
     eax = t3;
     edx = t4;
@@ -57,27 +56,27 @@ double d15;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = (enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     d8 = xi_fpop(pnx_st, pnx_top);
     *out_ecx = t6;
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 * (double)(XI_GLOBAL(float, 0x1032d3d8u))) * (double)(XI_GLOBAL(float, 0x1032d6b4u)));
     xi_fpush(pnx_st, pnx_top, d9);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t11 = in_ecx;
+    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_ecx);
     *out_ecx = t11;
     *out_edx = arg2;
     t12 = (enDirCli(arg2, 0u, arg2, pnx_st, pnx_top, 0u), 0u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     d15 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t14;
     d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * (double)(XI_GLOBAL(float, 0x1032d3d8u))) * (double)(XI_GLOBAL(float, 0x1032d6b4u)));
     xi_fpush(pnx_st, pnx_top, d16);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t18 = machine_edx;
+    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t18 = (*out_edx);
     if ((int32_t)(t10 - t17 & 0xfffu) >= 2048)
     {
         eax = t17;

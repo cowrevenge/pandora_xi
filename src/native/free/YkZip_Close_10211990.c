@@ -5,10 +5,10 @@
 #include "YkZip_CalcComp_102114d0.h"
 #include "YkZip_Read_10211440.h"
 #include "YkZip_WriteComp_10211530.h"
+#include "YkZip_pack_dos_time_101c8c90.h"
 
-void YkZip_Close(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkZip_Close(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -68,8 +68,8 @@ unsigned af;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-40)));
-    t3 = (YkWndMapMain_fn_101c8c50(arg1, arg2, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t3 = (YkWndMapMain_fn_101c8c50(arg1, arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
@@ -77,7 +77,7 @@ unsigned af;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-48)));
     t5 = YkZip_CalcComp(arg1, arg2, 0u, t4);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t5));
     edi = arg4;
     eax = 0u;
@@ -95,18 +95,18 @@ unsigned af;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg2));
     *out_edx = arg3;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c8c90u)(arg3, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-22)));
-    t7 = machine_edx;
+    (YkZip_pack_dos_time(XI_CAST(unsigned char *, arg3), (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-22)), (uint32_t)(uintptr_t)(pnx_sp0 + (-22)), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0xeu));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     *out_edx = t7;
-    t8 = (uint32_t)(uintptr_t)((YkZip_Read((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), 0xeu, &pnx_callee_eax), 0u));
-    t9 = machine_edx;
+    t8 = (uint32_t)(uintptr_t)((YkZip_Read((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), 0xeu, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x10u));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    (YkZip_Read((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0x10u, &pnx_callee_eax), 0u);
-    t10 = in_ecx;
+    (YkZip_Read((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0x10u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (*out_ecx);
     edi = arg4;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -120,13 +120,13 @@ unsigned af;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(~ecx));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg4));
     *out_eax = eax;
-    t11 = (uint32_t)(uintptr_t)((YkZip_Read((uint32_t)(uintptr_t)(self), arg4, ~ecx, &pnx_callee_eax), 0u));
-    t12 = in_ecx;
+    t11 = (uint32_t)(uintptr_t)((YkZip_Read((uint32_t)(uintptr_t)(self), arg4, ~ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t12 = (*out_ecx);
     t13 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t13));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg1));
-    (YkZip_WriteComp(0u, XI_CAST(unsigned char *, t12), arg1, arg2, t13, in_ebx, t12, edi, t13, esi, in_ebx, edi, t13, esi, arg2, t13, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (YkZip_WriteComp(0u, XI_CAST(unsigned char *, t12), arg1, arg2, t13, edi, t13, esi, in_ebx, edi, esi, arg2, t13, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t14 = xi_ld32(self + (16)) + 1u;
     xi_st32(self + (16), (uint32_t)(t14));
     *out_ebx = in_ebx;

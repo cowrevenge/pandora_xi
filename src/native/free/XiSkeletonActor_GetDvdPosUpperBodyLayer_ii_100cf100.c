@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_GetDvdPosUpperBodyLayer_ii_100cf100.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiSkeletonActor_CXiSkeletonActor_FindPartValue_100d6240.h"
+#include "XiSkeletonActor_XiSkeletonActor_part_is_hidden_100d5fe0.h"
+#include "XiSkeletonActor_XiSkeletonActor_part_is_shown_100d6180.h"
 
-uint32_t XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,7 +35,7 @@ L_100cf106: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 1u)
     {
         eax = t1;
@@ -44,7 +48,7 @@ L_100cf106: ;
     t3 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (800))))((uint32_t)(uintptr_t)(self)));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if ((uint16_t)t4 == 0u)
     {
         eax = t4;
@@ -54,8 +58,8 @@ L_100cf106: ;
     edx = t5;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100d6240u)(edi);
-    t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)(XiSkeletonActor_CXiSkeletonActor_FindPartValue((struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, edx, edi, (uint32_t *)(uintptr_t)(out_edx)));
+    t7 = (*out_edx);
     if ((uint8_t)t6 != 0u)
     {
         eax = t6;
@@ -67,8 +71,8 @@ L_100cf106: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100d5fe0u)(edi);
-    t9 = machine_edx;
+    t8 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_part_is_hidden((struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (*out_edx);
     eax = t8;
     edx = t9;
 L_100cf149: ;
@@ -83,8 +87,8 @@ L_100cf141: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100d6180u)(edi);
-    t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_part_is_shown((struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (*out_edx);
     eax = t10;
     edx = t11;
     goto L_100cf149;

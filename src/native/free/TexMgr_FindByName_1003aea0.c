@@ -3,7 +3,7 @@
 #include "TexMgr_FindByName_1003aea0.h"
 #include "TexMgr_GetField8_1003aab0.h"
 
-void TexMgr_FindByName(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void TexMgr_FindByName(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +13,7 @@ void TexMgr_FindByName(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
     uint32_t piVar2;
     uint32_t uVar3;
     int iVar4;
-    piVar2 = (uint32_t)(TexMgr_GetField8(in_ecx, &pnx_callee_eax), 0u);
+    piVar2 = (uint32_t)(TexMgr_GetField8((*out_ecx), &pnx_callee_eax), 0u);
       iVar1 = xi_ld32(XI_PTR(unsigned char *, piVar2) + (0));
       do {
         if (iVar1 == 0) {

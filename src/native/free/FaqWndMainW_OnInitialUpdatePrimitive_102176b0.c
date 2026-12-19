@@ -3,15 +3,16 @@
 #include "FaqWndMainW_OnInitialUpdatePrimitive_102176b0.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 
-uint32_t FaqWndMainW_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FaqWndMainW_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
 uint32_t t1;
     uint32_t t2;
 
     xi_st8(self + (704), (uint8_t)(1u));
-    t1 = (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x64u, 0xffffffffu, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edx, in_edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x64u, 0xffffffffu, in_edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

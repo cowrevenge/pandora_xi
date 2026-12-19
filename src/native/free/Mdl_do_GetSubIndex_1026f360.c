@@ -4,7 +4,7 @@
 #include "Chn_GetSubIndex_1027df90.h"
 #include "Mdl_do_GetFlagByte14_1026f490.h"
 
-void Mdl_do_GetSubIndex(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void Mdl_do_GetSubIndex(unsigned char *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -62,7 +62,7 @@ L_1026f370: ;
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
                 t5 = (Chn_GetSubIndex(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-                t6 = in_ecx;
+                t6 = (*out_ecx);
                 t7 = t5 * 2u - 2u;
                 xi_st32(XI_PTR(unsigned char *, esi) + (152), (uint32_t)(t7));
                 eax = t5;
@@ -73,8 +73,8 @@ L_1026f370: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
             (Mdl_do_GetFlagByte14(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
-            t8 = in_ecx;
-            t9 = machine_edx;
+            t8 = (*out_ecx);
+            t9 = (*out_edx);
             ecx = t8;
             edx = t9;
         }

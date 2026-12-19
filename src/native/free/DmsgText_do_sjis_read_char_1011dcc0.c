@@ -4,10 +4,8 @@
 #include "DmsgText_do_sjis_read_char_shared_step_1011dae0.h"
 #include "sjis_read_char_1011daa0.h"
 
-void DmsgText_do_sjis_read_char(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_edx)
+void DmsgText_do_sjis_read_char(uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -23,9 +21,9 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (0)));
-    sjis_read_char(XI_CAST(unsigned char *, t1), t1, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), t1, edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    sjis_read_char(XI_CAST(unsigned char *, t1), t1, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), t1, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint16_t)arg_0x8 < 0x41u)
     {
         eax = arg_0x8;

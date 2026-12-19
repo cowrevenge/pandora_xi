@@ -3,7 +3,7 @@
 #include "SjisFontCharNumGetStrWidth_PCcs_1011db10.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-uint32_t SjisFontCharNumGetStrWidth_PCcs(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SjisFontCharNumGetStrWidth_PCcs(unsigned char *self, uint32_t arg1, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -29,8 +29,8 @@ L_1011db1c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (char_is_double_byte_lead(edx, 0u, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = in_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, t1 + t3)) != 0u)
     {
         ecx = t2;

@@ -4,10 +4,9 @@
 #include "CD3DXDwStack_dtor_102f5225.h"
 #include "CD3DXSzStack_dtor_102f52f0.h"
 
-void CD3DXAssembler_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXAssembler_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -44,31 +43,31 @@ uint32_t t1;
     *out_eax = 0x102ea8acu;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-24)));
-    t2 = (uint32_t)(uintptr_t)((CD3DXSzStack_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x84u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((CD3DXSzStack_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x84u), 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u), 0u, 0u), 0u));
-    t5 = machine_edx;
+    t4 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), 0u, 0u), 0u));
-    t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t7 = (*out_edx);
     *out_edx = t7;
-    t8 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), 0u, 0u), 0u));
-    t9 = machine_edx;
+    t8 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (*out_edx);
     *out_edx = t9;
-    t10 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), 0u, 0u), 0u));
-    t11 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (*out_edx);
     *out_edx = t11;
-    t12 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u), 0u));
-    t13 = machine_edx;
+    t12 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (*out_edx);
     *out_edx = t13;
-    t14 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u), 0u, 0u), 0u));
-    t15 = machine_edx;
+    t14 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t15 = (*out_edx);
     *out_edx = t15;
-    t16 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, 0u), 0u));
-    t17 = machine_edx;
+    t16 = (uint32_t)(uintptr_t)((CD3DXDwStack_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t17 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
-    (CD3DXSzStack_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (CD3DXSzStack_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t18));
     return;

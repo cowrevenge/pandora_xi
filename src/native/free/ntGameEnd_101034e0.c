@@ -8,13 +8,11 @@
 #include "ntGameEnd_shared_step_100dc2d0.h"
 #include "ntTimeEnd_100dbfd0.h"
 
-uint32_t ntGameEnd(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ntGameEnd(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -43,13 +41,13 @@ uint32_t eax;
         goto L_10103512;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    gcMainEnd((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    gcMainEnd((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     *out_ecx = t1;
-    t3 = ntGameEnd_shared_step(0u, in_eax, 0u, in_ecx, 0u, t2, 0u, in_eax, 0u, 0u, t2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_esi);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = ntGameEnd_shared_step(0u, in_eax, 0u, 0u, t2, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((uint8_t)t3 != 1u)
     {
         eax = t3;
@@ -58,9 +56,9 @@ uint32_t eax;
     ecx = t4;
     edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ntGameEnd_inner_step(XI_CAST(unsigned char *, ecx), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = ntGameEnd_inner_step(XI_CAST(unsigned char *, ecx), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if ((uint8_t)t6 != 1u)
     {
         eax = t6;
@@ -72,9 +70,9 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = (ntTimeEnd(eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = (ntTimeEnd(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if ((uint8_t)t9 != 1u)
     {
         eax = t9;
@@ -84,8 +82,8 @@ uint32_t eax;
     edx = t11;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t12 = call_WSACleanup(0u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if (t12 == 0u)
     {
         ecx = t13;

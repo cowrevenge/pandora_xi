@@ -3,7 +3,7 @@
 #include "TargetMenu_ReadArgCode_101531d0.h"
 #include "TargetMenu_Read2Byte7Bit_101531b0.h"
 
-uint32_t TargetMenu_ReadArgCode(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t TargetMenu_ReadArgCode(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -33,8 +33,8 @@ uint32_t eax;
     ecx = ecx - 1u;
     *out_edx = arg2 + 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (TargetMenu_Read2Byte7Bit(XI_CAST(uint32_t *, arg2 + 1u), 0u, &pnx_callee_eax), 0u);
-    t2 = in_edx;
+    t1 = (TargetMenu_Read2Byte7Bit(XI_CAST(uint32_t *, arg2 + 1u), &pnx_callee_eax), 0u);
+    t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
     *out_edx = t2;
     return 3u;

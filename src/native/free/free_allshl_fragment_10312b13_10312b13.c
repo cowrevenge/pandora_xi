@@ -3,7 +3,7 @@
 #include "free_allshl_fragment_10312b13_10312b13.h"
 #include "free_isctype_mb_test_10312b5c_10312b5c.h"
 
-void free_allshl_fragment_10312b13(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void free_allshl_fragment_10312b13(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

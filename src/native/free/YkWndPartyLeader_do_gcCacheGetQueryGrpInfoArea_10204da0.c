@@ -7,13 +7,10 @@
 #include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
 
-void YkWndPartyLeader_do_gcCacheGetQueryGrpInfoArea(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndPartyLeader_do_gcCacheGetQueryGrpInfoArea(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,9 +37,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10204daau: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10204daa;
-    case 0x10204db5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10204db5;
-    case 0x10204dfcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10204dfc;
+    case 0x10204daau: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10204daa;
+    case 0x10204db5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10204db5;
+    case 0x10204dfcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10204dfc;
     default: break;
     }
 E_10204da0:
@@ -59,9 +56,9 @@ E_10204daa:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (gcCacheGetQueryGrpInfoArea(ecx, edx), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (gcCacheGetQueryGrpInfoArea((uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         if (t1 == 0u)
         {
             eax = t1;
@@ -78,27 +75,27 @@ E_10204db5:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             (FFWCaInitQueryGroupInfo(XI_CAST(uint32_t *, esi)), 0u);
-            t4 = in_ecx;
-            t5 = machine_edx;
+            t4 = (*out_ecx);
+            t5 = (*out_edx);
             *out_eax = arg2;
             *out_edx = t5;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
             t6 = (FFWCaSetPartyID(XI_CAST(uint32_t *, esi), arg2), 0u);
-            t7 = machine_edx;
+            t7 = (*out_edx);
             *out_edx = t7;
             t8 = (XI_GLOBAL(uint32_t, 0x106643b4u));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-            t9 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t8), 3u, esi, 0u, 0u, 0u, 0u, in_df, t6, in_ebp, in_ebx, t8, in_edi, machine_edx, esi, t6, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-            t10 = in_ecx;
-            t11 = machine_edx;
+            t9 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t8), 3u, esi, 0u, 0u, 0u, 0u, in_df, t6, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t10 = (*out_ecx);
+            t11 = (*out_edx);
             *out_edx = t11;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
             t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0x95u);
-            t13 = machine_edx;
+            t13 = (*out_edx);
             *out_edx = t13;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-            t14 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
-            t15 = machine_edx;
+            t14 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t15 = (*out_edx);
             eax = t14;
             edx = t15;
         }

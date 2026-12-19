@@ -7,6 +7,6 @@ uint32_t gcPMsgDebug_forward_helper(unsigned char *self, uint32_t in_eax, uint32
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-return (uint32_t)(uintptr_t)(gcPMsgDebug_forward_helper_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), 0u, in_eax, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx));
+return (uint32_t)(uintptr_t)(gcPMsgDebug_forward_helper_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx));
     return 0u;
 }

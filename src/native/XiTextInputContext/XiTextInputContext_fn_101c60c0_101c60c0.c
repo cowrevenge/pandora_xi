@@ -3,7 +3,7 @@
 #include "XiTextInputContext_fn_101c60c0_101c60c0.h"
 #include "XiTextInputContext_fn_101c5ec0_101c5ec0.h"
 
-void XiTextInputContext_fn_101c60c0(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void XiTextInputContext_fn_101c60c0(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

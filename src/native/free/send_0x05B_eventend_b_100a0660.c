@@ -4,7 +4,7 @@
 #include "net_get_pending_tag_buffer_100a0570.h"
 #include "net_get_pending_tag_count_100a0580.h"
 
-uint32_t send_0x05B_eventend_b(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t send_0x05B_eventend_b(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -42,8 +42,8 @@ uint32_t eax;
     t4 = (XI_GLOBAL(uint16_t, 0x10485f7cu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t5 = (net_get_pending_tag_count(&pnx_callee_eax), 0u);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, t6) + (18), (uint16_t)((uint16_t)t5));
     xi_st16(XI_PTR(unsigned char *, t6) + (14), (uint16_t)(0u));
     if ((XI_GLOBAL(uint8_t, 0x10487034u)) == 0u)
@@ -54,8 +54,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t8 = (net_get_pending_tag_buffer(&pnx_callee_eax), 0u);
-        t9 = in_ecx;
-        t10 = in_edx;
+        t9 = (*out_ecx);
+        t10 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, t9) + (8), (uint32_t)(t8));
         eax = t8;
         ecx = t9;

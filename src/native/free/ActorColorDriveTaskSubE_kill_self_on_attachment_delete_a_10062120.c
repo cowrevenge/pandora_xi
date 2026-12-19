@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTaskSubE_kill_self_on_attachment_delete_a_10062120.h"
 
-uint32_t ActorColorDriveTaskSubE_kill_self_on_attachment_delete_a(unsigned char *self, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ActorColorDriveTaskSubE_kill_self_on_attachment_delete_a(unsigned char *self, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t p = 0u;
 p = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
@@ -21,12 +21,12 @@ p = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x
         /* push 1; call dword ptr [eax + 0x18] */
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(p, 1u);
 
-        eax = in_eax;
-        edx = in_edx;
+        eax = (*out_eax);
+        edx = (*out_edx);
     }
     else
     {
-        eax = in_eax;
+        eax = (*out_eax);
         *out_ecx = p;
     }
 

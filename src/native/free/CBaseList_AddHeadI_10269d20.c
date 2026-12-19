@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t5;
     if (xi_ld32(self + (20)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_10269d3b;
     }
     eax = xi_ld32(self + (20));

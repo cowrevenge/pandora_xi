@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndNetStat_YkWndNetStat_OnZoneChange(struct YkWndNetStat *self, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_edx);
+uint32_t YkWndNetStat_YkWndNetStat_OnZoneChange(struct YkWndNetStat *self, uint32_t arg_0x8, uint32_t *out_edx);

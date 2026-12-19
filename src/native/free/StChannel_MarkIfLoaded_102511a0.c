@@ -3,8 +3,10 @@
 #include "StChannel_MarkIfLoaded_102511a0.h"
 #include "XiFileManager_fn_101c4a30_101c4a30.h"
 
-uint32_t StChannel_MarkIfLoaded(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t StChannel_MarkIfLoaded(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -14,10 +16,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102511aau: eax = in_eax; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511aa;
-    case 0x102511b1u: eax = in_eax; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511b1;
-    case 0x102511c1u: eax = in_eax; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511c1;
-    case 0x102511c7u: eax = in_eax; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511c7;
+    case 0x102511aau: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511aa;
+    case 0x102511b1u: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511b1;
+    case 0x102511c1u: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511c1;
+    case 0x102511c7u: eax = (*out_eax); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102511c7;
     default: break;
     }
 E_102511a0:
@@ -30,7 +32,7 @@ E_102511aa:
 E_102511b1:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = (XiFileManager_fn_101c4a30(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), 0u), 0u);
+            t1 = (XiFileManager_fn_101c4a30(eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             if ((uint8_t)t1 != 0u)
             {
 E_102511c1:

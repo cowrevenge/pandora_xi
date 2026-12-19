@@ -3,7 +3,7 @@
 #include "sqmoChannelReadSQO_forward_indirect_a_shared_step_102964c0.h"
 #include "sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step_10296400.h"
 
-void sqmoChannelReadSQO_forward_indirect_a_shared_step(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sqmoChannelReadSQO_forward_indirect_a_shared_step(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,10 +11,10 @@ void sqmoChannelReadSQO_forward_indirect_a_shared_step(uint32_t param_1, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step(in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
-      xi_st32(XI_PTR(unsigned char *, in_edx) + (32), (uint32_t)(0x3f800000));
-      xi_st32(XI_PTR(unsigned char *, in_edx) + (16), (uint32_t)(0x3f800000));
-      xi_st32(XI_PTR(unsigned char *, in_edx) + (0), (uint32_t)(0x3f800000));
+    sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step((*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+      xi_st32(XI_PTR(unsigned char *, (*out_edx)) + (32), (uint32_t)(0x3f800000));
+      xi_st32(XI_PTR(unsigned char *, (*out_edx)) + (16), (uint32_t)(0x3f800000));
+      xi_st32(XI_PTR(unsigned char *, *out_edx) + (0), (uint32_t)(0x3f800000));
       return;
 /* COW_LIFTED END */
 }

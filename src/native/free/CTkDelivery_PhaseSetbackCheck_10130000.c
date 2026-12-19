@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10130000.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDelivery_PhaseSetbackCheck_10130000.h"
+#include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-void CTkDelivery_PhaseSetbackCheck(unsigned char *self, uint32_t in_ecx)
+void CTkDelivery_PhaseSetbackCheck(unsigned char *self, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,8 +38,8 @@ L_1013002c: ;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10129e30u)(0x85u);
-        t1 = in_ecx;
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x85u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x85u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        t1 = (*out_ecx);
         ecx = t1;
     }
     goto L_1013004a;

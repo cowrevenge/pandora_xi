@@ -3,7 +3,7 @@
 #include "FsAcquaintanceContainer_fn_1018d9c0_1018d9c0.h"
 #include "FsAcquaintanceContainer_fn_1018da10_1018da10.h"
 
-void FsAcquaintanceContainer_fn_1018d9c0(uint32_t param_1, uint32_t param_2, uint32_t in_edx)
+void FsAcquaintanceContainer_fn_1018d9c0(uint32_t param_1, uint32_t param_2, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

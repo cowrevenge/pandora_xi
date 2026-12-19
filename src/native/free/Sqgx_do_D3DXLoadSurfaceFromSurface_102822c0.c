@@ -3,13 +3,11 @@
 #include "Sqgx_do_D3DXLoadSurfaceFromSurface_102822c0.h"
 #include "D3DXLoadSurfaceFromSurface_102d4535.h"
 
-void Sqgx_do_D3DXLoadSurfaceFromSurface(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void Sqgx_do_D3DXLoadSurfaceFromSurface(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,9 +25,9 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x102822dbu: eax = in_eax; edx = in_edx; goto E_102822db;
-    case 0x102822fdu: eax = in_eax; edx = in_edx; goto E_102822fd;
-    case 0x10282307u: eax = in_eax; edx = in_edx; goto E_10282307;
+    case 0x102822dbu: eax = (*out_eax); edx = (*out_edx); goto E_102822db;
+    case 0x102822fdu: eax = (*out_eax); edx = (*out_edx); goto E_102822fd;
+    case 0x10282307u: eax = (*out_eax); edx = (*out_edx); goto E_10282307;
     default: break;
     }
 E_102822c0:
@@ -52,8 +50,8 @@ E_102822db:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    D3DXLoadSurfaceFromSurface(0u, t3, 0u, 0u, t2, 0u, 0u, 0u, 0u, in_ebx, in_ecx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, edx, in_esi, t2, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t4 = in_edx;
+    D3DXLoadSurfaceFromSurface(0u, t3, 0u, 0u, t2, 0u, 0u, 0u, 0u, in_ebx, in_ecx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, edx, in_esi, t2, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_edx);
     edx = t4;
 E_102822fd:
     t5 = arg_0x4;
@@ -62,7 +60,7 @@ E_102822fd:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, t5) + (0)), t5);
-    t7 = in_edx;
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
 E_10282307:

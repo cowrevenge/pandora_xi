@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcBazaarBuyReq_100e01d0.h"
 
-uint32_t gcBazaarBuyReq(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t gcBazaarBuyReq(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,7 +20,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0x106u, 0u, 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if (t1 != 0u)
     {
         eax = t1;

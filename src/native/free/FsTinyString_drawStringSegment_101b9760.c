@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b9760.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTinyString_drawStringSegment_101b9760.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 
-uint32_t FsTinyString_drawStringSegment(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t FsTinyString_drawStringSegment(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t in_fswx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,7 +44,7 @@ L_101b9788: ;
 L_101b97df: ;
     if ((int32_t)(edi + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - arg1 - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32))) >= (int32_t)arg5) goto L_101b982e;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(edi, arg2, arg4, 0u, 0u);
+    (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, esi), edi, arg2, arg4, 0u, 0u, ebp, in_ebx, esi, edi, in_edx, esi, in_fswx, ebp, in_ebx, edi, in_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32));
     edi = edi + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32)) + 1u;
 L_101b9821: ;

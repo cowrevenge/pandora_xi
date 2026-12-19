@@ -5,10 +5,9 @@
 #include "CTkPost_CTkPost_IsOpenPost_1014cff0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-uint32_t reqlogout_check_post_open(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t reqlogout_check_post_open(uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,8 +29,8 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x10578198u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_CAST(uint32_t *, ecx), in_eax, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -40,7 +39,7 @@ uint32_t eax;
     }
     edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x54u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x54u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x54u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x54u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return (t3 & 0xffffff00u) | 1u;
 L_1007cfa3: ;
     if ((XI_GLOBAL(uint32_t, 0x10578450u)) == 0u) goto L_1007cfc6;
@@ -48,7 +47,7 @@ L_1007cfa3: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t4 = CTkPost_CTkPost_IsOpenPost(XI_CAST(struct CTkPost *, ecx), eax);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         eax = t4;
@@ -56,7 +55,7 @@ L_1007cfa3: ;
     }
     edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x55u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x55u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x55u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x55u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return (t6 & 0xffffff00u) | 1u;
 L_1007cfc6: ;
     return eax & 0xffffff00u;

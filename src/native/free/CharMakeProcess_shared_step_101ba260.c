@@ -6,6 +6,8 @@
 uint32_t CharMakeProcess_shared_step(uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10662DB8u));
 
     if (ecx == 0u)
@@ -14,6 +16,6 @@ const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10662DB8u));
     }
 
     *out_ecx = ecx;
-    return (vulgar_call_helper_indirect(0u, ecx, 0u, &pnx_callee_eax), 0u);
+    return (vulgar_call_helper_indirect(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return 0u;
 }

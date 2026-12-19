@@ -3,7 +3,7 @@
 #include "YkWndFriendMenuMain_fn_101ebbd0_101ebbd0.h"
 #include "POLSTAT_OnlineStatGet_100f7a80.h"
 
-void YkWndFriendMenuMain_fn_101ebbd0(struct YkWndFriendMenuMain *self, uint32_t in_ecx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndFriendMenuMain_fn_101ebbd0(struct YkWndFriendMenuMain *self, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -17,7 +17,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (POLSTAT_OnlineStatGet(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     self->field_0x14 = (uint32_t)(t1);
 ;
     if ((XI_GLOBAL(uint8_t, 0x10381fc8u)) == 5u)

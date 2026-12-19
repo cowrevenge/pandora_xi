@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_CIpow_fragment_10312ce9(uint32_t sp0, uint32_t a, uint32_t b, uint32_t c, uint32_t d, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx);
+uint32_t free_CIpow_fragment_10312ce9(uint32_t a, uint32_t b, uint32_t c, uint32_t d, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx);

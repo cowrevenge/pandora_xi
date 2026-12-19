@@ -2,11 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_showItemInfo_101321d0.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
+#include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-void CTkEquip_showItemInfo(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkEquip_showItemInfo(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,8 +39,8 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = equip_slot_index_from_id(t1, &pnx_callee_edx);
-    t3 = machine_edx;
+    t2 = equip_slot_index_from_id(t1, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if ((int16_t)t2 < 0)
     {
         eax = t2;
@@ -66,8 +67,8 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t5 = CTkInspect_fn_100eb490(t4, eax, &pnx_callee_edx);
-            t6 = machine_edx;
+            t5 = CTkInspect_fn_100eb490(t4, eax, (uint32_t *)(uintptr_t)(out_edx));
+            t6 = (*out_edx);
             if (t5 == 0u)
             {
                 eax = t5;
@@ -107,15 +108,15 @@ L_10132230: ;
     ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(ebx, 1u);
-    t9 = machine_edx;
+    t8 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), ebx, 1u, eax, (*out_edx), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 L_10132258: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(0u, 0u);
-    t11 = machine_edx;
+    t10 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     eax = t10;
     edx = t11;
 L_10132261: ;

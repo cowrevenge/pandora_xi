@@ -11,11 +11,9 @@
 #include "gcPMsgNumberOfSystemMessage_100f6f90.h"
 #include "gcPMsgNumberOfUnreadMessage_100f6f30.h"
 
-void YkWndNetStat_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndNetStat_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -51,13 +49,13 @@ double d4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     xi_fpush(pnx_st, pnx_top, d4);
-    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     t7 = t5 + xi_ld32(self + (24));
     t8 = xi_ld32(self + (20));
     xi_st32(self + (24), (uint32_t)(t7));
@@ -88,31 +86,31 @@ L_1020155f: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     (YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), loc_c), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     ecx = t9;
     edx = t10;
 L_10201566: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t11 = (gcPMsgNumberOfUnreadMessage(&pnx_callee_eax), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_edx = t12;
-    (YkWndNetStat_wraps_YmSePlayGetMessage_a((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t11, (uint32_t)(uintptr_t)(self + 0x1cu), edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    (YkWndNetStat_wraps_YmSePlayGetMessage_a((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t11, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     *out_edx = t14;
     t15 = (gcPMsgNumberOfReceivedMail(&pnx_callee_eax), 0u);
-    t16 = machine_edx;
+    t16 = (*out_edx);
     *out_edx = t16;
-    (YkWndNetStat_wraps_YmSePlayGetMessage((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t15, (uint32_t)(uintptr_t)(self + 0x1cu), edx), 0u);
-    t17 = in_ecx;
-    t18 = machine_edx;
+    (YkWndNetStat_wraps_YmSePlayGetMessage((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t15, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
     *out_ecx = t17;
     *out_edx = t18;
     t19 = FDtXiGetGmNoticeCount();
-    t20 = in_ecx;
-    t21 = machine_edx;
+    t20 = (*out_ecx);
+    t21 = (*out_edx);
     xi_st32(self + (44), (uint32_t)((uint16_t)t19));
     if ((int32_t)(uint16_t)t19 <= 0)
     {
@@ -155,7 +153,7 @@ L_102015a8: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t22 = (gcPMsgNumberOfSystemMessage(&pnx_callee_eax), 0u);
-    t23 = machine_edx;
+    t23 = (*out_edx);
     if ((uint16_t)t22 == 0u)
     {
         eax = t22;

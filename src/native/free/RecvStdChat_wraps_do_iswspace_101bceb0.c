@@ -3,7 +3,7 @@
 #include "RecvStdChat_wraps_do_iswspace_101bceb0.h"
 #include "TextInputFiles_do_iswspace_101bcf80.h"
 
-void RecvStdChat_wraps_do_iswspace(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void RecvStdChat_wraps_do_iswspace(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -19,7 +19,7 @@ void RecvStdChat_wraps_do_iswspace(uint32_t param_1, uint32_t param_2, uint32_t 
     if ((XI_GLOBAL(uint32_t, 0x10662dc0u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      uVar1 = TextInputFiles_do_iswspace(XI_CAST(unsigned char *, in_ecx), param_1, param_2, 0u, in_eax, 0u, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = TextInputFiles_do_iswspace(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

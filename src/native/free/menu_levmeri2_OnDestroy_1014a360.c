@@ -3,10 +3,13 @@
 #include "menu_levmeri2_OnDestroy_1014a360.h"
 #include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "menu_levmeri2_OnDestroy_step_free_buffers_10161200.h"
 
-void menu_levmeri2_OnDestroy(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_levmeri2_OnDestroy(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,13 +32,13 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(eax, 0u), 0u);
-    t2 = machine_edx;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10161200u)();
-    t4 = machine_edx;
+    t1 = (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
+    t3 = (menu_levmeri2_OnDestroy_step_free_buffers(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103719fcu, 0u, 0u, &pnx_callee_edx), 0u);
-    t6 = machine_edx;
+    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103719fcu, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 }

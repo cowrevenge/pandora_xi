@@ -4,9 +4,10 @@
 #include "YkPartyListBase_GetPartyInfo_10203120.h"
 #include "YkWndSearchMain_fn_10201f00_10201f00.h"
 
-void party_is_leader_or_solo(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void party_is_leader_or_solo(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -23,7 +24,7 @@ void party_is_leader_or_solo(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (4)) == 0) {
         *out_eax = (uint32_t)('\x02'); return;
       }
-      cVar1 = YkWndSearchMain_fn_10201f00(XI_CAST(struct YkWndSearchMain *, in_ecx), (XI_GLOBAL(uint32_t, 0x104dfd98u)), 0u, in_edx, &pnx_callee_edx);
+      cVar1 = YkWndSearchMain_fn_10201f00(XI_CAST(struct YkWndSearchMain *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x104dfd98u)), &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)((cVar1 != '\0') + '\x03'); return;
 /* COW_LIFTED END */
 }

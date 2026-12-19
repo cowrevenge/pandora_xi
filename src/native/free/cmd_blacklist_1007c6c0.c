@@ -4,11 +4,10 @@
 #include "YkWndBlackMain_YkWndBlackMain_OpenBlack_101def10.h"
 #include "cmd_query_player_by_name_1007c740.h"
 
-uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -57,8 +56,8 @@ unsigned af;
     t3 = xi_ld32(XI_PTR(unsigned char *, edx) + (8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    cmd_query_player_by_name(XI_CAST(unsigned char *, t3), 0x1007c7c0u, 0x1007c7c0u, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t4 = machine_edx;
+    cmd_query_player_by_name(XI_CAST(unsigned char *, t3), 0x1007c7c0u, 0x1007c7c0u, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     *out_edx = t4;
     return arg3;
 L_1007c701: ;
@@ -76,15 +75,15 @@ L_1007c701: ;
     t5 = xi_ld32(XI_PTR(unsigned char *, edx) + (8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    cmd_query_player_by_name(XI_CAST(unsigned char *, t5), 0x1007c920u, 0x1007c920u, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t6 = machine_edx;
+    cmd_query_player_by_name(XI_CAST(unsigned char *, t5), 0x1007c920u, 0x1007c920u, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
     return arg3;
 L_1007c72b: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (YkWndBlackMain_YkWndBlackMain_OpenBlack(XI_CAST(struct YkWndBlackMain *, (XI_GLOBAL(uint32_t, 0x10663494u))), 0u, (XI_GLOBAL(uint32_t, 0x10663494u)), edi, edx, esi, zf, edx, &pnx_callee_edx), 0u);
-    t7 = machine_edx;
+    (YkWndBlackMain_YkWndBlackMain_OpenBlack(XI_CAST(struct YkWndBlackMain *, (XI_GLOBAL(uint32_t, 0x10663494u))), 0u, 0u, edi, edx, esi, zf, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     edx = t7;
 L_1007c736: ;
     *out_edx = edx;

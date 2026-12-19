@@ -23,7 +23,8 @@ const uint32_t count = xi_ld32(self + (452));
     const unsigned char *saved_esi_addr = pnx_sp0 + (-4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
-    src = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+
+    src = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     uint32_t dst = dest;
 
     uint32_t n = count >> 2;

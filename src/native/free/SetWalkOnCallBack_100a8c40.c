@@ -3,11 +3,10 @@
 #include "SetWalkOnCallBack_100a8c40.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-uint32_t SetWalkOnCallBack(uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t SetWalkOnCallBack(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047D600u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047D600u), 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
 
     if (in_eax == 0u)
     {
@@ -15,7 +14,7 @@ XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047D600u), 0u, 0u, 0u, &pnx_c
     }
 
     *out_edx = xi_ld32(XI_PTR(unsigned char *, in_eax) + (0));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_edx) + (828))))(in_eax, 1u);
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_edx)) + (828))))(in_eax, 1u);
 
     return in_eax;
     return 0u;

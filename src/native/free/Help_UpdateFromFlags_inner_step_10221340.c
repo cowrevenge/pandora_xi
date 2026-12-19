@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Help_UpdateFromFlags_inner_step_10221340.h"
 
-uint32_t Help_UpdateFromFlags_inner_step(unsigned char *self, uint32_t *sp0, uint32_t arg_0x4)
+uint32_t Help_UpdateFromFlags_inner_step(unsigned char *self, uint32_t arg_0x4)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

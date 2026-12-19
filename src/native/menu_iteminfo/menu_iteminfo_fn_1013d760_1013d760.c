@@ -4,9 +4,10 @@
 #include "TargetMenu_IsCachedPtrMatch_1015b190.h"
 #include "menu_iteminfo_fn_1013d630_1013d630.h"
 
-uint32_t menu_iteminfo_fn_1013d760(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_esi)
+uint32_t menu_iteminfo_fn_1013d760(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t arg_0x0, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,10 +17,10 @@ uint32_t menu_iteminfo_fn_1013d760(uint32_t param_1, uint32_t esi, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) != 0) {
-        cVar1 = TargetMenu_IsCachedPtrMatch(XI_CAST(unsigned char *, in_ecx));
+        cVar1 = TargetMenu_IsCachedPtrMatch(XI_CAST(unsigned char *, (*out_ecx)));
         if ((cVar1 != '\0') && (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28))) + (5300)) != 0)) {
           { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
-          return (menu_iteminfo_fn_1013d630(XI_CAST(struct menu_iteminfo *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+          return (menu_iteminfo_fn_1013d630(XI_CAST(struct menu_iteminfo *, (*out_ecx)), 0u, (*out_edx), 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
           return 1;
         }
       }

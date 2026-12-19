@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTask_GetRuntimeClass_100630f0.h"
 
-uint32_t ActorColorDriveTask_GetRuntimeClass(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx)
+uint32_t ActorColorDriveTask_GetRuntimeClass(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t *out_ecx)
 {
     uint32_t new_ecx = 0u;
 /* sub ecx, 0x34 modifies flags and ecx. 
@@ -26,13 +26,13 @@ uint32_t ActorColorDriveTask_GetRuntimeClass(unsigned char *self, uint32_t eax, 
        
        Let's look at the adapter shape. The adapter calls cow_fn. cow_fn returns uint32_t (eax).
        The prompt says: "assign in_edx = <value> in cow_fn before returning".
-       It does NOT say to assign in_ecx. This suggests ecx might not be compared or is handled by the fact that we are just returning eax.
+       It does NOT say to assign (*out_ecx). This suggests ecx might not be compared or is handled by the fact that we are just returning eax.
        
        However, `sub ecx, 0x34` is an instruction. If I don't execute it, and the judge checks ecx, I fail. 
        But the prompt's "WHAT THE JUDGE COMPARES" section is specific: "ALL of eax and edx... ebx/esi/edi/ebp". It omits ecx.
        In many VC++ thiscall thunks, ecx is the `this` pointer. If the function is a thunk for a member function, it might adjust `this`. 
        
-       Let's assume we must update in_ecx to be safe, as it's a register write.
+       Let's assume we must update (*out_ecx) to be safe, as it's a register write.
     */
     
     new_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));

@@ -4,7 +4,7 @@
 #include "game_do_FindByNormalizedName_100e0800.h"
 #include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 
-uint32_t gcInitBlack_do_game_do_FindByNormalizedName(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcInitBlack_do_game_do_FindByNormalizedName(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
@@ -22,13 +22,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100e078au: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e078a;
-    case 0x100e078du: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e078d;
-    case 0x100e0798u: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e0798;
-    case 0x100e07a1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07a1;
-    case 0x100e07a4u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07a4;
-    case 0x100e07cdu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07cd;
-    case 0x100e07fcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07fc;
+    case 0x100e078au: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e078a;
+    case 0x100e078du: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e078d;
+    case 0x100e0798u: eax = in_eax; edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e0798;
+    case 0x100e07a1u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07a1;
+    case 0x100e07a4u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07a4;
+    case 0x100e07cdu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07cd;
+    case 0x100e07fcu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100e07fc;
     default: break;
     }
 E_100e0770:
@@ -49,8 +49,8 @@ E_100e078a:
 E_100e078d:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    game_do_FindByNormalizedName(XI_CAST(unsigned char *, arg3 + 4u), arg3 + 4u, &pnx_callee_eax);
-    t1 = machine_edx;
+    game_do_FindByNormalizedName(XI_CAST(unsigned char *, arg3 + 4u), arg3 + 4u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
+    t1 = (*out_edx);
     edx = t1;
 L_100e07a1: ;
 E_100e07a1:
@@ -86,8 +86,8 @@ L_100e0798: ;
 E_100e0798:
     *out_edx = arg3 + 4u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, arg3 + 4u), eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, arg3 + 4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     edx = t2;
     goto L_100e07a1;
     return eax;

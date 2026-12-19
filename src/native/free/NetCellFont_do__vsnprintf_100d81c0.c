@@ -3,7 +3,7 @@
 #include "NetCellFont_do__vsnprintf_100d81c0.h"
 #include "NetCellFont_do__vsnprintf_inner_step_100d80b0.h"
 
-uint32_t NetCellFont_do__vsnprintf(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t NetCellFont_do__vsnprintf(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[356];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,8 +49,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-284), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-268)));
-    NetCellFont_do__vsnprintf_inner_step(arg1, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), (uint32_t)(uintptr_t)(pnx_sp0 + (-260)), in_eax, in_ecx, arg1);
-    t2 = in_edx;
+    NetCellFont_do__vsnprintf_inner_step(arg1, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), (uint32_t)(uintptr_t)(pnx_sp0 + (-260)), (*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     *out_edx = t2;
     return esi;
     return eax;

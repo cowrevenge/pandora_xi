@@ -3,7 +3,7 @@
 #include "MenuPanels_forward_indirect_10223970.h"
 #include "MenuPanels_forward_indirect_inner_step_10223980.h"
 
-void MenuPanels_forward_indirect(uint32_t in_eax, uint32_t in_edx)
+void MenuPanels_forward_indirect(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

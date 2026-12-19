@@ -3,7 +3,7 @@
 #include "YkWndMapMain_fn_101f9a20_101f9a20.h"
 #include "KaMenuEvitem_fn_10087650_10087650.h"
 
-uint32_t YkWndMapMain_fn_101f9a20(struct YkWndMapMain *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+uint32_t YkWndMapMain_fn_101f9a20(struct YkWndMapMain *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

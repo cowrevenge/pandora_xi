@@ -6,6 +6,6 @@
 uint32_t XiFileManager_isReadingSysFile(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-return XiFileImpl_isReadingSysFile(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(xi_ld32(self + (4))), 0u, 0u, in_edx, 0u, &pnx_callee_edx);
+return XiFileImpl_isReadingSysFile(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(xi_ld32(self + (4))), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx);
     return 0u;
 }

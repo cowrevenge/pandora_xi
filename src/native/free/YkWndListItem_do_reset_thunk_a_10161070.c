@@ -5,13 +5,13 @@
 #include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step_10160f00.h"
 #include "XiAtelMess_expand_entry_text_101c8450.h"
 
-uint32_t YkWndListItem_do_reset_thunk_a(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndListItem_do_reset_thunk_a(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -29,8 +29,8 @@ uint32_t eax;
     {
         *out_eax = arg1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)((CTkMenuResource_get_entry((uint32_t)(uintptr_t)(self), arg1, eax, (uint32_t)(uintptr_t)(self), in_edx), 0u));
-        t4 = machine_edx;
+    t3 = (uint32_t)(uintptr_t)((CTkMenuResource_get_entry((uint32_t)(uintptr_t)(self), arg1, eax, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
@@ -39,14 +39,14 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));
-        t2 = machine_edx;
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
     if (eax == 0u) goto L_101610ac;
     t5 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (0)) * 2u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, xi_ld32(self + (1564))), t5, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (1564))), in_edi, edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t6 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, xi_ld32(self + (1564))), t5, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return t6;
 L_101610ac: ;
     return 0u;

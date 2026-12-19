@@ -4,11 +4,10 @@
 #include "gcFriendRegist_100e69f0.h"
 #include "gcFriendServUpdatePolling_100e7a50.h"
 
-uint32_t FFMsg_MsgOperation__PMsg_AddFriend(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FFMsg_MsgOperation__PMsg_AddFriend(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,8 +46,8 @@ L_100f4d2c: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = gcFriendRegist(0u, 0u, t7, t6, t5, arg1 + 0x44u, 0u, edx);
-    t9 = machine_edx;
+    t8 = gcFriendRegist(0u, 0u, t7, t6, t5, arg1 + 0x44u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     if ((uint8_t)t8 != 0u)
     {
         edx = t9;
@@ -70,8 +69,8 @@ L_100f4d76: ;
 L_100f4d8b: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = gcFriendServUpdatePolling(0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t3 = machine_edx;
+    t2 = gcFriendServUpdatePolling(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if ((int32_t)t2 <= 0)
     {
         eax = t2;

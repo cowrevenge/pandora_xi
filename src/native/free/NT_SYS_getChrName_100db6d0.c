@@ -3,7 +3,7 @@
 #include "NT_SYS_getChrName_100db6d0.h"
 #include "gcLoginGetChrName_100ef7c0.h"
 
-void NT_SYS_getChrName(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void NT_SYS_getChrName(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

@@ -3,9 +3,8 @@
 #include "font_do_next_char_to_sq_1011bd10.h"
 #include "font_char_advance_1011d840.h"
 
-uint32_t font_do_next_char_to_sq(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t font_do_next_char_to_sq(uint32_t pnx_entry, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -30,10 +29,10 @@ double d11;
 ;
     switch (pnx_entry)
     {
-    case 0x1011bd30u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1011bd30;
-    case 0x1011bd3du: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1011bd3d;
-    case 0x1011bd4eu: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1011bd4e;
-    case 0x1011bd53u: eax = in_eax; ecx = in_ecx; edx = in_edx; esi = machine_esi; goto E_1011bd53;
+    case 0x1011bd30u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1011bd30;
+    case 0x1011bd3du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1011bd3d;
+    case 0x1011bd4eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1011bd4e;
+    case 0x1011bd53u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1011bd53;
     default: break;
     }
 E_1011bd10:
@@ -47,7 +46,7 @@ E_1011bd10:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011ce80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), in_esi, 0u);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     eax = t2;
     ecx = t3;
 E_1011bd30:
@@ -55,8 +54,8 @@ E_1011bd30:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    font_char_advance(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), eax, &pnx_callee_edx);
-    t4 = in_edx;
+    font_char_advance(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     edx = t4;
     esi = eax;
 E_1011bd3d:

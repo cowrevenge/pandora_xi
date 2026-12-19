@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanelsSubC_OnDrawPrimitive_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void MenuPanelsSubC_OnDrawPrimitive_forward_helper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_1022edf0_1022f140(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3);

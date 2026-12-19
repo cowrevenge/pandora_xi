@@ -3,7 +3,7 @@
 #include "XiEvent_CodeJump_100afcf0.h"
 #include "XiEvent_eventgetcode_100afa90.h"
 
-void XiEvent_CodeJump(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void XiEvent_CodeJump(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

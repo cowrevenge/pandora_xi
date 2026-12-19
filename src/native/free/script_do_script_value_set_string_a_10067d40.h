@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t script_do_script_value_set_string_a(unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx);
+uint32_t script_do_script_value_set_string_a(unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx);

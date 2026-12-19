@@ -12,7 +12,7 @@ void png_get_cHRM(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t
         *out_eax = (uint32_t)(0); return;
       }
       if (param_3 != (uint32_t)0x0) {
-        xi_stf64(XI_PTR(unsigned char *, param_3) + (0), (uint64_t)((double)xi_ldf32(XI_PTR(unsigned char *, param_2) + (128))));
+        xi_stf64(XI_PTR(unsigned char *, param_3) + (0), (double)((double)xi_ldf32(XI_PTR(unsigned char *, param_2) + (128))));
       }
       if ((uint32_t)(uintptr_t)(param_4) != (uint32_t)0x0) {
         *(double *)((char *)(param_4) + 0u) = (double)xi_ldf32(XI_PTR(unsigned char *, param_2) + (132));

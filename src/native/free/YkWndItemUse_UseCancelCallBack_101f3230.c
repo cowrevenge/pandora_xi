@@ -7,13 +7,12 @@
 #include "YkWndItemUse_restore_item_menu_101f2700.h"
 #include "YkWndItemUse_wraps_SetFields78D0_101f3570.h"
 
-void YkWndItemUse_UseCancelCallBack(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+void YkWndItemUse_UseCancelCallBack(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,15 +33,15 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     t1 = (YkWndItemUse_wraps_SetFields78D0(0xffffffffu), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
     t5 = (XI_GLOBAL(uint32_t, 0x105781f8u));
     (CTkHelp_SetHelpString(eax, t5, edx), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (144)) == 0u)
     {
         edx = t7;
@@ -59,8 +58,8 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), loc_4, in_ebp, in_ebx, 0x10621838u, in_edi, machine_edx, in_esi, eax, in_ebp, in_ebx, in_edi, machine_edx, in_esi, loc_4, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t11 = machine_edx;
+    t10 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), loc_4, in_ebp, in_ebx, 0x10621838u, in_edi, (*out_edx), in_esi, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, loc_4, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (*out_edx);
     *out_edx = t11;
-    YkWndItemUse_restore_item_menu(0u, 0u, 0u, t11, 0u, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndItemUse_restore_item_menu(0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

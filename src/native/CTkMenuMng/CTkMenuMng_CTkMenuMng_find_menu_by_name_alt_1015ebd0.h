@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkMenuMng_CTkMenuMng_find_menu_by_name_alt(struct CTkMenuMng *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx);
+void CTkMenuMng_CTkMenuMng_find_menu_by_name_alt(struct CTkMenuMng *self, uint32_t arg1, uint32_t in_esi, uint32_t *out_edx);

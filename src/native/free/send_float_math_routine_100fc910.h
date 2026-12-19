@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void send_float_math_routine(uint32_t in_eax, uint32_t *out_eax);
+void send_float_math_routine(uint32_t *out_eax);

@@ -3,13 +3,12 @@
 #include "YkWndShopMain_OnKeyDown_10210be0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "YkWndShop_Close_10210840.h"
+#include "YkWndShop_Open_102107d0.h"
 #include "gcShopCloseSet_100f8ac0.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndShopMain_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndShopMain_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -44,9 +43,9 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10664508u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (YkWndShop_Close(t1, eax, edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    (YkWndShop_Close(t1, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20));
@@ -61,9 +60,9 @@ uint32_t eax;
         esi = (XI_GLOBAL(uint32_t, 0x1066451cu)) + 0x14u;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = operator_delete(eax, in_eax);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = operator_delete(eax, (*out_eax));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
         eax = t4;
         ecx = t5;
@@ -71,12 +70,12 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (gcShopCloseSet(eax, &pnx_callee_eax), 0u);
-    t8 = machine_edx;
+    t7 = (gcShopCloseSet((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (*out_edx);
     t9 = xi_ld32(self + (8));
     *out_edx = t8;
-    t10 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t9, 1u, t7, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t11 = machine_edx;
+    t10 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t9, 1u, t7, (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     *out_edx = t11;
     return;
 L_10210c34: ;
@@ -90,16 +89,16 @@ L_10210c34: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 2u;
     t12 = (XI_GLOBAL(uint32_t, 0x1066451cu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102107d0u)(t12);
-    t14 = machine_edx;
+    t13 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t12, 0u, (XI_GLOBAL(uint32_t, 0x10664508u)), 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (*out_edx);
     *out_edx = t14;
     return;
 L_10210c55: ;
     *out_eax = (XI_GLOBAL(uint32_t, 0x10664518u));
     t15 = (XI_GLOBAL(uint32_t, 0x10664518u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102107d0u)(t15);
-    t17 = machine_edx;
+    t16 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t15, 0u, (XI_GLOBAL(uint32_t, 0x10664508u)), 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_edx);
     eax = t16;
     edx = t17;
 L_10210c66: ;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "is_windows_nt_platform_10266b40.h"
 
-uint32_t is_windows_nt_platform(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t is_windows_nt_platform(uint32_t pnx_entry, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[224];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,11 +16,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10266b5du: eax = in_eax; edx = machine_edx; zf = in_zf; goto E_10266b5d;
-    case 0x10266b66u: eax = in_eax; edx = machine_edx; zf = in_zf; goto E_10266b66;
-    case 0x10266b68u: eax = in_eax; edx = machine_edx; zf = in_zf; goto E_10266b68;
-    case 0x10266b6fu: eax = in_eax; edx = machine_edx; zf = in_zf; goto E_10266b6f;
-    case 0x10266b78u: eax = in_eax; edx = machine_edx; zf = in_zf; goto E_10266b78;
+    case 0x10266b5du: eax = (*out_eax); edx = (*out_edx); zf = in_zf; goto E_10266b5d;
+    case 0x10266b66u: eax = (*out_eax); edx = (*out_edx); zf = in_zf; goto E_10266b66;
+    case 0x10266b68u: eax = (*out_eax); edx = (*out_edx); zf = in_zf; goto E_10266b68;
+    case 0x10266b6fu: eax = (*out_eax); edx = (*out_edx); zf = in_zf; goto E_10266b6f;
+    case 0x10266b78u: eax = (*out_eax); edx = (*out_edx); zf = in_zf; goto E_10266b78;
     default: break;
     }
 E_10266b40:
@@ -30,7 +30,7 @@ E_10266b40:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-156), xi_ld32(pnx_sp0 + (-148)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148)));   /* kernel32.dll!GetVersionExA */
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;

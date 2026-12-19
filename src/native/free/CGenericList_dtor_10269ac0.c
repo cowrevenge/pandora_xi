@@ -4,7 +4,7 @@
 #include "CBaseList_RemoveAll_10269b20.h"
 #include "operator_delete_10311bf0.h"
 
-void CGenericList_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx)
+void CGenericList_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,9 +30,9 @@ uint32_t ecx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
-    (CBaseList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), in_edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    (CBaseList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     if (xi_ld32(self + (20)) == 0u) goto L_10269b0b;
     ecx = t2;
@@ -43,8 +43,8 @@ L_10269af9: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     operator_delete(esi, in_eax);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         ecx = t5;

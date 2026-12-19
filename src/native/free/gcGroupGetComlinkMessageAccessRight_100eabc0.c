@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcGroupGetComlinkMessageAccessRight_100eabc0.h"
 
-uint32_t gcGroupGetComlinkMessageAccessRight(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t gcGroupGetComlinkMessageAccessRight(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,14 +22,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100eabc9u: eax = in_eax; in_edx = machine_edx; goto E_100eabc9;
-    case 0x100eabd0u: eax = in_eax; in_edx = machine_edx; goto E_100eabd0;
-    case 0x100eabdeu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100eabde;
-    case 0x100eabe5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100eabe5;
-    case 0x100eabe8u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100eabe8;
-    case 0x100eac12u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100eac12;
-    case 0x100eac21u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100eac21;
-    case 0x100eac60u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100eac60;
+    case 0x100eabc9u: eax = (*out_eax); in_edx = (*out_edx); goto E_100eabc9;
+    case 0x100eabd0u: eax = (*out_eax); in_edx = (*out_edx); goto E_100eabd0;
+    case 0x100eabdeu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100eabde;
+    case 0x100eabe5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100eabe5;
+    case 0x100eabe8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100eabe8;
+    case 0x100eac12u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100eac12;
+    case 0x100eac21u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100eac21;
+    case 0x100eac60u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100eac60;
     default: break;
     }
 E_100eabc0:
@@ -46,7 +46,7 @@ E_100eabd0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0xe4u, 0u, 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_100eabde:

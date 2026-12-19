@@ -3,7 +3,7 @@
 #include "CTkItemInfo_CTkItemInfo_do_reset_state_1013e200.h"
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 
-void CTkItemInfo_CTkItemInfo_do_reset_state(struct CTkItemInfo *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_eax)
+void CTkItemInfo_CTkItemInfo_do_reset_state(struct CTkItemInfo *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -26,7 +26,7 @@ L_1013e21a: ;
 L_1013e22c: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     (CTkItemInfo_fn_1013bf40((uint32_t)(uintptr_t)(self)), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     self->field_0x24 = (uint16_t)((uint16_t)arg1);
 ;
     self->field_0x348 = (uint32_t)(arg2);

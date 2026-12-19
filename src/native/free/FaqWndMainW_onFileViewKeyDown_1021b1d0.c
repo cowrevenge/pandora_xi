@@ -3,7 +3,7 @@
 #include "FaqWndMainW_onFileViewKeyDown_1021b1d0.h"
 #include "operator_delete_10311bf0.h"
 
-void FaqWndMainW_onFileViewKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void FaqWndMainW_onFileViewKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -32,7 +32,7 @@ uint32_t eax;
     xi_st32(self + (880), (uint32_t)(0u));
     xi_st32(self + (884), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    operator_delete(t1, in_eax);
+    operator_delete(t1, (*out_eax));
     xi_st32(self + (888), (uint32_t)(0u));
     xi_st16(self + (20), (uint16_t)(0u));
     return;
@@ -69,7 +69,7 @@ L_1021b2a0: ;
     xi_st32(self + (884), (uint32_t)(0u));
     *out_eax = t5;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = operator_delete(t5, in_eax);
+    t6 = operator_delete(t5, (*out_eax));
     t7 = xi_ld16(self + (842));
     xi_st32(self + (888), (uint32_t)(0u));
     xi_st16(self + (20), (uint16_t)((uint16_t)(t7 - 1u)));

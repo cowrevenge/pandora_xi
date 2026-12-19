@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100630d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LockColorDriveTaskSubB_vector_deleting_dtor_100630d0.h"
+#include "LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_10061c30.h"
 
-uint32_t LockColorDriveTaskSubB_vector_deleting_dtor(unsigned char *self, uint32_t flags, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t *out_edx)
+uint32_t LockColorDriveTaskSubB_vector_deleting_dtor(unsigned char *self, uint32_t flags, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t adjusted_self = 0u;
 adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
     uint8_t bl = (uint8_t)(flags & 0xFF);
@@ -29,7 +31,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
             
             while (loop_count > 0)
             {
-                ((uint32_t (*)(void))(uintptr_t)0x10061c30u)();
+                (LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, current_ptr), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 current_ptr -= 0x78u;
                 loop_count--;
             }
@@ -43,19 +45,19 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         // edx is not explicitly set by the function body logic itself, 
         // but might be modified by callees. Since we don't know callee internals,
         // and the prompt implies preserving input state if not written, 
-        // we return the current in_edx which may have been updated by fastcall/stdcall helpers 
+        // we return the current (*out_edx) which may have been updated by fastcall/stdcall helpers 
         // or remains as input. However, typically in these models, if the register isn't 
         // explicitly assigned in the C code from a calculation, it reflects the state after calls.
-        // The previous attempt failed because it hardcoded 0. We must leave in_edx alone (or let callees update it).
-        // Since cow_fastcall/stdcall might update in_edx, we just return and let the adapter handle it?
+        // The previous attempt failed because it hardcoded 0. We must leave (*out_edx) alone (or let callees update it).
+        // Since cow_fastcall/stdcall might update (*out_edx), we just return and let the adapter handle it?
         // No, the function returns uint32_t for EAX. EDX is a side effect.
-        // We should NOT assign *out_edx = 0. We should leave it as is (which includes any changes from callees).
+        // We should NOT assign (*out_edx) = 0. We should leave it as is (which includes any changes from callees).
         
         return ebp_val;
     }
     else
     {
-        ((uint32_t (*)(void))(uintptr_t)0x10061c30u)();
+        (LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, adjusted_self), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         
         if (bl & 1)
         {

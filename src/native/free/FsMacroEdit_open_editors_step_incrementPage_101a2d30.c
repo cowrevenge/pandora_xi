@@ -4,7 +4,7 @@
 #include "FsMacroContainer_FsMacroContainer_reload_user_data_101a26c0.h"
 #include "FsMacroContainer_incrementPage_101a2660.h"
 
-uint32_t FsMacroEdit_open_editors_step_incrementPage(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx)
+uint32_t FsMacroEdit_open_editors_step_incrementPage(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -44,7 +44,7 @@ L_101a2d70: ;
     xi_st8(self + (9055), (uint8_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     (FsMacroContainer_FsMacroContainer_reload_user_data((struct FsMacroContainer *)(uintptr_t)(uintptr_t)(self), t4, 0x103d3c84u, 0u, edi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     xi_st8(self + (9054), (uint8_t)(1u));
     eax = (uint32_t)(uintptr_t)(arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x1dc6u);
     ecx = t6;

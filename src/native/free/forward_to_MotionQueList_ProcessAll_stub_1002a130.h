@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void forward_to_MotionQueList_ProcessAll_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
-extern void pnx_tail_1001a3e0_1002a130(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5);
+void forward_to_MotionQueList_ProcessAll_stub(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
+extern void pnx_tail_1001a3e0_1002a130(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);

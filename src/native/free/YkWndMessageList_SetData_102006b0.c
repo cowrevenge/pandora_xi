@@ -29,7 +29,7 @@ uint32_t eax;
     if ((int32_t)xi_ld32(self + (84)) <= 1)
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         esi = in_esi;
     }
     else

@@ -5,11 +5,9 @@
 #include "XiControlActor_SetAutoRunning_100a6070.h"
 #include "event_flag_bitmap_clear_100aece0.h"
 
-void InitEvent(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void InitEvent(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -85,7 +83,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     (event_flag_bitmap_clear(), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     edi = 0x10488838u;
     eax = 0u;
     ecx = 0x50u;
@@ -127,11 +125,11 @@ L_100aee1d: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aeb80u)(esi, in_edi, in_esi);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     *out_ebx = 0u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    (EventMess_file_load(0u, esi, in_eax, in_ecx, edi, t4, esi, in_eax, edi, t4, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (EventMess_file_load(0u, esi, (*out_eax), edi, t4, esi, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = (XI_GLOBAL(uint16_t, 0x10485f7au));
     XI_GLOBAL(uint8_t, 0x1035cfa0u) = (uint8_t)(0u);
 ;
@@ -145,7 +143,7 @@ L_100aee1d: ;
             XI_GLOBAL(uint8_t, 0x1035cfa0u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x10487f80u)));
 ;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-            (XiControlActor_SetAutoRunning(0u, machine_edx, 0u, &pnx_callee_edx), 0u);
+            (XiControlActor_SetAutoRunning(0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     eax = 0x10480af0u;

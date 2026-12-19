@@ -2,9 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x058_assist_1009fed0.h"
 #include "CKaTarget_CheckValidChar_10157c60.h"
+#include "CTkInputCtrl_FreeNotice_10157660.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t recv_0x058_assist(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x058_assist(uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +26,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = menu_fulllog_fn_101cc4f0();
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -87,7 +88,7 @@ L_1009ff5d: ;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t5 = CKaTarget_CheckValidChar(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), t4, t3, 1u, esi);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))) + (288)) >> 0xdu & 1u)
     {
         eax = t5;
@@ -123,8 +124,8 @@ L_1009ffa5: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10157660u)(1u);
-        t8 = machine_edx;
+        t7 = (CTkInputCtrl_FreeNotice(XI_CAST(unsigned char *, ecx), 1u, ecx, edx, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }

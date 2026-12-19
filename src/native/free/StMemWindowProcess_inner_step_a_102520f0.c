@@ -7,6 +7,7 @@ void StMemWindowProcess_inner_step_a(uint32_t *param_1, uint32_t param_2)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
+
     param_2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 36u)) + param_2);
       *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(param_2);
 ;

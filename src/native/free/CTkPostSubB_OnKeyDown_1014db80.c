@@ -4,11 +4,9 @@
 #include "CTkPostSubB_wraps_assign_next_row_index_1014db50.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void CTkPostSubB_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkPostSubB_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,17 +27,17 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1014db8au: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1014db8a;
-    case 0x1014db91u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1014db91;
-    case 0x1014db9bu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_1014db9b;
-    case 0x1014dba5u: self = XI_CAST(unsigned char *, in_ecx); goto E_1014dba5;
-    case 0x1014dba8u: self = XI_CAST(unsigned char *, in_ecx); goto E_1014dba8;
-    case 0x1014dbabu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014dbab;
-    case 0x1014dbb4u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014dbb4;
-    case 0x1014dbdeu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014dbde;
-    case 0x1014dbe7u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014dbe7;
-    case 0x1014dc11u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_1014dc11;
-    case 0x1014dc17u: eax = in_eax; edx = machine_edx; goto E_1014dc17;
+    case 0x1014db8au: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1014db8a;
+    case 0x1014db91u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1014db91;
+    case 0x1014db9bu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); goto E_1014db9b;
+    case 0x1014dba5u: self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014dba5;
+    case 0x1014dba8u: self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014dba8;
+    case 0x1014dbabu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014dbab;
+    case 0x1014dbb4u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014dbb4;
+    case 0x1014dbdeu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014dbde;
+    case 0x1014dbe7u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014dbe7;
+    case 0x1014dc11u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_1014dc11;
+    case 0x1014dc17u: eax = (*out_eax); edx = (*out_edx); goto E_1014dc17;
     default: break;
     }
 E_1014db80:
@@ -54,8 +52,8 @@ E_1014db8a:
 E_1014db91:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)((CTkPostSubB_wraps_assign_next_row_index((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 4u, (uint32_t)(int16_t)arg1 - 6u, machine_edx), 0u));
-    t2 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)((CTkPostSubB_wraps_assign_next_row_index((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 4u, (uint32_t)(int16_t)arg1 - 6u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 L_1014db9b: ;
@@ -86,11 +84,11 @@ E_1014dbb4:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x35u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t5 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x1014dc20u, 3u, t3, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x1014dc20u, 3u, t3, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_1014dbde: ;
@@ -106,19 +104,19 @@ E_1014dbe7:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x34u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    t9 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x1014dc20u, 2u, t7, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t10 = machine_edx;
+    t9 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x1014dc20u, 2u, t7, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     *out_edx = t10;
     return;
 L_1014dc11: ;
 E_1014dc11:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = (uint32_t)(uintptr_t)((CTkPostSubB_wraps_assign_next_row_index((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, machine_edx), 0u));
-    t12 = machine_edx;
+    t11 = (uint32_t)(uintptr_t)((CTkPostSubB_wraps_assign_next_row_index((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (*out_edx);
     eax = t11;
     edx = t12;
 L_1014dc17: ;

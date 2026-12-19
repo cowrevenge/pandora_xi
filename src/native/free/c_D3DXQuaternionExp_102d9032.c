@@ -3,10 +3,8 @@
 #include "c_D3DXQuaternionExp_102d9032.h"
 #include "WithinEpsilon_102d6203.h"
 
-uint32_t c_D3DXQuaternionExp(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t c_D3DXQuaternionExp(unsigned char *self, uint32_t in_ebp, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -57,9 +55,9 @@ double d1;
     *out_ecx = t3;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-    t10 = WithinEpsilon(cow_f2bits(d9), cow_f2bits((double)(float)0.0), cow_f2bits(d9), cow_f2bits((double)(float)0.0), &pnx_callee_st, &pnx_callee_top, 0u);
-    t11 = in_ecx;
-    t12 = in_edx;
+    t10 = WithinEpsilon(cow_f2bits(d9), cow_f2bits((double)(float)0.0), cow_f2bits(d9), cow_f2bits((double)(float)0.0), pnx_st, pnx_top, 0u);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (t10 == 0u)
     {
         ecx = t11;

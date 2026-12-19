@@ -4,15 +4,17 @@
 #include "GNString_fn_10109110_10109110.h"
 #include "fn_1031201e_1031201e.h"
 
-void FDtDataSet_open_file(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FDtDataSet_open_file(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    (GNString_fn_10109110(in_ecx, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
-      uVar1 = (fn_1031201e(param_2, 0x1036bf68u, in_eax, in_ecx, in_edx), 0u);
+    (GNString_fn_10109110((*out_ecx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      uVar1 = (fn_1031201e(param_2, 0x1036bf68u, (*out_eax), (*out_ecx), (*out_edx)), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(uVar1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (4104), (uint32_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (4110), (uint16_t)(0));

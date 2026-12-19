@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndConquestMain_YkWndConquestMain_request_region_data_on_open(struct YkWndConquestMain *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t YkWndConquestMain_YkWndConquestMain_request_region_data_on_open(struct YkWndConquestMain *self, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_edx);

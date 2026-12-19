@@ -3,11 +3,10 @@
 #include "CTkMoneyCtrl_CTkMoneyCtrl_OnInitialUpdatePrimitive_101409c0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-uint32_t CTkMoneyCtrl_CTkMoneyCtrl_OnInitialUpdatePrimitive(struct CTkMoneyCtrl *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CTkMoneyCtrl_CTkMoneyCtrl_OnInitialUpdatePrimitive(struct CTkMoneyCtrl *self, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
 uint32_t t1;
@@ -20,8 +19,8 @@ uint32_t t1;
     self->field_0x1e = (uint16_t)(0x3cu);
 ;
     *out_edx = in_edx;
-    t1 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, machine_edx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    t1 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

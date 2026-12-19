@@ -3,7 +3,7 @@
 #include "Cell_global_state_small_e_10122270.h"
 #include "Cell_switch_routine_a_10120f30.h"
 
-uint32_t Cell_global_state_small_e(uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t Cell_global_state_small_e(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
@@ -12,7 +12,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = Cell_switch_routine_a(4u, eax);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

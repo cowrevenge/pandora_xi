@@ -3,7 +3,7 @@
 #include "Gfx_DestroyD3DHolder_10003040.h"
 #include "Gfx_DestroyD3DHolder_noop_helper_100035a0.h"
 
-void Gfx_DestroyD3DHolder(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void Gfx_DestroyD3DHolder(uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,7 +17,7 @@ uint32_t ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         (Gfx_DestroyD3DHolder_noop_helper(), 0u);
-        t1 = machine_edx;
+        t1 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x103d3cbcu)) != 0u)
         {
             ecx = (XI_GLOBAL(uint32_t, 0x103d3cbcu));

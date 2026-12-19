@@ -9,7 +9,7 @@ void SynthFavoriteToggleMenuSubA_is_owner_window_open(uint32_t in_edx, uint32_t 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -25,7 +25,7 @@ uint32_t eax;
     arg_0x8 = (uint32_t)(0xdu);
     arg_0x4 = (uint32_t)(0x10u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), eax, ecx, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, eax, ecx, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
 L_10142765: ;
     return;
 }

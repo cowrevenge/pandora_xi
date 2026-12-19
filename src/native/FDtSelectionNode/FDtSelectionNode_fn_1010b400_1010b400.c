@@ -4,11 +4,11 @@
 #include "FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112780_10112780.h"
 #include "FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810_10112810.h"
 
-uint32_t FDtSelectionNode_fn_1010b400(struct FDtSelectionNode *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FDtSelectionNode_fn_1010b400(struct FDtSelectionNode *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +27,8 @@ uint32_t eax;
     t1 = (self->field_0x4);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 0u, 0x1036bf24u, 0x1036bf1cu, t1, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = machine_edx;
+    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 0u, 0x1036bf24u, 0x1036bf1cu, t1, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     edx = t2;
     esi = ((uint32_t)(uintptr_t)self->field_0x3c);
 L_1010b427: ;
@@ -39,7 +39,7 @@ L_1010b427: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (12))))(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), arg1);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 0u)
     {
         edx = t4;
@@ -59,7 +59,7 @@ L_1010b44b: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (0))) + (12))))(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), arg1);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 0u)
     {
         edx = t5;
@@ -74,8 +74,8 @@ L_1010b44b: ;
 L_1010b46c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112780(XI_PTRP(unsigned char *, self), arg1, 0u, 0x1036bf28u, 0x1036bf1cu, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t7 = machine_edx;
+    t6 = FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112780(XI_PTRP(unsigned char *, self), arg1, 0u, 0x1036bf28u, 0x1036bf1cu, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = (*out_edx);
     *out_edx = t7;
     return (t6 & 0xffffff00u) | 1u;
 L_1010b488: ;

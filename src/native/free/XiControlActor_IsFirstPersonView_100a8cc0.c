@@ -3,7 +3,7 @@
 #include "XiControlActor_IsFirstPersonView_100a8cc0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-uint32_t XiControlActor_IsFirstPersonView(uint32_t arg1, uint32_t in_ecx)
+uint32_t XiControlActor_IsFirstPersonView(uint32_t arg1, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -18,7 +18,7 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if (t1 == 0u)
     {
         eax = t1;

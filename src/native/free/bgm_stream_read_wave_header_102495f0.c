@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102495f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "bgm_stream_read_wave_header_102495f0.h"
+#include "fn_1031201e_1031201e.h"
 
 uint32_t bgm_stream_read_wave_header(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t in_eax, uint32_t in_ebp, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x34, uint32_t *out_ebp)
 {
@@ -27,7 +28,7 @@ uint32_t bgm_stream_read_wave_header(uint32_t param_1, uint32_t param_2, uint32_
     arg_0x24 = (uint32_t)(eax);
 
     /* call 0x1031201e */
-    const uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x1031201eu)();
+    const uint32_t result = (fn_1031201e(0u, 0u, 0u, 0u, 0u), 0u);
 
     /* mov ebp, eax */
     *out_ebp = result;

@@ -5,7 +5,7 @@
 #include "RecvAucCommon_inner_step_a_shared_step_inner_step_100dfef0.h"
 #include "RecvAucCommon_inner_step_a_shared_step_inner_step_a_100dfe60.h"
 
-void RecvAucCommon_inner_step_a_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void RecvAucCommon_inner_step_a_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -43,14 +43,14 @@ uint32_t eax;
                     *out_edx = in_edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((RecvAucCommon_inner_step_a_shared_step_inner_step_a((uint32_t)(uintptr_t)(self), arg1 + 0x2cc64u, eax), 0u));
-                    t2 = in_ecx;
-                    t3 = machine_edx;
+                    t2 = (*out_ecx);
+                    t3 = (*out_edx);
                     *out_ecx = t2;
                     *out_edx = t3;
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-24)));
                     t4 = (RecvAucCommon_inner_step_a_shared_step_inner_step(arg1 + 0x2cc64u), 0u);
-                    t5 = in_ecx;
-                    t6 = machine_edx;
+                    t5 = (*out_ecx);
+                    t6 = (*out_edx);
                     eax = t4;
                     ecx = t5;
                     edx = t6;

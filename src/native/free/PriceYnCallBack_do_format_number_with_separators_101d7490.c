@@ -6,11 +6,9 @@
 #include "format_number_with_separators_101c9440.h"
 #include "menu_holdtime_fn_10210f10_10210f10.h"
 
-void PriceYnCallBack_do_format_number_with_separators(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void PriceYnCallBack_do_format_number_with_separators(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,17 +39,17 @@ uint32_t eax;
     *out_edx = t2;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t4 = format_number_with_separators(t3, 0u, 1u, 0u, 0u, in_ecx, 0u, 0u, &pnx_callee_ecx);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = format_number_with_separators(t3, 0u, 1u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     *out_edx = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    XiStrSnprintfStr(0x106631f0u, 0x200u, 0xau, 0x1fu, 1u, eax, 0u, 0u, 0u, edx, 0u, &pnx_callee_edx);
-    t7 = machine_edx;
+    XiStrSnprintfStr(0x106631f0u, 0x200u, 0xau, 0x1fu, 1u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-    t8 = menu_holdtime_fn_10210f10(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101d7510u, arg1, 0x106631f0u, 0u, 0u, 1u, 0u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t9 = machine_edx;
+    t8 = menu_holdtime_fn_10210f10(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101d7510u, arg1, 0x106631f0u, 0u, 0u, 1u, 0u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 L_101d74fd: ;
@@ -59,8 +57,8 @@ L_101d74fd: ;
     *out_eax = t10;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a(t10, eax, (XI_GLOBAL(uint32_t, 0x10663444u)), edx), 0u);
-    t12 = machine_edx;
+    t11 = (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a((XI_GLOBAL(uint32_t, 0x10663444u)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     eax = t11;
     edx = t12;
 L_101d750c: ;

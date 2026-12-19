@@ -5,9 +5,8 @@
 #include "YkWndSearchList_GetCurData_1020a420.h"
 #include "linkshell_slot_list_contains_101e4ce0.h"
 
-uint32_t menu_do_GetCurData(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_do_GetCurData(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -26,10 +25,10 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101e68b7u: ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_101e68b7;
-    case 0x101e68d5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101e68d5;
-    case 0x101e68efu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_101e68ef;
-    case 0x101e68f8u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_101e68f8;
+    case 0x101e68b7u: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_101e68b7;
+    case 0x101e68d5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101e68d5;
+    case 0x101e68efu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_101e68ef;
+    case 0x101e68f8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_101e68f8;
     default: break;
     }
 E_101e68a0:
@@ -37,7 +36,7 @@ E_101e68a0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
     t1 = YkWndSearchList_GetCurData(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663524u))));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = 0u;
@@ -53,8 +52,8 @@ E_101e68b7:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t3 = YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(XI_CAST(struct YkWndClinkList *, arg1), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), &pnx_callee_eax);
-    t4 = in_ecx;
+    t3 = YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(XI_CAST(struct YkWndClinkList *, arg1), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t *)(uintptr_t)(out_eax));
+    t4 = (*out_ecx);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;

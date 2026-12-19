@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_itoa_10325b9e(uint32_t param_1, uint32_t param_2, uint32_t param_3);
+uint32_t fn_10325b9e(uint32_t param_1, uint32_t param_2, uint32_t param_3);

@@ -5,10 +5,8 @@
 #include "file_request_list_dtor_wrapper_10227190.h"
 #include "operator_delete_10311bf0.h"
 
-void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,7 +38,7 @@ uint32_t eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 1u);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106671b8u) = (uint32_t)(0u);
 ;
         eax = t2;
@@ -51,11 +49,11 @@ uint32_t eax;
         esi = (XI_GLOBAL(uint32_t, 0x106671bcu));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t4 = (YmTask_wraps_shared_step(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t5 = in_ecx;
-        t6 = machine_edx;
-        t7 = operator_delete(esi, machine_eax);
-        t8 = machine_edx;
+        t4 = (YmTask_wraps_shared_step(XI_CAST(unsigned char *, esi), eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
+        t7 = operator_delete(esi, (*out_eax));
+        t8 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106671bcu) = (uint32_t)(0u);
 ;
         eax = t7;
@@ -66,10 +64,10 @@ uint32_t eax;
         esi = (XI_GLOBAL(uint32_t, 0x106671b4u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = (file_request_list_dtor_wrapper(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t10 = in_ecx;
-        t11 = machine_edx;
-        operator_delete(esi, machine_eax);
+        t9 = (file_request_list_dtor_wrapper(XI_CAST(unsigned char *, esi), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
+        operator_delete(esi, (*out_eax));
         XI_GLOBAL(uint32_t, 0x106671b4u) = (uint32_t)(0u);
 ;
     }

@@ -8,13 +8,13 @@
 #include "CD3DXLockVolume_ctor_102e1005.h"
 #include "CD3DXLockVolume_dtor_102e1439.h"
 
-uint32_t D3DXLoadVolumeFromMemory(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg11, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x28, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DXLoadVolumeFromMemory(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg11, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x28, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[272];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,10 +42,10 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-204), xi_ld32(pnx_sp0 + (-176)));
     t1 = (CD3DXBlt_ctor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)))), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     (CD3DXLockVolume_ctor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)))), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (arg1 != 0u)
     {
         edx = t3;
@@ -59,8 +59,8 @@ L_102d2a95: ;
 L_102d2b2c: ;
     xi_st32(pnx_sp0 + (176), xi_ld32(pnx_sp0 + (-176)));
     t9 = CD3DXLockVolume_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-    t10 = machine_edx;
-    (CD3DXBlt_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), t10, t10, &pnx_callee_edx), 0u);
+    t10 = (*out_edx);
+    (CD3DXBlt_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), t10, t10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-176));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     return esi;
@@ -78,8 +78,8 @@ L_102d2a9f: ;
     xi_st32(pnx_sp0 + (-196), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172))));
     xi_st32(pnx_sp0 + (176), xi_ld32(pnx_sp0 + (-176)));
-    t4 = CD3DXLockVolume_Lock(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172)), arg1, arg2, arg3, 0u, 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi, edx, esi, in_ebx, edi, edx, esi, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t5 = machine_edx;
+    t4 = CD3DXLockVolume_Lock(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172)), arg1, arg2, arg3, 0u, 0u, in_ebp, in_ebx, edi, edx, esi, in_ebx, edi, esi, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_edx);
     if ((int32_t)t4 >= 0)
     {
         edx = t5;
@@ -114,8 +114,8 @@ L_102d2ada: ;
     xi_st32(pnx_sp0 + (-192), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172))));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (176), xi_ld32(pnx_sp0 + (-180)));
-    t7 = CD3DXBlt_Blt(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), t6, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t8 = machine_edx;
+    t7 = CD3DXBlt_Blt(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), t6, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_edx);
     if ((int32_t)t7 < 0)
     {
         eax = t7;

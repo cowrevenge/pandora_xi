@@ -4,7 +4,7 @@
 #include "FontGlyphCache_dtor_forward_helper_1025c220.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FontGlyphCache_dtor(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FontGlyphCache_dtor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,21 +31,21 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = operator_delete(t1, eax);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     t4 = xi_ld32(self + (68));
     *out_ecx = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t5 = operator_delete(t4, eax);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     t7 = xi_ld32(self + (48));
     *out_edx = t7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
     t8 = operator_delete(t7, eax);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t10 = (uint32_t)(uintptr_t)((FontGlyphCache_dtor_forward_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), t9), 0u));
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t10 = (uint32_t)(uintptr_t)((FontGlyphCache_dtor_forward_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t12;
@@ -58,7 +58,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         operator_delete((uint32_t)(uintptr_t)(self), eax);
-        t13 = machine_edx;
+        t13 = (*out_edx);
         edx = t13;
     }
     *out_edx = edx;

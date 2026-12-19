@@ -3,9 +3,10 @@
 #include "CDynamicOutputPin_Inactive_10264840.h"
 #include "CBaseOutputPin_Inactive_10263260.h"
 
-uint32_t CDynamicOutputPin_Inactive(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t entry_esi, uint32_t esi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CDynamicOutputPin_Inactive(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t entry_esi, uint32_t esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t result = 0u;
 /* 10264843: mov eax, dword ptr [esi + 0xd0] */
     const uint32_t handle = xi_ld32(self + (208));
@@ -19,9 +20,9 @@ uint32_t CDynamicOutputPin_Inactive(unsigned char *self, uint32_t eax, uint32_t 
     *out_esi = entry_esi;
 
     /* 10264853: jmp 0x10263260  (tail call; target uses ecx and has no stack args) */
-    result = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(CBaseOutputPin_Inactive(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), &pnx_callee_eax)));
+    result = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(CBaseOutputPin_Inactive(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, &pnx_callee_ecx)));
     /* Preserve the final edx exactly as the original leaves it after the tail call. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return result;
     return 0u;

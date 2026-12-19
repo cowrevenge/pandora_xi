@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaListBox_get_entry_get_member_helper(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void KaListBox_get_entry_get_member_helper(uint32_t *param_1, uint32_t *out_eax);

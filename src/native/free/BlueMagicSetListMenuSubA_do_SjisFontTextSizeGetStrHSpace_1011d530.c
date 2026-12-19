@@ -5,13 +5,11 @@
 #include "SjisFontTextSizeGetStrHSpace_1011d460.h"
 #include "fn_1011d350_1011d350.h"
 
-uint32_t BlueMagicSetListMenuSubA_do_SjisFontTextSizeGetStrHSpace(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0xe, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t BlueMagicSetListMenuSubA_do_SjisFontTextSizeGetStrHSpace(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0xe, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -55,9 +53,9 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    t3 = SjisFontTextSizeGetStrHSpace(t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), ebp, ebx, in_ecx, edi, machine_edx, esi, machine_edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = SjisFontTextSizeGetStrHSpace(t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), ebp, ebx, edi, (*out_edx), esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((int16_t)arg2 < (int16_t)arg_0xc)
     {
         eax = t3;
@@ -75,8 +73,8 @@ L_1011d567: ;
     arg_0xc = (uint32_t)(edi);
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t6 = fn_1011d350(XI_CAST(unsigned char *, ecx), edi, 0u, ecx, edi);
-    t7 = in_ecx;
+    t6 = fn_1011d350(XI_CAST(unsigned char *, ecx), edi, 0u, edi, (uint32_t *)(uintptr_t)(out_ecx));
+    t7 = (*out_ecx);
     if (t6 == 0u)
     {
         eax = t6;
@@ -95,8 +93,8 @@ L_1011d587: ;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(ebx));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t8 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, ecx), edi, ebx, arg2, arg2, edi, ebx, &pnx_callee_ecx, &pnx_callee_edx);
-        t9 = in_ecx;
+        t8 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, ecx), edi, ebx, arg2, ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t9 = (*out_ecx);
         if (t8 >= ebx)
         {
             eax = t8;
@@ -138,8 +136,8 @@ L_1011d5d5: ;
         xi_st32(pnx_sp0 + (-4), (uint32_t)(t12));
         t13 = arg_0xc;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t14 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, arg2), t11, t10, arg2, t12, t11, t10, &pnx_callee_ecx, &pnx_callee_edx);
-        t15 = in_ecx;
+        t14 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, arg2), t11, t10, arg2, t10, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t15 = (*out_ecx);
         if (t14 < t10)
         {
             ebp = eax + ebp;
@@ -158,8 +156,8 @@ L_1011d604: ;
         arg_0xc = (uint32_t)(ebx + edi);
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t18 = fn_1011d350(XI_CAST(unsigned char *, ecx), ebx + edi, 0u, ecx, edi);
-        t19 = in_ecx;
+        t18 = fn_1011d350(XI_CAST(unsigned char *, ecx), ebx + edi, 0u, edi, (uint32_t *)(uintptr_t)(out_ecx));
+        t19 = (*out_ecx);
         if (t18 != 0u)
         {
             eax = t18;

@@ -5,7 +5,7 @@
 #include "CTkLootMenu_get_selected_item_id_1013f030.h"
 #include "CTkLoot_GetCurLootSlotNo_1013f000.h"
 
-void CTkLootMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkLootMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,9 +24,9 @@ uint32_t eax;
     uint32_t t8;
     *out_edx = (uint32_t)(uintptr_t)(self);
     t1 = (XI_GLOBAL(uint32_t, 0x10578214u));
-    t2 = (CTkLoot_GetCurLootSlotNo(t1, in_eax, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = in_edx;
+    t2 = (CTkLoot_GetCurLootSlotNo(t1, &pnx_callee_eax), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (xi_ld16(XI_PTR(unsigned char *, t4) + (34)) != (uint16_t)t2)
     {
         eax = t2;
@@ -39,7 +39,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t5 = CTkLootMenu_get_selected_item_id(XI_CAST(unsigned char *, ecx), eax);
-    t6 = in_edx;
+    t6 = (*out_edx);
     if (xi_ld16(XI_PTR(unsigned char *, t6) + (28)) == (uint16_t)t5)
     {
         eax = t5;
@@ -52,8 +52,8 @@ L_1013f44e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, edx), 0u);
-    t8 = in_edx;
+    t7 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_1013f455: ;

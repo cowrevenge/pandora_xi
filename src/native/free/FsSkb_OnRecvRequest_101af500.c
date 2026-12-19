@@ -3,11 +3,13 @@
 #include "FsSkb_OnRecvRequest_101af500.h"
 #include "FsSkb_Close_101aeb80.h"
 #include "FsSkb_FsSkb_is_window_open_101aebb0.h"
+#include "FsSkb_openSoftKeyboard_101aeb30.h"
 #include "FsTextInput_isDialog_101b5c70.h"
 
-void FsSkb_OnRecvRequest(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsSkb_OnRecvRequest(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,8 +37,8 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (FsSkb_FsSkb_is_window_open(0u, edx), 0u);
-    t2 = machine_edx;
+    t1 = (FsSkb_FsSkb_is_window_open(&pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -47,7 +49,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t3 = (FsTextInput_isDialog(XI_CAST(uint32_t *, xi_ld32(self + (28))), &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if ((uint8_t)t3 != 0u)
     {
         eax = t3;
@@ -61,7 +63,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t5 = (FsSkb_Close(), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_101af53e: ;
@@ -70,7 +72,7 @@ L_101af53e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t7 = (FsSkb_Close(), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 L_101af54d: ;
@@ -84,8 +86,8 @@ L_101af54d: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101aeb30u)(0u);
-    t10 = machine_edx;
+    t9 = (uint32_t)(uintptr_t)((FsSkb_openSoftKeyboard((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, edx, 0u, 0u), 0u));
+    t10 = (*out_edx);
     xi_st8(self + (40), (uint8_t)(0u));
     *out_edx = t10;
     return;

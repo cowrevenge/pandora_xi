@@ -4,10 +4,9 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void menu_holdtime_fn_10210fc0(uint32_t pnx_entry, struct menu_holdtime *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
+void menu_holdtime_fn_10210fc0(uint32_t pnx_entry, struct menu_holdtime *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -22,8 +21,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10210fcau: eax = in_eax; edx = machine_edx; self = XI_CAST(struct menu_holdtime *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10210fca;
-    case 0x10210fdfu: eax = in_eax; edx = machine_edx; self = XI_CAST(struct menu_holdtime *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10210fdf;
+    case 0x10210fcau: eax = in_eax; edx = (*out_edx); self = XI_CAST(struct menu_holdtime *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10210fca;
+    case 0x10210fdfu: eax = in_eax; edx = (*out_edx); self = XI_CAST(struct menu_holdtime *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10210fdf;
     default: break;
     }
 E_10210fc0:
@@ -40,7 +39,7 @@ E_10210fca:
         *out_edx = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t1, t2, t1);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         self->field_0x14 = (uint32_t)(0u);
 ;
         edx = t3;
@@ -51,8 +50,8 @@ E_10210fdf:
 ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t4, 1u, t4, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t6 = machine_edx;
+    t5 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t4, 1u, t4, (*out_edx), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     arg_0x4 = (uint32_t)(0x1036f618u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;

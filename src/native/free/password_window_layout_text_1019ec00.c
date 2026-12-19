@@ -3,13 +3,12 @@
 #include "password_window_layout_text_1019ec00.h"
 #include "password_window_layout_text_step_isShortcutAssined_1019ef60.h"
 
-void password_window_layout_text(unsigned char *self, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void password_window_layout_text(unsigned char *self, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -68,15 +67,15 @@ double d1;
                     }
                     *out_edx = in_edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                    password_window_layout_text_step_isShortcutAssined(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 4u, 1u, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-                    t5 = machine_edx;
+                    password_window_layout_text_step_isShortcutAssined(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 4u, 1u, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                    t5 = (*out_edx);
                     edx = t5;
                     loc_c = 1u;
 L_1019ecb4: ;
                     loc_10 = 3u;
 L_1019ecb6: ;
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                    password_window_layout_text_step_isShortcutAssined(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_10, loc_c, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, loc_c, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                    password_window_layout_text_step_isShortcutAssined(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), loc_10, loc_c, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, loc_c, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     t6 = xi_ld32(self + (52)) * 0xeu;
                     t7 = xi_ld32(self + (52));
                     arg_0x8 = (uint32_t)(t6);

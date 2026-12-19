@@ -1,13 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneChangeSet_100fc580.h"
+#include "enDirCliToNet_100dd970.h"
 #include "enQueSet_100ddd20.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t gcZoneChangeSet(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcZoneChangeSet(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -52,7 +52,7 @@ double d11;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc3c0u)(0xbu, 1u, 1u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         esi = t1;
@@ -75,41 +75,41 @@ L_100fc5a2: ;
     d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246592)) * (double)(XI_GLOBAL(float, 0x10329cd8u)));
     xi_fpush(pnx_st, pnx_top, d7);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t9 = in_ecx;
+    t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(t8));
     *out_ecx = t9;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     t10 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     d11 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246596)) * (double)(XI_GLOBAL(float, 0x10329cd8u)));
     xi_fpush(pnx_st, pnx_top, d11);
-    t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(t12));
     t15 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     d16 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246600)) * (double)(XI_GLOBAL(float, 0x10329cd8u)));
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
+    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(t17));
     t18 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246604));
     *out_ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     *out_edx = t18;
     t19 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100dd970u)(t18);
-    t21 = in_ecx;
-    t22 = machine_edx;
+    t20 = (enDirCliToNet(XI_CAST(unsigned char *, t18), t18, edx, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (*out_ecx);
+    t22 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, esi) + (27), (uint8_t)((uint8_t)t20));
     *out_ecx = t21;
     *out_edx = t22;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t23 = (enQueSet(esi, 0x1cu, 0u, &pnx_callee_edx), 0u);
-    t24 = in_ecx;
-    t25 = machine_edx;
+    t23 = (enQueSet(esi, 0x1cu, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (*out_ecx);
+    t25 = (*out_edx);
     *out_edx = t25;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t26 = gcZoneFlgOrSet(2u, eax, 0u, edx, &pnx_callee_edx);
-    t27 = machine_edx;
+    t26 = gcZoneFlgOrSet(2u, eax, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t27 = (*out_edx);
     *out_edx = t27;
     return (t26 & 0xffffff00u) | 1u;
     return eax;

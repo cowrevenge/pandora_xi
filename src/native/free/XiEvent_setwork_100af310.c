@@ -3,9 +3,10 @@
 #include "XiEvent_setwork_100af310.h"
 #include "setworkofs_7XiEventFiii_native_100af330.h"
 
-void XiEvent_setwork(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void XiEvent_setwork(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
@@ -14,7 +15,7 @@ void XiEvent_setwork(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (setworkofs_7XiEventFiii_native(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_edx, in_eax, 0u, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (setworkofs_7XiEventFiii_native(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_edx), in_eax, 0u, in_esi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

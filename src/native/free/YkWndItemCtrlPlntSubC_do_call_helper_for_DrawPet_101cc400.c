@@ -4,7 +4,7 @@
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "gcZoneDebugErrPrintFlgGet_100fcdc0.h"
 
-uint32_t YkWndItemCtrlPlntSubC_do_call_helper_for_DrawPet(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubC_do_call_helper_for_DrawPet(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -25,9 +25,9 @@ uint32_t cf;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, in_ecx, machine_edx), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, (*out_ecx), (*out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         ecx = t2;
@@ -39,9 +39,9 @@ uint32_t cf;
     return eax & 0xffffff00u;
 L_101cc410: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (gcZoneDebugErrPrintFlgGet(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = (gcZoneDebugErrPrintFlgGet(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         eax = t4;

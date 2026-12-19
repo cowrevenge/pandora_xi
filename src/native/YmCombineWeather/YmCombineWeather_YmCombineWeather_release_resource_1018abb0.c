@@ -6,7 +6,7 @@
 #include "YmGenerater_Stop_100538e0.h"
 #include "YmResource_AddRef_10071e90.h"
 
-void YmCombineWeather_YmCombineWeather_release_resource(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx)
+void YmCombineWeather_YmCombineWeather_release_resource(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -23,14 +23,14 @@ void YmCombineWeather_YmCombineWeather_release_resource(uint32_t *param_1, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmResource_AddRef(in_ecx, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      YmGenerater_Stop(0u, XI_CAST(unsigned char *, 0u), in_esi, 0, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), in_ebp, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    (YmResource_AddRef((*out_ecx), in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
+      YmGenerater_Stop(0u, XI_CAST(unsigned char *, 0u), in_esi, 0, in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_fswx, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), in_ebp, in_edi, (*out_edx), in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *(uint8_t *)((char *)(param_1) + 25u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 25u)) | 0x80);
 ;
-      (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, 0u), in_esi, in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, 0u), in_esi, in_ecx, in_edi, (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       *(uint8_t *)((char *)(param_1) + 25u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 25u)) & 0x7f);
 ;
-      (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, in_esi), 0u, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, in_esi), 0u, in_eax, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

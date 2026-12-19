@@ -4,7 +4,7 @@
 #include "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a_10075020.h"
 #include "cmdf_COM_TARGNPC_100751b0.h"
 
-void cmdf_COM_TARGNPC_wrapper_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void cmdf_COM_TARGNPC_wrapper_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,8 +13,8 @@ void cmdf_COM_TARGNPC_wrapper_a(uint32_t param_1, uint32_t in_eax, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (cmdf_COM_TARGNPC(0u, XI_CAST(unsigned char *, 0u), in_ecx, param_1, in_ecx, in_edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(in_ecx, in_esi, in_eax, in_edx, 0u, &pnx_callee_eax), 0u);
+    (cmdf_COM_TARGNPC(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, in_ecx, (*out_edx), &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a((*out_ecx), in_esi, (*out_ecx), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

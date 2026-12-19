@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230f60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "get_do_get_job_level_wrapper_b_10230f60.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper_10230db0.h"
+#include "get_do_get_job_level_wrapper_b_inner_step_10230ef0.h"
 #include "get_do_get_job_level_wrapper_b_inner_step_a_10230ed0.h"
 #include "get_do_get_job_level_wrapper_b_inner_step_b_10230e90.h"
+#include "get_job_level_wrapper_10230f20.h"
 #include "get_job_level_wrapper_a_10230e30.h"
 #include "get_job_level_wrapper_b_10230de0.h"
+#include "menu_arealist_menu_arealist_shared_step_c_wrapper_10230e70.h"
 
-uint32_t get_do_get_job_level_wrapper_b(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t get_do_get_job_level_wrapper_b(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -71,9 +75,9 @@ L_10230f68: ;
 L_10230f79: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10230db0u)(esi);
-    t24 = in_ecx;
-    t25 = machine_edx;
+    t23 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper(esi, in_eax, edx, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+    t24 = (*out_ecx);
+    t25 = (*out_edx);
     eax = t23;
     ecx = t24;
     edx = t25;
@@ -92,8 +96,8 @@ L_10230f81: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t20 = get_job_level_wrapper_b(esi, eax, &pnx_callee_eax);
-    t21 = in_ecx;
-    t22 = machine_edx;
+    t21 = (*out_ecx);
+    t22 = (*out_edx);
     eax = t20;
     ecx = t21;
     edx = t22;
@@ -103,8 +107,8 @@ L_10230f89: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t17 = get_job_level_wrapper_a(esi, esi);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     eax = t17;
     ecx = t18;
     edx = t19;
@@ -113,9 +117,9 @@ L_10230f91: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10230e70u)(esi);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t14 = menu_arealist_menu_arealist_shared_step_c_wrapper(esi, eax, ecx, esi, 0u, 0u, 0u, 0u);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     eax = t14;
     ecx = t15;
     edx = t16;
@@ -125,8 +129,8 @@ L_10230f99: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t11 = get_do_get_job_level_wrapper_b_inner_step_b(esi, eax);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     eax = t11;
     ecx = t12;
     edx = t13;
@@ -134,8 +138,8 @@ L_10230f99: ;
 L_10230fa1: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t8 = get_do_get_job_level_wrapper_b_inner_step_a(XI_CAST(unsigned char *, ecx), esi, edx);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     eax = t8;
     ecx = t9;
     edx = t10;
@@ -144,9 +148,9 @@ L_10230fa9: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10230ef0u)(esi);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = get_do_get_job_level_wrapper_b_inner_step(XI_CAST(unsigned char *, esi), esi);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     eax = t5;
     ecx = t6;
     edx = t7;
@@ -155,9 +159,9 @@ L_10230fb1: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10230f20u)(esi);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = get_job_level_wrapper(XI_CAST(unsigned char *, esi), edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     eax = t2;
     ecx = t3;
     edx = t4;

@@ -3,7 +3,7 @@
 #include "send_0x0DB_config_language_wrapper_a_100e4920.h"
 #include "send_0x0DB_config_language_100e4630.h"
 
-void send_0x0DB_config_language_wrapper_a(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void send_0x0DB_config_language_wrapper_a(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -32,7 +32,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t2 = send_0x0DB_config_language(2u, t1, &pnx_callee_eax);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }

@@ -3,7 +3,7 @@
 #include "YkMyroom_YkMyroom_has_no_located_furniture_101d6020.h"
 #include "YkMyroom_fn_100f1080_100f1080.h"
 
-void YkMyroom_YkMyroom_has_no_located_furniture(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void YkMyroom_YkMyroom_has_no_located_furniture(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

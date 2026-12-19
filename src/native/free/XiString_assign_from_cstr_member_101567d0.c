@@ -3,13 +3,13 @@
 #include "XiString_assign_from_cstr_member_101567d0.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-void XiString_assign_from_cstr_member(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiString_assign_from_cstr_member(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiString_Assign_cstr(in_eax, in_ecx, in_edx), 0u);
+    (XiString_Assign_cstr(in_eax, (*out_ecx), (*out_edx)), 0u);
       return;
 /* COW_LIFTED END */
 }

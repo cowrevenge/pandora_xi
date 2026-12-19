@@ -5,14 +5,12 @@
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 #include "system_message_show_formatted_100a1ab0.h"
 
-void BuyCallBack(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void BuyCallBack(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[192];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -45,8 +43,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t2 * arg1));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     xi_st32(pnx_sp0 + (-124), xi_ld32(pnx_sp0 + (-92)));
-    system_message_show_formatted(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)), in_df, eax, in_ebp, ecx, edi, in_edx, in_esi, edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = machine_edx;
+    system_message_show_formatted(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)), in_df, in_ebp, edi, in_edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_edx);
     t4 = (XI_GLOBAL(uint32_t, 0x10664510u));
     XI_GLOBAL(uint16_t, 0x1066347au) = (uint16_t)((uint16_t)arg1);
 ;
@@ -59,8 +57,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-120), (uint32_t)(0x101de640u));
     *out_eax = arg2;
     *out_edx = t3;
-    t5 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t4), 0x101de640u, arg2, 0u, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
-    t6 = machine_edx;
+    t5 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t4), 0x101de640u, arg2, 0u, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 L_101de629: ;
@@ -68,8 +66,8 @@ L_101de629: ;
     xi_st32(pnx_sp0 + (-96), (uint32_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-88)));
-    t7 = (BuyYnCallBack(0u, 0u, in_eax, in_ecx, machine_edx, machine_edx, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
+    t7 = (BuyYnCallBack(0u, 0u, in_eax, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 }

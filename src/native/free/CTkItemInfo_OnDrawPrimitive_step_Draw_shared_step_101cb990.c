@@ -6,11 +6,13 @@
 uint32_t CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (item_info_format_imbue_puzzle_line_shared_step(arg1, arg2, arg3, eax, 0u, 0u, &pnx_callee_eax), 0u);
+    t1 = (item_info_format_imbue_puzzle_line_shared_step(arg1, arg2, arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if (t1 == 0u)
     {
         eax = t1;

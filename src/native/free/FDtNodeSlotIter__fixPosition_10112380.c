@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10112380.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtNodeSlotIter__fixPosition_10112380.h"
+#include "FDtSubSlot_fn_10110b20_10110b20.h"
 
-uint32_t FDtNodeSlotIter__fixPosition(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_eax)
+uint32_t FDtNodeSlotIter__fixPosition(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,8 +43,8 @@ L_101123b6: ;
     *out_eax = eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10110b20u)();
-    t3 = in_ecx;
+    t2 = FDtSubSlot_fn_10110b20(XI_CAST(struct FDtSubSlot *, t1));
+    t3 = (*out_ecx);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;

@@ -4,7 +4,7 @@
 #include "FsCSKLogicSubA_vector_deleting_dtor_shared_step_101b4610.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FsCSKLogicSubA_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsCSKLogicSubA_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,8 +39,8 @@ L_101b4871: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
         t2 = (FsCSKLogicSubA_vector_deleting_dtor_shared_step(XI_CAST(uint32_t *, ecx - 0x10u)), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         if (t4 != 1u)
         {
             eax = t2;
@@ -57,7 +57,7 @@ L_101b4871: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
         operator_delete((uint32_t)(uintptr_t)(self - 4u), eax);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         edx = t5;
     }
     *out_edx = edx;
@@ -67,8 +67,8 @@ L_101b4892: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     t6 = (uint32_t)(uintptr_t)((FsCSKLogicSubA_vector_deleting_dtor_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t8;
@@ -81,7 +81,7 @@ L_101b4892: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         operator_delete((uint32_t)(uintptr_t)(self), eax);
-        t9 = machine_edx;
+        t9 = (*out_edx);
         edx = t9;
     }
     *out_edx = edx;

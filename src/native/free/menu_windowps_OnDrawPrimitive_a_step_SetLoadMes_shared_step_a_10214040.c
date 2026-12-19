@@ -3,7 +3,7 @@
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a_10214040.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_10214060.h"
 
-void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -13,7 +13,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uint32_t *par
 ;
       *(uint8_t *)((char *)(param_1) + 316u) = (uint8_t)(1);
 ;
-    pnx_tail_10214060_10214040((uint32_t)(uintptr_t)(in_ecx));
+    pnx_tail_10214060_10214040((uint32_t)(uintptr_t)((*out_ecx)));
     return;
       return;
 /* COW_LIFTED END */

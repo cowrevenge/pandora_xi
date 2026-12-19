@@ -4,9 +4,8 @@
 #include "SqsSePlay_10072290.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 
-void DmsgTextSubA_do_SqsSePlay(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+void DmsgTextSubA_do_SqsSePlay(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -58,8 +57,8 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-16)));
-                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, 0x74616577u, edx, &pnx_callee_edx);
-                t2 = machine_edx;
+                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, 0x74616577u, edx, (uint32_t *)(uintptr_t)(out_edx));
+                t2 = (*out_edx);
                 if (arg2 == 0u)
                 {
                     edx = t2;
@@ -77,8 +76,8 @@ uint32_t eax;
                         xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
                         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        SqsSePlay(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, arg1, edx, &pnx_callee_edx);
-                        t3 = machine_edx;
+                        SqsSePlay(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, arg1, edx, (uint32_t *)(uintptr_t)(out_edx));
+                        t3 = (*out_edx);
                         if (arg2 == 0u)
                         {
                             edx = t3;
@@ -95,7 +94,7 @@ uint32_t eax;
                                 *out_edx = edx;
                                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                                 t4 = (YmResourceFile_FindResourceUnder(ecx, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))), 1u, 0x6d72666bu), 0u);
-                                t5 = machine_edx;
+                                t5 = (*out_edx);
                                 if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) == 0u)
                                 {
                                     edx = t5;
@@ -121,7 +120,7 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
                 xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, 0x65646f6du, edx, &pnx_callee_edx);
+                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, 0x65646f6du, edx, (uint32_t *)(uintptr_t)(out_edx));
                 if (arg2 == 0u)
                 {
                     eax = arg2;
@@ -133,7 +132,7 @@ uint32_t eax;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 t6 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))), 1u, 0x6d72666bu), 0u);
-                t7 = machine_edx;
+                t7 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, t6) + (0)) == 0u)
                 {
                     edx = t7;

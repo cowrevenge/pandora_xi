@@ -3,7 +3,7 @@
 #include "XiSkeletonActor_update_turn_with_pitch_inner_step_100222b0.h"
 #include "XiSkeletonActor_update_turn_with_pitch_inner_step_inner_step_10022290.h"
 
-uint32_t XiSkeletonActor_update_turn_with_pitch_inner_step(unsigned char *self, uint32_t in_ecx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
+uint32_t XiSkeletonActor_update_turn_with_pitch_inner_step(unsigned char *self, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,7 +18,7 @@ uint32_t eax;
     t1 = arg_0x4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     t2 = XiSkeletonActor_update_turn_with_pitch_inner_step_inner_step(t1);
-    t3 = in_ecx;
+    t3 = (*out_ecx);
     if ((int32_t)t2 >= 0)
     {
         eax = t2;

@@ -3,7 +3,7 @@
 #include "YkWndMapMenu_forward_indirect_101f7d70.h"
 #include "YkWndMapMain_do_chat_get_channel_label_string_shared_step_101f7d80.h"
 
-uint32_t YkWndMapMenu_forward_indirect(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+uint32_t YkWndMapMenu_forward_indirect(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +13,7 @@ uint32_t YkWndMapMenu_forward_indirect(uint32_t in_eax, uint32_t in_ecx, uint32_
     if ((XI_GLOBAL(uint32_t, 0x10663884u)) == 0) {
         return 0;
       }
-      return (YkWndMapMain_do_chat_get_channel_label_string_shared_step(in_ecx, &pnx_callee_edx), 0u);
+      return (YkWndMapMain_do_chat_get_channel_label_string_shared_step((*out_ecx), &pnx_callee_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

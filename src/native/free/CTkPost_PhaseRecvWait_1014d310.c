@@ -6,6 +6,8 @@
 
 void CTkPost_PhaseRecvWait(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -54,7 +56,7 @@ L_1014d380: ;
     xi_st32(self + (28), (uint32_t)(0xffffffffu));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (uint32_t)(uintptr_t)((CTkPost_syncFocusPostwork((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx), 0u));
+    t4 = (uint32_t)(uintptr_t)((CTkPost_syncFocusPostwork((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t5 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t5) + (93), (uint8_t)(0u));
     xi_st32(self + (20), (uint32_t)(1u));

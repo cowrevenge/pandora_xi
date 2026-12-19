@@ -3,10 +3,8 @@
 #include "TargetMenu_InitStringPair_10156660.h"
 #include "text_is_vowel_102589b0.h"
 
-void TargetMenu_InitStringPair(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx)
+void TargetMenu_InitStringPair(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -68,7 +66,7 @@ L_101566ad: ;
     return;
 L_101566ba: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t4 = text_is_vowel(XI_CAST(unsigned char *, in_ecx), arg2, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    t4 = text_is_vowel(XI_CAST(unsigned char *, (*out_ecx)), arg2, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (24), (uint32_t)(t4));
 L_101566c6: ;
     return;

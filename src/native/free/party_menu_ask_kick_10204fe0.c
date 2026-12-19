@@ -3,14 +3,14 @@
 #include "party_menu_ask_kick_10204fe0.h"
 #include "YkWndPartyLeader1_fn_10202d30_10202d30.h"
 
-void party_menu_ask_kick(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx)
+void party_menu_ask_kick(uint32_t param_1, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x106643a8u)) != 0) {
-        (YkWndPartyLeader1_fn_10202d30(0x10204fa0u, param_1, 0, 0, 0, 0, in_ecx, in_edx), 0u);
+        (YkWndPartyLeader1_fn_10202d30(0x10204fa0u, param_1, 0, 0, 0, 0, (*out_ecx), (*out_edx)), 0u);
       }
       return;
 /* COW_LIFTED END */

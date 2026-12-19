@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiEvent_CodeAdd(uint32_t param_1, uint32_t in_eax, uint32_t in_edx);
+void XiEvent_CodeAdd(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);

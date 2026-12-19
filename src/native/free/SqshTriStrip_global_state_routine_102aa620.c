@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aa620.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqshTriStrip_global_state_routine_102aa620.h"
+#include "sqshUtilMakeNormal_102b4250.h"
 
 void SqshTriStrip_global_state_routine(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,5 +44,5 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t8);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t8;
-    return;
+    sqshUtilMakeNormal(XI_CAST(unsigned char *, t7), arg_0x10, arg_0x4, arg_0x8, arg_0xc, t6 * 3u, 0u, 0u, t8, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Font_MeasureTextAll2_wrapper_1023bfc0.h"
 
-uint32_t Font_MeasureTextAll2_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Font_MeasureTextAll2_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,7 +23,7 @@ uint32_t eax;
     else
     {
         eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         esi = arg1;
         edi = 0u;
@@ -33,7 +33,7 @@ L_1023bfcf: ;
         t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d010u)(t1);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         if ((int32_t)t2 <= (int32_t)edi)
         {
             edx = t3;

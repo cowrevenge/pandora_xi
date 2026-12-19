@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a2a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMacroContainer_setPage_relative_101a2a50.h"
+#include "FsMacroContainer_setPage_101a2890.h"
 
 void FsMacroContainer_setPage_relative(unsigned char *self, uint32_t arg_0x4, uint32_t *out_edx)
 {
@@ -13,6 +14,6 @@ uint32_t t1;
     t2 = arg_0x4;
     arg_0x4 = (uint32_t)(t1);
     *out_edx = t2;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a2890u)(t1, (uint32_t)(uintptr_t)(self), t2); return;
+    FsMacroContainer_setPage(XI_CAST(unsigned char *, t2), (uint32_t)(uintptr_t)(self)); return;
     return;
 }

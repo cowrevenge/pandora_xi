@@ -4,12 +4,9 @@
 #include "YkBitmap_dtor_101c6c90.h"
 #include "fn_10312031_10312031.h"
 
-uint32_t album_do_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t album_do_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,13 +21,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101c70d8u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_101c70d8;
-    case 0x101c70ddu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); goto E_101c70dd;
-    case 0x101c70ebu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101c70eb;
-    case 0x101c70f3u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101c70f3;
-    case 0x101c70fcu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101c70fc;
-    case 0x101c7101u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101c7101;
-    case 0x101c7126u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101c7126;
+    case 0x101c70d8u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_101c70d8;
+    case 0x101c70ddu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); goto E_101c70dd;
+    case 0x101c70ebu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101c70eb;
+    case 0x101c70f3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101c70f3;
+    case 0x101c70fcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101c70fc;
+    case 0x101c7101u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101c7101;
+    case 0x101c7126u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101c7126;
     default: break;
     }
 E_101c70d0:
@@ -41,8 +38,8 @@ E_101c70dd:
     *out_eax = arg1;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)((YkBitmap_dtor((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));
-    t2 = in_edx;
+    t1 = (uint32_t)(uintptr_t)((YkBitmap_dtor((uint32_t)(uintptr_t)(self), arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -66,7 +63,7 @@ E_101c7101:
     t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (4));
     t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (6));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    fn_10312031(0u, XI_CAST(unsigned char *, arg3), 0x1037ce54u, t4, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, arg3), 0x1037ce54u, t4, eax, in_ebp, ecx, edx, in_esi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return 0u;
 L_101c7126: ;
 E_101c7126:

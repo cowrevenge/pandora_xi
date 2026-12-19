@@ -6,10 +6,9 @@
 #include "YmSoundElem__SetSystemVolume_100360a0.h"
 #include "YmSoundElem_fn_100360f0_100360f0.h"
 
-void YmSoundElem_fn_10035b00(struct YmSoundElem *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmSoundElem_fn_10035b00(struct YmSoundElem *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -57,7 +56,7 @@ L_10035b19: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t12 = (YmSoundElem__SetSystemVolume(t11, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t13 = machine_edx;
+    t13 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1046392cu) = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
@@ -70,7 +69,7 @@ L_10035b37: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t9 = (YmSoundElem__SetEffectVolume(t8, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10463928u) = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
@@ -83,7 +82,7 @@ L_10035b55: ;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035fb0u)(t5);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10463930u) = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
@@ -94,8 +93,8 @@ L_10035b73: ;
     t3 = (self->field_0x44);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (YmSoundElem_fn_100360f0(XI_PTRP(struct YmSoundElem *, self), t3, (uint32_t)(uintptr_t)(self), machine_edx, 0u, machine_edx, t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    (YmSoundElem_fn_100360f0(XI_PTRP(struct YmSoundElem *, self), t3, (uint32_t)(uintptr_t)(self), (*out_edx), 0u, (*out_edx), t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10463934u) = (uint32_t)(0u);
 ;
     XI_GLOBAL(uint32_t, 0x1046391cu) = (uint32_t)(0u);

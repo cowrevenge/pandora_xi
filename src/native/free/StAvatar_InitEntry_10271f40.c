@@ -2,9 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_InitEntry_10271f40.h"
 #include "SqMatrix4_ScaleAxes_102806d0.h"
+#include "StAvatar_SetEntryColor_10272810.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
-void StAvatar_InitEntry(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatar_InitEntry(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -73,9 +74,9 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-32)));
-        t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10272810u)(arg1, t20, in_edi, in_esi);
-        t22 = in_ecx;
-        t23 = machine_edx;
+        t21 = (StAvatar_SetEntryColor(arg1, t20, XI_CAST(double *, in_edi), XI_CAST(unsigned *, in_esi), 0u), 0u);
+        t22 = (*out_ecx);
+        t23 = (*out_edx);
         t24 = 0x1099bcb4u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-52), (uint32_t)(t24));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
@@ -95,8 +96,8 @@ uint32_t eax;
         *out_edx = t27;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-52)));
         t29 = (sqxfXformTD_Update(t24, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-        t30 = in_ecx;
-        t31 = machine_edx;
+        t30 = (*out_ecx);
+        t31 = (*out_edx);
         t32 = 0x1099bf20u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t32));
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
@@ -125,9 +126,9 @@ uint32_t eax;
         *out_ecx = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-32)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10272810u)(arg1, t1, in_edi, in_esi);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t2 = (StAvatar_SetEntryColor(arg1, t1, XI_CAST(double *, in_edi), XI_CAST(unsigned *, in_esi), 0u), 0u);
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         t5 = 0x1099bcb4u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-52), (uint32_t)(t5));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
@@ -148,8 +149,8 @@ uint32_t eax;
         *out_edx = t9;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-52)));
         t11 = (sqxfXformTD_Update(t5, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-        t12 = in_ecx;
-        t13 = machine_edx;
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         t14 = 0x1099bf20u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t14));
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-48)));
@@ -175,8 +176,8 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-60)));
     t38 = (sqxfXformTD_Update(edi, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t39 = in_ecx;
-    t40 = machine_edx;
+    t39 = (*out_ecx);
+    t40 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x3e800000u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x3e800000u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x3e800000u));
@@ -184,12 +185,12 @@ uint32_t eax;
     *out_edx = t40;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-40)));
     t41 = (SqMatrix4_ScaleAxes(edi + 0x1cu, 0x3e800000u, 0x3e800000u, 0x3e800000u), 0u);
-    t42 = machine_edx;
+    t42 = (*out_edx);
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-56)));
     t43 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1026fbd0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)));
-    t44 = in_ecx;
+    t44 = (*out_ecx);
     if (t43 == 0u)
     {
         eax = t43;

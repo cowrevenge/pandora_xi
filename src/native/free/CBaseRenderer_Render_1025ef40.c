@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseRenderer_Render_1025ef40.h"
 
-uint32_t CBaseRenderer_Render(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CBaseRenderer_Render(unsigned char *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,10 +25,10 @@ L_1025ef67: ;
     *out_edx = xi_ld32(self + (0));
     t3 = xi_ld32(self + (0));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (172))))((uint32_t)(uintptr_t)(self), arg1);
-    t4 = in_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (60))))((uint32_t)(uintptr_t)(self), arg1);
-    t5 = in_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return 0u;
     return 0u;

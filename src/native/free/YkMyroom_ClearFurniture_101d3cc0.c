@@ -7,11 +7,10 @@
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 #include "menu_holdtime_fn_10210f10_10210f10.h"
 
-void YkMyroom_ClearFurniture(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_ClearFurniture(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,9 +44,9 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x267u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
-    menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101d3bd0u, 0u, t1, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+    menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101d3bd0u, 0u, t1, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_101d3cff: ;
     if ((uint8_t)arg2 == 0u)
@@ -72,9 +71,9 @@ L_101d3d16: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t4 = CTkInspect_fn_100eb490(t3, esi, &pnx_callee_edx);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = CTkInspect_fn_100eb490(t3, esi, (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         if (t4 == 0u)
         {
             ecx = t5;
@@ -113,9 +112,9 @@ L_101d3d16: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xcu, 0x35u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
-    menu_holdtime_fn_10210f10(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101d3bb0u, 0u, t9, 0u, 0u, 1u, 0u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
+    menu_holdtime_fn_10210f10(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101d3bb0u, 0u, t9, 0u, 0u, 1u, 0u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_101d3d7c: ;
     esi = 0u;
@@ -125,13 +124,13 @@ L_101d3d82: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = (uint32_t)(uintptr_t)((YkMyroom_CloseFurniture((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 1u, arg1, 0u, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t12 = machine_edx;
+    t11 = (uint32_t)(uintptr_t)((YkMyroom_CloseFurniture((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 1u, arg1, 0u, ebx, edi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (*out_edx);
     *out_ebx = ebx;
     *out_ebp = (uint32_t)(uintptr_t)(self);
     *out_edx = t12;
-    t13 = (uint32_t)(uintptr_t)((YkMyroom_CloseFurniture((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 9u, arg1, 0u, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, &pnx_callee_eax, &pnx_callee_edx), 0u));
-    t14 = machine_edx;
+    t13 = (uint32_t)(uintptr_t)((YkMyroom_CloseFurniture((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 9u, arg1, 0u, ebx, edi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t14 = (*out_edx);
     if ((int32_t)(esi + 1u) < 81)
     {
         eax = t13;
@@ -142,7 +141,7 @@ L_101d3d82: ;
     eax = t13;
     edx = t14;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (FurnitureLocatedInfo_Init((uint32_t)(uintptr_t)(xi_ld32(self + (20))), eax, (uint32_t)(uintptr_t)(xi_ld32(self + (20))), edx), 0u);
+    (FurnitureLocatedInfo_Init((uint32_t)(uintptr_t)(xi_ld32(self + (20))), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = in_ebx;
     *out_ebp = in_ebp;
     return;

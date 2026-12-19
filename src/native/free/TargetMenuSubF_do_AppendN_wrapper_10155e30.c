@@ -3,8 +3,9 @@
 #include "TargetMenuSubF_do_AppendN_wrapper_10155e30.h"
 #include "TargetMenuSubF_do_AppendN_101558a0.h"
 
-uint32_t TargetMenuSubF_do_AppendN_wrapper(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t TargetMenuSubF_do_AppendN_wrapper(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -17,8 +18,8 @@ uint32_t t1;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     *out_eax = arg1;
     *out_edx = t3;
-    t4 = (TargetMenuSubF_do_AppendN(t3, 0u, 0u, arg2, arg3, arg4, t2, t1, 0u, 0u, 0u, 0u, 0u, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
-    t5 = in_edx;
+    t4 = (TargetMenuSubF_do_AppendN(arg2, t3, 0u, 0u, arg2, arg3, arg4, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;

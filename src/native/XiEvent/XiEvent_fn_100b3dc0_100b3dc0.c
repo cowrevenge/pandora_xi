@@ -4,9 +4,8 @@
 #include "SearchUniqueID_100b3660.h"
 #include "XiEvent_XiEvent_push_frame_100b3830.h"
 
-uint32_t XiEvent_fn_100b3dc0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+uint32_t XiEvent_fn_100b3dc0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,19 +17,19 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100b3dd1u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3dd1;
-    case 0x100b3dd5u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3dd5;
-    case 0x100b3de2u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3de2;
-    case 0x100b3de6u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3de6;
-    case 0x100b3df4u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3df4;
-    case 0x100b3df8u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3df8;
-    case 0x100b3e02u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3e02;
-    case 0x100b3e06u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_100b3e06;
+    case 0x100b3dd1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3dd1;
+    case 0x100b3dd5u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3dd5;
+    case 0x100b3de2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3de2;
+    case 0x100b3de6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3de6;
+    case 0x100b3df4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3df4;
+    case 0x100b3df8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3df8;
+    case 0x100b3e02u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3e02;
+    case 0x100b3e06u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100b3e06;
     default: break;
     }
 E_100b3dc0:
     *out_eax = arg1;
-    t1 = SearchUniqueID(arg1, edx, edx, &pnx_callee_edx);
+    t1 = SearchUniqueID(arg1, edx, (uint32_t *)(uintptr_t)(out_edx));
     if (t1 != 0u)
     {
         eax = t1;

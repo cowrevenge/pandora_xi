@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXSprite_dtor_102e7958.h"
 
-void CD3DXSprite_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CD3DXSprite_dtor(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -34,7 +34,7 @@ uint32_t eax;
             t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (224))))(ecx, eax, ecx);
-            t3 = machine_edx;
+            t3 = (*out_edx);
             edx = t3;
         }
         if (xi_ld32(self + (16)) == 0u)
@@ -49,8 +49,8 @@ uint32_t eax;
             t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (224))))(ecx, t4, ecx);
-            t6 = in_ecx;
-            t7 = machine_edx;
+            t6 = (*out_ecx);
+            t7 = (*out_edx);
             ecx = t6;
             edx = t7;
         }

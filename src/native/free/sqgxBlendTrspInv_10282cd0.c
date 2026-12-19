@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxBlendTrspInv_10282cd0.h"
 
-void sqgxBlendTrspInv(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void sqgxBlendTrspInv(uint32_t pnx_entry, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,8 +30,8 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10282ce4u: eax = in_eax; ecx = in_ecx; goto E_10282ce4;
-    case 0x10282d2bu: eax = in_eax; ecx = in_ecx; goto E_10282d2b;
+    case 0x10282ce4u: eax = (*out_eax); ecx = (*out_ecx); goto E_10282ce4;
+    case 0x10282d2bu: eax = (*out_eax); ecx = (*out_ecx); goto E_10282d2b;
     default: break;
     }
 E_10282cd0:
@@ -46,20 +46,20 @@ E_10282ce4:
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (200))))(t1, eax, 0x1bu, 1u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     t3 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (200))))(t2, (XI_GLOBAL(uint32_t, 0x1066941cu)), 0xabu, 1u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     t5 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (200))))(t5, (XI_GLOBAL(uint32_t, 0x1066941cu)), 0x13u, 6u);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x1066941cu));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     t7 = (XI_GLOBAL(uint32_t, 0x1066941cu));
     t8 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
     t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (200))))(t6, t7, 0x14u, 5u);
-    t10 = in_edx;
+    t10 = (*out_edx);
     *out_edx = t10;
     return;
 L_10282d2b: ;
@@ -79,7 +79,7 @@ E_10282d2b:
     *out_edx = t15;
     t16 = (XI_GLOBAL(uint32_t, 0x1066941cu));
     t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t16) + (0))) + (252))))(xi_ld32(XI_PTR(unsigned char *, t16) + (0)), t16, t15, 6u, 1u);
-    t18 = in_edx;
+    t18 = (*out_edx);
     *out_edx = t18;
     return;
 }

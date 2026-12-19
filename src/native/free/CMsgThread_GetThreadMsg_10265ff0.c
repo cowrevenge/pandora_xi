@@ -4,7 +4,7 @@
 #include "CBaseList_RemoveHeadI_10269c10.h"
 #include "operator_delete_10311bf0.h"
 
-void CMsgThread_GetThreadMsg(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CMsgThread_GetThreadMsg(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -41,9 +41,9 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10266019u: eax = in_eax; ecx = in_ecx; edx = machine_edx; ebp = machine_ebp; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_10266019;
-    case 0x10266037u: eax = in_eax; ecx = in_ecx; edx = machine_edx; ebp = machine_ebp; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10266037;
-    case 0x1026604au: eax = in_eax; ecx = in_ecx; edx = machine_edx; ebp = machine_ebp; edi = machine_edi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-36)) - 0x24u); goto E_1026604a;
+    case 0x10266019u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebp = machine_ebp; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_c = xi_ld32(pnx_sp0 + (-12)); goto E_10266019;
+    case 0x10266037u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebp = machine_ebp; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; goto E_10266037;
+    case 0x1026604au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebp = machine_ebp; edi = machine_edi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-36)) - 0x24u); goto E_1026604a;
     default: break;
     }
 E_10265ff0:
@@ -74,12 +74,12 @@ E_10266019:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-32)));
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u));   /* kernel32.dll!EnterCriticalSection */
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_edx = t3;
     t4 = (uint32_t)(uintptr_t)((CBaseList_RemoveHeadI((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu)), 0u));
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u));
     if (t4 != 0u)
     {
@@ -97,8 +97,8 @@ E_10266037:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(ecx, (uint32_t)(uintptr_t)(self + 0x24u));
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0xffffffffu));
     t9 = xi_ld32(self + (60));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t9));
@@ -106,8 +106,8 @@ E_10266037:
     *out_ecx = t7;
     *out_edx = t8;
     t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)))(t9, 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     eax = t10;
     ecx = t11;
     edx = t12;
@@ -131,8 +131,8 @@ E_1026604a:
     t15 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(t15));
     *out_eax = t14;
-    t16 = operator_delete(edi, in_eax);
-    t17 = machine_edx;
+    t16 = operator_delete(edi, (*out_eax));
+    t17 = (*out_edx);
     t18 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t18));
     *out_ebx = xi_ld32(pnx_sp0 + (-20));

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtHist_do_free_tail_node_1010d350.h"
 
-void FDtHist_do_free_tail_node(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ebp, uint32_t *out_ebx)
+void FDtHist_do_free_tail_node(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -60,8 +60,8 @@ L_1010d384: ;
     *out_ebp = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t3 = ((uint32_t (*)(void))(uintptr_t)0x1010e730u)();
-    t4 = in_ecx;
-    t5 = in_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(esi);
     xi_st16(self + (10), (uint16_t)((uint16_t)(xi_ld16(self + (10)) - 1u)));
 L_1010d3bf: ;

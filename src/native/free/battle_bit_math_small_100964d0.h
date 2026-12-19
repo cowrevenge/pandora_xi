@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t battle_bit_math_small(uint32_t index, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx);
+uint32_t battle_bit_math_small(uint32_t index, uint32_t *out_eax, uint32_t *out_ecx);

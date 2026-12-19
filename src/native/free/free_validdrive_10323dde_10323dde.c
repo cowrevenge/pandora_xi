@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_validdrive_10323dde_10323dde.h"
 
-uint32_t free_validdrive_10323dde(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx)
+uint32_t free_validdrive_10323dde(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx)
 {
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,10 +16,10 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10323de8u: eax = in_eax; in_edx = machine_edx; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_10323de8;
-    case 0x10323e07u: eax = in_eax; edx = machine_edx; goto E_10323e07;
-    case 0x10323e0cu: eax = in_eax; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10323e0c;
-    case 0x10323e11u: eax = in_eax; edx = machine_edx; goto E_10323e11;
+    case 0x10323de8u: eax = (*out_eax); in_edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_10323de8;
+    case 0x10323e07u: eax = (*out_eax); edx = (*out_edx); goto E_10323e07;
+    case 0x10323e0cu: eax = (*out_eax); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10323e0c;
+    case 0x10323e11u: eax = (*out_eax); edx = (*out_edx); goto E_10323e11;
     default: break;
     }
 E_10323dde:
@@ -41,7 +41,7 @@ E_10323de8:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329290u)))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));   /* kernel32.dll!GetDriveTypeA */
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;

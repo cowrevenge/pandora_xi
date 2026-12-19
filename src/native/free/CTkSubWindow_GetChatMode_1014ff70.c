@@ -3,7 +3,7 @@
 #include "CTkSubWindow_GetChatMode_1014ff70.h"
 #include "FsPreParser_get_ptr_defaultHeader_101ad820.h"
 
-uint32_t CTkSubWindow_GetChatMode(uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkSubWindow_GetChatMode(uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -26,8 +26,8 @@ uint32_t eax;
     t1 = (XI_GLOBAL(uint32_t, 0x10662da4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t2 = (FsPreParser_get_ptr_defaultHeader(t1, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (t2 == 0u) goto L_1014ffc8;
     eax = t2;
     ecx = t3;
@@ -59,8 +59,8 @@ L_1014ffaf: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
     t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312980u)(ebx, esi, edi, in_edi, in_esi);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (t5 == 0u) goto L_1014ffd1;
     ecx = t6;
     edx = t7;

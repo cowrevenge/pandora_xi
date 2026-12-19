@@ -44,13 +44,13 @@ E_1031ff7a:
     if ((ecx & 8u) != 0u)
     {
 E_1031ff7f:
-        xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint64_t)((XI_GLOBAL(uint32_t, 0x103d2d38u))));
+        xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (double)((XI_GLOBAL(uint32_t, 0x103d2d38u))));
     }
 E_1031ff8f:
     if ((ecx & 0x10u) != 0u)
     {
 E_1031ff94:
-        xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint64_t)((XI_GLOBAL(uint32_t, 0x103d2d44u))));
+        xi_stf64(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (double)((XI_GLOBAL(uint32_t, 0x103d2d44u))));
     }
 E_1031ff9e:
 E_1031ffa3:

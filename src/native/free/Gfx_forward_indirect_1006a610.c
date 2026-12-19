@@ -3,7 +3,7 @@
 #include "Gfx_forward_indirect_1006a610.h"
 #include "Gfx_forward_indirect_shared_step_1006a9d0.h"
 
-void Gfx_forward_indirect(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Gfx_forward_indirect(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,7 +13,7 @@ void Gfx_forward_indirect(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, u
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032c0f8u);
 ;
-    pnx_tail_1006a9d0_1006a610((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    pnx_tail_1006a9d0_1006a610((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

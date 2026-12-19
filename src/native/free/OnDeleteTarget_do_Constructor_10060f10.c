@@ -4,7 +4,7 @@
 #include "CMoAttachments_Construct_1003b540.h"
 #include "CMoTask_Constructor_10074740.h"
 
-void OnDeleteTarget_do_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void OnDeleteTarget_do_Constructor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,8 +12,8 @@ void OnDeleteTarget_do_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CMoTask_Constructor(XI_CAST(unsigned char *, param_1), in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-      (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x34), in_eax, (uint32_t)((int)param_1 + 0x34), in_edx, 0u, &pnx_callee_eax), 0u);
+    CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
+      (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x34), (*out_eax), (uint32_t)((int)param_1 + 0x34), (*out_edx), 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x1032bc68u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032bc3cu));
       *out_eax = (uint32_t)(param_1); return;

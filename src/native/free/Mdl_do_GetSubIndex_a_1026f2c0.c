@@ -4,7 +4,7 @@
 #include "Chn_GetSubIndex_1027df90.h"
 #include "Mdl_do_GetFlagByte14_1026f490.h"
 
-void Mdl_do_GetSubIndex_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void Mdl_do_GetSubIndex_a(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -54,7 +54,7 @@ L_1026f2d4: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
             t5 = (Chn_GetSubIndex(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
-            t6 = machine_edx;
+            t6 = (*out_edx);
             if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (152)) < (int32_t)(t5 * 2u))
             {
                 ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (152));
@@ -70,8 +70,8 @@ L_1026f2d4: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
             (Mdl_do_GetFlagByte14(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
-            t7 = in_ecx;
-            t8 = machine_edx;
+            t7 = (*out_ecx);
+            t8 = (*out_edx);
             ecx = t7;
             edx = t8;
         }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mdl_global_state_small_a_1026f460.h"
 
-uint32_t Mdl_global_state_small_a(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t Mdl_global_state_small_a(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -10,10 +10,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1026f472u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1026f472;
-    case 0x1026f477u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1026f477;
-    case 0x1026f482u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1026f482;
-    case 0x1026f488u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_1026f488;
+    case 0x1026f472u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1026f472;
+    case 0x1026f477u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1026f477;
+    case 0x1026f482u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1026f482;
+    case 0x1026f488u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1026f488;
     default: break;
     }
 E_1026f460:

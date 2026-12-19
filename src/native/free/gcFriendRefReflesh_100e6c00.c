@@ -5,7 +5,7 @@
 #include "gcFriendSearch_100e7380.h"
 #include "gcFriendSortFunc_100e6da0.h"
 
-void gcFriendRefReflesh(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcFriendRefReflesh(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,16 +15,16 @@ void gcFriendRefReflesh(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
-    /* the high half of the `mov ax, ...` this models is the pre-existing in_eax, which the mask below
+    /* the high half of the `mov ax, ...` this models is the pre-existing (*out_eax), which the mask below
        already preserves; the Ghidra `extraout_var` term this line used to carry was multiplied into bits
        the outer & 0xffffu discards, so it was dead AND it was never assigned (cl /W4 C4701). */
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (452)) == '\0') {
-        uVar1 = gcFriendRefSet(in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+        uVar1 = gcFriendRefSet((*out_edx), &pnx_callee_eax, &pnx_callee_edx);
       }
       else {
-        uVar1 = gcFriendSearch(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
+        uVar1 = gcFriendSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
       }
       (gcFriendSortFunc(0x100e6ce0u, 0xffffffff, 0u, 0u, 0x100e6ce0u, 0xffffffff, &pnx_callee_edx), 0u);
-      *out_eax = (uint32_t)((in_eax & 0xffff0000u) | ((uint32_t)((uint32_t)(uVar1) & 0xffffu))); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)((uint32_t)(uVar1) & 0xffffu))); return;
 /* COW_LIFTED END */
 }

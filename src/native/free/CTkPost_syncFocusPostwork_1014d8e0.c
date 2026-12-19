@@ -3,7 +3,7 @@
 #include "CTkPost_syncFocusPostwork_1014d8e0.h"
 #include "SendReqPost_work_100f7b70.h"
 
-void CTkPost_syncFocusPostwork(unsigned char *self, uint32_t in_ecx, uint32_t in_edx)
+void CTkPost_syncFocusPostwork(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -16,7 +16,7 @@ uint32_t eax;
         if ((int32_t)eax < 8)
         {
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            (SendReqPost_work(1u, eax, eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+            (SendReqPost_work(1u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     xi_st32(self + (24), (uint32_t)(0xffffffffu));

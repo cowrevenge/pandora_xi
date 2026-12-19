@@ -3,12 +3,12 @@
 #include "CBasePin_EnumMediaTypes_eh_unwind_10327bb0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CBasePin_EnumMediaTypes_eh_unwind(uint32_t *ebp, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CBasePin_EnumMediaTypes_eh_unwind(uint32_t *ebp, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t arg = 0u;
 arg = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 8u))));
     uint32_t result = operator_delete(arg, 0u);
-    *out_edx = in_edx; /* edx is preserved by the callee or set by it; we just pass through whatever the call left */
+    *out_edx = (*out_edx); /* edx is preserved by the callee or set by it; we just pass through whatever the call left */
     return result;
     return 0u;
 }

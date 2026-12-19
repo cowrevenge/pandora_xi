@@ -1,14 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10030c40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOsmTask_dtor_10030c40.h"
+#include "CYyOsmTask_CYyOsmTask_ctor_alt_10030c60.h"
 
-void CYyOsmTask_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void CYyOsmTask_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x10030c60u)();
+    (CYyOsmTask_CYyOsmTask_ctor_alt(XI_CAST(uint32_t *, param_1), (*out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
         ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_esi);
       }

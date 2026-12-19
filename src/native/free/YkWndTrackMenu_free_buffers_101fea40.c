@@ -5,11 +5,10 @@
 #include "file_buffer_free_101c8230.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndTrackMenu_free_buffers(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndTrackMenu_free_buffers(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -35,7 +34,7 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t1 = operator_delete(eax, eax);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
         eax = t1;
         edx = t2;
@@ -46,12 +45,12 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t3 = (file_buffer_free(XI_CAST(unsigned char *, edi), eax, edi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        t3 = (file_buffer_free(XI_CAST(unsigned char *, edi), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         *out_edx = t5;
         operator_delete(edi, eax);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         xi_st32(self + (20), (uint32_t)(0u));
         edx = t6;
     }
@@ -62,5 +61,5 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    TargetMenu_SetText(XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t7, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    TargetMenu_SetText(XI_CAST(unsigned char *, t8), arg_0x4, arg_0x8, t7, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

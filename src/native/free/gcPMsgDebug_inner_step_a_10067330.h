@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void gcPMsgDebug_inner_step_a(unsigned char *self, uint32_t in_edx, uint32_t old_esi, uint32_t *out_esi);
+void gcPMsgDebug_inner_step_a(unsigned char *self, uint32_t old_esi, uint32_t *out_edx, uint32_t *out_esi);

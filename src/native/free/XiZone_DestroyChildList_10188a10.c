@@ -2,12 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_DestroyChildList_10188a10.h"
 #include "XiZone_DestroyChildList_10188a10.h"
+#include "YmCombineWeather_Release_1018abf0.h"
 
-void XiZone_DestroyChildList(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void XiZone_DestroyChildList(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,8 +34,8 @@ uint32_t eax;
     {
         ecx = xi_ld32(self + (4));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = (XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), in_eax, 0u, ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
-        t2 = machine_edx;
+        t1 = (XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), in_eax, 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -46,12 +48,12 @@ L_10188a28: ;
         *out_edx = edx;
         t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x1018abf0u)();
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = (YmCombineWeather_Release(0u, XI_CAST(unsigned char *, esi), in_ebx, in_edi, edx, esi, in_ebx, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         *out_edx = t6;
         t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(esi);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         if (t3 != 0u)
         {
             eax = t7;

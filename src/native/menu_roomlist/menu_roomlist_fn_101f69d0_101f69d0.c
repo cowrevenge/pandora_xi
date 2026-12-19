@@ -4,12 +4,11 @@
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void menu_roomlist_fn_101f69d0(struct menu_roomlist *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void menu_roomlist_fn_101f69d0(struct menu_roomlist *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -33,7 +32,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (80))))((uint32_t)(uintptr_t)(self), arg1);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     t2 = ((uint32_t)(uintptr_t)self->field_0x8);
     self->field_0x46 = (uint8_t)((uint8_t)arg1);
 ;
@@ -51,7 +50,7 @@ uint32_t eax;
         t3 = (self->field_0x20);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         t4 = YkWndList_GetCurPos(XI_PTRP(unsigned char *, self), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         if ((int32_t)t4 < (int16_t)t3)
         {
             edx = t5;
@@ -64,7 +63,7 @@ uint32_t eax;
             t6 = (edi & 0xffff0000u) | (uint16_t)((uint16_t)edi - (self->field_0x1e));
             *out_ebx = arg1;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t7 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), t6, 0u, in_df, eax, in_ebp, in_ebx, ((uint32_t)(uintptr_t)self->field_0x8), edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, in_esi, t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            t7 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), t6, 0u, in_df, eax, in_ebp, in_ebx, ((uint32_t)(uintptr_t)self->field_0x8), edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, (*out_edx), in_esi, t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t8 = ((uint32_t)(uintptr_t)self->field_0x8);
             self->field_0x24 = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t8) + (76)));
 ;

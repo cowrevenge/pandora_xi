@@ -3,7 +3,7 @@
 #include "CTkTrade__TradeCancelCB_10151e00.h"
 #include "CTkTrade_TradeCancel_10151340.h"
 
-void CTkTrade__TradeCancelCB(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkTrade__TradeCancelCB(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -31,8 +31,8 @@ uint32_t eax;
         t1 = (XI_GLOBAL(uint32_t, 0x10578484u));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t2 = CTkTrade_TradeCancel(XI_CAST(unsigned char *, t1), eax, &pnx_callee_eax);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;

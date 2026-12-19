@@ -5,10 +5,9 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "XiTextInputContext_ctor_101c5be0.h"
 
-uint32_t FsMacroEditMenu_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t FsMacroEditMenu_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,9 +45,9 @@ uint32_t eax;
     xi_st8(self + (28), (uint8_t)(0u));
     xi_st32(self + (32), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t1 = Allocator_Generic(0x6b4u, in_eax, arg2, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = in_edx;
+    t1 = Allocator_Generic(0x6b4u, in_eax, arg2, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         ecx = t2;
@@ -62,8 +61,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t4 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 8u, 8u, (uint32_t)(uintptr_t)(self), 0x101a5450u, 0x103d3c84u, 0x14au, 0xfu, 0x114u, 0u, eax, &pnx_callee_eax));
-        t5 = in_ecx;
-        t6 = in_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         eax = t4;
         ecx = t5;
         edx = t6;
@@ -73,9 +72,9 @@ uint32_t eax;
     edi = 0x92u;
 L_101a556f: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t7 = Allocator_Generic(0x6b4u, in_eax, edx, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = in_edx;
+    t7 = Allocator_Generic(0x6b4u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 == 0u)
     {
         ecx = t8;
@@ -89,8 +88,8 @@ L_101a556f: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t10 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 9u, 0x3cu, (uint32_t)(uintptr_t)(self), 0x101a5450u, 0x103d3c84u, 0x145u, 0x29u, edi, 0u, eax, &pnx_callee_eax));
-        t11 = in_ecx;
-        t12 = in_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         eax = t10;
         ecx = t11;
         edx = t12;
@@ -106,9 +105,9 @@ L_101a556f: ;
     edi = 0x44u;
 L_101a55bb: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t13 = Allocator_Generic(0x6b4u, in_eax, edx, &pnx_callee_edx);
-    t14 = in_ecx;
-    t15 = in_edx;
+    t13 = Allocator_Generic(0x6b4u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     if (t13 == 0u)
     {
         ecx = t14;
@@ -122,8 +121,8 @@ L_101a55bb: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
     t16 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 9u, 0x3cu, (uint32_t)(uintptr_t)(self), 0x101a5450u, 0x103d3c84u, 0x145u, 0x29u, edi, 0u, eax, &pnx_callee_eax));
-        t17 = in_ecx;
-        t18 = in_edx;
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         eax = t16;
         ecx = t17;
         edx = t18;

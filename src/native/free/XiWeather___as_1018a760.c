@@ -5,7 +5,7 @@
 uint32_t XiWeather___as(unsigned char *self, uint32_t src, uint32_t in_df)
 {
     uint32_t dst = 0u;
-dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     uint32_t step = in_df ? (uint32_t)-4 : 4u;
 
     for (uint32_t n = 0x2bu; n != 0u; --n)
@@ -14,6 +14,7 @@ dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         dst += step;
         src += step;
     }
+
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

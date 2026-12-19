@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPolValiHandleGet_100efd20.h"
 
-uint32_t gcPolValiHandleGet(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcPolValiHandleGet(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,16 +21,16 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100efd3bu: eax = in_eax; edx = machine_edx; esi = machine_esi; loc_30 = xi_ld32(pnx_sp0 + (-48)); loc_2c = xi_ld32(pnx_sp0 + (-44)); goto E_100efd3b;
-    case 0x100efd4du: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd4d;
-    case 0x100efd59u: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd59;
-    case 0x100efd5bu: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd5b;
-    case 0x100efd61u: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd61;
-    case 0x100efd67u: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd67;
-    case 0x100efd6cu: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd6c;
-    case 0x100efd72u: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd72;
-    case 0x100efd77u: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd77;
-    case 0x100efd8cu: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_100efd8c;
+    case 0x100efd3bu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; loc_30 = xi_ld32(pnx_sp0 + (-48)); loc_2c = xi_ld32(pnx_sp0 + (-44)); goto E_100efd3b;
+    case 0x100efd4du: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd4d;
+    case 0x100efd59u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd59;
+    case 0x100efd5bu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd5b;
+    case 0x100efd61u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd61;
+    case 0x100efd67u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd67;
+    case 0x100efd6cu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd6c;
+    case 0x100efd72u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd72;
+    case 0x100efd77u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd77;
+    case 0x100efd8cu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_100efd8c;
     default: break;
     }
 E_100efd20:
@@ -51,7 +51,7 @@ E_100efd3b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1030ffb5u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if ((int32_t)t2 < 0)
     {
         eax = t2;

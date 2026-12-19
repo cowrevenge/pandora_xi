@@ -4,7 +4,7 @@
 #include "sqMemFree_10276110.h"
 #include "sqObjectDestroy_wrapper_102acc30.h"
 
-void sqshPointsDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sqshPointsDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,8 +13,8 @@ void sqshPointsDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (sqObjectDestroy_wrapper(in_ecx, in_edx, in_eax), 0u);
-      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bec10u, 0x54, 0u, in_eax, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    (sqObjectDestroy_wrapper((*out_ecx), in_eax), 0u);
+      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bec10u, 0x54, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

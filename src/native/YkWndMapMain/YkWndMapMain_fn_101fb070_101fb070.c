@@ -3,8 +3,9 @@
 #include "YkWndMapMain_fn_101fb070_101fb070.h"
 #include "call_YkWndImage_SetAlphaAuto_stub_101efb00.h"
 
-void YkWndMapMain_fn_101fb070(struct YkWndMapMain *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_fswx, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void YkWndMapMain_fn_101fb070(struct YkWndMapMain *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_fswx, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -72,7 +73,7 @@ double d1;
     if ((int8_t)arg5 < 0)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (call_YkWndImage_SetAlphaAuto_stub(eax, (uint32_t)(uintptr_t)(self), in_edx), 0u);
+        (call_YkWndImage_SetAlphaAuto_stub(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

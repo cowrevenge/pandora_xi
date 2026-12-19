@@ -4,7 +4,7 @@
 #include "YkWndAuctionMain_fn_1020a410_1020a410.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void YkWndAuctionMain_fn_101da730(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ecx, uint32_t in_edx)
+void YkWndAuctionMain_fn_101da730(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,9 +15,9 @@ void YkWndAuctionMain_fn_101da730(uint32_t param_1, uint32_t param_2, uint32_t p
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if (((XI_GLOBAL(uint32_t, 0x10663428u)) == 0) || (param_2 == 5)) {
-        cVar1 = (YkWndAuctionMain_fn_1020a410((XI_GLOBAL(uint32_t, 0x10663428u)), &pnx_callee_eax), 0u);
+        cVar1 = (YkWndAuctionMain_fn_1020a410(&pnx_callee_eax), 0u);
         if (cVar1 != '\0') {
-          (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+          (YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
           return;
         }
         ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (68))))(param_3);

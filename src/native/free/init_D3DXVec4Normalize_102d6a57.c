@@ -19,7 +19,7 @@ uint32_t init_D3DXVec4Normalize(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_
        The callee is stdcall and ends in ret 4, so it pops its one argument
        word.  This leaves esp equal to (uint32_t)(uintptr_t)(pnx_sp0 + (0)) again before the tail jump.
     */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /*
        102d6a5e: jmp dword ptr [0x103cc430]

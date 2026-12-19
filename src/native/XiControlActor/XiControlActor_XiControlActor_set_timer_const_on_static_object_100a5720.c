@@ -3,7 +3,7 @@
 #include "XiControlActor_XiControlActor_set_timer_const_on_static_object_100a5720.h"
 #include "XiControlActor_set_timer_const_100a5760.h"
 
-void XiControlActor_XiControlActor_set_timer_const_on_static_object(uint32_t in_eax, uint32_t in_edx)
+void XiControlActor_XiControlActor_set_timer_const_on_static_object(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

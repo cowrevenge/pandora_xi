@@ -3,7 +3,7 @@
 #include "recv_0x05A_motionmes_inner_step_100a0b30.h"
 #include "recv_0x05A_motionmes_shared_step_100a0b10.h"
 
-uint32_t recv_0x05A_motionmes_inner_step(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x05A_motionmes_inner_step(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
@@ -12,16 +12,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100a0b42u: eax = in_eax; edx = machine_edx; goto E_100a0b42;
-    case 0x100a0b4bu: eax = in_eax; edx = machine_edx; goto E_100a0b4b;
-    case 0x100a0b4fu: eax = in_eax; edx = machine_edx; goto E_100a0b4f;
+    case 0x100a0b42u: eax = (*out_eax); edx = (*out_edx); goto E_100a0b42;
+    case 0x100a0b4bu: eax = (*out_eax); edx = (*out_edx); goto E_100a0b4b;
+    case 0x100a0b4fu: eax = (*out_eax); edx = (*out_edx); goto E_100a0b4f;
     default: break;
     }
 E_100a0b30:
     *out_eax = arg1;
     *out_edx = in_edx;
     t1 = recv_0x05A_motionmes_shared_step(arg1);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0x7au)
     {
         edx = t2;

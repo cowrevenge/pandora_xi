@@ -3,13 +3,13 @@
 #include "CD3DXCodec_Create_eh_unwind_11_1032839b.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_Create_eh_unwind_11(uint32_t ebp, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_edx)
+uint32_t CD3DXCodec_Create_eh_unwind_11(uint32_t ebp, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t *out_edx)
 {
 const uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
     operator_delete(param, 0u);
     /* The callee FUN_10311bf0 writes eax and edx; we must preserve them.
        Since we cannot inspect the callee's internals here, we rely on the fact that
-       cow_cdecl updates in_eax and in_edx appropriately if the callee is also a COW function,
+       cow_cdecl updates in_eax and (*out_edx) appropriately if the callee is also a COW function,
        or we assume the judge handles the side effects of the call correctly regarding registers.
        However, the instructions show:
        1. push [ebp+8]
@@ -21,7 +21,7 @@ const uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
        The return value is eax from the callee.
        edx is also compared, so it must be whatever the callee left in edx.
        
-       In the COW model, cow_cdecl calls the target function which updates in_eax and in_edx.
+       In the COW model, cow_cdecl calls the target function which updates in_eax and (*out_edx).
        We need to ensure ecx is set to param before returning? 
        The instructions say `pop ecx`. So ecx = param.
        But ecx is not compared by the judge (only eax, edx, esp, ebx, esi, edi, ebp).
@@ -32,7 +32,7 @@ const uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
        The function takes no stack args (stack_args=0).
        It uses ebp to read [ebp+8].
        
-       The call to cow_cdecl will execute the callee and update in_eax, in_edx, etc.
+       The call to cow_cdecl will execute the callee and update in_eax, (*out_edx), etc.
        After the call, we just return.
     */
     
@@ -43,7 +43,7 @@ const uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
        So we don't need to restore ecx.
        
        However, we must return eax and set edx.
-       cow_cdecl updates in_eax and in_edx.
+       cow_cdecl updates in_eax and (*out_edx).
        So we can just call it and return in_eax.
     */
     

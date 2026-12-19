@@ -4,10 +4,10 @@
 #include "YkWndParty_wraps_gcConfSet2_10204c50.h"
 #include "YkWndSearchList_fn_1020c3e0_1020c3e0.h"
 
-void cmd_recruitlist_show_message_wrapper_a(uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void cmd_recruitlist_show_message_wrapper_a(uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,8 +40,8 @@ uint32_t eax;
             *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t2 = YkWndSearchList_fn_1020c3e0(eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-            t3 = machine_edx;
+            t2 = YkWndSearchList_fn_1020c3e0(eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }
@@ -50,8 +50,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = (YkWndParty_wraps_gcConfSet2(t4, eax, ecx, edx), 0u);
-    t6 = machine_edx;
+    t5 = (YkWndParty_wraps_gcConfSet2(t4, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 }

@@ -1,16 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226b70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbilitySel_fn_10226b70_10226b70.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
 #include "menu_abisortw_DrawStr_shared_step_10226e50.h"
 #include "menu_abisortw_fn_102265e0_102265e0.h"
 #include "menu_abisortw_fn_10226620_10226620.h"
 
-void KaMenuAbilitySel_fn_10226b70(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void KaMenuAbilitySel_fn_10226b70(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
@@ -53,12 +54,12 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
     t2 = (menu_abisortw_fn_10226620(XI_PTRP(uint32_t *, self), t1, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t4 = menu_abisortw_DrawStr_shared_step(XI_CAST(unsigned char *, 0x10667044u), t2, 0u, 0u, edx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = menu_abisortw_DrawStr_shared_step(XI_CAST(unsigned char *, 0x10667044u), t2, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     t6 = (XI_GLOBAL(uint32_t, 0x10578474u));
     xi_st32(XI_PTR(unsigned char *, t6) + (36), (uint32_t)(t4));
     if ((uint8_t)arg1 == 0u)
@@ -92,15 +93,15 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x3e7u);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
 L_10226c04: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(eax, 2u);
-        t14 = machine_edx;
+        (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
+        t14 = (*out_edx);
         edx = t14;
         loc_c = xi_ld32(pnx_sp0 + (-12));
 L_10226c10: ;
@@ -113,8 +114,8 @@ L_10226c10: ;
             eax = (XI_GLOBAL(uint32_t, 0x10667144u));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t15 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
-            t16 = machine_edx;
+            t15 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t16 = (*out_edx);
             if ((uint8_t)t15 == 0u)
             {
                 eax = t15;
@@ -140,7 +141,7 @@ L_10226c10: ;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                 t19 = CTkMenuCtrlData_IsOnWindow(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667144u))) + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
-                t20 = machine_edx;
+                t20 = (*out_edx);
                 if ((uint8_t)t19 == 0u)
                 {
                     eax = t19;
@@ -157,7 +158,7 @@ L_10226c10: ;
                     t21 = ((uint32_t)(uintptr_t)self->field_0x0);
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                     t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (24))))((uint32_t)(uintptr_t)(self), 8u, 0u);
-                    t23 = machine_edx;
+                    t23 = (*out_edx);
                     eax = t22;
                     edx = t23;
                     loc_c = xi_ld32(pnx_sp0 + (-12));
@@ -176,7 +177,7 @@ L_10226bc4: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x3e6u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
     goto L_10226c04;
@@ -209,8 +210,8 @@ L_10226bd7: ;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t11 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t12 = (menu_abisortw_fn_102265e0(XI_PTRP(struct menu_abisortw *, self), t11, edx, edx), 0u);
-    t13 = machine_edx;
+    t12 = (menu_abisortw_fn_102265e0(XI_PTRP(struct menu_abisortw *, self), t11, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (*out_edx);
     if (t12 == 0u)
     {
         edx = t13;

@@ -5,9 +5,9 @@
 #include "YkWndBazarMessage_Clear_c_101ddb30.h"
 #include "fn_103128b2_103128b2.h"
 
-uint32_t cmd_seacom(uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cmd_seacom(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,7 +34,7 @@ L_1007efc0: ;
     t2 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t3 = (fn_103128b2(t1), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if ((int32_t)(t3 - 1u) >= 0)
     {
         eax = t3 - 1u;
@@ -54,8 +54,8 @@ L_1007efdb: ;
     loc_4 = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), 0x103d3c84u, loc_4, (XI_GLOBAL(uint32_t, 0x10663484u)), edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), 0x103d3c84u, loc_4, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     *out_edx = t5;
     return arg3;
 L_1007effc: ;
@@ -64,11 +64,11 @@ L_1007effc: ;
     t7 = (XI_GLOBAL(uint32_t, 0x103551e4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t8 = Arg_StripQuotes(t6, 0u, 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), t8, loc_4, (XI_GLOBAL(uint32_t, 0x10663484u)), edx, &pnx_callee_edx);
-    t10 = machine_edx;
+    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), t8, loc_4, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     *out_edx = t10;
     return arg3;
     return eax;

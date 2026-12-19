@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10191620.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_10191620.h"
+#include "getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native_10191620.h"
 
-void getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

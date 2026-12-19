@@ -7,11 +7,9 @@
 #include "fn_103128b2_103128b2.h"
 #include "free_strcmpi_10314060_10314060.h"
 
-uint32_t cmd_macro(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cmd_macro(uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,8 +47,8 @@ uint32_t eax;
     t2 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t3 = (fn_103128b2(t1), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((int32_t)t3 <= 0)
     {
         edx = t5;
@@ -61,9 +59,9 @@ uint32_t eax;
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
     t7 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), t6, 0x103580bcu, in_eax, 0u, 0u, ecx, t7, esi, t7, &pnx_callee_edx);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), t6, 0x103580bcu, (*out_eax), 0u, 0u, ecx, t7, esi, t7, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if (t8 != 0u)
     {
         ecx = t9;
@@ -78,15 +76,15 @@ L_10079f65: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     FsMacroContainer_setPage(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662794u))), t11);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     *out_edx = t12;
     return arg3;
 L_10079f7b: ;
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
     t14 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), t13, 0x103580b4u, in_eax, 0u, 0u, ecx, t14, esi, t14, &pnx_callee_edx);
-    t16 = machine_edx;
+    t15 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), t13, 0x103580b4u, (*out_eax), 0u, 0u, ecx, t14, esi, t14, (uint32_t *)(uintptr_t)(out_edx));
+    t16 = (*out_edx);
     if (t15 != 0u)
     {
         edx = t16;
@@ -99,15 +97,15 @@ L_10079f7b: ;
 L_10079fa6: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 3u, eax, (XI_GLOBAL(uint32_t, 0x10578158u)), in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t17 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 3u, eax, (XI_GLOBAL(uint32_t, 0x10578158u)), in_edi, edx, esi, in_edi, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t17 = (*out_edx);
     *out_edx = t17;
     return arg3;
 L_10079fb9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     FsMacroContainer_setBook(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662794u))), esi - 1u);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     *out_edx = t18;
     return arg3;
 L_10079fcc: ;

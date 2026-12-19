@@ -1,11 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006b940.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_do__strcmpi_1006b940.h"
+#include "free_strcmpi_10314060_10314060.h"
 #include "gcPMsgDbg_do_fgets_1006b850.h"
 
-uint32_t script_do__strcmpi(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t script_do__strcmpi(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[1116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1076;
@@ -50,8 +50,8 @@ unsigned af;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-1048), xi_ld32(pnx_sp0 + (-1036)));
-    t2 = (uint32_t)(uintptr_t)((gcPMsgDbg_do_fgets((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((gcPMsgDbg_do_fgets((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         loc_404 = in_ebx;
@@ -73,8 +73,8 @@ L_1006b974: ;
     *out_ebx = arg1;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (1036), xi_ld32(pnx_sp0 + (-1028)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314060u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), arg1, loc_40c, loc_408);
-    t5 = in_ecx;
+    t4 = free_strcmpi_10314060(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), arg1, (*out_eax), 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_ecx);
     if (t4 == 0u)
     {
         ecx = t5;
@@ -85,8 +85,8 @@ L_1006b974: ;
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1028), xi_ld32(pnx_sp0 + (-1036)));
-    t6 = (uint32_t)(uintptr_t)((gcPMsgDbg_do_fgets((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
-    t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)((gcPMsgDbg_do_fgets((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t7 = (*out_edx);
     if (t6 != 0u)
     {
         eax = t6;

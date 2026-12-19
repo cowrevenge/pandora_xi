@@ -4,11 +4,12 @@
 #include "FDtXi_clear_work_area_101133a0.h"
 #include "NetCellFont_TickSecondCounters_shared_step_100f04f0.h"
 #include "fn_100da4f0_100da4f0.h"
+#include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_inner_step_100df4b0.h"
 #include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_inner_step_a_100df420.h"
+#include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_step_gcZoneRecvCallBack2_100f9b20.h"
 
-uint32_t gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,9 +39,9 @@ uint32_t eax;
 ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (fn_100da4f0(0u, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (fn_100da4f0((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 == 1u)
     {
         ecx = t2;
@@ -66,10 +67,10 @@ L_100f9958: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t6 = gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_inner_step_a(t5, 0x800u, t5);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     t8 = (XI_GLOBAL(uint32_t, 0x104dfd94u)) + 0x40e44u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100df4b0u)(t8, 0x27f0u);
+    (gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_inner_step(t8, 0x27f0u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd94u))) + (265792), (uint32_t)(1u));
     xi_st32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104dfd94u)) + (0), (uint32_t)(0u));
     t9 = (XI_GLOBAL(uint32_t, 0x104dfd94u));
@@ -97,8 +98,8 @@ L_100f99fd: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
     t13 = ((uint32_t (*)(void))(uintptr_t)0x100f9b20u)();
-    t14 = in_ecx;
-    t15 = machine_edx;
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     t16 = (FDtXi_clear_work_area(), 0u);
     return (t16 & 0xffffff00u) | 1u;
     return eax;

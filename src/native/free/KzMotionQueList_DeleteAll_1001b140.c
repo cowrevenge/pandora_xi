@@ -3,9 +3,10 @@
 #include "KzMotionQueList_DeleteAll_1001b140.h"
 #include "KzMotionQueList_KzMotionQueList_GetPrev_1001b0f0.h"
 
-void KzMotionQueList_DeleteAll(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void KzMotionQueList_DeleteAll(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,7 +17,7 @@ void KzMotionQueList_DeleteAll(uint32_t param_1, uint32_t in_eax, uint32_t in_ec
     iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (4));
       while (iVar2 != 0) {
         iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (4));
-        (KzMotionQueList_KzMotionQueList_GetPrev(0u, XI_CAST(struct KzMotionQueList *, 0u), param_1, iVar2, in_ecx, in_edx, in_esi, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (KzMotionQueList_KzMotionQueList_GetPrev(0u, XI_CAST(struct KzMotionQueList *, 0u), param_1, iVar2, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         iVar2 = iVar1;
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));

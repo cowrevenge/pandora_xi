@@ -3,7 +3,7 @@
 #include "a_tan_native_1030a81b.h"
 #include "pnx_simd.h"
 
-uint32_t a_tan_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t a_tan_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -20,13 +20,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1030a84eu: eax = machine_eax; ecx = in_ecx; edx = in_edx; ebx = in_ebx; in_esi = machine_esi; goto E_1030a84e;
-    case 0x1030a860u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; ebx = in_ebx; esi = machine_esi; goto E_1030a860;
-    case 0x1030a8b9u: eax = machine_eax; ecx = in_ecx; edx = in_edx; ebx = in_ebx; esi = machine_esi; goto E_1030a8b9;
-    case 0x1030a8bdu: eax = machine_eax; ecx = in_ecx; edx = in_edx; ebx = in_ebx; esi = machine_esi; goto E_1030a8bd;
-    case 0x1030a92bu: eax = machine_eax; ecx = in_ecx; edx = in_edx; ebx = in_ebx; esi = machine_esi; goto E_1030a92b;
-    case 0x1030a931u: eax = machine_eax; ecx = in_ecx; edx = in_edx; ebx = in_ebx; esi = machine_esi; goto E_1030a931;
-    case 0x1030a937u: eax = machine_eax; ecx = in_ecx; edx = in_edx; ebx = in_ebx; esi = machine_esi; goto E_1030a937;
+    case 0x1030a84eu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); ebx = in_ebx; in_esi = machine_esi; goto E_1030a84e;
+    case 0x1030a860u: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); ebx = in_ebx; esi = machine_esi; goto E_1030a860;
+    case 0x1030a8b9u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); ebx = in_ebx; esi = machine_esi; goto E_1030a8b9;
+    case 0x1030a8bdu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); ebx = in_ebx; esi = machine_esi; goto E_1030a8bd;
+    case 0x1030a92bu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); ebx = in_ebx; esi = machine_esi; goto E_1030a92b;
+    case 0x1030a931u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); ebx = in_ebx; esi = machine_esi; goto E_1030a931;
+    case 0x1030a937u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); ebx = in_ebx; esi = machine_esi; goto E_1030a937;
     default: break;
     }
 E_1030a81b:

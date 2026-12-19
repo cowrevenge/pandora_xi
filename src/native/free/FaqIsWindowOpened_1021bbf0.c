@@ -3,7 +3,7 @@
 #include "FaqIsWindowOpened_1021bbf0.h"
 #include "FaqWndMainW_enableActiveMouseCursor_10217540.h"
 
-void FaqIsWindowOpened(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void FaqIsWindowOpened(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

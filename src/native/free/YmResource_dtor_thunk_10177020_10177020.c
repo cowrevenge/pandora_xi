@@ -7,5 +7,5 @@ void YmResource_dtor_thunk_10177020(unsigned char *self)
 {
     uint32_t pnx_callee_edx = 0u;
 xi_st32(self + (0), (uint32_t)(0x103366F0u));
-    (YmScheduler_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    (YmScheduler_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_edx), 0u);
 }

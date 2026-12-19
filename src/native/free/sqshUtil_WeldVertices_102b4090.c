@@ -6,12 +6,9 @@
 #include "sq_vec3_copy_10274670.h"
 #include "sqshUtil_WeldVertices_shared_step_102b43d0.h"
 
-void sqshUtil_WeldVertices(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqshUtil_WeldVertices(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x8, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -63,12 +60,12 @@ double d1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
     t3 = (SqMem_AllocZeroed(t2, 4u, 0x103bfebcu, 0x57u, eax, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(t3));
     *out_ecx = arg5;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-52)));
     t5 = (SqMem_AllocZeroed(t2, 4u, 0x103bfebcu, 0x58u, eax, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     if ((int32_t)t2 <= 0)
     {
         ecx = t6;
@@ -112,7 +109,7 @@ L_102b413b: ;
                 {
                     t8 = arg_0x18;
                     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-32)));
-                    t9 = sqshUtil_WeldVertices_shared_step(loc_18, loc_14, t8, in_edi, XI_CAST(double *, in_esi), &pnx_callee_top, 0u);
+                    t9 = sqshUtil_WeldVertices_shared_step(loc_18, loc_14, t8, in_edi, XI_CAST(double *, in_esi), pnx_top, 0u);
                     if ((uint8_t)t9 != 0u)
                     {
                         t10 = arg_0x8;
@@ -148,7 +145,7 @@ L_102b413b: ;
     *out_edx = arg4;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
     t11 = (SqMem_AllocZeroed(ebx - loc_10, 0xcu, 0x103bfebcu, 0x79u, eax, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
-    t12 = machine_edx;
+    t12 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t11));
     if ((int32_t)ebx <= 0)
     {
@@ -177,8 +174,8 @@ L_102b41eb: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
             t14 = (sq_vec3_copy(XI_CAST(uint32_t *, t13), XI_CAST(uint32_t *, edi)), 0u);
-            t15 = in_ecx;
-            t16 = machine_edx;
+            t15 = (*out_ecx);
+            t16 = (*out_edx);
             eax = t14;
             ecx = t15;
             edx = t16;
@@ -195,12 +192,12 @@ L_102b41eb: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t17 = sqMemFree(ebp, 0x103bfebcu, 0x86u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t18 = machine_edx;
+    t17 = sqMemFree(ebp, 0x103bfebcu, 0x86u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t18 = (*out_edx);
     *out_edx = t18;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-52)));
-    t19 = sqMemFree(arg1, 0x103bfebcu, 0x87u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t20 = machine_edx;
+    t19 = sqMemFree(arg1, 0x103bfebcu, 0x87u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = (*out_edx);
     *out_edx = t20;
     return;
 }

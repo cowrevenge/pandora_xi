@@ -3,7 +3,7 @@
 #include "FsTextInputDisplay_wraps_DrawFractionItem1A_1012c030.h"
 #include "YkCommon_DrawFractionItem1A_101cb040.h"
 
-void FsTextInputDisplay_wraps_DrawFractionItem1A(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void FsTextInputDisplay_wraps_DrawFractionItem1A(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

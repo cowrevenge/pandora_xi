@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiDoorActor_InitCloseDoor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi);
+void XiDoorActor_InitCloseDoor(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi);

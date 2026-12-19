@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXFont_GetDevice_102e780c.h"
 
-uint32_t CD3DXFont_GetDevice(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t CD3DXFont_GetDevice(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -15,9 +15,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102e7814u: eax = in_eax; in_edx = machine_edx; goto E_102e7814;
-    case 0x102e781bu: eax = in_eax; edx = machine_edx; goto E_102e781b;
-    case 0x102e782fu: eax = in_eax; edx = machine_edx; goto E_102e782f;
+    case 0x102e7814u: eax = in_eax; in_edx = (*out_edx); goto E_102e7814;
+    case 0x102e781bu: eax = in_eax; edx = (*out_edx); goto E_102e781b;
+    case 0x102e782fu: eax = in_eax; edx = (*out_edx); goto E_102e782f;
     default: break;
     }
 E_102e780c:
@@ -30,7 +30,7 @@ E_102e781b:
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (76))) + (0))) + (4))))(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (76))) + (0)), t2);
-        t3 = machine_edx;
+        t3 = (*out_edx);
         eax = 0u;
         edx = t3;
     }

@@ -14,7 +14,7 @@ uint32_t cf;
     if (arg1 == 0u) goto L_1007b6f5;
     if (arg2 == 0u) goto L_1007b6f5;
     if (xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) == 0u) goto L_1007b6f5;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = in_ebx;
     esi = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     edi = 0u;

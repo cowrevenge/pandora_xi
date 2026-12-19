@@ -6,12 +6,11 @@
 #include "XiString_dtor_1018d250.h"
 #include "fn_10315210_10315210.h"
 
-uint32_t SjisFontTextSizeGetStrHSpace(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t SjisFontTextSizeGetStrHSpace(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -73,9 +72,9 @@ L_1011d48b: ;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-24)));
-        t3 = fn_10315210(ecx, XI_CAST(unsigned char *, esi), 0xau, in_edi, eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        t3 = fn_10315210(ecx, XI_CAST(unsigned char *, esi), 0xau, in_edi, eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         if (t3 != 0u)
         {
             edx = t5;
@@ -103,16 +102,16 @@ L_1011d48b: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-        XiString_ctor_from_cstr_len(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), esi, edi, eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edi, edx, esi, edx, &pnx_callee_eax);
-        t7 = machine_edx;
+        XiString_ctor_from_cstr_len(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), esi, edi, edi, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t7 = (*out_edx);
         *out_edx = t7;
         t8 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), &pnx_callee_eax), 0u);
-        t9 = in_ecx;
-        t10 = machine_edx;
+        t9 = (*out_ecx);
+        t10 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t8));
         *out_edx = t10;
         t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d010u)(t8);
-        t12 = machine_edx;
+        t12 = (*out_edx);
         if ((int16_t)t11 <= (int16_t)xi_ld16(XI_PTR(unsigned char *, ebp) + (0)))
         {
             eax = t11;
@@ -134,8 +133,8 @@ L_1011d48b: ;
         }
         *out_eax = eax;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t13 = (XiString_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, edx), 0u);
-        t14 = machine_edx;
+        t13 = (XiString_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (*out_edx);
         t15 = arg_0x8 + 1u;
         t16 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
         arg_0x8 = (uint32_t)(t15);

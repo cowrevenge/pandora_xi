@@ -8,13 +8,11 @@
 #include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_102121b0.h"
 
-void menu_windowps_fn_10216650(struct menu_windowps *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_windowps_fn_10216650(struct menu_windowps *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -42,8 +40,8 @@ uint32_t eax;
     self->field_0x32 = (uint8_t)(1u);
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = Allocator_Generic(0x1d0u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = Allocator_Generic(0x1d0u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -55,8 +53,8 @@ uint32_t eax;
         edx = t2;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = menu_windowps_OnInitialUpdatePrimitive_a_step_ctor(0u, XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, eax, in_edi, edx, in_esi, in_ebp, in_edi, edx, in_esi, (uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t4 = machine_edx;
+        t3 = menu_windowps_OnInitialUpdatePrimitive_a_step_ctor(0u, XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
@@ -64,9 +62,9 @@ uint32_t eax;
 ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1037d46cu, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1037d46cu, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     self->field_0x18 = (uint32_t)(t5);
 ;
     if (t5 == 0u)
@@ -87,10 +85,10 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t8 = YkMyroom_SetJobChange(0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
-    t10 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), t8, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t11 = machine_edx;
+    t10 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), t8, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = (*out_edx);
     if (t10 == 0u)
     {
         edx = t11;
@@ -106,8 +104,8 @@ uint32_t eax;
 ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036ffb4u, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t13 = machine_edx;
+    t12 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036ffb4u, eax, 0u, 0u, 0x104e1bf8u, 0u, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t13 = (*out_edx);
     if (t12 == 0u)
     {
         edx = t13;
@@ -125,8 +123,8 @@ uint32_t eax;
     self->field_0x28 = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, t14), 0x64u, 0xffffffffu, eax, t14, edx, edx, &pnx_callee_eax), 0u);
-    t15 = machine_edx;
+    (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, t14), 0x64u, 0xffffffffu, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_edx);
     self->field_0x2e = (uint16_t)(0xffffu);
 ;
     self->field_0x30 = (uint16_t)(0xffffu);
@@ -143,8 +141,8 @@ uint32_t eax;
         *out_eax = 0xffffu;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        t16 = (TargetMenu_SetText_wrapper(XI_CAST(unsigned char *, ecx), 0x19u, edx, edx, &pnx_callee_edx), 0u);
-        t17 = machine_edx;
+        t16 = (TargetMenu_SetText_wrapper(XI_CAST(unsigned char *, ecx), 0x19u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (*out_edx);
         eax = t16;
         edx = t17;
     }

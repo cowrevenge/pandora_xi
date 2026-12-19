@@ -3,7 +3,7 @@
 #include "party_do_FindIndexById_10205070.h"
 #include "YkPartyListBase_fn_10203540_10203540.h"
 
-void party_do_FindIndexById(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+void party_do_FindIndexById(uint32_t arg1, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 unsigned cf;
@@ -26,7 +26,7 @@ unsigned cf;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     *out_edx = t1;
     t4 = (YkPartyListBase_fn_10203540(t3, &pnx_callee_eax), 0u);
-    t5 = in_edx;
+    t5 = (*out_edx);
     q6 = (int64_t)cow_muls(0x2aaaaaabu, t4);
     eax = cow_qhi(q6) + (cow_qhi(q6) >> 0x1fu);
     edx = (cow_qhi(q6) & 0xffffff00u) | 6u;

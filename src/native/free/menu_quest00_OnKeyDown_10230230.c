@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_quest00_OnKeyDown_10230230.h"
+#include "menu_bit_math_routine_10230150.h"
+#include "menu_menu_quest_01_102301b0.h"
+#include "menu_menu_quest_01_a_102300c0.h"
 
 void menu_quest00_OnKeyDown(unsigned char *self, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,7 +33,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t2;
-    return;
+    menu_menu_quest_01((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, 0u, 0u, t2, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10230253: ;
     t3 = arg_0x8;
     t4 = arg_0x4;
@@ -37,7 +41,7 @@ L_10230253: ;
     arg_0x4 = (uint32_t)(t4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t4;
-    return;
+    menu_bit_math_routine((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10230268: ;
     t5 = arg_0x8;
     t6 = arg_0x4;
@@ -45,7 +49,7 @@ L_10230268: ;
     arg_0x4 = (uint32_t)(t6);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t6;
-    return;
+    menu_menu_quest_01_a((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, 0u, 0u, t6, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_1023027d: ;
     return;
 }

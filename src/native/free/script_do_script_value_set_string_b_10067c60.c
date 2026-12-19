@@ -3,10 +3,9 @@
 #include "script_do_script_value_set_string_b_10067c60.h"
 #include "script_value_set_string_100679e0.h"
 
-uint32_t script_do_script_value_set_string_b(unsigned char *self, uint32_t arg, uint32_t ebx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t script_do_script_value_set_string_b(unsigned char *self, uint32_t arg, uint32_t ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[1112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1072;
@@ -141,10 +140,10 @@ const unsigned char *frame = pnx_sp0 - (1040);
        10067cb9: call 0x100679e0
 
        The original has EDX = buf before the call. FUN_100679e0 may clobber EDX,
-       so leave in_edx exactly as the callee leaves it.
+       so leave (*out_edx) exactly as the callee leaves it.
     */
     *out_edx = buf;
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), buf, 0u, (uint32_t)(uintptr_t)(self), edi, edx, esi, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), buf, 0u, edi, edx, esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /*
        10067cbe: pop edi

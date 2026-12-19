@@ -4,9 +4,8 @@
 #include "FileMng_ResolveOrExit_101c4af0.h"
 #include "XiFileManager_getUserFileSize_101c4b60.h"
 
-uint32_t FDtSelectionNode_fn_10112c20(struct FDtSelectionNode *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FDtSelectionNode_fn_10112c20(struct FDtSelectionNode *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,7 +37,7 @@ L_10112c3e: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (XiFileManager_getUserFileSize(eax, ecx, edx), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 L_10112c63: ;
@@ -52,8 +51,8 @@ L_10112c57: ;
     t3 = (self->field_0x8f4);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, ecx), t3, eax, ecx, edx, in_esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-    t5 = machine_edx;
+    t4 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, ecx), t3, eax, ecx, edx, in_esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
     goto L_10112c63;

@@ -3,10 +3,10 @@
 #include "CTkItemCtrl_Close_i_1013aad0.h"
 #include "CTkItemCtrl_UpdateItemInfoLines_1013cba0.h"
 
-void CTkItemCtrl_Close_i(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CTkItemCtrl_Close_i(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,8 +16,8 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (CTkItemCtrl_UpdateItemInfoLines((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t1 = machine_edx;
+    (CTkItemCtrl_UpdateItemInfoLines((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, arg1, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10578208u)) == 0u)
     {
         edx = t1;

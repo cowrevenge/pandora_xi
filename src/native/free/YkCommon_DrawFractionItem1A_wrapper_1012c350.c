@@ -3,7 +3,7 @@
 #include "YkCommon_DrawFractionItem1A_wrapper_1012c350.h"
 #include "YkCommon_DrawFractionItem1A_101cb040.h"
 
-void YkCommon_DrawFractionItem1A_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkCommon_DrawFractionItem1A_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

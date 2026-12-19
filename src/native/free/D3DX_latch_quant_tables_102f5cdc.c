@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_latch_quant_tables_102f5cdc.h"
 
-void D3DX_latch_quant_tables(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void D3DX_latch_quant_tables(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +22,7 @@ uint32_t eax;
     uint32_t t5;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, in_ebx) + (288)) > 0)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_c = 0u;
         loc_8 = in_ebx + 0x124u;
@@ -45,7 +45,7 @@ L_102f5d1e: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
             ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebx) + (0))) + (0))))(ecx);
-            t1 = machine_edx;
+            t1 = (*out_edx);
             ecx = in_ebx;
             edx = t1;
 L_102f5d32: ;
@@ -54,7 +54,7 @@ L_102f5d32: ;
             t2 = xi_ld32(XI_PTR(unsigned char *, in_ebx) + (4));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
             t3 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))))(ecx);
-            t4 = machine_edx;
+            t4 = (*out_edx);
             t5 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + in_ebx + 0x90u));
             esi = t5;
             edi = t3;

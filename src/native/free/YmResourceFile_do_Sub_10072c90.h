@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmResourceFile_do_Sub(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void YmResourceFile_do_Sub(uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx);

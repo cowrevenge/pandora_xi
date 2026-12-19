@@ -3,7 +3,7 @@
 #include "png_global_state_routine_10254430.h"
 #include "operator_delete_10311bf0.h"
 
-void png_global_state_routine(uint32_t in_ecx, uint32_t in_edx)
+void png_global_state_routine(uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -12,7 +12,7 @@ void png_global_state_routine(uint32_t in_ecx, uint32_t in_edx)
     if ((XI_GLOBAL(uint32_t, 0x1066942cu)) != 0) {
         cVar1 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066942cu))) + (-1));
         if ((cVar1 == '\0') || (cVar1 == -1)) {
-          operator_delete((XI_GLOBAL(uint32_t, 0x1066942cu)) + -1, 0u);
+          operator_delete((XI_GLOBAL(uint32_t, 0x1066942cu)) + -1, (XI_GLOBAL(uint32_t, 0x1066942cu)));
         }
         else {
           xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066942cu))) + (-1), (uint8_t)(cVar1 + -1));

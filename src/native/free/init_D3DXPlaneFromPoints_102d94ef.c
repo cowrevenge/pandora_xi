@@ -13,7 +13,7 @@ uint32_t init_D3DXPlaneFromPoints(uint32_t edx, uint32_t arg_0x4, uint32_t arg_0
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 /* push 1; call 0x102e7670; callee is stdcall and pops its one argument. */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /*
      * jmp dword ptr [0x103cc444]

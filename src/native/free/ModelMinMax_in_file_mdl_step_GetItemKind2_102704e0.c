@@ -4,7 +4,7 @@
 #include "SqVec_SetXyz_10274690.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
 
-void ModelMinMax_in_file_mdl_step_GetItemKind2(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ModelMinMax_in_file_mdl_step_GetItemKind2(uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -45,7 +45,7 @@ L_1027052c: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
             t3 = (SqmdModel_GetItemKind2(esi, edi, eax, ecx, edx), 0u);
-            t4 = in_edx;
+            t4 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) != 0xb0001u)
             {
                 ecx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
@@ -66,8 +66,8 @@ L_1027052c: ;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
                         (SqVec_SetXyz(XI_CAST(uint32_t *, eax + 0x78u), arg2, arg2, arg2), 0u);
-                        t5 = in_ecx;
-                        t6 = in_edx;
+                        t5 = (*out_ecx);
+                        t6 = (*out_edx);
                         ecx = t5;
                         edx = t6;
                     }

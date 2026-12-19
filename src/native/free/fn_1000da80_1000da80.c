@@ -4,11 +4,8 @@
 #include "fn_10312eed_10312eed.h"
 #include "operator_delete_10311bf0.h"
 
-void fn_1000da80(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void fn_1000da80(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,15 +42,15 @@ L_1000da95: ;
         t3 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(self + (0))));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(t1, t1);
-        t5 = in_ecx;
+        t5 = (*out_ecx);
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
         t6 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
         t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(ebp))(t5, t6);
-        t8 = in_ecx;
-        t9 = machine_edx;
-        operator_delete(t3, in_eax);
-        t10 = in_ecx;
-        t11 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
+        operator_delete(t3, (*out_eax));
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(self + (4)))
         {
             edx = t11;
@@ -66,6 +63,6 @@ L_1000da95: ;
     t12 = xi_ld32(self + (0));
     xi_st32(self + (4), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-    (fn_10312eed(XI_CAST(unsigned char *, ecx), t12, in_eax, ebp, 0u, ecx, edi, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (fn_10312eed(XI_CAST(unsigned char *, ecx), t12, (*out_eax), ebp, 0u, ecx, edi, edx, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_esi);
+uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_esi);

@@ -5,9 +5,8 @@
 #include "menu_chswin_OnKeyDown_inner_step_102450a0.h"
 #include "menu_chswin_OnKeyDown_inner_step_a_10245070.h"
 
-void menu_chswin_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_chswin_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,8 +30,8 @@ uint32_t eax;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388888u, edx, 0u, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388888u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 L_1024501f: ;
@@ -53,7 +52,7 @@ L_1024501f: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t4 = (menu_chswin_OnKeyDown_inner_step(t3), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_10245039: ;
@@ -62,7 +61,7 @@ L_10245039: ;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t7 = (menu_chswin_OnKeyDown_inner_step_a(t6), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_10245045: ;

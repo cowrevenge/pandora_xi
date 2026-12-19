@@ -3,7 +3,7 @@
 #include "CTkChat_OnDrawCalc_1012ce60.h"
 #include "CTkChat_SetChatMode_1012cc20.h"
 
-void CTkChat_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkChat_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ uint32_t eax;
         t1 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (4))))((uint32_t)(uintptr_t)(self)));
-        t3 = machine_edx;
+        t3 = (*out_edx);
         xi_st8(self + (24), (uint8_t)(1u));
         eax = t2;
         edx = t3;
@@ -38,7 +38,7 @@ uint32_t eax;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t5 = (CTkChat_SetChatMode(t4), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     *out_edx = t6;
     return;
 }

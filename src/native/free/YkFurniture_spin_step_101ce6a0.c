@@ -6,12 +6,9 @@
 #include "YkFurniture_YkFurniture_get_fourth_actor_model_101cda30.h"
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
 
-uint32_t YkFurniture_spin_step(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkFurniture_spin_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -46,7 +43,7 @@ double d11;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-36)));
     t1 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_third_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -63,13 +60,13 @@ L_101ce6b6: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
     t3 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_third_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     t6 = xi_ld32(XI_PTR(unsigned char *, t3) + (52));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
     *out_edx = t5;
     t7 = (YkFurniture_YkFurniture_get_third_actor_model(t4, &pnx_callee_eax), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     t9 = xi_ld32(XI_PTR(unsigned char *, t7) + (56));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t9));
     t10 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_third_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
@@ -114,7 +111,7 @@ L_101ce6b6: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
     t16 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_fourth_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t17 = machine_edx;
+    t17 = (*out_edx);
     if (t16 == 0u)
     {
         eax = t16;
@@ -127,16 +124,16 @@ L_101ce6b6: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
     t18 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_fourth_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-        t19 = machine_edx;
+        t19 = (*out_edx);
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
         t20 = (XiDancerActor_CXiDancerActor_SetPosition(t18, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), eax, t18, edx), 0u);
         xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
     t21 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_fourth_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-        t22 = machine_edx;
+        t22 = (*out_edx);
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
-        t23 = (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_CAST(struct XiDancerActor *, t21), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), eax, t21, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t23 = (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_CAST(struct XiDancerActor *, t21), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), eax, t21, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t23;
     }
     *out_esi = xi_ld32(pnx_sp0 + (-36));

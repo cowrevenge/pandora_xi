@@ -3,7 +3,7 @@
 #include "YmTask_dtor_forward_helper_inner_step_inner_step_d_10222ad0.h"
 #include "operator_delete_10311bf0.h"
 
-void YmTask_dtor_forward_helper_inner_step_inner_step_d(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmTask_dtor_forward_helper_inner_step_inner_step_d(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,8 +38,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))))(ecx, 1u);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667170u) = (uint32_t)(0u);
 ;
         ecx = t1;
@@ -54,8 +54,8 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x10667160u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = operator_delete(eax, in_eax);
-        t4 = machine_edx;
+        t3 = operator_delete(eax, (*out_eax));
+        t4 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667160u) = (uint32_t)(0u);
 ;
         eax = t3;
@@ -72,8 +72,8 @@ uint32_t eax;
         t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (0))))(ecx, 1u);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667164u) = (uint32_t)(0u);
 ;
         ecx = t6;
@@ -88,8 +88,8 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x1066715cu));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t8 = operator_delete(eax, in_eax);
-        t9 = machine_edx;
+        t8 = operator_delete(eax, (*out_eax));
+        t9 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1066715cu) = (uint32_t)(0u);
 ;
         eax = t8;
@@ -103,7 +103,7 @@ uint32_t eax;
         t10 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (0))))(ecx, 1u);
-        t12 = machine_edx;
+        t12 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667144u) = (uint32_t)(0u);
 ;
         eax = t11;
@@ -120,8 +120,8 @@ uint32_t eax;
         t13 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))))(ecx, 1u);
-        t14 = in_ecx;
-        t15 = machine_edx;
+        t14 = (*out_ecx);
+        t15 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667148u) = (uint32_t)(0u);
 ;
         ecx = t14;
@@ -131,8 +131,8 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x10667150u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        operator_delete(eax, in_eax);
-        t16 = machine_edx;
+        operator_delete(eax, (*out_eax));
+        t16 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10667150u) = (uint32_t)(0u);
 ;
         edx = t16;

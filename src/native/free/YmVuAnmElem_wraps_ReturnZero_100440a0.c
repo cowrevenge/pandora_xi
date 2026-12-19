@@ -3,7 +3,7 @@
 #include "YmVuAnmElem_wraps_ReturnZero_100440a0.h"
 #include "DynVBCtor_ReturnZero_10043de0.h"
 
-uint32_t YmVuAnmElem_wraps_ReturnZero(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t YmVuAnmElem_wraps_ReturnZero(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[100];
@@ -21,8 +21,8 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100440a7u: eax = in_eax; ecx = in_ecx; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100440a7;
-    case 0x100440dbu: eax = in_eax; ecx = in_ecx; goto E_100440db;
+    case 0x100440a7u: eax = in_eax; ecx = (*out_ecx); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100440a7;
+    case 0x100440dbu: eax = in_eax; ecx = (*out_ecx); goto E_100440db;
     default: break;
     }
 E_100440a0:
@@ -32,7 +32,7 @@ E_100440a0:
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-8)));
 
     t1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     eax = t1;
     ecx = t2;
 E_100440a7:

@@ -5,14 +5,12 @@
 #include "YkWndBazarMessage_fn_101ddb80_101ddb80.h"
 #include "fn_103128b2_103128b2.h"
 
-uint32_t cmd_seacomup(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cmd_seacomup(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -49,9 +47,9 @@ uint32_t eax;
     *out_eax = in_eax;
     t1 = (XI_GLOBAL(uint32_t, 0x10663484u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = YkWndBazarMessage_fn_101ddb80(XI_CAST(struct YkWndBazarMessage *, t1), 0x10358108u, 3u, 0u, t1, 0u, in_edx, 0u, in_edx, 3u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = YkWndBazarMessage_fn_101ddb80(XI_CAST(struct YkWndBazarMessage *, t1), 0x10358108u, 3u, 0u, 0u, in_edx, 0u, 3u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
         ecx = t3;
@@ -62,8 +60,8 @@ uint32_t eax;
     edx = t4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xe1u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, zf, edx, 0xe1u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t5 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xe1u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, zf, edx, 0xe1u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     *out_edx = t5;
     return arg3;
 L_1007f054: ;
@@ -75,9 +73,9 @@ L_1007f05b: ;
     t7 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     t8 = (XI_GLOBAL(uint32_t, 0x10663484u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = YkWndBazarMessage_fn_101ddb80(XI_CAST(struct YkWndBazarMessage *, t8), t6, 3u, 0u, t8, 0u, edx, 0u, edx, 3u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t9 = YkWndBazarMessage_fn_101ddb80(XI_CAST(struct YkWndBazarMessage *, t8), t6, 3u, 0u, 0u, edx, 0u, 3u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if ((uint8_t)t9 == 0u)
     {
         ecx = t10;
@@ -88,8 +86,8 @@ L_1007f05b: ;
     edx = t11;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xe1u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, zf, edx, 0xe1u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t12 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xe1u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, zf, edx, 0xe1u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_edx);
     *out_edx = t12;
     return arg3;
 L_1007f08c: ;
@@ -99,8 +97,8 @@ L_1007f08c: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t14 = (fn_103128b2(t13), 0u);
     t15 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
-    t16 = YkWndBazarMessage_fn_101ddb80(XI_CAST(struct YkWndBazarMessage *, (XI_GLOBAL(uint32_t, 0x10663484u))), t15, t14, 0u, (XI_GLOBAL(uint32_t, 0x10663484u)), 0u, t15, 0u, t15, t14, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t17 = machine_edx;
+    t16 = YkWndBazarMessage_fn_101ddb80(XI_CAST(struct YkWndBazarMessage *, (XI_GLOBAL(uint32_t, 0x10663484u))), t15, t14, 0u, 0u, t15, 0u, t14, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t17 = (*out_edx);
     if ((uint8_t)t16 == 0u)
     {
         edx = t17;
@@ -110,8 +108,8 @@ L_1007f08c: ;
     edx = t17;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xe1u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, zf, edx, 0xe1u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t18 = machine_edx;
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xe1u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, zf, edx, 0xe1u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t18 = (*out_edx);
     *out_edx = t18;
     return arg3;
 L_1007f0d6: ;

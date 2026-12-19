@@ -4,7 +4,7 @@
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "operator_delete_10311bf0.h"
 
-void KaListBox_free_buffers(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KaListBox_free_buffers(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,9 +21,9 @@ uint32_t eax;
     uint32_t t7;
     t1 = xi_ld32(self + (80));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    operator_delete(t1, in_eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    operator_delete(t1, (*out_eax));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     t4 = xi_ld32(self + (32));
     xi_st32(self + (80), (uint32_t)(0u));
     if (t4 == 0u)
@@ -38,8 +38,8 @@ uint32_t eax;
         edx = t3;
         *out_eax = eax - 4u;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t5 = operator_delete(eax - 4u, in_eax);
-        t6 = machine_edx;
+        t5 = operator_delete(eax - 4u, (*out_eax));
+        t6 = (*out_edx);
         xi_st32(self + (32), (uint32_t)(0u));
         eax = t5;
         edx = t6;
@@ -47,8 +47,8 @@ uint32_t eax;
     xi_st32(self + (68), (uint32_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), edx), 0u);
-    t7 = machine_edx;
+    (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     *out_edx = t7;
     return;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndMapMain_draw_marks_get_global_helper(uint32_t in_eax, uint32_t *out_eax);
+void YkWndMapMain_draw_marks_get_global_helper(uint32_t *out_eax);

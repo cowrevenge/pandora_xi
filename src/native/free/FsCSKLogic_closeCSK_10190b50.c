@@ -4,7 +4,7 @@
 #include "CTkMenuMng_IsDrawWindow_1015ec50.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void FsCSKLogic_closeCSK(uint32_t *param_1, uint32_t in_edx)
+void FsCSKLogic_closeCSK(uint32_t *param_1, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -18,12 +18,12 @@ void FsCSKLogic_closeCSK(uint32_t *param_1, uint32_t in_edx)
 ;
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
 ;
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079112u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079092u, in_edx, 0u, &pnx_callee_edx), 0u);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079012u, in_edx, 0u, &pnx_callee_edx), 0u);
-      cVar1 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 274864184u), 272079052u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079112u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079092u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079012u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+      cVar1 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 274864184u), 272079052u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 == '\0') {
-        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079072u, in_edx, 0u, &pnx_callee_edx), 0u);
+        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272079072u, (*out_edx), 0u, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

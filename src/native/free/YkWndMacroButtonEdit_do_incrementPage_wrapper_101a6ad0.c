@@ -3,17 +3,16 @@
 #include "YkWndMacroButtonEdit_do_incrementPage_wrapper_101a6ad0.h"
 #include "YkWndMacroButtonEdit_do_incrementPage_101a2c80.h"
 
-uint32_t YkWndMacroButtonEdit_do_incrementPage_wrapper(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t ecx, uint32_t in_eax, uint32_t old_eax, uint32_t *out_eax)
+uint32_t YkWndMacroButtonEdit_do_incrementPage_wrapper(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t ecx, uint32_t old_eax, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* mov al, byte ptr [esp + 8] */
     *out_eax = (old_eax & 0xFFFFFF00u) | (arg2 & 0xFFu);
 
     /* test al, al; je ret */
-    if ((in_eax & 0xFFu) == 0u)
+    if (((*out_eax) & 0xFFu) == 0u)
     {
-        return in_eax;
+        return (*out_eax);
     }
 
     /* mov eax, dword ptr [esp + 4] */
@@ -23,6 +22,6 @@ uint32_t YkWndMacroButtonEdit_do_incrementPage_wrapper(uint32_t arg1, uint32_t a
     const uint32_t self = (XI_GLOBAL(uint32_t, 0x10662794u));
 
     /* push eax; call 0x101a2c80 */
-    return YkWndMacroButtonEdit_do_incrementPage(XI_CAST(unsigned char *, self), arg1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    return YkWndMacroButtonEdit_do_incrementPage(XI_CAST(unsigned char *, self), arg1, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx);
     return 0u;
 }

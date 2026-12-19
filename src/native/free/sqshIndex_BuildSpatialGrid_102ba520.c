@@ -3,7 +3,7 @@
 #include "sqshIndex_BuildSpatialGrid_102ba520.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 
-uint32_t sqshIndex_BuildSpatialGrid(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqshIndex_BuildSpatialGrid(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -41,15 +41,15 @@ double d10;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (SqMem_AllocZeroed(1u, 0x38u, 0x103c24e0u, 0x78u, eax, 0u, 0u, 0u, esi, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t1) + (8), (uint32_t)(arg1));
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t4 = (SqMem_AllocZeroed(arg1, 0xcu, 0x103c24e0u, 0x7bu, eax, 0u, 0u, 0u, esi, &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t1) + (4), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
     t7 = (SqMem_AllocZeroed(0xd2fu, 4u, 0x103c24e0u, 0x7du, eax, 0u, 0u, 0u, esi, &pnx_callee_eax), 0u);

@@ -5,7 +5,7 @@
 uint32_t YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step(unsigned char *self)
 {
     uint32_t addr = 0u;
-addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     for (uint32_t i = 0; i < 8u; ++i)
     {
         xi_st32(XI_PTR(unsigned char *, addr) + (0), (uint32_t)(0u));

@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100630c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LockColorDriveTaskSubA_vector_deleting_dtor_100630c0.h"
+#include "LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster_10061ab0.h"
 
 uint32_t LockColorDriveTaskSubA_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t adjusted_self = 0u;
 adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
     if (flag & 2u)
@@ -27,7 +30,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
             do
             {
                 esi_val -= 0x78u;
-                ((uint32_t (*)(void))(uintptr_t)0x10061ab0u)();
+                (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
                 edi_val--;
             } while (edi_val != 0);
         }
@@ -42,7 +45,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
     else
     {
         uint32_t esi_val = adjusted_self;
-        ((uint32_t (*)(void))(uintptr_t)0x10061ab0u)();
+        (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
         
         if (flag & 1u)
         {

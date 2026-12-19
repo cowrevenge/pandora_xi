@@ -6,9 +6,8 @@
 #include "operator_delete_10311bf0.h"
 #include "script_file_close_and_free_1006b820.h"
 
-uint32_t script_file_open_push(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t script_file_open_push(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,16 +24,16 @@ uint32_t eax;
     uint32_t t8;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (script_file_close_and_free((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
-    t1 = in_ecx;
-    t2 = machine_edx;
+    (script_file_close_and_free((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(arg3));
     *out_eax = arg3;
     *out_ecx = t1;
     *out_edx = t2;
-    t3 = Allocator_Generic(arg3, eax, edx, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t3 = Allocator_Generic(arg3, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(t3));
     if (arg2 == 1u)
     {
@@ -52,7 +51,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t6 = (fn_1031201e(arg1, eax, eax, ecx, edx), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(t6));
     if (t6 != 0u)
     {
@@ -64,7 +63,7 @@ uint32_t eax;
         edx = t7;
         t8 = xi_ld32(self + (4));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        operator_delete(t8, in_eax);
+        operator_delete(t8, (*out_eax));
         eax = 0u;
     }
     return eax;

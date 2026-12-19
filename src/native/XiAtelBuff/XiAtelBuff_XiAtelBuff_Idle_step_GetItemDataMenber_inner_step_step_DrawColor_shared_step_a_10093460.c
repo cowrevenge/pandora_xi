@@ -3,7 +3,7 @@
 #include "XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_step_DrawColor_shared_step_a_10093460.h"
 #include "YkWndListItem_DrawColor_shared_step_a_10142070.h"
 
-void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_step_DrawColor_shared_step_a(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_step_DrawColor_shared_step_a(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[228];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -59,8 +59,8 @@ unsigned af;
         *out_edx = arg5;
         xi_st32(pnx_sp0 + (-160), xi_ld32(pnx_sp0 + (-148)));
         t1 = YkWndListItem_DrawColor_shared_step_a(0u, arg2);
-        t2 = in_ecx;
-        t3 = in_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         ecx = t2;
         edx = t3;
         ebp = t1;
@@ -77,7 +77,7 @@ unsigned af;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-148)));
         t4 = YkWndListItem_DrawColor_shared_step_a(1u, arg3);
-        t5 = in_ecx;
+        t5 = (*out_ecx);
         xi_st32(pnx_sp0 + (-132), (uint32_t)(t4));
         ecx = t5;
         esi = t4;

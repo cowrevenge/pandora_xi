@@ -4,11 +4,9 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqMemFree_10276110.h"
 
-void sqimImageTIFFRead_in_file_sqimImageTIFF(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqimImageTIFFRead_in_file_sqimImageTIFF(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,8 +40,8 @@ uint32_t eax;
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t3 = (SqMem_AllocZeroed(t1, 1u, 0x103be434u, 0x36cu, eax, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))));
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, t2) + (1540)) <= 0)
     {
@@ -75,8 +73,8 @@ L_102a805b: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (1580));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
     t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a8100u)(esi, in_edi, in_esi);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {
         ecx = t8;
@@ -90,8 +88,8 @@ L_102a805b: ;
     *out_edx = loc_8;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
     t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x109a2870u))))(ecx, t10, loc_8, edi);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         ecx = t12;
@@ -117,7 +115,7 @@ L_102a80d3: ;
     edi = loc_4;
 L_102a80d7: ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    sqMemFree(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0x103be434u, 0x380u, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sqMemFree(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0x103be434u, 0x380u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(edi));
     return;
 }

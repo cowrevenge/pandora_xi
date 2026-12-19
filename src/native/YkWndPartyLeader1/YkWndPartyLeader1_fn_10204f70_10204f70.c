@@ -4,7 +4,7 @@
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "gcGroupSolicitReqSet_100e8fd0.h"
 
-void YkWndPartyLeader1_fn_10204f70(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndPartyLeader1_fn_10204f70(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,9 +13,9 @@ void YkWndPartyLeader1_fn_10204f70(uint32_t in_eax, uint32_t in_ecx, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
+    iVar1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
       if (iVar1 != 0) {
-        gcGroupSolicitReqSet(XI_CAST(unsigned char *, in_ecx), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0, 0, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+        gcGroupSolicitReqSet(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0, 0, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

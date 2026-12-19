@@ -1,19 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a4060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MakeGmQuery_100a4060.h"
+#include "CTkMenuMng_CreateGMTellWindow_1015eac0.h"
+#include "CTkMenuMng_DestroyGMTellWindow_1015eb70.h"
 
-void MakeGmQuery(uint32_t in_eax, uint32_t in_edx)
+void MakeGmQuery(uint32_t in_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10487f14u)) != 0) {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1015eb70u)(in_eax);
+        (CTkMenuMng_DestroyGMTellWindow(), 0u);
         XI_GLOBAL(uint32_t, 0x10487f14u) = (uint32_t)(0);
 ;
       }
-      XI_GLOBAL(uint32_t, 0x10487f14u) = (uint32_t)(((uint32_t (*)(void))(uintptr_t)0x1015eac0u)());
+      XI_GLOBAL(uint32_t, 0x10487f14u) = (uint32_t)(CTkMenuMng_CreateGMTellWindow(XI_CAST(unsigned char *, 274864184u), (XI_GLOBAL(uint32_t, 0x10487f14u)), 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
 ;
       XI_GLOBAL(uint32_t, 0x10487f0cu) = (uint32_t)(1);
 ;

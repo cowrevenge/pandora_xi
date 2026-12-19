@@ -3,17 +3,18 @@
 #include "CTkLootMenu_OnKeyDown_1013f460.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "CTkLootMenu_CTkLootMenu_DestroyMenu_1013f3a0.h"
+#include "CTkLootMenu_count_items_101cba80.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "gcItemOneSpeaceGet_100eb800.h"
+#include "gcItemTrophyAbsenceSet_100ebd10.h"
 #include "gcItemTrophyEntrySet_100ebc90.h"
 
-void CTkLootMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkLootMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -69,11 +70,11 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ebd10u)(t1);
-    t3 = machine_edx;
+    t2 = gcItemTrophyAbsenceSet(XI_CAST(unsigned char *, t1), t1, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, edx), 0u);
-    t5 = machine_edx;
+    t4 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_1013f495: ;
@@ -82,9 +83,9 @@ L_1013f495: ;
     *out_edx = in_edx;
     t7 = (XI_GLOBAL(uint32_t, 0x10621808u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, t7), t6, eax, in_ebp, in_ebx, t7, in_edi, edx, in_esi, eax, in_ebp, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, t7), t6, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if (t8 == 0u)
     {
         edx = t10;
@@ -103,8 +104,8 @@ L_1013f495: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t11));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cba80u)(t11);
-    t13 = machine_edx;
+    t12 = CTkLootMenu_count_items(XI_CAST(unsigned char *, t11), t11, eax, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_edx);
     if ((uint8_t)t12 == 0u)
     {
         edx = t13;
@@ -114,11 +115,11 @@ L_1013f495: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x7eu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7eu, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7eu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t15 = machine_edx;
+    t14 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7eu, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7eu, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_edx);
     *out_edx = t15;
-    t16 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, edx), 0u);
-    t17 = machine_edx;
+    t16 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t17;
     return;
@@ -127,9 +128,9 @@ L_1013f4e0: ;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb800u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
-    t19 = in_ecx;
-    t20 = machine_edx;
+    t18 = gcItemOneSpeaceGet(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     if ((uint8_t)t18 != 0u)
     {
         eax = t18;
@@ -140,11 +141,11 @@ L_1013f4e0: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x7du));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t21 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7du, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t22 = machine_edx;
+    t21 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7du, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7du, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t22 = (*out_edx);
     *out_edx = t22;
-    t23 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, edx), 0u);
-    t24 = machine_edx;
+    t23 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t24;
     return;
@@ -154,16 +155,16 @@ L_1013f509: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t25));
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t26 = gcItemTrophyEntrySet(XI_CAST(unsigned char *, ecx), t25, arg1, 0u, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-    t27 = machine_edx;
+    t26 = gcItemTrophyEntrySet(XI_CAST(unsigned char *, ecx), t25, arg1, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t27 = (*out_edx);
     eax = t26;
     edx = t27;
 L_1013f51a: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t28 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, edx), 0u);
-    t29 = machine_edx;
+    t28 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t29 = (*out_edx);
     eax = t28;
     edx = t29;
 L_1013f521: ;

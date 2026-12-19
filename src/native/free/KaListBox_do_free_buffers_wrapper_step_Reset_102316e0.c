@@ -6,9 +6,10 @@
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "MenuPanels_Reset_10230410.h"
 
-void KaListBox_do_free_buffers_wrapper_step_Reset(uint32_t *param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
+void KaListBox_do_free_buffers_wrapper_step_Reset(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -17,11 +18,11 @@ void KaListBox_do_free_buffers_wrapper_step_Reset(uint32_t *param_1, uint32_t in
     XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0x1e);
 ;
       (MenuPanels_Reset((in_esi + 112u)), 0u);
-      (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x10231720u);
 ;
-      (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, in_esi, in_edx), 0u);
-      (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, in_eax, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

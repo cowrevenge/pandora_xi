@@ -4,7 +4,7 @@
 #include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "YkWndItem_fn_101f1160_101f1160.h"
 
-uint32_t YkWndItem_YkWndItem_GetIdxData(struct YkWndItem *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndItem_YkWndItem_GetIdxData(struct YkWndItem *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -26,7 +26,7 @@ L_101f11ec: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = YkWndItem_fn_101f1160(XI_PTRP(struct YkWndItem *, self), edi, eax);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -43,7 +43,7 @@ L_101f11ec: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t3 = (CTkItemInfo_show_for_item_shared_step(eax, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if ((self->field_0x98) == t3) goto L_101f1229;
     edx = t4;
 L_101f121b: ;

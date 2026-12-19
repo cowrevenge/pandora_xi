@@ -3,7 +3,7 @@
 #include "CMoProcessor_fn_1006fa30_1006fa30.h"
 #include "CMoProcessorX87_Vec3Lerp_1006d980.h"
 
-void CMoProcessor_fn_1006fa30(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4)
+void CMoProcessor_fn_1006fa30(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -11,7 +11,7 @@ void CMoProcessor_fn_1006fa30(uint32_t param_1, uint32_t param_2, uint32_t param
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMoProcessorX87_Vec3Lerp(in_ecx, in_edx, in_eax, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (CMoProcessorX87_Vec3Lerp((*out_ecx), (*out_edx), in_eax, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return;
       return;
 /* COW_LIFTED END */

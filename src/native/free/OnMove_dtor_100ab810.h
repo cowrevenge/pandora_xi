@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void OnMove_dtor(unsigned char *self, uint32_t ecx, uint32_t esi);
+void OnMove_dtor(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf);

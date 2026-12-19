@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiControlActor_SettingLookAtHeight_100aaf30.h"
 
-void CXiControlActor_SettingLookAtHeight(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
+void CXiControlActor_SettingLookAtHeight(uint32_t pnx_entry, unsigned char *self, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -14,7 +14,7 @@ uint32_t edx;
 ;
     switch (pnx_entry)
     {
-    case 0x100aaf42u: edx = in_edx; goto E_100aaf42;
+    case 0x100aaf42u: edx = (*out_edx); goto E_100aaf42;
     default: break;
     }
 E_100aaf30:
@@ -23,7 +23,7 @@ E_100aaf30:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (456))))((uint32_t)(uintptr_t)(self), 5u, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
-    t1 = in_edx;
+    t1 = (*out_edx);
     edx = t1;
 E_100aaf42:
     t2 = xi_ld32(pnx_sp0 + (-12));

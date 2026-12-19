@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031d230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_msize_fragment_1031d230_1031d230.h"
+#include "free_msize_finally_unlock_1031d233_1031d233.h"
 
 uint32_t free_msize_fragment_1031d230(uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_ebp, uint32_t in_esi)
 {
@@ -59,6 +60,6 @@ uint32_t free_msize_fragment_1031d230(uint32_t eax, uint32_t ebp, uint32_t ecx, 
     /* For now, perform the tail call to 0x1031d233 using cdecl since no convention is specified 
        and it's a jump (tail call). The esi value needs to be set before the call. */
     
-    return ((uint32_t (*)(void))(uintptr_t)0x1031d233u)();
+    return (free_msize_finally_unlock_1031d233(0u, 0u, 0u), 0u);
     return 0u;
 }

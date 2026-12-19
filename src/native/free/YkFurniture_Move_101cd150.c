@@ -10,11 +10,10 @@
 #include "YkFurniture_YkFurniture_Move_step_compute_101ccec0.h"
 #include "YkMyroom_YkMyroom_GetGridHeight_101d5df0.h"
 
-uint32_t YkFurniture_Move(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkFurniture_Move(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -70,8 +69,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-12)));
-    (YkFurniture_YkFurniture_Move_step_compute((struct YkFurniture *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), edx, edx, &pnx_callee_edx), 0u);
-    t3 = in_edx;
+    (YkFurniture_YkFurniture_Move_step_compute((struct YkFurniture *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-4)) != xi_ld32(self + (20)))
     {
         eax = xi_ld32(self + (20));
@@ -95,7 +94,7 @@ L_101cd1a3: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
     t4 = (uint32_t)(uintptr_t)(YkFurniture_CanBePut((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    t5 = in_edx;
+    t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
         edx = t5;
@@ -118,7 +117,7 @@ L_101cd1bc: ;
                 *out_edx = t7;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
                 (YkFurniture_MoveChild(XI_CAST(unsigned char *, ecx), t7, t6), 0u);
-                t8 = in_edx;
+                t8 = (*out_edx);
                 edx = t8;
             }
             if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(self + (108)))
@@ -137,7 +136,7 @@ L_101cd1bc: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t10 = (uint32_t)(uintptr_t)((YkFurniture_CanPutOn((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t11 = in_edx;
+    t11 = (*out_edx);
     if ((uint8_t)t10 != 0u)
     {
         eax = t10;
@@ -147,7 +146,7 @@ L_101cd1bc: ;
         t12 = xi_ld32(self + (20));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t13 = (uint32_t)(uintptr_t)((YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-        t14 = in_edx;
+        t14 = (*out_edx);
         if ((int32_t)t12 >= (int32_t)(t13 + xi_ld32(self + (20)))) goto L_101cd26b;
         eax = t13 + xi_ld32(self + (20));
         edx = t14;
@@ -158,7 +157,7 @@ L_101cd211: ;
         t15 = xi_ld32(self + (28));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t16 = (uint32_t)(uintptr_t)((YkFurniture_GetZSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-        t17 = in_edx;
+        t17 = (*out_edx);
         if ((int32_t)t15 >= (int32_t)(t16 + xi_ld32(self + (28))))
         {
             eax = t16 + xi_ld32(self + (28));
@@ -178,8 +177,8 @@ L_101cd222: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t18 = (YkMyroom_YkMyroom_GetGridHeight(eax, (XI_GLOBAL(uint32_t, 0x106631d4u)), edx), 0u);
-                t19 = in_edx;
+                t18 = (YkMyroom_YkMyroom_GetGridHeight(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t19 = (*out_edx);
                 if ((int32_t)t18 <= 0)
                 {
                     eax = t18;
@@ -194,8 +193,8 @@ L_101cd222: ;
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                    t20 = (YkMyroom_YkMyroom_GetGridHeight(eax, (XI_GLOBAL(uint32_t, 0x106631d4u)), edx), 0u);
-                    t21 = in_edx;
+                    t20 = (YkMyroom_YkMyroom_GetGridHeight(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t21 = (*out_edx);
                     xi_st32(self + (24), (uint32_t)(t20));
                     eax = t20;
                     edx = t21;
@@ -206,7 +205,7 @@ L_101cd222: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t22 = (uint32_t)(uintptr_t)((YkFurniture_GetZSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-        t23 = in_edx;
+        t23 = (*out_edx);
         if ((int32_t)(edi + 1u) < (int32_t)(t22 + xi_ld32(self + (28))))
         {
             eax = t22 + xi_ld32(self + (28));
@@ -221,7 +220,7 @@ L_101cd25c: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t24 = (uint32_t)(uintptr_t)((YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-        t25 = in_edx;
+        t25 = (*out_edx);
         if ((int32_t)(ebx + 1u) < (int32_t)(t24 + xi_ld32(self + (20))))
         {
             eax = t24 + xi_ld32(self + (20));
@@ -241,7 +240,7 @@ L_101cd26b: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t29));
     *out_eax = t28;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t30 = (uint32_t)(uintptr_t)((YkFurniture_SetPosInt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t29, t28, t27, t26, edi, edx, 0u, edx, t29, t26, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t30 = (uint32_t)(uintptr_t)((YkFurniture_SetPosInt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t29, t28, t27, t26, edx, 0u, t29, t26, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-20));

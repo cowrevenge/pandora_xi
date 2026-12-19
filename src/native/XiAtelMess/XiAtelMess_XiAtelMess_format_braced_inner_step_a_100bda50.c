@@ -3,7 +3,7 @@
 #include "XiAtelMess_XiAtelMess_format_braced_inner_step_a_100bda50.h"
 #include "XiAtelMess_format_braced_inner_step_a_inner_step_1022ec10.h"
 
-void XiAtelMess_XiAtelMess_format_braced_inner_step_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void XiAtelMess_XiAtelMess_format_braced_inner_step_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void XiAtelMess_XiAtelMess_format_braced_inner_step_a(uint32_t param_1, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    XiAtelMess_format_braced_inner_step_a_inner_step(in_ecx, in_eax, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+    XiAtelMess_format_braced_inner_step_a_inner_step((*out_ecx), in_eax, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

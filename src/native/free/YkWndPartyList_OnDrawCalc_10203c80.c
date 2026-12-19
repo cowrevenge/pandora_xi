@@ -18,14 +18,11 @@
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 #include "menu_raid2_fn_101cc550_101cc550.h"
 
-void YkWndPartyList_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndPartyList_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -125,8 +122,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (CTkMenuCtrlData_RestoreWindow(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10385460u, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, edx, esi, ebp, in_ebx, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t2 = machine_edx;
+    t1 = (CTkMenuCtrlData_RestoreWindow(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10385460u, ebp, in_ebx, in_edi, edx, esi, ebp, in_ebx, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
     return;
 L_10203caa: ;
@@ -135,12 +132,12 @@ L_10203caa: ;
     t4 = (XI_GLOBAL(uint32_t, 0x10664394u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
     (YkPartyListBaseSubA_OnInitialUpdatePrimitive_shared_step(), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = YkWndPartyLeader1_fn_100e8b80(t5, edx, 5u, &pnx_callee_edx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t7 = YkWndPartyLeader1_fn_100e8b80(t5, edx, 5u, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 == 0u)
     {
         ecx = t8;
@@ -162,17 +159,17 @@ L_10203d31: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     (YkPartyListBase_CheckMember(loc_18, loc_14, 0u, 0u), 0u);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     ecx = t10;
     edx = t11;
 L_10203d38: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t12 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t12 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     if (t12 != 0u)
     {
         eax = t12;
@@ -185,9 +182,9 @@ L_10203d41: ;
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t28 = CTkMenuMng_CTkMenuMng_IsAreaWindow(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0x81u, 0u, 0u, 0u, 0x10621838u, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t29 = in_ecx;
-        t30 = machine_edx;
+        t28 = CTkMenuMng_CTkMenuMng_IsAreaWindow(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0x81u, 0u, 0u, 0u, 0x10621838u, 0u, edx, esi, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t29 = (*out_ecx);
+        t30 = (*out_edx);
         if ((uint8_t)t28 != 0u)
         {
             ecx = t29;
@@ -198,9 +195,9 @@ L_10203d41: ;
         *out_edx = edx;
         t31 = (XI_GLOBAL(uint32_t, 0x105781a8u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t32 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t31), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-        t33 = in_ecx;
-        t34 = machine_edx;
+        t32 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t31), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t33 = (*out_ecx);
+        t34 = (*out_edx);
         if ((uint8_t)t32 != 0u)
         {
             ecx = t33;
@@ -211,9 +208,9 @@ L_10203d41: ;
         *out_edx = edx;
         t35 = (XI_GLOBAL(uint32_t, 0x106627a0u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t36 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t35), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-        t37 = in_ecx;
-        t38 = machine_edx;
+        t36 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t35), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t37 = (*out_ecx);
+        t38 = (*out_edx);
         if ((uint8_t)t36 != 0u)
         {
             ecx = t37;
@@ -224,9 +221,9 @@ L_10203d41: ;
         *out_edx = edx;
         t39 = (XI_GLOBAL(uint32_t, 0x106627a4u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t40 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t39), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-        t41 = in_ecx;
-        t42 = machine_edx;
+        t40 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, t39), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t41 = (*out_ecx);
+        t42 = (*out_edx);
         if ((uint8_t)t40 != 0u)
         {
             ecx = t41;
@@ -239,9 +236,9 @@ L_10203d41: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t43 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, in_ecx), 1u, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);
-        t44 = in_ecx;
-        t45 = machine_edx;
+        t43 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 1u, eax, (*out_ecx), (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t44 = (*out_ecx);
+        t45 = (*out_edx);
         if ((uint8_t)t43 != 0u)
         {
             ecx = t44;
@@ -278,13 +275,13 @@ L_10203e83: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t46 = (FsTextInput_fn_10202d10(eax, ecx, edx), 0u);
-        t47 = machine_edx;
+        t47 = (*out_edx);
         *out_edx = t47;
-        t48 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385438u, edx, esi, &pnx_callee_edx), 0u);
-        t49 = machine_edx;
+        t48 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385438u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t49 = (*out_edx);
         *out_edx = t49;
-        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385424u, edx, esi, &pnx_callee_edx), 0u);
-        t50 = machine_edx;
+        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385424u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t50 = (*out_edx);
         edx = t50;
     }
     else
@@ -314,25 +311,25 @@ L_10203d86: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t15 = (FsTextInput_fn_10202d10(eax, ecx, edx), 0u);
-        t16 = machine_edx;
+        t16 = (*out_edx);
         *out_edx = t16;
-        t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103853b0u, edx, esi, &pnx_callee_edx), 0u);
-        t18 = machine_edx;
+        t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103853b0u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = (*out_edx);
         *out_edx = t18;
-        t19 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103853d8u, edx, esi, &pnx_callee_edx), 0u);
-        t20 = machine_edx;
+        t19 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103853d8u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t20 = (*out_edx);
         *out_edx = t20;
-        t21 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103853c4u, edx, esi, &pnx_callee_edx), 0u);
-        t22 = machine_edx;
+        t21 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103853c4u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t22 = (*out_edx);
         *out_edx = t22;
-        t23 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038544cu, edx, esi, &pnx_callee_edx), 0u);
-        t24 = machine_edx;
+        t23 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038544cu, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (*out_edx);
         *out_edx = t24;
-        t25 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385438u, edx, esi, &pnx_callee_edx), 0u);
-        t26 = machine_edx;
+        t25 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385438u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t26 = (*out_edx);
         *out_edx = t26;
-        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385424u, edx, esi, &pnx_callee_edx), 0u);
-        t27 = machine_edx;
+        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385424u, edx, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t27 = (*out_edx);
         edx = t27;
     }
 L_10203efe: ;
@@ -340,9 +337,9 @@ L_10203efe: ;
     *out_edx = edx;
     t57 = (XI_GLOBAL(uint32_t, 0x106643dcu));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t58 = (YkWndPartyList_fn_102034a0(t57, eax, ecx, edx, &pnx_callee_eax), 0u);
-    t59 = in_ecx;
-    t60 = machine_edx;
+    t58 = (YkWndPartyList_fn_102034a0(t57, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t59 = (*out_ecx);
+    t60 = (*out_edx);
     if (t58 != 0u)
     {
         ecx = t59;
@@ -360,9 +357,9 @@ L_10203f10: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t61 = (YkWndPartyList_fn_102034a0(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
-    t62 = in_ecx;
-    t63 = machine_edx;
+    t61 = (YkWndPartyList_fn_102034a0(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t62 = (*out_ecx);
+    t63 = (*out_edx);
     if (t61 == 0u)
     {
         ecx = t62;
@@ -382,7 +379,7 @@ L_10203f31: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t64 = (menu_raid2_fn_101cc550(eax, ecx, edx), 0u);
-    t65 = machine_edx;
+    t65 = (*out_edx);
     if (t64 != 0u)
     {
         edx = t65;
@@ -418,16 +415,16 @@ L_10203f96: ;
     *out_ebp = ebp;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (CTkMenuCtrlData_RestoreWindow(0u, XI_CAST(unsigned char *, ecx), loc_14, eax, ebp, in_ebx, ecx, in_edi, edx, esi, ebp, in_ebx, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t67 = in_ecx;
-    t68 = machine_edx;
+    (CTkMenuCtrlData_RestoreWindow(0u, XI_CAST(unsigned char *, ecx), loc_14, ebp, in_ebx, in_edi, edx, esi, ebp, in_ebx, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t67 = (*out_ecx);
+    t68 = (*out_edx);
     ecx = t67;
     edx = t68;
 L_10203fb3: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t69 = YkWndPartyList_any_row_flagged(XI_CAST(unsigned char *, ecx), ecx, edx, &pnx_callee_edx);
-    t70 = machine_edx;
+    t69 = YkWndPartyList_any_row_flagged(XI_CAST(unsigned char *, ecx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t70 = (*out_edx);
     if ((uint8_t)t69 == 0u)
     {
         eax = t69;
@@ -441,15 +438,15 @@ L_10203fb3: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
         t71 = (YkPartyListBase_ClearInvite(), 0u);
-        t72 = machine_edx;
+        t72 = (*out_edx);
         eax = t71;
         edx = t72;
     }
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t73 = (uint32_t)(uintptr_t)((YkWndPartyList_update_mouse_hover(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
-    t74 = machine_edx;
+    t73 = (uint32_t)(uintptr_t)((YkWndPartyList_update_mouse_hover(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebx, in_edi, esi, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t74 = (*out_edx);
     eax = t73;
     edx = t74;
 L_10203fcc: ;
@@ -501,8 +498,8 @@ L_10203ea8: ;
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t51 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x106643acu))), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-        t52 = machine_edx;
+        t51 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x106643acu))), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t52 = (*out_edx);
         if ((uint8_t)t51 != 0u)
         {
             edx = t52;
@@ -512,8 +509,8 @@ L_10203ea8: ;
             edx = t52;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385438u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10385438u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-            t53 = machine_edx;
+            CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385438u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10385438u, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t53 = (*out_edx);
             edx = t53;
         }
     }
@@ -521,8 +518,8 @@ L_10203ea8: ;
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t54 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x106643b0u))), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-        t55 = machine_edx;
+        t54 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (XI_GLOBAL(uint32_t, 0x106643b0u))), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t55 = (*out_edx);
         if ((uint8_t)t54 != 0u)
         {
             edx = t55;
@@ -532,8 +529,8 @@ L_10203ea8: ;
             edx = t55;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385424u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10385424u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-            t56 = machine_edx;
+            CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385424u, 1u, 0u, in_ebx, 0x10621838u, in_edi, edx, esi, in_zf, in_ebx, in_edi, esi, 0x10385424u, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t56 = (*out_edx);
             edx = t56;
         }
     }

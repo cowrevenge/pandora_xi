@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f5060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_SendMessage_100f5060.h"
+#include "sqPlayOnlineMessageAbort_103103d5.h"
+#include "sqPlayOnlineMessageSendCheck_103103b4.h"
+#include "sqPlayOnlineMessageSend_103103a9.h"
 
-void FFMsg_MsgOperation__PMsg_SendMessage(uint32_t *param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FFMsg_MsgOperation__PMsg_SendMessage(uint32_t *param_1, uint32_t param_2, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,7 +14,7 @@ void FFMsg_MsgOperation__PMsg_SendMessage(uint32_t *param_1, uint32_t param_2, u
     int iVar2;
     switch(param_2) {
       case 0:
-    uVar1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103103a9u)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 160u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 164u)))));
+        uVar1 = (sqPlayOnlineMessageSend(XI_CAST(unsigned char *, in_ecx), (*out_edx)), 0u);
         *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(uVar1);
 ;
         *(uint16_t *)((char *)(param_1) + 16u) = (uint16_t)(0);
@@ -21,7 +24,7 @@ void FFMsg_MsgOperation__PMsg_SendMessage(uint32_t *param_1, uint32_t param_2, u
         break;
       case 2:
         if (((int32_t)(-1) < (int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u))))) {
-          ((uint32_t (*)(uint32_t))(uintptr_t)0x103103d5u)((uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u))));
+          (sqPlayOnlineMessageAbort(XI_CAST(unsigned char *, in_ecx), (*out_edx)), 0u);
           *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0xffffffff);
 ;
         }
@@ -36,7 +39,7 @@ void FFMsg_MsgOperation__PMsg_SendMessage(uint32_t *param_1, uint32_t param_2, u
         *(uint16_t *)((char *)(param_1) + 16u) = (uint16_t)(uintptr_t)((int16_t)(*(uint16_t *)((char *)(param_1) + 16u)) + 1);
 ;
         if ((*(uint16_t *)((char *)(param_1) + 16u)) < 0x3d) {
-    uVar1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103103a9u)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 160u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 164u)))));
+          uVar1 = (sqPlayOnlineMessageSend(XI_CAST(unsigned char *, in_ecx), (*out_edx)), 0u);
           *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(uVar1);
 ;
           *out_eax = (uint32_t)('\x16'); return;
@@ -45,7 +48,7 @@ void FFMsg_MsgOperation__PMsg_SendMessage(uint32_t *param_1, uint32_t param_2, u
 ;
         *out_eax = (uint32_t)('\x05'); return;
       }
-      iVar2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103103b4u)(iVar2);
+      iVar2 = (sqPlayOnlineMessageSendCheck(XI_CAST(unsigned char *, in_ecx), (*out_edx)), 0u);
       if (iVar2 == 0) {
         *out_eax = (uint32_t)('\x16'); return;
       }

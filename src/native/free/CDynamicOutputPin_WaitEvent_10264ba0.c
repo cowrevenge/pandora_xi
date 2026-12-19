@@ -3,7 +3,7 @@
 #include "CDynamicOutputPin_WaitEvent_10264ba0.h"
 #include "AmGetLastErrorToHResult_10266ad0.h"
 
-uint32_t CDynamicOutputPin_WaitEvent(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CDynamicOutputPin_WaitEvent(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,10 +17,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10264bb1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10264bb1;
-    case 0x10264bb6u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10264bb6;
-    case 0x10264bbcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10264bbc;
-    case 0x10264bc1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10264bc1;
+    case 0x10264bb1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10264bb1;
+    case 0x10264bb6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10264bb6;
+    case 0x10264bbcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10264bbc;
+    case 0x10264bc1u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10264bc1;
     default: break;
     }
 E_10264ba0:
@@ -28,8 +28,8 @@ E_10264ba0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)))(arg1, 0xffffffffu);   /* kernel32.dll!WaitForSingleObject */
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u) goto L_10264bc1;
     eax = t1;
     ecx = t2;

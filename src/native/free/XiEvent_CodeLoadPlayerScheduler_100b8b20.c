@@ -4,7 +4,7 @@
 #include "XiEvent_getwork_100af4b0.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 
-void XiEvent_CodeLoadPlayerScheduler(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiEvent_CodeLoadPlayerScheduler(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,9 +24,9 @@ uint32_t eax;
             *out_eax = t1;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, eax, (uint32_t)(uintptr_t)(self), 0u), 0u));
-            t3 = in_ecx;
-            t4 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-4)));
             (YmScheduler_LoadAndExecute(t2 + 0x13f8u, 0x6e69616du, t1, t1, 0u, 0u, &pnx_callee_eax), 0u);
         }

@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10103920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntGameProc2_10103920.h"
+#include "FDtGmNoticeProc_10115020.h"
+#include "NetCellFont_IsInitialized_100dc2c0.h"
+#include "gcCacheProc_100e0d50.h"
+#include "gcPolMessageProc_100f7700.h"
+#include "nt_sys_is_initialized_100dbca0.h"
 
-uint32_t ntGameProc2(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ntGameProc2(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,8 +44,8 @@ L_1010392c: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = ((uint32_t (*)(void))(uintptr_t)0x100dbeb0u)();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 1u)
     {
         eax = t1;
@@ -46,9 +56,9 @@ L_1010392c: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x100dbca0u)();
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = nt_sys_is_initialized();
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint8_t)t4 != 1u)
     {
         eax = t4;
@@ -58,8 +68,8 @@ L_1010392c: ;
     edx = t6;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x100dc2c0u)();
-    t8 = machine_edx;
+    t7 = NetCellFont_IsInitialized();
+    t8 = (*out_edx);
     if ((uint8_t)t7 == 1u)
     {
         edx = t8;
@@ -73,14 +83,14 @@ L_1010394a: ;
     *out_edx = edx;
     t10 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e0d50u)(t9);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t11 = gcCacheProc(0u, XI_CAST(unsigned char *, t9), t9, t10, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     *out_ecx = t12;
-    ((uint32_t (*)(void))(uintptr_t)0x10115020u)();
-    t14 = in_ecx;
-    t15 = machine_edx;
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x100f7700u)();
+    (FDtGmNoticeProc(0u, 0u, 0u, 0u, t11, 0u, 0u, 0u, t13, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
+    t16 = (gcPolMessageProc(eax, ecx, edx, &pnx_callee_eax), 0u);
     return (t16 & 0xffffff00u) | 1u;
     return eax;
 }

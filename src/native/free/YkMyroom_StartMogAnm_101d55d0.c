@@ -8,13 +8,11 @@
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "system_message_decode_and_put_100a1860.h"
 
-void YkMyroom_StartMogAnm(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_StartMogAnm(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,8 +34,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YkMyroom_YkMyroom_has_no_located_furniture(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t1 = (YkMyroom_YkMyroom_has_no_located_furniture(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     if (arg1 == 0u)
     {
         eax = t1;
@@ -52,7 +50,7 @@ uint32_t eax;
     XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(1u);
 ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (YkMyroom_set_moogle_flag(0u, edx, edx, &pnx_callee_edx), 0u);
+    (YkMyroom_set_moogle_flag(0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 L_101d560b: ;
     xi_st32(self + (60), (uint32_t)(0xb4u));
@@ -67,9 +65,9 @@ L_101d560b: ;
         *out_ecx = arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = (system_message_decode_and_put(0u, 0x50u, in_df, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        t3 = (system_message_decode_and_put(0u, 0x50u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         eax = t3;
         ecx = t4;
         edx = t5;
@@ -80,9 +78,9 @@ L_101d560b: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (YkMyroom_fn_100a0080(eax, ecx, edx), 0u);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = (YkMyroom_fn_100a0080(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if ((uint16_t)t6 != 0u)
     {
         eax = t6;
@@ -93,9 +91,9 @@ L_101d560b: ;
             esi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (160));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0xbf8u, 0x6e69616du, esi, esi, 0u, 0u, edx, esi, edx, 0xbf8u, &pnx_callee_eax, &pnx_callee_edx);
-            t10 = in_ecx;
-            t11 = machine_edx;
+            t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0xbf8u, 0x6e69616du, esi, esi, 0u, 0u, edx, esi, 0xbf8u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t10 = (*out_ecx);
+            t11 = (*out_edx);
             if ((uint8_t)t9 == 0u)
             {
                 eax = t9;

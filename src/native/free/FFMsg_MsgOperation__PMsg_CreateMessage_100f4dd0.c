@@ -4,7 +4,7 @@
 #include "FFMsg_MsgOperation__PMsg_CreateMessage_shared_step_100f4eb0.h"
 #include "NT_SYS_getChrName_100db6d0.h"
 
-uint32_t FFMsg_MsgOperation__PMsg_CreateMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_CreateMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,20 +38,20 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100f4de0u: ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_100f4de0;
-    case 0x100f4de7u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_100f4de7;
-    case 0x100f4dedu: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_100f4ded;
-    case 0x100f4df6u: ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_100f4df6;
-    case 0x100f4e05u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-36)); *out_esi = xi_ld32(pnx_sp0 + (-36)); goto E_100f4e05;
-    case 0x100f4e11u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f4e11;
-    case 0x100f4e15u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f4e15;
-    case 0x100f4e21u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f4e21;
-    case 0x100f4e24u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_24 = xi_ld32(pnx_sp0 + (-36)); goto E_100f4e24;
-    case 0x100f4e37u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f4e37;
-    case 0x100f4e53u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f4e53;
-    case 0x100f4e7eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100f4e7e;
-    case 0x100f4e8bu: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_100f4e8b;
-    case 0x100f4e94u: eax = in_eax; ecx = in_ecx; in_edx = machine_edx; in_esi = machine_esi; goto E_100f4e94;
+    case 0x100f4de0u: ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4de0;
+    case 0x100f4de7u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4de7;
+    case 0x100f4dedu: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4ded;
+    case 0x100f4df6u: ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4df6;
+    case 0x100f4e05u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-36)); *out_esi = xi_ld32(pnx_sp0 + (-36)); goto E_100f4e05;
+    case 0x100f4e11u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f4e11;
+    case 0x100f4e15u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f4e15;
+    case 0x100f4e21u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f4e21;
+    case 0x100f4e24u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_24 = xi_ld32(pnx_sp0 + (-36)); goto E_100f4e24;
+    case 0x100f4e37u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f4e37;
+    case 0x100f4e53u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f4e53;
+    case 0x100f4e7eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100f4e7e;
+    case 0x100f4e8bu: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4e8b;
+    case 0x100f4e94u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_esi = machine_esi; goto E_100f4e94;
     default: break;
     }
 E_100f4dd0:
@@ -94,9 +94,9 @@ E_100f4e05:
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-36)));
-        t3 = (NT_SYS_getChrName(t2, eax, ecx, edx), 0u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        t3 = (NT_SYS_getChrName(t2, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         eax = t3;
         ecx = t4;
         edx = t5;
@@ -115,7 +115,7 @@ E_100f4e15:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
             t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f3010u)(arg1 + 0x24u, eax, 0x10u, xi_ld32(pnx_sp0 + (-36)));
-            t7 = machine_edx;
+            t7 = (*out_edx);
             eax = t6;
             edx = t7;
 E_100f4e21:
@@ -162,7 +162,7 @@ E_100f4e53:
     *out_edx = t18;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10310388u)(t20, t19, t18, t17, t16, t15, arg1 + 0x24u, eax);
-    t21 = machine_edx;
+    t21 = (*out_edx);
     edx = t21;
 E_100f4e7e:
     *out_esi = xi_ld32(pnx_sp0 + (-36));

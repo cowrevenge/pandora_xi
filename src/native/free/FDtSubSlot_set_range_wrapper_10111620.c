@@ -4,7 +4,7 @@
 #include "FDtHist_wraps_LinkedText_shared_step_101115b0.h"
 #include "FDtSubSlot_FDtSubSlot_set_range_10110a70.h"
 
-void FDtSubSlot_set_range_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx)
+void FDtSubSlot_set_range_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -18,9 +18,9 @@ void FDtSubSlot_set_range_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t 
 ;
         return;
       }
-      iVar1 = (FDtHist_wraps_LinkedText_shared_step(XI_CAST(uint32_t *, in_ecx), param_2, &pnx_callee_eax), 0u);
+      iVar1 = (FDtHist_wraps_LinkedText_shared_step(XI_CAST(uint32_t *, (*out_ecx)), param_2, &pnx_callee_eax), 0u);
       if (iVar1 != 0) {
-        (FDtSubSlot_FDtSubSlot_set_range(XI_CAST(uint32_t *, in_ecx), 0u, 0u), 0u);
+        (FDtSubSlot_FDtSubSlot_set_range(XI_CAST(uint32_t *, (*out_ecx)), 0u, 0u), 0u);
       }
       return;
 /* COW_LIFTED END */

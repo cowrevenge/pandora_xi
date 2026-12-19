@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_global_state_small_d_100ec320.h"
 
-uint32_t send_global_state_small_d(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t send_global_state_small_d(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -16,9 +16,9 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100ec32au: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; goto E_100ec32a;
-    case 0x100ec334u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_100ec334;
-    case 0x100ec345u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_100ec345;
+    case 0x100ec32au: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); goto E_100ec32a;
+    case 0x100ec334u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100ec334;
+    case 0x100ec345u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_100ec345;
     default: break;
     }
 E_100ec320:
@@ -45,7 +45,7 @@ E_100ec334:
             *out_edx = arg3;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t1, t1, arg3);
-            t3 = machine_edx;
+            t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }

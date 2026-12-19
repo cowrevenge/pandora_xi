@@ -3,7 +3,7 @@
 #include "FsMacroContainer_FsMacroContainer_call_helper_101a1fb0.h"
 #include "TextInputFiles_ValidateRecord6x3D_101a1840.h"
 
-void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t param_2, uint32_t in_edx)
+void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t param_2, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +14,7 @@ void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t pa
     iVar1 = 0x14;
       this = (uint32_t)(param_2 + 4);
       do {
-        TextInputFiles_ValidateRecord6x3D(XI_CAST(unsigned char *, this), in_edx, &pnx_callee_eax);
+        TextInputFiles_ValidateRecord6x3D(XI_CAST(unsigned char *, this), (*out_edx), &pnx_callee_eax);
         this = (uint32_t)((int)this + 0x17c);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

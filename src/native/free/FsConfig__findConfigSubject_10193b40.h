@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsConfig__findConfigSubject(uint32_t pnx_entry, unsigned char *self, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi);
+void FsConfig__findConfigSubject(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_esi);

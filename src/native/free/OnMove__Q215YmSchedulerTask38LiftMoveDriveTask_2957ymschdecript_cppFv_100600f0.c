@@ -4,10 +4,9 @@
 #include "XiLiftActor_SetLiftHeight_100c3920.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-uint32_t OnMove__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t OnMove__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,20 +45,20 @@ double d1;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_edx));
-    t5 = machine_edx;
+    t4 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    t5 = (*out_edx);
     t6 = xi_ld32(self + (128));
     *out_edx = t5;
-    t7 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t4), t6, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t8 = machine_edx;
-    t9 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_edx));
+    t7 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t4), t6, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
+    t9 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)));
     t10 = xi_ld32(self + (132));
     xi_st32(XI_PTR(unsigned char *, t9) + (1528), (uint32_t)(t10));
     *out_eax = xi_ld32(self + (0));
     *out_edx = t10;
     t11 = xi_ld32(self + (0));
     t12 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (24))))((uint32_t)(uintptr_t)(self), 1u));
-    t13 = machine_edx;
+    t13 = (*out_edx);
     *out_edx = t13;
     return (t12 & 0xffffff00u) | 1u;
 L_1006014f: ;
@@ -67,11 +66,11 @@ L_1006014f: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t15 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_edx));
-    t16 = machine_edx;
+    t15 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    t16 = (*out_edx);
     *out_edx = t16;
-    t17 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t15), cow_f2bits(d14), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t18 = machine_edx;
+    t17 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t15), cow_f2bits(d14), 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (*out_edx);
     *out_edx = t18;
     return t17 & 0xffffff00u;
     return eax;

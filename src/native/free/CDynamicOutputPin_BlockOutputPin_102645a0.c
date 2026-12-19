@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CDynamicOutputPin_BlockOutputPin_102645a0.h"
 
-void CDynamicOutputPin_BlockOutputPin(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CDynamicOutputPin_BlockOutputPin(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -19,10 +19,10 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291fcu))))((uint32_t)(uintptr_t)(self), t1));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     t4 = xi_ld32(self + (192));
     t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))))(t4, t4);
-    t6 = in_ecx;
+    t6 = (*out_ecx);
     t7 = xi_ld32(self + (192));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))))(t6, t7);
     xi_st32(self + (196), (uint32_t)(2u));

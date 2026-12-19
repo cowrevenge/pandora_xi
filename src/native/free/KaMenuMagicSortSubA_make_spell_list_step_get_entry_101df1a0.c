@@ -5,6 +5,8 @@
 
 uint32_t KaMenuMagicSortSubA_make_spell_list_step_get_entry(unsigned char *self, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,7 +37,7 @@ L_101df1e0: ;
             eax = eax - 1u;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x106631e8u)), eax, eax, (XI_GLOBAL(uint32_t, 0x106631e8u)), edx), 0u);
+            t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x106631e8u)), eax, eax, 0u, 0u, edi, esi, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             if (t2 != 0u)
             {
                 eax = t2;

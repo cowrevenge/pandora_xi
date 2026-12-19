@@ -4,7 +4,7 @@
 #include "MemBlock_GetSize_10028b90.h"
 #include "Mem_GetPtrMinus0x20_10028730.h"
 
-uint32_t YmGetMemSize(uint32_t param_1, uint32_t ecx, uint32_t edx, uint32_t in_edx)
+uint32_t YmGetMemSize(uint32_t param_1, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -18,7 +18,7 @@ uint32_t eax;
        edx is whatever FUN_10028730 left there. */
     eax = (MemBlock_GetSize(eax, &pnx_callee_eax), 0u);
 
-    /* The judge compares edx as well; cow_fastcall leaves in_edx as FUN_10028b90 did. */
+    /* The judge compares edx as well; cow_fastcall leaves (*out_edx) as FUN_10028b90 did. */
     return eax;
     return eax;
 }

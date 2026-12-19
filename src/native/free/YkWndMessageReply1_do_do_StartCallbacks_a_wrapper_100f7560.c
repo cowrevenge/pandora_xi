@@ -3,7 +3,7 @@
 #include "YkWndMessageReply1_do_do_StartCallbacks_a_wrapper_100f7560.h"
 #include "YkWndMessageReply1_do_do_StartCallbacks_a_100f25a0.h"
 
-uint32_t YkWndMessageReply1_do_do_StartCallbacks_a_wrapper(uint32_t arg4, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMessageReply1_do_do_StartCallbacks_a_wrapper(uint32_t arg4, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ L_100f7570: ;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (0)));
     t1 = YkWndMessageReply1_do_do_StartCallbacks_a(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, 0u, arg3, arg4);
-    t2 = in_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

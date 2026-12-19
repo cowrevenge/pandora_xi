@@ -4,7 +4,7 @@
 #include "fn_1031aee1_1031aee1.h"
 #include "fn_1031b0f6_1031b0f6.h"
 
-uint32_t fn_1031ad40(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fn_1031ad40(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -21,8 +21,8 @@ uint32_t eax;
     double xin1 = xi_st(pnx_st, pnx_top, 1);
     switch (pnx_entry)
     {
-    case 0x1031ad4du: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_ebp = machine_ebp; x1 = xi_st(pnx_st, pnx_top, 0); xin0 = xi_st(pnx_st, pnx_top, 1); goto E_1031ad4d;
-    case 0x1031adb3u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_ebp = machine_ebp; goto E_1031adb3;
+    case 0x1031ad4du: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); in_ebp = machine_ebp; x1 = xi_st(pnx_st, pnx_top, 0); xin0 = xi_st(pnx_st, pnx_top, 1); goto E_1031ad4d;
+    case 0x1031adb3u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); in_ebp = machine_ebp; goto E_1031adb3;
     default: break;
     }
 E_1031ad40:
@@ -46,8 +46,8 @@ E_1031ad96:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = fn_1031aee1(in_eax, 0u, pnx_st, pnx_top, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;

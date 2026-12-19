@@ -3,7 +3,7 @@
 #include "rect_clear_on_static_object_j_10152a40.h"
 #include "rect_clear_10257880.h"
 
-void rect_clear_on_static_object_j(uint32_t in_eax, uint32_t in_edx)
+void rect_clear_on_static_object_j(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

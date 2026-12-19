@@ -3,7 +3,7 @@
 #include "YkWndImage_SetPosAuto_101ef990.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void YkWndImage_SetPosAuto(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void YkWndImage_SetPosAuto(unsigned char *self, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

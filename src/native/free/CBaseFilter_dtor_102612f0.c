@@ -4,9 +4,9 @@
 #include "CBaseObject_dtor_10265980.h"
 #include "operator_delete_10311bf0.h"
 
-void CBaseFilter_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void CBaseFilter_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -22,8 +22,8 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10261328u: eax = in_eax; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10261328;
-    case 0x10261335u: eax = in_eax; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10261335;
+    case 0x10261328u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10261328;
+    case 0x10261335u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10261335;
     default: break;
     }
 E_102612f0:
@@ -39,8 +39,8 @@ E_102612f0:
     t2 = xi_ld32(self + (60));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
-    operator_delete(t2, in_eax);
-    t3 = machine_edx;
+    operator_delete(t2, (*out_eax));
+    t3 = (*out_edx);
     if (xi_ld32(self + (24)) == 0u)
     {
         eax = xi_ld32(self + (24));
@@ -56,7 +56,7 @@ E_10261328:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
         t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))))(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), eax);
-        t5 = machine_edx;
+        t5 = (*out_edx);
         xi_st32(self + (24), (uint32_t)(0u));
         eax = t4;
         edx = t5;
@@ -64,7 +64,7 @@ E_10261328:
 E_10261335:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (uint32_t)(uintptr_t)(self + 4u), edx, edx, &pnx_callee_edx), 0u);
+    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t6));
     *out_esi = in_esi;

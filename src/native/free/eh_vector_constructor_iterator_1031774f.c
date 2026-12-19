@@ -3,7 +3,7 @@
 #include "eh_vector_constructor_iterator_1031774f.h"
 #include "free_EH_prolog_fragment_103177b7_103177b7.h"
 
-void eh_vector_constructor_iterator(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void eh_vector_constructor_iterator(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -31,11 +31,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x10317786u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_10317786;
-    case 0x1031778bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_1031778b;
-    case 0x10317794u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10317794;
-    case 0x10317796u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_10317796;
-    case 0x103177a6u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_103177a6;
+    case 0x10317786u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_10317786;
+    case 0x1031778bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_1031778b;
+    case 0x10317794u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10317794;
+    case 0x10317796u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_2c = xi_ld32(pnx_sp0 + (-44)); loc_28 = xi_ld32(pnx_sp0 + (-40)); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_10317796;
+    case 0x103177a6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_8 = xi_ld32(pnx_sp0 + (-8)); goto E_103177a6;
     default: break;
     }
 E_1031774f:
@@ -75,8 +75,8 @@ E_1031778b:
     t7 = arg_0x4;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-44)));
     t8 = ((uint32_t (*)(void))(uintptr_t)(arg4))();
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     eax = t8;
     ecx = t9;
     edx = t10;
@@ -93,7 +93,7 @@ E_10317796:
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
     free_EH_prolog_fragment_103177b7(0u, eax);
-    t11 = machine_edx;
+    t11 = (*out_edx);
     edx = t11;
 E_103177a6:
     t12 = xi_ld32(pnx_sp0 + (-20));

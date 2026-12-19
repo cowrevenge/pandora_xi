@@ -6,9 +6,10 @@
 #include "MathVector_ReturnThis_10027990.h"
 #include "Skel_GetRecordAt_100351f0.h"
 
-uint32_t KzObject_KzObject_get_bone_matrix(struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KzObject_KzObject_get_bone_matrix(struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 108;
@@ -26,11 +27,11 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-68)));
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_eax), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg1));
     *out_edx = t1;
     t2 = (Skel_GetRecordAt(arg1, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), edx, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;
@@ -49,8 +50,8 @@ L_1002a862: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t5 = (KzObject_fn_1002a890(eax, arg2, eax, 0u, edx), 0u);
-    t6 = machine_edx;
+    t5 = (KzObject_fn_1002a890(eax, arg2, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (*out_edx);
     t7 = (MathVector_Nop(), 0u);
     return (t7 & 0xffffff00u) | 1u;
     return eax;

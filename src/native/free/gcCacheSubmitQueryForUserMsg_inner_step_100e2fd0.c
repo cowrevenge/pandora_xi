@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e2fd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcCacheSubmitQueryForUserMsg_inner_step_100e2fd0.h"
+#include "gcCacheSubmitQueryByAuctionItem2_do_xiGetTime_100e1c30.h"
 
-uint32_t gcCacheSubmitQueryForUserMsg_inner_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax)
+uint32_t gcCacheSubmitQueryForUserMsg_inner_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[204];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 164;
@@ -13,10 +20,10 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x100e2ff3u: eax = in_eax; goto E_100e2ff3;
-    case 0x100e2ffdu: eax = in_eax; goto E_100e2ffd;
-    case 0x100e302cu: eax = in_eax; goto E_100e302c;
-    case 0x100e3032u: eax = in_eax; goto E_100e3032;
+    case 0x100e2ff3u: eax = (*out_eax); goto E_100e2ff3;
+    case 0x100e2ffdu: eax = (*out_eax); goto E_100e2ffd;
+    case 0x100e302cu: eax = (*out_eax); goto E_100e302c;
+    case 0x100e3032u: eax = (*out_eax); goto E_100e3032;
     default: break;
     }
 E_100e2fd0:
@@ -51,7 +58,7 @@ E_100e2ffd:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-136), xi_ld32(pnx_sp0 + (-84)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e1c30u)(eax, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), 0u, 0u, arg3, arg4, arg5, 1u);
+    t1 = gcCacheSubmitQueryByAuctionItem2_do_xiGetTime(0u, eax, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), 0u, 0u, arg3, arg4, arg5, 1u, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t1 == 0u)
     {
         eax = t1;

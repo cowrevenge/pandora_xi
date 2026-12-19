@@ -3,7 +3,7 @@
 #include "IsArriveItemNo_1015b300.h"
 #include "ByteSwap_Swap16_1000d100.h"
 
-void IsArriveItemNo(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void IsArriveItemNo(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -39,8 +39,8 @@ uint32_t eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t2 = (ByteSwap_Swap16(t1, &pnx_callee_eax), 0u);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         t5 = xi_ld16(XI_PTR(unsigned char *, arg1) + (2));
         xi_st16(XI_PTR(unsigned char *, arg1) + (0), (uint16_t)((uint16_t)t2));
         t6 = (t3 & 0xffff0000u) | t5;
@@ -48,8 +48,8 @@ uint32_t eax;
         *out_edx = t4;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
         t7 = (ByteSwap_Swap16(t6, &pnx_callee_eax), 0u);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, arg1) + (2), (uint16_t)((uint16_t)t7));
         ecx = t8;
         edx = t9;
@@ -61,8 +61,8 @@ L_1015b32f: ;
         *out_edx = t10;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
         t11 = (ByteSwap_Swap16(t10, &pnx_callee_eax), 0u);
-        t12 = in_ecx;
-        t13 = machine_edx;
+        t12 = (*out_ecx);
+        t13 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)((uint16_t)t11));
         if (edi != 1u)
         {

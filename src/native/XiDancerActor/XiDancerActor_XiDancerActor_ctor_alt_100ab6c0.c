@@ -4,15 +4,15 @@
 #include "CXiSkeletonActor_Constructor_1Arg_100c52a0.h"
 #include "XiActor_CXiActor_Construct_1008a120.h"
 
-void XiDancerActor_XiDancerActor_ctor_alt(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void XiDancerActor_XiDancerActor_ctor_alt(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CXiSkeletonActor_Constructor_1Arg(param_1, 0, in_eax, 0u, 0u, param_1, 0u, in_edx, 0u, 0u, &pnx_callee_eax), 0u);
-      (XiActor_CXiActor_Construct((param_1 + 2572u), in_eax, in_edx, &pnx_callee_eax), 0u);
+    (CXiSkeletonActor_Constructor_1Arg(param_1, 0, (*out_eax), 0u, 0u, param_1, 0u, (*out_edx), 0u, 0u, &pnx_callee_eax), 0u);
+      (XiActor_CXiActor_Construct((param_1 + 2572u), (*out_eax), (*out_edx), &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032f4f0u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

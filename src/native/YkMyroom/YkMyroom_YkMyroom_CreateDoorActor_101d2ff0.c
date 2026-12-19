@@ -8,13 +8,12 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "fn_10026e90_10026e90.h"
 
-void YkMyroom_YkMyroom_CreateDoorActor(uint32_t pnx_entry, struct YkMyroom *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkMyroom_YkMyroom_CreateDoorActor(uint32_t pnx_entry, struct YkMyroom *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,11 +39,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x101d301cu: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101d301c;
-    case 0x101d3025u: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101d3025;
-    case 0x101d3027u: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101d3027;
-    case 0x101d3051u: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; goto E_101d3051;
-    case 0x101d305eu: eax = in_eax; edx = machine_edx; self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; goto E_101d305e;
+    case 0x101d301cu: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101d301c;
+    case 0x101d3025u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101d3025;
+    case 0x101d3027u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101d3027;
+    case 0x101d3051u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; goto E_101d3051;
+    case 0x101d305eu: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(struct YkMyroom *, machine_esi); edi = machine_edi; goto E_101d305e;
     default: break;
     }
 E_101d2ff0:
@@ -56,10 +55,10 @@ E_101d2ff0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x894u, 4u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
@@ -77,8 +76,8 @@ E_101d301c:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t5 = (XiDoorActor_ctor(edi, eax, edx, &pnx_callee_eax), 0u);
-        t6 = machine_edx;
+        t5 = (XiDoorActor_ctor(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
@@ -87,14 +86,14 @@ E_101d3027:
     self->field_0x38 = (uint32_t)(eax);
 ;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (XiDoorActor_SetDoor(0u, XI_CAST(unsigned char *, eax), 0x3032375fu, in_af, in_cf, in_df, eax, in_ebp, in_ebx, eax, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (XiDoorActor_SetDoor(0u, XI_CAST(unsigned char *, eax), 0x3032375fu, in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
-    t7 = (XiDoorActor_XiDoorActor_get_door_position((uint32_t)(uintptr_t)((self->field_0x38)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, eax, &pnx_callee_eax), 0u);
-    t8 = machine_edx;
+    t7 = (XiDoorActor_XiDoorActor_get_door_position((uint32_t)(uintptr_t)((self->field_0x38)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (*out_edx);
     if ((uint8_t)t7 != 0u) goto L_101d305e;
     eax = t7;
     edx = t8;
@@ -113,7 +112,7 @@ E_101d305e:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     t11 = (self->field_0x38);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    fn_10026e90(t10, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx);
+    fn_10026e90(t10, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t *)(uintptr_t)(out_edx));
     xi_st8(XI_PTR(unsigned char *, t11) + (192), (uint8_t)(1u));
     t12 = (self->field_0x4);
     xi_st32(XI_PTR(unsigned char *, t11) + (112), (uint32_t)(t12));

@@ -5,7 +5,7 @@
 #include "SqMatrix4_ScaleAxes_102806d0.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
-void StAvatar_SetEntryPosition(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatar_SetEntryPosition(uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -45,8 +45,8 @@ uint32_t esi;
     *out_edx = (esi << 5u) - esi;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
     t4 = (sqxfXformTD_Update(t1, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t5 = in_ecx;
-    t6 = in_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3e800000u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x3e800000u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x3e800000u));

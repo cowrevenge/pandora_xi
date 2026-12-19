@@ -7,13 +7,14 @@
 void KaMenuMagicSel_dtor(unsigned char *self, uint32_t saved_esi, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 xi_st32(self + (0), (uint32_t)(0x1033BF78u));
 
-    (KaListBox_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (KaListBox_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     *out_esi = saved_esi;
 

@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "guild_send_buy_or_sell_100eb1e0.h"
 #include "gcGuildGetList_shared_step_100eaeb0.h"
+#include "send_0x0AA_guild_buy_100eb230.h"
+#include "send_0x0AC_guild_sell_100eb270.h"
 
 uint32_t guild_send_buy_or_sell(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,11 +32,11 @@ L_100eb1f6: ;
 L_100eb1ff: ;
     if ((uint8_t)arg1 != 0u) goto L_100eb21c;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eb230u)(arg2, arg3, arg4);
+    t2 = send_0x0AA_guild_buy(XI_CAST(unsigned char *, arg2), arg3, arg4, arg4, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return t2;
 L_100eb21c: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eb270u)(arg2, arg3, arg4);
+    t3 = send_0x0AC_guild_sell(XI_CAST(unsigned char *, arg2), arg3, arg4, arg4, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return t3;
     return eax;
 }

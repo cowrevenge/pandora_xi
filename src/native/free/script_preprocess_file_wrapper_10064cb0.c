@@ -4,11 +4,12 @@
 #include "script_preprocess_file_10064db0.h"
 #include "script_preprocess_file_wrapper_step_script_line_buffer_clear_10064c30.h"
 
-void script_preprocess_file_wrapper(unsigned char *self, uint32_t param, uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_esi)
+void script_preprocess_file_wrapper(unsigned char *self, uint32_t param, uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -32,7 +33,7 @@ void script_preprocess_file_wrapper(unsigned char *self, uint32_t param, uint32_
      *   (uint32_t)(uintptr_t)(pnx_sp0 + (-16)): address pushed by call
      */
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8))); return;
-    script_preprocess_file_wrapper_step_script_line_buffer_clear(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_edi, in_af, in_cf, in_df, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    script_preprocess_file_wrapper_step_script_line_buffer_clear(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_edi, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     /*
      * Original stack before call 0x10064db0:
@@ -45,7 +46,7 @@ void script_preprocess_file_wrapper(unsigned char *self, uint32_t param, uint32_
      * cached C copy.
      */
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8))); return;
-    script_preprocess_file(0u, XI_CAST(unsigned char *, in_esi), in_edi, in_af, in_cf, in_df, in_eax, in_ebp, in_ebx, in_esi, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    script_preprocess_file(0u, XI_CAST(unsigned char *, in_esi), in_edi, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     /* pop edi / pop esi from guest memory, matching the original exactly. */
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));

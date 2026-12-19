@@ -3,7 +3,7 @@
 #include "YkWndTrack_YkWndTrack_free_lists_101fb330.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndTrack_YkWndTrack_free_lists(struct YkWndTrack *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx)
+void YkWndTrack_YkWndTrack_free_lists(struct YkWndTrack *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,8 +25,8 @@ uint32_t eax;
         eax = (self->field_0x54);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         operator_delete(eax, in_eax);
-        t1 = in_ecx;
-        t2 = machine_edx;
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         self->field_0x54 = (uint32_t)(0u);
 ;
         ecx = t1;
@@ -37,8 +37,8 @@ uint32_t eax;
         eax = (self->field_0x58);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         operator_delete(eax, in_eax);
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         self->field_0x58 = (uint32_t)(0u);
 ;
         ecx = t3;

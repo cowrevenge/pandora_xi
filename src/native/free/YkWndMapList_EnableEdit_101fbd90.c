@@ -2,13 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapList_EnableEdit_101fbd90.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_ctor_101c5be0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
-void YkWndMapList_EnableEdit(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+void YkWndMapList_EnableEdit(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,8 +43,8 @@ uint32_t eax;
                         edx = eax * 5u;
                         edi = eax * 0x16u + ecx + 0x6d4u;
                         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                        t1 = Allocator_Generic(0x6b4u, in_eax, edx, &pnx_callee_edx);
-                        t2 = in_edx;
+                        t1 = Allocator_Generic(0x6b4u, in_eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+                        t2 = (*out_edx);
                         if (t1 == 0u)
                         {
                             edx = t2;
@@ -56,17 +57,17 @@ uint32_t eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 5u, 0xfu, (uint32_t)(uintptr_t)(self), 0x101fbd80u, edi + 4u, 0x14au, 0xfu, 0x114u, 0u, eax, &pnx_callee_eax));
-                            t4 = in_edx;
+                            t4 = (*out_edx);
                             eax = t3;
                             edx = t4;
                         }
                         xi_st32(self + (56), (uint32_t)(eax));
                     }
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                    ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
-                    t5 = in_edx;
+                    (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t5 = (*out_edx);
                     t6 = xi_ld32(self + (56));
-                    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t6, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
+                    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t6, edi, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (97), (uint8_t)(0u));
                     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(0u));
                 }

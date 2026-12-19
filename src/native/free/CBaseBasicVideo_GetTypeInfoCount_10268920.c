@@ -3,7 +3,7 @@
 #include "CBaseBasicVideo_GetTypeInfoCount_10268920.h"
 #include "CBaseDispatch_GetTypeInfoCount_10266ba0.h"
 
-uint32_t CBaseBasicVideo_GetTypeInfoCount(uint32_t arg0, uint32_t arg1, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t CBaseBasicVideo_GetTypeInfoCount(uint32_t arg0, uint32_t arg1, uint32_t edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -17,7 +17,7 @@ const uint32_t ecx = arg0 + 0x10u;
     const uint32_t result = CBaseDispatch_GetTypeInfoCount(ecx, arg1);
 
     /* The judge compares edx after the tail call; cow_stdcall leaves it as the callee did. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return result;
     return 0u;

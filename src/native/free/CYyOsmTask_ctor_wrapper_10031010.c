@@ -4,7 +4,7 @@
 #include "CYyOsmTask_CYyOsmTask_ctor_10030c20.h"
 #include "MathVector_ReturnThis_10027990.h"
 
-void CYyOsmTask_ctor_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CYyOsmTask_ctor_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +14,7 @@ void CYyOsmTask_ctor_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
     (CYyOsmTask_CYyOsmTask_ctor(XI_CAST(uint32_t *, param_1)), 0u);
       iVar1 = 0x101;
       do {
-        (MathVector_ReturnThis(in_ecx, &pnx_callee_eax), 0u);
+        (MathVector_ReturnThis((*out_ecx), &pnx_callee_eax), 0u);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a81cu));

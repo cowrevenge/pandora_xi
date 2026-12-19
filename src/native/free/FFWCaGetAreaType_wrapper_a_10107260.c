@@ -3,7 +3,7 @@
 #include "FFWCaGetAreaType_wrapper_a_10107260.h"
 #include "FFWCaGetAreaType_10107210.h"
 
-void FFWCaGetAreaType_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void FFWCaGetAreaType_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

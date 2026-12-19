@@ -15,7 +15,7 @@ uint32_t eax;
     if (arg2 != 0u)
     {
         eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         ebp = arg2;
         esi = arg1;
         edi = in_edi;

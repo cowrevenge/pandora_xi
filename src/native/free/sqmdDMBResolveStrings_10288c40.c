@@ -4,11 +4,9 @@
 #include "SqmdDMB_TraceDelta_10288680.h"
 #include "fn_10314d95_10314d95.h"
 
-uint32_t sqmdDMBResolveStrings(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmdDMBResolveStrings(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,20 +60,20 @@ unsigned af;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
         t1 = (SqmdDMB_TraceDelta(arg2, &pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = in_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         *out_ecx = t2;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        fn_10314d95(XI_CAST(unsigned char *, in_ecx), t3, 0x103b9190u, in_eax, 0u, in_ecx, edi, t3, esi, t3, &pnx_callee_ecx, &pnx_callee_edx);
-        t4 = in_ecx;
-        t5 = in_edx;
+        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t3, 0x103b9190u, in_eax, 0u, (*out_ecx), edi, t3, esi, t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102886a0u)(arg2, in_edi, in_esi);
-    t7 = in_ecx;
+    t7 = (*out_ecx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (124)) <= 0)
     {
         edx = (XI_GLOBAL(uint32_t, 0x109a2788u));
@@ -93,13 +91,13 @@ L_10288c85: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
         t8 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
-        t9 = in_ecx;
-        t10 = in_edx;
+        t9 = (*out_ecx);
+        t10 = (*out_edx);
         *out_ebx = arg1;
         *out_ecx = t9;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-        fn_10314d95(XI_CAST(unsigned char *, in_ecx), t10, 0x103b9174u, in_eax, 0u, in_ecx, edi, t10, esi, t10, &pnx_callee_ecx, &pnx_callee_edx);
-        t11 = in_ecx;
+        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t10, 0x103b9174u, in_eax, 0u, (*out_ecx), edi, t10, esi, t10, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t11 = (*out_ecx);
         ecx = t11;
     }
     xi_st32(XI_PTR(unsigned char *, ebp * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (112))), (uint32_t)(esi));
@@ -137,13 +135,13 @@ L_10288c85: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
             t13 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
-            t14 = in_ecx;
-            t15 = in_edx;
+            t14 = (*out_ecx);
+            t15 = (*out_edx);
             *out_ebx = arg1;
             *out_ecx = t14;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-            fn_10314d95(XI_CAST(unsigned char *, in_ecx), t15, 0x103b8850u, in_eax, 0u, in_ecx, edi, t15, esi, t15, &pnx_callee_ecx, &pnx_callee_edx);
-            t16 = in_ecx;
+            fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t15, 0x103b8850u, in_eax, 0u, (*out_ecx), edi, t15, esi, t15, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t16 = (*out_ecx);
             ecx = t16;
             edx = (XI_GLOBAL(uint32_t, 0x109a2788u));
         }
@@ -183,13 +181,13 @@ L_10288d32: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
         t17 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
-        t18 = in_ecx;
-        t19 = in_edx;
+        t18 = (*out_ecx);
+        t19 = (*out_edx);
         *out_ebx = arg1;
         *out_ecx = t18;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-        fn_10314d95(XI_CAST(unsigned char *, in_ecx), t19, 0x103b9158u, in_eax, 0u, in_ecx, edi, t19, esi, t19, &pnx_callee_ecx, &pnx_callee_edx);
-        t20 = in_ecx;
+        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t19, 0x103b9158u, in_eax, 0u, (*out_ecx), edi, t19, esi, t19, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t20 = (*out_ecx);
         ecx = t20;
     }
     xi_st32(XI_PTR(unsigned char *, ebp * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (132))), (uint32_t)(esi));
@@ -228,13 +226,13 @@ L_10288d32: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
             t23 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
-            t24 = in_ecx;
-            t25 = in_edx;
+            t24 = (*out_ecx);
+            t25 = (*out_edx);
             *out_ebx = arg1;
             *out_ecx = t24;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-            fn_10314d95(XI_CAST(unsigned char *, in_ecx), t25, 0x103b8850u, in_eax, 0u, in_ecx, edi, t25, esi, t25, &pnx_callee_ecx, &pnx_callee_edx);
-            t26 = in_ecx;
+            fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t25, 0x103b8850u, in_eax, 0u, (*out_ecx), edi, t25, esi, t25, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t26 = (*out_ecx);
             ecx = t26;
             edx = (XI_GLOBAL(uint32_t, 0x109a2788u));
         }

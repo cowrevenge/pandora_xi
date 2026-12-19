@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MapListMenu_close(uint32_t in_eax, uint32_t in_edx);
+void MapListMenu_close(uint32_t in_eax, uint32_t *out_edx);

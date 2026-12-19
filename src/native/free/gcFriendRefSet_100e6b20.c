@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendRefSet_100e6b20.h"
 
-uint32_t gcFriendRefSet(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t gcFriendRefSet(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ L_100e6b35: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e7b20u)(esi, t2);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     if ((int32_t)t3 < 0)
     {
         eax = t3;

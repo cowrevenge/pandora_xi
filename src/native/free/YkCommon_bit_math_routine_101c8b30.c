@@ -15,7 +15,7 @@ uint32_t cf;
     return in_eax & 0xffffff00u;
 L_101c8b3d: ;
     eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = in_ebx;
     esi = arg2;

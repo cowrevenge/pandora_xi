@@ -6,10 +6,10 @@
 #include "FsBufferedLog_setBlockMode_1018ee20.h"
 #include "TargetMenu_MenuForwardItem8_1015dbb0.h"
 
-void CTkFullLog_OnDestroyPrimitive(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkFullLog_OnDestroyPrimitive(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,9 +26,9 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10578158u));
-    t2 = FsBufferedLog_close(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (409668))), t1, t1, &pnx_callee_eax);
-    t3 = machine_edx;
-    t4 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(1u, eax, (XI_GLOBAL(uint32_t, 0x1062193cu)), t3, t3, &pnx_callee_eax), 0u);
+    t2 = FsBufferedLog_close(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (409668))), t1, &pnx_callee_eax);
+    t3 = (*out_edx);
+    t4 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(1u, 0u, t3, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (84), (uint8_t)(0u));
     if (xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (104)) != 1u)
     {
@@ -42,8 +42,8 @@ uint32_t eax;
         *out_edx = edx;
         t5 = (XI_GLOBAL(uint32_t, 0x1062193cu));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t6 = (TargetMenu_MenuForwardItem8(XI_CAST(unsigned char *, 0x10621838u), t5, 1u, &pnx_callee_edx), 0u);
-        t7 = machine_edx;
+        t6 = (TargetMenu_MenuForwardItem8(XI_CAST(unsigned char *, 0x10621838u), t5, 1u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
@@ -51,7 +51,7 @@ uint32_t eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t8 = (FsBufferedLog_setBlockMode(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))) + (409668)), 0u), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     return;
 }

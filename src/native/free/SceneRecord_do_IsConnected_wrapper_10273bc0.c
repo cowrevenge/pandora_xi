@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SceneRecord_do_IsConnected_wrapper_10273bc0.h"
 
-void SceneRecord_do_IsConnected_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SceneRecord_do_IsConnected_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,13 +38,13 @@ uint32_t eax;
             t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
             t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10273c00u)(t1, arg2, in_edi);
-            t4 = in_ecx;
-            t5 = machine_edx;
+            t4 = (*out_ecx);
+            t5 = (*out_edx);
             t6 = eax * 0xd8u + t2 + 0x70u;
             *out_edx = t5;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
             t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10273c00u)(t6, arg2, t1);
-            t8 = machine_edx;
+            t8 = (*out_edx);
             eax = t7;
             edx = t8;
         }

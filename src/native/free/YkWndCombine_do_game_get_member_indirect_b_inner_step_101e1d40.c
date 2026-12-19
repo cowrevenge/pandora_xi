@@ -4,7 +4,7 @@
 #include "YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a_101e1f20.h"
 #include "YkWndCombine_do_game_get_member_indirect_b_inner_step_inner_step_101e1cd0.h"
 
-uint32_t YkWndCombine_do_game_get_member_indirect_b_inner_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YkWndCombine_do_game_get_member_indirect_b_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -22,8 +22,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((uint32_t)(uintptr_t)(self)), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u) goto L_101e1d64;
     eax = t1;
     ecx = t2;
@@ -33,8 +33,8 @@ L_101e1d4c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t4 = (uint32_t)(uintptr_t)((YkWndCombine_do_game_get_member_indirect_b_inner_step_inner_step((uint32_t)(uintptr_t)(self), eax, &pnx_callee_eax), 0u));
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         eax = t4;

@@ -2,4 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
+#include "constants.h"
 uint32_t cow_clock_window_delta(uint32_t cap, uint32_t base, uint32_t value);

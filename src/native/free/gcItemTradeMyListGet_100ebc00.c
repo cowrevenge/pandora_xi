@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcItemTradeMyListGet_100ebc00.h"
 
-uint32_t gcItemTradeMyListGet(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t *out_edx)
+uint32_t gcItemTradeMyListGet(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t machine_eax, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -12,16 +12,16 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100ebc0au: in_eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_100ebc0a;
-    case 0x100ebc0du: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_100ebc0d;
-    case 0x100ebc15u: ecx = in_ecx; edx = in_edx; goto E_100ebc15;
-    case 0x100ebc18u: ecx = in_ecx; edx = in_edx; goto E_100ebc18;
-    case 0x100ebc28u: ecx = in_ecx; edx = in_edx; goto E_100ebc28;
-    case 0x100ebc2bu: ecx = in_ecx; edx = in_edx; goto E_100ebc2b;
-    case 0x100ebc62u: ecx = in_ecx; edx = in_edx; goto E_100ebc62;
-    case 0x100ebc65u: ecx = in_ecx; edx = in_edx; goto E_100ebc65;
-    case 0x100ebc76u: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_100ebc76;
-    case 0x100ebc79u: eax = machine_eax; ecx = in_ecx; edx = in_edx; goto E_100ebc79;
+    case 0x100ebc0au: in_eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_100ebc0a;
+    case 0x100ebc0du: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_100ebc0d;
+    case 0x100ebc15u: ecx = in_ecx; edx = (*out_edx); goto E_100ebc15;
+    case 0x100ebc18u: ecx = in_ecx; edx = (*out_edx); goto E_100ebc18;
+    case 0x100ebc28u: ecx = in_ecx; edx = (*out_edx); goto E_100ebc28;
+    case 0x100ebc2bu: ecx = in_ecx; edx = (*out_edx); goto E_100ebc2b;
+    case 0x100ebc62u: ecx = in_ecx; edx = (*out_edx); goto E_100ebc62;
+    case 0x100ebc65u: ecx = in_ecx; edx = (*out_edx); goto E_100ebc65;
+    case 0x100ebc76u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_100ebc76;
+    case 0x100ebc79u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_100ebc79;
     default: break;
     }
 E_100ebc00:

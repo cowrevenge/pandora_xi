@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ConfigSoftKeyboardMenu_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax);
+void ConfigSoftKeyboardMenu_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx);

@@ -1,9 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102fc66c.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "x3d_D3DXQuaternionExp_102fc66c.h"
+#include "a_cos_1030a5e0.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXQuaternionExp(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void x3d_D3DXQuaternionExp(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -33,7 +34,7 @@ uint32_t ecx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-12)));
     ((uint32_t (*)(void))(uintptr_t)0x1030a5e0u)();
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     { /* movq mm1, mm0 */ pnx_mm[1] = pnx_mm[0]; }
     { /* pand mm0, qword ptr [0x103484b8] */ uint32_t A = 0x103484b8u; pnx_mm[0] = mmx_pand(pnx_mm[0], pnx_ld64(A)); }
     { /* pfcmpge mm0, qword ptr [0x103484c8] */ uint32_t A = 0x103484c8u; pnx_mm[0] = n3d_pfcmpge(pnx_mm[0], pnx_ld64(A)); }

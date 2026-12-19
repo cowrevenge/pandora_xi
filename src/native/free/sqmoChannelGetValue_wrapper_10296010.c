@@ -8,7 +8,7 @@ void sqmoChannelGetValue_wrapper(uint32_t in_esi, uint32_t arg_0x4, uint32_t arg
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d3;
@@ -25,5 +25,5 @@ double d3;
     t5 = arg_0x8;
     arg_0x8 = (uint32_t)(t5);
     *out_edx = t1;
-    sqmoChannelGetValue(0u, XI_CAST(unsigned char *, t5), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t2, t5, t1, in_esi, t1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    sqmoChannelGetValue(0u, XI_CAST(unsigned char *, t5), arg_0x4, arg_0x8, t2, t5, t1, in_esi, t1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 }

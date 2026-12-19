@@ -3,11 +3,9 @@
 #include "atrac3_dec_create_102ca150.h"
 #include "fn_10312eed_10312eed.h"
 
-uint32_t atrac3_dec_create(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t atrac3_dec_create(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,8 +22,8 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312fd6u)(0x30u, in_edi, in_esi);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     if (t1 != 0u)
     {
@@ -41,15 +39,15 @@ L_102ca174: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312fd6u)(0x46e3u, in_edi, in_esi);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)(t4));
     if (t4 != 0u) goto L_102ca1a0;
     eax = t4;
     ecx = t5;
     edx = t6;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (fn_10312eed(XI_CAST(unsigned char *, ecx), esi, in_eax, 0u, 0u, ecx, 0u, edx, esi, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (fn_10312eed(XI_CAST(unsigned char *, ecx), esi, in_eax, 0u, 0u, ecx, 0u, edx, esi, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return 0x80000003u;
 L_102ca1a0: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(esi));

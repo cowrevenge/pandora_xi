@@ -5,11 +5,9 @@
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void CTkSocial_OpenConfirmYesno(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkSocial_OpenConfirmYesno(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -34,20 +32,20 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x101609f9u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_101609f9;
-    case 0x10160a05u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10160a05;
-    case 0x10160a0cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10160a0c;
-    case 0x10160a1au: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10160a1a;
-    case 0x10160a1eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10160a1e;
-    case 0x10160a20u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10160a20;
-    case 0x10160a45u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10160a45;
+    case 0x101609f9u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101609f9;
+    case 0x10160a05u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10160a05;
+    case 0x10160a0cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10160a0c;
+    case 0x10160a1au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10160a1a;
+    case 0x10160a1eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10160a1e;
+    case 0x10160a20u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10160a20;
+    case 0x10160a45u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10160a45;
     default: break;
     }
 E_101609f0:
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)((Acter_NoneOfIdsInTable(eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = (Acter_NoneOfIdsInTable((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -59,8 +57,8 @@ E_101609f9:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t4 = KmItem_fn_100fc160();
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         if ((t4 & 0x80000u) == 0u)
         {
             eax = t4;
@@ -72,13 +70,13 @@ E_10160a0c:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
             t7 = KmItem_fn_100fc160();
-            t8 = in_ecx;
-            t9 = machine_edx;
+            t8 = (*out_ecx);
+            t9 = (*out_edx);
             *out_ecx = t8;
             *out_edx = t9;
             t10 = KmItem_fn_100fc160();
-            t11 = in_ecx;
-            t12 = machine_edx;
+            t11 = (*out_ecx);
+            t12 = (*out_edx);
             if ((int8_t)(t10 >> 8u) < 0)
             {
                 eax = t10;
@@ -109,8 +107,8 @@ E_10160a20:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, loc_4);
-        t14 = machine_edx;
-        menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101608d0u, 0u, t13, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+        t14 = (*out_edx);
+        menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101608d0u, 0u, t13, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     }
 E_10160a45:
     return;

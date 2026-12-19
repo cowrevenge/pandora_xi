@@ -4,7 +4,7 @@
 #include "CBaseFilter_ctor_10261230.h"
 #include "FitFont_CreateEvent_10265b90.h"
 
-uint32_t CBaseRenderer_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseRenderer_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -50,22 +50,22 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-32)));
-    t2 = (uint32_t)(uintptr_t)((CBaseFilter_ctor((uint32_t)(uintptr_t)(self), arg2, arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), XI_CAST(uint32_t *, arg1), arg2, &pnx_callee_eax), 0u));
-    t3 = in_edx;
+    t2 = (uint32_t)(uintptr_t)((CBaseFilter_ctor((uint32_t)(uintptr_t)(self), arg2, arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), XI_CAST(uint32_t *, arg1), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     xi_st32(self + (80), (uint32_t)(0u));
     t4 = (uint32_t)(uintptr_t)(FitFont_CreateEvent((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), 0u, 0u, &pnx_callee_eax, &pnx_callee_esi));
-    t5 = in_edx;
+    t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(1u));
     t6 = (uint32_t)(uintptr_t)(FitFont_CreateEvent((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), 1u, 0u, &pnx_callee_eax, &pnx_callee_esi));
-    t7 = in_edx;
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(2u));
     t8 = (uint32_t)(uintptr_t)(FitFont_CreateEvent((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), 1u, 0u, &pnx_callee_eax, &pnx_callee_esi));
-    t9 = in_ecx;
-    t10 = in_edx;
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu));
     t11 = (XI_GLOBAL(uint32_t, 0x10329184u));
     xi_st32(self + (96), (uint32_t)(0u));
@@ -77,13 +77,13 @@ uint32_t t1;
     xi_st32(self + (120), (uint32_t)(0u));
     *out_edx = t10;
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t11))(t9, (uint32_t)(uintptr_t)(self + 0x7cu));
-    t12 = in_ecx;
-    t13 = in_edx;
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x94u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x94u);
     *out_edx = t13;
     t14 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t11))(t12, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x94u)));
-    t15 = in_edx;
+    t15 = (*out_edx);
     xi_st32(self + (172), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u));
     xi_st32(self + (176), (uint32_t)(1u));
@@ -92,7 +92,7 @@ uint32_t t1;
     xi_st32(self + (188), (uint32_t)(0u));
     xi_st32(self + (192), (uint32_t)(0u));
     t16 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t11))((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u)));
-    t17 = in_ecx;
+    t17 = (*out_ecx);
     t18 = xi_ld32(self + (92));
     xi_st32(self + (0), (uint32_t)(0x10340478u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t18));

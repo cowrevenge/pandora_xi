@@ -3,7 +3,7 @@
 #include "fn_1006b500_1006b500.h"
 #include "fn_1006b630_1006b630.h"
 
-void fn_1006b500(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void fn_1006b500(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +30,7 @@ L_1006b50c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t2 = (uint32_t)(uintptr_t)((fn_1006b630((uint32_t)(uintptr_t)(self)), 0u));
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     return;
 }

@@ -4,7 +4,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "XiSkeletonActor_fn_100d7090_100d7090.h"
 
-void XiSkeletonActor_fn_100d7050(struct XiSkeletonActor *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiSkeletonActor_fn_100d7050(struct XiSkeletonActor *self, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,7 +24,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (XiSkeletonActor_fn_100d7090(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;

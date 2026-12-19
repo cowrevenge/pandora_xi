@@ -6,7 +6,7 @@
 #include "gcFriendRegist_100e69f0.h"
 #include "gcFriendSearchPolIdHn_100e6c70.h"
 
-void IgnoreYNCallBack1(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void IgnoreYNCallBack1(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -16,15 +16,15 @@ void IgnoreYNCallBack1(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    iVar2 = gcFriendSearchPolIdHn(XI_CAST(unsigned char *, in_ecx), xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), xi_ld8(XI_PTR(unsigned char *, param_1) + (60)), in_eax, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar2 = gcFriendSearchPolIdHn(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), xi_ld8(XI_PTR(unsigned char *, param_1) + (60)), in_eax, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar2 == 0) {
-        cVar1 = gcFriendRegist(1, 0, xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), xi_ld8(XI_PTR(unsigned char *, param_1) + (60)), param_1 + 4u * (uint32_t)(4), in_ecx, in_edx);
+        cVar1 = gcFriendRegist(1, 0, xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), xi_ld8(XI_PTR(unsigned char *, param_1) + (60)), param_1 + 4u * (uint32_t)(4), 0u, &pnx_callee_ecx, &pnx_callee_edx);
       }
       else {
-        cVar1 = gcFriendReRegist(XI_CAST(unsigned char *, in_ecx), 1, 0, iVar2, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar1 = gcFriendReRegist(XI_CAST(unsigned char *, (*out_ecx)), 1, 0, iVar2, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if (cVar1 != '\0') {
-        CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, in_ecx), in_edx, in_eax, 24u, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, in_edx, 24u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (*out_ecx)), (*out_edx), in_eax, 24u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (*out_edx), 24u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

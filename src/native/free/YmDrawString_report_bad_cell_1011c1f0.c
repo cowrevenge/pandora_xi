@@ -3,7 +3,7 @@
 #include "YmDrawString_report_bad_cell_1011c1f0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 
-void YmDrawString_report_bad_cell(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmDrawString_report_bad_cell(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -46,8 +46,8 @@ uint32_t ecx;
     t4 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
     t5 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (200))))(t4, t3, 0xabu, 1u);
-    t6 = in_ecx;
-    t7 = in_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if (arg2 == 0u)
     {
         ecx = t6;
@@ -91,7 +91,7 @@ L_1011c5b6: ;
     t21 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t20) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, t20) + (0)), t20, 0xabu, 1u);
-    t23 = in_edx;
+    t23 = (*out_edx);
     *out_edx = t23;
     return;
 L_1011c2bd: ;

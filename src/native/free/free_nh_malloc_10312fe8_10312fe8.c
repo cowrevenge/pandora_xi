@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10312fe8.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_nh_malloc_10312fe8_10312fe8.h"
+#include "free_callnewh_1031d1ae_1031d1ae.h"
+#include "free_heap_alloc_10313014_10313014.h"
 
-uint32_t free_nh_malloc_10312fe8(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_nh_malloc_10312fe8(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,13 +27,13 @@ uint32_t eax;
         goto L_10313011;
     }
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
 L_10312fef: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10313014u)(arg1);
-    t2 = machine_edx;
+    t1 = (free_heap_alloc_10313014(XI_CAST(unsigned char *, ecx), arg1, 0u, 0u, edx, 0u, 0u, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -37,8 +44,8 @@ L_10312fef: ;
     edx = t2;
     if (arg2 == eax) goto L_10313013;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031d1aeu)(arg1);
-    t4 = machine_edx;
+    t3 = (free_callnewh_1031d1ae(arg1, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (*out_edx);
     if (t3 != 0u)
     {
         eax = t3;

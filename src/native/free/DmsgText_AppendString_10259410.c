@@ -5,11 +5,9 @@
 #include "DmsgText_IsEmpty_10259150.h"
 #include "TextInputFiles_AssignCStr_1018d2d0.h"
 
-void DmsgText_AppendString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+void DmsgText_AppendString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +30,7 @@ unsigned af;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311bfbu)(0x18u, in_edi, in_esi);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = 0u;
@@ -45,7 +43,7 @@ unsigned af;
         xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(1u));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033ceacu));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        TextInputFiles_AssignCStr(XI_CAST(unsigned char *, edi + 0xcu), arg1, 0u, eax, edi + 0xcu, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
+        TextInputFiles_AssignCStr(XI_CAST(unsigned char *, edi + 0xcu), arg1, 0u, eax, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033cebcu));
         eax = edi;
     }
@@ -65,12 +63,12 @@ unsigned af;
     }
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (DmsgText_Append((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, &pnx_callee_edx), 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    (DmsgText_Append((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     *out_edx = t4;
     (DmsgText_IsEmpty(XI_CAST(uint32_t *, t3), &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     return;
 }

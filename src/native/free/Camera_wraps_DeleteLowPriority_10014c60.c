@@ -3,7 +3,7 @@
 #include "Camera_wraps_DeleteLowPriority_10014c60.h"
 #include "YmMcb_DeleteLowPriority_10029390.h"
 
-void Camera_wraps_DeleteLowPriority(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void Camera_wraps_DeleteLowPriority(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,7 +23,7 @@ L_10014c6f: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
         t1 = (YmMcb_DeleteLowPriority(esi, eax, 0u, edx, esi), 0u);
-        t2 = machine_edx;
+        t2 = (*out_edx);
         if ((int32_t)(esi + 8u) < (int32_t)0x10350210u)
         {
             eax = t1;

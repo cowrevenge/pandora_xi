@@ -4,7 +4,7 @@
 #include "CTkObject_dtor_10126330.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndGuildMain_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndGuildMain_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -56,9 +56,9 @@ uint32_t eax;
             eax = t1;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t2 = operator_delete(eax, machine_eax);
-            t3 = in_ecx;
-            t4 = machine_edx;
+            t2 = operator_delete(eax, (*out_eax));
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
             eax = t2;
             ecx = t3;
@@ -66,9 +66,9 @@ uint32_t eax;
         }
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t5 = operator_delete(esi, machine_eax);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t5 = operator_delete(esi, (*out_eax));
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106636b0u) = (uint32_t)(0u);
 ;
         eax = t5;
@@ -89,9 +89,9 @@ uint32_t eax;
             eax = t8;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t9 = operator_delete(eax, machine_eax);
-            t10 = in_ecx;
-            t11 = machine_edx;
+            t9 = operator_delete(eax, (*out_eax));
+            t10 = (*out_ecx);
+            t11 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
             eax = t9;
             ecx = t10;
@@ -99,9 +99,9 @@ uint32_t eax;
         }
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t12 = operator_delete(esi, machine_eax);
-        t13 = in_ecx;
-        t14 = machine_edx;
+        t12 = operator_delete(esi, (*out_eax));
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106636b4u) = (uint32_t)(0u);
 ;
         eax = t12;
@@ -122,9 +122,9 @@ uint32_t eax;
             eax = t15;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t16 = operator_delete(eax, machine_eax);
-            t17 = in_ecx;
-            t18 = machine_edx;
+            t16 = operator_delete(eax, (*out_eax));
+            t17 = (*out_ecx);
+            t18 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
             eax = t16;
             ecx = t17;
@@ -132,8 +132,8 @@ uint32_t eax;
         }
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t19 = operator_delete(esi, machine_eax);
-        t20 = machine_edx;
+        t19 = operator_delete(esi, (*out_eax));
+        t20 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106636b8u) = (uint32_t)(0u);
 ;
         eax = t19;

@@ -4,6 +4,6 @@
 
 uint32_t menu_statpup_OnDrawCalc_read_members_helper(uint32_t index)
 {
-return (uint32_t)xi_ld8(XI_PTR(unsigned char *, index + 0x10385530u));
+return (uint32_t)(uintptr_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, index + 0x10385530u)));
     return 0u;
 }

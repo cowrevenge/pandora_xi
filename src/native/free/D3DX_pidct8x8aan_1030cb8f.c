@@ -66,7 +66,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     eax = arg2;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = in_ebx;
     loc_30 = arg1;

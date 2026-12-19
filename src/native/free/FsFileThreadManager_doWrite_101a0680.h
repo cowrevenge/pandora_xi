@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t FsFileThreadManager_doWrite(unsigned char *self, uint32_t arg68, uint32_t arg69, uint32_t arg70, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+uint32_t FsFileThreadManager_doWrite(unsigned char *self, uint32_t arg68, uint32_t arg69, uint32_t arg70, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

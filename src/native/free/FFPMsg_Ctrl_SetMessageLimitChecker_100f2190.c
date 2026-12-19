@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFPMsg_Ctrl_SetMessageLimitChecker_100f2190.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "FFMsg_MsgOperation_InitCheckMessageLimitOperation_100f33d0.h"
 #include "FFMsg_MsgOperation_ctor_100f29e0.h"
 
-uint32_t FFPMsg_Ctrl_SetMessageLimitChecker(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FFPMsg_Ctrl_SetMessageLimitChecker(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -48,8 +48,8 @@ L_100f21b5: ;
     if (xi_ld16(self + (24)) >= 0x1eu) goto L_100f2237;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t4 = Allocator_Generic(0x1060u, machine_eax, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = Allocator_Generic(0x1060u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -61,8 +61,8 @@ L_100f21b5: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
     t6 = (FFMsg_MsgOperation_ctor(XI_CAST(uint32_t *, eax)), 0u);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     if (t6 == 0u)
     {
         eax = t6;
@@ -80,7 +80,7 @@ L_100f21b5: ;
     t9 = (ecx & 0xffff0000u) | xi_ld16(self + (8));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f33d0u)((uint32_t)(uintptr_t)(self), t9, ebp));
+    t10 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitCheckMessageLimitOperation(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), t9, ebp, eax, edi, 0u));
     if (t10 != 0u)
     {
         eax = t10;
@@ -109,8 +109,8 @@ L_100f2216: ;
     *out_eax = t1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f33d0u)((uint32_t)(uintptr_t)(self), t1, ebp));
-    t3 = machine_edx;
+    t2 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitCheckMessageLimitOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t1, ebp, eax, edi, 0u));
+    t3 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;

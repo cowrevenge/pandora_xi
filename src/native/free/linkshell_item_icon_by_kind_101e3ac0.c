@@ -19,13 +19,13 @@ uint32_t t1;
     }
     return 0;
 L_101e3ad5: ;
-    return (XI_GLOBAL(uint32_t, 0x10666e2cu));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10666e2cu)));
 L_101e3adb: ;
-    return (XI_GLOBAL(uint32_t, 0x10666e40u));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10666e40u)));
 L_101e3ae1: ;
-    return (XI_GLOBAL(uint32_t, 0x10666e44u));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10666e44u)));
 L_101e3ae7: ;
-    return (XI_GLOBAL(uint32_t, 0x10666e48u));
+return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10666e48u)));
 L_101e3aed: ;
     return 0u;
     return 0u;

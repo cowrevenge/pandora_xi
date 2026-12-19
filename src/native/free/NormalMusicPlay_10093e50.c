@@ -12,10 +12,9 @@
 #include "ntGameHourGet_10103b10.h"
 #include "ntGameTimeGet_101039e0.h"
 
-void NormalMusicPlay(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void NormalMusicPlay(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -71,19 +70,19 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
     t1 = menu_fulllog_fn_101cc4f0();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
     t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (368));
     t5 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
-    t8 = ntGameHourGet(t5, &pnx_callee_edx);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = ntGameHourGet(t5, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x10482f44u)) == 0u)
     {
         eax = (t8 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10482f44u));
@@ -146,7 +145,7 @@ L_10094018: ;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10037350u)(loc_2c, loc_28, loc_24, loc_20, 0x3cu, loc_18, in_ebp);
-        t35 = in_ecx;
+        t35 = (*out_ecx);
         t36 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
         XI_GLOBAL(uint8_t, 0x10482f1fu) = (uint8_t)((uint8_t)ebx);
 ;
@@ -159,9 +158,9 @@ L_10093e95: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = XiAtelBuff_is_dead_status(XI_CAST(unsigned char *, esi), edx, edx, &pnx_callee_edx);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t11 = XiAtelBuff_is_dead_status(XI_CAST(unsigned char *, esi), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         eax = t11;
@@ -177,8 +176,8 @@ L_10093eaa: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t14 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, esi), 0xffu);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if ((uint8_t)t14 != 0u)
     {
         eax = t14;
@@ -192,8 +191,8 @@ L_10093eaa: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t17 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, esi), 0xffu);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     if ((uint8_t)t17 == 0u)
     {
         eax = t17;
@@ -229,9 +228,9 @@ L_10093ef9: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t20 = (KaMenuBuff_fn_10193890(0u, eax, ecx, edx), 0u);
-    t21 = in_ecx;
-    t22 = machine_edx;
+    t20 = (KaMenuBuff_fn_10193890(0u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (*out_ecx);
+    t22 = (*out_edx);
     if ((uint8_t)t20 == 0u)
     {
         eax = t20;
@@ -264,9 +263,9 @@ L_10093f3c: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t23 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 0u, &pnx_callee_edx);
-    t24 = in_ecx;
-    t25 = machine_edx;
+    t23 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t24 = (*out_ecx);
+    t25 = (*out_edx);
     if (t23 == 0u)
     {
         eax = t23;
@@ -283,9 +282,9 @@ L_10093f4b: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t26 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t27 = in_ecx;
-    t28 = machine_edx;
+    t26 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t27 = (*out_ecx);
+    t28 = (*out_edx);
     if (t26 != 0u)
     {
         eax = t26;
@@ -322,8 +321,8 @@ L_10093feb: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
         (LobbyThread_SendCmd11(0xffffffffu, eax, ebx, ecx, edi, edx, esi), 0u);
-        t31 = in_ecx;
-        t32 = machine_edx;
+        t31 = (*out_ecx);
+        t32 = (*out_edx);
         ecx = t31;
         edx = t32;
     }

@@ -5,7 +5,7 @@
 #include "getKeyboardDirHMap_shared_step_b_10121530.h"
 #include "getKeyboardDirHMap_shared_step_c_10121200.h"
 
-void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_e(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_e(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,10 +16,10 @@ void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_e(uint32_t param_1, 
       if (cVar1 == '\0') {
         cVar1 = (getKeyboardDirHMap_shared_step_b(4u, &pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
-          *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
         }
       }
       cVar1 = (getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_d_shared_step(param_1, &pnx_callee_eax), 0u);
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(cVar1 != '\0') & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(cVar1 != '\0') & 0xffu)); return;
 /* COW_LIFTED END */
 }

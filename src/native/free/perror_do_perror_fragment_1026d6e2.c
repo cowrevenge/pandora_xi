@@ -3,7 +3,7 @@
 #include "perror_do_perror_fragment_1026d6e2.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_do_perror_fragment(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void perror_do_perror_fragment(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,11 +24,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1026d6efu: ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026d6ef;
-    case 0x1026d70du: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1026d70d;
-    case 0x1026d71bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1026d71b;
-    case 0x1026d720u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026d720;
-    case 0x1026d722u: eax = in_eax; ecx = in_ecx; edx = machine_edx; loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1026d722;
+    case 0x1026d6efu: ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026d6ef;
+    case 0x1026d70du: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026d70d;
+    case 0x1026d71bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026d71b;
+    case 0x1026d720u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026d720;
+    case 0x1026d722u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1026d722;
     default: break;
     }
 E_1026d6e2:
@@ -53,8 +53,8 @@ E_1026d6ef:
         *out_edx = t1;
         xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
         t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329424u)))(t1);   /* ws2_32.dll!WSASetEvent */
-        t3 = in_ecx;
-        t4 = machine_edx;
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
         *out_cf = 0u;
         *out_pf = PARITY(0u);
         *out_af = 0u;
@@ -64,8 +64,8 @@ E_1026d6ef:
         *out_ecx = t3;
         *out_edx = t4;
         t5 = (perror_fragment(0u), 0u);
-        t6 = in_ecx;
-        t7 = machine_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         if (t5 != 1u)
         {
             eax = t5;

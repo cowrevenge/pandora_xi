@@ -4,7 +4,7 @@
 #include "GNString_EncodeInto_10109f10.h"
 #include "GNString__copyData_101092c0.h"
 
-void GNString_Encode(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
+void GNString_Encode(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -20,8 +20,8 @@ void GNString_Encode(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
       else {
         uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (4))) + (4));
       }
-      GNString__copyData(XI_CAST(unsigned char *, param_2), uVar1, 0u, in_eax, 0u, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      GNString_EncodeInto(0u, XI_CAST(unsigned char *, 0u), param_2, param_3, in_edx, in_esi, in_edx, in_esi, param_3, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+      GNString__copyData(XI_CAST(unsigned char *, param_2), uVar1, 0u, in_eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      GNString_EncodeInto(0u, XI_CAST(unsigned char *, 0u), param_2, param_3, in_esi, param_3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

@@ -3,7 +3,7 @@
 #include "CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a_1008a970.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t cf;
     uint32_t eax;
@@ -18,8 +18,8 @@ uint32_t cf;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = menu_fulllog_fn_101cc4f0();
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;

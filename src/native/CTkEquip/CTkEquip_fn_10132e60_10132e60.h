@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkEquip_fn_10132e60(struct CTkEquip *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx);
+void CTkEquip_fn_10132e60(struct CTkEquip *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx);

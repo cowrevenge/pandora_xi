@@ -3,7 +3,7 @@
 #include "Drawable_wraps_SetInverseFactor_102833e0.h"
 #include "SqgxContext_SetInverseFactor_10283f40.h"
 
-void Drawable_wraps_SetInverseFactor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ecx, uint32_t in_edx)
+void Drawable_wraps_SetInverseFactor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -12,7 +12,7 @@ void Drawable_wraps_SetInverseFactor(uint32_t param_1, uint32_t param_2, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1908), (uint32_t)(param_3));
-      (SqgxContext_SetInverseFactor(in_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+      (SqgxContext_SetInverseFactor((*out_edx), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
       XI_GLOBAL(uint32_t, 0x109a2720u) = (uint32_t)(1);
 ;
       return;

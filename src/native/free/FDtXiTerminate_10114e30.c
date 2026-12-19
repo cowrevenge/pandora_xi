@@ -2,15 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXiTerminate_10114e30.h"
 #include "FDtXiTerminate_free_data_set_1010f910.h"
+#include "FDtXi_FDtXi_free_global_buffers_10114070.h"
+#include "debug_hex_dump_10108150.h"
+#include "operator_delete_10311bf0.h"
 
-void FDtXiTerminate(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FDtXiTerminate(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -35,7 +35,7 @@ uint32_t eax;
     uint32_t t9;
     if ((XI_GLOBAL(uint32_t, 0x104e1b6cu)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -43,14 +43,14 @@ uint32_t eax;
         esi = (XI_GLOBAL(uint32_t, 0x104e1b6cu));
         *out_eax = in_eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x10114070u)();
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = (FDtXi_FDtXi_free_global_buffers(XI_CAST(struct FDtXi *, esi), 0u, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         *out_ecx = t2;
         *out_edx = t3;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(esi);
-        t4 = in_ecx;
-        t5 = machine_edx;
+        operator_delete(esi, eax);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }
@@ -69,8 +69,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
-        t7 = machine_edx;
+        t6 = operator_delete(eax, eax);
+        t7 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x104e1b68u) = (uint32_t)(0u);
 ;
         eax = t6;
@@ -88,8 +88,8 @@ uint32_t eax;
         t8 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
         t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (0))))(ecx, 1u);
-        t10 = in_ecx;
-        t11 = machine_edx;
+        t10 = (*out_ecx);
+        t11 = (*out_edx);
         eax = t9;
         ecx = t10;
         edx = t11;
@@ -99,10 +99,10 @@ uint32_t eax;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = (FDtXiTerminate_free_data_set(0u, machine_eax, 0u, 0u, in_ecx, 0u, edx, esi, 0u, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t12 = (FDtXiTerminate_free_data_set(0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     *out_edx = t14;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10108150u)(t12, t13, t14); return;
+    debug_hex_dump(0u, XI_CAST(unsigned char *, t13), in_ebp, in_ebx, in_edi, t14, esi, in_ebp, in_ebx, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

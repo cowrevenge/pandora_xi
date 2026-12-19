@@ -3,10 +3,9 @@
 #include "PolErrMsgLoop_1007b0a0.h"
 #include "send_0x02C_itemsearch_100ec350.h"
 
-uint32_t PolErrMsgLoop(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t PolErrMsgLoop(uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,8 +39,8 @@ L_1007b0d4: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = send_0x02C_itemsearch(eax, ecx, 0x1007b0f0u, 0u, ecx, edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = in_edx;
+    t1 = send_0x02C_itemsearch(eax, ecx, 0x1007b0f0u, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = arg3;

@@ -3,10 +3,9 @@
 #include "CTkDbAccount_OnDestroyPrimitive_1012d7f0.h"
 #include "XiTextInputContext_getString_101c5e50.h"
 
-void CTkDbAccount_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkDbAccount_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,8 +46,8 @@ uint32_t eax;
     t1 = xi_ld32(self + (312));
     xi_st8(self + (20), (uint8_t)(1u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t3 = in_ecx;
+    t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, in_eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_ecx);
     eax = t2;
     ecx = t3;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16u);
@@ -66,8 +65,8 @@ L_1012d809: ;
     edx = edx + 1u;
     t5 = xi_ld32(self + (316));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = XiTextInputContext_getString(XI_CAST(unsigned char *, t5), 0u, 0u, eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t7 = in_ecx;
+    t6 = XiTextInputContext_getString(XI_CAST(unsigned char *, t5), 0u, 0u, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
     eax = t6;
     ecx = t7;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x36u);
@@ -85,8 +84,8 @@ L_1012d822: ;
     edx = edx + 1u;
     t9 = xi_ld32(self + (320));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, t9), 0u, 0u, eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t11 = in_ecx;
+    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, t9), 0u, 0u, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_ecx);
     eax = t10;
     ecx = t11;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x56u);
@@ -104,8 +103,8 @@ L_1012d83b: ;
     edx = edx + 1u;
     t13 = xi_ld32(self + (324));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = XiTextInputContext_getString(XI_CAST(unsigned char *, t13), 0u, 0u, eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t15 = in_ecx;
+    t14 = XiTextInputContext_getString(XI_CAST(unsigned char *, t13), 0u, 0u, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_ecx);
     eax = t14;
     ecx = t15;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x76u);
@@ -129,7 +128,7 @@ L_1012d854: ;
         t17 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (12))))(ecx, 1u);
-        t19 = in_edx;
+        t19 = (*out_edx);
         eax = t18;
         edx = t19;
     }
@@ -143,7 +142,7 @@ L_1012d854: ;
         t21 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (12))))(ecx, 1u);
-        t23 = in_edx;
+        t23 = (*out_edx);
         eax = t22;
         edx = t23;
     }
@@ -157,7 +156,7 @@ L_1012d854: ;
         t25 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (12))))(ecx, 1u);
-        t27 = in_edx;
+        t27 = (*out_edx);
         eax = t26;
         edx = t27;
     }
@@ -171,7 +170,7 @@ L_1012d854: ;
         t29 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t29) + (12))))(ecx, 1u);
-        t31 = in_edx;
+        t31 = (*out_edx);
         eax = t30;
         edx = t31;
     }

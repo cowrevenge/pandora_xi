@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t fs_free_owned_pointer_thunk_on_static_object_l(uint32_t ecx, uint32_t edx, uint32_t in_edx);
+uint32_t fs_free_owned_pointer_thunk_on_static_object_l(uint32_t ecx, uint32_t edx, uint32_t *out_edx);

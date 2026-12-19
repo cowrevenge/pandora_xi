@@ -4,7 +4,7 @@
 #include "MathVector_ReturnThis_10027990.h"
 #include "matrix44_set_identity_100279b0.h"
 
-uint32_t App_Constructor(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t App_Constructor(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -24,34 +24,34 @@ uint32_t t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x54u), &pnx_callee_eax), 0u);
-    t1 = machine_edx;
+    t1 = (*out_edx);
     *out_edx = t1;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x94u), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0xd4u), &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     *out_edx = t3;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x114u), &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edx = t4;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x154u), &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    t5 = (*out_edx);
     *out_edx = t5;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x194u), &pnx_callee_eax), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     *out_edx = t6;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x1d4u), &pnx_callee_eax), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     *out_edx = t7;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x214u), &pnx_callee_eax), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     *out_edx = t8;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x254u), &pnx_callee_eax), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     *out_edx = t9;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(self + 0x294u), &pnx_callee_eax), 0u);
-    t10 = machine_edx;
+    t10 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x10329c14u));
     xi_st8(self + (11), (uint8_t)(1u));
     xi_st16(self + (4), (uint16_t)(0u));

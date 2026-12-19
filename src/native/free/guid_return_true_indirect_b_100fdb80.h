@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void guid_return_true_indirect_b(uint32_t in_eax, uint32_t *out_eax);
+void guid_return_true_indirect_b(uint32_t *out_eax);

@@ -3,11 +3,10 @@
 #include "sqinShapeValidate_102aed10.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t sqinShapeValidate(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t sqinShapeValidate(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -15,14 +14,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102aed1au: eax = in_eax; edx = machine_edx; goto E_102aed1a;
+    case 0x102aed1au: eax = in_eax; edx = (*out_edx); goto E_102aed1a;
     default: break;
     }
 E_102aed10:
     *out_edx = in_edx;
 
-    t1 = sq_debug_printf(0x103bf264u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = sq_debug_printf(0x103bf264u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_102aed1a:

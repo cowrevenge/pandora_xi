@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f01e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_CAMP_step_gcItemMaxSpaceGet_101f01e0.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
 
-uint32_t cmdf_COM_CAMP_step_gcItemMaxSpaceGet(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t *out_ecx)
+uint32_t cmdf_COM_CAMP_step_gcItemMaxSpaceGet(uint32_t arg1, uint32_t arg2, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,8 +21,8 @@ uint32_t eax;
     if ((int32_t)arg1 >= 18) goto L_101f0234;
     *out_ecx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(arg1);
-    t2 = in_ecx;
+    t1 = gcItemMaxSpaceGet(arg1, (uint32_t *)(uintptr_t)(out_ecx));
+    t2 = (*out_ecx);
     if ((uint8_t)t1 <= 1u) goto L_101f0234;
     eax = t1;
     ecx = (t2 & 0xffffff00u) | 1u;

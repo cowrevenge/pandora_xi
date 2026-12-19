@@ -48,7 +48,7 @@ unsigned af;
 L_101ca674: ;
     *out_eax = arg4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, ebp + esi), arg2, ebp + esi, arg4, edi, 0u, esi, 0u, arg2, ebp + esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t3 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, ebp + esi), arg2, ebp + esi, arg4, 0u, esi, arg2, ebp + esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(t3));
     if (ebx == arg1) goto L_101ca6ac;
     eax = t3;

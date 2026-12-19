@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AddShadowCache_1000c030.h"
 
-void AddShadowCache(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void AddShadowCache(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
@@ -12,7 +12,7 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x1000c04bu: eax = in_eax; edx = in_edx; goto E_1000c04b;
+    case 0x1000c04bu: eax = (*out_eax); edx = (*out_edx); goto E_1000c04b;
     default: break;
     }
 E_1000c030:
@@ -20,7 +20,7 @@ E_1000c030:
     *out_eax = t1;
     *out_edx = arg1;
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0))) + (252))))((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0))), t1, arg1, arg2, arg3);
-    t3 = in_edx;
+    t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_1000c04b:

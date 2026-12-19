@@ -8,6 +8,7 @@ uint32_t YmScheduler_fn_1011dfa0(struct YmScheduler *self, uint32_t eax, uint32_
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -17,7 +18,7 @@ uint32_t YmScheduler_fn_1011dfa0(struct YmScheduler *self, uint32_t eax, uint32_
 const unsigned char *buf = pnx_sp0 + (-4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
 
-    (menu_shape_sheet_remove(0u, XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(uintptr_t)(buf), in_eax, in_ebp, in_ebx, 0x104e1bf8u, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (menu_shape_sheet_remove(0u, XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(uintptr_t)(buf), in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /* pop ecx after the call does not affect eax/edx; leave them as the callee left them. */
     return in_eax;

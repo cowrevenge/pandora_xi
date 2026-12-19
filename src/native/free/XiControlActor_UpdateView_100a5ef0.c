@@ -8,11 +8,9 @@
 #include "YmSePlayOpenMainWindow_10037ef0.h"
 #include "config_get_value_10193850.h"
 
-void XiControlActor_UpdateView(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiControlActor_UpdateView(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -89,8 +87,8 @@ uint32_t eax;
 L_100a5f2b: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = CTkInputCtrl_fn_10123a70(0x3fu, 0x1cu, 1u, ecx, machine_edx, machine_edx, 0x1cu, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = CTkInputCtrl_fn_10123a70(0x3fu, 0x1cu, 1u, ecx, (*out_edx), (*out_edx), 0x1cu, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t2;
@@ -111,15 +109,15 @@ L_100a5f2b: ;
         }
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (XiControlActor_SetAutoRunning(loc_c, machine_edx, loc_c, &pnx_callee_edx), 0u);
-        t3 = machine_edx;
+        (XiControlActor_SetAutoRunning(loc_c, (*out_edx), loc_c, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (*out_edx);
         edx = t3;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t4 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 - 2u > 0x51u)
     {
         eax = t4 - 2u;
@@ -141,18 +139,18 @@ L_100a5f73: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = (XiControlActor_SetAutoRunning(0u, machine_edx, 0u, &pnx_callee_edx), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = (XiControlActor_SetAutoRunning(0u, (*out_edx), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     eax = t8;
     ecx = t9;
     edx = t10;
 L_100a5f7c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = CTkInputCtrl_fn_10123a70(0x3fu, 0x10u, 1u, ecx, machine_edx, machine_edx, 0x10u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t11 = CTkInputCtrl_fn_10123a70(0x3fu, 0x10u, 1u, ecx, (*out_edx), (*out_edx), 0x10u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if ((uint8_t)t11 == 0u)
     {
         edx = t13;
@@ -168,8 +166,8 @@ L_100a5f7c: ;
         t15 = (XI_GLOBAL(uint8_t, 0x10487f80u));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     t16 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a8cc0u)(t14, in_esi, (uint32_t)(uintptr_t)(self)));
-        t17 = in_ecx;
-        t18 = machine_edx;
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         if ((XI_GLOBAL(uint8_t, 0x10487f80u)) != 0u)
         {
             eax = (t16 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487f80u));
@@ -180,8 +178,8 @@ L_100a5f7c: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
             t27 = (YmDB_SetProjection(0x438c0000u, eax, ecx, edx), 0u);
-            t28 = in_ecx;
-            t29 = machine_edx;
+            t28 = (*out_ecx);
+            t29 = (*out_edx);
             eax = t27;
             ecx = t28;
             edx = t29;
@@ -195,18 +193,18 @@ L_100a5f7c: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t19 = (config_get_value(0x49u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-            t20 = in_ecx;
-            t21 = machine_edx;
+            t19 = (config_get_value(0x49u, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+            t20 = (*out_ecx);
+            t21 = (*out_edx);
             *out_edx = t21;
             (YmDB_SetProjection(cow_f2bits((double)(float)(double)(int32_t)t19), eax, ecx, edx), 0u);
-            t22 = machine_edx;
+            t22 = (*out_edx);
             *out_eax = xi_ld32(self + (0));
             *out_edx = t22;
             t23 = xi_ld32(self + (0));
     t24 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (836))))((uint32_t)(uintptr_t)(self), 0u));
-            t25 = in_ecx;
-            t26 = machine_edx;
+            t25 = (*out_ecx);
+            t26 = (*out_edx);
             eax = t24;
             ecx = t25;
             edx = t26;
@@ -214,15 +212,15 @@ L_100a5f7c: ;
         }
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (YmSePlayOpenMainWindow(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-        t30 = machine_edx;
+        (YmSePlayOpenMainWindow(XI_CAST(unsigned char *, ecx), edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t30 = (*out_edx);
         edx = t30;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t31 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t32 = in_ecx;
-    t33 = machine_edx;
+    t32 = (*out_ecx);
+    t33 = (*out_edx);
     if (t31 == 2u)
     {
         ecx = t32;
@@ -233,8 +231,8 @@ L_100a5f7c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t34 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
-    t35 = in_ecx;
-    t36 = machine_edx;
+    t35 = (*out_ecx);
+    t36 = (*out_edx);
     if (t34 != 3u) goto L_100a6009;
     ecx = t35;
     edx = t36;

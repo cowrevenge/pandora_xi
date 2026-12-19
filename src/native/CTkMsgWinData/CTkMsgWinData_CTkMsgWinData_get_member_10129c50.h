@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkMsgWinData_CTkMsgWinData_get_member(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void CTkMsgWinData_CTkMsgWinData_get_member(uint32_t *param_1, uint32_t *out_eax);

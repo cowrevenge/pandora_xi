@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_do_GetRowInfo_shared_step_101c5b90.h"
 
-uint32_t DmsgText_do_GetRowInfo_shared_step(unsigned char *self, uint32_t index, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t DmsgText_do_GetRowInfo_shared_step(unsigned char *self, uint32_t index, uint32_t ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* The original never writes edx, so leave it unchanged. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     if ((int32_t)index < 0)
     {

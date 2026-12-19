@@ -5,14 +5,12 @@
 #include "CBaseRenderer_ResetEndOfStreamTimer_1025f590.h"
 #include "CBaseRenderer_SetRepaintStatus_1025f6d0.h"
 
-uint32_t CBaseRenderer_Pause(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseRenderer_Pause(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -80,7 +78,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-28)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)))(t2);   /* kernel32.dll!EnterCriticalSection */
-    t4 = machine_edx;
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (8)) != 1u)
     {
@@ -100,8 +98,8 @@ uint32_t eax;
     t5 = xi_ld32(XI_PTR(unsigned char *, edi) + (-12));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (48))))(edi - 0xcu, ebp);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     eax = t6;
     ecx = t7;
     edx = t8;
@@ -112,7 +110,7 @@ L_1025e996: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)))(ebx);   /* kernel32.dll!LeaveCriticalSection */
-    t30 = machine_edx;
+    t30 = (*out_edx);
     t31 = xi_ld32(pnx_sp0 + (-12));
     t32 = xi_ld32(pnx_sp0 + (-20));
     t33 = xi_ld32(pnx_sp0 + (-24));
@@ -147,8 +145,8 @@ L_1025e991: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
     t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edx) + (48))))(ecx, loc_20);
-    t28 = in_ecx;
-    t29 = machine_edx;
+    t28 = (*out_ecx);
+    t29 = (*out_edx);
     eax = t27;
     ecx = t28;
     edx = t29;
@@ -157,9 +155,9 @@ L_1025e932: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t10 = CBaseFilter_Pause(0u, XI_CAST(unsigned char *, ecx), edi, eax, ebp, ebx, ecx, edi, edx, esi, in_fs_base, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t10 = CBaseFilter_Pause(0u, XI_CAST(unsigned char *, ecx), edi, ebp, ebx, edi, edx, esi, in_fs_base, ebp, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if ((int32_t)t10 < 0)
     {
         eax = t10;
@@ -172,8 +170,8 @@ L_1025e932: ;
     edx = t12;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, edi - 0xcu), 1u, edi - 0xcu, edx, edx, &pnx_callee_edx), 0u);
-    t13 = machine_edx;
+    (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, edi - 0xcu), 1u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (*out_edx);
     *out_eax = xi_ld32(XI_PTR(unsigned char *, edi) + (-12));
     t14 = xi_ld32(XI_PTR(unsigned char *, edi) + (-12));
     t15 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (128))))(edi - 0xcu);
@@ -181,14 +179,14 @@ L_1025e932: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (-12));
     t16 = xi_ld32(XI_PTR(unsigned char *, edi) + (-12));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t16) + (40))))(edi - 0xcu, 1u);
-    t17 = machine_edx;
+    t17 = (*out_edx);
     *out_eax = xi_ld32(XI_PTR(unsigned char *, edi) + (-12));
     *out_edx = t17;
     t18 = xi_ld32(XI_PTR(unsigned char *, edi) + (-12));
     t19 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (108))))(edi - 0xcu);
-    t20 = machine_edx;
-    (CBaseRenderer_ResetEndOfStreamTimer(0u, XI_CAST(unsigned char *, edi - 0xcu), eax, edi - 0xcu, esi, &pnx_callee_esi), 0u);
-    t21 = machine_edx;
+    t20 = (*out_edx);
+    (CBaseRenderer_ResetEndOfStreamTimer(0u, XI_CAST(unsigned char *, edi - 0xcu), eax, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
+    t21 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (108))) + (156)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (108))) + (156));
@@ -206,7 +204,7 @@ L_1025e932: ;
         t22 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
         t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t22) + (20))))(ecx, eax);
-        t24 = machine_edx;
+        t24 = (*out_edx);
         eax = t23;
         edx = t24;
     }

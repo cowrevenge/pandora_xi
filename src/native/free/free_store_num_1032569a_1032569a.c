@@ -3,7 +3,7 @@
 #include "free_store_num_1032569a_1032569a.h"
 #include "free_store_number_10325709_10325709.h"
 
-void free_store_num_1032569a(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0x4)
+void free_store_num_1032569a(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

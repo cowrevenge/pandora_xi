@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bd1e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_do_wcsstr_a_101bd1e0.h"
+#include "TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f_101bd510.h"
 #include "fn_10312c8d_10312c8d.h"
 
-uint32_t TextInputFiles_do_wcsstr_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TextInputFiles_do_wcsstr_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +36,7 @@ uint32_t eax;
     if (xi_ld8(self + (5)) == 0u)
     {
         eax = (in_eax & 0xffffff00u) | xi_ld8(self + (5));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_101bd340;
     }
     if (xi_ld32(self + (10008)) == 0u)
@@ -67,8 +71,8 @@ L_101bd206: ;
     *out_eax = eax;
     *out_edx = esi + 0x4bu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bd510u)(arg2, edi, esi + 0x4bu);
-    t2 = in_edx;
+    t1 = (uint32_t)(uintptr_t)(TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, edi, esi + 0x4bu, edi, edx, esi, in_ebx, edi, esi, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
     zf = (uint8_t)t1 == 0u;
@@ -93,7 +97,7 @@ L_101bd274: ;
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (74));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bd510u)(arg6, edi, esi + 0x4bu);
+    t8 = (uint32_t)(uintptr_t)(TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg6, edi, esi + 0x4bu, edi, edx, esi, in_ebx, edi, esi, arg6, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     eax = t8;
     zf = (uint8_t)t8 == 0u;
 L_101bd31d: ;
@@ -118,7 +122,7 @@ L_101bd264: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t5 = fn_10312c8d(loc_18, loc_14, arg1, esi);
-    t6 = in_edx;
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
     zf = t5 == 0u;
@@ -128,8 +132,8 @@ L_101bd24d: ;
     *out_eax = esi + 0x4bu;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bd510u)(arg1, edi, esi + 0x4bu);
-    t4 = in_edx;
+    t3 = (uint32_t)(uintptr_t)(TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, esi + 0x4bu, edi, edx, esi, in_ebx, edi, esi, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
     zf = (uint8_t)t3 == 0u;
@@ -160,7 +164,7 @@ L_101bd2a4: ;
     }
     *out_eax = arg5;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bd510u)(arg5, edi, esi + 0x4bu);
+    t9 = (uint32_t)(uintptr_t)(TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg5, edi, esi + 0x4bu, edi, edx, esi, in_ebx, edi, esi, arg5, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     eax = t9;
     zf = (uint8_t)t9 == 0u;
     goto L_101bd31d;
@@ -179,7 +183,7 @@ L_101bd2cc: ;
     if ((uint8_t)eax == 0u) goto L_101bd2ec;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bd510u)(arg4, edi, esi + 0x4bu);
+    t10 = (uint32_t)(uintptr_t)(TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, edi, esi + 0x4bu, edi, edx, esi, in_ebx, edi, esi, arg4, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     eax = t10;
     zf = (uint8_t)t10 == 0u;
     goto L_101bd31d;
@@ -192,7 +196,7 @@ L_101bd2f4: ;
     if ((uint8_t)eax == 0u) goto L_101bd30d;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bd510u)(arg3, edi, esi + 0x4bu);
+    t11 = (uint32_t)(uintptr_t)(TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg3, edi, esi + 0x4bu, edi, edx, esi, in_ebx, edi, esi, arg3, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     eax = t11;
     zf = (uint8_t)t11 == 0u;
     goto L_101bd31d;

@@ -2,9 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBazarMessage_draw_text_line_101ca250.h"
 #include "YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper_101ba200.h"
+#include "font_char_advance_width_101ca390.h"
 #include "mojishadow_10129f00.h"
 
-uint32_t YkWndBazarMessage_draw_text_line(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndBazarMessage_draw_text_line(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[400];
@@ -51,7 +52,7 @@ L_101ca291: ;
         ecx = (ecx & 0xffffff00u) | t1;
         xi_st32(pnx_sp0 + (-288), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
         xi_st32(pnx_sp0 + (-332), xi_ld32(pnx_sp0 + (-284)));
-        (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), in_ecx, in_edx, &pnx_callee_eax), 0u);
+        (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
         eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
         ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
@@ -82,13 +83,13 @@ L_101ca2ca: ;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-264));
     xi_st32(pnx_sp0 + (284), xi_ld32(pnx_sp0 + (-276)));
     t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011ce80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-264)), in_edi, in_esi);
-    t3 = in_ecx;
-    t4 = in_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-292), (uint32_t)(t2));
     *out_ecx = t3;
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-288)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101ca390u)(t2);
-    t6 = in_ecx;
+    t5 = font_char_advance_width(t2);
+    t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (-260), (uint32_t)(t5));
     if ((int32_t)(ebx + t5) > (int16_t)arg1)
     {
@@ -135,7 +136,7 @@ L_101ca327: ;
     t11 = ebx + (uint32_t)(int16_t)arg2 - xi_ld32(pnx_sp0 + (-260)) - 0x10u;
     xi_st32(pnx_sp0 + (-328), (uint32_t)(t11));
     xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-284)));
-    (mojishadow(t11, (uint32_t)(int16_t)arg3, 0x1036c9a4u, 0u, arg5, ecx, 0u), 0u);
+    (mojishadow(t11, (uint32_t)(int16_t)arg3, 0x1036c9a4u, 0u, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-276));
     *out_esi = xi_ld32(pnx_sp0 + (-280));
     *out_edi = xi_ld32(pnx_sp0 + (-284));

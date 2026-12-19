@@ -7,12 +7,10 @@
 #include "DmsgText_get_member_indirect_10258720.h"
 #include "TextInputFiles_AssignCStr_1018d2d0.h"
 
-void XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +25,8 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    t1 = Allocator_Generic(0x38u, in_eax, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+    t1 = Allocator_Generic(0x38u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -46,22 +44,22 @@ uint32_t eax;
     *out_eax = arg2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = TextInputFiles_AssignCStr(XI_CAST(unsigned char *, esi + 0x20u), 0u, 0u, eax, esi + 0x20u, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t4 = machine_edx;
+    t3 = TextInputFiles_AssignCStr(XI_CAST(unsigned char *, esi + 0x20u), 0u, 0u, eax, edx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (48), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, esi) + (44), (uint32_t)(arg3));
-    t5 = (DmsgText_GetDataPtr(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), 0u);
+    t5 = (DmsgText_GetDataPtr(XI_CAST(uint32_t *, arg3), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(t5 == 2u));
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033cec0u));
     *out_edx = t5 == 2u;
-    t6 = (DmsgText_get_member_indirect(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), 0u);
-    t7 = machine_edx;
+    t6 = (DmsgText_get_member_indirect(XI_CAST(uint32_t *, arg3), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    (DmsgCodeNode_do_Append(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), esi, eax, (uint32_t)(uintptr_t)(self), in_edi, edx, esi, in_edi, edx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (DmsgCodeNode_do_Append(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), esi, eax, in_edi, edx, esi, in_edi, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return;
 L_10259766: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (DmsgCodeNode_do_Append(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, eax, (uint32_t)(uintptr_t)(self), in_edi, edx, esi, in_edi, edx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (DmsgCodeNode_do_Append(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, eax, in_edi, edx, esi, in_edi, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return;
 }

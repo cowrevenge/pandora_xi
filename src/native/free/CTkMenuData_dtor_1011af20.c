@@ -6,7 +6,7 @@
 #include "CTkObject_dtor_10126330.h"
 #include "operator_delete_10311bf0.h"
 
-void CTkMenuData_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkMenuData_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -38,11 +38,11 @@ uint32_t eax;
         *out_eax = in_eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = (CTkMenuData_free_buffer(esi, eax, edx), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
-        operator_delete(esi, machine_eax);
-        t4 = machine_edx;
+        t1 = (CTkMenuData_free_buffer(esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
+        operator_delete(esi, (*out_eax));
+        t4 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(0u));
         edx = t4;
     }
@@ -70,9 +70,9 @@ L_1011af5b: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-            t5 = (CTkMenuData_dtor_shared_step(esi - 0x14u, eax, edx), 0u);
-            t6 = in_ecx;
-            t7 = machine_edx;
+            t5 = (CTkMenuData_dtor_shared_step(esi - 0x14u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (*out_ecx);
+            t7 = (*out_edx);
             if (ebx != 1u)
             {
                 eax = t5;
@@ -86,9 +86,9 @@ L_1011af5b: ;
             edx = t7;
         }
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        operator_delete(ebp, machine_eax);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        operator_delete(ebp, (*out_eax));
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         xi_st32(self + (4), (uint32_t)(0u));
         ecx = t8;
         edx = t9;
@@ -102,8 +102,8 @@ L_1011af5b: ;
         eax = xi_ld32(self + (12));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t10 = operator_delete(eax, machine_eax);
-        t11 = machine_edx;
+        t10 = operator_delete(eax, (*out_eax));
+        t11 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
         eax = t10;
         edx = t11;

@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eb850.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcItemFreeSpaceGet_100eb850.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
 
-uint32_t gcItemFreeSpaceGet(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcItemFreeSpaceGet(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +23,7 @@ uint32_t eax;
         goto L_100eb864;
     }
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_100eb85d: ;
     return eax & 0xffffff00u;
 L_100eb864: ;
@@ -34,7 +35,7 @@ L_100eb864: ;
     }
     esi = eax + 0x9894u;
     eax = (eax & 0xffffff00u) | (uint8_t)arg2;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = in_ebx & 0xffffff00u;
     loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | 1u);
@@ -43,9 +44,9 @@ L_100eb87d: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = gcItemMaxSpaceGet(0u, (uint32_t *)(uintptr_t)(out_ecx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)ebx >= (uint8_t)t1)
     {
         eax = t1;

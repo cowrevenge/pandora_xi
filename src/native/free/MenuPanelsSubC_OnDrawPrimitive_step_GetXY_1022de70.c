@@ -6,6 +6,8 @@
 
 void MenuPanelsSubC_OnDrawPrimitive_step_GetXY(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -25,7 +27,7 @@ E_1022de70:
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    (KaListBox_GetXY((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0u), 0u);
+    (KaListBox_GetXY((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_edx), 0u);
 E_1022de87:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
@@ -36,7 +38,7 @@ E_1022de87:
     t3 = xi_ld32(pnx_sp0 + (-4)) + 0x3cu;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (mojishadow(t3, t2, t1, 0u, 0x80808080u, 0u, 0u), 0u);
+    (mojishadow(t3, t2, t1, 0u, 0x80808080u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_1022deae:
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     return;

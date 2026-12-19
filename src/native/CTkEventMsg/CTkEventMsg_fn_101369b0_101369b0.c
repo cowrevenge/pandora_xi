@@ -3,14 +3,14 @@
 #include "CTkEventMsg_fn_101369b0_101369b0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void CTkEventMsg_fn_101369b0(uint32_t in_eax, uint32_t in_edx)
+void CTkEventMsg_fn_101369b0(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272038124u, in_edx, 0u, &pnx_callee_edx), 0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272038124u, (*out_edx), 0u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

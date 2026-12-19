@@ -3,7 +3,7 @@
 #include "CXiMainToCalc_dtor_1018c570.h"
 #include "CXiMainToCalc_SetResult_1018c550.h"
 
-uint32_t CXiMainToCalc_dtor(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CXiMainToCalc_dtor(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -53,7 +53,7 @@ L_1018c580: ;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
             t4 = (CXiMainToCalc_SetResult(), 0u);
-            t5 = in_edx;
+            t5 = (*out_edx);
             eax = t4;
             edx = t5;
         }

@@ -3,7 +3,7 @@
 #include "M4fRotateByOrder_wrapper_10297210.h"
 #include "M4fRotateByOrder_wrapper_inner_step_10296ac0.h"
 
-void M4fRotateByOrder_wrapper(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t *out_ecx)
+void M4fRotateByOrder_wrapper(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -23,7 +23,7 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-36)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10296de0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), arg2, arg3, arg4, arg5, arg6, arg7, arg8);
-    t1 = in_ecx;
+    t1 = (*out_ecx);
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-68)));

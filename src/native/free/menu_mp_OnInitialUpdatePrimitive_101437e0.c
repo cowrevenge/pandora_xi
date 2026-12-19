@@ -2,16 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mp_OnInitialUpdatePrimitive_101437e0.h"
 #include "CTkEquip_OnInitialUpdatePrimitive_shared_step_10131df0.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "menu_mp_OnInitialUpdatePrimitive_store_members_helper_10144330.h"
 #include "menu_mp_fn_10143cb0_10143cb0.h"
 
-void menu_mp_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_mp_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -70,9 +72,9 @@ uint32_t eax;
         xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
-        t1 = in_ecx;
-        t2 = machine_edx;
+        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edi, (*out_edx), esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
         t3 = xi_ld32(self + (24));
         t4 = xi_ld16(pnx_sp0 + (-12));
         t5 = xi_ld16(pnx_sp0 + (-10));
@@ -112,8 +114,8 @@ L_10143878: ;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
         t10 = (CTkEquip_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, esi - 0xeu), 0u, 0u), 0u);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         t13 = (t11 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi) + (-4));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t13));
         t14 = (t12 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi) + (-6));
@@ -121,7 +123,7 @@ L_10143878: ;
         *out_esi = esi;
         *out_edi = edi;
         t15 = (CTkEquip_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, esi - 0xeu), t14, t13), 0u);
-        t16 = in_ecx;
+        t16 = (*out_ecx);
         t17 = xi_ld16(XI_PTR(unsigned char *, edi) + (-2));
         t18 = xi_ld32(pnx_sp0 + (-16));
         xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, edi) + (0))));
@@ -149,12 +151,12 @@ L_10143878: ;
         *out_eax = 2u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t20 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t19), 0x10u, 0xdu, eax, t19, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t21 = machine_edx;
+        t20 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t19), 0x10u, 0xdu, eax, t19, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t21 = (*out_edx);
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
         *out_edx = t21;
         t22 = (menu_mp_fn_10143cb0(edx, 0u), 0u);
-        t23 = machine_edx;
+        t23 = (*out_edx);
         eax = t22;
         edx = t23;
         ebx = xi_ld32(pnx_sp0 + (-28));
@@ -167,7 +169,7 @@ L_10143878: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
         t24 = (menu_mp_OnInitialUpdatePrimitive_store_members_helper(XI_CAST(uint32_t *, ecx)), 0u);
-        t25 = machine_edx;
+        t25 = (*out_edx);
         eax = t24;
         edx = t25;
     }

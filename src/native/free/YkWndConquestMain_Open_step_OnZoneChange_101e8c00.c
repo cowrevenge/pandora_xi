@@ -1,12 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e8c00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndConquestMain_Open_step_OnZoneChange_101e8c00.h"
+#include "YkWndConquestMain_OnZoneChange_101e8030.h"
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_101e6d80.h"
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_a_101e6d30.h"
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_b_101e6ce0.h"
 #include "YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a_101e6eb0.h"
 
-void YkWndConquestMain_Open_step_OnZoneChange(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
+void YkWndConquestMain_Open_step_OnZoneChange(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -52,15 +53,15 @@ uint32_t ebx;
     t2 = arg_0x4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(void))(uintptr_t)0x101e8030u)();
-    t3 = machine_edx;
+    (YkWndConquestMain_OnZoneChange(XI_CAST(unsigned char *, in_ecx), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     if ((int32_t)t2 < 0) goto L_101e8d17;
     edx = t3;
     ebx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
     t4 = (uint32_t)(uintptr_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx));
-    t5 = machine_edx;
+    t5 = (*out_edx);
     xi_st32(self + (368), (uint32_t)(t4));
     if (t4 != 0xffffffffu)
     {
@@ -81,7 +82,7 @@ uint32_t ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t7 = (uint32_t)(uintptr_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi));
-    t8 = machine_edx;
+    t8 = (*out_edx);
     t9 = (uint32_t)(uintptr_t)((YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a((struct YkWndConquestMain *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi), 0u));
     t10 = xi_ld16(XI_PTR(unsigned char *, t7) + (8));
     t11 = xi_ld16(XI_PTR(unsigned char *, t7) + (6));
@@ -102,7 +103,7 @@ L_101e8c9b: ;
     if (!zf) goto L_101e8ce6;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t18 = (uint32_t)(uintptr_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx));
-    t19 = in_ecx;
+    t19 = (*out_ecx);
     xi_st8(XI_PTR(unsigned char *, t18) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t18) + (0)) | 1u));
     t20 = xi_ld16(XI_PTR(unsigned char *, t18) + (6));
     t21 = xi_ld16(XI_PTR(unsigned char *, t18) + (8));

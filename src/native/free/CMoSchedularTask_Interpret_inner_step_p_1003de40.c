@@ -26,7 +26,7 @@ uint32_t eax;
     default: break;
     }
 E_1003de40:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     esi = 0u;
 L_1003de46: ;
 E_1003de46:

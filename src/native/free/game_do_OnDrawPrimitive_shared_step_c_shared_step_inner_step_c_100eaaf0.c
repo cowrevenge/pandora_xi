@@ -3,7 +3,7 @@
 #include "game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_100eaaf0.h"
 #include "game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step_100eaa20.h"
 
-uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t *out_eax)
+uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -14,7 +14,7 @@ uint32_t t1;
     ;
     switch (pnx_entry)
     {
-    case 0x100eaaf8u: self = XI_CAST(unsigned char *, in_ecx); goto E_100eaaf8;
+    case 0x100eaaf8u: self = XI_CAST(unsigned char *, (*out_ecx)); goto E_100eaaf8;
     case 0x100eab0eu:  goto E_100eab0e;
     default: break;
     }

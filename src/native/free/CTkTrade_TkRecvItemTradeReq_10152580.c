@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTrade_TkRecvItemTradeReq_10152580.h"
 
-uint32_t CTkTrade_TkRecvItemTradeReq(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkTrade_TkRecvItemTradeReq(uint32_t pnx_entry, uint32_t arg3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -23,13 +23,13 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10152595u: eax = in_eax; ecx = in_ecx; goto E_10152595;
-    case 0x1015259fu: eax = in_eax; ecx = in_ecx; goto E_1015259f;
-    case 0x101525b6u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101525b6;
-    case 0x101525b9u: eax = in_eax; ecx = in_ecx; goto E_101525b9;
-    case 0x101525cdu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101525cd;
-    case 0x101525d0u: eax = in_eax; ecx = in_ecx; goto E_101525d0;
-    case 0x101525e3u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101525e3;
+    case 0x10152595u: eax = (*out_eax); ecx = (*out_ecx); goto E_10152595;
+    case 0x1015259fu: eax = (*out_eax); ecx = (*out_ecx); goto E_1015259f;
+    case 0x101525b6u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101525b6;
+    case 0x101525b9u: eax = (*out_eax); ecx = (*out_ecx); goto E_101525b9;
+    case 0x101525cdu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101525cd;
+    case 0x101525d0u: eax = (*out_eax); ecx = (*out_ecx); goto E_101525d0;
+    case 0x101525e3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_101525e3;
     default: break;
     }
 E_10152580:
@@ -50,7 +50,7 @@ E_1015259f:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10152150u)(t2, eax, ecx + 0x214u);
-    t4 = in_edx;
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_101525b6:
@@ -64,7 +64,7 @@ E_101525b9:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
     t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10152150u)(t5, eax, ecx + 0x7cu);
-    t7 = in_edx;
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
 E_101525cd:
@@ -78,7 +78,7 @@ E_101525d0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
     t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10152150u)(t8, eax, 0u);
-    t10 = in_edx;
+    t10 = (*out_edx);
     eax = t9;
     edx = t10;
 E_101525e3:

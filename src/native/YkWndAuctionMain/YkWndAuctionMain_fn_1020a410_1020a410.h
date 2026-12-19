@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndAuctionMain_fn_1020a410(uint32_t in_eax, uint32_t *out_eax);
+void YkWndAuctionMain_fn_1020a410(uint32_t *out_eax);

@@ -3,7 +3,7 @@
 #include "Chasm_float_math_routine_10273f60.h"
 #include "Mdl_global_state_routine_b_1026f6f0.h"
 
-uint32_t Chasm_float_math_routine(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x8, float arg_0xc, uint32_t *out_esi)
+uint32_t Chasm_float_math_routine(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x8, float arg_0xc, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,10 +20,10 @@ double d3;
 ;
     switch (pnx_entry)
     {
-    case 0x10273f79u: edx = in_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10273f79;
-    case 0x10273f8du: edx = in_edx; esi = machine_esi; goto E_10273f8d;
-    case 0x10273fabu: edx = in_edx; esi = machine_esi; goto E_10273fab;
-    case 0x10273fb8u: edx = in_edx; esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10273fb8;
+    case 0x10273f79u: edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10273f79;
+    case 0x10273f8du: edx = (*out_edx); esi = machine_esi; goto E_10273f8d;
+    case 0x10273fabu: edx = (*out_edx); esi = machine_esi; goto E_10273fab;
+    case 0x10273fb8u: edx = (*out_edx); esi = machine_esi; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10273fb8;
     default: break;
     }
 E_10273f60:

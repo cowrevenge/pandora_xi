@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CMoOcclusionMng_CMoOcclusionMng_ctor(struct CMoOcclusionMng *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx);
+uint32_t CMoOcclusionMng_CMoOcclusionMng_ctor(struct CMoOcclusionMng *self, uint32_t in_esi, uint32_t *out_edx);

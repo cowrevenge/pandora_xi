@@ -3,7 +3,7 @@
 #include "sqskBone_set_translation_102915d0.h"
 #include "sq_vec3_copy_10274670.h"
 
-void sqskBone_set_translation(uint32_t *sp0, uint32_t arg_0x4, uint32_t arg_0x8)
+void sqskBone_set_translation(uint32_t arg_0x4, uint32_t arg_0x8)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

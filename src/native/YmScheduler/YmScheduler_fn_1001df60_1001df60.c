@@ -9,10 +9,8 @@
 #include "YmScheduler_fn_1001e070_1001e070.h"
 #include "texture_object_ctor_10039920.h"
 
-void YmScheduler_fn_1001df60(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmScheduler_fn_1001df60(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -41,11 +39,11 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1001df7fu: eax = in_eax; edx = machine_edx; esi = machine_esi; self = XI_CAST(struct YmScheduler *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_1001df7f;
-    case 0x1001df8cu: eax = in_eax; edx = machine_edx; esi = machine_esi; self = XI_CAST(struct YmScheduler *, machine_edi); goto E_1001df8c;
-    case 0x1001dfe1u: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_1001dfe1;
-    case 0x1001dfe8u: eax = in_eax; edx = machine_edx; esi = machine_esi; goto E_1001dfe8;
-    case 0x1001dfebu: eax = in_eax; edx = machine_edx; esi = machine_esi; loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); goto E_1001dfeb;
+    case 0x1001df7fu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; self = XI_CAST(struct YmScheduler *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_1001df7f;
+    case 0x1001df8cu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; self = XI_CAST(struct YmScheduler *, machine_edi); goto E_1001df8c;
+    case 0x1001dfe1u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_1001dfe1;
+    case 0x1001dfe8u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; goto E_1001dfe8;
+    case 0x1001dfebu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); goto E_1001dfeb;
     default: break;
     }
 E_1001df60:
@@ -56,12 +54,12 @@ E_1001df60:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-24)));
     t1 = (YmScheduler_fn_1001e070(XI_PTRP(struct YmScheduler *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x48u));
     *out_edx = t3;
-    t4 = Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx);
-    t5 = machine_edx;
+    t4 = Mem_AllocDefault(0x48u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         eax = t4;
@@ -77,8 +75,8 @@ E_1001df7f:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t6 = (texture_object_ctor(eax, eax, edx, &pnx_callee_eax), 0u);
-        t7 = machine_edx;
+        t6 = (texture_object_ctor(eax, eax, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (*out_edx);
         if (t6 == 0u)
         {
             eax = t6;
@@ -97,8 +95,8 @@ E_1001df8c:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t8 = (CYyTexBase_SetName(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx), 0u);
-            t9 = machine_edx;
+            t8 = (CYyTexBase_SetName(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t9 = (*out_edx);
             xi_st16(XI_PTR(unsigned char *, esi) + (36), (uint16_t)((self->field_0x34)));
             t10 = (self->field_0x36);
             t11 = xi_ld32(XI_PTR(unsigned char *, esi) + (44));
@@ -111,8 +109,8 @@ E_1001df8c:
             *out_eax = (((t8 & 0xffff0000u) | t10) & 0xffffff00u) | 0x20u;
             *out_edx = t11 | 8u;
             t12 = (TexMgr_Enqueue(esi, 0u, edx), 0u);
-            t13 = machine_edx;
-            t14 = (YmResource_YmResource_add_root_ref(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
+            t13 = (*out_edx);
+            t14 = (YmResource_YmResource_add_root_ref(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))) + (16)) != 1u)
             {
                 eax = t14;
@@ -126,8 +124,8 @@ E_1001dfe1:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                t15 = (TexObj_CreateAndUpload(esi, eax, 0u, 0u, esi, 0u, edx, esi, &pnx_callee_eax), 0u);
-                t16 = machine_edx;
+                t15 = (TexObj_CreateAndUpload(esi, eax, 0u, 0u, esi, 0u, edx, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t16 = (*out_edx);
                 eax = t15;
                 edx = t16;
             }

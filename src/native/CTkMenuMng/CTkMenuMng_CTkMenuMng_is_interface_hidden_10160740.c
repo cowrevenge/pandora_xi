@@ -3,7 +3,7 @@
 #include "CTkMenuMng_CTkMenuMng_is_interface_hidden_10160740.h"
 #include "CTkMenuMng_CTkMenuMng_IsAreaWindow_1015ed10.h"
 
-void CTkMenuMng_CTkMenuMng_is_interface_hidden(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void CTkMenuMng_CTkMenuMng_is_interface_hidden(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,7 +15,7 @@ void CTkMenuMng_CTkMenuMng_is_interface_hidden(uint32_t param_1, uint32_t in_eax
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = CTkMenuMng_CTkMenuMng_IsAreaWindow(XI_CAST(struct CTkMenuMng *, 274864184u), in_eax, 0u, 1u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    cVar1 = CTkMenuMng_CTkMenuMng_IsAreaWindow(XI_CAST(struct CTkMenuMng *, 274864184u), (*out_eax), 0u, 1u, 0u, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(cVar1 == '\0'); return;
 /* COW_LIFTED END */
 }

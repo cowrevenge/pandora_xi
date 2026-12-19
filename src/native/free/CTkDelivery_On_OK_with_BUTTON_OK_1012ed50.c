@@ -4,7 +4,7 @@
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YmSePlayBeep_10037c50.h"
 
-uint32_t CTkDelivery_On_OK_with_BUTTON_OK(uint32_t *param_1, uint32_t esi, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_esi)
+uint32_t CTkDelivery_On_OK_with_BUTTON_OK(uint32_t *param_1, uint32_t esi, uint32_t in_eax, uint32_t arg_0x0, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -17,13 +17,13 @@ uint32_t CTkDelivery_On_OK_with_BUTTON_OK(uint32_t *param_1, uint32_t esi, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint16_t *)((char *)(param_1) + 436u)) == 9) {
-        (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         *(uint16_t *)((char *)(param_1) + 436u) = (uint16_t)(0xd);
 ;
       }
       else if ((*(uint16_t *)((char *)(param_1) + 436u)) == 0x10) {
         { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
-        return (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        return (YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         return 1;
       }
       return 0;

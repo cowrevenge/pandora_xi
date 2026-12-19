@@ -3,13 +3,13 @@
 #include "module_logic_small_100fe720.h"
 #include "module_bit_math_small_i_100fe740.h"
 
-void module_logic_small(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void module_logic_small(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    module_bit_math_small_i(0u, in_edx, in_ecx, 0u);
+    module_bit_math_small_i(0u, (*out_edx), (*out_ecx), param_3);
       return;
 /* COW_LIFTED END */
 }

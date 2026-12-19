@@ -3,7 +3,7 @@
 #include "text_clear_wrapper_101091a0.h"
 #include "GNString_set__rec_const_10109100.h"
 
-void text_clear_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void text_clear_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -11,6 +11,6 @@ void text_clear_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e30u));
       (GNString_set__rec_const(XI_CAST(uint32_t *, param_1)), 0u);
-      *out_eax = (uint32_t)(in_ecx); return;
+      *out_eax = (uint32_t)((*out_ecx)); return;
 /* COW_LIFTED END */
 }

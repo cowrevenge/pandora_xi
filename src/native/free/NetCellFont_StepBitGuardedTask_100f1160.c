@@ -7,7 +7,7 @@
 #include "XiErrDispose_100182e0.h"
 #include "XiErrReport_100182c0.h"
 
-uint32_t NetCellFont_StepBitGuardedTask(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t NetCellFont_StepBitGuardedTask(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -63,7 +63,7 @@ L_100f117e: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t8 = (PolComBusyCheck(t7, &pnx_callee_eax), 0u);
-    t9 = machine_edx;
+    t9 = (*out_edx);
     if ((uint8_t)t8 != 0u)
     {
         edi = 0u;
@@ -76,8 +76,8 @@ L_100f117e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     (PolComBusySet(t10), 0u);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(t13));
     ecx = t11;
@@ -96,8 +96,8 @@ L_100f11af: ;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (16))))(ecx, t14);
-    t16 = in_ecx;
-    t17 = machine_edx;
+    t16 = (*out_ecx);
+    t17 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t15));
     if ((int32_t)t15 >= 0) goto L_100f1209;
     eax = t15;
@@ -146,7 +146,7 @@ L_100f123a: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t18 = (XiErrDispose(loc_10, eax, ecx, edx), 0u);
-    t19 = in_ecx;
+    t19 = (*out_ecx);
     eax = t18;
     ecx = t19;
 L_100f1242: ;
@@ -166,8 +166,8 @@ L_100f1219: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (20))))(t3, t3, t2);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u)
     {
         edi = t4;

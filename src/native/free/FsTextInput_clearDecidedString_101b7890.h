@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsTextInput_clearDecidedString(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void FsTextInput_clearDecidedString(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_101abbf0_101b7890(uint32_t a0, uint32_t a1, uint32_t a2);

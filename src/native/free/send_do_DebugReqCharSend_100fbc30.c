@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_do_DebugReqCharSend_100fbc30.h"
 
-uint32_t send_do_DebugReqCharSend(uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t send_do_DebugReqCharSend(uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -86,7 +86,7 @@ L_100fbc6b: ;
                     *out_ecx = t2;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
                     t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc830u)(edx, ebp, eax, t2, t1);
-                    t4 = in_ecx;
+                    t4 = (*out_ecx);
                     eax = t3;
                     ecx = t4;
                 }
@@ -121,7 +121,7 @@ L_100fbc6b: ;
                 t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
                 t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc830u)(t8, t7, t9, ebp, t6);
-                t11 = machine_edx;
+                t11 = (*out_edx);
                 eax = t10;
                 edx = t11;
             }

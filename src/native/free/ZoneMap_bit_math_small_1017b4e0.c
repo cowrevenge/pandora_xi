@@ -17,6 +17,7 @@ uint32_t eax = index;
     *out_edx = edx;
 
     xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(1u));
+
     addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + eax * 8u + 0x355c8u)));
     const uint32_t esi = xi_ld32(XI_PTR(unsigned char *, addr) + (0));
 

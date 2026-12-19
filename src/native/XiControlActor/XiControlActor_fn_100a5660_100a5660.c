@@ -3,7 +3,7 @@
 #include "XiControlActor_fn_100a5660_100a5660.h"
 #include "ActorHandle_Constructor_100814a0.h"
 
-void XiControlActor_fn_100a5660(uint32_t in_eax, uint32_t in_edx)
+void XiControlActor_fn_100a5660(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

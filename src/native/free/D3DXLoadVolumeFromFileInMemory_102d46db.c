@@ -1,13 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d46db.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXLoadVolumeFromFileInMemory_102d46db.h"
+#include "CD3DXImage_Load_102dd405.h"
 #include "CD3DXImage_ctor_102daff3.h"
 #include "CD3DXImage_dtor_102db00c.h"
+#include "D3DXLoadVolumeFromMemory_102d2a73.h"
 
-uint32_t D3DXLoadVolumeFromFileInMemory(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DXLoadVolumeFromFileInMemory(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[236];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 196;
@@ -37,7 +42,7 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-168), xi_ld32(pnx_sp0 + (-120)));
     t1 = (CD3DXImage_ctor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)))), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if (arg1 == 0u)
     {
         eax = t1;
@@ -53,8 +58,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg5));
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102dd405u)(arg4, arg5, arg9, 1u);
-    t4 = machine_edx;
+    t3 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))), arg4, arg5, arg9, 1u, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), edi, edx, esi, in_fswx, in_zf, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_edx);
     if ((int32_t)t3 >= 0)
     {
         edx = t4;
@@ -66,7 +71,7 @@ L_102d4714: ;
     esi = eax;
 L_102d4753: ;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    (CD3DXImage_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))), (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (CD3DXImage_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))), (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-116));
     *out_edi = xi_ld32(pnx_sp0 + (-120));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
@@ -129,8 +134,8 @@ L_102d4768: ;
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg1));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d2a73u)(arg1, arg2, arg3, t9, t8, t7, t6, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), arg7, arg8);
-    t11 = machine_edx;
+    t10 = D3DXLoadVolumeFromMemory(arg1, arg2, arg3, t9, t8, t7, t6, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), arg7, arg8, 0u, 0u, edi, edx, esi, arg7, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = (*out_edx);
     if ((int32_t)t10 < 0)
     {
         eax = t10;

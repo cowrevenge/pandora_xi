@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_Validate8NamesOrClear_1018da20.h"
 #include "FsAcquaintanceContainer_fn_1018da10_1018da10.h"
+#include "fn_1031471e_1031471e.h"
 
-void TextInputFiles_Validate8NamesOrClear(unsigned char *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+void TextInputFiles_Validate8NamesOrClear(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -50,9 +51,9 @@ L_1018da53: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031471eu)((uint32_t)(int8_t)eax);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = fn_1031471e(XI_CAST(unsigned char *, (uint32_t)(int8_t)eax), (uint32_t)(int8_t)eax, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t3;

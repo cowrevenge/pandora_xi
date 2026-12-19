@@ -4,11 +4,9 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdModelValidate_10277a70.h"
 
-void StAvatar_do_sqmdModelValidate(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatar_do_sqmdModelValidate(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -49,8 +47,8 @@ uint32_t eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t3 = (sqmdModelValidate(XI_CAST(uint32_t *, t2), eax, ecx, edx, &pnx_callee_eax), 0u);
-    t4 = in_ecx;
-    t5 = machine_edx;
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     if ((uint8_t)t3 != 0u)
     {
         edx = t5;
@@ -64,9 +62,9 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t6 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     arg_0x8 = (uint32_t)(0x103b3bd4u);
     arg_0x4 = (uint32_t)(0x103b3ae4u);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
@@ -78,8 +76,8 @@ L_10272aa5: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t14 = (sqmdModelValidate(XI_CAST(uint32_t *, t13), eax, ecx, edx, &pnx_callee_eax), 0u);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     if ((uint8_t)t14 != 0u)
     {
         edx = t16;
@@ -93,9 +91,9 @@ L_10272aa5: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t17 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t17 = sq_debug_printf(0x103b379cu, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     arg_0x8 = (uint32_t)(0x103b3bfcu);
     arg_0x4 = (uint32_t)(0x103b3ae4u);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
@@ -116,7 +114,7 @@ L_10278cf2: ;
         t10 = xi_ld32(XI_PTR(unsigned char *, edi) + (156));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
         t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028f450u)(ebp, t9, in_ebp);
-        t12 = machine_edx;
+        t12 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, t11) + (29), (uint8_t)(0xffu));
         if ((int32_t)(esi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (164)))
         {
@@ -144,7 +142,7 @@ L_10278e02: ;
         t21 = xi_ld32(XI_PTR(unsigned char *, edi) + (156));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
         t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028f450u)(ebp, t20, in_ebp);
-        t23 = machine_edx;
+        t23 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, t22) + (29), (uint8_t)(0u));
         if ((int32_t)(esi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (164)))
         {

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void perror_fragment_wrapper(uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi);
+void perror_fragment_wrapper(uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx);

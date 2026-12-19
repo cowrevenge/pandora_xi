@@ -3,11 +3,8 @@
 #include "D3DXDecodeDXT1_102f349f.h"
 #include "Decode565_102f21af.h"
 
-uint32_t D3DXDecodeDXT1(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t D3DXDecodeDXT1(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[180];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 140;
@@ -45,10 +42,10 @@ double d10;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg_0x8) + (0));
     t2 = arg_0x8;
     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-104)));
-    (Decode565(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-92)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-    t3 = machine_edx;
+    (Decode565(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-92)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     t4 = xi_ld16(XI_PTR(unsigned char *, t2) + (2));
-    (Decode565(XI_CAST(unsigned char *, t4), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    (Decode565(XI_CAST(unsigned char *, t4), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((uint16_t)t1 > (uint16_t)t4)
     {
         ebx = t2;

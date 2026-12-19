@@ -4,7 +4,7 @@
 #include "CTkSocial_OnKeyDown_shared_step_100f9680.h"
 #include "mog_house_visiting_owner_get_100f9600.h"
 
-void gcConfInvisGet(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcConfInvisGet(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,11 +12,11 @@ void gcConfInvisGet(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    cVar1 = (CTkSocial_OnKeyDown_shared_step(in_eax, &pnx_callee_eax), 0u);
+    cVar1 = (CTkSocial_OnKeyDown_shared_step((*out_eax), &pnx_callee_eax), 0u);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }
       iVar2 = (mog_house_visiting_owner_get((XI_GLOBAL(uint32_t, 0x104dfd98u)), &pnx_callee_eax), 0u);
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(iVar2 == 0) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(iVar2 == 0) & 0xffu)); return;
 /* COW_LIFTED END */
 }

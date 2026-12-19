@@ -3,7 +3,7 @@
 #include "sqshQuadMeshLoad_in_file_sqshQuadMesh_a_step_Reset_102b5cc0.h"
 #include "SqBounds_Reset_1028d9c0.h"
 
-void sqshQuadMeshLoad_in_file_sqshQuadMesh_a_step_Reset(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sqshQuadMeshLoad_in_file_sqshQuadMesh_a_step_Reset(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

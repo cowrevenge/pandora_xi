@@ -3,7 +3,7 @@
 #include "YkMyroom_fn_100f0c50_100f0c50.h"
 #include "KmItem_fn_100fc160_100fc160.h"
 
-void YkMyroom_fn_100f0c50(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void YkMyroom_fn_100f0c50(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

@@ -20,7 +20,7 @@ const unsigned char *saved_esp = pnx_sp0 + (-4);
     *out_esi = (uint32_t)(uintptr_t)(self);
 
     /* call 0x10327511 : exception::~exception(this) */
-    exception_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    exception_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (4), (uint32_t)(uintptr_t)(saved_esp));
 
     /* test byte ptr [esp + 8], 1 */

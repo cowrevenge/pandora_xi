@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6510.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mcrselop_fn_101a6510_101a6510.h"
+#include "CTkMenuCtrlData_set_frame_title_1011ae30.h"
+#include "NetCellFont_AddEntry_1011ae10.h"
 #include "TextInputFiles_GetEntryPtr_101a29f0.h"
 
-void menu_mcrselop_fn_101a6510(struct menu_mcrselop *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void menu_mcrselop_fn_101a6510(struct menu_mcrselop *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
@@ -28,27 +30,27 @@ uint32_t t1;
     t2 = (self->field_0x6c);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     t3 = (TextInputFiles_GetEntryPtr((uint32_t)(uintptr_t)((self->field_0x14)), t1, &pnx_callee_eax), 0u);
-    t4 = machine_edx;
+    t4 = (*out_edx);
     *out_edi = t1;
     *out_edx = t4;
     t5 = (self->field_0x8);
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011ae30u)(t3);
-    t7 = in_ecx;
-    t8 = machine_edx;
+    t6 = (CTkMenuCtrlData_set_frame_title(XI_CAST(unsigned char *, t5), t3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x6du);
-    t10 = in_ecx;
-    t11 = machine_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(self) + 0x28u;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
     t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(self) + 0x28u, t9, t1 + 1u, in_edi, in_esi);
-    t13 = machine_edx;
+    t13 = (*out_edx);
     *out_edi = t1 + 1u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1011ae10u)((uint32_t)(uintptr_t)(self + 0x28u));
+    (NetCellFont_AddEntry(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(self + 0x28u), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return;

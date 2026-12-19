@@ -13,10 +13,8 @@
 #include "content_flags_get_if_active_100876b0.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 
-void AtelIdle_open_content_time_menu(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void AtelIdle_open_content_time_menu(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -76,14 +74,14 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x10578184u));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         *out_ecx = t2;
         *out_edx = t3;
-        t4 = AtelIdle_wraps_GetMaskedFlagByte_b(t1, &pnx_callee_ecx);
-        t5 = in_ecx;
-        t6 = machine_edx;
+        t4 = AtelIdle_wraps_GetMaskedFlagByte_b(t1, (uint32_t *)(uintptr_t)(out_ecx));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         if (t4 == 0u)
         {
             eax = t4;
@@ -100,8 +98,8 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t7 = content_flags_get_if_active(eax);
-        t8 = in_ecx;
-        t9 = machine_edx;
+        t8 = (*out_ecx);
+        t9 = (*out_edx);
         if (!(t7 & 1u))
         {
             eax = t7;
@@ -118,9 +116,9 @@ uint32_t eax;
             *out_edx = edx;
             t10 = (XI_GLOBAL(uint32_t, 0x10578184u));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t11 = (CountTimerMenu_open(XI_CAST(uint32_t *, t10), 1u, edx), 0u);
-            t12 = in_ecx;
-            t13 = machine_edx;
+            t11 = (CountTimerMenu_open(XI_CAST(uint32_t *, t10), 1u, ebx, t10, 0u, esi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t12 = (*out_ecx);
+            t13 = (*out_edx);
             eax = t11;
             ecx = t12;
             edx = t13;
@@ -130,8 +128,8 @@ L_100873f7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t18 = content_flag_test((uint32_t)(uint8_t)(4u));
-    t19 = in_ecx;
-    t20 = machine_edx;
+    t19 = (*out_ecx);
+    t20 = (*out_edx);
     if ((uint8_t)t18 == 0u) goto L_1008746b;
     eax = t18;
     ecx = t19;
@@ -140,13 +138,13 @@ L_100873f7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t21 = AtelIdle_wraps_GetMaskedFlagByte_a(eax);
-    t22 = in_ecx;
-    t23 = machine_edx;
+    t22 = (*out_ecx);
+    t23 = (*out_edx);
     *out_ecx = t22;
     *out_edx = t23;
     t24 = AtelIdle_wraps_GetMaskedFlagByte(t21);
-    t25 = in_ecx;
-    t26 = machine_edx;
+    t25 = (*out_ecx);
+    t26 = (*out_edx);
     if ((uint32_t)(int16_t)t21 == 0u)
     {
         eax = (uint32_t)(int16_t)t24;
@@ -163,18 +161,18 @@ L_100873f7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0x1au, eax + 0x13u);
-    t28 = in_ecx;
-    t29 = machine_edx;
+    t28 = (*out_ecx);
+    t29 = (*out_edx);
     *out_edx = t29;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0x1au, esi);
-    t31 = machine_edx;
+    t31 = (*out_edx);
     *out_edx = t31;
     t32 = (XI_GLOBAL(uint32_t, 0x105781fcu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t33 = (AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, edx, &pnx_callee_edx), 0u);
-    t34 = in_ecx;
-    t35 = machine_edx;
+    t33 = (AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t34 = (*out_ecx);
+    t35 = (*out_edx);
     (content_flag_clear((uint32_t)(uint8_t)(4u)), 0u);
     return;
 L_100873e7: ;
@@ -184,9 +182,9 @@ L_100873e7: ;
         *out_edx = edx;
         t14 = (XI_GLOBAL(uint32_t, 0x10578184u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t15 = (CTkMenu_destroy_own_window(XI_CAST(uint32_t *, t14), eax, edx), 0u);
-        t16 = in_ecx;
-        t17 = machine_edx;
+        t15 = (CTkMenu_destroy_own_window(XI_CAST(uint32_t *, t14), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (*out_ecx);
+        t17 = (*out_edx);
         eax = t15;
         ecx = t16;
         edx = t17;
@@ -197,9 +195,9 @@ L_10087453: ;
     *out_edx = edx;
     t36 = (XI_GLOBAL(uint32_t, 0x105781fcu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t37 = (AtelIdle_wraps_ResetHelpAndTitle_thunk(t36, 0u, t36, edx), 0u);
-    t38 = in_ecx;
-    t39 = machine_edx;
+    t37 = (AtelIdle_wraps_ResetHelpAndTitle_thunk(t36, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t38 = (*out_ecx);
+    t39 = (*out_edx);
     (content_flag_clear((uint32_t)(uint8_t)(4u)), 0u);
 L_1008746b: ;
     return;

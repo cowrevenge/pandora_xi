@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShopBuyCtrl_YkWndShopBuyCtrl_get_title_string_10210510.h"
 
-void YkWndShopBuyCtrl_YkWndShopBuyCtrl_get_title_string(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YkWndShopBuyCtrl_YkWndShopBuyCtrl_get_title_string(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

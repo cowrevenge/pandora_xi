@@ -5,12 +5,10 @@
 #include "printWelcomeToWorld_100a31d0.h"
 #include "splitPrintMessage_100a3240.h"
 
-void AuctionMenu_do_printWelcomeToWorld(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void AuctionMenu_do_printWelcomeToWorld(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -52,9 +50,9 @@ uint32_t eax;
                 *out_ecx = (uint32_t)(uintptr_t)(self);
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-                (printWelcomeToWorld(0u, eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-                t1 = in_ecx;
-                t2 = machine_edx;
+                (printWelcomeToWorld(0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t1 = (*out_ecx);
+                t2 = (*out_edx);
                 if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) <= 0)
                 {
                     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
@@ -92,8 +90,8 @@ uint32_t eax;
                                 *out_edx = edx;
                                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
                                 t4 = (splitPrintMessage(XI_CAST(unsigned char *, ecx), t3, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx), 0u);
-                                t5 = in_ecx;
-                                t6 = machine_edx;
+                                t5 = (*out_ecx);
+                                t6 = (*out_edx);
                                 eax = t4;
                                 ecx = t5;
                                 edx = t6;
@@ -106,7 +104,7 @@ uint32_t eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t7 = (AuctionMenu_InitRecord(arg1, 0u, 0u, 0u, 0x10485178u, 0x400u, 0u), 0u);
-        t8 = machine_edx;
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }

@@ -3,7 +3,7 @@
 #include "fs_free_owned_pointer_thunk_on_static_object_g_101529a0.h"
 #include "fs_free_owned_pointer_10257870.h"
 
-uint32_t fs_free_owned_pointer_thunk_on_static_object_g(uint32_t ecx, uint32_t edx, uint32_t in_edx)
+uint32_t fs_free_owned_pointer_thunk_on_static_object_g(uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
 uint32_t ecx_val = 0x105784A8u;
     // Tail call to 0x10257860 with __fastcall convention (ecx is the first argument).
@@ -21,7 +21,7 @@ uint32_t ecx_val = 0x105784A8u;
     // The decompiler says `int *param_1`, which maps to ecx in fastcall.
     // If the target has no stack arguments, it pops 0 bytes.
     
-    uint32_t result = (fs_free_owned_pointer(ecx_val, 0u, in_edx), 0u);
+    uint32_t result = (fs_free_owned_pointer(ecx_val, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return result;
     return 0u;
 }

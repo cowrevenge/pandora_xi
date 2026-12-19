@@ -3,12 +3,9 @@
 #include "YkWndTrack_MakeList_step_world_to_map_pos_101fb440.h"
 #include "YkWndMapMain_world_to_map_pos_101f7570.h"
 
-uint32_t YkWndTrack_MakeList_step_world_to_map_pos(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+uint32_t YkWndTrack_MakeList_step_world_to_map_pos(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -25,9 +22,9 @@ double d5;
     ;
     switch (pnx_entry)
     {
-    case 0x101fb44au: eax = in_eax; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_101fb44a;
-    case 0x101fb450u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101fb450;
-    case 0x101fb4a2u: eax = in_eax; loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101fb4a2;
+    case 0x101fb44au: eax = (*out_eax); self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_101fb44a;
+    case 0x101fb450u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101fb450;
+    case 0x101fb4a2u: eax = (*out_eax); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_101fb4a2;
     default: break;
     }
 E_101fb440:
@@ -54,7 +51,7 @@ E_101fb450:
     *out_eax = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-    t8 = (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, t4), arg1, arg2, cow_f2bits(d7), cow_f2bits((double)(float)d5), 0u, 0u, cow_f2bits(d7), cow_f2bits((double)(float)d5), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t8 = (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, t4), arg1, arg2, cow_f2bits(d7), cow_f2bits((double)(float)d5), cow_f2bits(d7), cow_f2bits((double)(float)d5), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     eax = t8;
     loc_4 = t1;
 E_101fb4a2:

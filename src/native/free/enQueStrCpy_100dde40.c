@@ -3,9 +3,8 @@
 #include "enQueStrCpy_100dde40.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t enQueStrCpy(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx)
+uint32_t enQueStrCpy(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,8 +30,8 @@ unsigned af;
     }
     *out_ecx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    fn_10312090(arg1, arg3, esi, arg2, in_edx, &pnx_callee_edx);
-    t1 = in_ecx;
+    fn_10312090(arg1, arg3, esi, arg2, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_ecx);
     xi_st8(XI_PTR(unsigned char *, arg1 + esi), (uint8_t)(0u));
     edi = arg1;
     eax = 0u;

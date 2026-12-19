@@ -3,9 +3,8 @@
 #include "XiSkeletonActor_GetMaxElemPos_100c92d0.h"
 #include "XiSkeletonActor_XiSkeletonActor_elem_slot_table_100c9300.h"
 
-uint32_t XiSkeletonActor_GetMaxElemPos(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiSkeletonActor_GetMaxElemPos(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -18,14 +17,14 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100c92ddu: eax = in_eax; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c92dd;
-    case 0x100c92f0u: eax = in_eax; edx = in_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c92f0;
+    case 0x100c92ddu: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c92dd;
+    case 0x100c92f0u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c92f0;
     default: break;
     }
 E_100c92d0:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, &pnx_callee_eax), 0u);
+    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     eax = t1;
 E_100c92dd:
     *out_eax = eax;
@@ -33,7 +32,7 @@ E_100c92dd:
     t2 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (460))))((uint32_t)(uintptr_t)(self), eax, arg2));
-    t4 = in_edx;
+    t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_100c92f0:

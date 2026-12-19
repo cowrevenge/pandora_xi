@@ -3,7 +3,7 @@
 #include "CXiOpening_CXiOpening_CXiOpening_Destructor_100187d0.h"
 #include "GammaRamp_SetRGB_100170a0.h"
 
-void CXiOpening_CXiOpening_CXiOpening_Destructor(uint32_t pnx_entry, struct CXiOpening *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
+void CXiOpening_CXiOpening_CXiOpening_Destructor(uint32_t pnx_entry, struct CXiOpening *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,12 +20,12 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100187e3u: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100187e3;
-    case 0x100187f3u: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100187f3;
-    case 0x100187fdu: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100187fd;
-    case 0x1001880du: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001880d;
-    case 0x1001881cu: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001881c;
-    case 0x1001883cu: eax = machine_eax; ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001883c;
+    case 0x100187e3u: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100187e3;
+    case 0x100187f3u: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100187f3;
+    case 0x100187fdu: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100187fd;
+    case 0x1001880du: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001880d;
+    case 0x1001881cu: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct CXiOpening *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001881c;
+    case 0x1001883cu: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001883c;
     default: break;
     }
 E_100187d0:
@@ -59,7 +59,7 @@ E_100187f3:
 E_100187fd:
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))))(ecx, 1u);
-        t4 = in_ecx;
+        t4 = (*out_ecx);
         self->field_0x124 = (uint32_t)(0u);
 ;
         ecx = t4;

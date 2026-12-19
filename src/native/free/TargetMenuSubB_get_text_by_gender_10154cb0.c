@@ -3,7 +3,7 @@
 #include "TargetMenuSubB_get_text_by_gender_10154cb0.h"
 #include "TargetMenuSubB_wraps_Assign_cstr_102586d0.h"
 
-void TargetMenuSubB_get_text_by_gender(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void TargetMenuSubB_get_text_by_gender(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -27,8 +27,8 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (TargetMenuSubB_wraps_Assign_cstr(arg1, 0u, t2, t1, 0u), 0u);
-    t4 = machine_edx;
+    t3 = (TargetMenuSubB_wraps_Assign_cstr(arg1, 0u, t2, t1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
     return;
 L_10154ccd: ;
@@ -37,8 +37,8 @@ L_10154ccd: ;
     *out_eax = eax;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = (TargetMenuSubB_wraps_Assign_cstr(arg1, eax, t6, t5, 0u), 0u);
-    t8 = machine_edx;
+    t7 = (TargetMenuSubB_wraps_Assign_cstr(arg1, eax, t6, t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
 }

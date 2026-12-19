@@ -3,17 +3,17 @@
 #include "SynthFavoriteToggleMenuSubA_make_list_inner_step_b_10087b30.h"
 #include "CTkPersonaProf_OnDrawPrimitive_touch_globals_helper_10087b20.h"
 
-void SynthFavoriteToggleMenuSubA_make_list_inner_step_b(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void SynthFavoriteToggleMenuSubA_make_list_inner_step_b(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
+    cVar1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper((*out_eax));
       if (cVar1 != '\0') {
         if (param_1 < 0) {
           if (param_1 < 0x80) {
-            *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+            *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
           }
         }
         else if (param_1 < 0x80) {

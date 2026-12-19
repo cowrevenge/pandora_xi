@@ -3,7 +3,7 @@
 #include "Cell_global_state_small_i_10122410.h"
 #include "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_d_shared_step_10121ea0.h"
 
-uint32_t Cell_global_state_small_i(uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t Cell_global_state_small_i(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -13,7 +13,7 @@ uint32_t eax;
 
     *out_edx = in_edx;
     t1 = (getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_d_shared_step(4u, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

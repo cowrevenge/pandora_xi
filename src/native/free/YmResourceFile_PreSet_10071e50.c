@@ -2,10 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_PreSet_10071e50.h"
 #include "ResourceIter_FindNext_100745c0.h"
+#include "XiSkeletonActor_fn_100742b0_100742b0.h"
+#include "YmGenerater_fn_10048220_10048220.h"
 
-void YmResourceFile_PreSet(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmResourceFile_PreSet(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -24,12 +29,12 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(uintptr_t)(self));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100742b0u)((uint32_t)(uintptr_t)(self), 5u, 0u, 0xffffffffu);
-    t1 = machine_edx;
+    (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), (uint32_t *)(uintptr_t)(uintptr_t)(self), 5u, 0u, 0xffffffffu, eax, 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), edx, 0u), 0u);
+    t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = t1;
     t2 = (ResourceIter_FindNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), 0u, edx, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     if (t2 == 0u)
     {
         eax = t2;
@@ -40,12 +45,12 @@ uint32_t eax;
 L_10071e72: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(void))(uintptr_t)0x10048220u)();
-    t4 = machine_edx;
+    (YmGenerater_fn_10048220(0u, XI_CAST(struct YmGenerater *, eax), in_ebp, in_edi, edx, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = t4;
     t5 = (ResourceIter_FindNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), 0u, edx, &pnx_callee_eax), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     if (t5 != 0u)
     {
         eax = t5;

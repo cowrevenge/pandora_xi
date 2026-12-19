@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkPost_syncFocusPostwork(unsigned char *self, uint32_t in_ecx, uint32_t in_edx);
+void CTkPost_syncFocusPostwork(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx);

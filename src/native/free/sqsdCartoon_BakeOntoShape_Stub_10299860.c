@@ -3,7 +3,7 @@
 #include "sqsdCartoon_BakeOntoShape_Stub_10299860.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqsdCartoon_BakeOntoShape_Stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void sqsdCartoon_BakeOntoShape_Stub(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -12,7 +12,7 @@ void sqsdCartoon_BakeOntoShape_Stub(uint32_t in_eax, uint32_t in_ecx, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sq_debug_printf(272351308u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sq_debug_printf(272351308u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

@@ -3,7 +3,7 @@
 #include "game_call_helper_indirect_100a3620.h"
 #include "CTkChat_OnDrawPrimitive_call_helper_helper_shared_step_100a35e0.h"
 
-void game_call_helper_indirect(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void game_call_helper_indirect(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

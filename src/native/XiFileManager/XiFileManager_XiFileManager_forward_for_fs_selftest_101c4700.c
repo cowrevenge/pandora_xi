@@ -8,6 +8,6 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest(struct XiFileManage
     uint32_t pnx_callee_edx = 0u;
     uint32_t new_self = 0u;
 new_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_fileImpl))));
-    return XiFileImpl_XiFileImpl_request_temp_file_copy(XI_CAST(struct XiFileImpl *, new_self), a1, a2, a3, a4, 0u, 0u, 0u, 0u, &pnx_callee_edx);
+    return XiFileImpl_XiFileImpl_request_temp_file_copy(XI_CAST(struct XiFileImpl *, new_self), a1, a2, a3, a4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx);
     return 0u;
 }

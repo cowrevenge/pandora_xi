@@ -3,7 +3,7 @@
 #include "FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper_100f74e0.h"
 #include "FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_100f2640.h"
 
-uint32_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
+uint32_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +28,7 @@ L_100f74f8: ;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
     t1 = FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0xffffffffu, arg1, arg2);
-    t2 = in_edx;
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

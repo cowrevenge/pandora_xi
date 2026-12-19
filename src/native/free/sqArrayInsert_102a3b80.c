@@ -4,7 +4,7 @@
 #include "Sqgx_in_file_sqArray_f_102a3aa0.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,7 +15,7 @@ void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_
     uint32_t puVar1;
     int iVar2;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) == (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20))) {
-        (Sqgx_in_file_sqArray_f(XI_CAST(uint32_t *, param_1), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), in_eax, 0u, 0u, in_ecx, 0u, in_edx, 0u), 0u);
+        (Sqgx_in_file_sqArray_f(XI_CAST(uint32_t *, param_1), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), in_eax, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u), 0u);
       }
       iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28));
       if (iVar2 <= param_2) {
@@ -24,8 +24,8 @@ void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_
         return;
       }
       if (param_2 < 0) {
-        sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
-        sq_debug_printf(0x103bd804u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272316316u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103bd804u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         return;
       }
       for (; param_2 < iVar2; iVar2 = iVar2 + -1) {

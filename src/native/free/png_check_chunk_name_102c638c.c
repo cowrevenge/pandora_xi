@@ -3,7 +3,7 @@
 #include "png_check_chunk_name_102c638c.h"
 #include "png_chunk_error_102bca45.h"
 
-void png_check_chunk_name(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void png_check_chunk_name(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -53,7 +53,7 @@ L_102c63ca: ;
     if ((uint8_t)eax >= 0x61u) goto L_102c63ed;
 L_102c63dd: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (png_chunk_error(0u, XI_CAST(unsigned char *, arg1), 0x103c9484u, eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_edx, arg1, 0x103c9484u, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (png_chunk_error(0u, XI_CAST(unsigned char *, arg1), 0x103c9484u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, arg1, 0x103c9484u, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 L_102c63ed: ;
     return;
 }

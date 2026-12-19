@@ -7,16 +7,13 @@
 #include "perror_fragment_10316dab.h"
 #include "tcpCloseList_1026cc50.h"
 
-void ntTcpServerInit(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void ntTcpServerInit(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_df = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
@@ -58,17 +55,17 @@ uint32_t eax;
 ;
     switch (pnx_entry)
     {
-    case 0x1026dc6au: in_eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026dc6a;
-    case 0x1026dc6fu: eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026dc6f;
-    case 0x1026dca7u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1026dca7;
-    case 0x1026dca9u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1026dca9;
-    case 0x1026dccau: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1026dcca;
-    case 0x1026dcccu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1026dccc;
-    case 0x1026dcd3u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1026dcd3;
-    case 0x1026dcfau: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1026dcfa;
-    case 0x1026dcfcu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1026dcfc;
-    case 0x1026dcfeu: in_eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026dcfe;
-    case 0x1026dd00u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; goto E_1026dd00;
+    case 0x1026dc6au: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026dc6a;
+    case 0x1026dc6fu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026dc6f;
+    case 0x1026dca7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026dca7;
+    case 0x1026dca9u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026dca9;
+    case 0x1026dccau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026dcca;
+    case 0x1026dcccu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026dccc;
+    case 0x1026dcd3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_1026dcd3;
+    case 0x1026dcfau: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026dcfa;
+    case 0x1026dcfcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026dcfc;
+    case 0x1026dcfeu: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026dcfe;
+    case 0x1026dd00u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026dd00;
     default: break;
     }
 E_1026dc4c:
@@ -94,8 +91,8 @@ E_1026dcd3:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-8)));
     t14 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))))(0x103b1010u);   /* kernel32.dll!OutputDebugStringA */
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     *out_cf = 0u;
     *out_pf = PARITY(0u);
     *out_af = 0u;
@@ -104,15 +101,15 @@ E_1026dcd3:
     *out_of = 0u;
     *out_edx = t16;
     t17 = (perror_fragment(0u), 0u);
-    t18 = machine_edx;
+    t18 = (*out_edx);
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aeacu))));
     *out_ecx = (XI_GLOBAL(uint32_t, 0x1099aeacu));
     *out_edx = t18;
     t19 = (XI_GLOBAL(uint32_t, 0x1099aeacu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026db44u)(t19, xi_ld32(pnx_sp0 + (-8)), xi_ld32(pnx_sp0 + (-4)));
-    t20 = in_ecx;
-    t21 = machine_edx;
+    t20 = (*out_ecx);
+    t21 = (*out_edx);
     eax = 0u;
     ecx = t20;
     edx = t21;
@@ -129,7 +126,7 @@ E_1026dd00:
     t22 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t23 = (perror_fragment(0u), 0u);
-    t24 = machine_edx;
+    t24 = (*out_edx);
     *out_esi = t22;
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t24;
@@ -146,20 +143,20 @@ E_1026dc6f:
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x1099aeacu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t2 = fn_103169e0(0u, t1, 0x103907e8u, 0x1007cu, in_df, eax, ecx, in_edi, edx, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t2 = fn_103169e0(0u, t1, 0x103907e8u, 0x1007cu, in_df, eax, ecx, in_edi, edx, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     *out_ecx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = (tcpCloseList(0u, 0u, machine_eax, 0u, in_ecx, 0u, t4, 0u, 0u, t4, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = (tcpCloseList(0u, 0u, 0u, 0u, t4, 0u, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x1068a328u));
     *out_ecx = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t8 = (ntTcp_init_socket_state(0x1068a328u, 0u, in_ecx, t7, 0u), 0u);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = (ntTcp_init_socket_state(0x1068a328u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if (t8 != 0u)
     {
         eax = t8;
@@ -187,9 +184,9 @@ E_1026dca9:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t11 = (ntTcpServerInit_step_nt_queue_push(0x1089a928u, 0x1081a928u, 0x10u, 0x400u, 0x10u, 0x10u, edx, edx, 0x1081a928u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_ebp, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-    t12 = in_ecx;
-    t13 = machine_edx;
+    t11 = (ntTcpServerInit_step_nt_queue_push(0x1089a928u, 0x1081a928u, 0x10u, 0x400u, 0x10u, 0x10u, edx, 0x1081a928u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if (t11 != 0u)
     {
         ecx = t12;

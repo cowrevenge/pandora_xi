@@ -3,7 +3,7 @@
 #include "CTkPost_PhaseSelectWay_1014d400.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -29,7 +29,7 @@ void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx,
 ;
           return;
         }
-        (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        (YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
 ;
         return;
@@ -60,7 +60,7 @@ void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx,
       default:
         return;
       }
-      (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, 0u, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+      (YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
     switchD_1014d431_caseD_4:
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
 ;

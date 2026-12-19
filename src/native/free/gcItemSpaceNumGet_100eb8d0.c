@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eb8d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcItemSpaceNumGet_100eb8d0.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
 
-uint32_t gcItemSpaceNumGet(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcItemSpaceNumGet(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,9 +31,9 @@ L_100eb8ea: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(arg1);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = gcItemMaxSpaceGet(arg1, (uint32_t *)(uintptr_t)(out_ecx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 <= 1u)
     {
         loc_4 = 0u;
@@ -53,9 +54,9 @@ L_100eb913: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb940u)(arg1);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t4 = gcItemMaxSpaceGet(arg1, (uint32_t *)(uintptr_t)(out_ecx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((uint8_t)((uint8_t)ebx + 1u) < (uint8_t)t4)
     {
         eax = t4;

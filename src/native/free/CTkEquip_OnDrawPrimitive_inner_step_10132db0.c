@@ -3,7 +3,7 @@
 #include "CTkEquip_OnDrawPrimitive_inner_step_10132db0.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkEquip_OnDrawPrimitive_inner_step(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkEquip_OnDrawPrimitive_inner_step(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
