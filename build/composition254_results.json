@@ -1,0 +1,1225 @@
+{
+ "10160fb0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "37/37",
+   "clean": 100,
+   "secs": 336,
+   "stubbed": [
+    "100e4be0",
+    "100e4c00"
+   ]
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "37/37",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": [
+    "100e4be0",
+    "100e4c00"
+   ]
+  },
+  "callees": [
+   "100e4be0",
+   "100e4c00"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "37/37",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10003040": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "13/13",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": [
+    "100035a0"
+   ]
+  },
+  "real": {
+   "tier": "fail",
+   "why": "call count",
+   "blocks": "5/13",
+   "clean": 1001,
+   "secs": 19,
+   "stubbed": [
+    "100035a0"
+   ]
+  },
+  "callees": [
+   "100035a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "13/13",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10003640": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 6,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 6,
+   "stubbed": []
+  },
+  "callees": [
+   "10003700"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10010340": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10010360": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100279a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1001e6c0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "100279a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10023010": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "72/72",
+   "clean": 100,
+   "secs": 6,
+   "stubbed": [
+    "10022fd0"
+   ]
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "72/72",
+   "clean": 100,
+   "secs": 9,
+   "stubbed": [
+    "10022fd0"
+   ]
+  },
+  "callees": [
+   "10022fd0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "72/72",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "100298e0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10029900": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 11,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "100279a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10029920": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10029960": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10029980": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "100279a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "100299c0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10029a20": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10029a40": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100279a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10033620": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10033670": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10027990"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1007d1a0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "15/15",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "15/15",
+   "clean": 100,
+   "secs": 6,
+   "stubbed": []
+  },
+  "callees": [
+   "100e96e0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "15/15",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10081780": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 6,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100814a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "100a5660": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100814a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "100a56b0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100814a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "100a5700": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100a5730"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "100a5720": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100a5760"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "100b3540": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "19/19",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "19/19",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "1008e4b0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "19/19",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1010f340": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 10,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 28,
+   "stubbed": []
+  },
+  "callees": [
+   "101122b0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1010f510": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 14,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10112420"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "101100b0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 6,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10112520"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10112380": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "61/61",
+   "clean": 380,
+   "secs": 18,
+   "stubbed": [
+    "10110b20"
+   ]
+  },
+  "real": {
+   "tier": "fail",
+   "why": "fault",
+   "blocks": "61/61",
+   "clean": 914,
+   "secs": 21,
+   "stubbed": [
+    "10110b20"
+   ]
+  },
+  "callees": [
+   "10110b20"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "61/61",
+   "clean": 381,
+   "why": ""
+  }
+ },
+ "10124290": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "17/17",
+   "clean": 417,
+   "secs": 6,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "17/17",
+   "clean": 417,
+   "secs": 6,
+   "stubbed": []
+  },
+  "callees": [
+   "10124110"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "17/17",
+   "clean": 417,
+   "why": ""
+  }
+ },
+ "10126290": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "3/3",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "1015edb0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "3/3",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "101315b0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 14,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10132180": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "26/26",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "26/26",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "100fd350"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "26/26",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10137690": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "101389b0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10139f30": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 6,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1013a980": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1013aab0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1013ab80": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1013f590": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "101446e0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "101461d0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "4/4",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "4/4",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "1015d900": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "25/25",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "25/25",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "1015d9a0"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "25/25",
+   "clean": 100,
+   "why": ""
+  }
+ },
+ "10161fb0": {
+  "stub": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "7/7",
+   "clean": 100,
+   "secs": 5,
+   "stubbed": []
+  },
+  "real": {
+   "tier": "gold",
+   "why": "",
+   "blocks": "7/7",
+   "clean": 100,
+   "secs": 4,
+   "stubbed": []
+  },
+  "callees": [
+   "10126330"
+  ],
+  "trusted": true,
+  "stored": {
+   "tier": "gold",
+   "blocks": "7/7",
+   "clean": 100,
+   "why": ""
+  }
+ }
+}

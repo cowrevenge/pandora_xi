@@ -1,0 +1,50 @@
+Pass 254 composition check (17 passes overdue) + the check is now ON the board + two lanes closed as instrument artifacts
+
+No station rule shipped, so pass 254 claims no gold. It runs the check the goal asks for every 10 passes, which
+had gone unrun since pass 236, and fixes the reason it slipped: the board had no line for it, and a number that
+is not on the board is a number that gets forgotten.
+
+COMPOSITION CHECK over the WHOLE population: 43 gold callers whose callees are all gold (the goal's 200 ceiling
+is not binding - the number says so on its face), each rejudged TWICE, reference stub vs the REAL callee body,
+one row per judge_x86 call on its own PNX_X86_TAG scratch so the standing drain never stops, never writing the
+counted store. The selector uses judge_native.callees_of_235, the same function the callee stamp uses, not an
+include regex, so a callee reached through the shim seam counts as a call.
+
+TWO FAILURES, booked as a group in notes/COMPOSITION.csv: 10003040 (callee 100035a0) is gold 13/13 under a stub
+and fail / call count blocks 5/13 with the real body; 10112380 (callee 10110b20) is gold 61/61 under a stub and
+fail / fault with the real body. Both callees are themselves gold, so the failure is in the CALL and not in the
+callee body - the signature the goal predicted. 41 of 43 are gold in both arms: a two-row group, not a collapse.
+
+THE MORE IMPORTANT NUMBER, and the reason the board changed: only 4 of 43 rows exercised a reference stub at
+all. build/stubwhy254.py asks the AUTHORITY (tools/judge_stubs.stub_for, the function the judge calls) rather
+than trusting my own label, and the 39 no-fire rows split with named reasons - 35 are tail-seam rows with
+PNX_STUB_SEAM222 still OFF (expected, not a defect), 2 callees are refused with the station's own sentence
+'original reads g->eax which the signature does not supply' (the pass-221/226 lane), and 2 are a named
+follow-up whose shim uses the cow_lift_ spelling with the by-name call in the unit. With PNX_REF_STUBS off by
+default and the seam stub off, most gold is gold against the REAL body and the stub path is barely tested - a
+Phase 1 truth that was invisible while no board line named it. tools/status.py gained module-level
+composition_254(), asserted against the real tree (pass 254, 43 rows, both failures named, fired count present)
+and printing NOT MEASURED instead of an old value.
+
+TWO LANES CLOSED WITH MEASUREMENT, both my own instruments over-counting: (a) the x87/segment in_<field> half of
+the pass-253 shape - with the STRICTER faithfulness test these words need (no out_<field>, no pnx_st/top/fcw
+view, no g-> x87 state) it is 19 safe rows of 143, ALL naming fswx only, 13 failing rows / 190,320 B and 0 gold
+- under the bar, so listed in build/x87field254.json and not fixed. (b) the 'installed header declares a leaked
+callee local' lane, carried as 40 rows: accepting an ASSIGNMENT as proof returns 205 rows, but assigning a
+parameter in a body is normal and all 21,505 units compile; requiring a TYPED declaration returns 3 rows, all
+of them my parser reading uint32_t f(void); as a parameter named void, whose real state is compile_blocked (a
+NO_ANSWER). There is no 40-row class, and the 5,586 headers declaring param_1 declare real parameters. Fixing
+it on the loose number would have re-rendered hundreds of callers to chase a phantom.
+
+PRICED ASK INSTEAD OF A WAIT (never ask and wait): leaf|out-of-region write (206 rows / 288,933 B), the largest
+un-walled cell, is a page-LIFETIME asymmetry, not our arithmetic - deadc0de is what oorv_read returns when the
+page is gone and store=missing holds on BOTH sides. Our unhashed runtime/*.c has no heap or page code at all (0
+hits for g_next_heap/HeapAlloc/gwin_/commit/VirtualAlloc); the owner is vendor runtime/portable/k32.c and
+gwin.c, both inside the 15 JUDGE_FILES. A station rule can only change the UNIT, and the unit is not what
+differs, so inventing one would dress a harness asymmetry as our defect and risk the tree for a number that
+would not move. It is written up in the new notes/ASKS.md with its raw line, its authority, the --self
+discriminator already run and a reopen condition, and the loop moved on.
+
+Board at this commit: 3,255 gold of 11,735 judged (27.7%), 3,193 control-trusted, native 100.0%, x64 21,505
+ok / 0 fail, x86 21,505 ok / 0 fail, pointer-width 0, DLL LINKED, 8 WALL groups. The +8 gold since pass 253 is
+the drain re-asking fingerprint-moved rows, not this pass.

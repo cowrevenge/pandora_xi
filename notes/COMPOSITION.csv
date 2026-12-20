@@ -1,26 +1,44 @@
 entry,callees,stub_tier,stub_why,stub_blocks,stub_clean,real_tier,real_why,real_blocks,real_clean,stored_blocks,stored_clean,stub_arm_replaced,verdict,trusted
+10160fb0,"100e4be0,100e4c00",gold,,37/37,100,gold,,37/37,100,37/37,100,"100e4be0,100e4c00",ok,True
+10003040,100035a0,gold,,13/13,100,fail,call count,5/13,1001,13/13,100,100035a0,not gold with the real callee (gold depends on the stub),True
 10003640,10003700,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-1000d3d0,1000d620,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10010340,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10010360,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100192f0,10019270,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100194e0,10019270,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-1001a650,10032a70,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 1001e6c0,100279a0,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10023010,10022fd0,gold,,72/72,100,gold,,72/72,100,72/72,100,10022fd0,ok,True
 100298e0,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029900,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029920,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-10029940,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029960,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029980,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 100299c0,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
-100299e0,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029a20,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10029a40,100279a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10033620,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10033670,10027990,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1007d1a0,100e96e0,gold,,15/15,100,gold,,15/15,100,15/15,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10081780,100814a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 100a5660,100814a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 100a56b0,100814a0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 100a5700,100a5730,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+100a5720,100a5760,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+100b3540,1008e4b0,gold,,19/19,100,gold,,19/19,100,19/19,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1010f340,101122b0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1010f510,10112420,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+101100b0,10112520,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10112380,10110b20,gold,,61/61,380,fail,fault,61/61,914,61/61,381,10110b20,not gold with the real callee (gold depends on the stub),True
+10124290,10124110,gold,,17/17,417,gold,,17/17,417,17/17,417,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10126290,1015edb0,gold,,3/3,100,gold,,3/3,100,3/3,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+101315b0,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10132180,100fd350,gold,,26/26,100,gold,,26/26,100,26/26,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10137690,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+101389b0,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10139f30,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1013a980,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1013aab0,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1013ab80,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1013f590,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+101446e0,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+101461d0,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1015d900,1015d9a0,gold,,25/25,100,gold,,25/25,100,25/25,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+10161fb0,10126330,gold,,7/7,100,gold,,7/7,100,7/7,100,NONE,"stub arm did not fire (stub refused, real body linked)",True

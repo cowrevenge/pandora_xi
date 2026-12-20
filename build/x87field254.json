@@ -1,0 +1,581 @@
+{
+ "safe": [
+  {
+   "e": "1003f440",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 35226,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1003f8a0",
+     "YmDistVumElem_fn_1003f8a0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\YmDistVumElem\\YmDistVumElem_fn_1003f440_1003f440.c"
+  },
+  {
+   "e": "1003fc30",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 4630,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1003f8a0",
+     "YmDistVumElem_fn_1003f8a0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YmDistVumElem_DisableEffect_1003fc30.c"
+  },
+  {
+   "e": "10043590",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 11561,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1003f8a0",
+     "YmDistVumElem_fn_1003f8a0",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CMoDistMorphElem_UpdateMorphBlend_10043590.c"
+  },
+  {
+   "e": "100531d0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 15942,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YmGenerater_create_elem_task_100531d0.c"
+  },
+  {
+   "e": "100542f0",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 5163,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10048000",
+     "YmGenerater_dtor",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\YmGenerater_SysClose_100542f0.c"
+  },
+  {
+   "e": "10085060",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 16354,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     12,
+     "10053a00",
+     "Generator_StopGenerators",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CXiActor_SpawnResourceGenerators_10085060.c"
+  },
+  {
+   "e": "1008f200",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 2281,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1001e780",
+     "Camera_SetTargetIfMoved",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiAtelBuff_ResetCamera_1008f200.c"
+  },
+  {
+   "e": "10093b70",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 19654,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "100ae3f0",
+     "XiEvent_ResetActersAndGlobals",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\Acter_ShutdownGlobals_10093b70.c"
+  },
+  {
+   "e": "1009ee60",
+   "tier": "fail",
+   "why": "call count",
+   "bytes": 34323,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1009ecc0",
+     "RecvWpos_step_spell_id_is_valid_a",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     4,
+     "1008f200",
+     "XiAtelBuff_ResetCamera",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\RecvWpos_1009ee60.c"
+  },
+  {
+   "e": "100a5e10",
+   "tier": "fail",
+   "why": "fault",
+   "bytes": 8847,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10021110",
+     "YmCameraManager_SetEye_P7XiActor",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\XiControlActor_UpdateCamera_100a5e10.c"
+  },
+  {
+   "e": "100d7240",
+   "tier": "fail",
+   "why": "fpu control word",
+   "bytes": 6638,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "100c52a0",
+     "CXiSkeletonActor_Constructor_1Arg",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\XiSkeletonActor\\XiSkeletonActor_XiSkeletonActor_ctor_full_100d7240.c"
+  },
+  {
+   "e": "10138020",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 10113,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "10137b80",
+     "CTkFullLog_CTkFullLog_draw_tab_strip",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkFullLog_OnDrawPrimitive_10138020.c"
+  },
+  {
+   "e": "1014f960",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 9203,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     9,
+     "1014fa80",
+     "CTkSubWindow_DrawMP",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1014fb10",
+     "CTkSubWindow_DrawTP",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     6,
+     "1014feb0",
+     "CTkSubWindow_DrawTime",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1014fe20",
+     "CTkSubWindow_do_draw_string_right",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     8,
+     "1014fb90",
+     "menu_subwindo_OnDrawPrimitive_step_draw_string_right",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "1014fc20",
+     "menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\menu_subwindo_OnDrawPrimitive_1014f960.c"
+  },
+  {
+   "e": "101587f0",
+   "tier": "fail",
+   "why": "eax",
+   "bytes": 30039,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10158c40",
+     "CTkInputCtrl_GetLRTarget",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10158ca0",
+     "CTkInputCtrl_GetShortCutTarget",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10083ec0",
+     "CXiActor_FindNearestToTarget_Mode0",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10083ee0",
+     "CXiActor_FindNearestToTarget_Mode1",
+     "in_fswx"
+    ],
+    [
+     "fswx",
+     "in_fswx",
+     7,
+     "10083f00",
+     "XiActor_CXiActor_FindNearestToTarget_Mode2",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkInputCtrl_LockTarget_101587f0.c"
+  },
+  {
+   "e": "101585f0",
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 11260,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10158b40",
+     "Target_ActOrTrySubSelect",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\CTkInputCtrl_SelectTarget_101585f0.c"
+  },
+  {
+   "e": "1017c8b0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 5624,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     5,
+     "10181bb0",
+     "VisibleCheck",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\KO_MapLocation_VisibleCheck_Block_1017c8b0.c"
+  },
+  {
+   "e": "10196c90",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 19898,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10196a20",
+     "FsConfigMenu_DrawButtonShape",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsLanguageConfigMenu_OnDrawPrimitive_10196c90.c"
+  },
+  {
+   "e": "101970a0",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 19258,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10196a20",
+     "FsConfigMenu_DrawButtonShape",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\free\\FsLanguageConfigEngMenu_OnDrawPrimitive_101970a0.c"
+  },
+  {
+   "e": "1019b030",
+   "tier": "error",
+   "why": "link_error",
+   "bytes": 14847,
+   "hits": [
+    [
+     "fswx",
+     "in_fswx",
+     10,
+     "10196a20",
+     "FsConfigMenu_DrawButtonShape",
+     "in_fswx"
+    ]
+   ],
+   "flags": [],
+   "other": [
+    "fswx"
+   ],
+   "safe_fields": [
+    "fswx"
+   ],
+   "risky": [],
+   "path": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\src\\native\\menu_keylayou\\menu_keylayou_fn_1019b030_1019b030.c"
+  }
+ ],
+ "failed": [
+  "1003f440",
+  "1003fc30",
+  "10043590",
+  "100531d0",
+  "100542f0",
+  "10085060",
+  "1008f200",
+  "1009ee60",
+  "100a5e10",
+  "100d7240",
+  "10138020",
+  "1014f960",
+  "101587f0"
+ ],
+ "gold": [],
+ "why": {
+  "fault": 8,
+  "call count": 1,
+  "fpu control word": 1,
+  "eax": 3
+ }
+}

@@ -775,6 +775,16 @@ def render(m):
         # describes was describing a different one. Accept either name; '?' when neither is present.
         _lsha = m['last'].get('commit') or m['last'].get('sha') or '?'
         _where = '' if _lsha in ('?', m['sha']) else ' (recorded at %s; this board at %s)' % (_lsha, m['sha'])
+        _comp254 = None
+        try:
+            _comp254 = composition_254(ROOT)
+        except Exception:                                             # noqa: BLE001
+            _comp254 = None                                           # a board line never breaks a build
+        if _comp254 is None:
+            ap('Composition check (goal: every 10 passes): NOT MEASURED (no '
+               'build/composition<NNN>_results.json - run build/composition254.py)')
+        else:
+            ap(_comp254)
         ap('Last pass: pass %s%s | class: %s | group taken: %s | rule changed: %s | %s native, %s gold, '
            'x64 errors %s -> %s%s'
            % (_lp, _where, m['last'].get('class', '?'),
@@ -823,6 +833,57 @@ def install(board_text):
         pre.rstrip('\n') + '\n\n' + BEGIN + '\n\n' + board_text.rstrip('\n') + '\n\n' + END
         + '\n\n' + rest.lstrip('\n'))
     return len(board_text.splitlines())
+
+
+
+def composition_254(root=None):
+    """The composition-check line, recounted from the artefacts on disk. None if never measured.
+
+    The goal runs this check every 10 passes (take gold callers whose callees are all gold, rejudge them with
+    the REAL callee in place of the reference stub). Until pass 254 the board had no line for it, which is how
+    it went 17 passes without running. Nothing here is carried forward: it reads the newest
+    build/composition<NNN>_results.json and notes/COMPOSITION.csv on this run, and says NOT MEASURED if they
+    are not there.
+    """
+    import json as _json
+    import time as _time
+    root = root or ROOT
+    bdir = os.path.join(root, 'build')
+    try:
+        cands = [f for f in os.listdir(bdir)
+                 if re.fullmatch(r'composition(\d+)_results\.json', f)]
+    except OSError:
+        return None
+    if not cands:
+        return None
+    name = sorted(cands)[-1]
+    mnum = re.fullmatch(r'composition(\d+)_results\.json', name)
+    num = mnum.group(1) if mnum else '?'
+    try:
+        d = _json.load(open(os.path.join(bdir, name), encoding='utf-8', errors='replace'))
+    except Exception:                                                 # noqa: BLE001
+        return None
+    if not isinstance(d, dict) or not d:
+        return None
+    both, fails, fired = 0, [], 0
+    for e, v in d.items():
+        v = v or {}
+        st, rl = v.get('stub') or {}, v.get('real') or {}
+        if (st.get('tier') == 'gold') and (rl.get('tier') == 'gold'):
+            both += 1
+        if rl.get('tier') != 'gold':
+            fails.append(e)
+        if st.get('stubbed'):
+            fired += 1
+    try:
+        when = _time.strftime('%Y-%m-%d', _time.localtime(
+            os.path.getmtime(os.path.join(bdir, name))))
+    except OSError:
+        when = '?'
+    return ('Composition check (goal: every 10 passes): last run pass %s at %s | rows %d | gold under BOTH '
+            'arms %d | FAILURES with the real callee %d%s | reference stub actually fired %d/%d'
+            % (num, when, len(d), both, len(fails),
+               (' [%s]' % ','.join(sorted(fails)[:6])) if fails else '', fired, len(d)))
 
 
 def main():

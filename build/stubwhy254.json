@@ -1,0 +1,930 @@
+{
+ "reasons": {
+  "built": 42,
+  "original reads g->eax which the signature does not supply": 2
+ },
+ "rows": {
+  "10160fb0": {
+   "callees": [
+    "100e4be0",
+    "100e4c00"
+   ],
+   "stubbed_in_arm": [
+    "100e4be0",
+    "100e4c00"
+   ],
+   "per_callee": [
+    {
+     "callee": "100e4be0",
+     "built": true,
+     "why": "stubbed CTkMenuResource_do_RecvEquipList_shared_step via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "CTkMenuResource_do_RecvEquipList_shared_step_100e4be0.h",
+     "name": "CTkMenuResource_do_RecvEquipList_shared_step"
+    },
+    {
+     "callee": "100e4c00",
+     "built": true,
+     "why": "stubbed RecvEquipList via cow_cdecl (2 word(s), cleanup 0, ret u32)",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "RecvEquipList_100e4c00.h",
+     "name": "RecvEquipList"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10003040": {
+   "callees": [
+    "100035a0"
+   ],
+   "stubbed_in_arm": [
+    "100035a0"
+   ],
+   "per_callee": [
+    {
+     "callee": "100035a0",
+     "built": true,
+     "why": "stubbed Gfx_DestroyD3DHolder_noop_helper via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "Gfx_DestroyD3DHolder_noop_helper_100035a0.h",
+     "name": "Gfx_DestroyD3DHolder_noop_helper"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "fail"
+  },
+  "10003640": {
+   "callees": [
+    "10003700"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10003700",
+     "built": true,
+     "why": "stubbed Gfx_ResetObject_fields via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "Gfx_ResetObject_fields_10003700.h",
+     "name": "Gfx_ResetObject_fields"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10010340": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10010360": {
+   "callees": [
+    "100279a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100279a0",
+     "built": true,
+     "why": "stubbed MathVector_Nop via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_Nop_100279a0.h",
+     "name": "MathVector_Nop"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1001e6c0": {
+   "callees": [
+    "100279a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100279a0",
+     "built": true,
+     "why": "stubbed MathVector_Nop via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_Nop_100279a0.h",
+     "name": "MathVector_Nop"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10023010": {
+   "callees": [
+    "10022fd0"
+   ],
+   "stubbed_in_arm": [
+    "10022fd0"
+   ],
+   "per_callee": [
+    {
+     "callee": "10022fd0",
+     "built": true,
+     "why": "stubbed CYyModelDt_PrepareRenderState_inner_step_shared_step via cow_stdcall (2 word(s), cleanup 8, ret u32)",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "CYyModelDt_PrepareRenderState_inner_step_shared_step_10022fd0.h",
+     "name": "CYyModelDt_PrepareRenderState_inner_step_shared_step"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "100298e0": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10029900": {
+   "callees": [
+    "100279a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100279a0",
+     "built": true,
+     "why": "stubbed MathVector_Nop via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_Nop_100279a0.h",
+     "name": "MathVector_Nop"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10029920": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10029960": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10029980": {
+   "callees": [
+    "100279a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100279a0",
+     "built": true,
+     "why": "stubbed MathVector_Nop via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_Nop_100279a0.h",
+     "name": "MathVector_Nop"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "100299c0": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10029a20": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10029a40": {
+   "callees": [
+    "100279a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100279a0",
+     "built": true,
+     "why": "stubbed MathVector_Nop via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_Nop_100279a0.h",
+     "name": "MathVector_Nop"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10033620": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10033670": {
+   "callees": [
+    "10027990"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10027990",
+     "built": true,
+     "why": "stubbed MathVector_ReturnThis via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "MathVector_ReturnThis_10027990.h",
+     "name": "MathVector_ReturnThis"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1007d1a0": {
+   "callees": [
+    "100e96e0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100e96e0",
+     "built": false,
+     "why": "original reads g->eax which the signature does not supply",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "gcGroupComlinkNameSet_100e96e0.h",
+     "name": "gcGroupComlinkNameSet"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10081780": {
+   "callees": [
+    "100814a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100814a0",
+     "built": true,
+     "why": "stubbed ActorHandle_Constructor via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "ActorHandle_Constructor_100814a0.h",
+     "name": "ActorHandle_Constructor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "100a5660": {
+   "callees": [
+    "100814a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100814a0",
+     "built": true,
+     "why": "stubbed ActorHandle_Constructor via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "ActorHandle_Constructor_100814a0.h",
+     "name": "ActorHandle_Constructor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "100a56b0": {
+   "callees": [
+    "100814a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100814a0",
+     "built": true,
+     "why": "stubbed ActorHandle_Constructor via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "ActorHandle_Constructor_100814a0.h",
+     "name": "ActorHandle_Constructor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "100a5700": {
+   "callees": [
+    "100a5730"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100a5730",
+     "built": true,
+     "why": "stubbed XiControlActor_XiControlActor_compute via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "XiControlActor_XiControlActor_compute_100a5730.h",
+     "name": "XiControlActor_XiControlActor_compute"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "100a5720": {
+   "callees": [
+    "100a5760"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100a5760",
+     "built": true,
+     "why": "stubbed XiControlActor_set_timer_const via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "XiControlActor_set_timer_const_100a5760.h",
+     "name": "XiControlActor_set_timer_const"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "100b3540": {
+   "callees": [
+    "1008e4b0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "1008e4b0",
+     "built": true,
+     "why": "stubbed XiAtelBuff_SetEventHideFlag via cow_thiscall (1 word(s), cleanup 4, ret void)",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "XiAtelBuff_SetEventHideFlag_1008e4b0.h",
+     "name": "XiAtelBuff_SetEventHideFlag"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1010f340": {
+   "callees": [
+    "101122b0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "101122b0",
+     "built": true,
+     "why": "stubbed FDtNodeSlotIter_dtor via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "FDtNodeSlotIter_dtor_101122b0.h",
+     "name": "FDtNodeSlotIter_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1010f510": {
+   "callees": [
+    "10112420"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10112420",
+     "built": true,
+     "why": "stubbed FDtNodeSlotIter_IsDone via cow_thiscall_cdecl (0 word(s), cleanup 0, ret u32)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "FDtNodeSlotIter_IsDone_10112420.h",
+     "name": "FDtNodeSlotIter_IsDone"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "101100b0": {
+   "callees": [
+    "10112520"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10112520",
+     "built": true,
+     "why": "stubbed FDtObject_dtor via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "FDtObject_dtor_10112520.h",
+     "name": "FDtObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10112380": {
+   "callees": [
+    "10110b20"
+   ],
+   "stubbed_in_arm": [
+    "10110b20"
+   ],
+   "per_callee": [
+    {
+     "callee": "10110b20",
+     "built": true,
+     "why": "stubbed FDtSubSlot_fn_10110b20 via cow_thiscall_cdecl (0 word(s), cleanup 0, ret u32)",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "FDtSubSlot_fn_10110b20_10110b20.h",
+     "name": "FDtSubSlot_fn_10110b20"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "fail"
+  },
+  "10124290": {
+   "callees": [
+    "10124110"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10124110",
+     "built": false,
+     "why": "original reads g->eax which the signature does not supply",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "Cursor_GetFlagBit4_10124110.h",
+     "name": "Cursor_GetFlagBit4"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10126290": {
+   "callees": [
+    "1015edb0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "1015edb0",
+     "built": true,
+     "why": "stubbed CTkMenuMng_HaveActiveWindow via cow_thiscall_cdecl (0 word(s), cleanup 0, ret strict, strict return: mask 0 compares eax and the helper returns g->eax)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkMenuMng_HaveActiveWindow_1015edb0.h",
+     "name": "CTkMenuMng_HaveActiveWindow"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "101315b0": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10132180": {
+   "callees": [
+    "100fd350"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "100fd350",
+     "built": true,
+     "why": "stubbed menu_level_fn_100fd350 via cow_cdecl (0 word(s), cleanup 0, ret u32)",
+     "tail_seam_of_row": false,
+     "callee_tail_seam": false,
+     "header": "menu_level_fn_100fd350_100fd350.h",
+     "name": "menu_level_fn_100fd350"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10137690": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "101389b0": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10139f30": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1013a980": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1013aab0": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1013ab80": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1013f590": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "101446e0": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "101461d0": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "1015d900": {
+   "callees": [
+    "1015d9a0"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "1015d9a0",
+     "built": true,
+     "why": "stubbed CTkMenuMng_ZoneInit via cow_cdecl (1 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkMenuMng_ZoneInit_1015d9a0.h",
+     "name": "CTkMenuMng_ZoneInit"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  },
+  "10161fb0": {
+   "callees": [
+    "10126330"
+   ],
+   "stubbed_in_arm": [],
+   "per_callee": [
+    {
+     "callee": "10126330",
+     "built": true,
+     "why": "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)",
+     "tail_seam_of_row": true,
+     "callee_tail_seam": false,
+     "header": "CTkObject_dtor_10126330.h",
+     "name": "CTkObject_dtor"
+    }
+   ],
+   "stub_tier": "gold",
+   "real_tier": "gold"
+  }
+ },
+ "nofire": [
+  "10003640",
+  "10010340",
+  "10010360",
+  "1001e6c0",
+  "100298e0",
+  "10029900",
+  "10029920",
+  "10029960",
+  "10029980",
+  "100299c0",
+  "10029a20",
+  "10029a40",
+  "10033620",
+  "10033670",
+  "1007d1a0",
+  "10081780",
+  "100a5660",
+  "100a56b0",
+  "100a5700",
+  "100a5720",
+  "100b3540",
+  "1010f340",
+  "1010f510",
+  "101100b0",
+  "10124290",
+  "10126290",
+  "101315b0",
+  "10132180",
+  "10137690",
+  "101389b0",
+  "10139f30",
+  "1013a980",
+  "1013aab0",
+  "1013ab80",
+  "1013f590",
+  "101446e0",
+  "101461d0",
+  "1015d900",
+  "10161fb0"
+ ],
+ "tail": [
+  "10003640",
+  "10010340",
+  "10010360",
+  "1001e6c0",
+  "100298e0",
+  "10029900",
+  "10029920",
+  "10029960",
+  "10029980",
+  "100299c0",
+  "10029a20",
+  "10029a40",
+  "10033620",
+  "10033670",
+  "10081780",
+  "100a5660",
+  "100a56b0",
+  "100a5700",
+  "100a5720",
+  "1010f340",
+  "1010f510",
+  "101100b0",
+  "10126290",
+  "101315b0",
+  "10137690",
+  "101389b0",
+  "10139f30",
+  "1013a980",
+  "1013aab0",
+  "1013ab80",
+  "1013f590",
+  "101446e0",
+  "101461d0",
+  "1015d900",
+  "10161fb0"
+ ],
+ "refused": [
+  "1007d1a0",
+  "10124290"
+ ],
+ "other": [
+  "100b3540",
+  "10132180"
+ ]
+}

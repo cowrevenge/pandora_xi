@@ -1,0 +1,1375 @@
+composition 254: 43 rows; scratch JUDGE_SRC 21337 files; population 43, cap 200
+  tree: 1 entries, 14 files
+  link_closure: registry candidates: 21503
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (332s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 333s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  tree: 1 entries, 14 files
+  link_closure: registry candidates: 21505
+  link_closure: +2 unit(s) the call graph needs and the compile list lacked
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  10160fb0 callees=2 stub=gold/37/37(fired 2) real=gold/37/37
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 2}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 0/1 pass  (16s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 18s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  call count                           1
+
+one example per pattern:
+  call count                   0x10003040  1 mismatch(es), first at state 1 (call count) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=# 
+  x86 verdicts: {'gold': 1, 'fail': 1}
+  10003040 callees=1 stub=gold/13/13(fired 1) real=fail/5/13
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (5s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 3}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (5s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 2, 'fail': 1}
+  10003640 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 4}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 3, 'fail': 1}
+  10010340 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 5}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 4, 'fail': 1}
+  10010360 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 6}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 5, 'fail': 1}
+  1001e6c0 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (5s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 7}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (7s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 8s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 6, 'fail': 1}
+  10023010 callees=1 stub=gold/72/72(fired 1) real=gold/72/72
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 8}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 7, 'fail': 1}
+  100298e0 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk pnx32comp254c000: 1/1 pass  (10s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 10s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 9}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 8, 'fail': 1}
+  10029900 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 10}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 9, 'fail': 1}
+  10029920 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 11}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 10, 'fail': 1}
+  10029960 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 12}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 11, 'fail': 1}
+  10029980 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 13}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 12, 'fail': 1}
+  100299c0 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 14}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 13, 'fail': 1}
+  10029a20 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 15}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 14, 'fail': 1}
+  10029a40 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 16}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 15, 'fail': 1}
+  10033620 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 17}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 16, 'fail': 1}
+  10033670 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  stubs 1007d1a0: 1 callee(s) kept their real body (original reads g->eax which the signature does not supply)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 18}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 17, 'fail': 1}
+  1007d1a0 callees=1 stub=gold/15/15(fired 0) real=gold/15/15
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 19}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 18, 'fail': 1}
+  10081780 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 20}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 19, 'fail': 1}
+  100a5660 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 21}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 20, 'fail': 1}
+  100a56b0 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 22}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 21, 'fail': 1}
+  100a5700 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 23}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 22, 'fail': 1}
+  100a5720 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 24}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 23, 'fail': 1}
+  100b3540 callees=1 stub=gold/19/19(fired 0) real=gold/19/19
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (9s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 9s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 25}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (25s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 26s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 24, 'fail': 1}
+  1010f340 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (7s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 7s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 26}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 25, 'fail': 1}
+  1010f510 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 27}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 26, 'fail': 1}
+  101100b0 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk pnx32comp254c000: 1/1 pass  (16s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 16s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 28}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 0/1 pass  (17s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 20s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  fault                                1
+
+one example per pattern:
+  fault                        0x10112380  6 mismatch(es), first at state 4 (fault) fault 0/-# @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=914 af
+  x86 verdicts: {'gold': 26, 'fail': 2}
+  10112380 callees=1 stub=gold/61/61(fired 1) real=fail/61/61
+  stubs 10124290: 1 callee(s) kept their real body (original reads g->eax which the signature does not supply)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (5s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 29}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (5s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 27, 'fail': 2}
+  10124290 callees=1 stub=gold/17/17(fired 0) real=gold/17/17
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 30}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 28, 'fail': 2}
+  10126290 callees=1 stub=gold/3/3(fired 0) real=gold/3/3
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 31}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (12s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 13s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 29, 'fail': 2}
+  101315b0 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 32}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 30, 'fail': 2}
+  10132180 callees=1 stub=gold/26/26(fired 0) real=gold/26/26
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 33}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 31, 'fail': 2}
+  10137690 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 34}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 32, 'fail': 2}
+  101389b0 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (5s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 35}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 33, 'fail': 2}
+  10139f30 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 36}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 34, 'fail': 2}
+  1013a980 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 37}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 35, 'fail': 2}
+  1013aab0 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 38}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 36, 'fail': 2}
+  1013ab80 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 39}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 37, 'fail': 2}
+  1013f590 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 40}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 38, 'fail': 2}
+  101446e0 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 41}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 39, 'fail': 2}
+  101461d0 callees=1 stub=gold/4/4(fired 0) real=gold/4/4
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 42}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 40, 'fail': 2}
+  1015d900 callees=1 stub=gold/25/25(fired 0) real=gold/25/25
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 43}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk pnx32comp254c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 3s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 41, 'fail': 2}
+  10161fb0 callees=1 stub=gold/7/7(fired 0) real=gold/7/7
+COMPOSITION: 43 rows checked; 41 gold in BOTH arms; 41 flagged
+  the stub arm replaced a callee in 4 of 43 rows (the rest had their stub REFUSED by tools/judge_stubs.py, so those rows test nothing about stub fidelity)
+   10003040  not gold with the real callee (gold depends on the stub)   stub=gold/13/13 real=fail/5/13
+   10003640  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10010340  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10010360  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   1001e6c0  stub arm did not fire (stub refused, real body linked)   stub=gold/4/4 real=gold/4/4
+   100298e0  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10029900  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10029920  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10029960  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10029980  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   100299c0  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10029a20  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10029a40  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10033620  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   10033670  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   1007d1a0  stub arm did not fire (stub refused, real body linked)   stub=gold/15/15 real=gold/15/15
+   10081780  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   100a5660  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   100a56b0  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   100a5700  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   100a5720  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   100b3540  stub arm did not fire (stub refused, real body linked)   stub=gold/19/19 real=gold/19/19
+   1010f340  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   1010f510  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+   101100b0  stub arm did not fire (stub refused, real body linked)   stub=gold/3/3 real=gold/3/3
+wrote D:\Projects\Working\cowrevenge\pandora_xi\notes\COMPOSITION.csv
+DONE

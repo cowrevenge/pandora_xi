@@ -1,0 +1,53 @@
+{
+ "rows": [
+  {
+   "e": "100dc040",
+   "leaked": [
+    "void"
+   ],
+   "proven_local": [
+    "void"
+   ],
+   "params": [
+    "void"
+   ],
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 2440,
+   "name": "cow_net_clock_ms_since_frame"
+  },
+  {
+   "e": "100dc080",
+   "leaked": [
+    "void"
+   ],
+   "proven_local": [
+    "void"
+   ],
+   "params": [
+    "void"
+   ],
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 2077,
+   "name": "cow_net_clock_seconds"
+  },
+  {
+   "e": "100dc090",
+   "leaked": [
+    "void"
+   ],
+   "proven_local": [
+    "void"
+   ],
+   "params": [
+    "void"
+   ],
+   "tier": "nocompile",
+   "why": "compile_blocked",
+   "bytes": 1988,
+   "name": "cow_net_clock_ms_accum"
+  }
+ ],
+ "callers": {}
+}
