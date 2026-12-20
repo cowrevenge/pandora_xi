@@ -1,0 +1,19 @@
+Pass 255 board + record + stores: 3,260 judged gold of 11,735 (guard released; the drain is re-proving the rows it made visible)
+
+Board measured at 89f1ea20d and 'Last pass' names pass 255 at that commit. Counted 32-bit judge 3,260 gold of
+11,735 judged, pass rate 27.8%, 3,197 control-trusted; native 100.0%; x64 21,505 ok / 0 fail, x86 21,505 ok / 0
+fail, pointer-width 0, DLL LINKED; typed 462/514; 8 groups in notes/WALL.md. The composition line still reads
+'stub actually fired 4/43' - honestly so, because the anchor that would raise it is gated on one gold row.
+
+Stores copied with this push (build/savestores215.py, refuses unless the copy parses): counted 32-bit store
+11,735 rows / 3,260 gold; x64 backlog 12,446 rows / 4,882 gold.
+
+Gold over this pass moved 3,247 -> 3,255 -> 3,260 in the arms between commits and is booked to the standing
+drain, not to pass 255: the released change is a guard that changes no verdict by itself, and the rule that
+would re-measure a sixth of the tree is gated. What the guard does is put an honest ~5,400-row re-ask (including
+~39 gold) in front of the drain, because 46% of sampled rows already compile a shim carrying reference-stub text
+that the fingerprint never hashed - those verdicts describe an artefact the store could not name, and re-asking
+them is the number becoming real rather than a regression.
+
+Drain is up at 12 workers on stale,pool247.json,pool248recheck.json,pool245.json,pool244.json,pool242.json,pool195.json
+with no XREFRESH, restarted after the patch so the workers import the guard rather than the pre-patch module.
