@@ -1,0 +1,15 @@
+Pass 254 board + record + stores: 3,255 judged gold of 11,735 (+8 from the drain; pass 254 ships no rule and claims none)
+
+Board measured at e0881a081 and 'Last pass' names pass 254 at that commit. Counted 32-bit judge 3,255 gold of
+11,735 judged, pass rate 27.7%, 3,193 control-trusted; native 100.0%; x64 21,505 ok / 0 fail, x86 21,505 ok / 0
+fail, pointer-width 0, DLL LINKED; typed 462/514; 8 groups in notes/WALL.md. The board now also carries the
+composition-check line (rows 43, gold under both arms 41, the two failures named, reference stub fired 4/43) -
+the number that let the check go 17 passes unrun is visible now, in the same format as everything else, and it
+reads NOT MEASURED rather than a stale value.
+
+Stores copied with this push (build/savestores215.py, refuses unless the copy parses): counted 32-bit store
+11,735 rows / 3,255 gold; x64 backlog 12,446 rows / 4,882 gold.
+
+The +8 gold since pass 253's commit (3,247 -> 3,255) is the standing drain re-asking every row whose fingerprint
+moved under passes 252/253 - booked to the drain, as recorded, because pass 254 changed no unit and shipped no
+station rule.
