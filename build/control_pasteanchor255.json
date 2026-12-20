@@ -1,0 +1,57 @@
+{
+ "live": 3563,
+ "sample": [
+  "10154db0",
+  "10155360",
+  "10155540",
+  "101cbe60"
+ ],
+ "blind": [],
+ "fired_off": [],
+ "shape_bad": [],
+ "linked": [],
+ "refused": [
+  [
+   "1020a730",
+   "10103f80",
+   "parameter dst is outside the vocabulary"
+  ],
+  [
+   "100db720",
+   "100efaf0",
+   "original reads g->eax,ecx,edx which the signature does not supply"
+  ],
+  [
+   "10145200",
+   "1013a320",
+   "no rt_return cleanup in the shim"
+  ],
+  [
+   "100db7e0",
+   "100efc40",
+   "original reads g->eax,ecx,edx which the signature does not supply"
+  ]
+ ],
+ "no_say": [],
+ "bad5": [],
+ "lost_gold": [
+  [
+   "1007aab0",
+   "fail",
+   "edx",
+   "IN-POPULATION (stub now fires)"
+  ]
+ ],
+ "gold_pop": [
+  "1007aab0",
+  "1007d1a0",
+  "100b3540",
+  "100f7b70",
+  "10124290",
+  "10132180",
+  "1015dd50",
+  "1015dd70",
+  "1015def0",
+  "101d5680"
+ ]
+}

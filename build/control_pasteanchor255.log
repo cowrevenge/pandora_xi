@@ -1,0 +1,382 @@
+1 population       PASS rows wanting a stub that never fired: 3563 (build/liftanchor255.py said 3563)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+
+TIERS  error 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 215s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  no_adapter                           1
+
+one example per pattern:
+  no_adapter                   0x10154db0  no src/lifted file for this entry
+  x86 verdicts: {'error': 1}
+  tree: 1 entries, 13 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+
+TIERS  error 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 337s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  no_adapter                           1
+
+one example per pattern:
+  no_adapter                   0x10154db0  no src/lifted file for this entry
+  x86 verdicts: {'error': 1}
+  tree: 1 entries, 24 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (1s)
+chunk p25510155360offc000: 0/1 pass  (350s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 352s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  call count                           1
+
+one example per pattern:
+  call count                   0x10155360  10 mismatch(es), first at state 48 (call count) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=
+  x86 verdicts: {'fail': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+
+TIERS  error 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 0s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  no_adapter                           1
+
+one example per pattern:
+  no_adapter                   0x10155360  no src/lifted file for this entry
+  x86 verdicts: {'error': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p25510155540offc000: 0/1 pass  (325s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 327s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  eax                                  1
+
+one example per pattern:
+  eax                          0x10155540  10 mismatch(es), first at state 49 (eax) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=eax #/# esp=#/# clean=76 af
+  x86 verdicts: {'fail': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p25510155540onc000: 0/1 pass  (4s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 6s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  eax                                  1
+
+one example per pattern:
+  eax                          0x10155540  10 mismatch(es), first at state 49 (eax) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=eax #/# esp=#/# clean=76 af
+  x86 verdicts: {'fail': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk p255101cbe60offc000: 0/1 pass  (3s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  eax                                  1
+
+one example per pattern:
+  eax                          0x101cbe60  10 mismatch(es), first at state 0 (eax) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=eax #/# esp=#/# clean=11 afa
+  x86 verdicts: {'fail': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk p255101cbe60onc000: 0/1 pass  (4s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  eax                                  1
+
+one example per pattern:
+  eax                          0x101cbe60  10 mismatch(es), first at state 48 (eax) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=eax #/# esp=#/# clean=105 a
+  x86 verdicts: {'fail': 1}
+2 attributable     PASS sampled 4 (requested SAMPLE_N=4 + 2 largest); blind []; OFF already stubbed []
+3 shape            PASS violations []
+7b judge still links PASS rows that became link_error when the stub fired: []
+  stubs 1020a730: 1 callee(s) kept their real body (parameter dst is outside the vocabulary)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (1s)
+chunk p255no1020a730c000: 0/1 pass  (4s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 6s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  fault                                1
+
+one example per pattern:
+  fault                        0x1020a730  10 mismatch(es), first at state 48 (fault) fault 0/-# @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=41 a
+  x86 verdicts: {'fail': 1}
+  stubs 100db720: 1 callee(s) kept their real body (original reads g->eax,ecx,edx which the signature does not s)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk p255no100db720c000: 0/1 pass  (7s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 9s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  fault                                1
+
+one example per pattern:
+  fault                        0x100db720  10 mismatch(es), first at state 48 (fault) fault 0/-# @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=65 a
+  x86 verdicts: {'fail': 1}
+  stubs 10145200: 1 callee(s) kept their real body (no rt_return cleanup in the shim)
+  tree: 1 entries, 25 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+    cl failed (1 source(s)): D:\Projects\Working\cowrevenge\pandora_xi\build\judge_src\cow_1013a320.c(33): error C2198: 'uint32_t KaHelpMes_SetHelpMes(unsigned char *,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t *,uint32_t
+chunk p255no10145200c000 (1 entries): COMPILE FAIL -> D:\Projects\Working\cowrevenge\pandora_xi\build\lift_pnx_p255_no_10145200\extra_obj\216087cfc7a0.tmp\cow_1013a320.log
+
+TIERS  nocompile 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 1s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  compile_blocked                      1
+
+one example per pattern:
+  compile_blocked              0x10145200  not named by the compiler; a sibling in this chunk failed
+  x86 verdicts: {'nocompile': 1}
+  stubs 100db7e0: 1 callee(s) kept their real body (original reads g->eax,ecx,edx which the signature does not s)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk p255no100db7e0c000: 0/1 pass  (4s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 6s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  fault                                1
+
+one example per pattern:
+  fault                        0x100db7e0  10 mismatch(es), first at state 48 (fault) fault 0/-# @# #/# x0 - store=missing A:0/# B:0/# reg=- #/# esp=#/# clean=64 a
+  x86 verdicts: {'fail': 1}
+4 predicate-says-NO PASS 4 refused cases found in 32 scanned rows; stubbed anyway: []
+5 can-fail         PASS 250/250 rows the rule cannot reach paste IDENTICALLY with the switch on and off; movers []
+  tree: 1 entries, 16 files
+  link_closure: registry candidates: 21504
+  link_closure: +2 unit(s) the call graph needs and the compile list lacked
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk p255g1007aab0c000: 0/1 pass  (15s)
+self control: 1 failing row(s) re-run against themselves, 0 are harness noise
+
+TIERS  fail 1
+
+LIFT PROOF  0/1 pass (0.0%)  in 18s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+  edx                                  1
+
+one example per pattern:
+  edx                          0x1007aab0  10 mismatch(es), first at state 297 (edx) fault 0/0 @# #/# x0 - store=missing A:0/# B:0/# reg=edx #/# esp=#/# clean=532 
+  x86 verdicts: {'fail': 1}
+  stubs 1007d1a0: 1 callee(s) kept their real body (original reads g->eax which the signature does not supply)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g1007d1a0c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g100b3540c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g100f7b70c000: 1/1 pass  (3s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  stubs 10124290: 1 callee(s) kept their real body (original reads g->eax which the signature does not supply)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g10124290c000: 1/1 pass  (14s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 14s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g10132180c000: 1/1 pass  (5s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 6s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 1s
+syntax check: 0/1 files with compile errors (1s)
+chunk p255g1015dd50c000: 1/1 pass  (13s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 13s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g1015dd70c000: 1/1 pass  (13s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 13s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  tree: 1 entries, 18 files
+  link_closure: registry candidates: 21504
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g1015def0c000: 1/1 pass  (4s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+  stubs 101d5680: 1 callee(s) kept their real body (original reads g->eax which the signature does not supply)
+  tree: 1 entries, 12 files
+  link_closure: registry candidates: 21505
+judge 2  id 1650084a7206  retuse rows 21838  states<=2000  clean target 100
+  syntax: 2/2 files (0 bad) 0s
+syntax check: 0/1 files with compile errors (0s)
+chunk p255g101d5680c000: 1/1 pass  (10s)
+
+TIERS  gold 1
+
+LIFT PROOF  1/1 pass (100.0%)  in 10s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof_x86.json
+
+failures by pattern:
+
+one example per pattern:
+  x86 verdicts: {'gold': 1}
+6 no-drift(gold)   FAIL judged 10/10 exposed gold rows (lost [('1007aab0', 'fail', 'edx', 'IN-POPULATION (stub now fires)')]); 120/120 outside gold rows paste identically (movers [])
+
+stopped at 1477s; gold rows in the population: 10
+wrote build\control_pasteanchor255.json
+ARMS: FAILED -> ['6 no-drift(gold)']

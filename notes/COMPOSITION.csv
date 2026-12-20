@@ -42,3 +42,4 @@ entry,callees,stub_tier,stub_why,stub_blocks,stub_clean,real_tier,real_why,real_
 101461d0,10126330,gold,,4/4,100,gold,,4/4,100,4/4,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 1015d900,1015d9a0,gold,,25/25,100,gold,,25/25,100,25/25,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
 10161fb0,10126330,gold,,7/7,100,gold,,7/7,100,7/7,100,NONE,"stub arm did not fire (stub refused, real body linked)",True
+1007aab0,"100fc510,100780a0",fail,edx,,,gold,,21/21,170,21/21,170,"100fc510,100780a0","gold TODAY only because the reference stub never fired (the cow_lift_ paste-anchor gap, pass 255). With PNX_PASTE_ANCHOR255=1 the stub finally compiles and the row is fail/edx - the caller and its callee agree because both were compiled from our model, which is a correlated model error, not a proof. This is why the anchor is gated off pending the fix.",True

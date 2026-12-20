@@ -284,6 +284,38 @@ def verdict_fingerprint_220(entry):
             h.update(fh.read())
     except Exception:                                          # noqa: BLE001
         h.update(b'NONE')
+    # PASS 255: and the stub arm the judge ACTUALLY COMPILES. assemble() pastes the reference stubs into an
+    # in-memory copy of the shim and writes THAT into the tree, so hashing only the on-disk shim leaves the
+    # proven artefact unhashed - measured: flipping the paste anchor changed what four gold rows compiled and
+    # left all four fingerprints identical (build/fpmove255.py), and 46% of sampled rows already compile a shim
+    # carrying stub text the hash never saw (build/fpsize255.py). A row the stub never touches still hashes the
+    # same, because _paste_stubs is not called when there is no stub text (the station's own `if stub_src:`).
+    if fp_stubarm_on() and REF_STUBS:
+        try:
+            _caller255 = ''
+            for _p255 in files:
+                if _p255.endswith('.c'):
+                    with open(_p255, 'r', encoding='utf-8', errors='replace') as _fh255:
+                        _caller255 += _fh255.read() + chr(10)
+            _src255, _cov255, _ref255 = _ref_stub_block(entry, _caller255, [entry])
+            # Hash ONLY what the prover is actually handed: the stub text is compiled when the paste LANDS and
+            # changes the shim. If there is stub text but no anchor (or the paste is a no-op), the exe is the
+            # file we already hashed, so nothing may be added here - that is what keeps the change surgical and
+            # leaves a no-stub row's fingerprint byte-identical to the code that produced its verdict.
+            if _src255:
+                with open(shim, 'r', encoding='utf-8', errors='replace') as _fh255b:
+                    _shim255 = _fh255b.read()
+                _pasted255 = _paste_stubs(_shim255, entry, _src255)
+                if _pasted255 is not None and _pasted255 != _shim255:
+                    h.update(b'pasted\0')
+                    h.update(_pasted255.encode('utf-8', 'replace'))
+                    h.update(';'.join(sorted(_cov255 or [])).encode('utf-8'))
+            # no stub text for this row: add NOTHING. A constant marker here would move every row's
+            # fingerprint and put ~5,400 unchanged rows back in the queue (measured 46% of a 1,200-row sample),
+            # burning the drain's hours and the gold-stays-gold budget on rows this change cannot touch. Only a
+            # row that actually compiles stub text may move.
+        except Exception:                                   # noqa: BLE001 - fail OPEN: a hash is not a gate
+            h.update(b'NONE')
     return h.hexdigest()[:16]
 
 
@@ -399,6 +431,43 @@ def machine_shim_237(entry):
         return None
 
 
+
+# PASS 255: which spellings the reference-stub paste will anchor to. READ AT CALL TIME (getenv), like the
+# station's other switches, so a control can flip it between two renders IN ONE PROCESS - my first version made
+# it a module constant and the control's OFF arm silently measured the ON arm twice. =0 restores pass-222
+# behaviour word for word (only `cow_fn_` anchors). This is NOT the seam model decision (PNX_STUB_SEAM222,
+# still off): it only says the anchor may accept the spelling the station actually wrote into this row's shim.
+def paste_anchor_on():
+    # READ AT CALL TIME: a switch evaluated at import cannot be flipped between two calls in one process,
+    # so a control's OFF arm silently measures the ON arm twice (it cost a cycle on PNX_LIVEREG252, here,
+    # and on PNX_REF_STUBS).
+    #
+    # GATED OFF AT DEFAULT BY THE GOLD ARM, NOT REFUTED (pass 255). build/control_pasteanchor255.py: six
+    # arms green (population 3,563; attributable; shape; predicate-says-NO with 4 real refusals; can-fail
+    # 250/250 on the station's own path; the rule is judge-build only - 0 unit files in the diff) and ONE
+    # red: gold row 1007aab0 comes back fail / edx once its reference stub finally fires. The goal forbids
+    # pushing a change that turns any gold unit non-gold until the rule is fixed, so the anchor waits.
+    # REOPEN: work 1007aab0 / 10003040 / 10112380 in notes/COMPOSITION.csv (all three are gold only because
+    # the real callee body agrees with its caller, which is a correlated model error, not a proof), re-judge
+    # them, then put the default back to '1'. Keep PNX_FP_STUBARM255 ON regardless - it is the guard that
+    # let us see this.
+    return (os.environ.get('PNX_PASTE_ANCHOR255') or '0').strip().lower() in (
+        '1', 'on', 'yes', 'true')
+
+
+
+# PASS 255: include the reference-stub arm in the verdict fingerprint. This is the GUARD, not a rule: a row
+# whose compiled shim carries stub text the hash never saw would otherwise keep a verdict that no longer
+# describes what was measured, and `stale` would never re-ask it. =0 restores the pre-255 bytes exactly, which
+# is what the control's OFF arm compares against.
+def fp_stubarm_on():
+    # READ AT CALL TIME: a switch evaluated at import cannot be flipped between two calls in one process, so a
+    # control's OFF arm silently measures the ON arm twice (it cost me a cycle on PNX_LIVEREG252, on
+    # PNX_PASTE_ANCHOR255, and here).
+    return (os.environ.get('PNX_FP_STUBARM255') or '1').strip().lower() in (
+        '1', 'on', 'yes', 'true')
+
+
 REF_STUBS = (os.environ.get('PNX_REF_STUBS', '1').strip().lower()   # PASS 219: on by default, measured
              in ('1', 'on', 'yes', 'true'))
 LAST_STUBBED = set()
@@ -458,11 +527,20 @@ def _ref_stub_block(entry, caller_text, under_test=()):
 def _paste_alt(entry):
     """The name(s) the entry's own function may go by in a generated shim.
 
-    PASS 222: an ordinary shim defines `cow_fn_<entry>`; a TAIL-SEAM shim (pass 189) defines `cow_lift_<entry>` and
-    the seam wrapper is what receives the Guest*. Accepting only the first spelling made the paste silently give up
-    on every seam row. Gated by STUB_SEAM222 so the shipped default is HEAD's behaviour exactly.
+    PASS 222 introduced this because a TAIL-SEAM shim (pass 189) defines `cow_lift_<entry>` and the seam wrapper is
+    what receives the Guest*; accepting only `cow_fn_` made the paste silently give up on those rows, and it was
+    gated by STUB_SEAM222 so the shipped default stayed HEAD's behaviour.
+
+    PASS 255 separates the two decisions. WHICH SPELLING THE FILE USES is a fact about an artefact on disk, not a
+    model claim: build/liftanchor255.py counted 8,356 shims that define `cow_lift_<entry>` and nothing else, and
+    3,563 of those rows make a by-name call, so their reference stub never fired and they were judged against the
+    REAL callee body while the board implied otherwise. Reading the fact is gated by PNX_PASTE_ANCHOR255 (default
+    on). It deliberately does NOT touch STUB_SEAM222, which is the separate, still-open model decision about
+    treating a seam's tail target as a callee (pass 222 measured three gold rows falling when that was turned on).
     """
-    return 'cow_(?:fn|lift)_%s' % entry if STUB_SEAM222 else 'cow_fn_%s' % entry
+    if paste_anchor_on() or STUB_SEAM222:
+        return 'cow_(?:fn|lift)_%s' % entry
+    return 'cow_fn_%s' % entry
 
 
 def _paste_stubs(shim_txt, entry, stub_src):

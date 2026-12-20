@@ -1,0 +1,56 @@
+Pass 255 guard + gated rule: the reference stub was never firing for 3,563 rows, and the fingerprint could not see the stub
+
+Pulled from two composition rows that would not explain themselves. Phase 1 promised 'judge every unit on its
+own body, with every call answered by a reference stub' and made stubs the default at pass 219; the tree had been
+quietly breaking that promise for a sixth of itself, and the guard meant to make such a gap visible was blind to
+it. Two changes, shipped in the order that keeps the numbers honest: GUARD first, then the rule.
+
+MECHANISM, read off the shipping functions on the files the judge compiles (build/nofire255.py): the resolver
+finds the callee in the UNIT and the stub text is built, but _paste_stubs needs a line matching
+`cow_fn_<entry>` to bind pnx_ref_guest; with no anchor it returns None and the caller sets covered = set(), so
+the row links the REAL callee body. The accepted spellings came from `_paste_alt`, which returns cow_fn_ alone
+unless STUB_SEAM222 is on - and these rows are NOT seam rows. build/liftanchor255.py over all 21,337 shims:
+12,647 define cow_fn_ only, 8,356 define cow_lift_ ONLY, 334 neither; of the lift-only rows 3,563 make a by-name
+call, so a stub was WANTED and never fired (1,698 fail, 1,598 never judged, 127 error, 98 nocompile, 10 gold).
+
+RELEASED (default ON): PNX_FP_STUBARM255 - verdict_fingerprint_220 must hash what the prover is handed. Proof it
+did not (build/fpmove255.py): flipping the anchor on four exposed gold rows changed what they compiled by ~2.7 KB
+of stub text each and left all four fingerprints IDENTICAL. build/fpsize255.py sampled 1,200 rows: 553 (46%)
+already compile a shim carrying stub text the hash never saw, 4 of them gold - so this was not hypothetical, it
+has been true since pass 219. The added bytes are SURGICAL: only when the paste actually lands and changes the
+shim. Known answers asserted inside the apply gate, compared against `git show HEAD:tools/judge_native.py` loaded
+as a SECOND module (pass 231's recipe, so 'unchanged' means unchanged against the code that produced the
+verdicts, not against itself): 4/4 stub-compiling rows move; 40/40 no-stub rows keep the identical hash (the arm
+that can say NO); the hash is always 16 hex even for unreadable files; REF_STUBS off keeps the pre-255 bytes. My
+first version added a marker before deciding and would have moved every row - 5,400 unchanged rows in the queue -
+and only that 40/40 arm caught it.
+
+GATED (default OFF, with its reason in the function): PNX_PASTE_ANCHOR255, the anchor fix that makes the stub
+finally fire for those 3,563 rows. It is CORRECT and its arms are green; the gold arm vetoed releasing it today,
+which is the goal's rule and not a nuisance. build/control_pasteanchor255.py, run in process with SKIP_EARLY=0
+so nothing was carried:
+
+  1 population PASS 3563 | 2 attributable PASS | 3 shape PASS | 7b judge still links PASS |
+  4 predicate-says-NO PASS (4 real refusals found in 32 scanned rows, none stubbed anyway) |
+  5 can-fail PASS 250/250 on the station's own path | 6 no-drift(gold) FAIL - lost 1007aab0 to fail/edx
+
+1007aab0 is gold today only because its stub never fired; with PNX_PASTE_ANCHOR255=1 it is fail/edx, and both of
+its callees are themselves gold - the caller and callee agree with each other and not with the original, a
+correlated model error. Booked into notes/COMPOSITION.csv beside 10003040 and 10112380 (build/book255.py, then
+build/fixbook255.py because my first version pulled the arm columns from the live store, which had already
+reverted to gold and would have hidden the finding). REOPEN: fix those three as a group, re-judge them, put the
+default back to 1.
+
+THREE ARMS LIED BEFORE THEY WERE RIGHT, each the arm and not the rule: arm 5 tested _paste_stubs in isolation
+while the station only pastes `if stub_src:` (131 phantom movers); arm 4 would have PASSED with no refused case
+to test (now it searches and fails with 'INCONCLUSIVE: no case to test, not a pass'); and my gold probe set
+os.environ['PNX_REF_STUBS'] although that constant is read at IMPORT, so both arms measured the same thing and a
+recorded fail looked like gold - the third time today a switch read at import produced a fake OFF arm
+(PNX_LIVEREG252, PNX_PASTE_ANCHOR255, PNX_REF_STUBS), so a switch a control must flip now reads at call time,
+including this guard's.
+
+NO gold claimed: the released change is a guard, and it puts an honest ~5,400-row re-ask (including ~39 gold) in
+front of the drain, whose verdicts are booked to the drain. Board at this commit: 3,261 gold of 11,735 judged
+(27.8%), 3,198 control-trusted, native 100.0%, x64 21,505 ok / 0 fail, x86 21,505 ok / 0 fail, pointer-width 0,
+DLL LINKED, 8 WALL groups. tools/judge_native.py is the only station file changed; no unit, header, type or
+registry row moved, because reference stubs are judge-build only.
